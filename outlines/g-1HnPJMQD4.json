@@ -1,0 +1,98 @@
+{
+ "id": "g-1HnPJMQD4",
+ "title": "Uwolnić cycki - LS #66",
+ "date": "2011-05-30",
+ "duration": 453,
+ "summary": "Poniedziałkowy odcinek zaczyna się od przegranej Manchesteru i zapowiedzi rekordu Guinnessa w autobusie. Prowadzący komentują marsz za legalizacją marihuany i wystąpienie Palikota, a na koniec omawiają prezenty Tuska dla Obamy: iPada i grę Wiedźmin 2. Zapowiadają też Dzień bez Stanika.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powitanie i mecz Manchesteru",
+   "summary_1_sentence": "Prowadzący witają Karolinę, która jest tylko głosem, i komentują finał z Barceloną.",
+   "tags": [
+    "intro",
+    "karolina",
+    "piłka nożna"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Rekord Guinnessa na Politechnice",
+   "summary_1_sentence": "Zapowiadają środowe bicie rekordu w liczbie osób w jednym autobusie na Politechnice Krakowskiej.",
+   "tags": [
+    "rekord guinnessa",
+    "politechnika",
+    "kraków",
+    "event"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Marsz za legalizacją marihuany",
+   "summary_1_sentence": "Omawiają marsz w Polsce, zatrzymania nieletnich i postulat 30 gramów do użytku osobistego.",
+   "tags": [
+    "marihuana",
+    "legalizacja",
+    "policja",
+    "marsz"
+   ]
+  },
+  {
+   "start_seconds": 246,
+   "title": "Palikot na manifestacji",
+   "summary_1_sentence": "Komentują obecność Palikota, który obiecuje legalizację marihuany, i żartują z oświetlenia na żywo.",
+   "tags": [
+    "palikot",
+    "polityka",
+    "legalizacja",
+    "młodzi"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Dzień bez Stanika",
+   "summary_1_sentence": "Grupa na Facebooku o żołędziach zamienia się w zapowiedź jutrzejszego wydarzenia Uwolnić cycki.",
+   "tags": [
+    "dzień bez stanika",
+    "facebook",
+    "event",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Prezent Tuska dla Obamy",
+   "summary_1_sentence": "Komentują, że Tusk podarował Obamie iPada i kolekcjonerskiego Wiedźmina 2.",
+   "tags": [
+    "tusk",
+    "obama",
+    "wiedźmin",
+    "prezenty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karolina",
+  "Janusz Palikot",
+  "Donald Tusk",
+  "Barack Obama",
+  "Michelle Obama",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Karolina jako mityczna postać",
+  "Nieudawane oświetlenie na żywo",
+  "Pani Kasia na dziś",
+  "Pamiętajcie, że lekko stronniczy jest o 18:00"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 274,
+   "text": "Uwolnić cycki. Dzień bez Stanika. Niech cycki nie będą zniewolone."
+  },
+  {
+   "start_seconds": 352,
+   "text": "Pan Donald Tusk chciał pokazać, że Polacy nie gęsi i Polacy mają coś, z czego mogą być dumni."
+  }
+ ]
+}

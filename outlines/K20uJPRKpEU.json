@@ -1,0 +1,95 @@
+{
+ "id": "K20uJPRKpEU",
+ "title": "Kup gwiazdę! - LS #74",
+ "date": "2011-06-08",
+ "duration": 373,
+ "summary": "W czwartek Włodek zaczyna odcinek jako prowadzący wiadomości, po czym dołącza do niego Karol. Rozmawiają o gwieździe kupionej przez Krzysztofa Ibisza, pokazują mem z sową, a grupa na Facebooku o pomocy turystom prowadzi do opowieści o niecelnych wskazówkach. Pod koniec tłumaczą, jak technicznie powstaje program.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Włodek w zastępstwie Karola",
+   "summary_1_sentence": "Włodek zaczyna odcinek jako samodzielny prowadzący wiadomości i zapowiada plan odcinka.",
+   "tags": [
+    "intro",
+    "włodek",
+    "czwartek"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Karol wraca i pochwała widzów",
+   "summary_1_sentence": "Karol dołącza i obaj uznają, że widzowie są najlepsi, bo oni są najlepszymi prowadzącymi.",
+   "tags": [
+    "widzowie",
+    "żarty",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Ibisz kupił gwiazdę",
+   "summary_1_sentence": "Komentują zakup gwiazdy przez Krzysztofa Ibisza i zastanawiają się, czy sami kupiliby gwiazdę za kilka stówek.",
+   "tags": [
+    "ibisz",
+    "gwiazda",
+    "certyfikat",
+    "prezenty"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Mem na dziś: sowa",
+   "summary_1_sentence": "Pokazują mem z sową atakującą zamykające się drzwiczki.",
+   "tags": [
+    "mem",
+    "sowa",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Pomoc turystom na Kazimierzu",
+   "summary_1_sentence": "Grupa na Facebooku o udzielaniu pomocy prowadzi do historii o wskazywaniu niewłaściwej drogi.",
+   "tags": [
+    "facebook",
+    "turyści",
+    "kazimierz",
+    "pomoc"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Jak powstaje program",
+   "summary_1_sentence": "Opisują obieg pracy od kamery przez komputer i chmurę do widzów i z powrotem.",
+   "tags": [
+    "technika",
+    "program",
+    "blenda",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Ibisz",
+  "Oliwier Janiak",
+  "Monika",
+  "Karolina",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Karolina jako mityczna postać",
+  "Pani Kasia na dziś",
+  "Ikonostas i prosfora",
+  "Maszyna przerabiająca ludzi na mięso"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 30,
+   "text": "Jesteście najlepszą publicznością w polskim internecie, dlatego że my jesteśmy najlepszymi prowadzącymi."
+  },
+  {
+   "start_seconds": 320,
+   "text": "Za część techniczną odpowiadam ja, za część socjalną odpowiada Karol."
+  }
+ ]
+}

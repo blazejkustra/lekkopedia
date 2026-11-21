@@ -1,0 +1,83 @@
+{
+ "id": "W36FyxA-Pu8",
+ "title": "Lekko Stronniczy - LekkoStronniczy.TV",
+ "date": "2011-06-29",
+ "duration": 202,
+ "summary": "Karol i Włodek ogłaszają uruchomienie strony LekkoStronniczy.TV po długim dopinaniu szczegółów z programistami. Omawiają odcinki, komentarze, bloga, newsletter, aplikację na iPhone'a oraz zakładkę \"wcześniej\" z odcinkami dostępnymi o 10:00 dla osób wspierających program.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Strona wreszcie działa",
+   "summary_1_sentence": "Prowadzący tłumaczą, że uruchomienie strony trwało długo przez programistów, i zapowiadają, co się na niej znajdzie.",
+   "tags": [
+    "strona",
+    "ogłoszenie",
+    "lekkostronniczy.tv",
+    "programiści"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Funkcje strony i blog",
+   "summary_1_sentence": "Wymieniają odcinki z komentarzami, panią Kasię, newsletter, aplikację na iPhone'a, media społecznościowe i bloga.",
+   "tags": [
+    "blog",
+    "newsletter",
+    "aplikacja",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 75,
+   "title": "Zakładka \"wcześniej\" dla wspierających",
+   "summary_1_sentence": "Wyjaśniają, że wspierający widzowie mogą oglądać odcinki o 10:00 rano, jako podziękowanie za pomoc finansową.",
+   "tags": [
+    "wsparcie",
+    "zakładka wcześniej",
+    "odcinki",
+    "finanse"
+   ]
+  },
+  {
+   "start_seconds": 126,
+   "title": "Dodatkowe materiały",
+   "summary_1_sentence": "Zapowiadają, że w zakładce mogą się pojawić dodatkowe filmiki, urywki i niewykorzystane ścinki.",
+   "tags": [
+    "materiały dodatkowe",
+    "ścinki",
+    "filmiki"
+   ]
+  },
+  {
+   "start_seconds": 152,
+   "title": "Opinie widzów i tematy blogowe",
+   "summary_1_sentence": "Proszą o opinie o stronie na maila Karola i zapowiadają, że blog będzie poruszał niepolskie tematy.",
+   "tags": [
+    "opinie",
+    "blog",
+    "kontakt",
+    "tematy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Karol boso na nagraniu",
+  "pani Kasia",
+  "ironia wobec programistów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "W końcu udało nam się dopiąć stronę."
+  },
+  {
+   "start_seconds": 75,
+   "text": "Na tej zakładce będziecie mogli zobaczyć odcinki tego samego dnia o godzinie 10:00 rano."
+  }
+ ]
+}

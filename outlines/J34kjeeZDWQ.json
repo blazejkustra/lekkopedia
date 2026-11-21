@@ -1,0 +1,71 @@
+{
+ "id": "J34kjeeZDWQ",
+ "title": "Jajcarski Berlusconi - LS #5",
+ "date": "2011-03-01",
+ "duration": 170,
+ "summary": "Piąty odcinek to rozmowa o premierze iPada 2, telefonach z Symbianem i Nokią oraz o filmie Matrix. Na koniec prowadzący dyskutują o publicznej i prywatnej służbie zdrowia, a Włodek zapewnia, że miał świetną noc.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i bohaterowie dnia",
+   "summary_1_sentence": "Wita ich mistrz na dziś, Pani Kasia i Berlusconi, a prowadzący narzekają na brak lepszych żartów.",
+   "tags": [
+    "intro",
+    "berlusconi",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Premiera iPada 2",
+   "summary_1_sentence": "Włodek i Karol żartują o iPadzie 2 jako gadżecie roku i o hipokryzji posiadacza iPhone'a 4.",
+   "tags": [
+    "ipad",
+    "apple",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Nokia E7, Symbian i Nokia z Matrixa",
+   "summary_1_sentence": "Doradzają zakup telefonów, wychwalają niezniszczalną Nokię i opowiadają o filmie Matrix.",
+   "tags": [
+    "nokia",
+    "symbian",
+    "matrix",
+    "telefony"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Publiczna czy prywatna służba zdrowia",
+   "summary_1_sentence": "Narzekają na kolejki do lekarza i zastanawiają się, dlaczego lekarze mają wykonywać pracę dobrze.",
+   "tags": [
+    "służba zdrowia",
+    "kolejki",
+    "lekarze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Silvio Berlusconi",
+  "Pani Kasia"
+ ],
+ "running_jokes": [
+  "Bohaterowie dnia, w tym Berlusconi",
+  "Poszukiwanie lepszych żartów",
+  "Opowiadanie o udanej nocy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 107,
+   "text": "Publiczna czy prywatna służba zdrowia to jest pytanie moje na dziś."
+  },
+  {
+   "start_seconds": 160,
+   "text": "Miałem świetną noc."
+  }
+ ]
+}

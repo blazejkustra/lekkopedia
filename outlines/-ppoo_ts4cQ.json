@@ -1,0 +1,97 @@
+{
+ "id": "-ppoo_ts4cQ",
+ "title": "Zaliczanie - LS #28",
+ "date": "2011-04-05",
+ "duration": 294,
+ "summary": "Odcinek wprowadza nowy dział o najgłupszych prawach w USA, a potem zajmuje się tak zwanym zaliczaniem na dyskotece i prostytucją. Pojawiają się także reklama sponsora i zaproszenie na piwo w sobotę.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i partner życiowy",
+   "summary_1_sentence": "Włodek zaczyna odcinek sam, żartując o Karolu jako partnerze życiowym.",
+   "tags": [
+    "powitanie",
+    "żarty",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Chłopiec z Kinder Czekolady",
+   "summary_1_sentence": "Omawiają grupę z Facebooka o strachu przed chłopcem z reklamy Kinder Czekolady.",
+   "tags": [
+    "facebook",
+    "reklama",
+    "kinder"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Najgłupsze prawa w USA",
+   "summary_1_sentence": "Rozpoczynają cykl o dziwnych prawach amerykańskich stanów i bronią Polski przed stereotypami.",
+   "tags": [
+    "usa",
+    "prawo",
+    "nowy jork",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Zaliczanie na dyskotece",
+   "summary_1_sentence": "Zastanawiają się, co znaczy zaliczanie na dyskotece i ile osób da się zaliczyć.",
+   "tags": [
+    "dyskoteka",
+    "młodzież",
+    "zaliczanie"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Prostytucja i sponsor",
+   "summary_1_sentence": "Mówią o prostytucji w Europie i reklamują portal jako swojego partnera.",
+   "tags": [
+    "prostytucja",
+    "reklama",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Piwo w sobotę",
+   "summary_1_sentence": "Zapraszają na sobotnie piwo w Krakowie o 18:00.",
+   "tags": [
+    "piwo",
+    "kraków",
+    "spotkanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mickiewicz",
+  "Mikołaj Rej",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "owoce z drzew",
+  "czołgi w Polsce",
+  "Włodek odpowiada ustnie",
+  "pani Kasia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "W Nowym Jorku nie można wyprowadzać po ulicy niedźwiedzia bez smyczy."
+  },
+  {
+   "start_seconds": 77,
+   "text": "Nie macie prawa z nas się śmiać, jemy owoce z drzew."
+  },
+  {
+   "start_seconds": 264,
+   "text": "O 18:00 w sobotę będzie piwo."
+  }
+ ]
+}

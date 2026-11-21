@@ -1,0 +1,96 @@
+{
+ "id": "-F97gdlHI7w",
+ "title": "Lekko Stronniczy - Wywiad",
+ "date": "2011-03-27",
+ "duration": 255,
+ "summary": "Żartobliwy wywiad z prowadzącymi, w którym pytania dotyczą finansowania projektu, krakowskiego kabaretu, konkurencji i popularności fanpage'a. Karol i Włodek odpowiadają w swoim stylu, z dużą ilością przekory.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Początki programu",
+   "summary_1_sentence": "Wywiadowca pyta, skąd pomysł na podcast i jak wcześniej działali w sieci.",
+   "tags": [
+    "wywiad",
+    "początki",
+    "podcast"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Skąd pieniądze",
+   "summary_1_sentence": "Prowadzący odpowiadają żartem, że robią to dla zabawy i liczą na miliardy.",
+   "tags": [
+    "pieniądze",
+    "finansowanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Kraków i kabaret",
+   "summary_1_sentence": "Pytanie o kabaretową tradycję Krakowa kończy się wzmianką o Janie Pietrzaku i Tadeuszu Drozdzie.",
+   "tags": [
+    "kraków",
+    "kabaret",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Webshake i konkurencja",
+   "summary_1_sentence": "Wspominają krakowski projekt Webshake TV i mówią, że znają się z biznesowych spotkań.",
+   "tags": [
+    "webshake",
+    "kraków",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Fanpage i social media",
+   "summary_1_sentence": "Dziękują fanom i żartują o strategii social media oraz o Lakersach.",
+   "tags": [
+    "fanpage",
+    "social media",
+    "fani"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Skąd gagi i pan Andrzej",
+   "summary_1_sentence": "Wyjaśniają, że pomysły podsyłają im stażyści, i żartują o pani Kasi oraz panu Andrzeju.",
+   "tags": [
+    "gagi",
+    "pan andrzej",
+    "pani kasia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jan Pietrzak",
+  "Tadeusz Drozda",
+  "pani Kasia",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "odpowiedź uznana za pełną",
+  "pan Andrzej przyciąga wszystkich",
+  "stażyści którym nie trzeba płacić"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Lekko Stronniczy jest o niczym i o wszystkim."
+  },
+  {
+   "start_seconds": 62,
+   "text": "Mamy nadzieję, że zarobimy na tym miliardy, ale jeżeli nie, to się nie pochlastam."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Pan Andrzej przyciąga wszystkich."
+  }
+ ]
+}

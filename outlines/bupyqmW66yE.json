@@ -1,0 +1,98 @@
+{
+ "id": "bupyqmW66yE",
+ "title": "Koks Firefox - LS #54",
+ "date": "2011-05-12",
+ "duration": 400,
+ "summary": "Prowadzący zapowiadają wieczorny live z rozdaniem książek w konkursie na lekko stronnicze zdjęcia. Rozmawiają o Polakach wydających pensje od razu po wypłacie, o chlebie pasterskim, o grupie o przycisku zaczep na Facebooku oraz o blokadach internetu w USA i wtyczce do Firefoksa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Live z rozdaniem książek",
+   "summary_1_sentence": "Zapowiadają o 19:00 live z wyborem trzech najlepszych lekko stronniczych zdjęć.",
+   "tags": [
+    "live",
+    "konkurs",
+    "książki",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Pani Kasia i pan Andrzej",
+   "summary_1_sentence": "Włodek komplementuje panią Kasię, a pan Andrzej dostaje żarty o okularach z galerii.",
+   "tags": [
+    "pani kasia",
+    "pan andrzej",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Polacy wydają od razu po wypłacie",
+   "summary_1_sentence": "Omawiają ankietę, według której 72 procent Polaków wydaje pieniądze od razu po wypłacie, i własne przyjemności.",
+   "tags": [
+    "pieniądze",
+    "ankieta",
+    "wydatki"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Chleb pasterski",
+   "summary_1_sentence": "Włodek opowiada o chlebie z masłem, który przypomniał mu dzieciństwo u babci.",
+   "tags": [
+    "chleb",
+    "jedzenie",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Przycisk zaczep na Facebooku",
+   "summary_1_sentence": "Omawiają grupę o dziwnym przycisku zaczep i wspominają jego użycie.",
+   "tags": [
+    "facebook",
+    "zaczep",
+    "grupa"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "USA, Mozilla i wtyczka do Firefoksa",
+   "summary_1_sentence": "Opowiadają o próbie usunięcia wtyczki omijającej blokadę stron w USA i o odmowie Mozilli.",
+   "tags": [
+    "firefox",
+    "mozilla",
+    "cenzura",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Wolność internetu i prawo ze Szkocji",
+   "summary_1_sentence": "Bronią wolnego internetu, dowcipkują o domenie .pl, a potem czytają szkockie prawo o wpuszczaniu obcych do toalety.",
+   "tags": [
+    "wolność",
+    "blokady",
+    "szkocja",
+    "prawo ze stanów"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "Głupie prawa ze Stanów",
+  "Wypominanie Karolowi wybijania z tematu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 314,
+   "text": "Internet powinien być wolny."
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "3ilvmd-Mq4k",
+ "title": "Matura! - LS #49",
+ "date": "2011-05-05",
+ "duration": 500,
+ "summary": "Odcinek o maturze: prowadzący wspominają egzamin z polskiego, zapowiadają konkurs książkowy z Telbitem i spotkanie na piwie w Warszawie. Rozmowa schodzi na własne matury, filozofię i matematykę, a odcinek kończy się grupą o cyckach, prawem z Nowego Jorku i pozdrowieniami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Matura z polskiego",
+   "summary_1_sentence": "Komentują temat o granicy Zofii Nałkowskiej i opowieści o nieszczęsnych długopisach na egzaminie.",
+   "tags": [
+    "matura",
+    "polski",
+    "długopis",
+    "egzamin"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Konkurs na lekko stronnicze zdjęcie",
+   "summary_1_sentence": "Ogłaszają konkurs z książkami od wydawnictwa Telbit, trzeba zrobić lekko stronnicze zdjęcie do 12 maja.",
+   "tags": [
+    "konkurs",
+    "książki",
+    "telbit",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Piwo w Warszawie",
+   "summary_1_sentence": "Zapraszają 21 maja do klubu Chwila w Warszawie i proszą o zapisy na evencie na Facebooku.",
+   "tags": [
+    "piwo",
+    "spotkanie",
+    "warszawa",
+    "chwila"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Matura Karola i jego dziewczyny",
+   "summary_1_sentence": "Karol opowiada, jak on i Karolina pisali maturę z historii sztuki, a każde opowiada o niej inaczej.",
+   "tags": [
+    "matura",
+    "karol",
+    "historia sztuki",
+    "lekko stronniczy"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Matura z filozofii",
+   "summary_1_sentence": "Zastanawiają się, jak można zdawać filozofię na maturze, i Włodek wyznacza swój niespełniony plan studiów.",
+   "tags": [
+    "filozofia",
+    "matura",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Matematyka na maturze",
+   "summary_1_sentence": "Pytają o wyniki z matmy i wspominają rozszerzenie.",
+   "tags": [
+    "matma",
+    "matura",
+    "rozszerzenie"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Grupa o cyckach",
+   "summary_1_sentence": "Jak zawsze omawiają grupę z Facebooka z cyckami i spekulują, co kobiety robią w tramwaju.",
+   "tags": [
+    "grupa na facebooku",
+    "cycki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 393,
+   "title": "Toples w Nowym Jorku i pozdrowienia",
+   "summary_1_sentence": "Czytają prawo z Nowego Jorku o toples bez celów biznesowych i pozdrawiają Izabellę Barczyk.",
+   "tags": [
+    "prawo ze stanów",
+    "nowy jork",
+    "pozdrowienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zofia Nałkowska",
+  "Karolina",
+  "Arystoteles",
+  "Platon",
+  "Sofokles",
+  "Izabella Barczyk",
+  "Tytus"
+ ],
+ "running_jokes": [
+  "Wszystko, co usłyszycie, trzeba dzielić na pół, bo wszystko jest lekko stronnicze",
+  "Grupy na Facebooku z cyckami",
+  "Głupie prawa ze Stanów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 237,
+   "text": "Wszystkie historie, które słyszycie od znajomych, są lekko stronnicze."
+  },
+  {
+   "start_seconds": 335,
+   "text": "Matura to pyura."
+  }
+ ]
+}

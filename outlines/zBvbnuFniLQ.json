@@ -1,0 +1,92 @@
+{
+ "id": "zBvbnuFniLQ",
+ "title": "TVP i małe pieski - LS #2",
+ "date": "2011-02-25",
+ "duration": 257,
+ "summary": "Drugi odcinek kręci się wokół TVP, które przestało nadawać w nocy, i pytania o abonament oraz finanse publicznych firm. Dalej pojawiają się Kamil Durczok z Januszem Palikotem, makabryczna historia z Amstaffem i nowa rubryka \"temat bez komentarza\" z Beyoncé.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Powitanie i żarty z adresów mailowych",
+   "summary_1_sentence": "Włodek i Karol otwierają drugi odcinek żartami o adresach e-mail i o tym, że TVP nie nadaje w nocy.",
+   "tags": [
+    "intro",
+    "tvp",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "TVP bez nocnego pasma i abonament",
+   "summary_1_sentence": "Rozmawiają o tym, że TVP oszczędza i wyłącza nadawanie w nocy, mimo reklam i abonamentu, oraz porównują to do TVN i PKP.",
+   "tags": [
+    "tvp",
+    "abonament",
+    "tvn",
+    "pkp"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Kamil Durczok i Janusz Palikot",
+   "summary_1_sentence": "Żartują z rozmowy Kamila Durczoka z Januszem Palikotem w gdańskim studiu TVN24 i z przejść między tematami.",
+   "tags": [
+    "durczok",
+    "palikot",
+    "tvn24"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Stół i spekulacje o PR",
+   "summary_1_sentence": "Wymyślają, że za medialnymi wpadkami stoi zespół szukający nowej farsy, i komentarz o koszulce z X-Menami.",
+   "tags": [
+    "stół",
+    "medialne żarty",
+    "x-meni"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Amstaf i kobieta bez głowy",
+   "summary_1_sentence": "Komentują czarnym humorem doniesienie o psie znalezionym w mieszkaniu z ciałem właścicielki i wypowiedź policji.",
+   "tags": [
+    "czarny humor",
+    "pies",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Beyoncé i temat bez komentarza",
+   "summary_1_sentence": "Wprowadzają nową rubrykę i pytają, czy czarne malowanie twarzy Beyoncé miało podtekst rasistowski.",
+   "tags": [
+    "beyonce",
+    "rubryka",
+    "rasizm"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Kamil Durczok",
+  "Janusz Palikot",
+  "Beyoncé"
+ ],
+ "running_jokes": [
+  "Upiorny stół",
+  "Zapowiadanie adresów mailowych i profili jako reklamy",
+  "Zakończenie hasłem \"Ja jestem stronniczy\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "TVP nie nadaje w nocy, oszczędza."
+  },
+  {
+   "start_seconds": 126,
+   "text": "Trzeba pić, żeby żyć."
+  }
+ ]
+}

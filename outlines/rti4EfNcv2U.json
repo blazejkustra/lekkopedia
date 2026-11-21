@@ -1,0 +1,82 @@
+{
+ "id": "rti4EfNcv2U",
+ "title": "Alkohol zabija! - LS #53",
+ "date": "2011-05-12",
+ "duration": 349,
+ "summary": "Odcinek o młodzieży używającej mądrych słów, których nie rozumie, a potem o tym, że alkohol zabija. Prowadzący parodiują formułę o objawach u dzieci, zapowiadają live z rozdaniem książek i czytają prawo o fryzurze małżonka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i Robert Gawliński",
+   "summary_1_sentence": "Rozpoczynają od rymowanki i żartów, że sam włączył się Robert Gawliński.",
+   "tags": [
+    "intro",
+    "gawliński",
+    "rymowanka"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Erudycja wśród młodzieży",
+   "summary_1_sentence": "Żartują ze słowa bynajmniej i ze zwyczaju używania wyrazów, których młodzi nie rozumieją.",
+   "tags": [
+    "młodzież",
+    "język",
+    "bynajmniej"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Na żywo i nieudawane",
+   "summary_1_sentence": "Odpowiadają widzom, że odcinek jest nieudawany i na żywo, i porównują z doniesieniami o zamachu na bin Ladena.",
+   "tags": [
+    "na żywo",
+    "żarty",
+    "bin laden"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Alkohol zabija",
+   "summary_1_sentence": "Omawiają badania o wpływie alkoholu na raka i parodiują formułę z rodzicami i lekarzami.",
+   "tags": [
+    "alkohol",
+    "zdrowie",
+    "badania",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Live i zakończenie",
+   "summary_1_sentence": "Zapowiadają jutrzejszy live z losowaniem książek i przypominają o grupie na Facebooku.",
+   "tags": [
+    "live",
+    "książki",
+    "grupa na facebooku",
+    "piwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Robert Gawliński",
+  "Osama bin Laden"
+ ],
+ "running_jokes": [
+  "Jeżeli twoje dziecko to ma, to wiedz, że coś się dzieje",
+  "Zapominanie o grupie na Facebooku",
+  "Głupie prawa ze Stanów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 108,
+   "text": "Bynajmniej jestem fajny."
+  },
+  {
+   "start_seconds": 255,
+   "text": "Nie pijcie za dużo."
+  }
+ ]
+}

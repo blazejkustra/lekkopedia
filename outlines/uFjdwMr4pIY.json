@@ -1,0 +1,111 @@
+{
+ "id": "uFjdwMr4pIY",
+ "title": "Dziady - LS #86",
+ "date": "2011-06-26",
+ "duration": 527,
+ "summary": "Prowadzący zaczynają od żartów z remiksu internetowego hitu, po czym zmieniają temat na wady postawy i nowego jurora Mam Talent. Potem wracają do pytań o weekend, wspominają muzykę z lat dziewięćdziesiątych i krytykują listę najlepszych piosenek lat 2000-2009 według Rolling Stone.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i mem remiksowany",
+   "summary_1_sentence": "Powtarzają przywitanie, a potem oglądają i komentują oryginalny filmik, który dobrze nadawał się do remiksu.",
+   "tags": [
+    "intro",
+    "mem",
+    "remiks",
+    "afroamerykanie"
+   ]
+  },
+  {
+   "start_seconds": 98,
+   "title": "Wady postawy",
+   "summary_1_sentence": "Zapowiadają odcinek o skoliozie, kifozie i lordozie i proszą widzów o rozpoznanie wad na zdjęciu.",
+   "tags": [
+    "wady postawy",
+    "zdrowie",
+    "zdjęcie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 125,
+   "title": "Robert Kozyra w Mam Talent",
+   "summary_1_sentence": "Kpią z zamiany Kuby Wojewódzkiego na Roberta Kozyrę w jury i z jego krzywej postawy.",
+   "tags": [
+    "mam talent",
+    "kozyra",
+    "wojewódzki",
+    "tvn"
+   ]
+  },
+  {
+   "start_seconds": 254,
+   "title": "Pani Kasia i pytanie o weekend",
+   "summary_1_sentence": "Pytają widzów, jak spędzili weekend, i parodiują czytanie romantycznej poezji przy winie.",
+   "tags": [
+    "weekend",
+    "poezja",
+    "dziady",
+    "romantyzm"
+   ]
+  },
+  {
+   "start_seconds": 333,
+   "title": "Karol i Włodek na piwie",
+   "summary_1_sentence": "Wspominają, że rzadko wychodzą na piwo sami, bo zawsze dołącza ktoś trzeci.",
+   "tags": [
+    "piwo",
+    "znajomi",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 359,
+   "title": "Lista najlepszych piosenek Rolling Stone",
+   "summary_1_sentence": "Krytykują ranking najlepszych piosenek lat 2000-2009 i wspominają kapele z Seattle oraz Cranberries.",
+   "tags": [
+    "muzyka",
+    "rolling stone",
+    "grunge",
+    "ranking"
+   ]
+  },
+  {
+   "start_seconds": 471,
+   "title": "Włodek sam przed kamerą",
+   "summary_1_sentence": "Włodek zostaje sam i prowadzi pożegnanie, zapowiadając kolejne odcinki i dane kontaktowe.",
+   "tags": [
+    "pożegnanie",
+    "facebook",
+    "kontakt",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Robert Kozyra",
+  "Kuba Wojewódzki",
+  "Agnieszka Chylińska",
+  "Małgorzata Foremniak",
+  "John Mayer"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "psy sąsiadów budzące się na przywitanie",
+  "Włodek pozostawiony sam przed kamerą",
+  "kpiny z jurorów Mam Talent"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 332,
+   "text": "Po prostu zawsze musi być ktoś jeszcze."
+  },
+  {
+   "start_seconds": 419,
+   "text": "Kiedyś muza w radiu to była taka, którą chcieliśmy ściągać z torrentów."
+  }
+ ]
+}

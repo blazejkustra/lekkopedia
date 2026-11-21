@@ -1,0 +1,78 @@
+{
+ "id": "r-aZM7SceJw",
+ "title": "Dzień Dobry - LS #1",
+ "date": "2011-02-24",
+ "duration": 227,
+ "summary": "Pierwszy odcinek podcastu: Karol i Włodek przedstawiają się, pytają widzów, czy woleliby konto na Blipie czy na Twitterze, i kpią z bieżących newsów. Pozdrawiają Marcina Mellera i Zbigniewa Hołdysa, a na koniec żartują z wyglądu Oliwiera Janiaka na zdjęciu.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Powitanie i Blip kontra Twitter",
+   "summary_1_sentence": "Prowadzący witają się, tłumaczą formułę podcastu i pytają widzów, na którym serwisie społecznościowym lepiej ich spotkać.",
+   "tags": [
+    "intro",
+    "blip",
+    "twitter",
+    "pytanie dnia"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Marcin Meller i pozew przeciw rządowi",
+   "summary_1_sentence": "Dziękują Marcinowi Mellerowi za pozwanie Platformy Obywatelskiej za niespełnione obietnice wyborcze.",
+   "tags": [
+    "meller",
+    "platforma obywatelska",
+    "polityka",
+    "pozew"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Zbigniew Hołdys i Fakt",
+   "summary_1_sentence": "Pozdrawiają Zbigniewa Hołdysa, któremu po krytyce partii rządzącej nie pozwolono dłużej pisać dla Wprost, i żartują z tabloidów.",
+   "tags": [
+    "hołdys",
+    "wprost",
+    "fakt",
+    "prasa"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Oliwier Janiak na zdjęciu",
+   "summary_1_sentence": "Prowadzący komentują zdjęcie Oliwiera Janiaka, twarzy marki i prezentera TVN, porównując jego wygląd do własnego.",
+   "tags": [
+    "janiak",
+    "tvn",
+    "pudelek",
+    "wygląd"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcin Meller",
+  "Zbigniew Hołdys",
+  "Oliwier Janiak",
+  "Justin Bieber",
+  "Brad Pitt",
+  "Michael Jordan"
+ ],
+ "running_jokes": [
+  "Pozdrawianie osób, o których właśnie mówią",
+  "Żarty z gazet i portali plotkarskich",
+  "Zapowiedź, że będą lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Karol Paciorek, Włodek Markowicz i stół. To jest podcast lekko stronniczy."
+  },
+  {
+   "start_seconds": 132,
+   "text": "Gość wygląda na tym zdjęciu gorzej niż ja."
+  }
+ ]
+}

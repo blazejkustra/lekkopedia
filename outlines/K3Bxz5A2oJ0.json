@@ -1,0 +1,79 @@
+{
+ "id": "K3Bxz5A2oJ0",
+ "title": "Włodek solo - LS #35",
+ "date": "2011-04-14",
+ "duration": 294,
+ "summary": "Włodek i Karol zaczynają od antyreklamy soku Hortex, w którym kobieta znalazła pleśń. Potem jest pani Kasia, pan Andrzej z prawem ze stanu Texas i akcja robienia logo Google w Paincie na cele charytatywne.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Antyreklama Hortexu",
+   "summary_1_sentence": "Kobieta znalazła w soku Hortex pleśń, a prowadzący zapowiadają, że sami już go nie kupują.",
+   "tags": [
+    "hortex",
+    "antyreklama",
+    "sok",
+    "pleśń"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Pani Kasia i głupie prawo z Teksasu",
+   "summary_1_sentence": "Po niemiłym temacie wchodzi pani Kasia, a pan Andrzej krytykuje prawo o trzech łykach piwa na stojąco.",
+   "tags": [
+    "pani kasia",
+    "pan andrzej",
+    "texas",
+    "piwo"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Logo Google w Paincie",
+   "summary_1_sentence": "Pomysł akcji, w której widzowie rysują logo Google w Paincie, a Google wpłaca po 10 zł na fundację.",
+   "tags": [
+    "google",
+    "paint",
+    "akcja",
+    "charytatywność"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Pozdrowienia i rymy na zakończenie",
+   "summary_1_sentence": "Pozdrowienia dla Pauliny Świtały, kontakt do widzów i próby rymowania na koniec.",
+   "tags": [
+    "pozdrowienia",
+    "kontakt",
+    "rymy",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "pan Andrzej",
+  "Paulina Świtała"
+ ],
+ "running_jokes": [
+  "Karol stoi obok i udaje zabawnego",
+  "Pani Kasia i pan Andrzej",
+  "Nieudane rymy Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Przepraszamy, że pokazujemy wam ten obraz, ale od teraz wszyscy, którzy są lekko stronniczy, nie kupują Hortexu."
+  },
+  {
+   "start_seconds": 106,
+   "text": "Paint to jeden z bardziej skomplikowanych programów na Windowsie."
+  },
+  {
+   "start_seconds": 259,
+   "text": "Odpowiadanie na maile to najprzyjemniejsza część siedzenia przed komputerem."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "FEy9kyaQrNE",
+ "title": "Staccato - LS #12",
+ "date": "2011-03-11",
+ "duration": 335,
+ "summary": "Dwunasty odcinek poświęcają plagiatom w pracach dyplomowych i kopiowaniu z internetu, krytykując nudne wykłady i systemy sprawdzania. Potem żartują o Subway i McDonald's, o fajkach i ustępowaniu miejsca w tramwaju, a na koniec rymowanka przechodzi w staccato.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pani Kasia wraca z urlopu",
+   "summary_1_sentence": "Zaczynają od Pani Kasi, która wróciła z urlopu macierzyńskiego, i mądrości Pana Andrzeja.",
+   "tags": [
+    "pani kasia",
+    "pan andrzej",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Plagiaty w pracach dyplomowych",
+   "summary_1_sentence": "Komentują informację, że większość prac to plagiaty, i bronią kopiowania z internetu.",
+   "tags": [
+    "plagiat",
+    "studia",
+    "internet",
+    "prace dyplomowe"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Edukacja i nudne wykłady",
+   "summary_1_sentence": "Narzekają na przedmioty, na które nie trzeba chodzić, i wzywają wykładowców do zmian.",
+   "tags": [
+    "edukacja",
+    "wykłady",
+    "studenci",
+    "profesorowie"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Subway kontra McDonald's",
+   "summary_1_sentence": "Porównują lokale, żartują, że Subway nie zapłacił za reklamę, i wybierają McDonalda.",
+   "tags": [
+    "subway",
+    "mcdonalds",
+    "jedzenie",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Staccato i rady na weekend",
+   "summary_1_sentence": "Tłumaczą brak rymowanki słowem staccato i radzą być miłym dla rodziny oraz ustępować miejsca starszym.",
+   "tags": [
+    "staccato",
+    "weekend",
+    "tramwaj",
+    "rymowanka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Pani Kasia",
+  "Pan Andrzej"
+ ],
+ "running_jokes": [
+  "Brak rymowanki i staccato",
+  "Reklama Subwaya za rzekome 150 000",
+  "Pani Kasia jako największy sekret programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 160,
+   "text": "Wykłady są tak pierońsko nudne, że studenci na nie nie przychodzą."
+  },
+  {
+   "start_seconds": 266,
+   "text": "Dziś nie będzie rymowanki."
+  }
+ ]
+}

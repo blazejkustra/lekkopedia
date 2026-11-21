@@ -1,0 +1,62 @@
+{
+ "id": "7biyhYYsGI0",
+ "title": "Lekko Stronniczy - Sobotnia Trawka",
+ "date": "2011-04-02",
+ "duration": 83,
+ "summary": "Krótki sobotni odcinek, w którym prowadzący prostują wczorajsze ogłoszenie o TVN: zostają na YouTubie. Zapowiadają też spotkanie na piwo w Krakowie i podają godzinę nowych odcinków.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "TVN nas nie kupił",
+   "summary_1_sentence": "Wyjaśniają, że wczorajsze ogłoszenie było żartem i zostają na YouTubie.",
+   "tags": [
+    "tvn",
+    "youtube",
+    "sprostowanie"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Spotkanie na piwo",
+   "summary_1_sentence": "Zapowiadają facebookowy event i spotkanie z widzami, na które trzeba mieć minimum 6 zł.",
+   "tags": [
+    "piwo",
+    "spotkanie",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Koszula Włodka i kontakt",
+   "summary_1_sentence": "Czytają komentarz o koszuli Włodka i podają adres mailowy pani Kasi.",
+   "tags": [
+    "koszula",
+    "maile",
+    "pani kasia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "piwo za minimum 6 zł",
+  "Włodek obsługuje pocztę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 10,
+   "text": "TVN wcale nas nie kupił, zostajemy na YouTubie."
+  },
+  {
+   "start_seconds": 36,
+   "text": "Proszę przynieść ze sobą 6 zł minimum."
+  },
+  {
+   "start_seconds": 68,
+   "text": "Widzimy się w poniedziałek o 18:00."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "3cGxdh3D3J0",
+ "title": "Szklana Pogoda - LS #41",
+ "date": "2011-04-25",
+ "duration": 525,
+ "summary": "Odcinek po świętach zaczyna się badaniem długości palców i żartami o naukowych sucharach. Potem prowadzący rozmawiają o piosence Perfektu, schemacie piosenek z bridgem i piosence charytatywnej z Krzysztofem Ibiszem, a na koniec o głupim prawie z Kalifornii.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Powitanie po świętach",
+   "summary_1_sentence": "Żartują o urosłym po świętach brzuchu i o drugim dniu świąt.",
+   "tags": [
+    "święta",
+    "intro",
+    "pani kasia",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Długość palców i powodzenie",
+   "summary_1_sentence": "Sprawdzają, czy dłuższy palec serdeczny wiąże się z powodzeniem u kobiet.",
+   "tags": [
+    "badanie",
+    "palec",
+    "kobiety",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Badania i Superstacja",
+   "summary_1_sentence": "Pomysł własnych badań na pięciu osobach i żarty o telewizji Superstacja.",
+   "tags": [
+    "badania",
+    "telewizja",
+    "superstacja",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 167,
+   "title": "Szklana pogoda i Perfekt",
+   "summary_1_sentence": "Rozmowa o piosence Perfektu bez bridge'a i o schemacie zwrotka, refren i przejście.",
+   "tags": [
+    "perfekt",
+    "muzyka",
+    "bridge",
+    "szklana pogoda"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Piosenka Pomaganie jest trendy",
+   "summary_1_sentence": "Oceniają charytatywną piosenkę z Krzysztofem Ibiszem i Agnieszką Włodarczyk jako dobrą w intencji, ale źle wykonaną.",
+   "tags": [
+    "ibisz",
+    "pomaganie",
+    "viral",
+    "piosenka"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Głupie prawo z Kalifornii",
+   "summary_1_sentence": "Prawo zakazuje autom bez kierowcy jechać szybciej niż 60 mil na godzinę.",
+   "tags": [
+    "głupie prawo",
+    "kalifornia",
+    "auto",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 472,
+   "title": "Pozdrowienia i włosy Karola",
+   "summary_1_sentence": "Pozdrawiają widzów i żartują o włosach pod koszulką Karola.",
+   "tags": [
+    "pozdrowienia",
+    "kontakt",
+    "włosy",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krzysztof Ibisz",
+  "Agnieszka Włodarczyk",
+  "Zbigniew Hołdys",
+  "Aga Szmygiel",
+  "pani Kasia",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "Lekko stronnicze włosy Karola",
+  "Superstacja jest najlepsza",
+  "Ibisz i pomaganie jest trendy",
+  "To jest nieudawane"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 152,
+   "text": "Superstacja jest po prostu najlepsza."
+  },
+  {
+   "start_seconds": 233,
+   "text": "Bridge nie wiem, czy kojarzycie, w piosenkach, takie zjawisko."
+  },
+  {
+   "start_seconds": 488,
+   "text": "Karol ma pod koszulką włos, a te włosy są już lekko stronnicze."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "lxTxyQVq7Wk",
+ "title": "Bałwochwalstwo - LS #39",
+ "date": "2011-04-20",
+ "duration": 456,
+ "summary": "W środowym odcinku prowadzący zaczynają od żartów, a potem rozmawiają o przemocy wobec zwierząt i słowie bałwochwalstwo. Następnie przechodzą do polskiej piłki nożnej i skandalu z udziałem Arboledy, po czym pozdrawiają kobiety i proponują grupę o Berlusconim.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Powitanie i pan Andrzej",
+   "summary_1_sentence": "Włodek i Karol żartują o minie strażaka, kibicach i starzeniu się.",
+   "tags": [
+    "intro",
+    "pan andrzej",
+    "żarty",
+    "kibice"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Przemoc wobec zwierząt",
+   "summary_1_sentence": "Rozmowa o człowieku, który podłożył psa pod pociąg, i o tym, że zwierzęta są na drugim miejscu po ludziach.",
+   "tags": [
+    "zwierzęta",
+    "przemoc",
+    "etyka",
+    "pies"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Bałwochwalstwo",
+   "summary_1_sentence": "Pada słowo bałwochwalcze, więc sprawdzają jego znaczenie i żartują o bożkach.",
+   "tags": [
+    "bałwochwalstwo",
+    "słownik",
+    "religia",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Polska piłka nożna i Arboleda",
+   "summary_1_sentence": "Omawiają mecz Lecha z Polonią i oskarżenie Arboledy o próbę włożenia palca zawodnikowi.",
+   "tags": [
+    "piłka nożna",
+    "arboleda",
+    "lech",
+    "skandal"
+   ]
+  },
+  {
+   "start_seconds": 396,
+   "title": "Pozdrowienia i Berlusconi",
+   "summary_1_sentence": "Pozdrawiają kobiety i proponują grupę, w której Silvio Berlusconi organizuje wieczór kawalerski.",
+   "tags": [
+    "pozdrowienia",
+    "berlusconi",
+    "wieczór kawalerski",
+    "facebook"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "pan Andrzej",
+  "Krzysztof Ibisz",
+  "Arboleda",
+  "Smolarek",
+  "Silvio Berlusconi",
+  "Ewelina Lewandowska",
+  "Wojciech Szydziak",
+  "Norbert",
+  "Magdalena Hudańska",
+  "Klaudia Korzeniowska"
+ ],
+ "running_jokes": [
+  "Mina strażaka pana Andrzeja",
+  "Krzysztof Ibisz jako wzór niestarzenia się",
+  "Wszystko jest nieudawane",
+  "Katar Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 116,
+   "text": "Osoba, która nie szanuje zwierząt, nie szanowałaby też kogoś nieznajomego."
+  },
+  {
+   "start_seconds": 327,
+   "text": "Arboleda może zostać posądzony o próbę gwałtu i iść do więzienia nawet na 8 lat."
+  },
+  {
+   "start_seconds": 396,
+   "text": "Chcę, żeby Silvio Berlusconi organizował mój wieczór kawalerski."
+  }
+ ]
+}

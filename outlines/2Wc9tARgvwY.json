@@ -1,0 +1,116 @@
+{
+ "id": "2Wc9tARgvwY",
+ "title": "Beatbox - LS #55",
+ "date": "2011-05-12",
+ "duration": 501,
+ "summary": "Piątkowy odcinek zaczyna się od rymowanki, grupy o cyckach i mammografii oraz wątku fabryki Foxconn z falą samobójstw. Potem prowadzący rozmawiają o kulturze pracy w Chinach, zarobkach górników po proteście wobec TVN, konkursie koszulek i pieszej wędrówce Tytusa do Warszawy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piątkowa rymowanka",
+   "summary_1_sentence": "Włodek zaczyna odcinek rymowanką o piątku, imprezie i lekko stronniczym stylu.",
+   "tags": [
+    "intro",
+    "piątek",
+    "rymowanka"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Grupa o cyckach i mammografii",
+   "summary_1_sentence": "Wspierają grupę o cyckach i apelują o badanie piersi.",
+   "tags": [
+    "grupa na facebooku",
+    "cycki",
+    "mammografia"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Foxconn i samobójstwa",
+   "summary_1_sentence": "Omawiają 14 samobójstw w fabryce Apple'a i umowy zakazujące pracownikom odebrania sobie życia.",
+   "tags": [
+    "foxconn",
+    "apple",
+    "chiny",
+    "samobójstwa"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Kultura pracy na Dalekim Wschodzie",
+   "summary_1_sentence": "Zastanawiają się, dlaczego w Chinach nie zmienia się pracy, i porównują ją z kulturą Zachodu.",
+   "tags": [
+    "chiny",
+    "praca",
+    "kultura",
+    "zachód"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Piwo za lata i prawo o kapeluszu",
+   "summary_1_sentence": "Cieszą się z pomysłu dziewczynki na lekko stronnicze piwo za lata i czytają prawo o zakupie kapelusza.",
+   "tags": [
+    "fani",
+    "piwo",
+    "prawo ze stanów"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Górnicy i TVN",
+   "summary_1_sentence": "Komentują oburzenie górników po materiale TVN i wysłane PIT-y z realnymi zarobkami.",
+   "tags": [
+    "górnicy",
+    "tvn",
+    "zarobki",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Policjanci i pączki",
+   "summary_1_sentence": "Żartują, że praca policjanta w Stanach to praca z pączkami.",
+   "tags": [
+    "policja",
+    "pączki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 393,
+   "title": "Konkurs koszulek i piwo z Tytusem",
+   "summary_1_sentence": "Opisują głosowanie na koszulki i zapowiadają piwo w warszawskim klubie Chwila.",
+   "tags": [
+    "koszulki",
+    "głosowanie",
+    "piwo",
+    "tytus"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "pan Andrzej",
+  "Karolina",
+  "Tytus"
+ ],
+ "running_jokes": [
+  "Grupy na Facebooku o cyckach",
+  "Głupie prawa ze Stanów",
+  "Pozdrowienia na koniec odcinka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Cycki są fajne."
+  },
+  {
+   "start_seconds": 172,
+   "text": "Polska to jest raj."
+  }
+ ]
+}

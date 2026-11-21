@@ -1,0 +1,108 @@
+{
+ "id": "Q5nGS5BYgBo",
+ "title": "Związek Tendala - LS #18",
+ "date": "2011-03-21",
+ "duration": 358,
+ "summary": "Osiemnasty odcinek jest poniedziałkowy i zaczyna się od dygresji o biciu, które wywołało reakcje widzów. Główne wątki to rozstanie Dody z Nergalem i kolejność w kolejce po szpik, a potem pytanie, dlaczego kobiety chodzą do łazienki razem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Cisza na planie i powitanie",
+   "summary_1_sentence": "Zaczynają odcinek jak na planie filmowym i przedstawiają się.",
+   "tags": [
+    "intro",
+    "plan",
+    "poniedziałek"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Reakcje na temat bicia",
+   "summary_1_sentence": "Tłumaczą kontrowersje po poprzednim odcinku i ironicznie bronią bicia dzieci przedmiotami.",
+   "tags": [
+    "bicie",
+    "reakcje widzów",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Pani Kasia w łóżku i obiad Karoliny",
+   "summary_1_sentence": "Żartują z Pani Kasi leżącej w łóżku i z Karoliny robiącej obiad.",
+   "tags": [
+    "pani kasia",
+    "karolina",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Doda rozstała się z Nergalem",
+   "summary_1_sentence": "Komentują rzekome rozstanie telefoniczne Nergala i Dody.",
+   "tags": [
+    "doda",
+    "nergal",
+    "rozstanie",
+    "plotki"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Szpik i kolejka priorytetów",
+   "summary_1_sentence": "Zastanawiają się, czy sława pomogła Nergalowi szybciej dostać szpik, i oburzają się na listę priorytetów.",
+   "tags": [
+    "nergal",
+    "szpik",
+    "transplantologia",
+    "oburzenie"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Dlaczego kobiety chodzą razem do łazienki",
+   "summary_1_sentence": "Zadają widzkom pytanie o parami chodzenie do łazienki i snują żartobliwe teorie.",
+   "tags": [
+    "łazienka",
+    "kobiety",
+    "pytanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Wtorek i nowy adres mailowy",
+   "summary_1_sentence": "Zapowiadają odcinek jutro o 18:00, podają nowy adres i pozdrawiają Oskara Kotowicza.",
+   "tags": [
+    "pożegnanie",
+    "maile",
+    "pozdrowienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Doda",
+  "Nergal",
+  "Karolina",
+  "Monika",
+  "Silvio Berlusconi",
+  "Oskar Kotowicz",
+  "Pani Kasia"
+ ],
+ "running_jokes": [
+  "Bicie przedmiotem twardym",
+  "Pani Kasia wyjdź z mojego łóżka",
+  "Włodek impulsywny w poniedziałki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Bić trzeba sprzączką, przedmiotem twardym, paskiem."
+  },
+  {
+   "start_seconds": 233,
+   "text": "Dlaczego kobiety chodzą parami do łazienki, to jest temat."
+  }
+ ]
+}

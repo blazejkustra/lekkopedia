@@ -1,0 +1,92 @@
+{
+ "id": "0DCLbOhOiok",
+ "title": "Lekki rausz - LS #51",
+ "date": "2011-05-09",
+ "duration": 418,
+ "summary": "Poniedziałkowy odcinek zaczyna się od kaca i \"lekkiego rauszu\". Główne wątki to absurdalne polskie tłumaczenia tytułów filmów, lektorzy i zdanie Kubricka o napisach oraz wspominki o zabawkach z dzieciństwa. Na koniec prawo z Los Angeles o biciu pasem i zaproszenie na piwo.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Poniedziałek i kac",
+   "summary_1_sentence": "Przywitanie po niedzieli, podkrążone oczy i żarty o koszuli Włodka.",
+   "tags": [
+    "poniedziałek",
+    "kac",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Lekki rausz i grupa na Facebooku",
+   "summary_1_sentence": "Wyjaśniają, co to rausz, pozdrawiają oddział krakowski i omawiają grupę o życiu na ulicy.",
+   "tags": [
+    "rausz",
+    "grupa na facebooku",
+    "pozdrowienia"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Polskie tłumaczenia tytułów filmów",
+   "summary_1_sentence": "Wyśmiewają polskie tytuły takie jak Wirujący seks czy Elektroniczny morderca i próbują zgadnąć, jak je wymyślano.",
+   "tags": [
+    "filmy",
+    "tłumaczenia",
+    "tytuły",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Kubrick, Lynch i lektorzy",
+   "summary_1_sentence": "Rozmawiają o zakazie lektora w filmach Kubricka i opinii Lyncha o oglądaniu filmów na telefonach.",
+   "tags": [
+    "kubrick",
+    "lynch",
+    "lektor",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Zabawki z dzieciństwa",
+   "summary_1_sentence": "Wspominają Magiczny Miecz, resoraki, gumy Turbo, naklejki i własnoręcznie zrobiony łuk.",
+   "tags": [
+    "zabawki",
+    "dzieciństwo",
+    "wspomnienia",
+    "gumy turbo"
+   ]
+  },
+  {
+   "start_seconds": 349,
+   "title": "Prawo z Los Angeles i zakończenie",
+   "summary_1_sentence": "Włodek czyta prawo o biciu żony pasem o określonej szerokości, po czym zapraszają na piwo 21 maja.",
+   "tags": [
+    "prawo ze stanów",
+    "piwo",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Angelina Jolie",
+  "Stanley Kubrick",
+  "David Lynch",
+  "Bor"
+ ],
+ "running_jokes": [
+  "Pozdrawiamy Bora",
+  "Głupie prawa ze Stanów",
+  "Oni już są lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Przerwana lekcja muzyki to jest taki film, oczywiście z Angeliną Jolie, dostała za niego Oskara."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "9PJk0Fh7jHg",
+ "title": "Rozdziewiczalnia - LS #34",
+ "date": "2011-04-13",
+ "duration": 417,
+ "summary": "Karol i Włodek zaczynają odcinek żartami o okularach i tempie mówienia. Główny temat to serwis rozdziewiczenie.pl i obawy o młodych internautów, a potem krótko o grupie na Facebooku, podrywie i komentarzach widzów.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Powitanie i żarty o okularach",
+   "summary_1_sentence": "Prowadzący się przedstawiają, żartują z okularów i zapowiadają, że wszystko jest na żywo.",
+   "tags": [
+    "intro",
+    "okulary",
+    "pani kasia",
+    "pan andrzej"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Serwis rozdziewiczenie.pl",
+   "summary_1_sentence": "Karol tłumaczy, o co chodzi w serwisie, a Włodek ocenia go jako realny, ale niepokojący.",
+   "tags": [
+    "internet",
+    "serwis",
+    "seks",
+    "rozdziewiczenie.pl"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Blokowanie stron i ikona internetu",
+   "summary_1_sentence": "Żartują o ochronie dzieci przed takimi stronami i o wyrzuceniu \"e\" z pulpitu jako sposobie na odcięcie internetu.",
+   "tags": [
+    "dzieci",
+    "internet",
+    "blokowanie",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Grupa na Facebooku o facecie na wieży",
+   "summary_1_sentence": "Karol opisuje film turystów, na którym mężczyzna zapina kobietę na wieży, oraz wiadomość o Mississippi.",
+   "tags": [
+    "facebook",
+    "filmik",
+    "wieża",
+    "głupie prawo"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Pierwsza linijka do podrywu",
+   "summary_1_sentence": "Karol sprawdza w praktyce, czy proste \"cześć\" działa na dziewczynę, i dziękuje za pozdrowienia.",
+   "tags": [
+    "podryw",
+    "pozdrowienia",
+    "cześć",
+    "raport"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Prośba o komentarze i zakończenie",
+   "summary_1_sentence": "Zachęcają widzów do opinii o rozdziewiczeniu i podają kontakt, a odcinek kończy się żartem o macy z miodem.",
+   "tags": [
+    "komentarze",
+    "kontakt",
+    "twitter",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ryan Adams",
+  "pani Kasia",
+  "pan Andrzej",
+  "ntec"
+ ],
+ "running_jokes": [
+  "Wszystko jest na żywo i nieudawane",
+  "Pani Kasia i pan Andrzej oceniani przez widzów",
+  "Włodek i Karol wchodzą sobie w słowo",
+  "Ostatnie zdanie \"wszyscy są już lekko stronniczy\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 3,
+   "text": "Dziś jest środa, min 225 w moich okularach, już czujesz się jak twoja stara."
+  },
+  {
+   "start_seconds": 104,
+   "text": "Nie czarujmy się, seks nie jest rzeczą mechaniczną."
+  },
+  {
+   "start_seconds": 1,
+   "text": "Wszystko jest na żywo, nic nie jest udawane."
+  }
+ ]
+}

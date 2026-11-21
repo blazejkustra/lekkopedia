@@ -1,0 +1,124 @@
+{
+ "id": "xha9rCg052M",
+ "title": "Heloooooł! - LS #65",
+ "date": "2011-05-26",
+ "duration": 362,
+ "summary": "W piątkowym odcinku po raz pierwszy z prowadzącymi jest pan Tomek. Rozmowa dotyczy Tigera, limuzyny Obamy w Londynie i wyłączania telefonów na jego wizytę w Warszawie, nienawiści do słowa \"hello\", lewego i prawego kanału słuchawek oraz stadionów na Euro 2012 i trawy za 25 milionów złotych.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro i pan Tomek",
+   "summary_1_sentence": "Prowadzący witają widzów i zapowiadają, że od dziś w piątki pojawi się z nimi pan Tomek.",
+   "tags": [
+    "intro",
+    "tomek",
+    "piątek"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Tiger i energy drinki",
+   "summary_1_sentence": "Komentują reakcje widzów na odcinek o Tigerze i marki jako synonimy kategorii.",
+   "tags": [
+    "tiger",
+    "energy drink",
+    "marki"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Limuzyna Obamy w Londynie",
+   "summary_1_sentence": "Śmieją się z wpadki limuzyny prezydenta USA w Londynie.",
+   "tags": [
+    "obama",
+    "limuzyna",
+    "londyn"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Wyłączanie telefonów na wizytę Obamy",
+   "summary_1_sentence": "Żartują, że w Warszawie na przyjazd Obamy mają wyłączyć telefony, więc dzwonek na mównicy byłby niemożliwy.",
+   "tags": [
+    "obama",
+    "warszawa",
+    "telefony",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Nienawiść do słowa hello",
+   "summary_1_sentence": "Karol wyznaje, że nie znosi słowa \"hello\", a Włodek przeprasza za Tigera.",
+   "tags": [
+    "hello",
+    "język",
+    "tiger"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Lewy i prawy kanał w słuchawkach",
+   "summary_1_sentence": "Grupa na Facebooku o ciągłym sprawdzaniu, która słuchawka jest lewa, a która prawa.",
+   "tags": [
+    "słuchawki",
+    "facebook",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Euro 2012 i stadiony",
+   "summary_1_sentence": "Komentują opóźnienia stadionów w Gdańsku i Warszawie przed Euro 2012.",
+   "tags": [
+    "euro 2012",
+    "stadiony",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Trawa za 25 milionów",
+   "summary_1_sentence": "Oburzają się, że murawa na stadion ma kosztować 25 milionów złotych.",
+   "tags": [
+    "trawa",
+    "stadion",
+    "pieniądze",
+    "kibice"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Live i leżenie na kanapie",
+   "summary_1_sentence": "Zapraszają na sobotni live z płytami do rozdania i żartują o leniwym weekendzie.",
+   "tags": [
+    "live",
+    "płyty",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomek",
+  "Barack Obama",
+  "pani Kasia",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Sideways high five",
+  "Pani Kasia na dziś",
+  "Tiger jako nazwa na wszystko",
+  "Włodek i jego Black B"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 258,
+   "text": "25 milionów złotych za trawę. Za trawę? Za trawę."
+  },
+  {
+   "start_seconds": 129,
+   "text": "Hello, gdzie jest twój mózg?"
+  }
+ ]
+}

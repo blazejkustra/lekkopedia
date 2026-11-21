@@ -1,0 +1,95 @@
+{
+ "id": "UnYmyzWsa3o",
+ "title": "Nowa Ruda - LS #10",
+ "date": "2011-03-09",
+ "duration": 389,
+ "summary": "Dziesiąty odcinek zaczyna się od Facebooka i depresji z nadmiaru znajomych, po czym przechodzi do Dody i do protestu Akcji Katolickiej przeciwko jej koncertowi na Dniach Nowej Rudy. Prowadzący opisują też sprawę szkolnych bloczków wpłat na Radio Maryja w Pabianicach.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Dzień po Dniu Kobiet i 18:00",
+   "summary_1_sentence": "Wspominają Dzień Kobiet i mówią o godzinie 18:00 jako porze nowego odcinka.",
+   "tags": [
+    "intro",
+    "dzień kobiet",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Facebook i depresja",
+   "summary_1_sentence": "Zachęcają do kontaktu na Facebooku, a potem żartują, że im więcej znajomych, tym większa depresja.",
+   "tags": [
+    "facebook",
+    "depresja",
+    "internet",
+    "znajomi"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Negatywne komentarze i Doda",
+   "summary_1_sentence": "Porównują krytykę własnego programu z krytyką Dody, która nie może zrobić nic bez oburzenia.",
+   "tags": [
+    "doda",
+    "komentarze",
+    "youtube",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Nowa Ruda i Akcja Katolicka",
+   "summary_1_sentence": "Opisują sprzeciw stowarzyszenia katolickiego wobec koncertu Dody na Dniach Nowej Rudy.",
+   "tags": [
+    "nowa ruda",
+    "akcja katolicka",
+    "doda",
+    "koncert"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Bloczki wpłat na Radio Maryja",
+   "summary_1_sentence": "Krytykują nauczycielkę z Pabianic, która rozdała dzieciom na religii bloczki wpłat na Radio Maryja.",
+   "tags": [
+    "radio maryja",
+    "pabianice",
+    "katecheza",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Pożegnanie rymowanką",
+   "summary_1_sentence": "Kończą rymowanką o Batmanie i zapraszają na Twittera.",
+   "tags": [
+    "rymowanka",
+    "pożegnanie",
+    "twitter"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Doda",
+  "Pani Kasia",
+  "Pan Andrzej",
+  "Batman",
+  "Superman"
+ ],
+ "running_jokes": [
+  "Rymowanki na koniec odcinka",
+  "Pozdrawianie znajomych z internetu",
+  "Zimowe słońce jak prostytutka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Zimowe słońce jest jak prostytutka, która nas nie kocha."
+  },
+  {
+   "start_seconds": 330,
+   "text": "Pozwólmy im dojrzeć do sytuacji, kiedy same ocenią, czy chcą płacić na Radio Maryja."
+  }
+ ]
+}

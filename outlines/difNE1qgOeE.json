@@ -1,0 +1,99 @@
+{
+ "id": "difNE1qgOeE",
+ "title": "Euro 2012 - LS #7",
+ "date": "2011-03-04",
+ "duration": 289,
+ "summary": "Siódmy odcinek komentuje przejście Jarka Kuźniara z TVN24 do X Factor, program Dance i obecność tych samych jurorów w wielu show. Dalej Włodek i Karol żartują z biletów i stadionów na Euro 2012, wpadki z prezentacją oraz sondażu o wolnych i wymalowanych dziewczynach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Plotki o stylu Karola",
+   "summary_1_sentence": "Włodek zaprzecza, że popiera ubiór Karola, i zapowiada bohaterów dnia.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "wałęsa"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Jarek Kuźniar w X Factor",
+   "summary_1_sentence": "Komentują przejście prezentera TVN24 do programu rozrywkowego i żartują z jego wagi.",
+   "tags": [
+    "kuźniar",
+    "x factor",
+    "tvn24"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Dance, Mozil i jurorzy w każdym programie",
+   "summary_1_sentence": "Rozmawiają o programie Dance, Czesławie Mozilu i Kubie Wojewódzkim obecnym wszędzie.",
+   "tags": [
+    "mozil",
+    "wojewódzki",
+    "dance",
+    "jurorzy"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Bilety i stadiony na Euro 2012",
+   "summary_1_sentence": "Kpią z sprzedaży biletów na Euro, strony z fałszywkami i brak stadionów oraz dróg.",
+   "tags": [
+    "euro 2012",
+    "stadiony",
+    "bilety",
+    "uefa"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Prezentacja Euro z Platinim",
+   "summary_1_sentence": "Żartują ze źle zaplanowanego zdejmowania zasłony podczas prezentacji z udziałem Platiniego i Grzegorza Laty.",
+   "tags": [
+    "platini",
+    "lato",
+    "wpadka"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Dziewczyny naturalne czy wymalowane",
+   "summary_1_sentence": "Pytają widzów o preferencje dotyczące urody i polecają grupę na Facebooku.",
+   "tags": [
+    "sondaż",
+    "uroda",
+    "facebook"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Jarek Kuźniar",
+  "Czesław Mozil",
+  "Kuba Wojewódzki",
+  "Michel Platini",
+  "Grzegorz Lato",
+  "Agnieszka Włodarczyk",
+  "Lech Wałęsa",
+  "Pani Kasia",
+  "Pan Andrzej"
+ ],
+ "running_jokes": [
+  "Lądowanie bohaterów dnia na sobie nawzajem",
+  "Pytanie do widzów na dziś",
+  "Obawy o to, czy Karol podziękuje"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "A co będzie, jeśli kupisz bilet, a Euro nie będzie w Polsce, bo nie ma stadionów?"
+  },
+  {
+   "start_seconds": 200,
+   "text": "Czy wolicie dziewczyny wypindrzone, czy stricte naturalne?"
+  }
+ ]
+}

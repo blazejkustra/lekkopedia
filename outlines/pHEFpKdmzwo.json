@@ -1,0 +1,95 @@
+{
+ "id": "pHEFpKdmzwo",
+ "title": "Koszula Włodka - LS #21",
+ "date": "2011-03-24",
+ "duration": 307,
+ "summary": "Prowadzący zaczynają od koszuli Włodka, po czym komentują prezydenta Bronisława Komorowskiego, jego wpadkę ortograficzną w księdze kondolencyjnej i becikowe. Pojawiają się też żarty o Obamie i filmach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Koszula Włodka",
+   "summary_1_sentence": "Karol i Włodek porównują swoje koszule i spierają się o prasowanie.",
+   "tags": [
+    "koszula",
+    "powitanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Prezydent Komorowski",
+   "summary_1_sentence": "Zastanawiają się, czy Bronisław Komorowski jest rzeczywiście najlepszym prezydentem.",
+   "tags": [
+    "polityka",
+    "komorowski",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Obama i obietnice wyborcze",
+   "summary_1_sentence": "Porównują oczekiwania wobec Obamy z rzeczywistością i żartują o własnej kampanii Włodka.",
+   "tags": [
+    "obama",
+    "wybory",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Ból przez u otwarte",
+   "summary_1_sentence": "Wytykają prezydentowi błąd ortograficzny w księdze kondolencyjnej.",
+   "tags": [
+    "ortografia",
+    "komorowski",
+    "wpadka"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Sygnet rodowy i filmy",
+   "summary_1_sentence": "Żartują o sygnecie rodowym Komorowskiego i spierają się o Ojca chrzestnego oraz Skazanych na Shawshank.",
+   "tags": [
+    "filmy",
+    "ojciec chrzestny",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Becikowe",
+   "summary_1_sentence": "Krytykują becikowe w wysokości 1000 zł i pomysł dawania go tylko ubogim.",
+   "tags": [
+    "becikowe",
+    "polityka społeczna",
+    "dzieci"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Bronisław Komorowski",
+  "Barack Obama",
+  "Janusz Korwin-Mikke",
+  "Springsteen",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Włodek nie prasuje koszul",
+  "Włodek kandydatem na prezydenta",
+  "Karol jako brat Karol, Namaste"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Prawdziwy facet nie ma czasu na prasowanie koszul."
+  },
+  {
+   "start_seconds": 132,
+   "text": "Jak pisze się słowo ból? Wedle pana Komorowskiego przez u otwarte."
+  },
+  {
+   "start_seconds": 215,
+   "text": "Nie chcę dzieci rodzić w tym kraju. Chciałbym, żeby to było zanotowane."
+  }
+ ]
+}

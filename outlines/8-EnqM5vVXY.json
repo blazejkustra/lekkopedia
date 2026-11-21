@@ -1,0 +1,102 @@
+{
+ "id": "8-EnqM5vVXY",
+ "title": "Lekko Stronniczy - Wywiad Artique.pl",
+ "date": "2011-04-19",
+ "duration": 420,
+ "summary": "Wywiad dla serwisu Artique.pl, w którym Karol i Włodek opowiadają, jacy są na co dzień i jak działa ich psychomanipulacja. Dają też rady początkującym twórcom podcastów, wspominają o włosach i ogłaszają trasę objazdową.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wywiad dla Artique.pl",
+   "summary_1_sentence": "Prowadzący zapowiadają wywiad i pytania o popularność oraz autentyczność.",
+   "tags": [
+    "wywiad",
+    "artique",
+    "intro",
+    "popularność"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Psychomanipulacja i piersi na mailu",
+   "summary_1_sentence": "Żartują, że psychomanipulacja widzami działa, bo dostają piersi w mailach.",
+   "tags": [
+    "psychomanipulacja",
+    "maile",
+    "piersi",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Rady dla początkujących twórców",
+   "summary_1_sentence": "Radzą wybrać niszę, nie kopiować i pokazywać pierwszy odcinek znajomym.",
+   "tags": [
+    "porady",
+    "podcast",
+    "nisza",
+    "autentyczność"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Włosy Włodka i Wodecki",
+   "summary_1_sentence": "Rozmowa o fryzjerze, zapuszczaniu włosów i idolu, Zbigniewie Wodeckim.",
+   "tags": [
+    "włosy",
+    "fryzjer",
+    "wodecki",
+    "liceum"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Siwek pana Andrzeja i widz",
+   "summary_1_sentence": "Żart o koniu przecinającym kabel internetowy oraz o pisowni słowa \"widz\".",
+   "tags": [
+    "pan andrzej",
+    "siwek",
+    "widz",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 344,
+   "title": "Trasa objazdowa",
+   "summary_1_sentence": "Ogłaszają plany majowej trasy po Polsce i imprezę na plaży.",
+   "tags": [
+    "trasa",
+    "warszawa",
+    "sopot",
+    "chorwacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Oliwier",
+  "Zbigniew Wodecki",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "Piersi na maila",
+  "Konik Siwek pana Andrzeja przecina kabel",
+  "Widz czy WID",
+  "Włodek nie chodzi do fryzjera"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 109,
+   "text": "Pasja jest zaraźliwa."
+  },
+  {
+   "start_seconds": 163,
+   "text": "Nie skupiaj się na tym, jaką kamerą kręcicie."
+  },
+  {
+   "start_seconds": 344,
+   "text": "Planujemy w maju trasę objazdową."
+  }
+ ]
+}

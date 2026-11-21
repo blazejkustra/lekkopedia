@@ -1,0 +1,120 @@
+{
+ "id": "phtZvf3Yj6A",
+ "title": "Avada Kedavra - LS #40",
+ "date": "2011-04-21",
+ "duration": 434,
+ "summary": "Czwartkowy odcinek zaczyna się krzykiem i reklamą odcinka dla kobiet. Główne wątki to wirusowy filmik z Václavem Klausem w Chile, Kwaśniewski, Avada Kedavra w głupim prawie z Oklahomy i konkurs dla maturzystów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i szczekające psy",
+   "summary_1_sentence": "Prowadzący krzyczą na wstępie, boją się szczekania sąsiadów i reklamują odcinek z Dnia Kobiet.",
+   "tags": [
+    "intro",
+    "psy",
+    "dzień kobiet",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Wirusowy filmik z Václavem Klausem",
+   "summary_1_sentence": "Omawiają nagranie, na którym premier Czech podczas wizyty w Chile zabiera pióro z biurka.",
+   "tags": [
+    "klaus",
+    "czechy",
+    "filmik",
+    "chile"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Kwaśniewski i oratorskie talenty",
+   "summary_1_sentence": "Przypominają byłego prezydenta Kwaśniewskiego i jego wystąpienie na konferencji.",
+   "tags": [
+    "kwaśniewski",
+    "prezydent",
+    "konferencja",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Grupa na Facebooku: kot w kosmosie",
+   "summary_1_sentence": "Nieudawana grupa na dziś to kot przemierzający kosmos na syntezatorze.",
+   "tags": [
+    "facebook",
+    "kot",
+    "kosmos",
+    "grupa"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Czary na nauczycieli w Oklahomie",
+   "summary_1_sentence": "Prawo z Oklahomy zakazuje uczniom rzucania czarów na nauczycieli, co prowadzi do żartów o Avadzie Kedavrze i Mortal Kombat.",
+   "tags": [
+    "głupie prawo",
+    "oklahoma",
+    "harry potter",
+    "mortal kombat"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Konkurs Pokój Maturzysty 2011",
+   "summary_1_sentence": "Zachęcają maturzystów do konkursu na zdjęcia pokoju i narzekają, że organizatorzy nie zapłacili za reklamę.",
+   "tags": [
+    "matura",
+    "konkurs",
+    "reklama",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Pozdrowienia i Twitter",
+   "summary_1_sentence": "Pozdrawiają wybranych widzów i podają kontakt na Twitterze oraz mailu.",
+   "tags": [
+    "pozdrowienia",
+    "twitter",
+    "kontakt",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "pan Andrzej",
+  "Václav Klaus",
+  "Aleksander Kwaśniewski",
+  "Konrad Krężel",
+  "Jakub Więcław",
+  "Marek Biliński",
+  "Nina",
+  "Łukasz",
+  "Kate"
+ ],
+ "running_jokes": [
+  "Wszystko jest nieudawane i na żywo",
+  "Włodek przesuwa kamerę",
+  "Mortal Kombat Finish It",
+  "Szczekające psy sąsiadów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Nie chodzi o to, że on zwinął to. Chociaż w sumie o to chodzi."
+  },
+  {
+   "start_seconds": 266,
+   "text": "Prawo jest takie, że uczniowie mają zakaz rzucania czarów na nauczycieli."
+  },
+  {
+   "start_seconds": 291,
+   "text": "Ludzie urodzeni w latach 80 wiedzą, jak było."
+  }
+ ]
+}

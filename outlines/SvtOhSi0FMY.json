@@ -1,0 +1,99 @@
+{
+ "id": "SvtOhSi0FMY",
+ "title": "Żegnamy Andrzeja - LS #56",
+ "date": "2011-05-15",
+ "duration": 440,
+ "summary": "Prowadzący żegnają pana Andrzeja, swojego wieloletniego maskota, i przechodzą do konkursu na diament dla ukochanej kobiety. Potem dają rady 18-letniej Kindze, Włodek prostuje swoje słowa o głupocie młodych i na koniec pozdrawiają uczestników piwa w Krakowie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i Warszawa",
+   "summary_1_sentence": "Dowcipkują o piątkowych komentarzach, że w tym tygodniu nie będzie odcinków, i o podróży PKP.",
+   "tags": [
+    "intro",
+    "komentarze",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Pożegnanie pana Andrzeja",
+   "summary_1_sentence": "Żegnają pana Andrzeja jako mentora, który przygarnął ich w internecie, i zostawiają nieotwarte wino.",
+   "tags": [
+    "pan andrzej",
+    "pożegnanie",
+    "wino"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Konkurs na diament",
+   "summary_1_sentence": "Ogłaszają konkurs z diamentem od diamond.pl dla osoby, która najlepiej pokaże miłość do swojej kobiety.",
+   "tags": [
+    "konkurs",
+    "diament",
+    "zgłoszenia",
+    "live"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Rady dla Kingi, która kończy 18 lat",
+   "summary_1_sentence": "Dają Kindze żartobliwe i serio rady, żeby robiła błędy i szukała siebie.",
+   "tags": [
+    "dorosłość",
+    "kinga",
+    "rady",
+    "błędy"
+   ]
+  },
+  {
+   "start_seconds": 319,
+   "title": "Młodzi są głupi, czyli sprostowanie",
+   "summary_1_sentence": "Włodek prostuje wcześniejsze słowa i mówi, że sam też jest głupi i ma prawo do błędów.",
+   "tags": [
+    "młodzi",
+    "sprostowanie",
+    "błędy"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Pozdrowienia po piwie w Krakowie",
+   "summary_1_sentence": "Pozdrawiają uczestników sobotniego piwa w Krakowie i Pierzyna, autora grupy na Facebooku.",
+   "tags": [
+    "piwo",
+    "kraków",
+    "pozdrowienia",
+    "grupa na facebooku"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pan Andrzej",
+  "pani Kasia",
+  "Kinga",
+  "Hank Moody",
+  "Pierzyn",
+  "Karolina",
+  "Moniczka",
+  "JK"
+ ],
+ "running_jokes": [
+  "Pan Andrzej jako maskotka programu",
+  "Wino dla gości, którego nikt nie otwiera",
+  "Młodzi są głupi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Żegnamy cię, Andrzeju, płyń spokojnie na szerokich wodach."
+  },
+  {
+   "start_seconds": 345,
+   "text": "Młodzi mają prawo robić błędy i niech je robią w jak największych ilościach."
+  }
+ ]
+}

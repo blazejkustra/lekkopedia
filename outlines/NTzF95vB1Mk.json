@@ -1,0 +1,74 @@
+{
+ "id": "NTzF95vB1Mk",
+ "title": "Piracenie - LS #58",
+ "date": "2011-05-18",
+ "duration": 356,
+ "summary": "Odcinek, w którym Karol przedstawia się jako stażysta zastępujący brata bliźniaka Włodka, a potem Włodek wraca. Rozmawiają o odejściu Doktora House'a, Robercie Pattinsonie jako piosenkarzu i piractwie oprogramowania w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Stażysta zastępuje Włodka",
+   "summary_1_sentence": "Włodek żartobliwie przedstawia się jako brat bliźniak, a w programie pojawia się stażysta zamiast Włodka.",
+   "tags": [
+    "żarty",
+    "stażysta",
+    "włodek",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Doktor House odchodzi",
+   "summary_1_sentence": "Omawiają informację, że po ósmym sezonie House nie będzie kontynuowany, i porównują to z Klanem.",
+   "tags": [
+    "doktor house",
+    "hugh laurie",
+    "seriale",
+    "klan"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Robert Pattinson śpiewa",
+   "summary_1_sentence": "Komentują piosenkę Pattinsona puszczoną przez telefon i narzekają na aktorów, którzy zaczynają śpiewać.",
+   "tags": [
+    "pattinson",
+    "muzyka",
+    "zmierzch",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Piractwo w Polsce",
+   "summary_1_sentence": "Omawiają statystyki nielegalnego oprogramowania, odrzucają porównanie z kradzieżą bułki i podają legalne alternatywy.",
+   "tags": [
+    "piractwo",
+    "oprogramowanie",
+    "wersje trial",
+    "prawo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Hugh Laurie",
+  "Robert Pattinson",
+  "Damian Rice",
+  "Grażynka",
+  "Ryszard"
+ ],
+ "running_jokes": [
+  "Włodek zastępuje samego siebie",
+  "Jeśli nie ma Włodka, nie ma programu",
+  "Pozdrowienia dla mamy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 106,
+   "text": "Jeśli Włodka nie ma, to nie ma programu."
+  }
+ ]
+}

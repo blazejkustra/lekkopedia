@@ -1,0 +1,99 @@
+{
+ "id": "Jr46Dc4jwF8",
+ "title": "Asteroida - LS #88",
+ "date": "2011-06-29",
+ "duration": 412,
+ "summary": "Prowadzący rozważają, co by się stało, gdyby ludzie wiedzieli miesiąc wcześniej o asteroidzie lecącej na Ziemię. Potem komentują zdanie premiera Tuska o letnim stroju dziennikarki i reakcję Palikota, a kończą obawą, że w sezonie ogórkowym widzowie przestaną oglądać.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powitania i rymowanki",
+   "summary_1_sentence": "Prowadzący długo witają widzów, rymując \"cześć, czołem, sikam rosołem\".",
+   "tags": [
+    "intro",
+    "przywitanie",
+    "rymy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Asteroida przeleciała blisko Ziemi",
+   "summary_1_sentence": "Rozmawiają o asteroidzie, która przeleciała w pobliżu Ziemi, i o tym, czy NASA powinna informować o zagrożeniach.",
+   "tags": [
+    "asteroida",
+    "nasa",
+    "ziemia",
+    "apokalipsa"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Ludzie w obliczu końca świata",
+   "summary_1_sentence": "Zastanawiają się, czy w obliczu zagłady ludzie zaczęliby się zabijać, czy byliby dla siebie lepsi, i dodają, że potrzeba Bruce'a Willisa.",
+   "tags": [
+    "koniec świata",
+    "ludzie",
+    "bruce willis",
+    "sodoma"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Śpiewanie sto lat na urodzinach",
+   "summary_1_sentence": "Przyznają, że nie wiedzą, jak się zachować, gdy goście śpiewają im sto lat.",
+   "tags": [
+    "urodziny",
+    "sto lat",
+    "żarty",
+    "zachowanie"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Tusk i letnia bluzka dziennikarki",
+   "summary_1_sentence": "Omawiają wypowiedź premiera Tuska o letnim stroju pani redaktor oraz reakcje feministek i Palikota.",
+   "tags": [
+    "tusk",
+    "palikot",
+    "feministki",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "Sezon ogórkowy i obawa o widzów",
+   "summary_1_sentence": "Wyjaśniają sezon ogórkowy w mediach i obawiają się, że wakacje obniżą oglądalność programu.",
+   "tags": [
+    "sezon ogórkowy",
+    "wakacje",
+    "oglądalność",
+    "media"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Bruce Willis",
+  "Donald Tusk",
+  "Janusz Palikot"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "Bruce Willis jako jedyny, który ocali Ziemię",
+  "rymowanki powitalne",
+  "grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 145,
+   "text": "Bruce Willis jest jedyną osobą, która cokolwiek wie o ratowaniu świata."
+  },
+  {
+   "start_seconds": 368,
+   "text": "Boję się, że w sezonie ogórkowym nasze oglądanie pójdzie łeb na szyję i nikt nie będzie nas oglądał."
+  }
+ ]
+}

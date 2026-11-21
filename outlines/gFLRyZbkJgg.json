@@ -1,0 +1,97 @@
+{
+ "id": "gFLRyZbkJgg",
+ "title": "Lekko Stronniczy - SuperSpecial",
+ "date": "2011-03-29",
+ "duration": 308,
+ "summary": "Specjalny, żartobliwy odcinek będący recenzją serwisu To się wytnie na jego prośbę, z czekiem w tle. Prowadzący opisują portal, parodiują prowadzących i wspominają kilku znanych wideo-prowadzących.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zlecenie recenzji",
+   "summary_1_sentence": "Przedstawiają prośbę serwisu tosiewytnie.pl o recenzję i zamożny czek.",
+   "tags": [
+    "recenzja",
+    "reklama",
+    "czek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Czek i księgowość",
+   "summary_1_sentence": "Żartują o podziale czeku z pomocą pani Kasi oraz o poważnym charakterze serwisu.",
+   "tags": [
+    "pieniądze",
+    "pani kasia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Recenzja serwisu",
+   "summary_1_sentence": "Opisują użytkowników serwisu w sposób przesadzony i szyderczy.",
+   "tags": [
+    "to się wytnie",
+    "internet",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Uliczna sonda",
+   "summary_1_sentence": "Parodiują programy z ulicznymi sondami pełnymi absurdalnych pytań.",
+   "tags": [
+    "sonda",
+    "parodia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Prowadzący serwisu",
+   "summary_1_sentence": "Żartują z prowadzących, którzy pokazują najlepsze filmiki z polskiego internetu, i z własnej obecności w serwisie.",
+   "tags": [
+    "prowadzący",
+    "youtube",
+    "update"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Stanek, Savik i Kostek",
+   "summary_1_sentence": "Wspominają ekipę prowadzącą programy w serwisie i porównują prowadzących.",
+   "tags": [
+    "stanek",
+    "savik",
+    "prowadzący"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Kostek",
+  "Stanek",
+  "Savik"
+ ],
+ "running_jokes": [
+  "To się wytnie",
+  "Siema moje no lifey",
+  "pani Kasia przekazuje czek",
+  "dymał"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Pani Kasia nie dostaje wynagrodzenia."
+  },
+  {
+   "start_seconds": 108,
+   "text": "Czy używa pan prezerwy, kiedy uprawiam seks oralny sam z sobą?"
+  },
+  {
+   "start_seconds": 4,
+   "text": "Pewnego dnia tosiewytnie.pl zwróciło się do nas z nietuzinkową prośbą."
+  }
+ ]
+}

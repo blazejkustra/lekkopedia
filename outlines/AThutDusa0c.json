@@ -1,0 +1,97 @@
+{
+ "id": "AThutDusa0c",
+ "title": "Chcichy - LS #77",
+ "date": "2011-06-14",
+ "duration": 482,
+ "summary": "Karol i Włodek żartują z Emmy Watson i jej trudnego życia oraz odpowiadają na maila o znajomych, którzy ciągle zaczepiają kogoś swoimi problemami. Dochodzą do wniosku, że najważniejsza jest asertywność, a odcinek kończą absurdalnym prawem z Alabamy o sztucznych wąsach.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Intro, śpiewanie i przywitania",
+   "summary_1_sentence": "Prowadzący rozkręcają się żartami o śpiewaniu, o pani Kasi i o przywitaniach z kumplami.",
+   "tags": [
+    "intro",
+    "żarty",
+    "pani kasia",
+    "śpiewanie"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Emma Watson i trudne życie gwiazdy",
+   "summary_1_sentence": "Żartują, że Emma Watson skarży się na ciężkie życie i szkolne dokuczanie, i zastanawiają się, o co by ją zapytali.",
+   "tags": [
+    "emma watson",
+    "harry potter",
+    "gwiazdy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Harry Potter i quidditch",
+   "summary_1_sentence": "Włodek nie oglądał Harry'ego Pottera i dopytuje, jak się gra w quidditcha i jaka jest tam waluta.",
+   "tags": [
+    "harry potter",
+    "quidditch",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 221,
+   "title": "Mail o męczących znajomych",
+   "summary_1_sentence": "Odpowiadają na maila o znajomych, którzy co chwilę zaczepiają kogoś swoimi problemami i zapraszają na piwo.",
+   "tags": [
+    "mail od widza",
+    "znajomi",
+    "problemy",
+    "piwo"
+   ]
+  },
+  {
+   "start_seconds": 299,
+   "title": "Asertywność i rozpinanie staników",
+   "summary_1_sentence": "Uznają asertywność za najważniejszą wartość programu i żartują o rozpinaniu stanika zębami.",
+   "tags": [
+    "asertywność",
+    "staniki",
+    "żarty",
+    "rady"
+   ]
+  },
+  {
+   "start_seconds": 402,
+   "title": "Prawo z Alabamy o sztucznych wąsach",
+   "summary_1_sentence": "Na zakończenie czytają dziwne amerykańskie prawo zakazujące noszenia sztucznych wąsów wywołujących chichot w kościele.",
+   "tags": [
+    "dziwne prawa",
+    "alabama",
+    "usa",
+    "wąsy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Emma Watson",
+  "Karolina",
+  "pani Kasia",
+  "Lord Voldemort"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "Włodek jako człowiek z nietypowymi pomysłami na rozpinanie staników",
+  "dziwne prawa z USA na koniec odcinka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 299,
+   "text": "Wartością nie jest jak rozpinać stanik zębami."
+  },
+  {
+   "start_seconds": 4157,
+   "text": "Nie wolno nosić sztucznych wąsów, które mogłyby wzbudzić chichot w kościele."
+  }
+ ]
+}

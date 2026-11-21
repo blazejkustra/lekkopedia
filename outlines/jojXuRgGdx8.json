@@ -1,0 +1,88 @@
+{
+ "id": "jojXuRgGdx8",
+ "title": "Pożar! - LS #80",
+ "date": "2011-06-17",
+ "duration": 542,
+ "summary": "Piątkowy odcinek zaczyna się parodią castingu, a potem prowadzący zbierają najgłupsze wymówki za spóźnienie do pracy i odgrywają scenki z szefem. Drugi temat to strona The Burning House o tym, co zabrać z płonącego domu, a na koniec polecają poezję Wisławy Szymborskiej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Casting i pan Tomek na dziś",
+   "summary_1_sentence": "Włodek parodiuje casting na rolę w filmie, a potem pojawia się pan Tomek na dziś.",
+   "tags": [
+    "intro",
+    "casting",
+    "pan tomek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Najgłupsze wymówki za spóźnienie",
+   "summary_1_sentence": "Czytają zabawne wymówki za spóźnienie do pracy i odgrywają scenki z szefem na budowie i w firmie programistycznej.",
+   "tags": [
+    "spóźnienie",
+    "wymówki",
+    "praca",
+    "scenki"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "The Burning House",
+   "summary_1_sentence": "Omawiają stronę z rzeczami, które ludzie zabraliby z płonącego domu, i zastanawiają się, co zabraliby sami.",
+   "tags": [
+    "the burning house",
+    "pożar",
+    "rzeczy",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 398,
+   "title": "Spłuczka i teściowa",
+   "summary_1_sentence": "Karol opowiada o nieudanej wymianie spłuczki i pytają widzów, czy zabraliby z pożaru teściową.",
+   "tags": [
+    "spłuczka",
+    "teściowa",
+    "żarty",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Weekendowe życzenia i Szymborska",
+   "summary_1_sentence": "Życzą widzom miłego weekendu i polecają poezję Wisławy Szymborskiej, w tym wiersz Atlantyda.",
+   "tags": [
+    "weekend",
+    "szymborska",
+    "poezja",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mark Zuckerberg",
+  "pan Tomek",
+  "Moniczka",
+  "Wisława Szymborska"
+ ],
+ "running_jokes": [
+  "pan Tomek na dziś",
+  "pani Kasia",
+  "Włodek jako fan filmu Social Network",
+  "życzenia, żeby widzowie się spili w piątek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 132,
+   "text": "Śniło mi się, że już jestem w pracy."
+  },
+  {
+   "start_seconds": 337,
+   "text": "Włodek zabrałby telefon, kabel, kawałek plastiku oraz mnie."
+  }
+ ]
+}

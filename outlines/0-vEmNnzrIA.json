@@ -1,0 +1,95 @@
+{
+ "id": "0-vEmNnzrIA",
+ "title": "Nie dla plebsu - LS #19",
+ "date": "2011-03-22",
+ "duration": 358,
+ "summary": "Dziewiętnasty odcinek przez długi czas kręci się wokół zespołu Koma i jej tekstów, wokół hasła \"Koma nie dla plebsu\" i ironicznej dyskusji, czy są inteligentne. Potem prowadzący żartują o przesunięciu końca świata i zapowiadają zmiany w formule programu.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powitanie i bohaterowie dnia",
+   "summary_1_sentence": "Wita ich wtorek i bohaterowie dnia, w tym Pani Kasia, a prowadzący grają w porównania.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "wtorek"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Koma nie dla plebsu",
+   "summary_1_sentence": "Żartują, że Koma gra dla inteligentów, i zapowiadają jej występ na Juwenaliach w Gliwicach.",
+   "tags": [
+    "koma",
+    "juwenalia",
+    "gliwice",
+    "inteligenci"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Czy teksty Komy są inteligentne",
+   "summary_1_sentence": "Rozważają, czy metafory bez jednoznacznego znaczenia świadczą o inteligencji, i parodiują teksty.",
+   "tags": [
+    "teksty",
+    "metafora",
+    "parodia",
+    "koma"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Koniec świata przesunięty",
+   "summary_1_sentence": "Komentują przesunięcie końca świata, powołując się na urodziny, wesela, Harry'ego Pottera i Bruce'a Willisa.",
+   "tags": [
+    "koniec świata",
+    "majowie",
+    "bruce willis",
+    "harry potter"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Grupy na Facebooku",
+   "summary_1_sentence": "Dziękują za polecane grupy i czytają jedną z nich.",
+   "tags": [
+    "facebook",
+    "grupy",
+    "magdalena"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Pożegnanie i zbiórka na program",
+   "summary_1_sentence": "Kończą dramatycznym pożegnaniem i półżartem o wpłatach na konto, a także o zaśnięciu przed wrzutką.",
+   "tags": [
+    "pożegnanie",
+    "wpłaty",
+    "odcinek 19"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Pani Kasia",
+  "Piotrek z Komy",
+  "Bruce Willis",
+  "Magdalena"
+ ],
+ "running_jokes": [
+  "Koma nie dla plebsu",
+  "Pogrążony w żałobie Włodek, który nie chce kończyć odcinka",
+  "Przesuwanie końca świata"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 55,
+   "text": "Koma jest dla inteligentów."
+  },
+  {
+   "start_seconds": 210,
+   "text": "Nie może być końca świata, póki Bruce Willis żyje."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "RC6bqXxUBE0",
+ "title": "Koledzy - LS #60",
+ "date": "2011-05-19",
+ "duration": 382,
+ "summary": "Odcinek o polskich tekstach piosenek, zaczęty od wypowiedzi Maleńczuka, a dalej porównanie z tekstami angielskimi i rada Stinga. Później omawiają grupę o przystojności, a na koniec eurosceptycyzm i korzyści z członkostwa Polski w Unii.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Błędy polskich tekściarzy",
+   "summary_1_sentence": "Komentują słowa Maleńczuka o polskich tekstach oraz cytują fragment piosenki Lady Pank i Rojka.",
+   "tags": [
+    "teksty",
+    "muzyka",
+    "maleńczuk",
+    "polskie piosenki"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Teksty polskie kontra angielskie",
+   "summary_1_sentence": "Zastanawiają się, czy angielskie teksty nie są równie głupie, i przytaczają radę Stinga o budowaniu historii.",
+   "tags": [
+    "sting",
+    "teksty",
+    "angielski",
+    "polski"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Grupa o codziennej przystojności",
+   "summary_1_sentence": "Omawiają grupę z 30 tysiącami członków i żartują, że trzeba mieć głowę w własnym tyłku, by do niej wejść.",
+   "tags": [
+    "grupa na facebooku",
+    "przystojność",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Eurosceptycyzm i Unia Europejska",
+   "summary_1_sentence": "Włodek broni Unii, bo możliwość podróży bez granic jest dla niego najważniejsza, a Karol bawi się w adwokata diabła.",
+   "tags": [
+    "unia europejska",
+    "euro",
+    "granice",
+    "eurosceptycy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciej Maleńczuk",
+  "Sting",
+  "Tytus",
+  "Michał Bajor",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Lekko stronniczy",
+  "Karol na ulubionym filmie Donnie Darko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 145,
+   "text": "Przyleciał z nieba mój wielki przyjaciel, kiedy lądował, ja jadłem kanapkę."
+  }
+ ]
+}

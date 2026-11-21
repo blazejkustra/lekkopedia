@@ -1,0 +1,90 @@
+{
+ "id": "hmh1cUyLwYk",
+ "title": "Wyznanie Włodka - LS #42",
+ "date": "2011-04-26",
+ "duration": 481,
+ "summary": "Prowadzący poruszają temat ksenofobii na prośbę widzów. Włodek opowiada o swoim pochodzeniu z Lwowa, rozmawiają o zachowaniu Polaków za granicą i o skarpetkach do sandałów, a na koniec jest prawo z Nowego Meksyku o głosowaniu idiotów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i pani Kasia",
+   "summary_1_sentence": "Karol i Włodek wprowadzają odcinek i pokazują panią Kasię w koronkowej bieliźnie.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "powitanie",
+    "tematy"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Ksenofobia i pochodzenie Włodka",
+   "summary_1_sentence": "Włodek mówi o swoim dzieciństwie po przyjeździe ze Lwowa i o wyzwiskach w szkole.",
+   "tags": [
+    "ksenofobia",
+    "lwów",
+    "szkoła",
+    "wf"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Polacy za granicą",
+   "summary_1_sentence": "Rozmawiają o awaryjnym lądowaniu samolotu na Islandii i o stereotypach o Polakach.",
+   "tags": [
+    "polacy",
+    "stereotypy",
+    "samolot",
+    "skarpetki"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Grupa na Facebooku i Nowy Meksyk",
+   "summary_1_sentence": "Czytają grupę o taboretach i prawo z Nowego Meksyku zakazujące głosowania idiotom.",
+   "tags": [
+    "facebook",
+    "głupie prawo",
+    "nowy meksyk",
+    "idioci"
+   ]
+  },
+  {
+   "start_seconds": 427,
+   "title": "Pozdrowienia i zakończenie",
+   "summary_1_sentence": "Pozdrawiają Kasię za gołe fotki i kończą klasycznym polskim zawołaniem.",
+   "tags": [
+    "pozdrowienia",
+    "kasia",
+    "zakończenie",
+    "maile"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Karolina",
+  "Kasia"
+ ],
+ "running_jokes": [
+  "Włodek wybierany ostatni na WF",
+  "Skarpetki do sandałów",
+  "Telefon na żywo od Karoliny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 181,
+   "text": "Zawsze byłem wybierany ostatni na wfie."
+  },
+  {
+   "start_seconds": 368,
+   "text": "Nikt nie jest tak mądry, żeby nie mógł dostać taboretem w ryj."
+  },
+  {
+   "start_seconds": 372,
+   "text": "Idioci nie mogą głosować. Dlaczego takiego prawa nie ma w Polsce?"
+  }
+ ]
+}

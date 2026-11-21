@@ -1,0 +1,88 @@
+{
+ "id": "EQRFxs4Gu8w",
+ "title": "Najlepszy saksofonista - LS #81",
+ "date": "2011-06-20",
+ "duration": 359,
+ "summary": "W odcinku przewija się dziesięciogodzinny film z Epic Sax Guyem, który prowadzący obiecują wykorzystać w całości. Rozmawiają o włamaniach do Sony, komputerach Commodore, grupie o egzaminach i końcu Ojca Mateusza z Arturem Żmijewskim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Epic Sax Guy przez 10 godzin",
+   "summary_1_sentence": "Prowadzący zapowiadają, że będą przeplatać odcinki dziesięciogodzinnym filmem z saksofonistą i żartują z Eurowizji.",
+   "tags": [
+    "epic sax guy",
+    "eurowizja",
+    "intro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Włamanie do Sony i konsole Sega",
+   "summary_1_sentence": "Wspominają, jak hakerzy wykradli dane z Sony, i żartują z konsol Sega Saturn i Dreamcast.",
+   "tags": [
+    "sony",
+    "hakerzy",
+    "sega",
+    "konsole"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Komputery Commodore",
+   "summary_1_sentence": "Wspominają ciekawostkę z autobusowego ekranu o najpopularniejszym komputerze w historii.",
+   "tags": [
+    "commodore",
+    "komputery",
+    "ciekawostki",
+    "autobus"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Grupa na Facebooku o egzaminach",
+   "summary_1_sentence": "Prezentują grupę o studentach, którzy twierdzą, że nic nie umieją, a potem zdają na piątkę.",
+   "tags": [
+    "grupa na facebooku",
+    "studenci",
+    "egzaminy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Odchodzący Ojciec Mateusz",
+   "summary_1_sentence": "Rozmawiają o odejściu Ojca Mateusza z serialu i o Arturze Żmijewskim w reklamie banku.",
+   "tags": [
+    "ojciec mateusz",
+    "serial",
+    "żmijewski",
+    "reklama"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Epic Sax Guy",
+  "Artur Żmijewski",
+  "pani Kasia",
+  "Ojciec Mateusz"
+ ],
+ "running_jokes": [
+  "Epic Sax Guy puszczany w tle",
+  "pani Kasia",
+  "Eurowizja jest najlepsza",
+  "serial Ojciec Mateusz"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Mamy umowę z YouTubem, że jeżeli wykorzystujemy utwór, to musimy wziąć cały."
+  },
+  {
+   "start_seconds": 289,
+   "text": "Kto teraz będzie tropił zbrodnie w miasteczku, które ma 300 mieszkańców, a zbrodni jest 360 w roku?"
+  }
+ ]
+}

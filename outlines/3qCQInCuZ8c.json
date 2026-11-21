@@ -1,0 +1,70 @@
+{
+ "id": "3qCQInCuZ8c",
+ "title": "Na stojąco - LS #59",
+ "date": "2011-05-19",
+ "duration": 300,
+ "summary": "Prowadzący nagrywają odcinek na stojąco, bo siedzenie rzekomo zwiększa ryzyko śmierci o 40 procent. Rozmawiają też o otyłości nastolatków w USA, o zbanowanym na Facebooku koncie Karola i zapowiadają live z wynikiem konkursu koszulek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Siedzenie skraca życie",
+   "summary_1_sentence": "Komentują badania o 40 procentach większego ryzyka śmierci i nagrywają odcinek na stojąco.",
+   "tags": [
+    "siedzenie",
+    "zdrowie",
+    "badania",
+    "na stojąco"
+   ]
+  },
+  {
+   "start_seconds": 118,
+   "title": "Otyłość nastolatków w USA",
+   "summary_1_sentence": "Rozmawiają o pomyśle karania rodziców za otyłe dzieci i o roli fast foodów oraz słodyczy.",
+   "tags": [
+    "otyłość",
+    "usa",
+    "fast food",
+    "słodycze"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Zbanowane konto Karola",
+   "summary_1_sentence": "Żartują, że Facebook usunął konto Karola za cycki i oddał je po podpisaniu zgody.",
+   "tags": [
+    "facebook",
+    "ban",
+    "karol",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Live z koszulkami i konkurs na diament",
+   "summary_1_sentence": "Przypominają o jutrzejszym live z ogłoszeniem zwycięzcy koszulek i zachęcają do konkursu z diamentem.",
+   "tags": [
+    "live",
+    "koszulki",
+    "konkurs",
+    "diament"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mark Zuckerberg",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Idealni faceci",
+  "Lekko stronniczy",
+  "Piwo w lodówce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 58,
+   "text": "Im więcej siedzicie, tym krócej żyjecie."
+  }
+ ]
+}

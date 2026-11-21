@@ -1,0 +1,93 @@
+{
+ "id": "GfABZ5aPXEQ",
+ "title": "Opowieść o wójcie - LS #15",
+ "date": "2011-03-16",
+ "duration": 377,
+ "summary": "Piętnasty odcinek Włodek prowadzi sam, bo Karol jest chory. Rozmawia o X Factor, nepotyzmie w Łomży, wójcie organiście i o wykładzie z demonstracją seksualną na Northwestern University.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Włodek sam",
+   "summary_1_sentence": "Włodek prowadzi odcinek bez chorego Karola i wita Panią Kasię.",
+   "tags": [
+    "intro",
+    "karol chory",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Grupa o paskach",
+   "summary_1_sentence": "Polecają grupę z hasłem o paskach i żartują o trzech paskach na ubraniach.",
+   "tags": [
+    "facebook",
+    "paski",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "X Factor przegrywa z serialem",
+   "summary_1_sentence": "Komentują wynik oglądalności X Factora w starciu z serialem w Jedynce i koszty programu.",
+   "tags": [
+    "x factor",
+    "tvn",
+    "oglądalność"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Nepotyzm w Łomży",
+   "summary_1_sentence": "Opisują prezydenta Łomży, który obiecał zwolnić zięcia, i ogólnie krytykują nepotyzm.",
+   "tags": [
+    "łomża",
+    "nepotyzm",
+    "zięć",
+    "gospodarka"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Wójt organista",
+   "summary_1_sentence": "Opowiadają o wójcie, który nadal gra na organach w kościele, i o oburzeniu mieszkańca.",
+   "tags": [
+    "wójt",
+    "organista",
+    "gmina"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Wykład seksualny w Northwestern",
+   "summary_1_sentence": "Rozmawiają o wykładowcy z Illinois, który zorganizował demonstrację seksualną, i o oburzeniu.",
+   "tags": [
+    "northwestern",
+    "uniwersytet",
+    "wykład",
+    "seks"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Pani Kasia",
+  "Pan Andrzej",
+  "Jared Leto"
+ ],
+ "running_jokes": [
+  "Choroba Karola",
+  "Pani Kasia i Pan Andrzej",
+  "Pozdrawianie nepotyzmu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 155,
+   "text": "Piekło jest nepotyzmem wybrukowane."
+  },
+  {
+   "start_seconds": 140,
+   "text": "Strzeżcie się nepotyzmu, to największy problem polskiej gospodarki."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "HDuV1h97M2s",
+ "title": "Zmiana czasu szkodzi - LS #23",
+ "date": "2011-03-28",
+ "duration": 375,
+ "summary": "Poniedziałkowy odcinek zaczyna się od zmiany czasu i nowego adresu mailowego pani Kasi. Prowadzący opowiadają o stronie o panu Andrzeju, o Rosji rezygnującej ze zmiany czasu i o polskich piwach.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Zmiana czasu",
+   "summary_1_sentence": "Witają widzów, narzekając na wczorajszą zmianę czasu i jej wpływ na samopoczucie.",
+   "tags": [
+    "zmiana czasu",
+    "powitanie",
+    "kac"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Pani Kasia i maile",
+   "summary_1_sentence": "Tłumaczą, że imię pani Kasi jest skracane, i podają nowy adres do kontaktu.",
+   "tags": [
+    "pani kasia",
+    "maile",
+    "kontakt"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Pan Andrzej i strona o nim",
+   "summary_1_sentence": "Wspominają o popularności pana Andrzeja i stronie, na której można generować teksty o nim.",
+   "tags": [
+    "pan andrzej",
+    "strona",
+    "fani"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Rosja a zmiana czasu",
+   "summary_1_sentence": "Omawiają decyzję Rosji o rezygnacji ze zmiany czasu i szkodliwość tej praktyki.",
+   "tags": [
+    "rosja",
+    "zmiana czasu",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Grupy na Facebooku",
+   "summary_1_sentence": "Żartują o grupach na Facebooku o Karolu i o tym, że nikt nie założył grupy o Włodku.",
+   "tags": [
+    "facebook",
+    "grupy",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Polskie piwa",
+   "summary_1_sentence": "Krytykują popularne polskie marki piw i polecają małe browary oraz knajpę w Krakowie.",
+   "tags": [
+    "piwo",
+    "kraków",
+    "browary"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "grupa na Facebooku na dziś",
+  "pan Andrzej bardziej lubiany od prowadzących",
+  "zdjęcia piersi idą prosto do prowadzących",
+  "Włodek srający bursztynem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 30,
+   "text": "Przedstawię państwu bardzo znaną osobistość: pan Karol Paciorek."
+  },
+  {
+   "start_seconds": 242,
+   "text": "Polskie piwa są słabe."
+  },
+  {
+   "start_seconds": 351,
+   "text": "Gdybym był bardziej alternatywny, to bym srał bursztynem."
+  }
+ ]
+}

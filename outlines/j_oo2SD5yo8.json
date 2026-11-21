@@ -1,0 +1,73 @@
+{
+ "id": "j_oo2SD5yo8",
+ "title": "Terlikowski i nasza asystentka - LS #3",
+ "date": "2011-02-25",
+ "duration": 243,
+ "summary": "Trzeci odcinek zaczyna się od grupy na Facebooku \"Czytam prawicową publicystykę dla beki\" i od felietonów Terlikowskiego. Potem prowadzący komentują badanie o telefonach komórkowych, apelują do widzów i rozmawiają o Hugh Hefnerze i dziewczynach z Playboya.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Grupa o prawicowej publicystyce i Terlikowski",
+   "summary_1_sentence": "Polecają grupę na Facebooku i żartują z publicystyki Terlikowskiego i Gazety Polskiej.",
+   "tags": [
+    "terlikowski",
+    "fronda",
+    "facebook",
+    "publicystyka"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Telefony komórkowe i rak",
+   "summary_1_sentence": "Komentują artykuł o tym, że komórki mogą poprawiać aktywność mózgu, i radzą dzwonić do dziewczyn zamiast grać.",
+   "tags": [
+    "komórki",
+    "badania",
+    "abonament",
+    "dziewczyny"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Hugh Hefner i dziewczyny z Playboya",
+   "summary_1_sentence": "Rozważają, dlaczego młode kobiety garną się do 86-letniego Hugh Hefnera, i żartują z pracowników Playboya.",
+   "tags": [
+    "hefner",
+    "playboy",
+    "związki"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Popęd seksualny i wiek",
+   "summary_1_sentence": "Opowiadają o wykresie popędu seksualnego w różnym wieku i o dopasowaniu wiekowym związków.",
+   "tags": [
+    "wykres",
+    "związki",
+    "wiek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Tomasz Terlikowski",
+  "Hugh Hefner",
+  "Marcin Meller"
+ ],
+ "running_jokes": [
+  "Prośba o nagie zdjęcia i numery telefonów dziewczyn",
+  "Granie postaci zakochanych w Terlikowskim",
+  "Playboy jako miejsce pracy Mellera"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 30,
+   "text": "Terlikowski, jesteś moim bogiem."
+  },
+  {
+   "start_seconds": 101,
+   "text": "Telefony komórkowe miały nam szkodzić, miały powodować raka."
+  }
+ ]
+}

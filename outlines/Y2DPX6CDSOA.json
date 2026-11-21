@@ -1,0 +1,99 @@
+{
+ "id": "Y2DPX6CDSOA",
+ "title": "Golum - LS #31",
+ "date": "2011-04-07",
+ "duration": 372,
+ "summary": "Odcinek zaczyna się od żartów o Karolu jako felietoniście i powrocie pana Andrzeja. Dalej prowadzący opowiadają o niewidomym nauczycielu historii, ulubionych nauczycielach oraz grze w Lotto.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Powitanie i Playboy",
+   "summary_1_sentence": "Włodek przedstawia Karola jako znanego felietonistę i żartuje o Playboyu.",
+   "tags": [
+    "powitanie",
+    "żarty",
+    "playboy"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Pan Andrzej i grupa o kocie z serem",
+   "summary_1_sentence": "Wspominają powrót pana Andrzeja i grupę o kocie z serem na głowie.",
+   "tags": [
+    "pan andrzej",
+    "facebook",
+    "grupa"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Niewidomy nauczyciel historii",
+   "summary_1_sentence": "Opowiadają historię nauczyciela, który przez lata ukrywał brak wzroku.",
+   "tags": [
+    "nauczyciel",
+    "historia",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Ulubiony nauczyciel",
+   "summary_1_sentence": "Pytają widzów o ulubionych nauczycieli i opowiadają o wizytach w starej szkole.",
+   "tags": [
+    "szkoła",
+    "nauczyciele",
+    "liceum"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Lotto",
+   "summary_1_sentence": "Rozmawiają o grze w Lotto, Adamie Małyszu i obietnicach rozdawania wygranej fanom.",
+   "tags": [
+    "lotto",
+    "małysz",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Kampania wyborcza Włodka",
+   "summary_1_sentence": "Włodek znów żartuje o starcie na prezydenta, a odcinek kończy zaproszeniem na piwo.",
+   "tags": [
+    "wybory",
+    "włodek",
+    "piwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pan Andrzej",
+  "pani Kasia",
+  "Justin Bieber",
+  "Rebecca Black",
+  "Adam Małysz",
+  "Gollum"
+ ],
+ "running_jokes": [
+  "Włodek jako kandydat na prezydenta",
+  "rozmyślania pod prysznicem bez wanny",
+  "piwo z fanami",
+  "tęgie rozkminy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 99,
+   "text": "Czy Polska zwalnia ludzi, którzy są niewidomi? Być może, ale nie wartościowych."
+  },
+  {
+   "start_seconds": 242,
+   "text": "Czy gracie w Lotto, czy wyrzucacie pieniądze w błoto?"
+  },
+  {
+   "start_seconds": 310,
+   "text": "Jak zostanę prezydentem, to rozdam wszystkim naokoło."
+  }
+ ]
+}

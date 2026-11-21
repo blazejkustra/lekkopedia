@@ -1,0 +1,93 @@
+{
+ "id": "o1uaPBee5v0",
+ "title": "Ciastke - LS #13",
+ "date": "2011-03-14",
+ "duration": 344,
+ "summary": "Trzynasty odcinek zaczyna się od zaproszeń na Facebooka i koszulek z superbohaterami, po czym zajmuje się serialami: polskimi i amerykańskimi. Prowadzący żartują z Barw szczęścia i zarobków Charliego Sheena, a Karol próbuje pokazać, jak zagrałby aktora.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Facebook i nabór na prowadzącego",
+   "summary_1_sentence": "Dziękują za dołączenie do grupy i żartują o naborze nowej prowadzącej.",
+   "tags": [
+    "facebook",
+    "intro",
+    "nabór"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Koszulki z superbohaterami",
+   "summary_1_sentence": "Zapowiadają temat seriali i wspominają akcję w McDonaldzie oraz koszulkę typu superbohater.",
+   "tags": [
+    "koszulki",
+    "mcdonalds",
+    "superbohaterowie"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Barwy szczęścia i polskie seriale",
+   "summary_1_sentence": "Kpią z zapowiedzi zmian w Barwach szczęścia i z innych polskich produkcji.",
+   "tags": [
+    "barwy szczęścia",
+    "polskie seriale",
+    "plebania"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Dlaczego seriale zagraniczne są lepsze",
+   "summary_1_sentence": "Wymieniają różnice w budżecie, kamerach, aktorach i dialogach między polskimi i amerykańskimi serialami.",
+   "tags": [
+    "seriale",
+    "budżet",
+    "aktorzy",
+    "ameryka"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Zarobki Charliego Sheena",
+   "summary_1_sentence": "Liczą honorarium Sheena za odcinek Two and a Half Men i jego pozew za zwolnienie.",
+   "tags": [
+    "charlie sheen",
+    "pieniądze",
+    "pozew",
+    "two and a half men"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Karol jako aktor",
+   "summary_1_sentence": "Karol próbuje zagrać zamyśloną postać i kończą nieudany poniedziałek.",
+   "tags": [
+    "aktorstwo",
+    "żarty",
+    "poniedziałek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Charlie Sheen",
+  "Bruce Wayne",
+  "Pani Kasia"
+ ],
+ "running_jokes": [
+  "Koszulki typu superbohater",
+  "Zarobki Sheena i \"jebłem\"",
+  "Pani Kasia, o której niby zapomnieli"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 184,
+   "text": "Dwa miliony dolarów, jebłem."
+  },
+  {
+   "start_seconds": 295,
+   "text": "Nie wszystko wychodzi w poniedziałek."
+  }
+ ]
+}

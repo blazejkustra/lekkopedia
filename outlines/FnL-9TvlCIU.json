@@ -1,0 +1,104 @@
+{
+ "id": "FnL-9TvlCIU",
+ "title": "Poważny temat - LS #38",
+ "date": "2011-04-19",
+ "duration": 449,
+ "summary": "Odcinek zaczyna się parodią radiowego wywiadu, a potem przechodzi do poważnego tematu: projektu ustawy zakazującej aborcji. Prowadzący omawiają rolę państwa i płci w tej dyskusji, a na koniec jest głupie prawo z San Francisco i pozdrowienia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia audycji radiowej",
+   "summary_1_sentence": "Karol i Włodek odgrywają absurdalny wywiad z \"gościem\" z Włodawy.",
+   "tags": [
+    "parodia",
+    "radio",
+    "wywiad",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Pani Kasia i pan Andrzej",
+   "summary_1_sentence": "Pani Kasia ubrana jest na zimę, a pan Andrzej znowu głośno miesza cukier.",
+   "tags": [
+    "pani kasia",
+    "pan andrzej",
+    "zima",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Projekt ustawy o zakazie aborcji",
+   "summary_1_sentence": "Rozmowa o zebranych podpisach i o tym, że o aborcji decydują głównie mężczyźni.",
+   "tags": [
+    "aborcja",
+    "sejm",
+    "ustawa",
+    "kobiety"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Pasy bezpieczeństwa i ingerencja państwa",
+   "summary_1_sentence": "Porównują zapinanie pasów z aborcją i zastanawiają się nad granicą ingerencji państwa.",
+   "tags": [
+    "państwo",
+    "pasy",
+    "podatki",
+    "wolność"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Głupie prawo z San Francisco",
+   "summary_1_sentence": "Karol czyta prawo zakazujące mycia samochodu zużytą bielizną i żartuje z pana Andrzeja.",
+   "tags": [
+    "głupie prawo",
+    "san francisco",
+    "samochód",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Pozdrowienia",
+   "summary_1_sentence": "Prowadzący odczytują pozdrowienia i narzekają, że wśród pozdrawianych jest za mało kobiet.",
+   "tags": [
+    "pozdrowienia",
+    "twitter",
+    "kontakt",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "pan Andrzej",
+  "Katarzyna Goslar",
+  "Anna Piekarz",
+  "Damian Kowalik",
+  "Marta Kuna"
+ ],
+ "running_jokes": [
+  "Pan Andrzej miesza cukier",
+  "Pozdrowienia tylko dla kobiet",
+  "Parodia wywiadu z chomikiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 181,
+   "text": "To jest trudny temat, zdajemy sobie z tego sprawę."
+  },
+  {
+   "start_seconds": 216,
+   "text": "Zastanówcie się, czy chcecie, żeby państwo mogło wejść do domu i praktycznie do łóżka."
+  },
+  {
+   "start_seconds": 384,
+   "text": "Karol, nic o nas bez was."
+  }
+ ]
+}

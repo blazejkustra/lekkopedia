@@ -1,0 +1,97 @@
+{
+ "id": "_ATZ9EOAmmk",
+ "title": "Duma Narodu - LS #14",
+ "date": "2011-03-15",
+ "duration": 332,
+ "summary": "Czternasty odcinek: prowadzący zastanawiają się, jak Adam Małysz po zakończeniu kariery trafił do reklamy Lotto, i ostrzegają go przed losem gwiazd, którym odbija palma. Później komentują wzrost cen cukru, Red Bulla i dopalaczy oraz żartują z długości odcinków.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i ciężar istnienia",
+   "summary_1_sentence": "Zaczynają od bohaterów dnia i żartów o byciu gwiazdami.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "pan andrzej"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Małysz w reklamie Lotto",
+   "summary_1_sentence": "Pytają, co stało się z Adamem Małyszem, który po skokach pojawił się w reklamie Lotto.",
+   "tags": [
+    "małysz",
+    "lotto",
+    "reklama",
+    "skoki"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Gwiazdom odbija palma",
+   "summary_1_sentence": "Rozmawiają o tym, czemu jedni mają kłopoty ze sławą, i ostrzegają Małysza przed losem Kurta Cobaina.",
+   "tags": [
+    "sława",
+    "cobain",
+    "showbiznes",
+    "paparazzi"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Skromność i poseł Karol",
+   "summary_1_sentence": "Żartują z grup na Facebooku i z Karola odgrywającego posła.",
+   "tags": [
+    "facebook",
+    "skromność",
+    "poseł"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Cukier po sześć złotych",
+   "summary_1_sentence": "Tłumaczą paradoks drożejącego cukru, bo wszyscy go wykupują, i dyskutują o słodziku.",
+   "tags": [
+    "cukier",
+    "ceny",
+    "słodzik",
+    "ekonomia"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Red Bull i dopalacze",
+   "summary_1_sentence": "Żartują, że po zamknięciu dopalaczy może zniknąć Red Bull, i pytają o długość odcinków.",
+   "tags": [
+    "red bull",
+    "dopalacze",
+    "zakazy",
+    "odcinki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Adam Małysz",
+  "Kurt Cobain",
+  "Majka Jeżowska",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Pani Kasia",
+  "Pan Andrzej"
+ ],
+ "running_jokes": [
+  "\"Wit\" i lekcja pierwsza, na czym polega",
+  "Bułeczka z bananem",
+  "Dwa dobre skoki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Pan był dumą narodu, twarzą narodu."
+  },
+  {
+   "start_seconds": 206,
+   "text": "Cukier drożeje właśnie dlatego, że ludzie masowo go wykupują."
+  }
+ ]
+}

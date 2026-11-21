@@ -1,0 +1,96 @@
+{
+ "id": "OZddvEZaNsY",
+ "title": "Captain Paciorek - LS #75",
+ "date": "2011-06-10",
+ "duration": 430,
+ "summary": "Piątkowy odcinek zaczyna się od upałów i bielizny, a potem przechodzi do sprawy Dominique'a Strauss-Kahna i dyskusji o fałszywych oskarżeniach. Prowadzący opowiadają o utracie dziewictwa i mleczaków, a na końcu zastanawiają się, czy religia w szkole uczyła etyki.",
+ "topics": [
+  {
+   "start_seconds": 23,
+   "title": "Upały i przewiewne sukienki",
+   "summary_1_sentence": "Prowadzący zauważają, że dziewczyny przez upał noszą przewiewne sukienki, i żartują o bieliźnie.",
+   "tags": [
+    "upał",
+    "moda",
+    "bielizna",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 74,
+   "title": "Sprawa Strauss-Kahna",
+   "summary_1_sentence": "Omawiają oskarżenie szefa MFW o gwałt na pokojówce i zastanawiają się nad dowodami.",
+   "tags": [
+    "strauss-kahn",
+    "gwałt",
+    "dowody",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Czy kobiety oskarżają niesłusznie?",
+   "summary_1_sentence": "Dyskutują o fałszywych oskarżeniach i żartują o bajzlu w domu.",
+   "tags": [
+    "oskarżenia",
+    "kobiety",
+    "bajzel",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Grupa na Facebooku: mleczaki zamiast dziewictwa",
+   "summary_1_sentence": "Włodek rozwija grupę o podwójnych standardach wobec utraty dziewictwa przez kobiety i mężczyzn.",
+   "tags": [
+    "facebook",
+    "dziewictwo",
+    "stereotypy",
+    "płeć"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Religia a etyka w szkole",
+   "summary_1_sentence": "Zastanawiają się, czy lekcje religii uczyły etyki i czy modlitwy traktowano jak prawdy życiowe.",
+   "tags": [
+    "religia",
+    "etyka",
+    "szkoła",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 414,
+   "title": "Weekend i pożegnanie",
+   "summary_1_sentence": "Życzą widzom udanego weekendu i żartują z rozpiętej koszuli Włodka.",
+   "tags": [
+    "weekend",
+    "zakończenie",
+    "piątek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dominique Strauss-Kahn",
+  "Jack Sparrow",
+  "Karolina",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia na dziś",
+  "Włodek jako imputujący",
+  "Grupa na Facebooku na dziś",
+  "Karol Paciorek i jego styl"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 153,
+   "text": "Ja się bawiłem w kapitana, ciężko być Karolem Paciorkiem."
+  },
+  {
+   "start_seconds": 256,
+   "text": "Gdy byłem w twoim wieku, traciłem mleczaki, a nie dziewictwo."
+  }
+ ]
+}

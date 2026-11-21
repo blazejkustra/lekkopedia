@@ -1,0 +1,117 @@
+{
+ "id": "vqs_8ztm6QE",
+ "title": "Bez pozdrowień - LS #62",
+ "date": "2011-05-24",
+ "duration": 413,
+ "summary": "We wtorkowym odcinku prowadzący komentują wypowiedź ojca Rydzyka o in vitro oraz sprawę księży Natanka i Rydzyka. Rozmawiają też o niezadowoleniu Polaków z rządu, odejściu Andrzeja Pałysa, rezygnacji z pozdrowień i prawie z Arkansas. Całość zamyka grupa na Facebooku o liczeniu godzin snu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro i MTV Polska",
+   "summary_1_sentence": "Prowadzący witają widzów i żartują, że ktoś podkradł im intro dla MTV Polska.",
+   "tags": [
+    "intro",
+    "mtv",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Ojciec Rydzyk o in vitro",
+   "summary_1_sentence": "Komentują słowa Rydzyka, że in vitro jest złe, bo tak można zapładniać krowy.",
+   "tags": [
+    "rydzyk",
+    "in vitro",
+    "kościół",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Natanek, Rydzyk i niepłodność",
+   "summary_1_sentence": "Zestawiają Natanka z Rydzykiem i przypominają, że 10 procent par ma problem z niepłodnością, a twórca in vitro dostał Nobla.",
+   "tags": [
+    "natanek",
+    "niepłodność",
+    "nobel",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Fronda TV i prasa",
+   "summary_1_sentence": "Przekomarzają się o czytaniu Gazety Polskiej, publikacjach na Frondzie i Terlikowskim.",
+   "tags": [
+    "fronda",
+    "prasa",
+    "terlikowski",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Niezadowolenie z rządu i Pałys",
+   "summary_1_sentence": "Komentują sondaż o niezadowoleniu z rządu oraz decyzję Andrzeja Pałysa o niekandydowaniu w wyborach.",
+   "tags": [
+    "rząd",
+    "polityka",
+    "sondaż",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Koniec z pozdrowieniami",
+   "summary_1_sentence": "Tłumaczą, że program nie powstał po to, by pozdrawiać ludzi, więc pozdrowienia będą tylko na prośbę widzów.",
+   "tags": [
+    "pozdrowienia",
+    "program",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Prawo z Arkansas",
+   "summary_1_sentence": "Zaczynają wtorkowy cykl od prawa zakazującego psom szczekania po 18:00.",
+   "tags": [
+    "arkansas",
+    "prawo",
+    "usa",
+    "psy"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Grupa na Facebooku: liczenie godzin snu",
+   "summary_1_sentence": "Omawiają zwyczaj liczenia, ile godzin snu zostało do pobudki.",
+   "tags": [
+    "facebook",
+    "sen",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tadeusz Rydzyk",
+  "Piotr Natanek",
+  "Tomasz Terlikowski",
+  "Andrzej Pałys",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia na dziś",
+  "Grupa na Facebooku na dziś",
+  "Prawo ze Stanów Zjednoczonych w każdy wtorek",
+  "Wzajemne przekomarzanie się o wypowiedzi prowadzących"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 287,
+   "text": "Teraz się sprzedaliśmy i już nie będziemy tacy fajni, bo już jesteśmy opłacani przez gwiazdy."
+  },
+  {
+   "start_seconds": 313,
+   "text": "Psy nie mogą szczekać po godzinie 18:00."
+  }
+ ]
+}

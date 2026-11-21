@@ -1,0 +1,98 @@
+{
+ "id": "dzW9Jb44DUQ",
+ "title": "Kradzieje - LS #85",
+ "date": "2011-06-24",
+ "duration": 424,
+ "summary": "Piątkowy odcinek przed długim weekendem zaczyna się od zapowiedzi pani Kasi, a potem prowadzący rozmawiają o cyberprzestępstwach. Włodek opowiada o utraconym na Allegro iPhonie, a odcinek kończy się grupą o mamie, historią o sikającym w jezioro chłopaku i akcją na rzecz domu dziecka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i pani Kasia",
+   "summary_1_sentence": "Karol i Włodek witają widzów po raz kolejny i przedstawiają panią Kasię.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "długi weekend"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Cyberprzestępstwa i kradzież danych",
+   "summary_1_sentence": "Włodek w roli profesora tłumaczy, że przestępcy kradną dane z komputerów i sprzedają je, żeby spamować użytkowników.",
+   "tags": [
+    "cyberprzestępstwa",
+    "dane",
+    "spam",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Włodek i oszustwo z iPhonem",
+   "summary_1_sentence": "Włodek opowiada, jak kupił iPhone'a na Allegro i jak sam wytropił oszusta w internecie, ale nie odzyskał pieniędzy.",
+   "tags": [
+    "allegro",
+    "iphone",
+    "oszustwo",
+    "detektyw"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Grupa na Facebooku o mamie",
+   "summary_1_sentence": "Włodek prezentuje pozytywną grupę o kochaniu mamy, a potem rozmawiają o tym, że mężczyźni z wiekiem wyglądają lepiej.",
+   "tags": [
+    "grupa na facebooku",
+    "mama",
+    "reklama",
+    "męski wygląd"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Woda z jeziora i sikający chłopak",
+   "summary_1_sentence": "Opowiadają o historii z USA, gdzie z powodu sikania chłopaka kazano wypompować całe jezioro za 230 tysięcy dolarów.",
+   "tags": [
+    "usa",
+    "jezioro",
+    "absurd",
+    "urzędnicy"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Przeprosiny, dom dziecka i pożegnanie",
+   "summary_1_sentence": "Przepraszają za wcześniejszy metroseksualny odcinek, dziękują za pomoc w akcji na rzecz domu dziecka i zapowiadają kolejne materiały.",
+   "tags": [
+    "dom dziecka",
+    "akcja charytatywna",
+    "pożegnanie",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Bruce Willis",
+  "Benjamin Button",
+  "pan Tomek"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "Włodek jako detektyw Monk",
+  "grupa na Facebooku na dziś",
+  "żarty z powiększaczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 158,
+   "text": "Detektyw Włodek nie dał za wygraną."
+  },
+  {
+   "start_seconds": 413,
+   "text": "Weźcie swoją panią Kasię, a wtedy już z nią będziecie lekko stronniczy."
+  }
+ ]
+}

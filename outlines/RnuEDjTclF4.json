@@ -1,0 +1,106 @@
+{
+ "id": "RnuEDjTclF4",
+ "title": "Antykomor - LS #64",
+ "date": "2011-05-25",
+ "duration": 491,
+ "summary": "Czwartkowy odcinek poświęcony jest sprawie strony antykomor.pl i interwencji ABW oraz porównaniu jej z brakiem reakcji na strony krytykujące Lecha Kaczyńskiego. Prowadzący wygłaszają też apel o jasne mówienie przez kobiety, komentują wniosek o ściganie internetowej pornografii i pokazują mem z metalowcem. Na koniec zapraszają na live z płytami do rozdania.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro",
+   "summary_1_sentence": "Powitanie widzów i żarty o tym, że nic nie zostało przetestowane.",
+   "tags": [
+    "intro",
+    "czwartek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Antykomor.pl i wolność słowa",
+   "summary_1_sentence": "Rozmawiają o właścicielu strony z materiałami o prezydencie Komorowskim, któremu ABW zabrała komputer.",
+   "tags": [
+    "antykomor",
+    "abw",
+    "wolność słowa",
+    "komorowski"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Anegdota o Kukizie",
+   "summary_1_sentence": "Wspominają występ Pawła Kukiza i jego uwagę o dwóch dyskach twardych.",
+   "tags": [
+    "kukiz",
+    "koncert",
+    "juwenalia"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Spieprzaj dziadu i podwójne standardy",
+   "summary_1_sentence": "Porównują reakcję na stronę antykomor.pl z brakiem interwencji wobec stron krytykujących Lecha Kaczyńskiego.",
+   "tags": [
+    "kaczyński",
+    "cenzura",
+    "internet",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Kobiety i mówienie wprost",
+   "summary_1_sentence": "Postulują baner o PMS i apelują, by kobiety mówiły wprost, bo mężczyźni są istotami prostymi.",
+   "tags": [
+    "kobiety",
+    "pms",
+    "związki",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Pornografia i wniosek do prokuratury",
+   "summary_1_sentence": "Komentują wniosek stowarzyszeń do prokuratury o ściganie erotycznych treści i dziwią się bezradności wobec internetu.",
+   "tags": [
+    "pornografia",
+    "internet",
+    "dzieci",
+    "prokuratura"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Mem na dziś i live",
+   "summary_1_sentence": "Pokazują mem z metalowcem ćwiczącym wokal i zapraszają na sobotni live z dwiema płytami do rozdania.",
+   "tags": [
+    "mem",
+    "live",
+    "konkurs",
+    "płyty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Bronisław Komorowski",
+  "Lech Kaczyński",
+  "Paweł Kukiz",
+  "Tom Jones",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia na dziś",
+  "Wibratory analne jako biznes",
+  "Mem na dziś",
+  "Włodek imputuje i wkłada coś w mózg"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 264,
+   "text": "Kobiety, mężczyźni to istoty proste, jeśli im nie powiecie wprost, nie zrozumieją."
+  },
+  {
+   "start_seconds": 128,
+   "text": "Kupiłem domenę antykomor.pl, wydawało mi się to dobrym interesem."
+  }
+ ]
+}

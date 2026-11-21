@@ -1,0 +1,90 @@
+{
+ "id": "ryf5BSX1Nl8",
+ "title": "Komiks - LS #20",
+ "date": "2011-03-23",
+ "duration": 288,
+ "summary": "Środowy odcinek, w którym Karol i Włodek komentują historię Chrisa Browna i Rihanny, plotki gwiazd oraz operacje plastyczne. Całość kończy się żartami o piersiach i fikcyjnych departamentach obsługiwanych przez panią Kasię.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powitanie i grupa na Facebooku",
+   "summary_1_sentence": "Prowadzący przedstawiają grupę z Facebooka na dziś i witają widzów razem z panią Kasią.",
+   "tags": [
+    "powitanie",
+    "facebook",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Chris Brown i Rihanna",
+   "summary_1_sentence": "Żartują z historii pobicia Rihanny i jej słów, że ją to wyzwoliło, sugerując wymyślone przez menedżera działania PR.",
+   "tags": [
+    "plotki",
+    "gwiazdy",
+    "rihanna",
+    "chris brown"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Plotki gwiazd i absurdy o muzykach",
+   "summary_1_sentence": "Wygłupiają się z pomieszanych faktów o Nirvanie, Beatlesach i Tupacu.",
+   "tags": [
+    "muzyka",
+    "plotki",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Operacje plastyczne",
+   "summary_1_sentence": "Rozmawiają o operacjach plastycznych, wspominając Krzysztofa Ibisza i własne wady urody.",
+   "tags": [
+    "operacje plastyczne",
+    "krzysztof ibisz",
+    "uroda"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Piersi i departamenty",
+   "summary_1_sentence": "Zachęcają widzów do wysyłania zdjęć piersi i żartują o departamentach, które je oceniają.",
+   "tags": [
+    "piersi",
+    "departament",
+    "pani kasia",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Chris Brown",
+  "Rihanna",
+  "Jim Morrison",
+  "Paul McCartney",
+  "Ringo Starr",
+  "Tupac",
+  "Krzysztof Ibisz",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "pani Kasia jako obsługa departamentów",
+  "wymyślone departamenty",
+  "wszystkie plotki gwiazd jako ściema"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 1,
+   "text": "Wyloguj się i chodź na piwo z lekkostronniczymi."
+  },
+  {
+   "start_seconds": 217,
+   "text": "Każda potwora znajdzie swojego amatora."
+  },
+  {
+   "start_seconds": 261,
+   "text": "Jest departament piersi tak zwanych zajebistych i obsługiwany jest przez panią Kasię."
+  }
+ ]
+}

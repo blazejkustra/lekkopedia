@@ -1,0 +1,99 @@
+{
+ "id": "BtZAEucxn3Y",
+ "title": "Osama - LS #50",
+ "date": "2011-05-06",
+ "duration": 461,
+ "summary": "Odcinek zaczyna się od konkursu na projekt koszulki lekko stronniczej z firmą kspl. Potem prowadzący żartują o śmierci Osamy bin Ladena, o pomylonych nazwiskach Obamy i Osamy i o teoriach spiskowych dotyczących 11 września. Kończą grupą o Mufasie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Konkurs na koszulkę lekko stronniczą",
+   "summary_1_sentence": "Ogłaszają konkurs na projekt koszulki, głosowanie na Facebooku i trafienie najlepszej do sklepu.",
+   "tags": [
+    "konkurs",
+    "koszulki",
+    "kspl",
+    "głosowanie"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Osama i Obama",
+   "summary_1_sentence": "Żartują, że dziennikarze mylą Osamę z Obamą, oraz o ściganiu bin Ladena.",
+   "tags": [
+    "osama bin laden",
+    "obama",
+    "media",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Zdjęcia i wątpliwości",
+   "summary_1_sentence": "Rozmawiają o braku zdjęć zabitego bin Ladena, fałszywych fotkach w sieci i spamie na Facebooku.",
+   "tags": [
+    "bin laden",
+    "zdjęcia",
+    "facebook",
+    "spam"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Następca i żart o komarach",
+   "summary_1_sentence": "Omawiają, że śmierć jednego przywódcy niewiele zmienia, bo po nim będzie następny.",
+   "tags": [
+    "terroryzm",
+    "przywódca",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Teorie spiskowe o 11 września",
+   "summary_1_sentence": "Włodek wspomina fascynację teoriami spiskowymi i zapadaniem się wież WTC jak przy wyburzeniu.",
+   "tags": [
+    "11 września",
+    "teorie spiskowe",
+    "wtc"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Grupa o Mufasie",
+   "summary_1_sentence": "Omawiają grupę o płaczu po śmierci Mufasy i czytają prawo dotyczące zwierząt.",
+   "tags": [
+    "mufasa",
+    "grupa na facebooku",
+    "prawo ze stanów"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Osama bin Laden",
+  "Barack Obama",
+  "Hillary Clinton",
+  "Elvis Presley",
+  "Adolf Hitler",
+  "Mufasa",
+  "pani Kasia",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "Pomylenie Osamy z Obamą",
+  "Pani Kasia i jej Twitter, którego nie podadzą",
+  "Głupie prawa ze Stanów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 287,
+   "text": "Zabiłem jednego, reszta poszła na pogrzeb."
+  },
+  {
+   "start_seconds": 365,
+   "text": "Płakałem, gdy Mufasa umarł."
+  }
+ ]
+}

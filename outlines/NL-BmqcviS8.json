@@ -1,0 +1,87 @@
+{
+ "id": "NL-BmqcviS8",
+ "title": "Zdziera Portki! - LS #84",
+ "date": "2011-06-23",
+ "duration": 401,
+ "summary": "Czwartkowy odcinek przed długim weekendem zaczyna się od kilku podejść do przywitania, po czym prowadzący polecają filmy na weekend. Główne tematy to burza wokół hotelu Jamesa Blunta w Polsce oraz występ Amy Winehouse w Belgradzie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kolejne podejścia do powitania",
+   "summary_1_sentence": "Włodek nagrywa wiele ujęć przywitania i zapowiada studio na ulicy Woronicza 2/17 w Krakowie.",
+   "tags": [
+    "intro",
+    "przywitanie",
+    "studio",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Długi weekend i polecane filmy",
+   "summary_1_sentence": "Namawiają widzów do zrobienia rzeczy odkładanych na długi weekend i polecają filmy, w tym Fight Club.",
+   "tags": [
+    "długi weekend",
+    "filmy",
+    "polecenia",
+    "fight club"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Plany na weekend i mem",
+   "summary_1_sentence": "Włodek jedzie na ślub w Bieszczady jako świadek, a potem pokazują mem na dziś.",
+   "tags": [
+    "bieszczady",
+    "ślub",
+    "mem",
+    "weekend"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "James Blunt i hotel w Polsce",
+   "summary_1_sentence": "Omawiają hejt Polaków pod zdjęciem Jamesa Blunta przed budowanym hotelem i dlaczego ludzie się oburzają.",
+   "tags": [
+    "james blunt",
+    "hejt",
+    "facebook",
+    "polacy"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Amy Winehouse i oszukani widzowie",
+   "summary_1_sentence": "Zastanawiają się, czy ludzie kupujący bilety na koncert Amy Winehouse mogą czuć się oszukani, skoro znali jej problemy.",
+   "tags": [
+    "amy winehouse",
+    "koncert",
+    "bilety",
+    "narkotyki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "James Blunt",
+  "Amy Winehouse"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "wielokrotne podejścia do powitania",
+  "żarty z okularów Karola",
+  "wiśniówka i misie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 197,
+   "text": "Jak ci się tu nie podoba, to stąd gdzie pieprz rośnie."
+  },
+  {
+   "start_seconds": 289,
+   "text": "Zastanówcie się nad tym, dlaczego hejtuje kogoś, zanim go poznacie."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "OJzwydan3Ng",
+ "title": "Lekko Stronniczy - Zmiany",
+ "date": "2011-04-01",
+ "duration": 236,
+ "summary": "Piątkowy odcinek z datą 1 kwietnia, w którym prowadzący ogłaszają, że przenoszą się do telewizji TVN i będą wyświetlani przed Kubą Wojewódzkim. Całość ma żartobliwy charakter, z udawanym patosem pożegnania z fanami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Koniec konkurencji",
+   "summary_1_sentence": "Żartują, że ich konkurencja w internecie padła, i udają pożegnanie.",
+   "tags": [
+    "konkurencja",
+    "youtube",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Wielka zmiana",
+   "summary_1_sentence": "Zapowiadają dużą zmianę, która ma ułatwić dotarcie do ich treści.",
+   "tags": [
+    "zmiana",
+    "ogłoszenie",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "TVN i Kuba Wojewódzki",
+   "summary_1_sentence": "Ogłaszają, że program będzie nadawany w TVN w czasie antenowym Kuby Wojewódzkiego.",
+   "tags": [
+    "tvn",
+    "kuba wojewódzki",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Koniec spotkań z fanami",
+   "summary_1_sentence": "Przepraszają widzów za odwołane piwa i przejście do zakładki na Facebooku TVN.",
+   "tags": [
+    "fani",
+    "facebook",
+    "piwo"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Pożegnanie internetowych czasów",
+   "summary_1_sentence": "Wspominają 26 odcinków i żegnają się, zapraszając na wspólne świętowanie.",
+   "tags": [
+    "pożegnanie",
+    "odcinki",
+    "świętowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba Wojewódzki",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "piwo za 3 zł",
+  "udawany patos pożegnania",
+  "przekleństwa na antenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Teraz jesteśmy jedynym liczącym się podcastem w internecie."
+  },
+  {
+   "start_seconds": 140,
+   "text": "Postaramy się przeklinać na antenie i nadal was kochamy."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Good night and good luck, telewizja TVN."
+  }
+ ]
+}

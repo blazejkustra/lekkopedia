@@ -1,0 +1,100 @@
+{
+ "id": "Tk_gcmIOr3g",
+ "title": "Zaćmienie - LS #78",
+ "date": "2011-06-15",
+ "duration": 423,
+ "summary": "Odcinek nagrany w mieszkaniu Włodka, w którym prowadzący omawiają kampanię Stoperanu udającą akcję społeczną \"nie biegam.pl\". Potem przechodzą do pani Kasi, wizerunku polityków PiS, Janusza Korwina-Mikkego i grupy na Facebooku o Polakach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Mieszkanie Włodka i żółw Igor",
+   "summary_1_sentence": "Włodek przedstawia widzom żółwia Igora, a prowadzący żartują z ulicy, przy której mieszka.",
+   "tags": [
+    "intro",
+    "włodek",
+    "żółw",
+    "mieszkanie"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Kampania nie biegam.pl",
+   "summary_1_sentence": "Omawiają fałszywą akcję społecznościową, która okazała się reklamą Stoperanu, i oceniają, że agencja reklamowa zawiodła.",
+   "tags": [
+    "reklama",
+    "stoperan",
+    "facebook",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Pani Kasia i figura biegaczki",
+   "summary_1_sentence": "Pani Kasia pokazuje, jak się nie biega z gracją, co daje okazję do kolejnych żartów.",
+   "tags": [
+    "pani kasia",
+    "żarty",
+    "figura"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "PiS i ładna dziewczyna na konwencji",
+   "summary_1_sentence": "Rozmawiają o tym, że PiS zauważył, że seks się sprzedaje, i o Sylwii stojącej obok Jarosława na konwencji.",
+   "tags": [
+    "pis",
+    "polityka",
+    "konwencja",
+    "wizerunek"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Sympatycy partii i Korwin-Mikke",
+   "summary_1_sentence": "Pytają widzów o sympatie polityczne i chwalą Janusza Korwina-Mikkego za wąs i poczucie humoru.",
+   "tags": [
+    "korwin-mikke",
+    "polityka",
+    "platforma",
+    "pis"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Najbardziej polska grupa na Facebooku",
+   "summary_1_sentence": "Prezentują grupę \"jeśli jesteś Polakiem, dopisz się\" i zapowiadają kolejną na następny dzień, a na koniec wspominają o zaćmieniu księżyca.",
+   "tags": [
+    "grupa na facebooku",
+    "polacy",
+    "zaćmienie",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor",
+  "pani Kasia",
+  "Jarosław Kaczyński",
+  "Sylwia",
+  "Janusz Korwin-Mikke",
+  "Angelina Jolie"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "grupa na Facebooku na dziś",
+  "żółw Igor",
+  "żarty z agencji reklamowej i lekarstwa na biegunkę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 62,
+   "text": "Nikt nie chce być fanem sraczki na fejsie."
+  },
+  {
+   "start_seconds": 366,
+   "text": "Najbardziej polska grupa, którą udało nam się znaleźć do tej pory."
+  }
+ ]
+}
