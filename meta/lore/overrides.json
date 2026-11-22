@@ -8,37 +8,39 @@
  ],
  "keep": [
   "Kamper Włodka",
-  "Wiertarka sąsiada",
   "Paczkomat jako plus mieszkania",
-  "Żółw Igor",
   "Pies Ramen",
   "Sto lat",
-  "Wieliczka"
+  "Wieliczka",
+  "Wiertarka sąsiada",
+  "Żenada na maksa",
+  "Żółw Igor"
  ],
  "trustTranscript": [
+  "Baba przychodzi do lekarza",
+  "Bogactwo, część główna",
+  "Bożenka",
   "Chłopa nie ma",
+  "Dzień Dobry TVN",
+  "Dziś sam jestem dziadkiem",
+  "Fiu, fiu, fiu, ekstra",
   "Grupa na Facebooku na dziś",
-  "Łapka w górę",
+  "Idziesz do piekła",
+  "Już widzę, że nudne",
+  "Kryśka",
+  "Lecisz, aniołku, dawaj",
+  "Maciej Gądek król memów",
+  "Remigiusz Mróz",
+  "Rich Millionaire / bomboklat",
+  "Sajonara",
+  "Szkoda szczepić ryja",
+  "Wyrób czekoladopodobny",
+  "Wódeczek",
   "Zapytaj lekko stronniczych",
   "Zdjęcie poglądowe",
   "Zgadzam się z przedmówcą",
-  "Idziesz do piekła",
-  "Remigiusz Mróz",
-  "Maciej Gądek król memów",
-  "Dzień Dobry TVN",
-  "Dziś sam jestem dziadkiem",
-  "Kryśka",
-  "Wódeczek",
-  "Wyrób czekoladopodobny",
-  "Baba przychodzi do lekarza",
-  "Rich Millionaire / bomboklat",
-  "Sajonara",
-  "Bożenka",
-  "Szkoda szczepić ryja",
-  "Lecisz, aniołku, dawaj",
-  "Bogactwo, część główna",
-  "Fiu, fiu, fiu, ekstra",
-  "Już widzę, że nudne"
+  "Łapka w górę",
+  "Żenada na maksa"
  ],
  "entries": {
   "Chłopa nie ma": {
@@ -49,11 +51,21 @@
    },
    "description": "Okrzyk rzucany, gdy któryś z prowadzących powie coś po angielsku: „już chłopa nie ma”, „szukać chłopa”, bo widz, który wyłącza odcinek przy pierwszym zbędnym angielskim słowie, właśnie wyszedł.",
    "origin": "18.02.2026, odcinek „Poradnik bezpieczeństwa - wideorecenzja”: prowadzący czytają wpis widza, który daje łapkę w dół i wyłącza odcinek, gdy tylko padnie angielskie słowo, które dało się powiedzieć po polsku. Kilkadziesiąt sekund później pada pierwsze „już chłopa nie ma”."
+  },
+  "Żenada na maksa": {
+   "description": "Okrzyk „żenada na maksa”, którym prowadzący kwitują coś żenującego: wpadkę, nietrafiony pomysł albo czyjeś zachowanie, o którym właśnie czytają.",
+   "origin": "nie wiadomo"
   }
  },
  "dropTopics": [
   "Woda",
   "Lata 90.",
   "Pogrzeby"
+ ],
+ "slugRedirects": {
+  "nada-na-maksa": "zenada-na-maksa"
+ },
+ "handVerified": [
+  "Żenada na maksa"
  ]
 }

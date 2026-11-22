@@ -3338,15 +3338,6 @@
   "private": false,
   "drop": false
  },
- "Nada na maksa": {
-  "id": 56,
-  "name": "Nada na maksa",
-  "description": "Wykrzyknik lub odpowiedź wyrażająca całkowity brak entuzjazmu i pogardę wobec omawianej rzeczy. W odcinku z 2026 padł jako opinia na pytanie „co o tym sądzimy”, z dopowiedzeniem „po prostu gardzę tym”.",
-  "origin": "nie wiadomo",
-  "commonPhrase": false,
-  "private": false,
-  "drop": false
- },
  "Ach ten Włodek": {
   "id": 62,
   "name": "Ach ten Włodek",
@@ -3514,6 +3505,24 @@
   "name": "Lama Krystal",
   "description": "Lama Krystal to maskotka programu, traktowana jako członkini ekipy i przedstawiana widzom jako lekko stronnicza lama. Pojawia się w odcinkach jako żartobliwy dodatek do składu. W jednym z późniejszych odcinków (2026-10-01) słowo „Krystal” prawdopodobnie dotyczy czegoś innego, bo pada w rozmowie o formatach dźwięku w kinie.",
   "origin": "Pierwsze wystąpienie w odcinku „Konferencja Apple, iPhone 16 i nowe studio LS!” (2024-09-09): widzka Ola zrobiła lamę jako pracę na tymczasowe tło i wysłała ją do prowadzących, którzy nazwali ją Krystal.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nada na maksa": {
+  "id": 55,
+  "name": "Nada na maksa",
+  "description": "Hiszpańskie „nada” (nic) wzmocnione potocznym „na maksa”. Prowadzący używają go jako okrzyku całkowitej niechęci lub obojętności wobec czegoś, np. „Ja nada na maksa. Po prostu gardzę tym”. Wraca w kilku odcinkach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Żenada na maksa": {
+  "id": 55,
+  "name": "Żenada na maksa",
+  "description": "Potoczne określenie skrajnego niesmaku lub pogardy, rzucane przez prowadzących na ocenę czegoś. W odcinku z 2024 roku pada przy ocenie dawnych recenzji piwa Romper, a w odcinku z 2026 roku jako reakcja pełna pogardy na jakiś pomysł. Dowody nie pokazują, żeby wokół frazy rozwinął się konkretny wątek.",
+  "origin": "nie wiadomo",
   "commonPhrase": false,
   "private": false,
   "drop": false

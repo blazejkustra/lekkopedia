@@ -6,7 +6,7 @@ import { api } from "../convex/_generated/api.js";
 const DATA_ROOT = join(import.meta.dirname, "..", "..", "data");
 const INSERT_BATCH = 200;
 
-type Table = "loreEntries" | "loreOccurrences" | "people" | "personAppearances" | "timelineEvents" | "quotes" | "phrases" | "faq";
+type Table = "loreEntries" | "loreOccurrences" | "loreRedirects" | "people" | "personAppearances" | "timelineEvents" | "quotes" | "phrases" | "faq";
 type Row = Record<string, unknown>;
 
 type PersonFile = Row & { slug: string; description: string | null; appearances: Row[] };
@@ -83,11 +83,12 @@ async function main() {
   const client = new ConvexHttpClient(requireEnv("VITE_CONVEX_URL"));
   const importer = new DerivedImporter(client, requireEnv("IMPORT_SECRET"), process.argv.slice(2));
 
-  const lore = readData<{ entries: Row[]; occurrences: Row[] }>("lore.json");
+  const lore = readData<{ entries: Row[]; occurrences: Row[]; redirects: Row[] }>("lore.json");
   const { persons, appearances } = peopleRows(readData<PersonFile[]>("people.json"));
 
   await importer.replace("loreEntries", lore.entries);
   await importer.replace("loreOccurrences", lore.occurrences);
+  await importer.replace("loreRedirects", lore.redirects);
   await importer.replace("people", persons);
   await importer.replace("personAppearances", appearances);
   await importer.replace("timelineEvents", readData<Row[]>("timeline.json"));

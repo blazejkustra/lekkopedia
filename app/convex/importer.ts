@@ -124,6 +124,7 @@ export const markTranscriptComplete = mutation({
 const derivedTable = v.union(
   v.literal("loreEntries"),
   v.literal("loreOccurrences"),
+  v.literal("loreRedirects"),
   v.literal("people"),
   v.literal("personAppearances"),
   v.literal("timelineEvents"),

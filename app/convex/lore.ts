@@ -1,5 +1,5 @@
 import { v } from "convex/values";
-import { query } from "./_generated/server";
+import { query, type QueryCtx } from "./_generated/server";
 import type { Doc } from "./_generated/dataModel";
 import { loreKind } from "./schema";
 
@@ -47,16 +47,27 @@ export const trending = query({
   },
 });
 
+async function findEntry(ctx: QueryCtx, slug: string) {
+  const entry = await ctx.db.query("loreEntries").withIndex("by_slug", (q) => q.eq("slug", slug)).unique();
+  if (entry) {
+    return entry;
+  }
+  const redirect = await ctx.db.query("loreRedirects").withIndex("by_from", (q) => q.eq("fromSlug", slug)).unique();
+  return redirect
+    ? await ctx.db.query("loreEntries").withIndex("by_slug", (q) => q.eq("slug", redirect.toSlug)).unique()
+    : null;
+}
+
 export const get = query({
   args: { slug: v.string() },
   handler: async (ctx, { slug }) => {
-    const entry = await ctx.db.query("loreEntries").withIndex("by_slug", (q) => q.eq("slug", slug)).unique();
+    const entry = await findEntry(ctx, slug);
     if (!entry) {
       return null;
     }
     const occurrences = await ctx.db
       .query("loreOccurrences")
-      .withIndex("by_entry_date", (q) => q.eq("entrySlug", slug))
+      .withIndex("by_entry_date", (q) => q.eq("entrySlug", entry.slug))
       .collect();
     return {
       entry: publicEntry(entry),

@@ -62,17 +62,30 @@ def without_isolated_start(archive, occurrences):
     return occurrences
 
 
+def verified_occurrences(entry, verdicts, overrides):
+    if entry["name"] in overrides.get("handVerified", []):
+        return entry["occurrences"]
+    decided = verdicts.get(f"{entry['kind']}:{entry['name']}", {})
+    return [o for o in entry["occurrences"] if decided.get(o["videoId"], True)]
+
+
+def mention_count(occurrences):
+    return sum(o.get("mentions", 1) for o in occurrences)
+
+
 def lore_entries(archive, lore_dir, kind, overrides):
     built = read(lore_dir / f"{kind}s_built.json")
     descriptions = read(lore_dir / f"{kind}s_descriptions.json")
+    verdicts_path = lore_dir / "verified.json"
+    verdicts = read(verdicts_path) if verdicts_path.exists() else {}
     entries, seen_names = [], set()
     for entry in built:
         description = descriptions.get(entry["name"], {})
         if entry["name"] in seen_names or not keep_entry(entry, description, overrides):
             continue
         seen_names.add(entry["name"])
-        occurrences = without_isolated_start(archive, entry["occurrences"])
-        count = entry["count"]
+        occurrences = without_isolated_start(archive, verified_occurrences(entry, verdicts, overrides))
+        count = mention_count(occurrences)
         common = bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
         if common and entry.get("seed"):
             continue
@@ -186,7 +199,8 @@ def export_lore(archive, root, fixer):
                     "text": fixer.fix(occurrence["text"]),
                 })
     assign_home_ranks(entries)
-    write(root / "data" / "lore.json", {"entries": entries, "occurrences": occurrences})
+    redirects = [{"fromSlug": old, "toSlug": new} for old, new in overrides.get("slugRedirects", {}).items()]
+    write(root / "data" / "lore.json", {"entries": entries, "occurrences": occurrences, "redirects": redirects})
     return entries, phrase_sources
 
 

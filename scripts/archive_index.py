@@ -1,7 +1,10 @@
 import json
 import re
 import unicodedata
+from collections import Counter
 from pathlib import Path
+
+WORD = re.compile(r"[0-9A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]+")
 
 
 def fold(text):
@@ -21,6 +24,19 @@ class Archive:
             self.segments[transcript["id"]] = [
                 {**segment, "folded": fold(segment["text"])} for segment in transcript["segments"]
             ]
+
+    def capitalized_share(self, word):
+        if not hasattr(self, "_capitalized"):
+            self._capitalized, self._total = Counter(), Counter()
+            for segments in self.segments.values():
+                for segment in segments:
+                    for token in WORD.findall(segment["text"]):
+                        key = fold(token).strip()
+                        self._total[key] += 1
+                        if token[0].isupper():
+                            self._capitalized[key] += 1
+        key = fold(word).strip()
+        return self._capitalized[key] / self._total[key] if self._total[key] else 0.0
 
     def ref(self, video_id):
         row = self.episodes[video_id]

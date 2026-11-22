@@ -4,6 +4,8 @@ from pathlib import Path
 
 from archive_index import Archive, fold
 
+MIN_SINGLE_WORD_ALIAS = 6
+MIN_PROPER_SHARE = 0.8
 GENERIC_FACTOR = 3
 GENERIC_SLACK = 20
 EVIDENCE_OCCURRENCES = 4
@@ -22,8 +24,19 @@ def outline_texts(outline):
     return [*outline["running_jokes"], *topics, outline["summary"]]
 
 
+def is_searchable(archive, alias):
+    words = alias.split()
+    if len(words) > 1:
+        return True
+    return len(alias) >= MIN_SINGLE_WORD_ALIAS and archive.capitalized_share(alias) >= MIN_PROPER_SHARE
+
+
+def searchable_aliases(archive, entry):
+    return [alias for alias in dict.fromkeys([entry["name"], *entry["aliases"]]) if is_searchable(archive, alias)]
+
+
 def seed_outline_episodes(archive, entry):
-    needles = [fold(alias) for alias in [entry["name"], *entry["aliases"]]]
+    needles = [fold(alias) for alias in searchable_aliases(archive, entry)]
     texts = {}
     for video_id, outline in archive.outlines.items():
         match = next((text for text in outline_texts(outline) if any(needle in fold(text) for needle in needles)), None)
@@ -61,7 +74,7 @@ def topic_seconds(archive, video_id, aliases):
 
 def build_occurrences(archive, entry, candidates):
     from_outlines = outline_episodes(entry, candidates) if "groups" in entry else seed_outline_episodes(archive, entry)
-    aliases = list(dict.fromkeys([entry["name"], *entry["aliases"]]))
+    aliases = searchable_aliases(archive, entry)
     hits_by_alias = {alias: archive.phrase_hits(alias) for alias in aliases}
     occurrences = {}
     mentions = 0
@@ -73,14 +86,16 @@ def build_occurrences(archive, entry, candidates):
             mentions += len(segments)
             first = segments[0]
             current = occurrences.get(video_id)
+            earlier_mentions = current["mentions"] if current else 0
             if current is None or (current["startSeconds"] or 0) > first["start_seconds"]:
                 occurrences[video_id] = {"videoId": video_id, "startSeconds": round(first["start_seconds"]), "text": first["text"][:400], "source": "transcript"}
+            occurrences[video_id]["mentions"] = earlier_mentions + len(segments)
     for video_id, text in from_outlines.items():
         if video_id in occurrences:
             occurrences[video_id].update({"text": text, "source": "outline"})
         else:
             seconds = topic_seconds(archive, video_id, aliases)
-            occurrences[video_id] = {"videoId": video_id, "startSeconds": seconds, "text": text, "source": "outline"}
+            occurrences[video_id] = {"videoId": video_id, "startSeconds": seconds, "text": text, "source": "outline", "mentions": 1}
             mentions += 1
     ordered = sorted(occurrences.values(), key=lambda o: (archive.date(o["videoId"]), o["videoId"]))
     return ordered, max(mentions, len(ordered))
@@ -140,6 +155,8 @@ def main():
     built = []
     for entry in entries:
         occurrences, count = occurrences_for(archive, entry, candidates, mode)
+        if not occurrences:
+            continue
         built.append({
             "name": entry["name"],
             "aliases": entry["aliases"],

@@ -88,6 +88,11 @@ export default defineSchema({
     .index("by_kind_rank", ["kind", "rank"])
     .index("by_kind_home_rank", ["kind", "homeRank"]),
 
+  loreRedirects: defineTable({
+    fromSlug: v.string(),
+    toSlug: v.string(),
+  }).index("by_from", ["fromSlug"]),
+
   loreOccurrences: defineTable({
     entrySlug: v.string(),
     videoId: v.string(),
