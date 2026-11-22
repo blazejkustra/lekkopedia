@@ -117,8 +117,8 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 .play-button:hover { filter: brightness(1.08); }
 .play-button.is-current { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }
 .menu-button { border: 1px solid var(--line); background: none; border-radius: 999px; padding: 6px 14px; font-size: 14px; }
-.games-dropdown { position: relative; }
-.games-panel { position: absolute; right: 0; top: calc(100% + 10px); width: min(340px, calc(100vw - 2 * var(--gutter))); background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 6px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12); z-index: 20; }
+.games-panel-frame { position: absolute; left: 0; right: 0; top: 100%; z-index: 20; padding: 8px var(--gutter) 0; pointer-events: none; }
+.games-panel { max-width: 1120px; margin: 0 auto; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 6px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14); pointer-events: auto; }
 .game-list { list-style: none; margin: 0; padding: 0; }
 .game-list a { display: grid; gap: 2px; padding: 10px 12px; border-radius: 10px; }
 .game-list a:hover { background: var(--panel); color: inherit; }
@@ -451,6 +451,8 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 .quiz-verdict.is-wrong { color: var(--bad); }
 
 @media (min-width: 1080px) {
+  .games-panel-frame { max-width: 1120px; margin: 0 auto; }
+  .games-panel { width: 340px; margin: 0 0 0 auto; }
   .topbar-links { display: flex; }
   .menu-button { display: none; }
   .mobile-menu { display: none; }
@@ -559,3 +561,24 @@ html, body { overflow-x: clip; }
 .moderation-error { display: grid; gap: 10px; justify-items: start; }
 .moderation-error p { margin: 0; }
 .is-hidden { display: none; }
+.mobile-menu .topbar-stats { display: block; margin-top: 16px; }
+
+button, .play-button, .menu-button, .chips > *, .segmented button, .teaser-cta { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+a { -webkit-tap-highlight-color: rgba(125, 98, 0, 0.12); }
+
+@media (pointer: coarse) {
+  .play-button, .menu-button, .show-more, .link-button { min-height: 44px; }
+  .play-button, .menu-button { padding: 10px 16px; }
+  .brand { display: inline-flex; align-items: center; min-height: 44px; }
+  .chips > *, .segmented button { min-height: 44px; display: inline-flex; align-items: center; }
+  .footer-group li a { padding: 12px 0; }
+  .crumbs a, .row-meta a, .chlopa-origin a, .results-head a, .section-head a, .episode-meta a, .lore-chip a { display: inline-flex; align-items: center; min-height: 44px; }
+  .mode-switch a, .tabs button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+  .follow { min-height: 44px; }
+  .transcript-body .time, .reading-chapter .time, .lore-chip .time { padding: 14px 10px; margin: -14px -10px; }
+  .lore-chip { min-height: 44px; padding-top: 0; padding-bottom: 0; }
+  .topics button, .hit-moments a, .game-list a, .mobile-sections a { min-height: 44px; }
+  .strip { height: 44px; margin-top: 4px; margin-bottom: 4px; }
+  .strip button, .strip button:hover { height: 44px; min-width: 6px; padding-top: 28px; background-clip: content-box; }
+  .strip button.is-active { height: 44px; padding-top: 16px; }
+}

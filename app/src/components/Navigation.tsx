@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useGamePool, useSoundboard } from "../data/content.ts";
 import { countLabel } from "../lib/format.ts";
 import { Link, paths, useRoute } from "../lib/router.tsx";
@@ -43,6 +43,8 @@ function isCurrent(href: string, current: string) {
   return path === "/" ? current === "/" : current === path || current.startsWith(`${path}/`);
 }
 
+type Panel = "games" | "menu" | null;
+
 function useCloseOnEscape(open: boolean, close: () => void) {
   useEffect(() => {
     if (!open) {
@@ -58,19 +60,27 @@ function useCloseOnEscape(open: boolean, close: () => void) {
   }, [open, close]);
 }
 
-function useCloseOnOutsideClick(ref: React.RefObject<HTMLElement | null>, open: boolean, close: () => void) {
+function useCloseOnOutsideTap(ref: React.RefObject<HTMLElement | null>, open: boolean, close: () => void) {
   useEffect(() => {
     if (!open) {
       return;
     }
-    const onClick = (event: MouseEvent) => {
+    const onPointer = (event: PointerEvent) => {
       if (ref.current && !ref.current.contains(event.target as Node)) {
         close();
       }
     };
-    document.addEventListener("mousedown", onClick);
-    return () => document.removeEventListener("mousedown", onClick);
+    document.addEventListener("pointerdown", onPointer);
+    return () => document.removeEventListener("pointerdown", onPointer);
   }, [ref, open, close]);
+}
+
+function useCloseOnRouteChange(close: () => void) {
+  const route = useRoute();
+  const location = `${window.location.pathname}${window.location.search}`;
+  useEffect(() => {
+    close();
+  }, [route, location, close]);
 }
 
 function GameList({ games, onPick }: { games: NavItem[]; onPick: () => void }) {
@@ -88,38 +98,10 @@ function GameList({ games, onPick }: { games: NavItem[]; onPick: () => void }) {
   );
 }
 
-function GamesDropdown({ current }: { current: string }) {
-  const [open, setOpen] = useState(false);
-  const games = useGames();
-  const ref = useRef<HTMLDivElement>(null);
-  const close = () => setOpen(false);
-  useCloseOnEscape(open, close);
-  useCloseOnOutsideClick(ref, open, close);
-  const active = games.some((game) => isCurrent(game.href, current));
-  return (
-    <div className="games-dropdown" ref={ref}>
-      <button
-        type="button"
-        className={active ? "play-button is-current" : "play-button"}
-        aria-expanded={open}
-        aria-haspopup="true"
-        onClick={() => setOpen(!open)}
-      >
-        Zagraj
-      </button>
-      {open && (
-        <div className="games-panel">
-          <GameList games={games} onPick={close} />
-        </div>
-      )}
-    </div>
-  );
-}
-
 function MobileMenu({ current, onPick }: { current: string; onPick: () => void }) {
   const games = useGames();
   return (
-    <div className="mobile-menu">
+    <div className="mobile-menu" id="menu-panel">
       <ul className="mobile-sections">
         {SECTIONS.map((item) => (
           <li key={item.href}>
@@ -131,6 +113,7 @@ function MobileMenu({ current, onPick }: { current: string; onPick: () => void }
       </ul>
       <h2 className="mobile-games-title">Zagraj</h2>
       <GameList games={games} onPick={onPick} />
+      <ArchiveCount />
     </div>
   );
 }
@@ -144,12 +127,18 @@ function ArchiveCount() {
 }
 
 export function TopBar() {
-  const [open, setOpen] = useState(false);
+  const [panel, setPanel] = useState<Panel>(null);
+  const games = useGames();
   const current = useCurrentPath();
-  const close = () => setOpen(false);
-  useCloseOnEscape(open, close);
+  const ref = useRef<HTMLElement>(null);
+  const close = useCallback(() => setPanel(null), []);
+  const toggle = (next: Exclude<Panel, null>) => setPanel((open) => (open === next ? null : next));
+  useCloseOnEscape(panel !== null, close);
+  useCloseOnOutsideTap(ref, panel !== null, close);
+  useCloseOnRouteChange(close);
+  const gamesActive = games.some((game) => isCurrent(game.href, current));
   return (
-    <header className="topbar">
+    <header className="topbar" ref={ref}>
       <div className="topbar-row">
         <Link className="brand" href={paths.home()} onClick={close}>
           lekkopedia
@@ -163,13 +152,28 @@ export function TopBar() {
         </nav>
         <div className="topbar-end">
           <ArchiveCount />
-          <GamesDropdown current={current} />
-          <button type="button" className="menu-button" aria-expanded={open} onClick={() => setOpen(!open)}>
-            {open ? "Zamknij" : "Menu"}
+          <button
+            type="button"
+            className={gamesActive ? "play-button is-current" : "play-button"}
+            aria-expanded={panel === "games"}
+            aria-controls="games-panel"
+            onClick={() => toggle("games")}
+          >
+            Zagraj
+          </button>
+          <button type="button" className="menu-button" aria-expanded={panel === "menu"} aria-controls="menu-panel" onClick={() => toggle("menu")}>
+            {panel === "menu" ? "Zamknij" : "Menu"}
           </button>
         </div>
       </div>
-      {open && <MobileMenu current={current} onPick={close} />}
+      {panel === "games" && (
+        <div className="games-panel-frame">
+          <div className="games-panel" id="games-panel">
+            <GameList games={games} onPick={close} />
+          </div>
+        </div>
+      )}
+      {panel === "menu" && <MobileMenu current={current} onPick={close} />}
     </header>
   );
 }
