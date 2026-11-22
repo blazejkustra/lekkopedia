@@ -3,7 +3,7 @@ import { Thumb } from "../components/Thumb.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
 import { useLatestEpisodes } from "../data/archive.ts";
 import { useLoreFeatured } from "../data/lore.ts";
-import { useNextEpisodeEstimate } from "../data/planned.ts";
+import { useNextEpisodeEstimate } from "../data/content.ts";
 import type { NextEpisodeEstimate } from "../data/types.ts";
 import { formatAgo, formatDate, formatTimestamp, splitDuration } from "../lib/format.ts";
 import { tierName } from "../lib/lore.ts";
@@ -28,8 +28,23 @@ function scheduleLabel(estimate: NextEpisodeEstimate) {
   return `zwykle ${daysLabel}, ${estimate.typicalTime}`;
 }
 
+const DAY_MS = 86_400_000;
+const LATE_WINDOW_MS = 6 * 3_600_000;
+
+function nextSlot(estimate: NextEpisodeEstimate, now: number) {
+  if (estimate.nextAt === null || now <= estimate.nextAt + LATE_WINDOW_MS) {
+    return estimate.nextAt;
+  }
+  let slot = estimate.nextAt;
+  while (slot <= now || !estimate.weekdays.includes(new Date(slot).getDay())) {
+    slot += DAY_MS;
+  }
+  return slot;
+}
+
 function isOverdue(estimate: NextEpisodeEstimate, now: number) {
-  return estimate.nextAt !== null && estimate.nextAt <= now && estimate.latest.publishedAt < estimate.nextAt;
+  const slot = nextSlot(estimate, now);
+  return slot !== null && slot <= now && estimate.latest.publishedAt < slot;
 }
 
 function CountdownUnit({ value, label }: { value: number; label: string }) {
@@ -65,7 +80,7 @@ function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: nu
   return (
     <div className="hero-next">
       <p className="hero-headline">Jak Karol kliknie „Opublikuj”</p>
-      {estimate.nextAt !== null && <Countdown target={estimate.nextAt} now={now} />}
+      {nextSlot(estimate, now) !== null && <Countdown target={nextSlot(estimate, now) ?? now} now={now} />}
       <p className="hero-schedule">{scheduleLabel(estimate)}</p>
     </div>
   );
@@ -74,8 +89,11 @@ function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: nu
 function Hero() {
   const estimate = useNextEpisodeEstimate();
   const now = useNow(1000);
-  if (!estimate) {
+  if (estimate === undefined) {
     return <section className="hero hero-loading" />;
+  }
+  if (estimate === null) {
+    return null;
   }
   const { latest } = estimate;
   return (

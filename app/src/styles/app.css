@@ -341,7 +341,7 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 .vault-gallery figure { margin: 0; }
 .vault-gallery img { width: 100%; display: block; border-radius: 10px; }
 .vault-gallery figcaption { padding: 6px 2px; font-size: 14px; }
-.vault-form { display: grid; gap: 14px; align-content: start; background: var(--panel); border-radius: 16px; padding: 18px; }
+.vault-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-content: start; min-width: 0; background: var(--panel); border-radius: 16px; padding: 18px; }
 .vault-form h2 { font-size: 22px; }
 .vault-form > p { margin: 0; }
 .dropzone { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 150px; border: 2px dashed var(--strip); border-radius: 12px; padding: 16px; background: var(--bg); color: var(--dim); }
@@ -350,7 +350,7 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 .dropzone img { max-height: 220px; max-width: 100%; border-radius: 8px; }
 .field { display: grid; gap: 4px; border: 0; padding: 0; margin: 0; font-size: 14px; }
 .field legend { padding: 0; margin-bottom: 4px; }
-.field input, .field select { border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 9px 12px; font-size: 16px; }
+.field input, .field select { width: 100%; min-width: 0; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 9px 12px; font-size: 16px; }
 .field .segmented { margin: 0; }
 .check { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; }
 .check input { margin-top: 4px; accent-color: var(--accent); }
@@ -385,7 +385,7 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
   .hl-board { grid-template-columns: 1fr 240px 1fr; align-items: start; }
   .pad, .pad-small { flex-basis: calc(25% - 10px); }
   .pad-wide { flex-basis: calc(50% - 10px); }
-  .vault-layout { grid-template-columns: minmax(0, 1fr) 360px; align-items: start; }
+  .vault-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); align-items: start; }
   .vault-gallery { columns: 3 200px; }
   .appearances { grid-template-columns: 1fr 1fr; }
   .appearance { grid-template-columns: 112px 1fr; }
@@ -412,3 +412,12 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 .tier-count { font-family: var(--mono); font-size: 12px; font-weight: 400; }
 .show-more { margin-top: 10px; border: 1px solid var(--line); background: none; border-radius: 999px; padding: 6px 14px; font-size: 14px; }
 .show-more:hover { border-color: var(--accent); color: var(--accent); }
+
+.phrase-years { display: flex; align-items: flex-end; gap: 3px; height: 120px; margin: 16px 0 28px; border-bottom: 1px solid var(--line); }
+.phrase-year { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; position: relative; }
+.phrase-year span { width: 100%; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 1px; }
+.phrase-year small { font-family: var(--mono); font-size: 9px; color: var(--dim); margin-bottom: 2px; }
+.phrase-year strong { position: absolute; bottom: -18px; font-family: var(--mono); font-size: 10px; font-weight: 400; color: var(--dim); }
+.event-more { list-style: none; margin: 6px 0 0; padding: 0; font-size: 14px; }
+.event-more li { padding: 2px 0; }
+.event-more a { color: var(--accent); }

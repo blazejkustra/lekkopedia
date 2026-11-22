@@ -25,3 +25,8 @@ export function shuffled<T>(items: T[], random: () => number = Math.random) {
 export function newSeed() {
   return Math.floor(Math.random() * 1_000_000_000);
 }
+
+export function querySeed(seed: number, index = 0) {
+  const value = Math.sin(seed * 12.9898 + index * 78.233) * 43758.5453;
+  return value - Math.floor(value);
+}

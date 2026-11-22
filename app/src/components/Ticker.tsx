@@ -1,5 +1,6 @@
 import { useMemo } from "react";
-import { useQuoteSample } from "../data/planned.ts";
+import { useQuoteSample } from "../data/content.ts";
+import { querySeed } from "../lib/random.ts";
 import { Link, paths } from "../lib/router.tsx";
 
 const QUOTE_COUNT = 24;
@@ -10,7 +11,7 @@ function daySeed() {
 }
 
 export function Ticker() {
-  const seed = useMemo(daySeed, []);
+  const seed = useMemo(() => querySeed(daySeed()), []);
   const quotes = useQuoteSample(QUOTE_COUNT, seed, true);
   if (!quotes || quotes.length === 0) {
     return <div className="ticker ticker-empty" aria-hidden="true" />;

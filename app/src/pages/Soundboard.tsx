@@ -1,13 +1,9 @@
 import { useRef, useState } from "react";
-import { useSoundboard, useSoundboardPreview } from "../data/planned.ts";
+import { useSoundboard } from "../data/content.ts";
 import type { SoundClip } from "../data/types.ts";
 import { formatTimestamp } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";
 import { NotFound } from "./NotFound.tsx";
-
-function isPreviewRequested() {
-  return import.meta.env.DEV && new URLSearchParams(window.location.search).has("podglad");
-}
 
 function youtubeClipUrl(clip: SoundClip) {
   const start = Math.floor(clip.startSeconds);
@@ -44,13 +40,12 @@ function padSize(label: string) {
   return label.length < 14 ? "pad pad-small" : "pad";
 }
 
-function Board({ clips, preview }: { clips: SoundClip[]; preview: boolean }) {
+function Board({ clips }: { clips: SoundClip[] }) {
   const { playing, play, stop } = useClipPlayer();
   return (
     <div className="page">
       <h1>Soundboard</h1>
       <p className="lead">Kliknij i odtwórz. Każdy dźwięk prowadzi też do swojego momentu w odcinku.</p>
-      {preview && <p className="notice">Podgląd. Klipy grają z YouTube, a strona jest ukryta, dopóki prowadzący się nie zgodzą.</p>}
       <div className="pads">
         {clips.map((clip) => (
           <div key={clip._id} className={playing?._id === clip._id ? `${padSize(clip.label)} is-playing` : padSize(clip.label)}>
@@ -72,13 +67,8 @@ function Board({ clips, preview }: { clips: SoundClip[]; preview: boolean }) {
 
 export function Soundboard() {
   const clips = useSoundboard();
-  const previewRequested = isPreviewRequested();
-  const preview = useSoundboardPreview();
-  if (clips && clips.length > 0) {
-    return <Board clips={clips} preview={false} />;
+  if (clips === undefined) {
+    return null;
   }
-  if (previewRequested && preview) {
-    return <Board clips={preview} preview />;
-  }
-  return clips ? <NotFound /> : null;
+  return clips.length > 0 ? <Board clips={clips} /> : <NotFound />;
 }

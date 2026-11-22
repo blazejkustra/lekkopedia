@@ -5,7 +5,7 @@ export type NextEpisodeEstimate = {
   nextAt: number | null;
   weekdays: number[];
   typicalTime: string;
-  confidence: "high" | "medium" | "low";
+  confidence: string;
   sampleSize: number;
 };
 
@@ -52,6 +52,7 @@ export type TimelineEvent = {
   title: string;
   description: string;
   episode?: EpisodeRef;
+  moments?: Array<{ episode: EpisodeRef; startSeconds: number | null }>;
   uncertain: boolean;
 };
 
@@ -83,7 +84,7 @@ export type VaultKind = "meme" | "fanart";
 
 export type VaultItem = {
   _id: string;
-  url: string;
+  url: string | null;
   title: string;
   kind: VaultKind;
   author?: string;
@@ -102,4 +103,4 @@ export type FaqEntry = {
   moreSources?: Array<{ url: string; title: string }>;
 };
 
-export type GameEpisode = EpisodeRef & { viewCount: number; publishedAt: number | null };
+export type GameEpisode = { videoId: string; title: string; number: number | null; date: string; viewCount: number };

@@ -1,13 +1,14 @@
-import { useFaq } from "../data/planned.ts";
+import { useFaq } from "../data/content.ts";
 import type { FaqEntry } from "../data/types.ts";
 import { Link, paths } from "../lib/router.tsx";
 
-const YOUTUBE_MOMENT = /^https:\/\/youtu\.be\/([\w-]+)\?t=(\d+)$/;
+const SHORT_LINK = /^https:\/\/youtu\.be\/([\w-]+)(?:\?t=(\d+))?$/;
+const WATCH_LINK = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]+)(?:&t=(\d+)s?)?$/;
 
 function internalHref(url: string) {
-  const moment = url.match(YOUTUBE_MOMENT);
+  const moment = url.match(SHORT_LINK) ?? url.match(WATCH_LINK);
   if (moment) {
-    return paths.episode(moment[1], Number(moment[2]));
+    return paths.episode(moment[1], moment[2] === undefined ? null : Number(moment[2]));
   }
   return url.startsWith("/") ? url : null;
 }

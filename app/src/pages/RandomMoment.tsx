@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from "react";
 import { Player } from "../components/Player.tsx";
 import { useEpisode } from "../data/archive.ts";
-import { useGamePool } from "../data/planned.ts";
+import { useGamePool } from "../data/content.ts";
 import { formatDate, formatTimestamp } from "../lib/format.ts";
 import { newSeed, pick, seededRandom } from "../lib/random.ts";
 import { Link, paths } from "../lib/router.tsx";

@@ -1,9 +1,9 @@
 import { useMemo, useState } from "react";
 import { useLoreList } from "../data/lore.ts";
-import { useGamePool, useQuizQuote } from "../data/planned.ts";
+import { useGamePool, useQuizQuote } from "../data/content.ts";
 import type { EpisodeRef, GameEpisode, LoreEntry, QuizQuote } from "../data/types.ts";
 import { formatDate } from "../lib/format.ts";
-import { newSeed, pick, seededRandom, shuffled } from "../lib/random.ts";
+import { newSeed, pick, querySeed, seededRandom, shuffled } from "../lib/random.ts";
 import { Link, paths } from "../lib/router.tsx";
 
 const QUESTION_COUNT = 10;
@@ -46,7 +46,7 @@ function ageQuestion(pool: GameEpisode[], random: () => number): Question {
 }
 
 function useQuestion(index: number, seed: number) {
-  const quiz = useQuizQuote(seed + index);
+  const quiz = useQuizQuote(querySeed(seed, index));
   const pool = useGamePool();
   const lore = useLoreList("joke");
   return useMemo(() => {

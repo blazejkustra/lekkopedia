@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { useSoundboard } from "../data/planned.ts";
+import { useSoundboard } from "../data/content.ts";
 import { ARCHIVE_STATS } from "../lib/lore.ts";
 import { Link, paths } from "../lib/router.tsx";
 import { useTheme, type Theme } from "../lib/theme.ts";

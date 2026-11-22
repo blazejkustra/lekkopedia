@@ -1,7 +1,7 @@
 import { useEffect, useState, type DragEvent, type FormEvent } from "react";
 import { ChlopaNieMa } from "../components/ChlopaNieMa.tsx";
 import { useLoreList } from "../data/lore.ts";
-import { useVaultApproved, useVaultSubmit } from "../data/planned.ts";
+import { useVaultApproved, useVaultSubmit } from "../data/content.ts";
 import type { VaultItem, VaultKind } from "../data/types.ts";
 import { formatDate } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";
@@ -42,10 +42,14 @@ function usePreviewUrl(file: File | null) {
   return url;
 }
 
+function hasImage(item: VaultItem): item is VaultItem & { url: string } {
+  return item.url !== null;
+}
+
 function Gallery({ items }: { items: VaultItem[] }) {
   return (
     <ul className="vault-gallery">
-      {items.map((item) => (
+      {items.filter(hasImage).map((item) => (
         <li key={item._id}>
           <figure>
             <img src={item.url} alt={item.title} loading="lazy" />

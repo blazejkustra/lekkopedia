@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Thumb } from "../components/Thumb.tsx";
-import { useGamePool } from "../data/planned.ts";
+import { useGamePool } from "../data/content.ts";
 import type { GameEpisode } from "../data/types.ts";
 import { formatNumber } from "../lib/format.ts";
 import { pick } from "../lib/random.ts";

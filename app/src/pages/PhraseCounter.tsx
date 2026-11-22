@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { ChlopaNieMa } from "../components/ChlopaNieMa.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
 import { useDebounced } from "../data/archive.ts";
-import { usePhraseCount, usePhrasesTop } from "../data/planned.ts";
+import { usePhraseCount, usePhrasesTop } from "../data/content.ts";
 import type { PhraseStat } from "../data/types.ts";
 import { countLabel, episodesLabel, formatNumber } from "../lib/format.ts";
 import { Link, navigate, paths } from "../lib/router.tsx";
@@ -24,8 +24,30 @@ function Sparkline({ byYear }: { byYear: PhraseStat["byYear"] }) {
   );
 }
 
-function CountResult({ phrase }: { phrase: string }) {
+function YearChart({ byYear }: { byYear: PhraseStat["byYear"] }) {
+  const max = Math.max(1, ...byYear.map((item) => item.count));
+  const counts = new Map(byYear.map((item) => [item.year, item.count]));
+  const years = Array.from({ length: new Date().getFullYear() - 2010 }, (_, index) => 2011 + index);
+  return (
+    <div className="phrase-years" role="img" aria-label="Ile razy padło w kolejnych latach">
+      {years.map((year) => (
+        <span key={year} className="phrase-year" title={`${year}: ${counts.get(year) ?? 0}`}>
+          <small>{counts.get(year) || ""}</small>
+          <span style={{ height: `${((counts.get(year) ?? 0) / max) * 100}%` }} />
+          <strong>{String(year).slice(2)}</strong>
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function foldPhrase(value: string) {
+  return value.trim().toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/\p{M}/gu, "");
+}
+
+function CountResult({ phrase, top }: { phrase: string; top: PhraseStat[] | undefined }) {
   const result = usePhraseCount(phrase);
+  const known = top?.find((item) => foldPhrase(item.phrase) === foldPhrase(phrase));
   if (!result) {
     return <p className="dim">liczę…</p>;
   }
@@ -45,6 +67,7 @@ function CountResult({ phrase }: { phrase: string }) {
       <p>
         „{result.phrase}” w {episodesLabel(result.episodeCount)}. <Link href={paths.search(phrase)}>Zobacz momenty</Link>
       </p>
+      {known ? <YearChart byYear={known.byYear} /> : <p className="row-meta">Rozkład na lata mamy dla 30 najczęstszych fraz z listy niżej.</p>}
     </div>
   );
 }
@@ -68,7 +91,7 @@ export function PhraseCounter({ initialPhrase }: { initialPhrase: string }) {
       <h1>Ile razy padło…</h1>
       <p className="lead">Wpisz frazę, policzymy ją w transkrypcjach wszystkich odcinków.</p>
       <SearchBox value={phrase} onChange={setPhrase} placeholder="na przykład: okej" />
-      {debounced.trim().length >= 2 && <CountResult phrase={debounced.trim()} />}
+      {debounced.trim().length >= 2 && <CountResult phrase={debounced.trim()} top={top} />}
       <h2 className="label">Najczęstsze</h2>
       <ol className="phrase-list">
         {[...(top ?? [])].sort((a, b) => b.count - a.count).map((item) => (

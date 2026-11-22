@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { ChlopaNieMa } from "../components/ChlopaNieMa.tsx";
 import { Thumb } from "../components/Thumb.tsx";
-import { usePeopleList, usePerson } from "../data/planned.ts";
+import { usePeopleList, usePerson } from "../data/content.ts";
 import type { Appearance, Person, PersonRole } from "../data/types.ts";
 import { episodesLabel, formatDate, formatTimestamp } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";

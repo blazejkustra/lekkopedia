@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Thumb } from "../components/Thumb.tsx";
-import { useGamePool, useTimeline } from "../data/planned.ts";
+import { useGamePool, useTimeline } from "../data/content.ts";
 import type { GameEpisode, TimelineEvent } from "../data/types.ts";
 import { episodesLabel, formatDate } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";
@@ -36,7 +36,30 @@ function eventDate(event: TimelineEvent) {
   return event.endDate ? `${formatDate(event.date)} do ${formatDate(event.endDate)}` : formatDate(event.date);
 }
 
+type Moment = NonNullable<TimelineEvent["moments"]>[number];
+
+function eventMoments(event: TimelineEvent): Moment[] {
+  if (event.moments && event.moments.length > 0) {
+    return event.moments;
+  }
+  return event.episode ? [{ episode: event.episode, startSeconds: null }] : [];
+}
+
+function MomentLinks({ moments }: { moments: Moment[] }) {
+  return (
+    <ul className="event-more">
+      {moments.map((moment) => (
+        <li key={`${moment.episode.videoId}-${moment.startSeconds}`}>
+          <Link href={paths.episode(moment.episode.videoId, moment.startSeconds)}>{moment.episode.title}</Link>
+          <span className="dim"> · {formatDate(moment.episode.date)}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function EventRow({ event }: { event: TimelineEvent }) {
+  const [main, ...more] = eventMoments(event);
   return (
     <li className={`event event-${event.kind}`}>
       <span className="event-date">{eventDate(event)}</span>
@@ -45,14 +68,15 @@ function EventRow({ event }: { event: TimelineEvent }) {
           {event.title}
           {event.uncertain && <span className="dim"> (niepewne)</span>}
         </p>
-        {event.episode ? (
-          <Link className="event-episode" href={paths.episode(event.episode.videoId)}>
-            <Thumb videoId={event.episode.videoId} title={event.episode.title} />
+        {main ? (
+          <Link className="event-episode" href={paths.episode(main.episode.videoId, main.startSeconds)}>
+            <Thumb videoId={main.episode.videoId} title={main.episode.title} />
             <span className="row-text">{event.description}</span>
           </Link>
         ) : (
           <p className="row-text">{event.description}</p>
         )}
+        {more.length > 0 && <MomentLinks moments={more} />}
       </div>
     </li>
   );
