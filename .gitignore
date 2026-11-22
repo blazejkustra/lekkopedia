@@ -11,3 +11,4 @@ transcripts/
 meta/rest/
 meta/whisper2/
 meta/*.bak
+.wrangler/

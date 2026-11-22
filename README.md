@@ -40,3 +40,21 @@ npm run import -- --force          # rewrite all transcript segments
 ```
 
 The importer needs `IMPORT_SECRET` in `app/.env.local` and the same value on the deployment (`npx convex env set IMPORT_SECRET <value>`).
+
+## Deploy
+
+Live at https://lekkopedia.blazejkustra.com: static assets on Cloudflare Workers (`app/wrangler.jsonc`), data on the production Convex deployment.
+
+```
+cd app
+npx convex deploy                  # functions to the prod deployment
+npm run build                      # uses VITE_CONVEX_URL from .env.production
+npx wrangler deploy                # uploads dist/ and binds the custom domain
+```
+
+Import into prod by exporting the prod values before running the importer, since they take precedence over `app/.env.local`:
+
+```
+set -a; . ./.env.prod.local; set +a   # VITE_CONVEX_URL and IMPORT_SECRET for prod, not committed
+npm run import
+```
