@@ -130,14 +130,18 @@ export default defineSchema({
     description: v.string(),
     episode: v.optional(episodeRef),
     uncertain: v.boolean(),
+    moments: v.optional(v.array(v.object({ episode: episodeRef, startSeconds: v.number() }))),
   }).index("by_date", ["date"]),
 
   quotes: defineTable({
     text: v.string(),
     episode: episodeRef,
     startSeconds: v.number(),
+    recent: v.boolean(),
     rand: v.number(),
-  }).index("by_rand", ["rand"]),
+  })
+    .index("by_rand", ["rand"])
+    .index("by_recent_rand", ["recent", "rand"]),
 
   phrases: defineTable({
     slug: v.string(),
@@ -184,6 +188,7 @@ export default defineSchema({
     answer: v.string(),
     sourceUrl: v.string(),
     sourceTitle: v.string(),
+    moreSources: v.optional(v.array(v.object({ url: v.string(), title: v.string() }))),
     order: v.number(),
   }).index("by_order", ["order"]),
 });

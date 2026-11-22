@@ -10,11 +10,15 @@ from archive_index import Archive, fold
 TIER_FLOORS = [(31, 5), (16, 4), (8, 3), (4, 2), (2, 1)]
 MIN_EPISODES = {"joke": 2, "topic": 4}
 TOP_PHRASES = 30
+PHRASE_CANDIDATES = 120
+ISOLATED_GAP_DAYS = 730
+ISOLATED_MAX_COUNT = 3
+ISOLATED_MAX_SHARE = 0.15
 MIN_GAP_DAYS = 40
 RECENT_DAYS = 365
 CLASSIC_DAYS = 3 * 365
 HOME_WEIGHTS = {"recent": 3.0, "lastThreeYears": 1.0, "allTime": 0.25}
-GAPS_SINCE = "2017-06-01"
+GAPS_SINCE = "2019-08-06"
 
 
 def slugify(text):
@@ -34,20 +38,39 @@ def write(path, value):
 
 
 def keep_entry(entry, description, overrides):
-    if entry["name"] in overrides["drop"] or description.get("drop"):
+    dropped_topic = entry["kind"] == "topic" and entry["name"] in overrides.get("dropTopics", [])
+    if entry["name"] in overrides["drop"] or dropped_topic or description.get("drop"):
         return False
     return not description.get("private") or entry["name"] in overrides["keep"]
 
 
-def lore_entries(lore_dir, kind, overrides):
+def isolated_prefix_length(archive, occurrences):
+    dates = [date.fromisoformat(archive.date(o["videoId"])) for o in occurrences]
+    for index in range(1, len(dates)):
+        if (dates[index] - dates[index - 1]).days > ISOLATED_GAP_DAYS:
+            small = index <= ISOLATED_MAX_COUNT and index <= len(dates) * ISOLATED_MAX_SHARE
+            return index if small else 0
+    return 0
+
+
+def without_isolated_start(archive, occurrences):
+    cut = isolated_prefix_length(archive, occurrences)
+    while cut:
+        occurrences = occurrences[cut:]
+        cut = isolated_prefix_length(archive, occurrences)
+    return occurrences
+
+
+def lore_entries(archive, lore_dir, kind, overrides):
     built = read(lore_dir / f"{kind}s_built.json")
     descriptions = read(lore_dir / f"{kind}s_descriptions.json")
-    entries = []
+    entries, seen_names = [], set()
     for entry in built:
         description = descriptions.get(entry["name"], {})
-        if not keep_entry(entry, description, overrides):
+        if entry["name"] in seen_names or not keep_entry(entry, description, overrides):
             continue
-        occurrences = entry["occurrences"]
+        seen_names.add(entry["name"])
+        occurrences = without_isolated_start(archive, entry["occurrences"])
         count = entry["count"]
         common = bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
         if common and entry.get("seed"):
@@ -69,6 +92,20 @@ def lore_entries(lore_dir, kind, overrides):
         })
     entries.sort(key=lambda e: (-len(e["occurrences"]), -e["count"], e["name"]))
     return entries
+
+
+def apply_entry_override(archive, entry, override):
+    since = override.get("since", "")
+    occurrences = [o for o in entry["occurrences"] if archive.date(o["videoId"]) >= since]
+    first = override.get("first")
+    if first:
+        occurrences = [o for o in occurrences if o["videoId"] != first["videoId"]]
+        occurrences.insert(0, {"videoId": first["videoId"], "startSeconds": first["startSeconds"], "text": entry["name"], "source": "outline"})
+    entry["occurrences"] = sorted(occurrences, key=lambda o: (archive.date(o["videoId"]), o["videoId"]))
+    if since:
+        entry["count"] = len(occurrences)
+    for field in ("description", "origin"):
+        entry[field] = override.get(field, entry[field])
 
 
 def unique_slug(name, kind, taken):
@@ -110,7 +147,12 @@ def export_lore(archive, root):
     latest = latest_archive_date(archive)
     entries, occurrences, phrase_sources = [], [], []
     for kind in ("joke", "topic"):
-        for rank, entry in enumerate(lore_entries(lore_dir, kind, overrides), start=1):
+        kind_entries = lore_entries(archive, lore_dir, kind, overrides)
+        for entry in kind_entries:
+            if entry["name"] in overrides.get("entries", {}):
+                apply_entry_override(archive, entry, overrides["entries"][entry["name"]])
+        kind_entries.sort(key=lambda e: (-len(e["occurrences"]), -e["count"], e["name"]))
+        for rank, entry in enumerate(kind_entries, start=1):
             slug = unique_slug(entry["name"], kind, taken)
             entry["slug"] = slug
             first, last = entry["occurrences"][0], entry["occurrences"][-1]
@@ -131,7 +173,7 @@ def export_lore(archive, root):
                 "recentCount": recent_count,
                 "homeScore": home_score,
             })
-            if kind == "joke" and not entry["commonPhrase"]:
+            if kind == "joke" and not entry["commonPhrase"] and len(phrase_sources) < PHRASE_CANDIDATES:
                 phrase_sources.append(entry)
             for occurrence in entry["occurrences"]:
                 occurrences.append({
@@ -151,8 +193,13 @@ def hit_count(pair):
     return sum(len(segments) for segments in pair[1].values())
 
 
-def best_phrase(archive, entry):
-    options = [alias for alias in [entry["name"], *entry["aliases"]] if len(alias.split()) >= 2]
+def person_names(root):
+    people = read(root / "data" / "people.json")
+    return {fold(name) for person in people for name in [person["name"], *person["aliases"]]}
+
+
+def best_phrase(archive, entry, people):
+    options = [alias for alias in [entry["name"], *entry["aliases"]] if len(alias.split()) >= 2 and fold(alias) not in people]
     scored = [(alias, archive.phrase_hits(alias)) for alias in options]
     scored = [(alias, hits) for alias, hits in scored if hits]
     if not scored:
@@ -162,10 +209,17 @@ def best_phrase(archive, entry):
     return named if named and hit_count(named) * 2 >= hit_count(best) else best
 
 
+def catchphrase_sources(root, sources):
+    path = root / "meta" / "lore" / "catchphrases.json"
+    verdicts = read(path) if path.exists() else {}
+    return [entry for entry in sources if verdicts.get(entry["name"], False)]
+
+
 def export_phrases(archive, root, lore):
     rows = []
-    for entry in lore[: TOP_PHRASES * 2]:
-        found = best_phrase(archive, entry)
+    people = person_names(root)
+    for entry in catchphrase_sources(root, lore):
+        found = best_phrase(archive, entry, people)
         if not found:
             continue
         phrase, hits = found
@@ -186,12 +240,14 @@ def export_phrases(archive, root, lore):
     return rows[:TOP_PHRASES]
 
 
-def event(archive, day, kind, title, description, video_id=None, end=None, uncertain=False):
+def event(archive, day, kind, title, description, video_id=None, end=None, uncertain=False, moments=()):
     row = {"date": day, "kind": kind, "title": title, "description": description, "uncertain": uncertain}
     if end:
         row["endDate"] = end
     if video_id:
         row["episode"] = archive.ref(video_id)
+    if moments:
+        row["moments"] = [{"episode": archive.ref(video_id), "startSeconds": seconds} for video_id, seconds in moments]
     return row
 
 
@@ -214,6 +270,13 @@ def export_timeline(archive, root):
         event(archive, "2015-01-04", "notable", "Odcinek #1000", "„Ostatni odcinek”, numer 1000, kończy pierwszą erę programu.", "B2z2odlYaWg"),
         event(archive, "2015-03-11", "era", "Kto Wie Ten Wie", "Na kanale ukazują się odcinki programu Karola Paciorka Kto Wie Ten Wie, od 2016 roku także seria wywiadów.", "Fw01FTXrRuc", end="2017-08-08"),
         event(archive, "2015-03-11", "cast", "Karol Paciorek prowadzi kanał sam", "W tym okresie na kanale publikuje głównie Karol Paciorek. Wniosek z listy filmów.", end="2017-08-08", uncertain=True),
+        event(
+            archive, "2015-01-04", "gap", "Przerwa 2015-2019",
+            "Po odcinku #1000 prowadzący trochę się poróżnili i każdy poszedł w swoją stronę. Po latach wrócili razem. "
+            "Sami żartują, że zaczęli od niczego, pokłócili się, cztery lata się nie lubili i wrócili.",
+            "Dm7K1i71YVg", end="2019-08-05",
+            moments=[("Dm7K1i71YVg", 960), ("B2z2odlYaWg", 0), ("90J45-RXfRY", 0), ("U4c04hdne5I", 3)],
+        ),
         event(archive, "2018-03-15", "notable", "Film „KONIEC”", "Ostatni film przed powrotem programu. Prowadzący mówią w nim o kanale „Karol Paciorek, wcześniej Lekko Stronniczy”.", "90J45-RXfRY", uncertain=True),
         event(archive, "2019-08-05", "notable", "Powrót: #1001 „Wrócili”", "Program wraca po ponad czterech latach, numeracja startuje od #1001.", "U4c04hdne5I"),
         event(archive, "2019-08-05", "era", "Era „Lekko Stronniczy #numer”", "Tytuły mają format „temat - Lekko Stronniczy #numer”.", end="2023-06-02", uncertain=True),
@@ -221,18 +284,26 @@ def export_timeline(archive, root):
         event(archive, "2023-09-04", "era", "Tytuły bez numerów", "Od odcinka 2001 tytuły zwykle nie zawierają numeru odcinka.", "p2RsKiNYaAQ", uncertain=True),
         event(archive, "2025-09-15", "notable", "Start profilu na Patronite", "Program zaczyna zbierać wsparcie widzów na Patronite.", uncertain=True),
     ]
-    big_gaps = {"2017-08-08", "2018-03-15"}
     for previous, current, days, video_id in publication_gaps(archive):
-        title = "Przerwa w publikacji" if previous in big_gaps else "Przerwa wakacyjna" if previous[5:7] in ("06", "07") else "Przerwa w publikacji"
+        title = "Przerwa wakacyjna" if previous[5:7] in ("06", "07") else "Przerwa w publikacji"
         events.append(event(archive, previous, "gap", title, f"{days} dni bez nowych odcinków.", video_id, end=current))
     events.sort(key=lambda row: (row["date"], row["kind"] != "start"))
     write(root / "data" / "timeline.json", events)
     return events
 
 
-def export_quotes(root):
+def export_quotes(archive, root):
+    latest = latest_archive_date(archive)
     picked = read(root / "meta" / "quotes_picked.json")
-    quotes = [{"text": q["text"], "episode": q["episode"], "startSeconds": q["startSeconds"]} for q in picked]
+    quotes = [
+        {
+            "text": q["text"],
+            "episode": q["episode"],
+            "startSeconds": q["startSeconds"],
+            "recent": days_before(latest, archive.date(q["videoId"])) <= CLASSIC_DAYS,
+        }
+        for q in picked
+    ]
     write(root / "data" / "quotes.json", quotes)
     return quotes
 
@@ -243,7 +314,7 @@ def main():
     lore, phrase_sources = export_lore(archive, root)
     phrases = export_phrases(archive, root, phrase_sources)
     timeline = export_timeline(archive, root)
-    quotes = export_quotes(root)
+    quotes = export_quotes(archive, root)
     jokes = sum(1 for e in lore if e["kind"] == "joke")
     print(f"lore {len(lore)} ({jokes} jokes), phrases {len(phrases)}, timeline {len(timeline)}, quotes {len(quotes)}")
 

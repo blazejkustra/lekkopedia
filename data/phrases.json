@@ -57,133 +57,6 @@
   "rank": 1
  },
  {
-  "slug": "grupa-na-facebooku-na-dzis",
-  "phrase": "grupa na Facebooku",
-  "count": 228,
-  "episodeCount": 209,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 147
-   },
-   {
-    "year": 2012,
-    "count": 77
-   },
-   {
-    "year": 2014,
-    "count": 1
-   },
-   {
-    "year": 2020,
-    "count": 1
-   },
-   {
-    "year": 2023,
-    "count": 1
-   },
-   {
-    "year": 2025,
-    "count": 1
-   }
-  ],
-  "rank": 2
- },
- {
-  "slug": "pani-kasia",
-  "phrase": "Pani Kasia",
-  "count": 204,
-  "episodeCount": 174,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 141
-   },
-   {
-    "year": 2012,
-    "count": 53
-   },
-   {
-    "year": 2014,
-    "count": 1
-   },
-   {
-    "year": 2020,
-    "count": 1
-   },
-   {
-    "year": 2021,
-    "count": 4
-   },
-   {
-    "year": 2022,
-    "count": 2
-   },
-   {
-    "year": 2023,
-    "count": 2
-   }
-  ],
-  "rank": 3
- },
- {
-  "slug": "ropczyce",
-  "phrase": "w Ropczycach",
-  "count": 119,
-  "episodeCount": 84,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 3
-   },
-   {
-    "year": 2012,
-    "count": 3
-   },
-   {
-    "year": 2013,
-    "count": 2
-   },
-   {
-    "year": 2014,
-    "count": 3
-   },
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2020,
-    "count": 5
-   },
-   {
-    "year": 2021,
-    "count": 19
-   },
-   {
-    "year": 2022,
-    "count": 47
-   },
-   {
-    "year": 2023,
-    "count": 24
-   },
-   {
-    "year": 2024,
-    "count": 7
-   },
-   {
-    "year": 2025,
-    "count": 4
-   },
-   {
-    "year": 2026,
-    "count": 1
-   }
-  ],
-  "rank": 4
- },
- {
   "slug": "lapka-w-gore",
   "phrase": "łapkę w górę",
   "count": 98,
@@ -246,52 +119,7 @@
     "count": 4
    }
   ],
-  "rank": 5
- },
- {
-  "slug": "pan-andrzej",
-  "phrase": "Pan Andrzej",
-  "count": 88,
-  "episodeCount": 60,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 47
-   },
-   {
-    "year": 2012,
-    "count": 1
-   },
-   {
-    "year": 2020,
-    "count": 5
-   },
-   {
-    "year": 2021,
-    "count": 1
-   },
-   {
-    "year": 2022,
-    "count": 21
-   },
-   {
-    "year": 2023,
-    "count": 3
-   },
-   {
-    "year": 2024,
-    "count": 3
-   },
-   {
-    "year": 2025,
-    "count": 6
-   },
-   {
-    "year": 2026,
-    "count": 1
-   }
-  ],
-  "rank": 6
+  "rank": 2
  },
  {
   "slug": "prosze-o-film",
@@ -316,171 +144,24 @@
     "count": 20
    }
   ],
-  "rank": 7
+  "rank": 3
  },
  {
-  "slug": "radek-kotarski",
-  "phrase": "Radek Kotarski",
-  "count": 76,
-  "episodeCount": 66,
+  "slug": "gaz-gaz-gaz",
+  "phrase": "Gaz gaz gaz",
+  "count": 36,
+  "episodeCount": 13,
   "byYear": [
    {
-    "year": 2013,
-    "count": 4
-   },
-   {
-    "year": 2014,
+    "year": 2019,
     "count": 10
    },
    {
-    "year": 2015,
-    "count": 4
-   },
-   {
-    "year": 2019,
-    "count": 2
-   },
-   {
     "year": 2020,
-    "count": 9
-   },
-   {
-    "year": 2021,
-    "count": 16
-   },
-   {
-    "year": 2022,
-    "count": 8
-   },
-   {
-    "year": 2023,
-    "count": 7
-   },
-   {
-    "year": 2024,
-    "count": 6
-   },
-   {
-    "year": 2025,
-    "count": 4
-   },
-   {
-    "year": 2026,
-    "count": 6
-   }
-  ],
-  "rank": 8
- },
- {
-  "slug": "dzien-dobry-tvn",
-  "phrase": "Dzień Dobry TVN",
-  "count": 67,
-  "episodeCount": 52,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 2
-   },
-   {
-    "year": 2012,
-    "count": 1
-   },
-   {
-    "year": 2013,
-    "count": 3
-   },
-   {
-    "year": 2014,
-    "count": 3
-   },
-   {
-    "year": 2019,
-    "count": 5
-   },
-   {
-    "year": 2020,
-    "count": 6
-   },
-   {
-    "year": 2021,
-    "count": 14
-   },
-   {
-    "year": 2022,
-    "count": 7
-   },
-   {
-    "year": 2023,
-    "count": 15
-   },
-   {
-    "year": 2024,
-    "count": 3
-   },
-   {
-    "year": 2025,
-    "count": 1
-   },
-   {
-    "year": 2026,
-    "count": 7
-   }
-  ],
-  "rank": 9
- },
- {
-  "slug": "remigiusz-mroz",
-  "phrase": "Remigiusz Mróz",
-  "count": 52,
-  "episodeCount": 37,
-  "byYear": [
-   {
-    "year": 2021,
-    "count": 12
-   },
-   {
-    "year": 2022,
     "count": 18
    },
    {
-    "year": 2023,
-    "count": 8
-   },
-   {
-    "year": 2024,
-    "count": 4
-   },
-   {
-    "year": 2025,
-    "count": 5
-   },
-   {
-    "year": 2026,
-    "count": 5
-   }
-  ],
-  "rank": 10
- },
- {
-  "slug": "hotel-paradise",
-  "phrase": "Hotel Paradise",
-  "count": 36,
-  "episodeCount": 20,
-  "byYear": [
-   {
-    "year": 2020,
-    "count": 3
-   },
-   {
     "year": 2021,
-    "count": 20
-   },
-   {
-    "year": 2022,
-    "count": 5
-   },
-   {
-    "year": 2023,
     "count": 5
    },
    {
@@ -488,97 +169,7 @@
     "count": 3
    }
   ],
-  "rank": 11
- },
- {
-  "slug": "bochnia",
-  "phrase": "w Bochni",
-  "count": 32,
-  "episodeCount": 28,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 2
-   },
-   {
-    "year": 2012,
-    "count": 3
-   },
-   {
-    "year": 2013,
-    "count": 1
-   },
-   {
-    "year": 2014,
-    "count": 4
-   },
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2021,
-    "count": 4
-   },
-   {
-    "year": 2022,
-    "count": 5
-   },
-   {
-    "year": 2024,
-    "count": 7
-   },
-   {
-    "year": 2025,
-    "count": 4
-   },
-   {
-    "year": 2026,
-    "count": 1
-   }
-  ],
-  "rank": 12
- },
- {
-  "slug": "zapytaj-lekko-stronniczych",
-  "phrase": "Zapytaj lekko stronniczych",
-  "count": 32,
-  "episodeCount": 30,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 9
-   },
-   {
-    "year": 2020,
-    "count": 6
-   },
-   {
-    "year": 2021,
-    "count": 1
-   },
-   {
-    "year": 2022,
-    "count": 3
-   },
-   {
-    "year": 2023,
-    "count": 10
-   },
-   {
-    "year": 2024,
-    "count": 1
-   },
-   {
-    "year": 2025,
-    "count": 1
-   },
-   {
-    "year": 2026,
-    "count": 1
-   }
-  ],
-  "rank": 13
+  "rank": 4
  },
  {
   "slug": "lecisz-aniolku-dawaj",
@@ -603,7 +194,7 @@
     "count": 11
    }
   ],
-  "rank": 14
+  "rank": 5
  },
  {
   "slug": "raczki-jak-z-bursztynu",
@@ -628,7 +219,7 @@
     "count": 7
    }
   ],
-  "rank": 15
+  "rank": 6
  },
  {
   "slug": "chlopa-nie-ma",
@@ -641,32 +232,7 @@
     "count": 29
    }
   ],
-  "rank": 16
- },
- {
-  "slug": "alfa-romeo-matiego",
-  "phrase": "Alfa Romeo",
-  "count": 29,
-  "episodeCount": 22,
-  "byYear": [
-   {
-    "year": 2021,
-    "count": 2
-   },
-   {
-    "year": 2023,
-    "count": 1
-   },
-   {
-    "year": 2025,
-    "count": 10
-   },
-   {
-    "year": 2026,
-    "count": 16
-   }
-  ],
-  "rank": 17
+  "rank": 7
  },
  {
   "slug": "bogactwo-czesc-glowna",
@@ -695,7 +261,7 @@
     "count": 8
    }
   ],
-  "rank": 18
+  "rank": 8
  },
  {
   "slug": "idziesz-do-piekla",
@@ -720,7 +286,7 @@
     "count": 11
    }
   ],
-  "rank": 19
+  "rank": 9
  },
  {
   "slug": "zgadzam-sie-z-przedmowca",
@@ -737,181 +303,7 @@
     "count": 17
    }
   ],
-  "rank": 20
- },
- {
-  "slug": "maklowicz",
-  "phrase": "Robert Makłowicz",
-  "count": 28,
-  "episodeCount": 25,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2020,
-    "count": 5
-   },
-   {
-    "year": 2021,
-    "count": 13
-   },
-   {
-    "year": 2022,
-    "count": 1
-   },
-   {
-    "year": 2024,
-    "count": 2
-   },
-   {
-    "year": 2025,
-    "count": 2
-   },
-   {
-    "year": 2026,
-    "count": 4
-   }
-  ],
-  "rank": 21
- },
- {
-  "slug": "janek-spiewak",
-  "phrase": "Janek Śpiewak",
-  "count": 26,
-  "episodeCount": 20,
-  "byYear": [
-   {
-    "year": 2024,
-    "count": 16
-   },
-   {
-    "year": 2025,
-    "count": 5
-   },
-   {
-    "year": 2026,
-    "count": 5
-   }
-  ],
-  "rank": 22
- },
- {
-  "slug": "random-fact-na-dzis",
-  "phrase": "fakt na dziś",
-  "count": 25,
-  "episodeCount": 24,
-  "byYear": [
-   {
-    "year": 2012,
-    "count": 23
-   },
-   {
-    "year": 2013,
-    "count": 2
-   }
-  ],
-  "rank": 23
- },
- {
-  "slug": "10-kg-karpia",
-  "phrase": "10 kg karpia",
-  "count": 25,
-  "episodeCount": 24,
-  "byYear": [
-   {
-    "year": 2023,
-    "count": 1
-   },
-   {
-    "year": 2025,
-    "count": 10
-   },
-   {
-    "year": 2026,
-    "count": 14
-   }
-  ],
-  "rank": 24
- },
- {
-  "slug": "zdjecie-pogladowe",
-  "phrase": "Zdjęcie poglądowe",
-  "count": 24,
-  "episodeCount": 23,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 3
-   },
-   {
-    "year": 2012,
-    "count": 4
-   },
-   {
-    "year": 2013,
-    "count": 2
-   },
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2021,
-    "count": 3
-   },
-   {
-    "year": 2022,
-    "count": 1
-   },
-   {
-    "year": 2023,
-    "count": 3
-   },
-   {
-    "year": 2024,
-    "count": 5
-   },
-   {
-    "year": 2025,
-    "count": 1
-   },
-   {
-    "year": 2026,
-    "count": 1
-   }
-  ],
-  "rank": 25
- },
- {
-  "slug": "nintendo-switch",
-  "phrase": "Nintendo Switch",
-  "count": 24,
-  "episodeCount": 16,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 9
-   },
-   {
-    "year": 2020,
-    "count": 6
-   },
-   {
-    "year": 2021,
-    "count": 5
-   },
-   {
-    "year": 2025,
-    "count": 3
-   },
-   {
-    "year": 2026,
-    "count": 1
-   }
-  ],
-  "rank": 26
+  "rank": 10
  },
  {
   "slug": "dzis-sam-jestem-dziadkiem",
@@ -932,7 +324,7 @@
     "count": 10
    }
   ],
-  "rank": 27
+  "rank": 11
  },
  {
   "slug": "kocha-nasz-kraj-polske",
@@ -953,7 +345,7 @@
     "count": 3
    }
   ],
-  "rank": 28
+  "rank": 12
  },
  {
   "slug": "niestety-panie-producencie",
@@ -974,7 +366,7 @@
     "count": 9
    }
   ],
-  "rank": 29
+  "rank": 13
  },
  {
   "slug": "sock-it-to-me",
@@ -993,6 +385,366 @@
    {
     "year": 2021,
     "count": 8
+   }
+  ],
+  "rank": 14
+ },
+ {
+  "slug": "mati-montuje-ten-odcinek",
+  "phrase": "montuje ten odcinek",
+  "count": 18,
+  "episodeCount": 18,
+  "byYear": [
+   {
+    "year": 2021,
+    "count": 1
+   },
+   {
+    "year": 2022,
+    "count": 2
+   },
+   {
+    "year": 2023,
+    "count": 1
+   },
+   {
+    "year": 2024,
+    "count": 4
+   },
+   {
+    "year": 2025,
+    "count": 2
+   },
+   {
+    "year": 2026,
+    "count": 8
+   }
+  ],
+  "rank": 15
+ },
+ {
+  "slug": "szkoda-strzepic-ryja",
+  "phrase": "szkoda szczepić",
+  "count": 17,
+  "episodeCount": 17,
+  "byYear": [
+   {
+    "year": 2022,
+    "count": 3
+   },
+   {
+    "year": 2024,
+    "count": 2
+   },
+   {
+    "year": 2025,
+    "count": 5
+   },
+   {
+    "year": 2026,
+    "count": 7
+   }
+  ],
+  "rank": 16
+ },
+ {
+  "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
+  "phrase": "jeden rabin powie tak",
+  "count": 16,
+  "episodeCount": 15,
+  "byYear": [
+   {
+    "year": 2019,
+    "count": 1
+   },
+   {
+    "year": 2022,
+    "count": 1
+   },
+   {
+    "year": 2024,
+    "count": 7
+   },
+   {
+    "year": 2025,
+    "count": 4
+   },
+   {
+    "year": 2026,
+    "count": 3
+   }
+  ],
+  "rank": 17
+ },
+ {
+  "slug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+  "phrase": "Jak się żyje w mieście, wypadałoby wiele rzeczy wiedzieć",
+  "count": 15,
+  "episodeCount": 15,
+  "byYear": [
+   {
+    "year": 2022,
+    "count": 1
+   },
+   {
+    "year": 2023,
+    "count": 3
+   },
+   {
+    "year": 2024,
+    "count": 2
+   },
+   {
+    "year": 2025,
+    "count": 3
+   },
+   {
+    "year": 2026,
+    "count": 6
+   }
+  ],
+  "rank": 18
+ },
+ {
+  "slug": "ach-ten-wlodek",
+  "phrase": "Ach ten Włodek",
+  "count": 15,
+  "episodeCount": 15,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 2
+   },
+   {
+    "year": 2024,
+    "count": 5
+   },
+   {
+    "year": 2025,
+    "count": 1
+   },
+   {
+    "year": 2026,
+    "count": 7
+   }
+  ],
+  "rank": 19
+ },
+ {
+  "slug": "fiu-fiu-fiu-ekstra",
+  "phrase": "Fiu, fiu, fiu, ekstra",
+  "count": 14,
+  "episodeCount": 14,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 1
+   },
+   {
+    "year": 2025,
+    "count": 9
+   },
+   {
+    "year": 2026,
+    "count": 4
+   }
+  ],
+  "rank": 20
+ },
+ {
+  "slug": "baba-przychodzi-do-lekarza",
+  "phrase": "baba do lekarza",
+  "count": 14,
+  "episodeCount": 11,
+  "byYear": [
+   {
+    "year": 2019,
+    "count": 1
+   },
+   {
+    "year": 2020,
+    "count": 10
+   },
+   {
+    "year": 2021,
+    "count": 2
+   },
+   {
+    "year": 2022,
+    "count": 1
+   }
+  ],
+  "rank": 21
+ },
+ {
+  "slug": "nada-na-maksa",
+  "phrase": "Nada na maksa",
+  "count": 13,
+  "episodeCount": 13,
+  "byYear": [
+   {
+    "year": 2024,
+    "count": 1
+   },
+   {
+    "year": 2025,
+    "count": 5
+   },
+   {
+    "year": 2026,
+    "count": 7
+   }
+  ],
+  "rank": 22
+ },
+ {
+  "slug": "wroclaw-nie-jest-czescia-polski",
+  "phrase": "Wrocław nie jest częścią Polski",
+  "count": 13,
+  "episodeCount": 9,
+  "byYear": [
+   {
+    "year": 2011,
+    "count": 4
+   },
+   {
+    "year": 2012,
+    "count": 3
+   },
+   {
+    "year": 2013,
+    "count": 1
+   },
+   {
+    "year": 2014,
+    "count": 2
+   },
+   {
+    "year": 2022,
+    "count": 1
+   },
+   {
+    "year": 2024,
+    "count": 2
+   }
+  ],
+  "rank": 23
+ },
+ {
+  "slug": "juz-widze-ze-nudne",
+  "phrase": "Już widzę, że nudne",
+  "count": 12,
+  "episodeCount": 12,
+  "byYear": [
+   {
+    "year": 2025,
+    "count": 8
+   },
+   {
+    "year": 2026,
+    "count": 4
+   }
+  ],
+  "rank": 24
+ },
+ {
+  "slug": "prawda-w-tiktoku-zakleta",
+  "phrase": "Prawda w TikToku zaklęta",
+  "count": 11,
+  "episodeCount": 8,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 6
+   },
+   {
+    "year": 2025,
+    "count": 5
+   }
+  ],
+  "rank": 25
+ },
+ {
+  "slug": "wizja-komunizmu",
+  "phrase": "Wizja komunizmu",
+  "count": 11,
+  "episodeCount": 9,
+  "byYear": [
+   {
+    "year": 2024,
+    "count": 1
+   },
+   {
+    "year": 2025,
+    "count": 7
+   },
+   {
+    "year": 2026,
+    "count": 3
+   }
+  ],
+  "rank": 26
+ },
+ {
+  "slug": "pachnie-patologia",
+  "phrase": "Pachnie patologią",
+  "count": 9,
+  "episodeCount": 9,
+  "byYear": [
+   {
+    "year": 2025,
+    "count": 1
+   },
+   {
+    "year": 2026,
+    "count": 8
+   }
+  ],
+  "rank": 27
+ },
+ {
+  "slug": "paroweczki-kajzereczki-i-czteropak",
+  "phrase": "Paróweczki, kajzereczki i czteropak",
+  "count": 7,
+  "episodeCount": 6,
+  "byYear": [
+   {
+    "year": 2026,
+    "count": 7
+   }
+  ],
+  "rank": 28
+ },
+ {
+  "slug": "sajonara",
+  "phrase": "Do widzenia, Sajonara",
+  "count": 6,
+  "episodeCount": 6,
+  "byYear": [
+   {
+    "year": 2026,
+    "count": 6
+   }
+  ],
+  "rank": 29
+ },
+ {
+  "slug": "be-cringe-be-free",
+  "phrase": "jacy macie być",
+  "count": 6,
+  "episodeCount": 6,
+  "byYear": [
+   {
+    "year": 2012,
+    "count": 3
+   },
+   {
+    "year": 2013,
+    "count": 2
+   },
+   {
+    "year": 2014,
+    "count": 1
    }
   ],
   "rank": 30

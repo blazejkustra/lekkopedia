@@ -38,5 +38,21 @@
   "Bogactwo, część główna",
   "Fiu, fiu, fiu, ekstra",
   "Już widzę, że nudne"
+ ],
+ "entries": {
+  "Chłopa nie ma": {
+   "since": "2026-02-18",
+   "first": {
+    "videoId": "EyRSxSiqfi0",
+    "startSeconds": 410
+   },
+   "description": "Okrzyk rzucany, gdy któryś z prowadzących powie coś po angielsku: „już chłopa nie ma”, „szukać chłopa”, bo widz, który wyłącza odcinek przy pierwszym zbędnym angielskim słowie, właśnie wyszedł.",
+   "origin": "18.02.2026, odcinek „Poradnik bezpieczeństwa - wideorecenzja”: prowadzący czytają wpis widza, który daje łapkę w dół i wyłącza odcinek, gdy tylko padnie angielskie słowo, które dało się powiedzieć po polsku. Kilkadziesiąt sekund później pada pierwsze „już chłopa nie ma”."
+  }
+ },
+ "dropTopics": [
+  "Woda",
+  "Lata 90.",
+  "Pogrzeby"
  ]
 }

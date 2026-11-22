@@ -121,6 +121,7 @@ Array<{
   title: string; description: string;
   episode?: EpisodeRef;
   uncertain: boolean;                       // inferred from the video list, show it as such
+  moments?: Array<{ episode: EpisodeRef; startSeconds: number }>;   // linked moments, e.g. for the 2015-2019 gap
 }>
 ```
 
@@ -130,13 +131,13 @@ Array<{
 type Quote = { _id: string; text: string; episode: EpisodeRef; startSeconds: number }
 ```
 
-- `quotes.sample({ count, seed })` (**dev**) → `Quote[]`, at most 50. `seed` is any number (use `Math.random()`); a new seed gives a new sample.
+- `quotes.sample({ count, seed, recentShare? })` (**dev**) → `Quote[]`, at most 50. `seed` is any number (use `Math.random()`); a new seed gives a new sample. `recentShare` (0 to 1) sets the share of quotes from the last 3 years.
 - `quotes.quiz({ seed })` (**dev**) → `{ quote: Quote; options: EpisodeRef[] } | null`, 4 shuffled options, one of them is `quote.episode`.
 
 ## Phrases
 
 - `phrases.top()` (**dev**) → `Array<{ slug: string; phrase: string; count: number; episodeCount: number; byYear: Array<{ year: number; count: number }> }>`, top 30 catchphrases, `slug` links to the lore entry.
-- `phrases.count({ phrase })` (**changed**: a query, was planned as an action) → `{ phrase: string; segmentCount: number; episodeCount: number; capped: boolean }`. Exact phrase over folded transcript text; `capped` means the result is a lower bound.
+- `phrases.count({ phrase })` (**changed**: a query, was planned as an action) → `{ phrase: string; segmentCount: number; episodeCount: number; capped: boolean; byYear: Array<{ year: number; count: number }> }`. Exact phrase over folded transcript text; `capped` means the result is a lower bound.
 
 ## Soundboard
 
@@ -156,15 +157,16 @@ type VaultItem = { _id: string; url: string | null; title: string; kind: "meme" 
 
 ## FAQ
 
-- `faq.list()` (**dev**) → `Array<{ question: string; answer: string; sourceUrl: string; sourceTitle: string }>`, 25 entries.
+- `faq.list()` (**dev**) → `Array<{ question: string; answer: string; sourceUrl: string; sourceTitle: string; moreSources?: Array<{ url: string; title: string }> }>`, 25 entries.
 
 ## Requests from the frontend
 
 Resolved and live on dev (2026-11-22): "kule" removed from lore, the 2015 to 2019 gap wording and sources in the FAQ and timeline, and the `chlopa-nie-ma` origin. The frontend uses the live data with no overrides.
 
-Still open:
+Also resolved on dev (2026-11-22, data side):
 
-- **Quotes: recency weighting for the ticker.** `quotes.sample({ count, seed, recentShare? })`, where `recentShare` (0 to 1, frontend default 2/3) is the share of quotes from the last 3 years. Until then the frontend asks for 50 quotes and keeps about two-thirds recent ones itself.
-- **Phrases: per-year counts for any phrase.** `phrases.count` could return `byYear` like `phrases.top`, so the counter can chart any phrase, not only the top 30.
-- **Phrases: `phrases.top` mixes in names and places.** "Radek Kotarski", "Remigiusz Mróz", "Robert Makłowicz", "Hotel Paradise", "Dzień Dobry TVN" and "w Bochni" are people, shows or places rather than catchphrases. The counter page is titled "Ile razy padło…", so people and topics could live elsewhere.
-- **Lore descriptions with notes about the evidence.** Some descriptions end with sentences like "Podane fragmenty transkrypcji nie pokazują samego żartu" or "Dostępne fragmenty nie wyjaśniają, na czym polega żart". Those read as pipeline notes on a public page.
+- **Quotes: recency weighting** (done). `quotes.sample({ count, seed, recentShare? })`: `recentShare` (0 to 1) is the share of quotes from the 3 years before the latest episode. Without it the sample is uniform.
+- **Phrases: per-year counts for any phrase** (done). `phrases.count` returns `byYear` in the same shape as `phrases.top`.
+- **Phrases: only real catchphrases in `phrases.top`** (done). Names, shows, places and objects are filtered out by a reviewed classification (`meta/lore/catchphrases.json`); the list is refilled to 30.
+- **Lore descriptions with notes about the evidence** (done). Descriptions and origins were rewritten to describe what happens on the show; origins say "nie wiadomo" when the first moment is unclear. "Lama Krystal" no longer merges Mateusz Borek mentions; generic topics were dropped.
+- **Lore start dates** (done). Isolated early matches (up to 3 hits separated from the rest by more than 2 years) no longer count, so `first` moved for 54 entries, for example "Kamper Włodka" now starts in 2021.

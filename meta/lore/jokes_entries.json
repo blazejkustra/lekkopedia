@@ -3184,14 +3184,13 @@
  {
   "name": "Lama Krystal",
   "aliases": [
-   "Lama Krystal",
-   "Krystal",
-   "Mateusz Borek"
+   "lama Krystal",
+   "Krystal"
   ],
   "groups": [
-   1188,
-   1190
-  ]
+   1188
+  ],
+  "trust": true
  },
  {
   "name": "Kłamiesz",

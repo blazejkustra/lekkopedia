@@ -23,6 +23,25 @@ async function sampleFrom(ctx: QueryCtx, seed: number, count: number) {
   return [...after, ...wrapped];
 }
 
+async function sampleByAge(ctx: QueryCtx, recent: boolean, seed: number, count: number) {
+  if (count <= 0) {
+    return [];
+  }
+  const start = fraction(seed);
+  const after = await ctx.db
+    .query("quotes")
+    .withIndex("by_recent_rand", (q) => q.eq("recent", recent).gte("rand", start))
+    .take(count);
+  if (after.length >= count) {
+    return after;
+  }
+  const wrapped = await ctx.db
+    .query("quotes")
+    .withIndex("by_recent_rand", (q) => q.eq("recent", recent))
+    .take(count - after.length);
+  return [...after, ...wrapped];
+}
+
 function shuffle<T>(items: T[], seed: number) {
   return items
     .map((item, index) => ({ item, key: fraction(Math.sin(seed * 9973 + index) * 10000) }))
@@ -31,10 +50,16 @@ function shuffle<T>(items: T[], seed: number) {
 }
 
 export const sample = query({
-  args: { count: v.number(), seed: v.number() },
-  handler: async (ctx, { count, seed }) => {
-    const quotes = await sampleFrom(ctx, seed, Math.min(Math.max(count, 1), MAX_SAMPLE));
-    return quotes.map(publicQuote);
+  args: { count: v.number(), seed: v.number(), recentShare: v.optional(v.number()) },
+  handler: async (ctx, { count, seed, recentShare }) => {
+    const total = Math.min(Math.max(count, 1), MAX_SAMPLE);
+    if (recentShare === undefined) {
+      return (await sampleFrom(ctx, seed, total)).map(publicQuote);
+    }
+    const recentCount = Math.round(total * Math.min(Math.max(recentShare, 0), 1));
+    const recent = await sampleByAge(ctx, true, seed, recentCount);
+    const older = await sampleByAge(ctx, false, seed + 0.5, total - recent.length);
+    return shuffle([...recent, ...older], seed).map(publicQuote);
   },
 });
 

@@ -59,6 +59,57 @@
   }
  },
  {
+  "date": "2015-01-04",
+  "kind": "gap",
+  "title": "Przerwa 2015-2019",
+  "description": "Po odcinku #1000 prowadzący trochę się poróżnili i każdy poszedł w swoją stronę. Po latach wrócili razem. Sami żartują, że zaczęli od niczego, pokłócili się, cztery lata się nie lubili i wrócili.",
+  "uncertain": false,
+  "endDate": "2019-08-05",
+  "episode": {
+   "videoId": "Dm7K1i71YVg",
+   "title": "Lewandowski nareszcie w Barcelonie! ⚽️ - Lekko Stronniczy 1771",
+   "number": 1771,
+   "date": "2022-07-18"
+  },
+  "moments": [
+   {
+    "episode": {
+     "videoId": "Dm7K1i71YVg",
+     "title": "Lewandowski nareszcie w Barcelonie! ⚽️ - Lekko Stronniczy 1771",
+     "number": 1771,
+     "date": "2022-07-18"
+    },
+    "startSeconds": 960
+   },
+   {
+    "episode": {
+     "videoId": "B2z2odlYaWg",
+     "title": "Ostatni odcinek - LS #1000",
+     "number": 1000,
+     "date": "2015-01-04"
+    },
+    "startSeconds": 0
+   },
+   {
+    "episode": {
+     "videoId": "90J45-RXfRY",
+     "title": "KONIEC",
+     "date": "2018-03-15"
+    },
+    "startSeconds": 0
+   },
+   {
+    "episode": {
+     "videoId": "U4c04hdne5I",
+     "title": "Lekko Stronniczy #1001 - Wrócili",
+     "number": 1001,
+     "date": "2019-08-05"
+    },
+    "startSeconds": 3
+   }
+  ]
+ },
+ {
   "date": "2015-03-11",
   "kind": "era",
   "title": "Kto Wie Ten Wie",
@@ -80,19 +131,6 @@
   "endDate": "2017-08-08"
  },
  {
-  "date": "2017-08-08",
-  "kind": "gap",
-  "title": "Przerwa w publikacji",
-  "description": "219 dni bez nowych odcinków.",
-  "uncertain": false,
-  "endDate": "2018-03-15",
-  "episode": {
-   "videoId": "90J45-RXfRY",
-   "title": "KONIEC",
-   "date": "2018-03-15"
-  }
- },
- {
   "date": "2018-03-15",
   "kind": "notable",
   "title": "Film „KONIEC”",
@@ -102,20 +140,6 @@
    "videoId": "90J45-RXfRY",
    "title": "KONIEC",
    "date": "2018-03-15"
-  }
- },
- {
-  "date": "2018-03-15",
-  "kind": "gap",
-  "title": "Przerwa w publikacji",
-  "description": "508 dni bez nowych odcinków.",
-  "uncertain": false,
-  "endDate": "2019-08-05",
-  "episode": {
-   "videoId": "U4c04hdne5I",
-   "title": "Lekko Stronniczy #1001 - Wrócili",
-   "number": 1001,
-   "date": "2019-08-05"
   }
  },
  {
