@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Sticker, type StickerName } from "../components/Sticker.tsx";
 import { Thumb } from "../components/Thumb.tsx";
 import { useEpisode } from "../data/archive.ts";
 import { useGamePool, useQuizQuote, useQuoteSample } from "../data/content.ts";
@@ -100,11 +101,11 @@ function useHardQuestion(index: number, seed: number): Question | undefined {
   }, [quiz, pool, lore, seed, index]);
 }
 
-const RATINGS = [
-  { min: 9, title: "Pani Kasia osobiście", text: "Wiesz więcej niż prowadzący. Podejrzane." },
-  { min: 7, title: "Grupa na Facebooku na dziś", text: "Stały widz. Grupa by cię przyjęła bez pytań." },
-  { min: 4, title: "Widz z łapką w górę", text: "Oglądasz, ale czasem przewijasz. Wiemy." },
-  { min: 0, title: "Chłopa nie ma", text: "Wyłączyłeś przy pierwszym angielskim słowie, co?" },
+const RATINGS: Array<{ min: number; title: string; text: string; sticker: StickerName }> = [
+  { min: 9, title: "Pani Kasia osobiście", text: "Wiesz więcej niż prowadzący. Podejrzane.", sticker: "zachwyt" },
+  { min: 7, title: "Grupa na Facebooku na dziś", text: "Stały widz. Grupa by cię przyjęła bez pytań.", sticker: "smiech-palec" },
+  { min: 4, title: "Widz z łapką w górę", text: "Oglądasz, ale czasem przewijasz. Wiemy.", sticker: "mysli" },
+  { min: 0, title: "Chłopa nie ma", text: "Wyłączyłeś przy pierwszym angielskim słowie, co?", sticker: "zalamany" },
 ];
 
 function ratingFor(score: number) {
@@ -185,6 +186,7 @@ function Result({ score, onRestart }: { score: number; onRestart: () => void }) 
   const rating = ratingFor(score);
   return (
     <div className="quiz-result">
+      <Sticker name={rating.sticker} height={160} tilt={-5} eager />
       <p className="quiz-score">
         {score} / {QUESTION_COUNT}
       </p>

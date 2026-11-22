@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useGames } from "../components/Navigation.tsx";
+import { GameTeasers } from "../components/GameTeasers.tsx";
 import { Thumb } from "../components/Thumb.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
 import { useLatestEpisodes } from "../data/archive.ts";
@@ -164,25 +164,6 @@ function LatestEpisodes() {
   );
 }
 
-function PlayLinks() {
-  const games = useGames();
-  return (
-    <section className="home-section">
-      <div className="section-head">
-        <h2>Zagraj</h2>
-      </div>
-      <div className="play-links">
-        {games.map((game) => (
-          <Link key={game.href} className="play-link" href={game.href}>
-            <strong>{game.label}</strong>
-            <span>{game.description}</span>
-          </Link>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 export function Home() {
   const [term, setTerm] = useState("");
   const chips = useSearchChips();
@@ -206,7 +187,7 @@ export function Home() {
           ))}
         </div>
       </section>
-      <PlayLinks />
+      <GameTeasers />
       <LoreTeaser />
       <LatestEpisodes />
     </div>
