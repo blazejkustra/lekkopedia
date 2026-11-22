@@ -21,6 +21,32 @@ export const list = query({
   },
 });
 
+export const featured = query({
+  args: { kind: v.optional(loreKind), limit: v.optional(v.number()) },
+  handler: async (ctx, { kind, limit }) => {
+    const entries = await ctx.db
+      .query("loreEntries")
+      .withIndex("by_kind_home_rank", (q) => q.eq("kind", kind ?? "joke"))
+      .take(limit ?? DEFAULT_LIMIT);
+    return entries.map(publicEntry);
+  },
+});
+
+export const trending = query({
+  args: { kind: v.optional(loreKind), limit: v.optional(v.number()) },
+  handler: async (ctx, { kind, limit }) => {
+    const entries = await ctx.db
+      .query("loreEntries")
+      .withIndex("by_kind_rank", (q) => q.eq("kind", kind ?? "joke"))
+      .collect();
+    return entries
+      .filter((entry) => entry.recentCount > 0)
+      .sort((a, b) => b.recentCount - a.recentCount || b.episodeCount - a.episodeCount)
+      .slice(0, limit ?? DEFAULT_LIMIT)
+      .map(publicEntry);
+  },
+});
+
 export const get = query({
   args: { slug: v.string() },
   handler: async (ctx, { slug }) => {

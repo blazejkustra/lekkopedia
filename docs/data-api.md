@@ -58,7 +58,7 @@ Existing queries `episodes.list`, `episodes.get`, `episodes.transcript`, `episod
 
 ## Lore
 
-Tiers are numbers 1 to 5, from the number of episodes an entry appears in. Display names are up to the user; proposal:
+Tiers are numbers 1 to 5, from the all-time number of episodes an entry appears in; recency only affects `homeRank` and `lore.trending`. Display names are up to the user; proposal:
 
 | tier | episodes | proposed name |
 | --- | --- | --- |
@@ -79,11 +79,16 @@ type LoreEntry = {
   episodeCount: number;
   rank: number;                 // 1 = most episodes within its kind
   first: { episode: EpisodeRef; startSeconds: number | null };
+  lastSeen: { episode: EpisodeRef; startSeconds: number | null };
+  recentCount: number;          // episodes in the 12 months before the latest archived episode
+  homeRank: number;             // 1 = first on the home page within its kind, weighted toward recent years
 }
 type LoreOccurrence = { episode: EpisodeRef; startSeconds: number | null; text: string }
 ```
 
 - `lore.list({ kind?, tier?, limit? })` (**dev**) → `LoreEntry[]`. With `kind`, sorted by `rank`; without it, by `count`. Default limit 100.
+- `lore.featured({ kind?, limit? })` (**dev**) → `LoreEntry[]` sorted by `homeRank`, for the home page. Score: 3 x episodes in the last 12 months + 1 x episodes in the last 3 years + 0.25 x all episodes. `kind` defaults to `"joke"`.
+- `lore.trending({ kind?, limit? })` (**dev**) → `LoreEntry[]` with `recentCount > 0`, sorted by `recentCount`.
 - `lore.get({ slug })` (**dev**) → `{ entry: LoreEntry; occurrences: LoreOccurrence[] } | null`, occurrences oldest first.
 - `lore.forEpisode({ videoId })` (**dev**) → `Array<{ slug: string; name: string; tier: number; startSeconds: number | null }>`.
 

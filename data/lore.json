@@ -24,7 +24,18 @@
      "date": "2011-03-01"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Swx_JfFoCTA",
+     "title": "Arnold Schwarzenegger - motywacja i wywiad specjalnie dla widzów LS - Lekko Stronniczy 1994",
+     "number": 1994,
+     "date": "2023-05-25"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 11
   },
   {
    "slug": "grupa-na-facebooku-na-dzis",
@@ -48,7 +59,17 @@
      "date": "2011-02-25"
     },
     "startSeconds": 2
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "49FDlR6bTks",
+     "title": "Apple = Windows?",
+     "date": "2025-06-20"
+    },
+    "startSeconds": 428
+   },
+   "recentCount": 0,
+   "homeRank": 13
   },
   {
    "slug": "ropczyce",
@@ -82,7 +103,17 @@
      "date": "2011-06-08"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_ykzRBY5lEc",
+     "title": "Edzio, Ramzes i Aramis: kto jest koniem kogo?",
+     "date": "2026-10-05"
+    },
+    "startSeconds": 514
+   },
+   "recentCount": 11,
+   "homeRank": 2
   },
   {
    "slug": "badzcie-lekko-stronniczy",
@@ -107,7 +138,17 @@
      "date": "2011-02-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "g7rCLCNgh74",
+     "title": "Pora na zmiany",
+     "date": "2026-06-08"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 7,
+   "homeRank": 9
   },
   {
    "slug": "radek-kotarski",
@@ -132,7 +173,17 @@
      "date": "2012-12-21"
     },
     "startSeconds": 350
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cw0LZdm1Lxk",
+     "title": "Jakie zakupy zrobić przed imprezą?",
+     "date": "2026-09-23"
+    },
+    "startSeconds": 460
+   },
+   "recentCount": 5,
+   "homeRank": 15
   },
   {
    "slug": "karol-wez-to-troszeczke-pod-uwage",
@@ -160,7 +211,17 @@
      "date": "2011-03-07"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "mEcLMTVSklc",
+     "title": "Co słychać w kinie?",
+     "date": "2026-11-10"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 18
   },
   {
    "slug": "lapka-w-gore",
@@ -189,7 +250,17 @@
      "date": "2011-04-18"
     },
     "startSeconds": 332
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_ykzRBY5lEc",
+     "title": "Edzio, Ramzes i Aramis: kto jest koniem kogo?",
+     "date": "2026-10-05"
+    },
+    "startSeconds": 409
+   },
+   "recentCount": 2,
+   "homeRank": 26
   },
   {
    "slug": "raczki-jak-z-bursztynu",
@@ -213,7 +284,17 @@
      "date": "2011-03-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TiA52Wox874",
+     "title": "Gołębie",
+     "date": "2026-11-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 8,
+   "homeRank": 6
   },
   {
    "slug": "przekrecanie-nazwiska-markowicz",
@@ -238,7 +319,17 @@
      "date": "2011-05-04"
     },
     "startSeconds": 70
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vbDHUTlXT00",
+     "title": "Czy stać nas na zakup mieszkania w Europie?",
+     "date": "2026-09-25"
+    },
+    "startSeconds": 20
+   },
+   "recentCount": 8,
+   "homeRank": 14
   },
   {
    "slug": "pan-andrzej",
@@ -265,7 +356,17 @@
      "date": "2011-03-03"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xW-LcprbPmE",
+     "title": "Msza święta w samochodzie",
+     "date": "2026-03-20"
+    },
+    "startSeconds": 411
+   },
+   "recentCount": 1,
+   "homeRank": 32
   },
   {
    "slug": "prosze-pana",
@@ -290,7 +391,17 @@
      "date": "2011-04-07"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wup4QC3pnYE",
+     "title": "To koniec",
+     "date": "2026-05-12"
+    },
+    "startSeconds": 169
+   },
+   "recentCount": 8,
+   "homeRank": 12
   },
   {
    "slug": "remigiusz-mroz",
@@ -319,7 +430,17 @@
      "date": "2012-02-06"
     },
     "startSeconds": 6
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "weXNhfKTquY",
+     "title": "Ile regenerują się komórki mózgu",
+     "date": "2026-10-14"
+    },
+    "startSeconds": 58
+   },
+   "recentCount": 9,
+   "homeRank": 8
   },
   {
    "slug": "chlopa-nie-ma",
@@ -346,7 +467,17 @@
      "date": "2013-03-01"
     },
     "startSeconds": 173
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bYcd-S9KlBo",
+     "title": "Mamy problem",
+     "date": "2026-11-12"
+    },
+    "startSeconds": 425
+   },
+   "recentCount": 35,
+   "homeRank": 1
   },
   {
    "slug": "mati-montazysta",
@@ -376,7 +507,17 @@
      "date": "2011-06-20"
     },
     "startSeconds": 239
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xOOeIIWiQLI",
+     "title": "Chłopa nie ma od 200 odcinków! Lekko Stronniczy BEST OF",
+     "date": "2026-08-31"
+    },
+    "startSeconds": 540
+   },
+   "recentCount": 9,
+   "homeRank": 10
   },
   {
    "slug": "idziesz-do-piekla",
@@ -400,7 +541,17 @@
      "date": "2020-10-23"
     },
     "startSeconds": 278
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hQMnpNYA0r4",
+     "title": "Najlepsze życzenia od Bianki i Filipa",
+     "date": "2026-10-26"
+    },
+    "startSeconds": 535
+   },
+   "recentCount": 24,
+   "homeRank": 3
   },
   {
    "slug": "spor-warszawa-kontra-krakow",
@@ -424,7 +575,17 @@
      "date": "2011-06-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bMAsDEvTYjg",
+     "title": "Czy dzieci powinny mieć smartfony?",
+     "date": "2026-06-24"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 5,
+   "homeRank": 23
   },
   {
    "slug": "random-fact-na-dzis",
@@ -449,7 +610,17 @@
      "date": "2012-08-29"
     },
     "startSeconds": 60
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zsN2YeEAxmE",
+     "title": "Skarb w piwnicy",
+     "date": "2024-07-04"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 69
   },
   {
    "slug": "kryska",
@@ -474,7 +645,17 @@
      "date": "2011-03-08"
     },
     "startSeconds": 327
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ciJrI_49avI",
+     "title": "NIE DOTYKAĆ",
+     "date": "2026-04-13"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 3,
+   "homeRank": 36
   },
   {
    "slug": "zapytaj-lekko-stronniczych",
@@ -498,7 +679,17 @@
      "date": "2019-08-12"
     },
     "startSeconds": 512
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_ykzRBY5lEc",
+     "title": "Edzio, Ramzes i Aramis: kto jest koniem kogo?",
+     "date": "2026-10-05"
+    },
+    "startSeconds": 809
+   },
+   "recentCount": 3,
+   "homeRank": 37
   },
   {
    "slug": "zdjecie-pogladowe",
@@ -522,7 +713,17 @@
      "date": "2011-10-17"
     },
     "startSeconds": 22
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "2JFeHsfjGbU",
+     "title": "Co lata nad naszymi głowami?",
+     "date": "2026-02-10"
+    },
+    "startSeconds": 436
+   },
+   "recentCount": 1,
+   "homeRank": 43
   },
   {
    "slug": "zgadzam-sie-z-przedmowca",
@@ -546,7 +747,17 @@
      "date": "2011-05-23"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "guDZsTcubKg",
+     "title": "Szukamy kół do kampera Włodka ",
+     "date": "2026-10-30"
+    },
+    "startSeconds": 139
+   },
+   "recentCount": 18,
+   "homeRank": 5
   },
   {
    "slug": "alfa-romeo-matiego",
@@ -570,7 +781,17 @@
      "date": "2021-08-20"
     },
     "startSeconds": 414
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Sa50pPC8Ls4",
+     "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
+     "date": "2026-11-17"
+    },
+    "startSeconds": 34
+   },
+   "recentCount": 20,
+   "homeRank": 4
   },
   {
    "slug": "10-kg-karpia",
@@ -593,7 +814,18 @@
      "date": "2022-08-16"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "sB2nZPoyyx4",
+     "title": "Dlaczego nie czytamy książek?",
+     "number": 2710,
+     "date": "2026-10-21"
+    },
+    "startSeconds": 790
+   },
+   "recentCount": 15,
+   "homeRank": 7
   },
   {
    "slug": "kamper-wlodka",
@@ -622,7 +854,17 @@
      "date": "2011-05-16"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kVfSLRsl9OM",
+     "title": "Mega fajne poidła dla koni w Zakopanem",
+     "date": "2026-11-18"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 5,
+   "homeRank": 19
   },
   {
    "slug": "wodeczek",
@@ -646,7 +888,17 @@
      "date": "2011-08-04"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "3XWE8M9FsIM",
+     "title": "Kto zwycięży mundial?",
+     "date": "2026-06-11"
+    },
+    "startSeconds": 758
+   },
+   "recentCount": 7,
+   "homeRank": 22
   },
   {
    "slug": "lama-krystal",
@@ -670,7 +922,17 @@
      "date": "2023-03-21"
     },
     "startSeconds": 777
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "VDwarEzkSd4",
+     "title": "Ile kosztuje PRZYJĘCIE WESELNE?",
+     "date": "2026-10-01"
+    },
+    "startSeconds": 693
+   },
+   "recentCount": 5,
+   "homeRank": 17
   },
   {
    "slug": "maklowicz",
@@ -693,7 +955,17 @@
      "date": "2014-03-13"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vbDHUTlXT00",
+     "title": "Czy stać nas na zakup mieszkania w Europie?",
+     "date": "2026-09-25"
+    },
+    "startSeconds": 20
+   },
+   "recentCount": 4,
+   "homeRank": 34
   },
   {
    "slug": "rich-kids-of-instagram",
@@ -717,7 +989,18 @@
      "date": "2012-09-04"
     },
     "startSeconds": 128
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "QoCQRCsq5_w",
+     "title": "Class Realm - LS #440",
+     "number": 440,
+     "date": "2012-11-02"
+    },
+    "startSeconds": 66
+   },
+   "recentCount": 0,
+   "homeRank": 117
   },
   {
    "slug": "telewizor-pioneer-kuro",
@@ -743,7 +1026,17 @@
      "date": "2013-07-01"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pv-nd07d-eo",
+     "title": "KAROL WRÓCIŁ",
+     "date": "2025-11-03"
+    },
+    "startSeconds": 218
+   },
+   "recentCount": 0,
+   "homeRank": 70
   },
   {
    "slug": "koncert-zyczen-w-tv-trwam",
@@ -767,7 +1060,17 @@
      "date": "2011-04-18"
     },
     "startSeconds": 63
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "weXNhfKTquY",
+     "title": "Ile regenerują się komórki mózgu",
+     "date": "2026-10-14"
+    },
+    "startSeconds": 37
+   },
+   "recentCount": 7,
+   "homeRank": 25
   },
   {
    "slug": "sweter-wlodka",
@@ -792,7 +1095,17 @@
      "date": "2011-04-27"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vUQCngkY6H0",
+     "title": "Dlaczego to TYLE KOSZTUJE?",
+     "date": "2026-01-06"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 3,
+   "homeRank": 40
   },
   {
    "slug": "ja-tez-nie-wiem-choc-sie-domyslam",
@@ -816,7 +1129,17 @@
      "date": "2023-10-30"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cOyt0QKTn40",
+     "title": "Julia Wieniawa nie wytrzymała tego pytania od dziennikarza",
+     "date": "2026-09-22"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 7,
+   "homeRank": 21
   },
   {
    "slug": "wlodek-fanboy-apple-a",
@@ -841,7 +1164,17 @@
      "date": "2011-10-18"
     },
     "startSeconds": 229
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "XhIx5JEKwUU",
+     "title": "Ile złożeń wytrzyma iPhone Duo?",
+     "date": "2026-11-02"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 4,
+   "homeRank": 39
   },
   {
    "slug": "kocha-nasz-kraj-polske",
@@ -864,7 +1197,17 @@
      "date": "2024-05-14"
     },
     "startSeconds": 661
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vbDHUTlXT00",
+     "title": "Czy stać nas na zakup mieszkania w Europie?",
+     "date": "2026-09-25"
+    },
+    "startSeconds": 581
+   },
+   "recentCount": 4,
+   "homeRank": 24
   },
   {
    "slug": "dzis-sam-jestem-dziadkiem",
@@ -887,7 +1230,17 @@
      "date": "2024-03-06"
     },
     "startSeconds": 107
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "uF8Ps1ydfEc",
+     "title": "Życie przed czterdziestką",
+     "date": "2026-10-13"
+    },
+    "startSeconds": 22
+   },
+   "recentCount": 10,
+   "homeRank": 16
   },
   {
    "slug": "maciej-gadek-krol-memow",
@@ -912,7 +1265,17 @@
      "date": "2020-04-30"
     },
     "startSeconds": 697
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nZ2MDWHeBj8",
+     "title": "Wielki powrót Lekko Stronniczej legendy",
+     "date": "2026-09-18"
+    },
+    "startSeconds": 410
+   },
+   "recentCount": 3,
+   "homeRank": 45
   },
   {
    "slug": "glupie-prawa-ze-stanow",
@@ -939,7 +1302,18 @@
      "date": "2011-04-07"
     },
     "startSeconds": 90
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "745a4VHfplA",
+     "title": "Przeczytaj REGULAMIN(!) zanim usiądziesz na tej ławce - Lekko Stronniczy 1807",
+     "number": 1807,
+     "date": "2022-09-06"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 130
   },
   {
    "slug": "hotel-paradise",
@@ -960,7 +1334,17 @@
      "date": "2020-11-11"
     },
     "startSeconds": 101
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NiYq4miIlLw",
+     "title": "LOVE IS BLIND",
+     "date": "2026-05-19"
+    },
+    "startSeconds": 103
+   },
+   "recentCount": 1,
+   "homeRank": 90
   },
   {
    "slug": "dzien-dobry-tvn",
@@ -985,7 +1369,17 @@
      "date": "2011-10-05"
     },
     "startSeconds": 260
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "engvI1Z-t1g",
+     "title": "Wróciliśmy! Lekko Stronniczy MEGA BEST OF",
+     "date": "2025-09-01"
+    },
+    "startSeconds": 1634
+   },
+   "recentCount": 0,
+   "homeRank": 74
   },
   {
    "slug": "bada-os",
@@ -1009,7 +1403,17 @@
      "date": "2012-02-27"
     },
     "startSeconds": 46
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "LErdnxLnAbc",
+     "title": "Jaki będzie nowy Harry Potter?",
+     "date": "2026-03-31"
+    },
+    "startSeconds": 86
+   },
+   "recentCount": 3,
+   "homeRank": 50
   },
   {
    "slug": "nie-boj-sie",
@@ -1033,7 +1437,18 @@
      "date": "2013-05-31"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vJwzh29zRnM",
+     "title": "PREMIERA GTA 6",
+     "number": 2731,
+     "date": "2026-11-19"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 4,
+   "homeRank": 38
   },
   {
    "slug": "podsiadlo-kotarski-podcast",
@@ -1056,7 +1471,17 @@
      "date": "2011-09-22"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "T89O-BDAsaU",
+     "title": "Jakie jemy śniadania?",
+     "date": "2026-02-05"
+    },
+    "startSeconds": 10
+   },
+   "recentCount": 1,
+   "homeRank": 77
   },
   {
    "slug": "porsche-wlodka",
@@ -1081,7 +1506,17 @@
      "date": "2011-12-12"
     },
     "startSeconds": 275
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TiA52Wox874",
+     "title": "Gołębie",
+     "date": "2026-11-05"
+    },
+    "startSeconds": 585
+   },
+   "recentCount": 4,
+   "homeRank": 35
   },
   {
    "slug": "bmw-karola",
@@ -1105,7 +1540,17 @@
      "date": "2014-04-30"
     },
     "startSeconds": 53
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NSCWnx9qkas",
+     "title": "Takiego telefonu jeszcze nie było",
+     "date": "2026-06-05"
+    },
+    "startSeconds": 223
+   },
+   "recentCount": 2,
+   "homeRank": 62
   },
   {
    "slug": "sock-it-to-me",
@@ -1128,7 +1573,18 @@
      "date": "2019-11-27"
     },
     "startSeconds": 266
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "j5Ot-5Ngr2s",
+     "title": "Dajcie spokój, niczego nie kończymy, to żart był głupi i tyle - Lekko Stronniczy 1499",
+     "number": 1499,
+     "date": "2021-07-01"
+    },
+    "startSeconds": 889
+   },
+   "recentCount": 0,
+   "homeRank": 150
   },
   {
    "slug": "nintendo-switch",
@@ -1149,7 +1605,17 @@
      "date": "2019-12-30"
     },
     "startSeconds": 107
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kQhZvD89KGk",
+     "title": "Jak widzimy AI za 10 lat?",
+     "date": "2026-02-11"
+    },
+    "startSeconds": 139
+   },
+   "recentCount": 1,
+   "homeRank": 75
   },
   {
    "slug": "opel-astra",
@@ -1172,7 +1638,17 @@
      "date": "2014-01-24"
     },
     "startSeconds": 247
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "XREcAbY69wY",
+     "title": "Idą wielkie zmiany w PKP",
+     "date": "2026-10-15"
+    },
+    "startSeconds": 195
+   },
+   "recentCount": 2,
+   "homeRank": 58
   },
   {
    "slug": "blotko",
@@ -1196,7 +1672,17 @@
      "date": "2011-04-11"
     },
     "startSeconds": 69
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Xo9oSLmJfZ8",
+     "title": "Eurowizja 2025 Polska - kandydaci i Karol w komisji",
+     "date": "2025-01-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 123
   },
   {
    "slug": "wiertarka-sasiada",
@@ -1226,7 +1712,17 @@
      "date": "2012-01-24"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ScT5uJkVSUM",
+     "title": "Stan polskiego rynku mieszkań",
+     "date": "2026-05-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 3,
+   "homeRank": 54
   },
   {
    "slug": "azbest",
@@ -1251,7 +1747,18 @@
      "date": "2013-09-13"
     },
     "startSeconds": 149
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vJwzh29zRnM",
+     "title": "PREMIERA GTA 6",
+     "number": 2731,
+     "date": "2026-11-19"
+    },
+    "startSeconds": 377
+   },
+   "recentCount": 1,
+   "homeRank": 52
   },
   {
    "slug": "maczeta",
@@ -1276,7 +1783,17 @@
      "date": "2012-09-19"
     },
     "startSeconds": 229
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TiA52Wox874",
+     "title": "Gołębie",
+     "date": "2026-11-05"
+    },
+    "startSeconds": 363
+   },
+   "recentCount": 4,
+   "homeRank": 44
   },
   {
    "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
@@ -1300,7 +1817,17 @@
      "date": "2019-08-16"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "4or8a83cMtE",
+     "title": "Czy marka musi szyć dla wszystkich?",
+     "date": "2026-11-06"
+    },
+    "startSeconds": 772
+   },
+   "recentCount": 6,
+   "homeRank": 28
   },
   {
    "slug": "kto-bogatemu-zabroni",
@@ -1325,7 +1852,17 @@
      "date": "2012-03-07"
     },
     "startSeconds": 106
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "81DNm1chvqU",
+     "title": "Instrukcja prania spodni i pościeli",
+     "date": "2026-06-02"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 59
   },
   {
    "slug": "fryzura-wlodka",
@@ -1349,7 +1886,17 @@
      "date": "2011-10-13"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kU3G8SzzVLA",
+     "title": "Jak Karol spędził wakacje i co robił na koncercie Kizo?",
+     "date": "2026-09-01"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 4,
+   "homeRank": 51
   },
   {
    "slug": "gaz-gaz-gaz",
@@ -1372,7 +1919,17 @@
      "date": "2014-06-02"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MaAhvkgS_r0",
+     "title": "Lamborghini vs Ferrari. Ścigamy się na torze w Kielcach",
+     "date": "2026-08-05"
+    },
+    "startSeconds": 449
+   },
+   "recentCount": 1,
+   "homeRank": 111
   },
   {
    "slug": "podpisany-ipad",
@@ -1398,7 +1955,17 @@
      "date": "2013-04-16"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "VKr_hBsCK2k",
+     "title": "Elon Musk nie potrafi w Path of Exile 2",
+     "date": "2025-01-14"
+    },
+    "startSeconds": 783
+   },
+   "recentCount": 0,
+   "homeRank": 131
   },
   {
    "slug": "karol-w-indiach",
@@ -1425,7 +1992,17 @@
      "date": "2011-03-01"
     },
     "startSeconds": 60
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "KFxrTQrrTXI",
+     "title": "Niesamowite iluzje dźwiękowe",
+     "date": "2023-10-06"
+    },
+    "startSeconds": 6
+   },
+   "recentCount": 0,
+   "homeRank": 162
   },
   {
    "slug": "mikrofon-wlodka",
@@ -1449,7 +2026,17 @@
      "date": "2012-07-09"
     },
     "startSeconds": 324
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "s8ck2IE1rpI",
+     "title": "Porozmawiajmy o piwie na abonament",
+     "date": "2025-05-01"
+    },
+    "startSeconds": 42
+   },
+   "recentCount": 0,
+   "homeRank": 119
   },
   {
    "slug": "nie-przerywaj-mi-teraz",
@@ -1479,7 +2066,18 @@
      "date": "2021-01-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "sB2nZPoyyx4",
+     "title": "Dlaczego nie czytamy książek?",
+     "number": 2710,
+     "date": "2026-10-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 55
   },
   {
    "slug": "piwo-za-3-zl",
@@ -1503,7 +2101,17 @@
      "date": "2011-03-30"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nmkETUN-vlQ",
+     "title": "Jeden prosty trick aby osiągnąć sukces",
+     "date": "2026-04-15"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 78
   },
   {
    "slug": "prawda-w-tiktoku-zakleta",
@@ -1526,7 +2134,17 @@
      "date": "2012-07-02"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "fowETPG8xi4",
+     "title": "Ile jemy w Wigilię? Liczymy świąteczne kalorie",
+     "date": "2025-12-24"
+    },
+    "startSeconds": 714
+   },
+   "recentCount": 2,
+   "homeRank": 61
   },
   {
    "slug": "rafal-trzaskowski",
@@ -1552,7 +2170,17 @@
      "date": "2021-05-06"
     },
     "startSeconds": 714
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EaQKfrJ6TBg",
+     "title": "Kto doniósł do Krajowej Administracji Skarbowej?",
+     "date": "2026-09-24"
+    },
+    "startSeconds": 193
+   },
+   "recentCount": 2,
+   "homeRank": 47
   },
   {
    "slug": "robert-pasut",
@@ -1575,7 +2203,17 @@
      "date": "2014-05-08"
     },
     "startSeconds": 298
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hZiE67D0SXQ",
+     "title": "Zapłacimy za sztukę ",
+     "date": "2026-05-13"
+    },
+    "startSeconds": 197
+   },
+   "recentCount": 3,
+   "homeRank": 56
   },
   {
    "slug": "loro-piana",
@@ -1595,7 +2233,17 @@
      "date": "2023-10-25"
     },
     "startSeconds": 423
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "7fNLEcwlK1c",
+     "title": "O gustach filmowych słów kilka",
+     "date": "2025-10-07"
+    },
+    "startSeconds": 821
+   },
+   "recentCount": 0,
+   "homeRank": 63
   },
   {
    "slug": "mariusz-max-kolonko",
@@ -1618,7 +2266,17 @@
      "date": "2013-08-02"
     },
     "startSeconds": 104
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cywM27wW7mg",
+     "title": "Ile powinien zarabiać prezes NBP?",
+     "date": "2024-10-09"
+    },
+    "startSeconds": 828
+   },
+   "recentCount": 0,
+   "homeRank": 134
   },
   {
    "slug": "wizja-komunizmu",
@@ -1642,7 +2300,17 @@
      "date": "2014-12-23"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "VJ3Ky0VixJU",
+     "title": "Jak smakuje pizza Książula?",
+     "date": "2026-10-12"
+    },
+    "startSeconds": 468
+   },
+   "recentCount": 5,
+   "homeRank": 33
   },
   {
    "slug": "baba-przychodzi-do-lekarza",
@@ -1666,7 +2334,18 @@
      "date": "2019-12-20"
     },
     "startSeconds": 1648
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "sJgPaz6H68w",
+     "title": "Kto pójdzie do nieba? - Lekko Stronniczy 1867",
+     "number": 1867,
+     "date": "2022-11-29"
+    },
+    "startSeconds": 498
+   },
+   "recentCount": 0,
+   "homeRank": 168
   },
   {
    "slug": "illuminati",
@@ -1689,7 +2368,18 @@
      "date": "2014-01-08"
     },
     "startSeconds": 130
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "76RJxCDjymo",
+     "title": "Policja Przyszłości, Illuminaci z Kazachstanu, czyli ODKRYWAMY ZAKRYTE - Lekko Stronniczy #1087",
+     "number": 1087,
+     "date": "2019-12-03"
+    },
+    "startSeconds": 577
+   },
+   "recentCount": 0,
+   "homeRank": 169
   },
   {
    "slug": "iwan-komarenko",
@@ -1712,7 +2402,18 @@
      "date": "2020-10-16"
     },
     "startSeconds": 24
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zAogxkpY4ZE",
+     "title": "To pytanie zadała w telewizji Małgorzata Domagalik - Lekko Stronniczy 1835",
+     "number": 1835,
+     "date": "2022-10-14"
+    },
+    "startSeconds": 273
+   },
+   "recentCount": 0,
+   "homeRank": 170
   },
   {
    "slug": "tv-wodzislaw",
@@ -1735,7 +2436,17 @@
      "date": "2011-10-26"
     },
     "startSeconds": 263
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ne8EAL0rtYI",
+     "title": "Raz na lodzie, raz pod lodem",
+     "date": "2026-01-21"
+    },
+    "startSeconds": 114
+   },
+   "recentCount": 1,
+   "homeRank": 114
   },
   {
    "slug": "dawid-mysliwiec",
@@ -1758,7 +2469,17 @@
      "date": "2021-04-29"
     },
     "startSeconds": 796
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "jVhan2udQQE",
+     "title": "Poczta Polska vs. InPost",
+     "date": "2024-03-19"
+    },
+    "startSeconds": 438
+   },
+   "recentCount": 0,
+   "homeRank": 151
   },
   {
    "slug": "jezus-w-programie",
@@ -1782,7 +2503,17 @@
      "date": "2014-09-22"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nZ2MDWHeBj8",
+     "title": "Wielki powrót Lekko Stronniczej legendy",
+     "date": "2026-09-18"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 81
   },
   {
    "slug": "paroweczki-kajzereczki-i-czteropak",
@@ -1806,7 +2537,17 @@
      "date": "2012-12-13"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xOOeIIWiQLI",
+     "title": "Chłopa nie ma od 200 odcinków! Lekko Stronniczy BEST OF",
+     "date": "2026-08-31"
+    },
+    "startSeconds": 2525
+   },
+   "recentCount": 8,
+   "homeRank": 29
   },
   {
    "slug": "wroclaw-nie-jest-czescia-polski",
@@ -1827,7 +2568,17 @@
      "date": "2011-07-10"
     },
     "startSeconds": 24
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1mcGZLAHfBs",
+     "title": "Wrocław wraca do Polski",
+     "date": "2024-10-30"
+    },
+    "startSeconds": 44
+   },
+   "recentCount": 0,
+   "homeRank": 153
   },
   {
    "slug": "wyslane-z-iphone-a-wojciecha-fibaka",
@@ -1852,7 +2603,17 @@
      "date": "2026-02-09"
     },
     "startSeconds": 327
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "O84k6BwYDLE",
+     "title": "Sprawdzamy naszą sprawność fizyczną",
+     "date": "2026-05-21"
+    },
+    "startSeconds": 731
+   },
+   "recentCount": 11,
+   "homeRank": 20
   },
   {
    "slug": "starzy-pierdziele",
@@ -1878,7 +2639,17 @@
      "date": "2011-08-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "lK6U2kBKekw",
+     "title": "Jak się bawiliśmy na sylwestrze?",
+     "date": "2026-01-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 60
   },
   {
    "slug": "fronda",
@@ -1901,7 +2672,18 @@
      "date": "2011-02-25"
     },
     "startSeconds": 23
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "iOdkaYqzHKk",
+     "title": "Lidlluminati - LS #977",
+     "number": 977,
+     "date": "2014-11-25"
+    },
+    "startSeconds": 64
+   },
+   "recentCount": 0,
+   "homeRank": 181
   },
   {
    "slug": "hrabia-potocki",
@@ -1926,7 +2708,17 @@
      "date": "2020-04-21"
     },
     "startSeconds": 136
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "N56odxmMtNE",
+     "title": "Rodacy Kamraci ARESZTOWANI",
+     "date": "2025-06-10"
+    },
+    "startSeconds": 467
+   },
+   "recentCount": 0,
+   "homeRank": 132
   },
   {
    "slug": "terminator-chroniacy-jezusa",
@@ -1950,7 +2742,17 @@
      "date": "2021-02-08"
     },
     "startSeconds": 609
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TzUfUF_m-Dk",
+     "title": "To koniec. Zastępuje nas sztuczna inteligencja",
+     "date": "2026-09-14"
+    },
+    "startSeconds": 468
+   },
+   "recentCount": 1,
+   "homeRank": 93
   },
   {
    "slug": "fryzura-karola",
@@ -1974,7 +2776,17 @@
      "date": "2011-04-25"
     },
     "startSeconds": 472
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "AMMZaSdkK-s",
+     "title": "Jaguar - nowe logo komuś się podoba?",
+     "date": "2024-12-12"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 163
   },
   {
    "slug": "chopin-ze-stalowej-woli",
@@ -1998,7 +2810,17 @@
      "date": "2020-08-18"
     },
     "startSeconds": 20
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EnNG7ll8BqM",
+     "title": "Tanie Linie Lotnicze = najgorsze wakacje?",
+     "date": "2024-01-22"
+    },
+    "startSeconds": 750
+   },
+   "recentCount": 0,
+   "homeRank": 164
   },
   {
    "slug": "rysiu-z-klanu",
@@ -2021,7 +2843,18 @@
      "date": "2011-09-12"
     },
     "startSeconds": 82
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "duOcA7799bI",
+     "title": "Młodość Caroline Derpienski i kask rowerowy jak poduszka powietrzna - Lekko Stronniczy 1992",
+     "number": 1992,
+     "date": "2023-05-23"
+    },
+    "startSeconds": 444
+   },
+   "recentCount": 0,
+   "homeRank": 182
   },
   {
    "slug": "chatgpt-jako-trzeci-prowadzacy",
@@ -2045,7 +2878,17 @@
      "date": "2022-12-15"
     },
     "startSeconds": 30
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "U19F6-aPxT0",
+     "title": "Ławeczki za 9 mln gorące jak piosenki Norbiego",
+     "date": "2025-06-23"
+    },
+    "startSeconds": 628
+   },
+   "recentCount": 0,
+   "homeRank": 88
   },
   {
    "slug": "daniel-craig-konczy-odcinek",
@@ -2069,7 +2912,17 @@
      "date": "2011-04-06"
     },
     "startSeconds": 229
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "CnMF9k6Spz8",
+     "title": "Polska policja i fotoradary w Polsce",
+     "date": "2023-10-27"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 183
   },
   {
    "slug": "skarpetki-do-butow",
@@ -2097,7 +2950,17 @@
      "date": "2012-05-17"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "v-6jiYhi1Nk",
+     "title": "Anomalie pogodowe w Chinach",
+     "date": "2024-03-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 143
   },
   {
    "slug": "wszyscy-umrzemy",
@@ -2122,7 +2985,17 @@
      "date": "2013-10-03"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "27jFAEiF4_U",
+     "title": "Recenzujemy nowy produkt Apple",
+     "date": "2026-03-19"
+    },
+    "startSeconds": 192
+   },
+   "recentCount": 1,
+   "homeRank": 112
   },
   {
    "slug": "wszystko-jest-na-zywo-i-nieudawane",
@@ -2146,7 +3019,17 @@
      "date": "2011-04-13"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0DCxgJ725Oo",
+     "title": "Najpiękniejsze Miejsca Na Ziemi: RZESZÓW 🇵🇱",
+     "date": "2024-05-17"
+    },
+    "startSeconds": 120
+   },
+   "recentCount": 0,
+   "homeRank": 165
   },
   {
    "slug": "mateusz-grzesiak",
@@ -2169,7 +3052,17 @@
      "date": "2014-12-03"
     },
     "startSeconds": 225
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "t2_Ch-VOHmo",
+     "title": "SITUATIONSHIP - co to jest? Gościnnie: Dominik Bos",
+     "date": "2024-03-04"
+    },
+    "startSeconds": 252
+   },
+   "recentCount": 0,
+   "homeRank": 166
   },
   {
    "slug": "pachnie-patologia",
@@ -2191,7 +3084,17 @@
      "date": "2025-04-21"
     },
     "startSeconds": 22
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gpILYXPI-Bk",
+     "title": "Nie dotykaj mnie",
+     "date": "2026-09-21"
+    },
+    "startSeconds": 419
+   },
+   "recentCount": 8,
+   "homeRank": 27
   },
   {
    "slug": "ola-z-montazu",
@@ -2216,7 +3119,17 @@
      "date": "2021-11-24"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cZ8q5ojr1o0",
+     "title": "Czytamy listy od widzów ",
+     "date": "2026-02-13"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 107
   },
   {
    "slug": "be-cringe-be-free",
@@ -2241,7 +3154,17 @@
      "date": "2012-10-24"
     },
     "startSeconds": 424
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xOOeIIWiQLI",
+     "title": "Chłopa nie ma od 200 odcinków! Lekko Stronniczy BEST OF",
+     "date": "2026-08-31"
+    },
+    "startSeconds": 1207
+   },
+   "recentCount": 1,
+   "homeRank": 108
   },
   {
    "slug": "babelki-oplywajace-jadra-radka",
@@ -2266,7 +3189,17 @@
      "date": "2013-02-20"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kQhZvD89KGk",
+     "title": "Jak widzimy AI za 10 lat?",
+     "date": "2026-02-11"
+    },
+    "startSeconds": 598
+   },
+   "recentCount": 1,
+   "homeRank": 109
   },
   {
    "slug": "paczkomat-jako-plus-mieszkania",
@@ -2291,7 +3224,17 @@
      "date": "2022-03-14"
     },
     "startSeconds": 586
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0axa-M6EN5Q",
+     "title": "Sposób na najlepsze wakacje w Twoim życiu",
+     "date": "2026-05-22"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 7,
+   "homeRank": 31
   },
   {
    "slug": "wodociagi-kieleckie",
@@ -2312,7 +3255,17 @@
      "date": "2021-02-03"
     },
     "startSeconds": 429
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "6oJjdB8JyF0",
+     "title": "Stary wrócił z mlekiem",
+     "date": "2026-11-13"
+    },
+    "startSeconds": 292
+   },
+   "recentCount": 1,
+   "homeRank": 79
   },
   {
    "slug": "5g",
@@ -2339,7 +3292,17 @@
      "date": "2020-04-21"
     },
     "startSeconds": 374
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kopnRwV7p9A",
+     "title": "Z tym 5G jest gorzej niż myśleliśmy",
+     "date": "2025-05-22"
+    },
+    "startSeconds": 255
+   },
+   "recentCount": 0,
+   "homeRank": 167
   },
   {
    "slug": "gazeta-reporter",
@@ -2363,7 +3326,18 @@
      "date": "2012-02-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "P0vKj-sRiH0",
+     "title": "Kierowcy BMW wypadli najgorzej w teście na psychopatę - Lekko Stronniczy 1609",
+     "number": 1609,
+     "date": "2021-12-02"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 192
   },
   {
    "slug": "gala-i-tibia",
@@ -2387,7 +3361,18 @@
      "date": "2011-06-30"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "e6EwIzXGoUU",
+     "title": "Szkoła Demokratyczna - LS #554",
+     "number": 554,
+     "date": "2013-04-11"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 193
   },
   {
    "slug": "mam-to",
@@ -2413,7 +3398,17 @@
      "date": "2020-06-16"
     },
     "startSeconds": 509
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "LcVR9yLz9dw",
+     "title": "Sprawdzamy czy internet jest już martwy",
+     "date": "2025-12-09"
+    },
+    "startSeconds": 115
+   },
+   "recentCount": 2,
+   "homeRank": 80
   },
   {
    "slug": "volkswagen",
@@ -2438,7 +3433,17 @@
      "date": "2012-08-13"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NSCWnx9qkas",
+     "title": "Takiego telefonu jeszcze nie było",
+     "date": "2026-06-05"
+    },
+    "startSeconds": 583
+   },
+   "recentCount": 1,
+   "homeRank": 76
   },
   {
    "slug": "wyrob-czekoladopodobny",
@@ -2462,7 +3467,17 @@
      "date": "2011-12-07"
     },
     "startSeconds": 79
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w3zS33w7rr8",
+     "title": "Włodek oddał krew",
+     "date": "2026-02-24"
+    },
+    "startSeconds": 516
+   },
+   "recentCount": 2,
+   "homeRank": 73
   },
   {
    "slug": "jedzmy-razem-prince-polo",
@@ -2484,7 +3499,17 @@
      "date": "2023-10-02"
     },
     "startSeconds": 708
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EaQKfrJ6TBg",
+     "title": "Kto doniósł do Krajowej Administracji Skarbowej?",
+     "date": "2026-09-24"
+    },
+    "startSeconds": 193
+   },
+   "recentCount": 5,
+   "homeRank": 41
   },
   {
    "slug": "wagrowiec",
@@ -2508,7 +3533,17 @@
      "date": "2021-03-05"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bAJ6F96i254",
+     "title": "Koń zwalony",
+     "date": "2025-03-12"
+    },
+    "startSeconds": 779
+   },
+   "recentCount": 0,
+   "homeRank": 124
   },
   {
    "slug": "plaska-ziemia",
@@ -2533,7 +3568,17 @@
      "date": "2019-09-25"
     },
     "startSeconds": 134
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0jCpLAmohmM",
+     "title": "Krytyka w ogóle mnie nie rusza",
+     "date": "2026-02-16"
+    },
+    "startSeconds": 136
+   },
+   "recentCount": 1,
+   "homeRank": 115
   },
   {
    "slug": "iphone-duo",
@@ -2555,7 +3600,17 @@
      "date": "2026-09-15"
     },
     "startSeconds": 60
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "4or8a83cMtE",
+     "title": "Czy marka musi szyć dla wszystkich?",
+     "date": "2026-11-06"
+    },
+    "startSeconds": 628
+   },
+   "recentCount": 8,
+   "homeRank": 30
   },
   {
    "slug": "uniwersytet-wroclawski",
@@ -2578,7 +3633,18 @@
      "date": "2011-12-19"
     },
     "startSeconds": 93
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "YdT40H6Arfg",
+     "title": "Wiersze z Google - LS #619",
+     "number": 619,
+     "date": "2013-07-11"
+    },
+    "startSeconds": 208
+   },
+   "recentCount": 0,
+   "homeRank": 197
   },
   {
    "slug": "mortal-kombat-finish-it",
@@ -2602,7 +3668,17 @@
      "date": "2011-04-21"
     },
     "startSeconds": 291
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oTiMT-K6Tg4",
+     "title": "Weekendowy BEST OF - Lekko Stronniczy 1800,5",
+     "date": "2022-11-05"
+    },
+    "startSeconds": 847
+   },
+   "recentCount": 0,
+   "homeRank": 198
   },
   {
    "slug": "energy-2000",
@@ -2626,7 +3702,18 @@
      "date": "2011-09-19"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "OkzRhYpen8E",
+     "title": "Czas pokochać Legię Warszawa - Lekko Stronniczy 1936",
+     "number": 1936,
+     "date": "2023-03-06"
+    },
+    "startSeconds": 797
+   },
+   "recentCount": 0,
+   "homeRank": 199
   },
   {
    "slug": "lody-matcha-i-mleko-w-tubce",
@@ -2651,7 +3738,18 @@
      "date": "2021-11-01"
     },
     "startSeconds": 69
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "juHc2-TSBG8",
+     "title": "Najpiękniejsze perfumy na świecie według Włodka - Lekko Stronniczy 1715",
+     "number": 1715,
+     "date": "2022-04-29"
+    },
+    "startSeconds": 111
+   },
+   "recentCount": 0,
+   "homeRank": 200
   },
   {
    "slug": "montazysta-adam",
@@ -2675,7 +3773,17 @@
      "date": "2020-10-07"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "LsyMAwta-Mg",
+     "title": "Oglądamy wywiad z Remigiuszem Mrozem",
+     "date": "2025-11-25"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 125
   },
   {
    "slug": "pani-bialowas",
@@ -2699,7 +3807,18 @@
      "date": "2012-03-13"
     },
     "startSeconds": 73
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-PYmuyayvp4",
+     "title": "Sylwester! - LS #481",
+     "number": 481,
+     "date": "2012-12-31"
+    },
+    "startSeconds": 296
+   },
+   "recentCount": 0,
+   "homeRank": 208
   },
   {
    "slug": "elektryk-wysokich-napiec",
@@ -2722,7 +3841,17 @@
      "date": "2023-11-14"
     },
     "startSeconds": 328
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xOOeIIWiQLI",
+     "title": "Chłopa nie ma od 200 odcinków! Lekko Stronniczy BEST OF",
+     "date": "2026-08-31"
+    },
+    "startSeconds": 1913
+   },
+   "recentCount": 2,
+   "homeRank": 65
   },
   {
    "slug": "wojna-z-radkiem-kotarskim",
@@ -2747,7 +3876,17 @@
      "date": "2013-10-15"
     },
     "startSeconds": 12
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pdDLz7kzt_U",
+     "title": "Szczęsny w BARCELONIE!",
+     "date": "2024-09-30"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 174
   },
   {
    "slug": "alfunia",
@@ -2769,7 +3908,17 @@
      "date": "2025-06-03"
     },
     "startSeconds": 146
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "GBlnVYqO0x0",
+     "title": "Nasze NAJLEPSZE metody na lepszy sen",
+     "date": "2026-10-23"
+    },
+    "startSeconds": 147
+   },
+   "recentCount": 5,
+   "homeRank": 42
   },
   {
    "slug": "zlatan-i-pewnosc-siebie",
@@ -2793,7 +3942,17 @@
      "date": "2022-05-30"
     },
     "startSeconds": 634
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "RLqTjL_lIYk",
+     "title": "Młody polski milioner wraca i… POZYWA!",
+     "date": "2025-09-09"
+    },
+    "startSeconds": 781
+   },
+   "recentCount": 0,
+   "homeRank": 126
   },
   {
    "slug": "daj-mi-przeprosic",
@@ -2817,7 +3976,17 @@
      "date": "2013-07-30"
     },
     "startSeconds": 149
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "l1I0zUGisPU",
+     "title": "Jak działa botox i czy już czas go wstrzykiwać?",
+     "date": "2024-10-17"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 127
   },
   {
    "slug": "departament-dzwiekow",
@@ -2840,7 +4009,17 @@
      "date": "2020-08-24"
     },
     "startSeconds": 322
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "eOZrG0FG19o",
+     "title": "Ten człowiek zadbał o demografię jak nikt inny",
+     "date": "2025-09-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 154
   },
   {
    "slug": "matura-to-bzdura",
@@ -2864,7 +4043,17 @@
      "date": "2012-11-12"
     },
     "startSeconds": 67
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1sLn3FCSn7M",
+     "title": "Oceniamy Miss i Mistera Polski",
+     "date": "2026-04-02"
+    },
+    "startSeconds": 10
+   },
+   "recentCount": 1,
+   "homeRank": 82
   },
   {
    "slug": "mogli-powiedziec-ze-500",
@@ -2888,7 +4077,17 @@
      "date": "2022-08-03"
     },
     "startSeconds": 113
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gOLQ_XYVrEE",
+     "title": "Proza życia",
+     "date": "2026-03-25"
+    },
+    "startSeconds": 132
+   },
+   "recentCount": 1,
+   "homeRank": 128
   },
   {
    "slug": "turbo",
@@ -2913,7 +4112,17 @@
      "date": "2011-08-17"
     },
     "startSeconds": 109
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oaAtK5M_Qbc",
+     "title": "Nasza RELACJA z Le Mans",
+     "date": "2026-06-23"
+    },
+    "startSeconds": 157
+   },
+   "recentCount": 2,
+   "homeRank": 83
   },
   {
    "slug": "folkstar",
@@ -2936,7 +4145,17 @@
      "date": "2022-12-28"
     },
     "startSeconds": 545
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oCiSQ-2R1ZI",
+     "title": "Wiedźmin 3 Remaster, ale to Folkstar",
+     "date": "2026-10-06"
+    },
+    "startSeconds": 769
+   },
+   "recentCount": 5,
+   "homeRank": 46
   },
   {
    "slug": "janusz-kowalski",
@@ -2959,7 +4178,17 @@
      "date": "2021-11-29"
     },
     "startSeconds": 867
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "5WMnDJvGrWw",
+     "title": "Janusz Kowalski tańczy jak w lustrach",
+     "date": "2025-04-01"
+    },
+    "startSeconds": 590
+   },
+   "recentCount": 0,
+   "homeRank": 184
   },
   {
    "slug": "ksiezna-angelika",
@@ -2979,7 +4208,17 @@
      "date": "2020-09-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NfSOnVT5QLc",
+     "title": "Czy to Omega?",
+     "date": "2026-01-30"
+    },
+    "startSeconds": 519
+   },
+   "recentCount": 1,
+   "homeRank": 120
   },
   {
    "slug": "steam-deck-wlodka",
@@ -3002,7 +4241,17 @@
      "date": "2023-11-16"
     },
     "startSeconds": 60
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "D0U9C1kIZbc",
+     "title": "Jakie będzie GTA VI?",
+     "date": "2026-11-16"
+    },
+    "startSeconds": 782
+   },
+   "recentCount": 1,
+   "homeRank": 94
   },
   {
    "slug": "szach-mat-ateisci",
@@ -3026,7 +4275,17 @@
      "date": "2014-03-19"
     },
     "startSeconds": 234
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kI4ICt0h8Co",
+     "title": "Aforyzmy o lewicy",
+     "date": "2025-01-28"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 185
   },
   {
    "slug": "absurdalne-taktyki-meczowe",
@@ -3051,7 +4310,18 @@
      "date": "2012-06-12"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "iobIRZytHh0",
+     "title": "Pijemy z Najmanem - Lekko Stronniczy 1882",
+     "number": 1882,
+     "date": "2022-12-20"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 225
   },
   {
    "slug": "dawid-podsiadlo-na-miniaturce",
@@ -3074,7 +4344,18 @@
      "date": "2022-09-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "2hAsk3QMtcs",
+     "title": "Kanye West tym razem przesadził - Lekko Stronniczy 1846",
+     "number": 1846,
+     "date": "2022-10-31"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 226
   },
   {
    "slug": "jez",
@@ -3099,7 +4380,18 @@
      "date": "2011-09-30"
     },
     "startSeconds": 168
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "sJgPaz6H68w",
+     "title": "Kto pójdzie do nieba? - Lekko Stronniczy 1867",
+     "number": 1867,
+     "date": "2022-11-29"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 227
   },
   {
    "slug": "piwo-ls",
@@ -3123,7 +4415,18 @@
      "date": "2011-09-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "r0nG8Gnul6I",
+     "title": "Matura będzie łatwiejsza w następnym roku - Lekko Stronniczy #1345",
+     "number": 1345,
+     "date": "2020-11-27"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 228
   },
   {
    "slug": "radiohead-i-muzyka-dla-inteligentnych",
@@ -3148,7 +4451,17 @@
      "date": "2021-01-22"
     },
     "startSeconds": 738
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "QdNsSMslBF8",
+     "title": "Ile trwał najkrótszy lot samolotem",
+     "date": "2026-02-06"
+    },
+    "startSeconds": 82
+   },
+   "recentCount": 2,
+   "homeRank": 89
   },
   {
    "slug": "langusta-na-palmie",
@@ -3171,7 +4484,17 @@
      "date": "2021-02-17"
     },
     "startSeconds": 509
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "5kGLGBZVbv4",
+     "title": "o. Adam Szustak, Langusta na palmie i pewien influencer - ateista",
+     "date": "2025-02-12"
+    },
+    "startSeconds": 42
+   },
+   "recentCount": 0,
+   "homeRank": 194
   },
   {
    "slug": "kompleks-mlyn",
@@ -3191,7 +4514,17 @@
      "date": "2025-02-27"
     },
     "startSeconds": 869
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "engvI1Z-t1g",
+     "title": "Wróciliśmy! Lekko Stronniczy MEGA BEST OF",
+     "date": "2025-09-01"
+    },
+    "startSeconds": 5340
+   },
+   "recentCount": 0,
+   "homeRank": 121
   },
   {
    "slug": "tajne-archiwum-watykanskie",
@@ -3214,7 +4547,17 @@
      "date": "2019-08-08"
     },
     "startSeconds": 480
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "8L0mhbdoY2s",
+     "title": "Wyprowadzka z Warszawy",
+     "date": "2024-11-28"
+    },
+    "startSeconds": 522
+   },
+   "recentCount": 0,
+   "homeRank": 195
   },
   {
    "slug": "kacper-bedzie-wiedzial",
@@ -3237,7 +4580,17 @@
      "date": "2025-09-23"
     },
     "startSeconds": 30
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "REThY5L4YNM",
+     "title": "Kukiriniarze zawładnęli polskimi drogami",
+     "date": "2026-09-30"
+    },
+    "startSeconds": 65
+   },
+   "recentCount": 2,
+   "homeRank": 71
   },
   {
    "slug": "kuba-talar-z-bacalar",
@@ -3261,7 +4614,17 @@
      "date": "2013-03-05"
     },
     "startSeconds": 176
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ISIfEFyN0gk",
+     "title": "Czy jeden prosty trick zmieni rynek mieszkań?",
+     "date": "2026-02-23"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 135
   },
   {
    "slug": "igor-spi",
@@ -3285,7 +4648,18 @@
      "date": "2021-02-02"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cNv4X84AxE0",
+     "title": "Kto wygra wybory parlamentarne 2023? Najlepsze miejsce na weekend w Polsce - Lekko Stronniczy 1973",
+     "number": 1973,
+     "date": "2023-04-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 241
   },
   {
    "slug": "ale-nie-kosztem-cudzego-cierpienia",
@@ -3308,7 +4682,17 @@
      "date": "2013-01-16"
     },
     "startSeconds": 237
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vbDHUTlXT00",
+     "title": "Czy stać nas na zakup mieszkania w Europie?",
+     "date": "2026-09-25"
+    },
+    "startSeconds": 186
+   },
+   "recentCount": 1,
+   "homeRank": 136
   },
   {
    "slug": "ciamkajacy-czolg",
@@ -3330,7 +4714,17 @@
      "date": "2024-10-09"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hY0oMkfZLrA",
+     "title": "Jest jeden element w samolocie, którego lepiej nie dotykać",
+     "date": "2026-05-28"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 72
   },
   {
    "slug": "czas-pokaze",
@@ -3354,7 +4748,17 @@
      "date": "2012-04-16"
     },
     "startSeconds": 47
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TiA52Wox874",
+     "title": "Gołębie",
+     "date": "2026-11-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 4,
+   "homeRank": 57
   },
   {
    "slug": "i-wszystko-jasne",
@@ -3376,7 +4780,17 @@
      "date": "2026-05-01"
     },
     "startSeconds": 611
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0axa-M6EN5Q",
+     "title": "Sposób na najlepsze wakacje w Twoim życiu",
+     "date": "2026-05-22"
+    },
+    "startSeconds": 255
+   },
+   "recentCount": 5,
+   "homeRank": 48
   },
   {
    "slug": "instytut-brestologii",
@@ -3396,7 +4810,18 @@
      "date": "2011-09-09"
     },
     "startSeconds": 103
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "q30CSYyCWpk",
+     "title": "Dziewczyny bez makijażu - LS #170",
+     "number": 170,
+     "date": "2011-10-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 242
   },
   {
    "slug": "kammel-i-ten-drugi",
@@ -3419,7 +4844,18 @@
      "date": "2014-03-03"
     },
     "startSeconds": 42
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "fhmwHRskKiI",
+     "title": "Polska Telewizja - LS #829",
+     "number": 829,
+     "date": "2014-05-01"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 243
   },
   {
    "slug": "kim-jestes-jestes-zwyciezca",
@@ -3443,7 +4879,18 @@
      "date": "2013-09-17"
     },
     "startSeconds": 1
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nYH3Zefjdyo",
+     "title": "Czy Karol planuje dzieci? - Lekko Stronniczy #1154",
+     "number": 1154,
+     "date": "2020-03-05"
+    },
+    "startSeconds": 89
+   },
+   "recentCount": 0,
+   "homeRank": 244
   },
   {
    "slug": "nie-moge-uwierzyc-naprawde",
@@ -3466,7 +4913,17 @@
      "date": "2026-03-24"
     },
     "startSeconds": 321
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wup4QC3pnYE",
+     "title": "To koniec",
+     "date": "2026-05-12"
+    },
+    "startSeconds": 43
+   },
+   "recentCount": 5,
+   "homeRank": 49
   },
   {
    "slug": "no-tak-srednio-bym-powiedzial",
@@ -3489,7 +4946,17 @@
      "date": "2024-09-12"
     },
     "startSeconds": 411
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0pq5ix7mJXM",
+     "title": "Rura musi biegać",
+     "date": "2026-04-22"
+    },
+    "startSeconds": 447
+   },
+   "recentCount": 4,
+   "homeRank": 53
   },
   {
    "slug": "odcinek-2000",
@@ -3516,7 +4983,18 @@
      "date": "2014-07-25"
     },
     "startSeconds": 210
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "D-QFsSH9OPE",
+     "title": "Zbigniew Ziobro: Suwerenna Polska i Zwrot Podatku 2023: co poszło nie tak? - Lekko Stronniczy 1982",
+     "number": 1982,
+     "date": "2023-05-09"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 245
   },
   {
    "slug": "prosilbym-szybciej",
@@ -3538,7 +5016,17 @@
      "date": "2024-12-20"
     },
     "startSeconds": 438
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ZqC5T8un8eI",
+     "title": "Bojkot Eurowizji? Kontrowersje wokół Izraela",
+     "date": "2025-10-02"
+    },
+    "startSeconds": 156
+   },
+   "recentCount": 0,
+   "homeRank": 122
   },
   {
    "slug": "reklama-ksiazki-na-koncu-odcinka",
@@ -3563,7 +5051,17 @@
      "date": "2011-04-06"
     },
     "startSeconds": 249
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "W7ZMQFCMzwQ",
+     "title": "Justyna Steczkowska - Eurowizja 2025, o której chyba chcemy zapomnieć",
+     "date": "2025-05-19"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 196
   },
   {
    "slug": "za-wolnosc-nasza-i-wasza",
@@ -3585,7 +5083,17 @@
      "date": "2024-09-24"
     },
     "startSeconds": 301
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zgrC6DIFxDU",
+     "title": "O nie, tutaj idziemy znowu ",
+     "date": "2026-04-14"
+    },
+    "startSeconds": 869
+   },
+   "recentCount": 1,
+   "homeRank": 91
   },
   {
    "slug": "zegarek-wlodka",
@@ -3609,7 +5117,17 @@
      "date": "2012-03-20"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PMLoEqj9Gs8",
+     "title": "iPhone Duo. Hit czy kit?",
+     "date": "2026-09-15"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 113
   },
   {
    "slug": "andrzej-duda",
@@ -3632,7 +5150,18 @@
      "date": "2020-08-11"
     },
     "startSeconds": 261
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bSmS3buKME4",
+     "title": "Mamo, możemy Blues Brothers? Mamy Blues Brothers w domu - Lekko Stronniczy 1868",
+     "number": 1868,
+     "date": "2022-11-30"
+    },
+    "startSeconds": 313
+   },
+   "recentCount": 0,
+   "homeRank": 246
   },
   {
    "slug": "dawid-podsiadlo-i-radek-kotarski",
@@ -3657,7 +5186,17 @@
      "date": "2021-08-23"
     },
     "startSeconds": 21
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PWI9m51XpgM",
+     "title": "Włodek poznaje świat influencerów",
+     "date": "2026-03-10"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 137
   },
   {
    "slug": "dziennik-ustaw",
@@ -3680,7 +5219,18 @@
      "date": "2011-07-17"
     },
     "startSeconds": 84
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MhymUsPiFVE",
+     "title": "Msza św. w intencji Włodka i Karola - Lekko Stronniczy #1342",
+     "number": 1342,
+     "date": "2020-11-24"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 247
   },
   {
    "slug": "imponderabilia",
@@ -3704,7 +5254,18 @@
      "date": "2011-07-27"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "OEzux0b8XiA",
+     "title": "Jordan Peterson będzie w Imponderabiliach? - Lekko Stronniczy 1731",
+     "number": 1731,
+     "date": "2022-05-23"
+    },
+    "startSeconds": 238
+   },
+   "recentCount": 0,
+   "homeRank": 248
   },
   {
    "slug": "kuguar",
@@ -3729,7 +5290,17 @@
      "date": "2014-04-08"
     },
     "startSeconds": 119
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Nw51RqMTqAI",
+     "title": "NAJLEPSZE MIASTO W POLSCE gdzie zarabia się najwięcej",
+     "date": "2024-01-12"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 201
   },
   {
    "slug": "niewymuszone-piekno",
@@ -3755,7 +5326,18 @@
      "date": "2013-02-21"
     },
     "startSeconds": 192
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cNv4X84AxE0",
+     "title": "Kto wygra wybory parlamentarne 2023? Najlepsze miejsce na weekend w Polsce - Lekko Stronniczy 1973",
+     "number": 1973,
+     "date": "2023-04-26"
+    },
+    "startSeconds": 409
+   },
+   "recentCount": 0,
+   "homeRank": 249
   },
   {
    "slug": "obejrzyjcie-luthera",
@@ -3779,7 +5361,18 @@
      "date": "2012-03-09"
     },
     "startSeconds": 85
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1Y0P-6G5rzg",
+     "title": "Czemu Robert Makłowicz zadzwonił do Karola? - Lekko Stronniczy 1411",
+     "number": 1411,
+     "date": "2021-03-01"
+    },
+    "startSeconds": 188
+   },
+   "recentCount": 0,
+   "homeRank": 250
   },
   {
    "slug": "sushi-z-figurskim",
@@ -3803,7 +5396,18 @@
      "date": "2013-03-29"
     },
     "startSeconds": 251
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "AtlxAjoRtTQ",
+     "title": "Kto ma rację? Włodek nie wierzy, Karol wręcz przeciwnie - Lekko Stronniczy 1660",
+     "number": 1660,
+     "date": "2022-02-11"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 251
   },
   {
    "slug": "android-rzadzi",
@@ -3826,7 +5430,18 @@
      "date": "2012-08-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Ev-JgMWtyVM",
+     "title": "Anonimowi w Google - LS #582",
+     "number": 582,
+     "date": "2013-05-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 252
   },
   {
    "slug": "cukier-puder-jako-kokaina",
@@ -3850,7 +5465,17 @@
      "date": "2025-02-28"
     },
     "startSeconds": 45
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gui8MvQqlAs",
+     "title": "Dla kogo są nowe okulary Meta?",
+     "date": "2025-09-24"
+    },
+    "startSeconds": 684
+   },
+   "recentCount": 0,
+   "homeRank": 138
   },
   {
    "slug": "gitara-wlodka",
@@ -3875,7 +5500,18 @@
      "date": "2012-06-04"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wagsMjEw54s",
+     "title": "Co daje szczęście? - Lekko Stronniczy #1024",
+     "number": 1024,
+     "date": "2019-09-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 253
   },
   {
    "slug": "gotye-feat-kimbra",
@@ -3898,7 +5534,18 @@
      "date": "2012-01-16"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "FCW3nfsOQqA",
+     "title": "Dlaczego Adam Glapiński trywializując rzeczywistość obraża Polaków? - Lekko Stronniczy 1682",
+     "number": 1682,
+     "date": "2022-03-15"
+    },
+    "startSeconds": 200
+   },
+   "recentCount": 0,
+   "homeRank": 254
   },
   {
    "slug": "grzegorz-jankowski",
@@ -3921,7 +5568,17 @@
      "date": "2025-01-31"
     },
     "startSeconds": 27
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_ykzRBY5lEc",
+     "title": "Edzio, Ramzes i Aramis: kto jest koniem kogo?",
+     "date": "2026-10-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 3,
+   "homeRank": 64
   },
   {
    "slug": "ile-miejsca-zajmuje-bilion",
@@ -3946,7 +5603,17 @@
      "date": "2020-05-22"
     },
     "startSeconds": 81
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Ce0aVW34AnQ",
+     "title": "Dostaniemy 5 mln od Google",
+     "date": "2025-02-18"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 202
   },
   {
    "slug": "karol-na-sciance",
@@ -3970,7 +5637,17 @@
      "date": "2015-03-11"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "4_u1x0x8OoA",
+     "title": "Jak mieć 30 DNI płatnego urlopu?",
+     "date": "2025-05-08"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 203
   },
   {
    "slug": "klamiesz",
@@ -3993,7 +5670,17 @@
      "date": "2022-06-20"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "S3KE3weAxgM",
+     "title": "TWÓJ STARY",
+     "date": "2024-10-04"
+    },
+    "startSeconds": 3
+   },
+   "recentCount": 0,
+   "homeRank": 152
   },
   {
    "slug": "maraton-karola",
@@ -4018,7 +5705,18 @@
      "date": "2022-05-09"
     },
     "startSeconds": 927
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "iOW80vsGcyY",
+     "title": "Jak przebiec maraton i nie umrzeć? - Lekko Stronniczy 2016",
+     "number": 2016,
+     "date": "2023-09-25"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 255
   },
   {
    "slug": "marriott",
@@ -4041,7 +5739,18 @@
      "date": "2012-05-08"
     },
     "startSeconds": 314
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "5IvwNJhsY5U",
+     "title": "Polecamy najnowszy serial Remigiusza Mroza - Lekko Stronniczy 1870",
+     "number": 1870,
+     "date": "2022-12-02"
+    },
+    "startSeconds": 427
+   },
+   "recentCount": 0,
+   "homeRank": 256
   },
   {
    "slug": "marynarka-dla-wiarygodnosci",
@@ -4065,7 +5774,18 @@
      "date": "2013-11-26"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ULcukK0p-ac",
+     "title": "Drenaż mózgu - LS #974",
+     "number": 974,
+     "date": "2014-11-20"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 257
   },
   {
    "slug": "masc-na-bol-tylka",
@@ -4090,7 +5810,17 @@
      "date": "2013-11-20"
     },
     "startSeconds": 181
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ESkkfawGzIA",
+     "title": "Historia Jednego Wywiadu",
+     "date": "2024-01-31"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 204
   },
   {
    "slug": "nie-powiem-panu",
@@ -4113,7 +5843,17 @@
      "date": "2011-09-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TiA52Wox874",
+     "title": "Gołębie",
+     "date": "2026-11-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 116
   },
   {
    "slug": "niska-ogladalnosc",
@@ -4138,7 +5878,17 @@
      "date": "2014-07-01"
     },
     "startSeconds": 401
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pqw5nl1uCIQ",
+     "title": "Jak powstały piramidy?",
+     "date": "2025-10-22"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 205
   },
   {
    "slug": "papierosy-wernera-heisenberga",
@@ -4163,7 +5913,17 @@
      "date": "2014-09-04"
     },
     "startSeconds": 208
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "aT1LM5lswvY",
+     "title": "Ile trzeba zarabiać, żeby żyć na poziomie? Poprawnej odpowiedzi udziela Tomasz Hajto",
+     "date": "2024-07-05"
+    },
+    "startSeconds": 748
+   },
+   "recentCount": 0,
+   "homeRank": 171
   },
   {
    "slug": "piateczek",
@@ -4188,7 +5948,17 @@
      "date": "2013-09-16"
     },
     "startSeconds": 145
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "VVvX6v3wnuc",
+     "title": "Dlaczego Robert De Niro gardzi bolesławicką ceramiką?",
+     "date": "2026-10-09"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 1,
+   "homeRank": 139
   },
   {
    "slug": "radom",
@@ -4212,7 +5982,17 @@
      "date": "2012-12-20"
     },
     "startSeconds": 87
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "QF4nIZZV4xA",
+     "title": "Justin Timberlake po \"jednym martini\", jak Polska na Euro 2024 po dwóch meczach. Został tylko honor.",
+     "date": "2024-06-24"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 206
   },
   {
    "slug": "remont-nowego-studia",
@@ -4237,7 +6017,17 @@
      "date": "2023-02-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "JRN_FWh5gbU",
+     "title": "Remont mieszkania: na co uważać kupując drzwi?",
+     "date": "2024-07-24"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 172
   },
   {
    "slug": "reka-mnie-swierzbi",
@@ -4260,7 +6050,17 @@
      "date": "2024-04-09"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kI4ICt0h8Co",
+     "title": "Aforyzmy o lewicy",
+     "date": "2025-01-28"
+    },
+    "startSeconds": 351
+   },
+   "recentCount": 0,
+   "homeRank": 140
   },
   {
    "slug": "spider-s-web-i-przemek-pajak",
@@ -4284,7 +6084,17 @@
      "date": "2025-01-29"
     },
     "startSeconds": 56
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Afo6akwJjcI",
+     "title": "Widzimy się we wrześniu ",
+     "date": "2026-06-30"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 110
   },
   {
    "slug": "szczury-ze-skrzydlami",
@@ -4309,7 +6119,18 @@
      "date": "2012-08-09"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PcLhrq0kWTc",
+     "title": "Katolickie memy. Czy można się z nich śmiać? - Lekko Stronniczy 1452",
+     "number": 1452,
+     "date": "2021-04-27"
+    },
+    "startSeconds": 39
+   },
+   "recentCount": 0,
+   "homeRank": 258
   },
   {
    "slug": "termofor-thermomix",
@@ -4333,7 +6154,17 @@
      "date": "2023-01-25"
     },
     "startSeconds": 460
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MHkYBmHs3Ak",
+     "title": "Szczera opinia o sztuce \"Moja wersja prawdy\" Radosława Kotarskiego",
+     "date": "2025-03-10"
+    },
+    "startSeconds": 649
+   },
+   "recentCount": 0,
+   "homeRank": 173
   },
   {
    "slug": "to-jest-moje-miasto",
@@ -4357,7 +6188,18 @@
      "date": "2011-12-22"
     },
     "startSeconds": 86
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "5w6p6eVd-6Q",
+     "title": "Karol jak zawsze TOP, tym razem opowiada o tym jak prawie spalił hotel w USA - Lekko Stronniczy 1857",
+     "number": 1857,
+     "date": "2022-11-15"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 259
   },
   {
    "slug": "trololo",
@@ -4381,7 +6223,18 @@
      "date": "2011-11-03"
     },
     "startSeconds": 250
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kHQSw8yeauc",
+     "title": "Co łączy Włodka z Leninem? - Lekko Stronniczy 1869",
+     "number": 1869,
+     "date": "2022-12-01"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 260
   },
   {
    "slug": "tusk-na-bialym-koniu",
@@ -4405,7 +6258,17 @@
      "date": "2021-08-16"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "dJ9k2WO5mWY",
+     "title": "Nadchodzi służba wojskowa?",
+     "date": "2025-03-18"
+    },
+    "startSeconds": 86
+   },
+   "recentCount": 0,
+   "homeRank": 207
   },
   {
    "slug": "wstawajcie-wczesniej",
@@ -4430,7 +6293,18 @@
      "date": "2013-01-24"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TcyhBeBK-2A",
+     "title": "Wolni Słowianie kontratakują - Lekko Stronniczy #1382",
+     "number": 1382,
+     "date": "2021-01-19"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 261
   },
   {
    "slug": "wszystko-przez-donalda-tuska",
@@ -4455,7 +6329,17 @@
      "date": "2013-08-27"
     },
     "startSeconds": 170
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zgrC6DIFxDU",
+     "title": "O nie, tutaj idziemy znowu ",
+     "date": "2026-04-14"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 141
   },
   {
    "slug": "warszawski-inwestor",
@@ -4478,7 +6362,18 @@
      "date": "2021-02-26"
     },
     "startSeconds": 141
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "A8egb9brS34",
+     "title": "Jak poznawać grube ryby, czyli NIE BĄDŹ BIEDNY - Lekko Stronniczy 1444",
+     "number": 1444,
+     "date": "2021-04-15"
+    },
+    "startSeconds": 367
+   },
+   "recentCount": 0,
+   "homeRank": 262
   },
   {
    "slug": "pomaganie-jest-trendy",
@@ -4502,7 +6397,17 @@
      "date": "2011-04-25"
     },
     "startSeconds": 258
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "OxYe3noxg2A",
+     "title": "Lekko Stronnicza Akcja 2012 - Prawdziwi Raperzy Pomagają",
+     "date": "2012-05-31"
+    },
+    "startSeconds": 109
+   },
+   "recentCount": 0,
+   "homeRank": 263
   },
   {
    "slug": "magiczna-kula",
@@ -4525,7 +6430,17 @@
      "date": "2025-04-16"
     },
     "startSeconds": 172
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PNPbGbh5LCk",
+     "title": "Zastanów się czy na pewno chcesz to oglądać",
+     "date": "2026-03-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 84
   },
   {
    "slug": "trytytki",
@@ -4549,7 +6464,17 @@
      "date": "2021-01-27"
     },
     "startSeconds": 333
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "inoR8mSNVX4",
+     "title": "POWRÓT WASZKI G. Król polskiego gangsta rapu",
+     "date": "2024-02-22"
+    },
+    "startSeconds": 40
+   },
+   "recentCount": 0,
+   "homeRank": 209
   },
   {
    "slug": "67-i-do-pieca-mango-musztarda",
@@ -4572,7 +6497,17 @@
      "date": "2026-06-02"
     },
     "startSeconds": 185
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NSCWnx9qkas",
+     "title": "Takiego telefonu jeszcze nie było",
+     "date": "2026-06-05"
+    },
+    "startSeconds": 10
+   },
+   "recentCount": 3,
+   "homeRank": 66
   },
   {
    "slug": "kamil-slimak",
@@ -4595,7 +6530,17 @@
      "date": "2020-05-19"
     },
     "startSeconds": 584
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HwTB03tRQ10",
+     "title": "Stonoga, Ziobro, Księżna Angelika i paczkomat w Brzostku - Lekko Stronniczy The Best Of #1300",
+     "date": "2020-09-25"
+    },
+    "startSeconds": 253
+   },
+   "recentCount": 0,
+   "homeRank": 264
   },
   {
    "slug": "karol-paciorek-spija-wode-po-pierogach",
@@ -4619,7 +6564,17 @@
      "date": "2022-04-20"
     },
     "startSeconds": 711
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gqpg-rWOeC0",
+     "title": "Ile mentalnie mamy lat? Wielki test",
+     "date": "2025-11-07"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 210
   },
   {
    "slug": "zapetlone-wtf-w-napisach",
@@ -4643,7 +6598,18 @@
      "date": "2020-01-23"
     },
     "startSeconds": 68
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bcyd8ZHx6tw",
+     "title": "Wezwali go na świadka - Lekko Stronniczy #1280",
+     "number": 1280,
+     "date": "2020-08-28"
+    },
+    "startSeconds": 223
+   },
+   "recentCount": 0,
+   "homeRank": 265
   },
   {
    "slug": "zolw-igor",
@@ -4667,7 +6633,18 @@
      "date": "2011-03-30"
     },
     "startSeconds": 235
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ik6mtEo1R8M",
+     "title": "Co Rosjanie myślą o mobilizacji - Lekko Stronniczy 1821",
+     "number": 1821,
+     "date": "2022-09-26"
+    },
+    "startSeconds": 66
+   },
+   "recentCount": 0,
+   "homeRank": 266
   },
   {
    "slug": "nie-czytasz-nie-ide-z-toba-do-lozka",
@@ -4690,7 +6667,17 @@
      "date": "2011-12-20"
     },
     "startSeconds": 33
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vpxlpIcRldA",
+     "title": "Dlaczego nie czytasz? Cz. 2 | KWTW",
+     "date": "2015-06-10"
+    },
+    "startSeconds": 126
+   },
+   "recentCount": 0,
+   "homeRank": 267
   },
   {
    "slug": "basia-dzwon-do-slawka",
@@ -4713,7 +6700,17 @@
      "date": "2026-02-13"
     },
     "startSeconds": 854
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "waO9YBWg57A",
+     "title": "DEWELOPERUCH - WIELKIE STARCIE",
+     "date": "2026-03-03"
+    },
+    "startSeconds": 134
+   },
+   "recentCount": 3,
+   "homeRank": 67
   },
   {
    "slug": "pies-ramen",
@@ -4738,7 +6735,17 @@
      "date": "2022-09-21"
     },
     "startSeconds": 797
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bP7pVJXZyf4",
+     "title": "Karol pokazuje swój dom",
+     "date": "2024-05-27"
+    },
+    "startSeconds": 277
+   },
+   "recentCount": 0,
+   "homeRank": 211
   },
   {
    "slug": "jestesmy-zugajkami",
@@ -4761,7 +6768,17 @@
      "date": "2025-03-03"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Cfad58YyTpo",
+     "title": "Rafał Trzaskowski u Winiego. ANALIZA",
+     "date": "2025-03-31"
+    },
+    "startSeconds": 734
+   },
+   "recentCount": 0,
+   "homeRank": 155
   },
   {
    "slug": "mafia-pomoze",
@@ -4785,7 +6802,17 @@
      "date": "2013-02-22"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HTlrQVBDKkY",
+     "title": "Ile trzeba zarabiać w Polsce żeby dobrze żyć?",
+     "date": "2024-06-17"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 212
   },
   {
    "slug": "manager-kamil",
@@ -4809,7 +6836,18 @@
      "date": "2021-09-23"
     },
     "startSeconds": 758
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "DSftW3koQi4",
+     "title": "Jak do siebie mówi młodzież? [essa, naura i miksowanie klimatów] - Lekko Stronniczy 1858",
+     "number": 1858,
+     "date": "2022-11-16"
+    },
+    "startSeconds": 180
+   },
+   "recentCount": 0,
+   "homeRank": 268
   },
   {
    "slug": "messiusz",
@@ -4832,7 +6870,18 @@
      "date": "2012-09-26"
     },
     "startSeconds": 328
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-5YlW3jgcSU",
+     "title": "Marciniak TOP, Messi TOP, Argentyna TOP - Lekko Stronniczy 1881",
+     "number": 1881,
+     "date": "2022-12-19"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 269
   },
   {
    "slug": "pan-stanislaw-z-wroclawia",
@@ -4854,7 +6903,17 @@
      "date": "2017-05-22"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "tQwY_XKpEwM",
+     "title": "Jesteśmy parą",
+     "date": "2024-04-03"
+    },
+    "startSeconds": 84
+   },
+   "recentCount": 0,
+   "homeRank": 175
   },
   {
    "slug": "pan-od-flag",
@@ -4877,7 +6936,17 @@
      "date": "2024-11-01"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "UQR6C6Esq00",
+     "title": "Dlaczego Wojewódzki odchodzi z teatru?",
+     "date": "2025-11-04"
+    },
+    "startSeconds": 49
+   },
+   "recentCount": 0,
+   "homeRank": 156
   },
   {
    "slug": "penis-napoleona",
@@ -4900,7 +6969,18 @@
      "date": "2012-10-04"
     },
     "startSeconds": 67
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "JFdGsTHm7Vg",
+     "title": "Teleportacja - LS #422",
+     "number": 422,
+     "date": "2012-10-09"
+    },
+    "startSeconds": 25
+   },
+   "recentCount": 0,
+   "homeRank": 270
   },
   {
    "slug": "rap-karola",
@@ -4924,7 +7004,18 @@
      "date": "2011-09-08"
     },
     "startSeconds": 23
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "t__in8de47M",
+     "title": "Kotarski, Markowicz, Paciorek - jeden z nich zostanie Mistrzem Mowy Polskiej - Lekko Stronniczy 1790",
+     "number": 1790,
+     "date": "2022-08-12"
+    },
+    "startSeconds": 110
+   },
+   "recentCount": 0,
+   "homeRank": 271
   },
   {
    "slug": "sydnejowo",
@@ -4945,7 +7036,17 @@
      "date": "2012-05-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "9zXBt2rXP2I",
+     "title": "Jak wyglądał urlop Włodka?",
+     "date": "2025-09-02"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 213
   },
   {
    "slug": "betoniarka-tompolu",
@@ -4969,7 +7070,18 @@
      "date": "2012-01-02"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zIs76RT02b8",
+     "title": "Nieznany fakt o Quebonafide [SZOK] - Lekko Stronniczy 1690",
+     "number": 1690,
+     "date": "2022-03-25"
+    },
+    "startSeconds": 665
+   },
+   "recentCount": 0,
+   "homeRank": 272
   },
   {
    "slug": "bohater-dnia",
@@ -4994,7 +7106,18 @@
      "date": "2011-03-01"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "QsU1imtiNUo",
+     "title": "Zapadł wyrok w sprawie AdBlocka, czy jego używanie nadal jest legalne? - Lekko Stronniczy 1668",
+     "number": 1668,
+     "date": "2022-02-23"
+    },
+    "startSeconds": 471
+   },
+   "recentCount": 0,
+   "homeRank": 273
   },
   {
    "slug": "brak-flagi-w-studiu",
@@ -5017,7 +7140,17 @@
      "date": "2024-09-30"
     },
     "startSeconds": 78
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "4c4Mgz1ur9g",
+     "title": "Wesele 2024 - ILE DAĆ DO KOPERTY?",
+     "date": "2024-10-02"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 157
   },
   {
    "slug": "czesanie-sie-granatem",
@@ -5041,7 +7174,17 @@
      "date": "2014-06-23"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "f3ln24Q5b28",
+     "title": "Rysujemy siebie nawzajem",
+     "date": "2024-06-19"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 176
   },
   {
    "slug": "czy-moze-byc-cos-piekniejszego",
@@ -5064,7 +7207,18 @@
      "date": "2022-04-01"
     },
     "startSeconds": 240
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1bdNyg0O6Tk",
+     "title": "Kryzys wieku średniego dopadł Karola: otóż chce kupić motocykl - Lekko Stronniczy 1709",
+     "number": 1709,
+     "date": "2022-04-21"
+    },
+    "startSeconds": 677
+   },
+   "recentCount": 0,
+   "homeRank": 274
   },
   {
    "slug": "czy-ty-normalny-czy-walniety",
@@ -5087,7 +7241,17 @@
      "date": "2024-11-01"
     },
     "startSeconds": 266
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "UxH2Vg4lEuE",
+     "title": "Czy da się przebiec 50 maratonów w 50 dni?",
+     "date": "2026-06-18"
+    },
+    "startSeconds": 851
+   },
+   "recentCount": 1,
+   "homeRank": 118
   },
   {
    "slug": "dobrze-czy-niedobrze",
@@ -5111,7 +7275,17 @@
      "date": "2024-04-10"
     },
     "startSeconds": 264
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EaQKfrJ6TBg",
+     "title": "Kto doniósł do Krajowej Administracji Skarbowej?",
+     "date": "2026-09-24"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 85
   },
   {
    "slug": "fotele-w-studiu",
@@ -5136,7 +7310,17 @@
      "date": "2023-04-17"
     },
     "startSeconds": 58
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hV7tnUwgpHw",
+     "title": "WPADKI YOUTUBERÓW",
+     "date": "2023-11-30"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 214
   },
   {
    "slug": "gawron-i-sekretarzyk",
@@ -5160,7 +7344,18 @@
      "date": "2011-07-04"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "lsf2I3vHPwI",
+     "title": "Karol wydał jednoosobowy osąd: APPLE SIĘ KOŃCZY - Lekko Stronniczy 1795",
+     "number": 1795,
+     "date": "2022-08-19"
+    },
+    "startSeconds": 84
+   },
+   "recentCount": 0,
+   "homeRank": 275
   },
   {
    "slug": "gdzie-coca-cola",
@@ -5184,7 +7379,17 @@
      "date": "2023-10-18"
     },
     "startSeconds": 58
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "CMiaIlJz33g",
+     "title": "Telefon dzwoni do Włodka: styrta się pali",
+     "date": "2023-10-20"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 276
   },
   {
    "slug": "hej-mercedes",
@@ -5207,7 +7412,17 @@
      "date": "2024-01-15"
     },
     "startSeconds": 740
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "10sAsdrvpnI",
+     "title": "Jan Potocki. Prezydent, który sam się prezydentury pozbawił (serio)",
+     "date": "2024-05-28"
+    },
+    "startSeconds": 815
+   },
+   "recentCount": 0,
+   "homeRank": 158
   },
   {
    "slug": "holownia-giga-czad",
@@ -5231,7 +7446,17 @@
      "date": "2022-03-15"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "UgcDY2O48q4",
+     "title": "Szymon Hołownia w Sejmie - posiedzenie sejmu najlepsze momenty",
+     "date": "2023-11-29"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 177
   },
   {
    "slug": "imperium-rzymskie",
@@ -5254,7 +7479,17 @@
      "date": "2023-09-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "74d0ooNt6DE",
+     "title": "Czytamy NIEPOPULARNE opinie od Was",
+     "date": "2026-02-27"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 1,
+   "homeRank": 142
   },
   {
    "slug": "ja-tylko-pytam",
@@ -5277,7 +7512,17 @@
      "date": "2014-11-18"
     },
     "startSeconds": 141
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "5KKPuPTepks",
+     "title": "Czy koszenie w niedziele to GRZECH?",
+     "date": "2025-06-25"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 178
   },
   {
    "slug": "jezeli-twoje-dziecko-to-ma-to-wiedz-ze-cos-sie-dzieje",
@@ -5301,7 +7546,18 @@
      "date": "2011-05-01"
     },
     "startSeconds": 82
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "rti4EfNcv2U",
+     "title": "Alkohol zabija! - LS #53",
+     "number": 53,
+     "date": "2011-05-12"
+    },
+    "startSeconds": 231
+   },
+   "recentCount": 0,
+   "homeRank": 277
   },
   {
    "slug": "karol-nie-umie-plywac",
@@ -5324,7 +7580,17 @@
      "date": "2014-02-04"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "fznRzBZFS50",
+     "title": "Jak nauczyć się pływać - nauka pływania dla dorosłych, których nikt nie wrzucał do wody za dziecka",
+     "date": "2025-06-18"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 215
   },
   {
    "slug": "karol-nigdy-nie-przeprasza",
@@ -5349,7 +7615,18 @@
      "date": "2021-01-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "3Zty8EZEU7E",
+     "title": "Karol miał wypadek? - Lekko Stronniczy 1396",
+     "number": 1396,
+     "date": "2021-02-08"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 278
   },
   {
    "slug": "kod-lekko",
@@ -5374,7 +7651,17 @@
      "date": "2021-06-18"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HTlrQVBDKkY",
+     "title": "Ile trzeba zarabiać w Polsce żeby dobrze żyć?",
+     "date": "2024-06-17"
+    },
+    "startSeconds": 197
+   },
+   "recentCount": 0,
+   "homeRank": 179
   },
   {
    "slug": "komu-to-potrzebne",
@@ -5398,7 +7685,18 @@
      "date": "2012-01-18"
     },
     "startSeconds": 42
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "3ZMXD2U9q8A",
+     "title": "Studenci wyszli bo ciepło - LS #295",
+     "number": 295,
+     "date": "2012-04-13"
+    },
+    "startSeconds": 219
+   },
+   "recentCount": 0,
+   "homeRank": 279
   },
   {
    "slug": "krotko-krotko-krotko",
@@ -5422,7 +7720,18 @@
      "date": "2013-04-15"
     },
     "startSeconds": 190
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zLy3RrU9cXU",
+     "title": "Kilka słów o świętach bez religii w wykonaniu taty Maty - Lekko Stronniczy 1892",
+     "number": 1892,
+     "date": "2023-01-03"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 280
   },
   {
    "slug": "ksiazka-za-3690-zl",
@@ -5446,7 +7755,18 @@
      "date": "2014-10-29"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ULcukK0p-ac",
+     "title": "Drenaż mózgu - LS #974",
+     "number": 974,
+     "date": "2014-11-20"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 281
   },
   {
    "slug": "kul-chrzescijanstwo",
@@ -5470,7 +7790,17 @@
      "date": "2023-01-10"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "t7QB4rfqc1k",
+     "title": "Jak to jest być autonomiczną taksówką?",
+     "date": "2025-12-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 92
   },
   {
    "slug": "lekko-stronniczy-na-koniec",
@@ -5495,7 +7825,17 @@
      "date": "2022-09-02"
     },
     "startSeconds": 18
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "YVCEPxO9ODo",
+     "title": "MISTRZ SZACHÓW",
+     "date": "2024-12-20"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 216
   },
   {
    "slug": "ludzie-mysla",
@@ -5519,7 +7859,18 @@
      "date": "2013-10-29"
     },
     "startSeconds": 22
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "2fP0b241u6M",
+     "title": "Wegetariańskie piątki w szkołach - Lekko Stronniczy #1005",
+     "number": 1005,
+     "date": "2019-08-09"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 282
   },
   {
    "slug": "maslo-jako-sponsor",
@@ -5543,7 +7894,17 @@
      "date": "2012-01-26"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "6ofXOjSPyI8",
+     "title": "Toster za ponad 1000 pln!",
+     "date": "2024-11-06"
+    },
+    "startSeconds": 314
+   },
+   "recentCount": 0,
+   "homeRank": 217
   },
   {
    "slug": "moneyball",
@@ -5565,7 +7926,17 @@
      "date": "2024-09-09"
     },
     "startSeconds": 655
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "osBOUzPb_4s",
+     "title": "Elizabeth Holmes powraca. Tym razem na ekrany kinowe",
+     "date": "2026-09-17"
+    },
+    "startSeconds": 217
+   },
+   "recentCount": 2,
+   "homeRank": 86
   },
   {
    "slug": "na-tym-polega-odpowiedzialnosc",
@@ -5588,7 +7959,18 @@
      "date": "2021-08-20"
     },
     "startSeconds": 48
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cN20BMXYg58",
+     "title": "Co jest nie tak z naszym systemem edukacji - Lekko Stronniczy 1578",
+     "number": 1578,
+     "date": "2021-10-20"
+    },
+    "startSeconds": 682
+   },
+   "recentCount": 0,
+   "homeRank": 283
   },
   {
    "slug": "nie-zalegam",
@@ -5613,7 +7995,17 @@
      "date": "2014-01-06"
     },
     "startSeconds": 46
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ApBtao4ZoCY",
+     "title": "Uniwersum Makówka Music ",
+     "date": "2025-11-14"
+    },
+    "startSeconds": 697
+   },
+   "recentCount": 0,
+   "homeRank": 218
   },
   {
    "slug": "o-nie-jestesmy-zgubieni",
@@ -5636,7 +8028,17 @@
      "date": "2024-04-26"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "elMvrPZZxQo",
+     "title": "Nieznane fakty o Janie Pawle II",
+     "date": "2024-05-03"
+    },
+    "startSeconds": 108
+   },
+   "recentCount": 0,
+   "homeRank": 159
   },
   {
    "slug": "pingwiny-nieloty",
@@ -5660,7 +8062,18 @@
      "date": "2012-06-20"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1bdNyg0O6Tk",
+     "title": "Kryzys wieku średniego dopadł Karola: otóż chce kupić motocykl - Lekko Stronniczy 1709",
+     "number": 1709,
+     "date": "2022-04-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 284
   },
   {
    "slug": "pozdrawiamy-bora",
@@ -5684,7 +8097,18 @@
      "date": "2011-05-03"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "XJKHw7VUcVE",
+     "title": "Nowy patent Amazona - LS #757",
+     "number": 757,
+     "date": "2014-01-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 285
   },
   {
    "slug": "reptilianie",
@@ -5709,7 +8133,17 @@
      "date": "2019-08-12"
     },
     "startSeconds": 247
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "AmAAiLRawS0",
+     "title": "Absurdy przepisów wędkarskich",
+     "date": "2025-05-14"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 180
   },
   {
    "slug": "rolex-tylko-w-ameryce",
@@ -5733,7 +8167,17 @@
      "date": "2024-09-20"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oaAtK5M_Qbc",
+     "title": "Nasza RELACJA z Le Mans",
+     "date": "2026-06-23"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 87
   },
   {
    "slug": "rozumiecie-to",
@@ -5756,7 +8200,17 @@
      "date": "2023-12-01"
     },
     "startSeconds": 454
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_Sm-HLgieAU",
+     "title": "PRAWDZIWE The Office PL",
+     "date": "2025-04-04"
+    },
+    "startSeconds": 424
+   },
+   "recentCount": 0,
+   "homeRank": 160
   },
   {
    "slug": "rura-musi-biegac",
@@ -5780,7 +8234,17 @@
      "date": "2022-08-30"
     },
     "startSeconds": 69
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0pq5ix7mJXM",
+     "title": "Rura musi biegać",
+     "date": "2026-04-22"
+    },
+    "startSeconds": 218
+   },
+   "recentCount": 1,
+   "homeRank": 129
   },
   {
    "slug": "sto-lat",
@@ -5804,7 +8268,17 @@
      "date": "2012-07-09"
     },
     "startSeconds": 14
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_R0ClX8oOTk",
+     "title": "Marihuana szkodzi - to już potwierdzone",
+     "date": "2025-02-14"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 219
   },
   {
    "slug": "szesc-tygodni",
@@ -5828,7 +8302,17 @@
      "date": "2026-10-14"
     },
     "startSeconds": 143
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hQMnpNYA0r4",
+     "title": "Najlepsze życzenia od Bianki i Filipa",
+     "date": "2026-10-26"
+    },
+    "startSeconds": 662
+   },
+   "recentCount": 3,
+   "homeRank": 68
   },
   {
    "slug": "tuba-propagandowa",
@@ -5851,7 +8335,17 @@
      "date": "2012-10-12"
     },
     "startSeconds": 44
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Kgt31zf6JdY",
+     "title": "Wezwijcie SANEPID",
+     "date": "2025-06-13"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 220
   },
   {
    "slug": "uszy-wlodka",
@@ -5876,7 +8370,17 @@
      "date": "2022-03-03"
     },
     "startSeconds": 324
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "l1I0zUGisPU",
+     "title": "Jak działa botox i czy już czas go wstrzykiwać?",
+     "date": "2024-10-17"
+    },
+    "startSeconds": 251
+   },
+   "recentCount": 0,
+   "homeRank": 221
   },
   {
    "slug": "widzisz-widzisz",
@@ -5901,7 +8405,18 @@
      "date": "2011-05-10"
     },
     "startSeconds": 203
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nwaWGMOEzZc",
+     "title": "Pieniądze, stadnina i wielka kariera w Chinach, czyli bogate życie Sławomira - Lekko Stronniczy 1594",
+     "number": 1594,
+     "date": "2021-11-11"
+    },
+    "startSeconds": 904
+   },
+   "recentCount": 0,
+   "homeRank": 286
   },
   {
    "slug": "wiedzial-albo-nie-wiedzial",
@@ -5923,7 +8438,17 @@
      "date": "2024-04-02"
     },
     "startSeconds": 195
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Apc8ZJ-FPJM",
+     "title": "VA BANQUE - Radek Kotarski i Artur Baranowski w jednym odcinku!",
+     "date": "2024-04-04"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 161
   },
   {
    "slug": "wodka-lekiem-na-wszystko",
@@ -5947,7 +8472,18 @@
      "date": "2012-01-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "tPzRF8Yrqe0",
+     "title": "Piwo to alkohol - LS #483",
+     "number": 483,
+     "date": "2013-01-02"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 287
   },
   {
    "slug": "za-tuska-bylo-taniej",
@@ -5971,7 +8507,17 @@
      "date": "2021-10-27"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "lk-DckXE-8Y",
+     "title": "Wybieramy sofę do salonu Włodka",
+     "date": "2025-11-19"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 222
   },
   {
    "slug": "zdzich",
@@ -5994,7 +8540,17 @@
      "date": "2012-04-03"
     },
     "startSeconds": 229
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "rzqwVc7tVAg",
+     "title": "Energylandia i Auschwitz na jednym bilecie",
+     "date": "2025-02-05"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 223
   },
   {
    "slug": "zloto-w-komentarzach",
@@ -6019,7 +8575,17 @@
      "date": "2022-05-03"
     },
     "startSeconds": 17
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "fznRzBZFS50",
+     "title": "Jak nauczyć się pływać - nauka pływania dla dorosłych, których nikt nie wrzucał do wody za dziecka",
+     "date": "2025-06-18"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 224
   },
   {
    "slug": "smart",
@@ -6043,7 +8609,18 @@
      "date": "2013-03-25"
     },
     "startSeconds": 364
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "T6BJSEK8zkA",
+     "title": "Grumpy Karol - LS #542",
+     "number": 542,
+     "date": "2013-03-26"
+    },
+    "startSeconds": 91
+   },
+   "recentCount": 0,
+   "homeRank": 288
   },
   {
    "slug": "pepsi",
@@ -6066,7 +8643,18 @@
      "date": "2013-03-12"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-5OYvVnJRGI",
+     "title": "Znowu powiedzieliśmy coś nie tak. O co poszło? - Lekko Stronniczy 1547",
+     "number": 1547,
+     "date": "2021-09-07"
+    },
+    "startSeconds": 751
+   },
+   "recentCount": 0,
+   "homeRank": 289
   },
   {
    "slug": "lexus-ls-460",
@@ -6090,7 +8678,18 @@
      "date": "2022-10-17"
     },
     "startSeconds": 63
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PgvCiheKVok",
+     "title": "Ostatni odcinek z Dawidem Podsiadło - Lekko Stronniczy 1845",
+     "number": 1845,
+     "date": "2022-10-28"
+    },
+    "startSeconds": 740
+   },
+   "recentCount": 0,
+   "homeRank": 290
   },
   {
    "slug": "czarna-wolga",
@@ -6114,7 +8713,17 @@
      "date": "2021-04-08"
     },
     "startSeconds": 259
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1sLn3FCSn7M",
+     "title": "Oceniamy Miss i Mistera Polski",
+     "date": "2026-04-02"
+    },
+    "startSeconds": 823
+   },
+   "recentCount": 1,
+   "homeRank": 144
   },
   {
    "slug": "pedza-konie-po-betonie",
@@ -6138,7 +8747,17 @@
      "date": "2021-07-28"
     },
     "startSeconds": 57
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xD6CfNcRBKw",
+     "title": "Nadszedł dzień dzisiejszy",
+     "date": "2025-09-15"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 229
   },
   {
    "slug": "wybralem-przemoc",
@@ -6161,7 +8780,17 @@
      "date": "2026-06-16"
     },
     "startSeconds": 839
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "e1SwRT-VXl4",
+     "title": "Ile kosztuje chleb w Warszawie",
+     "date": "2026-06-19"
+    },
+    "startSeconds": 802
+   },
+   "recentCount": 2,
+   "homeRank": 95
   },
   {
    "slug": "chinski-red",
@@ -6184,7 +8813,18 @@
      "date": "2022-09-26"
     },
     "startSeconds": 21
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gv9oEGPYfVs",
+     "title": "Zmęczenie Jarosława Kaczyńskiego - Lekko Stronniczy 1823",
+     "number": 1823,
+     "date": "2022-09-28"
+    },
+    "startSeconds": 1027
+   },
+   "recentCount": 0,
+   "homeRank": 291
   },
   {
    "slug": "dodaj-cole-do-chaosu",
@@ -6206,7 +8846,17 @@
      "date": "2025-02-07"
     },
     "startSeconds": 196
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "engvI1Z-t1g",
+     "title": "Wróciliśmy! Lekko Stronniczy MEGA BEST OF",
+     "date": "2025-09-01"
+    },
+    "startSeconds": 5276
+   },
+   "recentCount": 0,
+   "homeRank": 186
   },
   {
    "slug": "energia-biedy",
@@ -6228,7 +8878,17 @@
      "date": "2025-10-13"
     },
     "startSeconds": 444
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Ckip3M4icGo",
+     "title": "Ile kosztują bilety na mundial 2026?",
+     "date": "2025-10-16"
+    },
+    "startSeconds": 528
+   },
+   "recentCount": 0,
+   "homeRank": 187
   },
   {
    "slug": "gdansk",
@@ -6252,7 +8912,17 @@
      "date": "2011-10-17"
     },
     "startSeconds": 22
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "9_r9uJDG6pw",
+     "title": "Studiował, ale się nie zaciągał?",
+     "date": "2024-12-02"
+    },
+    "startSeconds": 656
+   },
+   "recentCount": 0,
+   "homeRank": 230
   },
   {
    "slug": "polimaty",
@@ -6273,7 +8943,18 @@
      "date": "2013-02-13"
     },
     "startSeconds": 335
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0VgK_768eDM",
+     "title": "Czym jest ASMR? - LS #640",
+     "number": 640,
+     "date": "2013-08-09"
+    },
+    "startSeconds": 185
+   },
+   "recentCount": 0,
+   "homeRank": 292
   },
   {
    "slug": "porn-boty",
@@ -6296,7 +8977,17 @@
      "date": "2024-04-15"
     },
     "startSeconds": 851
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "iXBs59VyMow",
+     "title": "YouTube idzie na wojnę z FAKE NEWSAMI",
+     "date": "2024-06-26"
+    },
+    "startSeconds": 430
+   },
+   "recentCount": 0,
+   "homeRank": 188
   },
   {
    "slug": "przecietniak",
@@ -6321,7 +9012,18 @@
      "date": "2019-12-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-DYU6o7R_Bg",
+     "title": "Toalety będą teraz pochylone? - Lekko Stronniczy #1104",
+     "number": 1104,
+     "date": "2019-12-26"
+    },
+    "startSeconds": 21
+   },
+   "recentCount": 0,
+   "homeRank": 293
   },
   {
    "slug": "szkoda-octavia",
@@ -6343,7 +9045,17 @@
      "date": "2026-03-16"
     },
     "startSeconds": 916
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "BqjntHDQDoU",
+     "title": "Jak tańczy się disco polo?",
+     "date": "2026-03-17"
+    },
+    "startSeconds": 34
+   },
+   "recentCount": 2,
+   "homeRank": 96
   },
   {
    "slug": "traktor-kubota",
@@ -6367,7 +9079,18 @@
      "date": "2022-07-04"
     },
     "startSeconds": 468
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vs4tCx0sepY",
+     "title": "Edyta Górniak twierdzi, że ponad połowa świata to reptilianie i bioroboty - Lekko Stronniczy 1762",
+     "number": 1762,
+     "date": "2022-07-05"
+    },
+    "startSeconds": 129
+   },
+   "recentCount": 0,
+   "homeRank": 294
   },
   {
    "slug": "tytus",
@@ -6390,7 +9113,18 @@
      "date": "2013-11-29"
     },
     "startSeconds": 256
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "SLkijKcbfuA",
+     "title": "Czy zdradzanie jest OK? - LS #754",
+     "number": 754,
+     "date": "2014-01-16"
+    },
+    "startSeconds": 38
+   },
+   "recentCount": 0,
+   "homeRank": 295
   },
   {
    "slug": "wladimirec-t25",
@@ -6414,7 +9148,18 @@
      "date": "2021-07-26"
     },
     "startSeconds": 66
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PcMXHQvTGho",
+     "title": "Węgla nie ma. Ocieplijcie swoje domy - Lekko Stronniczy 1774",
+     "number": 1774,
+     "date": "2022-07-21"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 296
   },
   {
    "slug": "desk-to-deska",
@@ -6437,7 +9182,18 @@
      "date": "2021-03-25"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "s-7qUi6dqB0",
+     "title": "Co oglądać, kiedy Abstra się skończyli? - Lekko Stronniczy 1433",
+     "number": 1433,
+     "date": "2021-03-31"
+    },
+    "startSeconds": 632
+   },
+   "recentCount": 0,
+   "homeRank": 297
   },
   {
    "slug": "espumisan-na-wszystko",
@@ -6461,7 +9217,17 @@
      "date": "2012-08-13"
     },
     "startSeconds": 3
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "M8U_8hkS5ZA",
+     "title": "POWINNO BYĆ INACZEJ",
+     "date": "2024-07-11"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 231
   },
   {
    "slug": "gruba-berta",
@@ -6482,7 +9248,18 @@
      "date": "2022-03-24"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vSFmlnd3CJs",
+     "title": "Oglądamy ZŁE MIĘSO. Polski film o zombie - Lekko Stronniczy 1695",
+     "number": 1695,
+     "date": "2022-04-01"
+    },
+    "startSeconds": 129
+   },
+   "recentCount": 0,
+   "homeRank": 298
   },
   {
    "slug": "magnetyzer",
@@ -6505,7 +9282,18 @@
      "date": "2021-08-18"
     },
     "startSeconds": 486
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "DJsnC0Vxwfc",
+     "title": "Znowu TVP? CO SIĘ NA WORONICZA ODWALA? - Lekko Stronniczy 1546",
+     "number": 1546,
+     "date": "2021-09-06"
+    },
+    "startSeconds": 240
+   },
+   "recentCount": 0,
+   "homeRank": 299
   },
   {
    "slug": "prosze-nas-nie-wtracac-do-lochu",
@@ -6528,7 +9316,17 @@
      "date": "2026-04-15"
     },
     "startSeconds": 727
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "yifK2QJfvV4",
+     "title": "Nie dostaliśmy nominacji",
+     "date": "2026-04-20"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 97
   },
   {
    "slug": "rodzic-jak-kaloryfer",
@@ -6552,7 +9350,18 @@
      "date": "2020-04-21"
     },
     "startSeconds": 630
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "H94Gyy_A7ck",
+     "title": "Justin Timberlake: \"Wychowywanie dzieci jest NIELUDZKIE!\" - Lekko Stronniczy #1188",
+     "number": 1188,
+     "date": "2020-04-22"
+    },
+    "startSeconds": 306
+   },
+   "recentCount": 0,
+   "homeRank": 300
   },
   {
    "slug": "sideways-high-five",
@@ -6575,7 +9384,18 @@
      "date": "2011-05-26"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "jHOwa9VXCCk",
+     "title": "Dzień bez papierosa - LS #67",
+     "number": 67,
+     "date": "2011-05-31"
+    },
+    "startSeconds": 172
+   },
+   "recentCount": 0,
+   "homeRank": 301
   },
   {
    "slug": "sweter-dla-bogatych-ludzi",
@@ -6599,7 +9419,18 @@
      "date": "2023-04-25"
     },
     "startSeconds": 32
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Qo08namOLqM",
+     "title": "Misiek Koterski - Kuba Wojewódzki: oglądamy WojewódzkiKędzierski - Lekko Stronniczy 1975",
+     "number": 1975,
+     "date": "2023-04-28"
+    },
+    "startSeconds": 41
+   },
+   "recentCount": 0,
+   "homeRank": 302
   },
   {
    "slug": "this-guy-knows",
@@ -6623,7 +9454,18 @@
      "date": "2012-03-15"
     },
     "startSeconds": 123
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vJwzh29zRnM",
+     "title": "PREMIERA GTA 6",
+     "number": 2731,
+     "date": "2026-11-19"
+    },
+    "startSeconds": 846
+   },
+   "recentCount": 1,
+   "homeRank": 145
   },
   {
    "slug": "wlodek-szpieg",
@@ -6646,7 +9488,17 @@
      "date": "2026-06-22"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oaAtK5M_Qbc",
+     "title": "Nasza RELACJA z Le Mans",
+     "date": "2026-06-23"
+    },
+    "startSeconds": 666
+   },
+   "recentCount": 2,
+   "homeRank": 98
   },
   {
    "slug": "alleluja-i-do-przodu",
@@ -6669,7 +9521,18 @@
      "date": "2014-02-07"
     },
     "startSeconds": 251
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oIjb5trJF3U",
+     "title": "Taco Hemingway: Jarmark. Co poszło nie tak? Szczera opinia.  - Lekko Stronniczy #1283",
+     "number": 1283,
+     "date": "2020-09-02"
+    },
+    "startSeconds": 19
+   },
+   "recentCount": 0,
+   "homeRank": 303
   },
   {
    "slug": "cliffhanger-z-tiktokiem",
@@ -6692,7 +9555,17 @@
      "date": "2026-06-02"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Z58cySl8pgo",
+     "title": "Dlaczego ludzie się nawracają?",
+     "date": "2026-06-04"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 2,
+   "homeRank": 99
   },
   {
    "slug": "clue",
@@ -6715,7 +9588,18 @@
      "date": "2017-03-19"
     },
     "startSeconds": 526
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "SFca-6l41fw",
+     "title": "Paulo Sousa: siwy bajerant, czy \"TOP\" jak mówił Boniek? - Lekko Stronniczy 1634",
+     "number": 1634,
+     "date": "2022-01-06"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 304
   },
   {
    "slug": "czapka-z-folii-aluminiowej",
@@ -6739,7 +9623,18 @@
      "date": "2019-08-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "zP7rB5rhppg",
+     "title": "Co to jest 5G i jak się ochronić? - Lekko Stronniczy #1017",
+     "number": 1017,
+     "date": "2019-08-27"
+    },
+    "startSeconds": 240
+   },
+   "recentCount": 0,
+   "homeRank": 305
   },
   {
    "slug": "czerwony-pasek-w-tvn",
@@ -6764,7 +9659,18 @@
      "date": "2012-11-15"
     },
     "startSeconds": 30
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "X3QKxpE0yy8",
+     "title": "Domek na balonach - LS #452",
+     "number": 452,
+     "date": "2012-11-20"
+    },
+    "startSeconds": 108
+   },
+   "recentCount": 0,
+   "homeRank": 306
   },
   {
    "slug": "dinozaury-z-malymi-raczkami",
@@ -6789,7 +9695,18 @@
      "date": "2013-04-03"
     },
     "startSeconds": 106
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "c2alQZlc_0k",
+     "title": "36 proc. Polaków nie wierzy w ewolucję - Lekko Stronniczy 1598",
+     "number": 1598,
+     "date": "2021-11-17"
+    },
+    "startSeconds": 268
+   },
+   "recentCount": 0,
+   "homeRank": 307
   },
   {
    "slug": "dlaczego-tak-niekulturalny",
@@ -6812,7 +9729,17 @@
      "date": "2026-10-09"
     },
     "startSeconds": 766
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nNg3WFBVuz0",
+     "title": "Widzieliśmy film ZOBACZYSZ WSZYSTKO",
+     "date": "2026-10-27"
+    },
+    "startSeconds": 578
+   },
+   "recentCount": 2,
+   "homeRank": 100
   },
   {
    "slug": "dwa-klocki",
@@ -6836,7 +9763,18 @@
      "date": "2014-03-27"
     },
     "startSeconds": 65
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "KJJBpbgE4xk",
+     "title": "Zamrożone komórki - LS #953",
+     "number": 953,
+     "date": "2014-10-22"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 308
   },
   {
    "slug": "fajne-polaki",
@@ -6859,7 +9797,18 @@
      "date": "2021-04-19"
     },
     "startSeconds": 85
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_JXRjDa85eA",
+     "title": "Co można kupić na kredyt? - Lekko Stronniczy 1453",
+     "number": 1453,
+     "date": "2021-04-28"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 309
   },
   {
    "slug": "hakuna-matata-i-balenciaga",
@@ -6882,7 +9831,18 @@
      "date": "2017-01-06"
     },
     "startSeconds": 286
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ERFTMwAdRhU",
+     "title": "Nie oglądaj tego odcinka - Lekko Stronniczy 1729",
+     "number": 1729,
+     "date": "2022-05-19"
+    },
+    "startSeconds": 22
+   },
+   "recentCount": 0,
+   "homeRank": 310
   },
   {
    "slug": "hen-w-dal",
@@ -6906,7 +9866,18 @@
      "date": "2019-11-29"
     },
     "startSeconds": 429
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wea2oZNuU5k",
+     "title": "Przyjąłbyś PIENIĄDZE od MAFII? - Lekko Stronniczy #1183",
+     "number": 1183,
+     "date": "2020-04-15"
+    },
+    "startSeconds": 384
+   },
+   "recentCount": 0,
+   "homeRank": 311
   },
   {
    "slug": "hot-dogi-ze-stacji",
@@ -6931,7 +9902,18 @@
      "date": "2013-07-29"
     },
     "startSeconds": 180
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "eRLDfAZ2Unw",
+     "title": "Olsztyński Złodziej - LS #856",
+     "number": 856,
+     "date": "2014-06-09"
+    },
+    "startSeconds": 280
+   },
+   "recentCount": 0,
+   "homeRank": 312
   },
   {
    "slug": "hot-take",
@@ -6953,7 +9935,17 @@
      "date": "2026-03-12"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "guDZsTcubKg",
+     "title": "Szukamy kół do kampera Włodka ",
+     "date": "2026-10-30"
+    },
+    "startSeconds": 244
+   },
+   "recentCount": 2,
+   "homeRank": 101
   },
   {
    "slug": "idz-sie-wyspowiadaj",
@@ -6976,7 +9968,17 @@
      "date": "2025-02-12"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Ce0aVW34AnQ",
+     "title": "Dostaniemy 5 mln od Google",
+     "date": "2025-02-18"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 189
   },
   {
    "slug": "japonska-toaleta",
@@ -7000,7 +10002,18 @@
      "date": "2021-02-26"
     },
     "startSeconds": 441
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "X2FLpx3gPlg",
+     "title": "Sprawdzamy, czy udało nam się przewidzieć koniec procesu Deppa i Heard - Lekko Stronniczy 1739",
+     "number": 1739,
+     "date": "2022-06-02"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 313
   },
   {
    "slug": "jazda-z-kawkami",
@@ -7024,7 +10037,18 @@
      "date": "2014-02-26"
     },
     "startSeconds": 191
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HtY3S31oC-w",
+     "title": "Chwila rozłąki dobrze nam zrobi - Lekko Stronniczy 1919",
+     "number": 1919,
+     "date": "2023-02-09"
+    },
+    "startSeconds": 60
+   },
+   "recentCount": 0,
+   "homeRank": 314
   },
   {
    "slug": "jeden-mozna-dwa-nie-mozna",
@@ -7048,7 +10072,17 @@
      "date": "2020-11-02"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0yX5MEAlzlk",
+     "title": "TVN24 czy Republika? Sprawdzamy ",
+     "date": "2026-04-17"
+    },
+    "startSeconds": 454
+   },
+   "recentCount": 1,
+   "homeRank": 146
   },
   {
    "slug": "jest-jest-jest",
@@ -7072,7 +10106,17 @@
      "date": "2013-01-15"
     },
     "startSeconds": 66
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "QhWNmzTCy9A",
+     "title": "Jak szybko wygrać finał Jaka to Melodia? [wideoporadnik]",
+     "date": "2026-01-23"
+    },
+    "startSeconds": 635
+   },
+   "recentCount": 1,
+   "homeRank": 147
   },
   {
    "slug": "jordan-peterson",
@@ -7096,31 +10140,17 @@
      "date": "2021-04-28"
     },
     "startSeconds": 542
-   }
-  },
-  {
-   "slug": "klaniamy-sie-az-po-same-kule",
-   "name": "Kłaniamy się aż po same kule",
-   "aliases": [
-    "kłaniamy się nisko",
-    "aż po same kule",
-    "kłaniamy się bardzo nisko"
-   ],
-   "kind": "joke",
-   "description": "Formuła pożegnania odcinka: \"kłaniamy się bardzo nisko\", w pełnej wersji rozszerzana o \"aż po same kule\".",
-   "origin": "Najwcześniejsze wystąpienie z 10.01.2025, gdy w zakończeniu odcinka z Madery mówią \"kłaniamy się bardzo nisko\".",
-   "tier": 1,
-   "count": 2,
-   "episodeCount": 2,
-   "rank": 297,
-   "first": {
+   },
+   "lastSeen": {
     "episode": {
-     "videoId": "kvq8BOrd1qo",
-     "title": "Piesek to zdrowie",
-     "date": "2026-02-25"
+     "videoId": "lUYRbH_JUy8",
+     "title": "Testujemy LIFEHACKI, które uratują Ci życie",
+     "date": "2024-03-22"
     },
-    "startSeconds": 703
-   }
+    "startSeconds": 362
+   },
+   "recentCount": 0,
+   "homeRank": 232
   },
   {
    "slug": "lekko-porobiony",
@@ -7135,7 +10165,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 298,
+   "rank": 297,
    "first": {
     "episode": {
      "videoId": "RETLq2_5EV8",
@@ -7144,7 +10174,17 @@
      "date": "2020-04-06"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EV1on8Jx41U",
+     "title": "Kazik zwalnia z koncertami",
+     "date": "2025-12-08"
+    },
+    "startSeconds": 15
+   },
+   "recentCount": 1,
+   "homeRank": 148
   },
   {
    "slug": "lista-zwierzat-lesnych",
@@ -7159,7 +10199,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 299,
+   "rank": 298,
    "first": {
     "episode": {
      "videoId": "R4mLWKvclq8",
@@ -7167,7 +10207,17 @@
      "date": "2023-10-09"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pf8P08NjLiI",
+     "title": "Mój stary to fan wędkarstwa",
+     "date": "2023-10-11"
+    },
+    "startSeconds": 349
+   },
+   "recentCount": 0,
+   "homeRank": 315
   },
   {
    "slug": "ludzie-sie-nie-zmieniaja",
@@ -7181,7 +10231,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 300,
+   "rank": 299,
    "first": {
     "episode": {
      "videoId": "1J6Iy8TMxQI",
@@ -7189,7 +10239,17 @@
      "date": "2024-05-22"
     },
     "startSeconds": 834
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "rriKOb9T97c",
+     "title": "XDˣᴰ",
+     "date": "2026-01-07"
+    },
+    "startSeconds": 237
+   },
+   "recentCount": 1,
+   "homeRank": 133
   },
   {
    "slug": "nie-daj-owsiakowi",
@@ -7205,7 +10265,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 301,
+   "rank": 300,
    "first": {
     "episode": {
      "videoId": "XwizIyX4Ecg",
@@ -7214,7 +10274,17 @@
      "date": "2014-01-13"
     },
     "startSeconds": 22
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "0yX5MEAlzlk",
+     "title": "TVN24 czy Republika? Sprawdzamy ",
+     "date": "2026-04-17"
+    },
+    "startSeconds": 620
+   },
+   "recentCount": 1,
+   "homeRank": 149
   },
   {
    "slug": "nie-musisz-nosic-maski-na-twarzy",
@@ -7229,7 +10299,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 302,
+   "rank": 301,
    "first": {
     "episode": {
      "videoId": "psczuFkrctU",
@@ -7238,7 +10308,18 @@
      "date": "2020-08-21"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "8gC-2EXh3ng",
+     "title": "Tomasz Karolak vs. IKEA - Lekko Stronniczy #1281",
+     "number": 1281,
+     "date": "2020-08-31"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 316
   },
   {
    "slug": "nieco-lepiej-albo-nieco-gorzej-jutro",
@@ -7254,7 +10335,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 303,
+   "rank": 302,
    "first": {
     "episode": {
      "videoId": "xGG-6qwaDLo",
@@ -7263,7 +10344,18 @@
      "date": "2012-12-10"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "G5YeRR9u6ZA",
+     "title": "Nieudana reklama biurowca w Warszawie - Lekko Stronniczy 1712",
+     "number": 1712,
+     "date": "2022-04-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 317
   },
   {
    "slug": "obraz-referencyjny",
@@ -7279,7 +10371,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 304,
+   "rank": 303,
    "first": {
     "episode": {
      "videoId": "21ox0KcyjkY",
@@ -7288,7 +10380,18 @@
      "date": "2020-10-28"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "dpJG4P3g5zQ",
+     "title": "Miejsce przyjazne rodzinom z dziećmi - Lekko Stronniczy #1327",
+     "number": 1327,
+     "date": "2020-11-03"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 318
   },
   {
    "slug": "odcinek-666",
@@ -7304,7 +10407,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 305,
+   "rank": 304,
    "first": {
     "episode": {
      "videoId": "HJsAwUmKz0o",
@@ -7313,7 +10416,18 @@
      "date": "2013-09-10"
     },
     "startSeconds": 236
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "80gCotA4euY",
+     "title": "Opętanie Wróżbitów - LS #666",
+     "number": 666,
+     "date": "2013-09-16"
+    },
+    "startSeconds": 34
+   },
+   "recentCount": 0,
+   "homeRank": 319
   },
   {
    "slug": "pan-artur",
@@ -7329,7 +10443,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 306,
+   "rank": 305,
    "first": {
     "episode": {
      "videoId": "tmxeXLRg9sg",
@@ -7338,7 +10452,17 @@
      "date": "2023-03-15"
     },
     "startSeconds": 923
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Llj5gG9W8Og",
+     "title": "1 z 10 - Artur Baranowski. Wielki Finał Jeden z Dziesięciu miał wyglądać inaczej.",
+     "date": "2023-11-27"
+    },
+    "startSeconds": 2
+   },
+   "recentCount": 0,
+   "homeRank": 233
   },
   {
    "slug": "pan-miecio-i-maszyna-do-blachy",
@@ -7353,7 +10477,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 307,
+   "rank": 306,
    "first": {
     "episode": {
      "videoId": "AiTvq9N68MI",
@@ -7362,7 +10486,17 @@
      "date": "2012-05-29"
     },
     "startSeconds": 227
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EnNG7ll8BqM",
+     "title": "Tanie Linie Lotnicze = najgorsze wakacje?",
+     "date": "2024-01-22"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 234
   },
   {
    "slug": "pani-malgorzato-pani-oszukuje-ludzi",
@@ -7374,7 +10508,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 308,
+   "rank": 307,
    "first": {
     "episode": {
      "videoId": "pzEQpsNDI18",
@@ -7383,7 +10517,17 @@
      "date": "2021-08-23"
     },
     "startSeconds": 251
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "tzAEssis6mY",
+     "title": "PASJONACI: Król Altusów, czyli Pan Janusz Wójs",
+     "date": "2024-02-15"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 235
   },
   {
    "slug": "panie-ale-to-nie-jest-koncert-zyczen",
@@ -7397,7 +10541,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 309,
+   "rank": 308,
    "first": {
     "episode": {
      "videoId": "Hak6-Iszf-E",
@@ -7405,7 +10549,17 @@
      "date": "2025-11-13"
     },
     "startSeconds": 768
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "lk-DckXE-8Y",
+     "title": "Wybieramy sofę do salonu Włodka",
+     "date": "2025-11-19"
+    },
+    "startSeconds": 52
+   },
+   "recentCount": 0,
+   "homeRank": 190
   },
   {
    "slug": "pioneer-sx-1980",
@@ -7420,7 +10574,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 310,
+   "rank": 309,
    "first": {
     "episode": {
      "videoId": "DDeQJECgZ6I",
@@ -7429,7 +10583,18 @@
      "date": "2022-09-27"
     },
     "startSeconds": 280
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gv9oEGPYfVs",
+     "title": "Zmęczenie Jarosława Kaczyńskiego - Lekko Stronniczy 1823",
+     "number": 1823,
+     "date": "2022-09-28"
+    },
+    "startSeconds": 124
+   },
+   "recentCount": 0,
+   "homeRank": 320
   },
   {
    "slug": "polacy-nie-gesi",
@@ -7443,7 +10608,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 311,
+   "rank": 310,
    "first": {
     "episode": {
      "videoId": "byHhBCAvZp8",
@@ -7452,7 +10617,18 @@
      "date": "2020-02-27"
     },
     "startSeconds": 571
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "VWTAJys4Qwk",
+     "title": "ZROBIŁ TO! Jest człowiek, który rzucił wszystko i pojechał w Bieszczady - Lekko Stronniczy #1153",
+     "number": 1153,
+     "date": "2020-03-04"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 321
   },
   {
    "slug": "poprzednia-byla-lepsza",
@@ -7467,7 +10643,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 312,
+   "rank": 311,
    "first": {
     "episode": {
      "videoId": "IWnwYQidYwI",
@@ -7476,7 +10652,17 @@
      "date": "2020-12-02"
     },
     "startSeconds": 79
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Exx65p0n__o",
+     "title": "Trzaskowski kontra flaga LGBT - debata",
+     "date": "2025-04-17"
+    },
+    "startSeconds": 208
+   },
+   "recentCount": 0,
+   "homeRank": 236
   },
   {
    "slug": "powiedzmy-sobie-szczerze",
@@ -7491,7 +10677,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 313,
+   "rank": 312,
    "first": {
     "episode": {
      "videoId": "uLDhRHnodiM",
@@ -7500,7 +10686,18 @@
      "date": "2012-07-05"
     },
     "startSeconds": 273
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "iupEP5Uim6c",
+     "title": "Co robić, gdy goni nas POLICJA? - Lekko Stronniczy #1089",
+     "number": 1089,
+     "date": "2019-12-05"
+    },
+    "startSeconds": 526
+   },
+   "recentCount": 0,
+   "homeRank": 322
   },
   {
    "slug": "prowokacja-gliwicka",
@@ -7515,7 +10712,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 314,
+   "rank": 313,
    "first": {
     "episode": {
      "videoId": "e0P9s1lOC_Y",
@@ -7524,7 +10721,17 @@
      "date": "2020-07-03"
     },
     "startSeconds": 402
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1PUokVqvXf8",
+     "title": "Niemcy nas biją",
+     "date": "2024-09-19"
+    },
+    "startSeconds": 1
+   },
+   "recentCount": 0,
+   "homeRank": 237
   },
   {
    "slug": "place-to-wymagam",
@@ -7539,7 +10746,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 315,
+   "rank": 314,
    "first": {
     "episode": {
      "videoId": "flf7YHrBV5U",
@@ -7548,7 +10755,17 @@
      "date": "2013-05-22"
     },
     "startSeconds": 228
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "KsIRI3KrgvA",
+     "title": "Kto wedle wszelkich badań ma największe szanse na pokonanie Rafała Trzaskowskiego w drugiej turze?",
+     "date": "2025-04-24"
+    },
+    "startSeconds": 591
+   },
+   "recentCount": 0,
+   "homeRank": 238
   },
   {
    "slug": "siostra-rafaela",
@@ -7562,7 +10779,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 316,
+   "rank": 315,
    "first": {
     "episode": {
      "videoId": "VJxK-BniOao",
@@ -7571,7 +10788,18 @@
      "date": "2023-01-16"
     },
     "startSeconds": 926
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "6jE9R9K_20A",
+     "title": "W to obecnie grają dzieciaki: ROBLOX - Lekko Stronniczy 1902",
+     "number": 1902,
+     "date": "2023-01-17"
+    },
+    "startSeconds": 25
+   },
+   "recentCount": 0,
+   "homeRank": 323
   },
   {
    "slug": "szwagier",
@@ -7586,7 +10814,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 317,
+   "rank": 316,
    "first": {
     "episode": {
      "videoId": "EQUckD_066U",
@@ -7595,7 +10823,18 @@
      "date": "2020-08-14"
     },
     "startSeconds": 588
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bcyd8ZHx6tw",
+     "title": "Wezwali go na świadka - Lekko Stronniczy #1280",
+     "number": 1280,
+     "date": "2020-08-28"
+    },
+    "startSeconds": 26
+   },
+   "recentCount": 0,
+   "homeRank": 324
   },
   {
    "slug": "tarnow-trzyma-fason",
@@ -7609,7 +10848,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 318,
+   "rank": 317,
    "first": {
     "episode": {
      "videoId": "68QCMfxLyDY",
@@ -7618,7 +10857,18 @@
      "date": "2021-04-09"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vr7bmacbfl4",
+     "title": "Co mówią: KELNERZY - Lekko Stronniczy 1776",
+     "number": 1776,
+     "date": "2022-07-25"
+    },
+    "startSeconds": 749
+   },
+   "recentCount": 0,
+   "homeRank": 325
   },
   {
    "slug": "telewizor-wlodka",
@@ -7633,7 +10883,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 319,
+   "rank": 318,
    "first": {
     "episode": {
      "videoId": "yMBFMVwPKVw",
@@ -7642,7 +10892,18 @@
      "date": "2022-09-13"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "WOP04NO7y98",
+     "title": "Śluby Jacka Kurskiego i TVP sprzedające czas antenowy Kościołowi - Lekko Stronniczy 1820",
+     "number": 1820,
+     "date": "2022-09-23"
+    },
+    "startSeconds": 69
+   },
+   "recentCount": 0,
+   "homeRank": 326
   },
   {
    "slug": "this-is-so-deep",
@@ -7656,7 +10917,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 320,
+   "rank": 319,
    "first": {
     "episode": {
      "videoId": "gmhi3EEa9Qw",
@@ -7664,7 +10925,17 @@
      "date": "2025-11-21"
     },
     "startSeconds": 256
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "LErdnxLnAbc",
+     "title": "Jaki będzie nowy Harry Potter?",
+     "date": "2026-03-31"
+    },
+    "startSeconds": 469
+   },
+   "recentCount": 2,
+   "homeRank": 102
   },
   {
    "slug": "troszeczke-wolniej",
@@ -7678,7 +10949,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 321,
+   "rank": 320,
    "first": {
     "episode": {
      "videoId": "EV1on8Jx41U",
@@ -7686,7 +10957,17 @@
      "date": "2025-12-08"
     },
     "startSeconds": 428
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Vse4mBGsz2k",
+     "title": "Dlaczego czujemy się samotni?",
+     "date": "2025-12-12"
+    },
+    "startSeconds": 325
+   },
+   "recentCount": 2,
+   "homeRank": 103
   },
   {
    "slug": "tysiac-odcinkow",
@@ -7701,7 +10982,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 322,
+   "rank": 321,
    "first": {
     "episode": {
      "videoId": "wt0YbFGyGq8",
@@ -7710,7 +10991,18 @@
      "date": "2011-09-23"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "6PlQDaS2Ylw",
+     "title": "Analizujemy pierwszy POWAŻNY wywiad z nami - Lekko Stronniczy #1380",
+     "number": 1380,
+     "date": "2021-01-15"
+    },
+    "startSeconds": 567
+   },
+   "recentCount": 0,
+   "homeRank": 327
   },
   {
    "slug": "uprzejmie-donosze",
@@ -7724,7 +11016,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 323,
+   "rank": 322,
    "first": {
     "episode": {
      "videoId": "6N8Ex-S_QLQ",
@@ -7733,7 +11025,18 @@
      "date": "2013-04-08"
     },
     "startSeconds": 213
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "LggoaJ2DxzQ",
+     "title": "Moment Prawdy. Teleturniej, który odziera ze złudzeń - Lekko Stronniczy 1659",
+     "number": 1659,
+     "date": "2022-02-10"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 328
   },
   {
    "slug": "w-glowach-sie-poprzewracalo",
@@ -7748,7 +11051,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 324,
+   "rank": 323,
    "first": {
     "episode": {
      "videoId": "JIBRpyGtRN8",
@@ -7756,7 +11059,17 @@
      "date": "2026-05-08"
     },
     "startSeconds": 1007
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kuxqpYJdpbI",
+     "title": "Komentujemy akcję łatwogang",
+     "date": "2026-05-11"
+    },
+    "startSeconds": 302
+   },
+   "recentCount": 2,
+   "homeRank": 104
   },
   {
    "slug": "wielblady",
@@ -7772,7 +11085,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 325,
+   "rank": 324,
    "first": {
     "episode": {
      "videoId": "3_abjUSBK-s",
@@ -7781,7 +11094,17 @@
      "date": "2020-06-29"
     },
     "startSeconds": 246
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pqw5nl1uCIQ",
+     "title": "Jak powstały piramidy?",
+     "date": "2025-10-22"
+    },
+    "startSeconds": 351
+   },
+   "recentCount": 0,
+   "homeRank": 239
   },
   {
    "slug": "wow-an-amazing",
@@ -7796,7 +11119,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 326,
+   "rank": 325,
    "first": {
     "episode": {
      "videoId": "PMLoEqj9Gs8",
@@ -7804,7 +11127,18 @@
      "date": "2026-09-15"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vJwzh29zRnM",
+     "title": "PREMIERA GTA 6",
+     "number": 2731,
+     "date": "2026-11-19"
+    },
+    "startSeconds": 270
+   },
+   "recentCount": 2,
+   "homeRank": 105
   },
   {
    "slug": "wlodek-zmontuj",
@@ -7818,7 +11152,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 327,
+   "rank": 326,
    "first": {
     "episode": {
      "videoId": "3409zupvkv4",
@@ -7827,7 +11161,17 @@
      "date": "2012-06-07"
     },
     "startSeconds": 61
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "W_chwjtcIGk",
+     "title": "Diuna 2: Austin Butler skradł serce Włodka",
+     "date": "2024-03-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 240
   },
   {
    "slug": "zdarta-plyta-legalnie",
@@ -7842,7 +11186,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 328,
+   "rank": 327,
    "first": {
     "episode": {
      "videoId": "tOhaDEL5uZo",
@@ -7851,7 +11195,18 @@
      "date": "2020-06-15"
     },
     "startSeconds": 420
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "E4lntXtzDjE",
+     "title": "Czy 9x4 to tyle samo co 4x9? - Lekko Stronniczy #1235",
+     "number": 1235,
+     "date": "2020-06-26"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 329
   },
   {
    "slug": "zenon-w-celi",
@@ -7865,7 +11220,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 329,
+   "rank": 328,
    "first": {
     "episode": {
      "videoId": "mLuaW1NWhs4",
@@ -7874,7 +11229,18 @@
      "date": "2011-08-25"
     },
     "startSeconds": 289
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "fy8UKfqOP8Q",
+     "title": "Lekko Stronniczy - Lekko Stronniczy #131 - Kółko Szwaczek",
+     "number": 131,
+     "date": "2011-08-28"
+    },
+    "startSeconds": null
+   },
+   "recentCount": 0,
+   "homeRank": 330
   },
   {
    "slug": "znana-postac-postac-znana",
@@ -7889,7 +11255,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 330,
+   "rank": 329,
    "first": {
     "episode": {
      "videoId": "VJ3Ky0VixJU",
@@ -7897,7 +11263,17 @@
      "date": "2026-10-12"
     },
     "startSeconds": 252
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "uF8Ps1ydfEc",
+     "title": "Życie przed czterdziestką",
+     "date": "2026-10-13"
+    },
+    "startSeconds": 109
+   },
+   "recentCount": 2,
+   "homeRank": 106
   },
   {
    "slug": "zrzutka-na-wykupienie-wlodka",
@@ -7912,7 +11288,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 331,
+   "rank": 330,
    "first": {
     "episode": {
      "videoId": "2yW78ZU90fw",
@@ -7920,7 +11296,17 @@
      "date": "2024-03-07"
     },
     "startSeconds": null
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "YrB6hrGbjKU",
+     "title": "Young Leosia i Dominik Bos : historia jednej znajomości",
+     "date": "2024-03-08"
+    },
+    "startSeconds": 847
+   },
+   "recentCount": 0,
+   "homeRank": 191
   },
   {
    "slug": "zupa-pomidorowa",
@@ -7935,7 +11321,7 @@
    "tier": 1,
    "count": 2,
    "episodeCount": 2,
-   "rank": 332,
+   "rank": 331,
    "first": {
     "episode": {
      "videoId": "dXkokN3LBW8",
@@ -7944,7 +11330,18 @@
      "date": "2013-09-04"
     },
     "startSeconds": 193
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "3Yt6vl44yNU",
+     "title": "Słodkie pieski i gorzkie samoloty - LS #660",
+     "number": 660,
+     "date": "2013-09-06"
+    },
+    "startSeconds": 149
+   },
+   "recentCount": 0,
+   "homeRank": 331
   },
   {
    "slug": "pani-kasia-temat",
@@ -7968,7 +11365,17 @@
      "date": "2011-03-07"
     },
     "startSeconds": 2
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "RhBFm46if8I",
+     "title": "Co dawać jako prezent z okazji narodzin",
+     "date": "2026-02-04"
+    },
+    "startSeconds": 396
+   },
+   "recentCount": 1,
+   "homeRank": 6
   },
   {
    "slug": "grupa-na-facebooku-na-dzis-temat",
@@ -7992,7 +11399,17 @@
      "date": "2011-03-10"
     },
     "startSeconds": 285
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "7Qff4sfUsqM",
+     "title": "Co dziś na obiad i otwieranie szampana z tatą po latach",
+     "date": "2024-01-05"
+    },
+    "startSeconds": 128
+   },
+   "recentCount": 0,
+   "homeRank": 11
   },
   {
    "slug": "piwo",
@@ -8016,7 +11433,17 @@
      "date": "2011-03-28"
     },
     "startSeconds": 242
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HEI4YqFGTHU",
+     "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
+     "date": "2025-09-23"
+    },
+    "startSeconds": 356
+   },
+   "recentCount": 0,
+   "homeRank": 14
   },
   {
    "slug": "bmw",
@@ -8042,7 +11469,17 @@
      "date": "2014-01-07"
     },
     "startSeconds": 137
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oaAtK5M_Qbc",
+     "title": "Nasza RELACJA z Le Mans",
+     "date": "2026-06-23"
+    },
+    "startSeconds": 513
+   },
+   "recentCount": 5,
+   "homeRank": 3
   },
   {
    "slug": "mcdonald-s",
@@ -8066,7 +11503,17 @@
      "date": "2011-11-02"
     },
     "startSeconds": 81
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "T38Ot00Iq7Y",
+     "title": "Gryz szefa McDonalda",
+     "date": "2026-03-11"
+    },
+    "startSeconds": 60
+   },
+   "recentCount": 1,
+   "homeRank": 7
   },
   {
    "slug": "hotele-marriott",
@@ -8090,7 +11537,17 @@
      "date": "2012-05-08"
     },
     "startSeconds": 314
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kVfSLRsl9OM",
+     "title": "Mega fajne poidła dla koni w Zakopanem",
+     "date": "2026-11-18"
+    },
+    "startSeconds": 890
+   },
+   "recentCount": 1,
+   "homeRank": 5
   },
   {
    "slug": "sluchawki-i-audiofile",
@@ -8115,7 +11572,17 @@
      "date": "2011-05-26"
     },
     "startSeconds": 181
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gpILYXPI-Bk",
+     "title": "Nie dotykaj mnie",
+     "date": "2026-09-21"
+    },
+    "startSeconds": 806
+   },
+   "recentCount": 6,
+   "homeRank": 2
   },
   {
    "slug": "mem-na-dzis",
@@ -8140,7 +11607,17 @@
      "date": "2011-05-23"
     },
     "startSeconds": 213
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-Q9Dz9-sfl8",
+     "title": "Złodziej kremu czekoladowego grasuje po powiecie ełckim",
+     "date": "2026-05-06"
+    },
+    "startSeconds": 511
+   },
+   "recentCount": 1,
+   "homeRank": 15
   },
   {
    "slug": "dzien-dobry-tvn-temat",
@@ -8163,7 +11640,17 @@
      "date": "2011-05-12"
     },
     "startSeconds": 288
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "YrB6hrGbjKU",
+     "title": "Young Leosia i Dominik Bos : historia jednej znajomości",
+     "date": "2024-03-08"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 35
   },
   {
    "slug": "marihuana",
@@ -8188,7 +11675,17 @@
      "date": "2011-03-28"
     },
     "startSeconds": 135
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "j1l9jz1MZ9o",
+     "title": "IDZIEMY NA RAVE",
+     "date": "2026-04-03"
+    },
+    "startSeconds": 816
+   },
+   "recentCount": 1,
+   "homeRank": 17
   },
   {
    "slug": "ukraina-i-szewczenko",
@@ -8211,7 +11708,17 @@
      "date": "2012-06-13"
     },
     "startSeconds": 62
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "K0pCjScgHxM",
+     "title": "Jak smakuje kiełbasa wyborcza?",
+     "date": "2025-03-06"
+    },
+    "startSeconds": 322
+   },
+   "recentCount": 0,
+   "homeRank": 44
   },
   {
    "slug": "radek-kotarski-temat",
@@ -8235,7 +11742,17 @@
      "date": "2013-08-20"
     },
     "startSeconds": 165
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "WOJOPagS4Fk",
+     "title": "Komu należy odebrać prawo wyborcze?",
+     "date": "2025-09-18"
+    },
+    "startSeconds": 759
+   },
+   "recentCount": 0,
+   "homeRank": 21
   },
   {
    "slug": "fryzura-karola-temat",
@@ -8259,7 +11776,17 @@
      "date": "2011-03-04"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ishWI9HDXPo",
+     "title": "Bambi jest super",
+     "date": "2024-09-25"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 30
   },
   {
    "slug": "maklowicz-temat",
@@ -8282,7 +11809,17 @@
      "date": "2013-05-29"
     },
     "startSeconds": 369
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vbDHUTlXT00",
+     "title": "Czy stać nas na zakup mieszkania w Europie?",
+     "date": "2026-09-25"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 3,
+   "homeRank": 9
   },
   {
    "slug": "audiobooki-ciekawych-historii-i-bookbeat",
@@ -8308,7 +11845,17 @@
      "date": "2021-12-15"
     },
     "startSeconds": 352
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "YFekwKbB2x0",
+     "title": "Co można kupić na Vinted?",
+     "date": "2026-02-19"
+    },
+    "startSeconds": 247
+   },
+   "recentCount": 1,
+   "homeRank": 13
   },
   {
    "slug": "hotel-paradise-temat",
@@ -8331,7 +11878,18 @@
      "date": "2020-10-13"
     },
     "startSeconds": 598
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "mqXNvelActo",
+     "title": "Polka jest NAJPIĘKNIEJSZA NA ŚWIECIE - Lekko Stronniczy 1686",
+     "number": 1686,
+     "date": "2022-03-21"
+    },
+    "startSeconds": 298
+   },
+   "recentCount": 0,
+   "homeRank": 70
   },
   {
    "slug": "okulary-wlodka",
@@ -8354,7 +11912,17 @@
      "date": "2011-04-13"
     },
     "startSeconds": 3
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gui8MvQqlAs",
+     "title": "Dla kogo są nowe okulary Meta?",
+     "date": "2025-09-24"
+    },
+    "startSeconds": 425
+   },
+   "recentCount": 0,
+   "homeRank": 60
   },
   {
    "slug": "kamper",
@@ -8380,7 +11948,17 @@
      "date": "2023-04-06"
     },
     "startSeconds": 326
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hg9-DMQ8RXU",
+     "title": "Nasz WSPÓLNY wyjazd camperem",
+     "date": "2026-03-13"
+    },
+    "startSeconds": 45
+   },
+   "recentCount": 1,
+   "homeRank": 10
   },
   {
    "slug": "koncert-w-barometrze",
@@ -8403,7 +11981,18 @@
      "date": "2013-06-24"
     },
     "startSeconds": 27
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "dQYg0jr-oBI",
+     "title": "Dawid Podsiadło na Narodowym, idziecie? - Lekko Stronniczy 1842",
+     "number": 1842,
+     "date": "2022-10-25"
+    },
+    "startSeconds": 235
+   },
+   "recentCount": 0,
+   "homeRank": 73
   },
   {
    "slug": "nowe-studio",
@@ -8426,7 +12015,17 @@
      "date": "2013-05-13"
     },
     "startSeconds": 7
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "gjvZTXeMjDo",
+     "title": "Polskie akcenty w aktach Epsteina",
+     "date": "2026-02-09"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 1,
+   "homeRank": 20
   },
   {
    "slug": "krzysztof-stanowski-i-robert-mazurek",
@@ -8451,7 +12050,17 @@
      "date": "2020-12-28"
     },
     "startSeconds": 385
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NR7PmzuT9pE",
+     "title": "Ile łyżeczek cukru to za dużo?",
+     "date": "2026-05-04"
+    },
+    "startSeconds": 555
+   },
+   "recentCount": 5,
+   "homeRank": 4
   },
   {
    "slug": "kuba-wojewodzki",
@@ -8473,7 +12082,17 @@
      "date": "2011-04-01"
     },
     "startSeconds": 78
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NpwOhl2yZ5M",
+     "title": "Pierwszy milion należy WYMANIFESTOWAĆ",
+     "date": "2025-10-13"
+    },
+    "startSeconds": 577
+   },
+   "recentCount": 0,
+   "homeRank": 66
   },
   {
    "slug": "porsche",
@@ -8496,7 +12115,17 @@
      "date": "2013-09-10"
     },
     "startSeconds": 105
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TiA52Wox874",
+     "title": "Gołębie",
+     "date": "2026-11-05"
+    },
+    "startSeconds": 552
+   },
+   "recentCount": 1,
+   "homeRank": 31
   },
   {
    "slug": "akcja-charytatywna",
@@ -8519,7 +12148,18 @@
      "date": "2011-07-05"
     },
     "startSeconds": 272
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "CH4_VW3HJE4",
+     "title": "Najdroższa sałatka świata - LS #883",
+     "number": 883,
+     "date": "2014-07-16"
+    },
+    "startSeconds": 123
+   },
+   "recentCount": 0,
+   "homeRank": 82
   },
   {
    "slug": "bluzy-charytatywne",
@@ -8543,7 +12183,17 @@
      "date": "2012-11-13"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "6ofXOjSPyI8",
+     "title": "Toster za ponad 1000 pln!",
+     "date": "2024-11-06"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 61
   },
   {
    "slug": "koniec-swiata",
@@ -8566,7 +12216,17 @@
      "date": "2011-03-22"
     },
     "startSeconds": 184
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "D0U9C1kIZbc",
+     "title": "Jakie będzie GTA VI?",
+     "date": "2026-11-16"
+    },
+    "startSeconds": 25
+   },
+   "recentCount": 1,
+   "homeRank": 32
   },
   {
    "slug": "krzesla",
@@ -8589,7 +12249,17 @@
      "date": "2011-09-15"
     },
     "startSeconds": 25
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "J06o4ja6X4A",
+     "title": "KLUCZOWY ELEMENT kampera Włodka",
+     "date": "2026-03-27"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 1,
+   "homeRank": 33
   },
   {
    "slug": "lotto-i-loterie",
@@ -8613,7 +12283,17 @@
      "date": "2011-03-15"
     },
     "startSeconds": 26
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_xv13uqrQnU",
+     "title": "Marcin Gortat Polish Hammer 🐐",
+     "date": "2025-06-16"
+    },
+    "startSeconds": 700
+   },
+   "recentCount": 0,
+   "homeRank": 71
   },
   {
    "slug": "pociagi-i-pkp",
@@ -8637,7 +12317,17 @@
      "date": "2011-07-28"
     },
     "startSeconds": 259
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "P1-UtNk92LM",
+     "title": "Jak podróżować pociągiem?",
+     "date": "2025-03-28"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 62
   },
   {
    "slug": "sasiedzi",
@@ -8662,7 +12352,18 @@
      "date": "2011-08-19"
     },
     "startSeconds": 343
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "W170oNBtx4k",
+     "title": "Interpretacja tekstu piosenki Quebonafide - Lekko Stronniczy 1903",
+     "number": 1903,
+     "date": "2023-01-18"
+    },
+    "startSeconds": 445
+   },
+   "recentCount": 0,
+   "homeRank": 83
   },
   {
    "slug": "woda",
@@ -8685,7 +12386,17 @@
      "date": "2012-05-11"
     },
     "startSeconds": 55
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "7VUMN3KcHI8",
+     "title": "POV: Twój stary gra na instrumencie",
+     "date": "2025-12-05"
+    },
+    "startSeconds": 164
+   },
+   "recentCount": 1,
+   "homeRank": 38
   },
   {
    "slug": "alfa-romeo-matiego-temat",
@@ -8707,7 +12418,17 @@
      "date": "2025-05-20"
     },
     "startSeconds": 79
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Sa50pPC8Ls4",
+     "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
+     "date": "2026-11-17"
+    },
+    "startSeconds": 34
+   },
+   "recentCount": 8,
+   "homeRank": 1
   },
   {
    "slug": "harry-potter",
@@ -8730,7 +12451,17 @@
      "date": "2011-04-29"
     },
     "startSeconds": 335
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bYcd-S9KlBo",
+     "title": "Mamy problem",
+     "date": "2026-11-12"
+    },
+    "startSeconds": 788
+   },
+   "recentCount": 1,
+   "homeRank": 36
   },
   {
    "slug": "horoskopy",
@@ -8753,7 +12484,17 @@
      "date": "2011-06-21"
     },
     "startSeconds": 211
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "aQmpoMDiYAM",
+     "title": "Andrzej Duda ma największe zaufanie wśród polityków",
+     "date": "2025-01-03"
+    },
+    "startSeconds": 194
+   },
+   "recentCount": 0,
+   "homeRank": 49
   },
   {
    "slug": "mlodziezowe-slowo-roku",
@@ -8776,7 +12517,17 @@
      "date": "2013-08-02"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "quII_1BrxEE",
+     "title": "Wybieramy MŁODZIEŻOWE SŁOWO ROKU 2025",
+     "date": "2025-11-18"
+    },
+    "startSeconds": 422
+   },
+   "recentCount": 0,
+   "homeRank": 50
   },
   {
    "slug": "remigiusz-mroz-temat",
@@ -8799,7 +12550,17 @@
      "date": "2021-09-28"
     },
     "startSeconds": 265
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "nsIuB4rG-2c",
+     "title": "Olga Tokarczuk o AI",
+     "date": "2026-05-26"
+    },
+    "startSeconds": 562
+   },
+   "recentCount": 1,
+   "homeRank": 37
   },
   {
    "slug": "gdansk-temat",
@@ -8822,7 +12583,17 @@
      "date": "2011-10-17"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NbRgs86V4PA",
+     "title": "ROBIMY TO OSTATNI RAZ",
+     "date": "2023-12-21"
+    },
+    "startSeconds": 318
+   },
+   "recentCount": 0,
+   "homeRank": 64
   },
   {
    "slug": "karta-zen",
@@ -8845,7 +12616,18 @@
      "date": "2020-11-25"
     },
     "startSeconds": 557
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "WOP04NO7y98",
+     "title": "Śluby Jacka Kurskiego i TVP sprzedające czas antenowy Kościołowi - Lekko Stronniczy 1820",
+     "number": 1820,
+     "date": "2022-09-23"
+    },
+    "startSeconds": 678
+   },
+   "recentCount": 0,
+   "homeRank": 93
   },
   {
    "slug": "montazysci",
@@ -8868,7 +12650,17 @@
      "date": "2021-05-10"
     },
     "startSeconds": 983
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Ueqv_F1elT4",
+     "title": "Padły mocne słowa ",
+     "date": "2026-04-10"
+    },
+    "startSeconds": 503
+   },
+   "recentCount": 2,
+   "homeRank": 16
   },
   {
    "slug": "urodziny-karola",
@@ -8891,7 +12683,17 @@
      "date": "2019-10-15"
     },
     "startSeconds": 40
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cw0LZdm1Lxk",
+     "title": "Jakie zakupy zrobić przed imprezą?",
+     "date": "2026-09-23"
+    },
+    "startSeconds": 673
+   },
+   "recentCount": 1,
+   "homeRank": 29
   },
   {
    "slug": "opera",
@@ -8914,7 +12716,17 @@
      "date": "2020-03-02"
     },
     "startSeconds": 33
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wUuCMl6z9FI",
+     "title": "Young Leosia bez autotune",
+     "date": "2024-09-17"
+    },
+    "startSeconds": 439
+   },
+   "recentCount": 0,
+   "homeRank": 67
   },
   {
    "slug": "pianino",
@@ -8937,7 +12749,17 @@
      "date": "2013-03-12"
     },
     "startSeconds": 293
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "GnNJCrsHpSU",
+     "title": "TEMU popularniejsze od Allegro! 18 mln użytkowników w Polsce",
+     "date": "2025-04-16"
+    },
+    "startSeconds": 706
+   },
+   "recentCount": 0,
+   "homeRank": 68
   },
   {
    "slug": "rich-kids-of-instagram-temat",
@@ -8961,7 +12783,18 @@
      "date": "2012-09-04"
     },
     "startSeconds": 103
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "kdlBpOHX-n8",
+     "title": "Gustavo Almodovar - LS #436",
+     "number": 436,
+     "date": "2012-10-29"
+    },
+    "startSeconds": 314
+   },
+   "recentCount": 0,
+   "homeRank": 99
   },
   {
    "slug": "wiadomosci-lekko-stronnicze",
@@ -8984,7 +12817,17 @@
      "date": "2011-07-21"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "hl5rR2JtE_4",
+     "title": "Sejm RP na żywo i RURA RURA RURA MUSI...",
+     "date": "2023-12-19"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 80
   },
   {
    "slug": "azbest-temat",
@@ -9006,7 +12849,17 @@
      "date": "2024-05-20"
     },
     "startSeconds": 480
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pT5tOzJgv2I",
+     "title": "Otwieramy paczki od widzów!",
+     "date": "2024-10-18"
+    },
+    "startSeconds": 512
+   },
+   "recentCount": 0,
+   "homeRank": 25
   },
   {
    "slug": "matura-z-matematyki",
@@ -9029,7 +12882,17 @@
      "date": "2011-05-05"
     },
     "startSeconds": 315
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "iXBs59VyMow",
+     "title": "YouTube idzie na wojnę z FAKE NEWSAMI",
+     "date": "2024-06-26"
+    },
+    "startSeconds": 754
+   },
+   "recentCount": 0,
+   "homeRank": 81
   },
   {
    "slug": "ola-od-montazu",
@@ -9052,7 +12915,17 @@
      "date": "2011-05-04"
     },
     "startSeconds": 342
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "oWmbkf_ZyG4",
+     "title": "OLA WRÓCIŁA",
+     "date": "2025-05-21"
+    },
+    "startSeconds": 888
+   },
+   "recentCount": 0,
+   "homeRank": 69
   },
   {
    "slug": "piractwo-i-chomikuj",
@@ -9075,7 +12948,18 @@
      "date": "2012-11-20"
     },
     "startSeconds": 160
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Yk9im5gsNcA",
+     "title": "Kuba Klawiter żyje w przyszłości - Lekko Stronniczy 1909",
+     "number": 1909,
+     "date": "2023-01-26"
+    },
+    "startSeconds": 552
+   },
+   "recentCount": 0,
+   "homeRank": 100
   },
   {
    "slug": "telewizor-pioneer-kuro-temat",
@@ -9098,7 +12982,17 @@
      "date": "2021-10-07"
     },
     "startSeconds": 817
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ODMI-zTyzz4",
+     "title": "Dlaczego influencerzy jedzą jedzenie dla koni?",
+     "date": "2026-01-15"
+    },
+    "startSeconds": 252
+   },
+   "recentCount": 1,
+   "homeRank": 18
   },
   {
    "slug": "ferrari",
@@ -9121,7 +13015,18 @@
      "date": "2011-08-10"
     },
     "startSeconds": 264
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "y3eouGMDhag",
+     "title": "Tak się bawić nie będziemy. Koniec Fifa? Koniec EA Sports - Lekko Stronniczy 1728",
+     "number": 1728,
+     "date": "2022-05-18"
+    },
+    "startSeconds": 617
+   },
+   "recentCount": 0,
+   "homeRank": 101
   },
   {
    "slug": "500-odcinek",
@@ -9144,7 +13049,18 @@
      "date": "2012-09-24"
     },
     "startSeconds": 419
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MwhyMjljQ1E",
+     "title": "Profesor Paciorek Wyjaśnia - LS #499",
+     "number": 499,
+     "date": "2013-01-24"
+    },
+    "startSeconds": 313
+   },
+   "recentCount": 0,
+   "homeRank": 102
   },
   {
    "slug": "blog-forum-gdansk",
@@ -9167,7 +13083,17 @@
      "date": "2011-12-30"
     },
     "startSeconds": 294
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "luyMlvm0JjE",
+     "title": "Ile macie obserwujących?",
+     "date": "2026-06-09"
+    },
+    "startSeconds": 514
+   },
+   "recentCount": 1,
+   "homeRank": 45
   },
   {
    "slug": "chatgpt",
@@ -9190,7 +13116,17 @@
      "date": "2022-12-22"
     },
     "startSeconds": 351
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "r5D7pElZRaE",
+     "title": "KONIEC LEKKO STRONNICZEGO",
+     "date": "2025-06-06"
+    },
+    "startSeconds": 457
+   },
+   "recentCount": 0,
+   "homeRank": 46
   },
   {
    "slug": "dawid-mysliwiec-temat",
@@ -9213,7 +13149,18 @@
      "date": "2020-10-16"
     },
     "startSeconds": 415
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Os6qZ9R9p00",
+     "title": "KONIEC gościnnie: Radek Kotarski, Dominik Bos, Remigiusz Mróz, Dawid Myśliwiec Lekko Stronniczy 2000",
+     "number": 2000,
+     "date": "2023-06-02"
+    },
+    "startSeconds": 1813
+   },
+   "recentCount": 0,
+   "homeRank": 103
   },
   {
    "slug": "dinozaury",
@@ -9236,7 +13183,17 @@
      "date": "2011-12-22"
     },
     "startSeconds": 128
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "FCcwW8tuy6k",
+     "title": "QUIZ: prawie jak 1 z 10, ale jesteś uczniem podstawówki",
+     "date": "2024-02-14"
+    },
+    "startSeconds": 802
+   },
+   "recentCount": 0,
+   "homeRank": 84
   },
   {
    "slug": "igor",
@@ -9259,7 +13216,18 @@
      "date": "2021-04-15"
     },
     "startSeconds": 61
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "sB2nZPoyyx4",
+     "title": "Dlaczego nie czytamy książek?",
+     "number": 2710,
+     "date": "2026-10-21"
+    },
+    "startSeconds": 114
+   },
+   "recentCount": 1,
+   "homeRank": 34
   },
   {
    "slug": "konkurs-na-ipada",
@@ -9282,7 +13250,18 @@
      "date": "2013-11-25"
     },
     "startSeconds": 183
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "aJu24xCfDbA",
+     "title": "Produktywność - LS #739",
+     "number": 739,
+     "date": "2013-12-26"
+    },
+    "startSeconds": 214
+   },
+   "recentCount": 0,
+   "homeRank": 104
   },
   {
    "slug": "lech-walesa",
@@ -9305,7 +13284,17 @@
      "date": "2020-10-12"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "9Bih8aaGBr0",
+     "title": "Co daje kreatyna?",
+     "date": "2025-09-16"
+    },
+    "startSeconds": 57
+   },
+   "recentCount": 0,
+   "homeRank": 72
   },
   {
    "slug": "lego",
@@ -9328,7 +13317,17 @@
      "date": "2020-04-13"
     },
     "startSeconds": 494
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "QAxGOCWQyfQ",
+     "title": "Jak Włodek spędził wakacje?",
+     "date": "2026-09-02"
+    },
+    "startSeconds": 328
+   },
+   "recentCount": 2,
+   "homeRank": 22
   },
   {
    "slug": "lexus",
@@ -9351,7 +13350,17 @@
      "date": "2020-08-28"
     },
     "startSeconds": 482
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wp9aPRPfwAU",
+     "title": "Tłusty Czwartek",
+     "date": "2025-02-27"
+    },
+    "startSeconds": 509
+   },
+   "recentCount": 0,
+   "homeRank": 47
   },
   {
    "slug": "marynarka-wlodka",
@@ -9374,7 +13383,17 @@
      "date": "2013-11-25"
     },
     "startSeconds": 236
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "V4zz5rxPuV4",
+     "title": "Peter Jackson wziął i pokolorował Władcę Pierścieni",
+     "date": "2026-01-08"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 1,
+   "homeRank": 48
   },
   {
    "slug": "pytanie-na-sniadanie",
@@ -9397,7 +13416,18 @@
      "date": "2012-02-28"
     },
     "startSeconds": 56
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-YUnJuqYzv0",
+     "title": "LEKCJA: Jak dobrze wypaść na kanapie Dzień Dobry TVN z Radkiem Kotarskim - Lekko Stronniczy 1980",
+     "number": 1980,
+     "date": "2023-05-05"
+    },
+    "startSeconds": 506
+   },
+   "recentCount": 0,
+   "homeRank": 105
   },
   {
    "slug": "rafal-trzaskowski-temat",
@@ -9420,7 +13450,17 @@
      "date": "2021-03-03"
     },
     "startSeconds": 291
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "W7ZMQFCMzwQ",
+     "title": "Justyna Steczkowska - Eurowizja 2025, o której chyba chcemy zapomnieć",
+     "date": "2025-05-19"
+    },
+    "startSeconds": 525
+   },
+   "recentCount": 0,
+   "homeRank": 39
   },
   {
    "slug": "tiktok",
@@ -9443,7 +13483,17 @@
      "date": "2020-08-03"
     },
     "startSeconds": 223
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "_EMDZICIJpw",
+     "title": "Jak zostać dresem?",
+     "date": "2023-10-26"
+    },
+    "startSeconds": 28
+   },
+   "recentCount": 0,
+   "homeRank": 106
   },
   {
    "slug": "wlodek-markowicz-jako-temat",
@@ -9467,7 +13517,17 @@
      "date": "2011-10-03"
     },
     "startSeconds": 392
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "xrzXIR-nceU",
+     "title": "Co kupić na Komunię?",
+     "date": "2025-04-25"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 85
   },
   {
    "slug": "burmistrz-ropczyc",
@@ -9490,7 +13550,18 @@
      "date": "2019-08-14"
     },
     "startSeconds": 381
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "v6jclXr5yLg",
+     "title": "Są sklepy, gdzie wyborcy PiS zapłacą za zakupy więcej - Lekko Stronniczy 1654",
+     "number": 1654,
+     "date": "2022-02-03"
+    },
+    "startSeconds": 406
+   },
+   "recentCount": 0,
+   "homeRank": 107
   },
   {
    "slug": "klan",
@@ -9513,7 +13584,18 @@
      "date": "2022-03-17"
     },
     "startSeconds": 192
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "i0BICB3VIjE",
+     "title": "Beka z KLANU i paragony grozy- Lekko Stronniczy 2008",
+     "number": 2008,
+     "date": "2023-09-13"
+    },
+    "startSeconds": 465
+   },
+   "recentCount": 0,
+   "homeRank": 108
   },
   {
    "slug": "2000-odcinek",
@@ -9536,7 +13618,18 @@
      "date": "2022-10-12"
     },
     "startSeconds": 25
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HEcXWuB6YdE",
+     "title": "Włodek odwiedził Kanał Sportowy: Poranek! Nauka odejmowania dla dzieci - Lekko Stronniczy 1971",
+     "number": 1971,
+     "date": "2023-04-24"
+    },
+    "startSeconds": 985
+   },
+   "recentCount": 0,
+   "homeRank": 109
   },
   {
    "slug": "android-kontra-ios",
@@ -9559,7 +13652,18 @@
      "date": "2012-04-19"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "mjQqPC2TExU",
+     "title": "Wyprzedził swoją epokę o jakieś 30 lat - Lekko Stronniczy 1777",
+     "number": 1777,
+     "date": "2022-07-26"
+    },
+    "startSeconds": 289
+   },
+   "recentCount": 0,
+   "homeRank": 110
   },
   {
    "slug": "asteroidy",
@@ -9582,7 +13686,17 @@
      "date": "2011-06-29"
     },
     "startSeconds": 55
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ExXabUBtSjc",
+     "title": "Film z wesela i kamerzysta weselny, czyli Karola opowieść o weselu",
+     "date": "2025-03-04"
+    },
+    "startSeconds": 639
+   },
+   "recentCount": 0,
+   "homeRank": 86
   },
   {
    "slug": "biedronka",
@@ -9605,7 +13719,18 @@
      "date": "2013-05-08"
     },
     "startSeconds": 273
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ltNcZntBW-I",
+     "title": "Ulubiony podcast Karola Nawrockiego",
+     "number": 2720,
+     "date": "2026-11-04"
+    },
+    "startSeconds": 733
+   },
+   "recentCount": 2,
+   "homeRank": 19
   },
   {
    "slug": "black-friday",
@@ -9628,7 +13753,17 @@
      "date": "2011-11-25"
     },
     "startSeconds": 187
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "WFyg6rvcTRM",
+     "title": "Coca-Cola zepsuła Święta",
+     "date": "2024-12-03"
+    },
+    "startSeconds": 82
+   },
+   "recentCount": 0,
+   "homeRank": 87
   },
   {
    "slug": "ceny-mieszkan",
@@ -9651,7 +13786,17 @@
      "date": "2021-02-26"
     },
     "startSeconds": 53
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MRHnnGIaOKw",
+     "title": "Konflikt w zespole",
+     "date": "2026-03-18"
+    },
+    "startSeconds": 249
+   },
+   "recentCount": 1,
+   "homeRank": 26
   },
   {
    "slug": "donald-trump",
@@ -9674,7 +13819,17 @@
      "date": "2021-01-28"
     },
     "startSeconds": 450
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "FLNgrTCOf8c",
+     "title": "Dzisiaj mamy 11 listopada, tak?",
+     "date": "2025-11-11"
+    },
+    "startSeconds": 36
+   },
+   "recentCount": 0,
+   "homeRank": 51
   },
   {
    "slug": "dzien-jednego-tematu",
@@ -9697,7 +13852,18 @@
      "date": "2012-12-28"
     },
     "startSeconds": 77
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "tNoGRYcr7_c",
+     "title": "Robert Okrasa - LS #536",
+     "number": 536,
+     "date": "2013-03-18"
+    },
+    "startSeconds": 26
+   },
+   "recentCount": 0,
+   "homeRank": 111
   },
   {
    "slug": "edyta-gorniak",
@@ -9720,7 +13886,18 @@
      "date": "2011-05-16"
     },
     "startSeconds": 12
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vs184OCSqw0",
+     "title": "Ciało Astralne Edyty Górniak - Lekko Stronniczy 1880",
+     "number": 1880,
+     "date": "2022-12-16"
+    },
+    "startSeconds": 39
+   },
+   "recentCount": 0,
+   "homeRank": 112
   },
   {
    "slug": "eurowizja",
@@ -9743,7 +13920,17 @@
      "date": "2014-05-12"
     },
     "startSeconds": 28
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NgcCnP0vnwU",
+     "title": "Eurowizja 2024 - POLSKA odpadła; skandal na meczu Real - Bayern",
+     "date": "2024-05-13"
+    },
+    "startSeconds": 391
+   },
+   "recentCount": 0,
+   "homeRank": 88
   },
   {
    "slug": "fame-mma",
@@ -9765,7 +13952,17 @@
      "date": "2024-02-22"
     },
     "startSeconds": 622
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wz8hw1B5VGQ",
+     "title": "Kamil Scheicht, Damianero, Pies Pająk i stary YouTube",
+     "date": "2025-03-14"
+    },
+    "startSeconds": 844
+   },
+   "recentCount": 0,
+   "homeRank": 40
   },
   {
    "slug": "halloween",
@@ -9788,7 +13985,18 @@
      "date": "2014-12-04"
     },
     "startSeconds": 420
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "2hAsk3QMtcs",
+     "title": "Kanye West tym razem przesadził - Lekko Stronniczy 1846",
+     "number": 1846,
+     "date": "2022-10-31"
+    },
+    "startSeconds": 33
+   },
+   "recentCount": 0,
+   "homeRank": 113
   },
   {
    "slug": "herbata-granulowana",
@@ -9811,7 +14019,17 @@
      "date": "2011-09-20"
     },
     "startSeconds": 141
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "NPGEduJflvw",
+     "title": "Wielki test słuchawek planarnych",
+     "date": "2025-10-29"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 0,
+   "homeRank": 89
   },
   {
    "slug": "jezus",
@@ -9834,7 +14052,17 @@
      "date": "2014-09-22"
     },
     "startSeconds": 371
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "SFJlxlzX0b8",
+     "title": "O czym rozmawiać z ludźmi: Święta Wielkanocne Edition",
+     "date": "2025-04-21"
+    },
+    "startSeconds": 289
+   },
+   "recentCount": 0,
+   "homeRank": 63
   },
   {
    "slug": "justin-bieber",
@@ -9857,7 +14085,18 @@
      "date": "2011-03-01"
     },
     "startSeconds": 134
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "YWagPkfA0XU",
+     "title": "Odpędził rekina i zszył ranę - LS #765",
+     "number": 765,
+     "date": "2014-01-31"
+    },
+    "startSeconds": 209
+   },
+   "recentCount": 0,
+   "homeRank": 114
   },
   {
    "slug": "kickstarter",
@@ -9880,7 +14119,17 @@
      "date": "2013-01-21"
     },
     "startSeconds": 318
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "CnMF9k6Spz8",
+     "title": "Polska policja i fotoradary w Polsce",
+     "date": "2023-10-27"
+    },
+    "startSeconds": 265
+   },
+   "recentCount": 0,
+   "homeRank": 115
   },
   {
    "slug": "klotnie-prowadzacych",
@@ -9903,7 +14152,18 @@
      "date": "2012-04-26"
     },
     "startSeconds": 344
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "UCnKYt88NDA",
+     "title": "PRZEPRASZAMY za fake news - Lekko Stronniczy #1230",
+     "number": 1230,
+     "date": "2020-06-19"
+    },
+    "startSeconds": 141
+   },
+   "recentCount": 0,
+   "homeRank": 116
   },
   {
    "slug": "lata-90",
@@ -9926,7 +14186,17 @@
      "date": "2014-03-18"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "GtK2yItwcfc",
+     "title": "nie dasz rady, to najtrudniejszy quiz",
+     "date": "2024-05-09"
+    },
+    "startSeconds": 314
+   },
+   "recentCount": 0,
+   "homeRank": 90
   },
   {
    "slug": "macbook",
@@ -9949,7 +14219,17 @@
      "date": "2014-06-30"
     },
     "startSeconds": 157
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "27jFAEiF4_U",
+     "title": "Recenzujemy nowy produkt Apple",
+     "date": "2026-03-19"
+    },
+    "startSeconds": 159
+   },
+   "recentCount": 2,
+   "homeRank": 23
   },
   {
    "slug": "marcin-prokop",
@@ -9972,7 +14252,17 @@
      "date": "2021-10-08"
     },
     "startSeconds": 136
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "DmSQSh_qoS0",
+     "title": "Czego szukaliśmy w Google w 2025 roku",
+     "date": "2026-01-01"
+    },
+    "startSeconds": 399
+   },
+   "recentCount": 1,
+   "homeRank": 27
   },
   {
    "slug": "merch-lekko-stronniczy",
@@ -9995,7 +14285,18 @@
      "date": "2011-05-10"
     },
     "startSeconds": 405
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "tEwoV4LBTAQ",
+     "title": "Tajemnica bomby atomowej - Lekko Stronniczy 2003",
+     "number": 2003,
+     "date": "2023-09-06"
+    },
+    "startSeconds": 208
+   },
+   "recentCount": 0,
+   "homeRank": 117
   },
   {
    "slug": "monetki",
@@ -10018,7 +14319,17 @@
      "date": "2012-05-24"
     },
     "startSeconds": 28
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "60tT1T_xurM",
+     "title": "MAKING OF Lekko Stronniczy - Rather Be",
+     "date": "2014-12-20"
+    },
+    "startSeconds": 131
+   },
+   "recentCount": 0,
+   "homeRank": 118
   },
   {
    "slug": "nasa",
@@ -10041,7 +14352,17 @@
      "date": "2011-07-21"
     },
     "startSeconds": 26
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pOTXnZGXunI",
+     "title": "To musiało się w końcu wydarzyć",
+     "date": "2025-10-10"
+    },
+    "startSeconds": 413
+   },
+   "recentCount": 0,
+   "homeRank": 91
   },
   {
    "slug": "nutella",
@@ -10064,7 +14385,17 @@
      "date": "2020-05-29"
     },
     "startSeconds": 183
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-Q9Dz9-sfl8",
+     "title": "Złodziej kremu czekoladowego grasuje po powiecie ełckim",
+     "date": "2026-05-06"
+    },
+    "startSeconds": 769
+   },
+   "recentCount": 1,
+   "homeRank": 52
   },
   {
    "slug": "paczki-od-widzow",
@@ -10087,7 +14418,17 @@
      "date": "2023-01-04"
     },
     "startSeconds": 841
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MRtBVtCAUSY",
+     "title": "Więcej niż jedno zwierzę to...",
+     "date": "2026-06-25"
+    },
+    "startSeconds": 140
+   },
+   "recentCount": 1,
+   "homeRank": 28
   },
   {
    "slug": "playboy",
@@ -10110,7 +14451,17 @@
      "date": "2011-03-10"
     },
     "startSeconds": 52
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "K6na5a5X8zc",
+     "title": "Sylwester z Dwójką vs Sylwester z Polsatem - co wybierasz?",
+     "date": "2024-12-30"
+    },
+    "startSeconds": 266
+   },
+   "recentCount": 0,
+   "homeRank": 92
   },
   {
    "slug": "pszczoly",
@@ -10133,7 +14484,17 @@
      "date": "2012-02-23"
     },
     "startSeconds": 242
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "yNOXowPZXd4",
+     "title": "Nie zadzieraj z pszczołami",
+     "date": "2026-10-29"
+    },
+    "startSeconds": 418
+   },
+   "recentCount": 1,
+   "homeRank": 41
   },
   {
    "slug": "sweter-wlodka-temat",
@@ -10156,7 +14517,17 @@
      "date": "2023-01-18"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vUQCngkY6H0",
+     "title": "Dlaczego to TYLE KOSZTUJE?",
+     "date": "2026-01-06"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 2,
+   "homeRank": 24
   },
   {
    "slug": "tv-wodzislaw-temat",
@@ -10179,7 +14550,18 @@
      "date": "2011-10-26"
     },
     "startSeconds": 241
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "IFiIY2G9ALw",
+     "title": "Bar Pierożek - LS #877",
+     "number": 877,
+     "date": "2014-07-08"
+    },
+    "startSeconds": 194
+   },
+   "recentCount": 0,
+   "homeRank": 119
   },
   {
    "slug": "pogrzeby",
@@ -10203,7 +14585,17 @@
      "date": "2020-06-30"
     },
     "startSeconds": 85
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "bPUEm3vimYY",
+     "title": "To jest naprawdę solidny szczupak",
+     "date": "2026-05-27"
+    },
+    "startSeconds": 217
+   },
+   "recentCount": 1,
+   "homeRank": 53
   },
   {
    "slug": "stare-reklamy",
@@ -10227,7 +14619,17 @@
      "date": "2013-06-19"
     },
     "startSeconds": 54
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1kR0BwDowy0",
+     "title": "Chłop się za babę przebrał",
+     "date": "2025-12-01"
+    },
+    "startSeconds": 667
+   },
+   "recentCount": 1,
+   "homeRank": 54
   },
   {
    "slug": "aukcja-maski-iron-mana",
@@ -10251,7 +14653,18 @@
      "date": "2012-06-11"
     },
     "startSeconds": 26
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "n3YLlb-MNv4",
+     "title": "Łapa Iron Mana - LS #617",
+     "number": 617,
+     "date": "2013-07-09"
+    },
+    "startSeconds": 25
+   },
+   "recentCount": 0,
+   "homeRank": 120
   },
   {
    "slug": "homeopatia",
@@ -10274,7 +14687,17 @@
      "date": "2014-04-10"
     },
     "startSeconds": 28
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "7xwmXs-aLZw",
+     "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
+     "date": "2026-03-04"
+    },
+    "startSeconds": 217
+   },
+   "recentCount": 1,
+   "homeRank": 55
   },
   {
    "slug": "lekko-stronnicza-akcja",
@@ -10298,7 +14721,18 @@
      "date": "2012-05-31"
     },
     "startSeconds": 170
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "BALpl_OnESs",
+     "title": "Niezdane matury - LS #853",
+     "number": 853,
+     "date": "2014-06-04"
+    },
+    "startSeconds": 404
+   },
+   "recentCount": 0,
+   "homeRank": 121
   },
   {
    "slug": "wielblady-temat",
@@ -10321,7 +14755,17 @@
      "date": "2020-06-29"
     },
     "startSeconds": 246
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "EkAXGxWvBK4",
+     "title": "Wybory prezydenckie 2025: KAROL NAWROCKI w Ropczycach",
+     "date": "2025-04-08"
+    },
+    "startSeconds": 131
+   },
+   "recentCount": 0,
+   "homeRank": 74
   },
   {
    "slug": "400-tysiecy-subskrypcji",
@@ -10344,7 +14788,18 @@
      "date": "2020-07-08"
     },
     "startSeconds": 730
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "jYuKqJuRRl8",
+     "title": "Sprawdzamy ile zarabia Adam Glapiński z NBP i świętujemy 400 tysięcy subów! - Lekko Stronniczy 1961",
+     "number": 1961,
+     "date": "2023-04-10"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 122
   },
   {
    "slug": "abonament-rtv",
@@ -10367,7 +14822,17 @@
      "date": "2011-12-05"
     },
     "startSeconds": 79
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HR73iNDBSbE",
+     "title": "Chamski kierowca autobusu?",
+     "date": "2024-11-14"
+    },
+    "startSeconds": 740
+   },
+   "recentCount": 0,
+   "homeRank": 94
   },
   {
    "slug": "amazon",
@@ -10391,7 +14856,17 @@
      "date": "2013-10-23"
     },
     "startSeconds": 27
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "VJ3Ky0VixJU",
+     "title": "Jak smakuje pizza Książula?",
+     "date": "2026-10-12"
+    },
+    "startSeconds": 769
+   },
+   "recentCount": 1,
+   "homeRank": 56
   },
   {
    "slug": "amber-gold",
@@ -10414,7 +14889,18 @@
      "date": "2012-08-16"
     },
     "startSeconds": 53
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "PbW1E7EUgLE",
+     "title": "Czy James Bond przez zły placement skończy jak Amber Gold? - Lekko Stronniczy 1395",
+     "number": 1395,
+     "date": "2021-02-05"
+    },
+    "startSeconds": 661
+   },
+   "recentCount": 0,
+   "homeRank": 123
   },
   {
    "slug": "anglicy-w-krakowie",
@@ -10438,7 +14924,18 @@
      "date": "2012-04-16"
     },
     "startSeconds": 77
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Zj6Y72iLrcY",
+     "title": "Brytole robią burdy w Krakowie. Co o nich myślicie? - Lekko Stronniczy 1759",
+     "number": 1759,
+     "date": "2022-06-30"
+    },
+    "startSeconds": 60
+   },
+   "recentCount": 0,
+   "homeRank": 124
   },
   {
    "slug": "bruce-springsteen",
@@ -10462,7 +14959,18 @@
      "date": "2012-03-23"
     },
     "startSeconds": 259
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "GJNhWtpGeI8",
+     "title": "\"To co masz Ty\" czyli nowy Dawid Podsiadło - Lekko Stronniczy 1832",
+     "number": 1832,
+     "date": "2022-10-11"
+    },
+    "startSeconds": 913
+   },
+   "recentCount": 0,
+   "homeRank": 125
   },
   {
    "slug": "casting",
@@ -10486,7 +14994,17 @@
      "date": "2011-09-12"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "BpIgclWlC58",
+     "title": "Wiemy, kto zagra Tosię",
+     "date": "2026-09-07"
+    },
+    "startSeconds": 249
+   },
+   "recentCount": 1,
+   "homeRank": 42
   },
   {
    "slug": "delfiny",
@@ -10510,7 +15028,17 @@
      "date": "2012-06-14"
     },
     "startSeconds": 161
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1sLn3FCSn7M",
+     "title": "Oceniamy Miss i Mistera Polski",
+     "date": "2026-04-02"
+    },
+    "startSeconds": 458
+   },
+   "recentCount": 1,
+   "homeRank": 57
   },
   {
    "slug": "ekrany-dotykowe-w-autach",
@@ -10533,7 +15061,17 @@
      "date": "2022-08-26"
     },
     "startSeconds": 133
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "2DFzNlHESCQ",
+     "title": "Kilka Słów O Polskim YouTube",
+     "date": "2024-04-11"
+    },
+    "startSeconds": 213
+   },
+   "recentCount": 0,
+   "homeRank": 75
   },
   {
    "slug": "ernest-hemingway",
@@ -10557,7 +15095,17 @@
      "date": "2011-10-24"
     },
     "startSeconds": 323
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "5ZG_v0pl1Z0",
+     "title": "Nic nie smakuje tak dobrze jak nocny kebab",
+     "date": "2025-05-28"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 95
   },
   {
    "slug": "ferrero-rocher",
@@ -10579,7 +15127,17 @@
      "date": "2023-11-08"
     },
     "startSeconds": 576
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "wXERGV9Ppbs",
+     "title": "NIE KUPISZ TEGO PRZYSMAKU LATEM",
+     "date": "2023-11-24"
+    },
+    "startSeconds": 266
+   },
+   "recentCount": 0,
+   "homeRank": 96
   },
   {
    "slug": "gta-6",
@@ -10601,7 +15159,18 @@
      "date": "2026-01-30"
     },
     "startSeconds": 756
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "vJwzh29zRnM",
+     "title": "PREMIERA GTA 6",
+     "number": 2731,
+     "date": "2026-11-19"
+    },
+    "startSeconds": 1
+   },
+   "recentCount": 4,
+   "homeRank": 8
   },
   {
    "slug": "geoguessr",
@@ -10624,7 +15193,17 @@
      "date": "2020-04-06"
     },
     "startSeconds": 146
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "SOmjVOFPZsc",
+     "title": "Kupiliśmy sobie nowe zabawki",
+     "date": "2024-06-06"
+    },
+    "startSeconds": 281
+   },
+   "recentCount": 0,
+   "homeRank": 76
   },
   {
    "slug": "graham-hancock",
@@ -10646,7 +15225,17 @@
      "date": "2024-11-05"
     },
     "startSeconds": 612
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "X-wRBzUWjTk",
+     "title": "Golimy się na łyso",
+     "date": "2024-11-29"
+    },
+    "startSeconds": 0
+   },
+   "recentCount": 0,
+   "homeRank": 58
   },
   {
    "slug": "ile-to-jest-bilion",
@@ -10669,7 +15258,18 @@
      "date": "2020-05-22"
     },
     "startSeconds": 324
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "-jYnhL5tGmA",
+     "title": "Ten wywiad przejdzie do historii - Lekko Stronniczy 1811",
+     "number": 1811,
+     "date": "2022-09-12"
+    },
+    "startSeconds": 240
+   },
+   "recentCount": 0,
+   "homeRank": 126
   },
   {
    "slug": "jak-karol-i-wlodek-sie-poznali",
@@ -10691,7 +15291,17 @@
      "date": "2012-10-16"
     },
     "startSeconds": 638
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Sc1VYuf5gII",
+     "title": "Warszawiacy przechodzą sami siebie",
+     "date": "2024-11-15"
+    },
+    "startSeconds": 232
+   },
+   "recentCount": 0,
+   "homeRank": 97
   },
   {
    "slug": "kanibalizm",
@@ -10714,7 +15324,17 @@
      "date": "2021-05-04"
     },
     "startSeconds": 529
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "KqfBB0mhMrk",
+     "title": "Rząd kontra kryzys demograficzny",
+     "date": "2025-12-18"
+    },
+    "startSeconds": 688
+   },
+   "recentCount": 1,
+   "homeRank": 43
   },
   {
    "slug": "lama-krystal-temat",
@@ -10737,7 +15357,17 @@
      "date": "2023-01-30"
     },
     "startSeconds": 130
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "engvI1Z-t1g",
+     "title": "Wróciliśmy! Lekko Stronniczy MEGA BEST OF",
+     "date": "2025-09-01"
+    },
+    "startSeconds": 471
+   },
+   "recentCount": 0,
+   "homeRank": 65
   },
   {
    "slug": "mlm",
@@ -10761,7 +15391,18 @@
      "date": "2013-06-26"
     },
     "startSeconds": 292
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "SbFhlsa_T-E",
+     "title": "Szkoła sukcesu - LS #934",
+     "number": 934,
+     "date": "2014-09-25"
+    },
+    "startSeconds": 88
+   },
+   "recentCount": 0,
+   "homeRank": 127
   },
   {
    "slug": "majonez",
@@ -10784,7 +15425,17 @@
      "date": "2020-11-30"
     },
     "startSeconds": 696
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "4bCpmgsWkks",
+     "title": "Wesołych świąt!",
+     "date": "2024-12-24"
+    },
+    "startSeconds": 400
+   },
+   "recentCount": 0,
+   "homeRank": 77
   },
   {
    "slug": "medytacja",
@@ -10807,7 +15458,18 @@
      "date": "2012-06-12"
     },
     "startSeconds": 168
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "TJU-0lG5MKA",
+     "title": "Kupiliśmy magiczne peszle za 280 zł. Recenzja już niebawem - Lekko Stronniczy 1533",
+     "number": 1533,
+     "date": "2021-08-18"
+    },
+    "startSeconds": 273
+   },
+   "recentCount": 0,
+   "homeRank": 128
   },
   {
    "slug": "oddawanie-krwi",
@@ -10831,7 +15493,17 @@
      "date": "2012-04-12"
     },
     "startSeconds": 76
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w3zS33w7rr8",
+     "title": "Włodek oddał krew",
+     "date": "2026-02-24"
+    },
+    "startSeconds": 490
+   },
+   "recentCount": 1,
+   "homeRank": 59
   },
   {
    "slug": "pingwiny",
@@ -10854,7 +15526,17 @@
      "date": "2011-07-21"
     },
     "startSeconds": 287
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "IJN3SpcCHOc",
+     "title": "Milenialsi a pokolenie Z: jaka jest generacja Z?",
+     "date": "2024-01-24"
+    },
+    "startSeconds": 376
+   },
+   "recentCount": 0,
+   "homeRank": 78
   },
   {
    "slug": "pogrzeby-temat",
@@ -10877,7 +15559,18 @@
      "date": "2020-01-02"
     },
     "startSeconds": 425
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "9r7W9qzr5c8",
+     "title": "To istnieje! Można kupić farbę do trawy - Lekko Stronniczy 1815",
+     "number": 1815,
+     "date": "2022-09-16"
+    },
+    "startSeconds": 536
+   },
+   "recentCount": 0,
+   "homeRank": 129
   },
   {
    "slug": "powrot-karola",
@@ -10901,7 +15594,17 @@
      "date": "2011-09-19"
     },
     "startSeconds": 0
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "pv-nd07d-eo",
+     "title": "KAROL WRÓCIŁ",
+     "date": "2025-11-03"
+    },
+    "startSeconds": 9
+   },
+   "recentCount": 0,
+   "homeRank": 79
   },
   {
    "slug": "quake",
@@ -10925,7 +15628,17 @@
      "date": "2012-06-19"
     },
     "startSeconds": 259
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "Ct6gt1Av0oU",
+     "title": "Poprawnie przewidzieliśmy: Karol Nawrocki został prezydentem",
+     "date": "2025-06-02"
+    },
+    "startSeconds": 574
+   },
+   "recentCount": 0,
+   "homeRank": 98
   },
   {
    "slug": "rolnik-szuka-zony",
@@ -10948,7 +15661,18 @@
      "date": "2014-10-07"
     },
     "startSeconds": 133
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "XZpGumhnlc8",
+     "title": "Oto najgorszy odcinek w historii kanału - Lekko Stronniczy 1772",
+     "number": 1772,
+     "date": "2022-07-19"
+    },
+    "startSeconds": 54
+   },
+   "recentCount": 0,
+   "homeRank": 130
   },
   {
    "slug": "sposoby-na-kaca",
@@ -10972,7 +15696,18 @@
      "date": "2012-08-03"
     },
     "startSeconds": 260
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "MhymUsPiFVE",
+     "title": "Msza św. w intencji Włodka i Karola - Lekko Stronniczy #1342",
+     "number": 1342,
+     "date": "2020-11-24"
+    },
+    "startSeconds": 80
+   },
+   "recentCount": 0,
+   "homeRank": 131
   },
   {
    "slug": "starbucks",
@@ -10995,7 +15730,18 @@
      "date": "2011-07-31"
     },
     "startSeconds": 105
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "CdIBXYhDqA4",
+     "title": "Dlaczego powinniśmy nosić maseczki w sklepach i restauracjach? - Lekko Stronniczy #1256",
+     "number": 1256,
+     "date": "2020-07-27"
+    },
+    "startSeconds": 169
+   },
+   "recentCount": 0,
+   "homeRank": 132
   },
   {
    "slug": "taco-hemingway",
@@ -11018,7 +15764,17 @@
      "date": "2025-09-05"
     },
     "startSeconds": 648
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "O84k6BwYDLE",
+     "title": "Sprawdzamy naszą sprawność fizyczną",
+     "date": "2026-05-21"
+    },
+    "startSeconds": 63
+   },
+   "recentCount": 3,
+   "homeRank": 12
   },
   {
    "slug": "top-model",
@@ -11041,7 +15797,18 @@
      "date": "2011-09-27"
     },
     "startSeconds": 188
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ooyJS4LpY2s",
+     "title": "I feel dizzay - LS #340",
+     "number": 340,
+     "date": "2012-06-15"
+    },
+    "startSeconds": 129
+   },
+   "recentCount": 0,
+   "homeRank": 133
   },
   {
    "slug": "ufo",
@@ -11065,7 +15832,18 @@
      "date": "2012-10-04"
     },
     "startSeconds": 345
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "HxTSR7EgS44",
+     "title": "Jesteśmy gotowi na Fame MMA - Lekko Stronniczy #1264",
+     "number": 1264,
+     "date": "2020-08-06"
+    },
+    "startSeconds": 163
+   },
+   "recentCount": 0,
+   "homeRank": 134
   },
   {
    "slug": "wlodek-jak-lenin",
@@ -11089,7 +15867,17 @@
      "date": "2013-01-09"
     },
     "startSeconds": 78
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "GzfOQpXtXIY",
+     "title": "Rafał Pacześ Show - nasza reakcja",
+     "date": "2023-11-03"
+    },
+    "startSeconds": 448
+   },
+   "recentCount": 0,
+   "homeRank": 135
   },
   {
    "slug": "zamek-w-mosznej",
@@ -11113,7 +15901,18 @@
      "date": "2014-01-06"
     },
     "startSeconds": 162
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "dbrnClLYKOQ",
+     "title": "Zmentzony Sławomir Mentzen: piwo z Mentzenem i koniec LSa  - Lekko Stronniczy 1996",
+     "number": 1996,
+     "date": "2023-05-29"
+    },
+    "startSeconds": 277
+   },
+   "recentCount": 0,
+   "homeRank": 136
   },
   {
    "slug": "spiew-karola",
@@ -11137,7 +15936,17 @@
      "date": "2013-04-24"
     },
     "startSeconds": 3
-   }
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "1pWVgmitrW0",
+     "title": "Wyniki wyborów 2023: reakcja i 37 urodziny Karola",
+     "date": "2023-10-16"
+    },
+    "startSeconds": 213
+   },
+   "recentCount": 0,
+   "homeRank": 137
   }
  ],
  "occurrences": [
@@ -59109,30 +63918,6 @@
    "date": "2024-03-22",
    "startSeconds": 362,
    "text": "Jordan Peterson i ścielenie łóżka"
-  },
-  {
-   "entrySlug": "klaniamy-sie-az-po-same-kule",
-   "videoId": "kvq8BOrd1qo",
-   "episode": {
-    "videoId": "kvq8BOrd1qo",
-    "title": "Piesek to zdrowie",
-    "date": "2026-02-25"
-   },
-   "date": "2026-02-25",
-   "startSeconds": 703,
-   "text": "Kłaniamy się nisko, aż po same kule"
-  },
-  {
-   "entrySlug": "klaniamy-sie-az-po-same-kule",
-   "videoId": "hZiE67D0SXQ",
-   "episode": {
-    "videoId": "hZiE67D0SXQ",
-    "title": "Zapłacimy za sztukę ",
-    "date": "2026-05-13"
-   },
-   "date": "2026-05-13",
-   "startSeconds": 950,
-   "text": "Podziękowania „kłaniamy się bardzo nisko”"
   },
   {
    "entrySlug": "lekko-porobiony",

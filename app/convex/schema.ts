@@ -80,9 +80,13 @@ export default defineSchema({
     episodeCount: v.number(),
     rank: v.number(),
     first: v.object({ episode: episodeRef, startSeconds: optionalSeconds }),
+    lastSeen: v.object({ episode: episodeRef, startSeconds: optionalSeconds }),
+    recentCount: v.number(),
+    homeRank: v.number(),
   })
     .index("by_slug", ["slug"])
-    .index("by_kind_rank", ["kind", "rank"]),
+    .index("by_kind_rank", ["kind", "rank"])
+    .index("by_kind_home_rank", ["kind", "homeRank"]),
 
   loreOccurrences: defineTable({
     entrySlug: v.string(),

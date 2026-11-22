@@ -11,6 +11,9 @@ TIER_FLOORS = [(31, 5), (16, 4), (8, 3), (4, 2), (2, 1)]
 MIN_EPISODES = {"joke": 2, "topic": 4}
 TOP_PHRASES = 30
 MIN_GAP_DAYS = 40
+RECENT_DAYS = 365
+CLASSIC_DAYS = 3 * 365
+HOME_WEIGHTS = {"recent": 3.0, "lastThreeYears": 1.0, "allTime": 0.25}
 GAPS_SINCE = "2017-06-01"
 
 
@@ -75,16 +78,41 @@ def unique_slug(name, kind, taken):
     return slug
 
 
+def latest_archive_date(archive):
+    return max(row["date"] for row in archive.episodes.values() if row.get("date"))
+
+
+def days_before(latest, day):
+    return (date.fromisoformat(latest) - date.fromisoformat(day)).days
+
+
+def recency(archive, occurrences, latest):
+    ages = [days_before(latest, archive.date(o["videoId"])) for o in occurrences]
+    recent = sum(1 for age in ages if age <= RECENT_DAYS)
+    three_years = sum(1 for age in ages if age <= CLASSIC_DAYS)
+    score = HOME_WEIGHTS["recent"] * recent + HOME_WEIGHTS["lastThreeYears"] * three_years + HOME_WEIGHTS["allTime"] * len(ages)
+    return recent, score
+
+
+def assign_home_ranks(entries):
+    for kind in ("joke", "topic"):
+        ranked = sorted((e for e in entries if e["kind"] == kind), key=lambda e: (-e.pop("homeScore"), e["rank"]))
+        for home_rank, entry in enumerate(ranked, start=1):
+            entry["homeRank"] = home_rank
+
+
 def export_lore(archive, root):
     lore_dir = root / "meta" / "lore"
     overrides = read(lore_dir / "overrides.json")
     taken = set()
+    latest = latest_archive_date(archive)
     entries, occurrences, phrase_sources = [], [], []
     for kind in ("joke", "topic"):
         for rank, entry in enumerate(lore_entries(lore_dir, kind, overrides), start=1):
             slug = unique_slug(entry["name"], kind, taken)
             entry["slug"] = slug
-            first = entry["occurrences"][0]
+            first, last = entry["occurrences"][0], entry["occurrences"][-1]
+            recent_count, home_score = recency(archive, entry["occurrences"], latest)
             entries.append({
                 "slug": slug,
                 "name": entry["name"],
@@ -97,6 +125,9 @@ def export_lore(archive, root):
                 "episodeCount": len(entry["occurrences"]),
                 "rank": rank,
                 "first": {"episode": archive.ref(first["videoId"]), "startSeconds": first["startSeconds"]},
+                "lastSeen": {"episode": archive.ref(last["videoId"]), "startSeconds": last["startSeconds"]},
+                "recentCount": recent_count,
+                "homeScore": home_score,
             })
             if kind == "joke" and not entry["commonPhrase"]:
                 phrase_sources.append(entry)
@@ -109,6 +140,7 @@ def export_lore(archive, root):
                     "startSeconds": occurrence["startSeconds"],
                     "text": occurrence["text"],
                 })
+    assign_home_ranks(entries)
     write(root / "data" / "lore.json", {"entries": entries, "occurrences": occurrences})
     return entries, phrase_sources
 
