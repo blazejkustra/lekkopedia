@@ -16,6 +16,7 @@ export type Route =
   | { name: "counter"; phrase: string }
   | { name: "soundboard" }
   | { name: "vault" }
+  | { name: "vaultModeration" }
   | { name: "faq" }
   | { name: "notFound" };
 
@@ -32,6 +33,7 @@ const STATIC_ROUTES: Record<string, Route> = {
   "/quiz": { name: "quiz" },
   "/soundboard": { name: "soundboard" },
   "/skarbiec": { name: "vault" },
+  "/skarbiec/moderacja": { name: "vaultModeration" },
   "/faq": { name: "faq" },
 };
 
@@ -139,6 +141,7 @@ export const paths = {
   counter: (phrase?: string) => (phrase ? `/licznik?fraza=${encodeURIComponent(phrase)}` : "/licznik"),
   soundboard: () => "/soundboard",
   vault: () => "/skarbiec",
+  vaultModeration: () => "/skarbiec/moderacja",
   faq: () => "/faq",
 };
 

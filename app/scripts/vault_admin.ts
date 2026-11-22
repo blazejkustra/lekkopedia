@@ -3,7 +3,8 @@ import { ConvexHttpClient } from "convex/browser";
 import { api } from "../convex/_generated/api.js";
 import type { Id } from "../convex/_generated/dataModel.js";
 
-const USAGE = "usage: npm run vault -- list | approve <id> | reject <id>";
+const USAGE = "usage: npm run vault -- [--prod] list | approve <id> | reject <id>";
+const PROD_FLAG = "--prod";
 
 function requireEnv(name: string) {
   const value = process.env[name];
@@ -29,10 +30,12 @@ async function decide(client: ConvexHttpClient, secret: string, id: string, deci
 }
 
 async function main() {
-  process.loadEnvFile(join(import.meta.dirname, "..", ".env.local"));
+  const args = process.argv.slice(2);
+  const envFile = args.includes(PROD_FLAG) ? ".env.prod.local" : ".env.local";
+  process.loadEnvFile(join(import.meta.dirname, "..", envFile));
   const client = new ConvexHttpClient(requireEnv("VITE_CONVEX_URL"));
   const secret = requireEnv("VAULT_ADMIN_SECRET");
-  const [command, id] = process.argv.slice(2);
+  const [command, id] = args.filter((arg) => arg !== PROD_FLAG);
   if (command === "list") {
     await listPending(client, secret);
   } else if ((command === "approve" || command === "reject") && id) {

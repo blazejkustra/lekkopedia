@@ -153,7 +153,7 @@ type VaultItem = { _id: string; url: string | null; title: string; kind: "meme" 
 - `vault.generateUploadUrl({ clientKey })` (**dev**, mutation) → upload URL. `clientKey` is a random id the browser keeps in localStorage. Limit: 5 uploads per hour per key.
 - `vault.submit({ clientKey, storageId, title, kind, author?, loreSlug?, videoId? })` (**dev**, mutation) → `{ status: "pending" }`. Accepts `image/png`, `image/jpeg`, `image/webp`, `image/gif` up to 5 MB; otherwise it throws with a Polish message and deletes the file. Title is cut to 120 characters, author to 60.
 - `vault.listApproved({ paginationOpts, kind? })` (**dev**) → paginated `VaultItem`, newest first.
-- Moderation: `vault.pending` and `vault.moderate` need `VAULT_ADMIN_SECRET`; use `npm run vault -- list | approve <id> | reject <id>` in `app/`. No frontend needed.
+- Moderation: `vault.pending` and `vault.moderate` need `VAULT_ADMIN_SECRET`. The frontend has a hidden page at `/skarbiec/moderacja` (secret pasted once, kept in the browser, checked only by these two functions; removing a published item uses `moderate` with `rejected`). The script still works: `npm run vault -- list | approve <id> | reject <id>` in `app/`, with `--prod` to read `app/.env.prod.local`.
 
 ## FAQ
 

@@ -15,6 +15,7 @@ import { Search } from "./pages/Search.tsx";
 import { Soundboard } from "./pages/Soundboard.tsx";
 import { Timeline } from "./pages/Timeline.tsx";
 import { Vault } from "./pages/Vault.tsx";
+import { VaultModeration } from "./pages/VaultModeration.tsx";
 
 const TITLES: Partial<Record<Route["name"], string>> = {
   search: "Szukaj",
@@ -28,6 +29,7 @@ const TITLES: Partial<Record<Route["name"], string>> = {
   counter: "Ile razy padło",
   soundboard: "Soundboard",
   vault: "Skarbiec",
+  vaultModeration: "Moderacja skarbca",
   faq: "FAQ",
   notFound: "Chłopa nie ma",
 };
@@ -87,6 +89,8 @@ function Page({ route }: { route: Route }) {
       return <Soundboard />;
     case "vault":
       return <Vault />;
+    case "vaultModeration":
+      return <VaultModeration />;
     case "faq":
       return <Faq />;
     case "notFound":

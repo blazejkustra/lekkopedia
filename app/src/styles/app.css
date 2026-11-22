@@ -541,3 +541,21 @@ html, body { overflow-x: clip; }
   .teaser-random:hover .sticker-random { transform: rotate(var(--tilt)); }
 }
 .chlopa.chlopa-plain { padding-right: 20px; }
+
+.moderation-login { display: grid; gap: 12px; max-width: 420px; }
+.moderation-count { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; font-size: 18px; margin: 0 0 14px; }
+.moderation-count strong { font-family: var(--mono); font-size: 32px; color: var(--accent); }
+.link-button { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; font-size: 14px; margin-left: auto; }
+.moderation-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.moderation-item { display: grid; gap: 10px; background: var(--panel); border-radius: 16px; padding: 12px; }
+.moderation-item img { width: 100%; max-height: 70vh; object-fit: contain; background: var(--bg); border-radius: 10px; }
+.moderation-missing { display: grid; place-items: center; min-height: 160px; background: var(--bg); border-radius: 10px; color: var(--dim); }
+.moderation-details p { margin: 0 0 2px; }
+.moderation-details a { color: var(--accent); }
+.moderation-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.moderation-actions button { flex: 1; min-width: 140px; padding: 12px 18px; }
+.button-danger { border: 1px solid var(--bad); background: none; color: var(--bad); font-weight: 600; border-radius: 10px; padding: 10px 18px; }
+.button-danger:hover:not(:disabled) { background: var(--bad); color: #fff; }
+.moderation-error { display: grid; gap: 10px; justify-items: start; }
+.moderation-error p { margin: 0; }
+.is-hidden { display: none; }
