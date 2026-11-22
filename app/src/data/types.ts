@@ -1,0 +1,98 @@
+export type EpisodeRef = { videoId: string; title: string; number?: number; date?: string };
+
+export type NextEpisodeEstimate = {
+  latest: EpisodeRef & { publishedAt: number };
+  nextAt: number | null;
+  weekdays: number[];
+  typicalTime: string;
+  confidence: "high" | "medium" | "low";
+  sampleSize: number;
+};
+
+export type LoreTier = 1 | 2 | 3 | 4 | 5;
+
+export type LoreEntry = {
+  slug: string;
+  name: string;
+  aliases: string[];
+  kind: "joke" | "topic";
+  description: string;
+  origin: string;
+  tier: LoreTier;
+  count: number;
+  episodeCount: number;
+  rank: number;
+  first: { episode: EpisodeRef; startSeconds: number | null };
+};
+
+export type LoreOccurrence = { episode: EpisodeRef; startSeconds: number | null; text: string };
+
+export type LoreForEpisode = Pick<LoreEntry, "slug" | "name" | "tier"> & { startSeconds: number | null };
+
+export type PersonRole = "host" | "guest" | "mentioned";
+
+export type Person = {
+  slug: string;
+  name: string;
+  aliases: string[];
+  role: PersonRole;
+  description?: string;
+  episodeCount: number;
+  firstDate?: string;
+  lastDate?: string;
+};
+
+export type Appearance = { episode: EpisodeRef; role: PersonRole; startSeconds: number | null };
+
+export type TimelineEvent = {
+  date: string;
+  endDate?: string;
+  kind: "start" | "era" | "cast" | "notable" | "gap";
+  title: string;
+  description: string;
+  episode?: EpisodeRef;
+  uncertain: boolean;
+};
+
+export type Quote = { _id: string; text: string; episode: EpisodeRef; startSeconds: number };
+
+export type QuizQuote = { quote: Quote; options: EpisodeRef[] };
+
+export type PhraseStat = {
+  slug: string;
+  phrase: string;
+  count: number;
+  episodeCount: number;
+  byYear: Array<{ year: number; count: number }>;
+};
+
+export type PhraseCount = { phrase: string; segmentCount: number; episodeCount: number; capped: boolean };
+
+export type SoundClip = {
+  _id: string;
+  label: string;
+  loreSlug?: string;
+  url: string;
+  durationSeconds: number;
+  episode: EpisodeRef;
+  startSeconds: number;
+};
+
+export type VaultKind = "meme" | "fanart";
+
+export type VaultItem = {
+  _id: string;
+  url: string;
+  title: string;
+  kind: VaultKind;
+  author?: string;
+  createdAt: number;
+  loreSlug?: string;
+  videoId?: string;
+};
+
+export type VaultSubmission = { file: File; title: string; kind: VaultKind; author?: string; loreSlug?: string; videoId?: string };
+
+export type FaqEntry = { question: string; answer: string; sourceUrl: string; sourceTitle: string };
+
+export type GameEpisode = EpisodeRef & { viewCount: number; publishedAt: number | null };
