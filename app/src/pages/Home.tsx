@@ -19,23 +19,38 @@ function useNow(intervalMs: number) {
   return now;
 }
 
-const SHORT_WEEKDAYS = ["nd.", "pon.", "wt.", "śr.", "czw.", "pt.", "sob."];
+const SHORT_WEEKDAYS = ["nd", "pn", "wt", "śr", "cz", "pt", "sb"];
 
 function scheduleLabel(estimate: NextEpisodeEstimate) {
   const days = [...estimate.weekdays].sort((a, b) => a - b);
   const isWorkweek = days.join(",") === "1,2,3,4,5";
-  const daysLabel = isWorkweek ? "pon. do pt." : days.map((day) => SHORT_WEEKDAYS[day]).join(", ");
-  return `zwykle ${daysLabel} ok. ${estimate.typicalTime}`;
-}
-
-function countdownLabel(ms: number) {
-  const { days, hours, minutes, seconds } = splitDuration(ms);
-  const clock = [hours, minutes, seconds].map((value) => String(value).padStart(2, "0")).join(":");
-  return days > 0 ? `${days} d ${clock}` : clock;
+  const daysLabel = isWorkweek ? "pn–pt" : days.map((day) => SHORT_WEEKDAYS[day]).join(", ");
+  return `zwykle ${daysLabel}, ${estimate.typicalTime}`;
 }
 
 function isOverdue(estimate: NextEpisodeEstimate, now: number) {
   return estimate.nextAt !== null && estimate.nextAt <= now && estimate.latest.publishedAt < estimate.nextAt;
+}
+
+function CountdownUnit({ value, label }: { value: number; label: string }) {
+  return (
+    <span className="countdown-unit">
+      <strong>{String(value).padStart(2, "0")}</strong>
+      <span>{label}</span>
+    </span>
+  );
+}
+
+function Countdown({ target, now }: { target: number; now: number }) {
+  const { days, hours, minutes, seconds } = splitDuration(target - now);
+  return (
+    <p className="countdown" role="timer" aria-label="Czas do następnego odcinka">
+      {days > 0 && <CountdownUnit value={days} label="dni" />}
+      <CountdownUnit value={hours} label="godz" />
+      <CountdownUnit value={minutes} label="min" />
+      <CountdownUnit value={seconds} label="sek" />
+    </p>
+  );
 }
 
 function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: number }) {
@@ -43,22 +58,15 @@ function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: nu
     return (
       <div className="hero-next">
         <p className="hero-headline">Karol jeszcze nie kliknął.</p>
-        <p className="hero-schedule">Odcinek miał być ok. {estimate.typicalTime}. Palec już nad przyciskiem, chyba.</p>
+        <p className="hero-schedule">Miało być o {estimate.typicalTime}. Palec już nad przyciskiem, chyba.</p>
       </div>
     );
   }
   return (
     <div className="hero-next">
-      <p className="hero-headline">Następny odcinek: jak Karol kliknie „Opublikuj”</p>
-      <p className="hero-schedule">
-        {scheduleLabel(estimate)}
-        {estimate.nextAt !== null && (
-          <>
-            {" · za "}
-            <span className="hero-countdown">{countdownLabel(estimate.nextAt - now)}</span>
-          </>
-        )}
-      </p>
+      <p className="hero-headline">Jak Karol kliknie „Opublikuj”</p>
+      {estimate.nextAt !== null && <Countdown target={estimate.nextAt} now={now} />}
+      <p className="hero-schedule">{scheduleLabel(estimate)}</p>
     </div>
   );
 }
