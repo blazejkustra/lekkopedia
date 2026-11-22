@@ -39,7 +39,9 @@ export default defineSchema({
     startSeconds: v.number(),
     endSeconds: v.number(),
     text: v.string(),
+    textFolded: v.optional(v.string()),
   })
     .index("by_episode_start", ["episodeId", "startSeconds"])
-    .searchIndex("search_text", { searchField: "text", filterFields: ["episodeId"] }),
+    .searchIndex("search_text", { searchField: "text", filterFields: ["episodeId"] })
+    .searchIndex("search_folded", { searchField: "textFolded", filterFields: ["episodeId"] }),
 });

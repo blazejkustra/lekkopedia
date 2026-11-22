@@ -2,6 +2,7 @@ import { v } from "convex/values";
 import { mutation, type MutationCtx } from "./_generated/server";
 import type { Id } from "./_generated/dataModel";
 import { quote } from "./schema";
+import { foldText } from "./text";
 
 const DELETE_BATCH = 500;
 
@@ -59,7 +60,7 @@ async function replaceTopics(
     await ctx.db.delete(topic._id);
   }
   for (const topic of topics) {
-    const searchText = [topic.title, topic.summary, topic.tags.join(" ")].join(" ");
+    const searchText = foldText([topic.title, topic.summary, topic.tags.join(" ")].join(" "));
     await ctx.db.insert("topics", { ...topic, episodeId, searchText });
   }
 }
@@ -104,7 +105,7 @@ export const insertSegments = mutation({
   handler: async (ctx, { secret, episodeId, segments }) => {
     assertSecret(secret);
     for (const segment of segments) {
-      await ctx.db.insert("transcriptSegments", { ...segment, episodeId });
+      await ctx.db.insert("transcriptSegments", { ...segment, episodeId, textFolded: foldText(segment.text) });
     }
   },
 });

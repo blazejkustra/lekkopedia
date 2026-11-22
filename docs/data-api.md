@@ -29,7 +29,7 @@ Existing queries `episodes.list`, `episodes.get`, `episodes.transcript`, `episod
 
 ## Search
 
-- `search.all({ term })` (planned change, same return shape). Matching becomes accent-insensitive: topics and segments get a folded field (lowercase, Polish letters folded, `ł` to `l`) and the search indexes use it. The `match` reranking stays. Returned `text`, `title`, `summary` are the original strings.
+- `search.all({ term })` (**dev**, same return shape). Matching becomes accent-insensitive: topics and segments get a folded field (lowercase, Polish letters folded, `ł` to `l`) and the search indexes use it. The `match` reranking stays. Returned `text`, `title`, `summary` are the original strings.
 
 ## Schedule
 
