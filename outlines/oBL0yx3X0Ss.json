@@ -1,0 +1,101 @@
+{
+ "id": "oBL0yx3X0Ss",
+ "title": "Gimbaza w kinie - LS #459",
+ "date": "2012-11-29",
+ "duration": 411,
+ "summary": "Prowadzący zaczynają od historii gimbazy w kinie z całym sklepem w plecaku, po czym przechodzą przez losowe fakty, ironiczne rady o tabletkach i rutinoscorbinie oraz chińską gazetę, która poważnie potraktowała żart The Onion. Dalej są zbiórka dla twórcy Reksia, Google Maps w budynkach i film Psy 2.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Gimbaza w kinie",
+   "summary_1_sentence": "Karol opowiada o młodych ludziach, którzy przynieśli do kina torby jedzenia i chipsy, zamiast kupić popcorn na miejscu.",
+   "tags": [
+    "kino",
+    "gimbaza",
+    "popcorn",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Jak oszukiwać w kinie",
+   "summary_1_sentence": "Żartobliwe porady, żeby otwierać jedzenie w trakcie reklam, i pytanie, czemu popcorn kosztuje 11 zł.",
+   "tags": [
+    "kino",
+    "popcorn",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Losowe fakty i rutinoscorbin",
+   "summary_1_sentence": "Bill Gates zhakował szkolny system, a prowadzący ironicznie ostrzegają przed popijaniem tabletek sokiem i przed głupimi eksperymentami z rutinoscorbinem.",
+   "tags": [
+    "losowy fakt",
+    "bill gates",
+    "tabletki",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Kim Dzong Un i The Onion",
+   "summary_1_sentence": "Chińska strona uznała żart The Onion o najseksowniejszym mężczyźnie świata za prawdę.",
+   "tags": [
+    "chiny",
+    "the onion",
+    "kim dzong un",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Zbiórka dla twórcy Reksia",
+   "summary_1_sentence": "Wzmianka o zbiórce internetowej dla twórcy Reksia, który żyje bez gazu i ciepłej wody, oraz o Dragon Ballu.",
+   "tags": [
+    "reksio",
+    "zbiórka",
+    "dragon ball",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Google Maps w budynkach",
+   "summary_1_sentence": "Nowa funkcja pokazująca plany wnętrz budynków, na razie w Stanach.",
+   "tags": [
+    "google maps",
+    "technologia",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 344,
+   "title": "Psy 2 w telewizji",
+   "summary_1_sentence": "Rozmowa o filmie emitowanym wczoraj w TVP i o tym, kto w nim gra.",
+   "tags": [
+    "film",
+    "tvp",
+    "psy 2",
+    "cytaty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bill Gates",
+  "Kim Dzong Un",
+  "doktor Burski"
+ ],
+ "running_jokes": [
+  "Rutinoscorbin jako ironiczna przestroga",
+  "Nazywanie młodych ludzi gimbazą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 82,
+   "text": "Wszystko, co jest do otwarcia, otwórzcie jeszcze w trakcie reklamy i najlepiej zjedzcie na trailera."
+  }
+ ]
+}

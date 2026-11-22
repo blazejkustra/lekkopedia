@@ -1,0 +1,97 @@
+{
+ "id": "iinIQE8MZzk",
+ "title": "Pani Kasia 5/5 - LS #281",
+ "date": "2012-03-26",
+ "duration": 323,
+ "summary": "Prowadzący opowiadają o zakładzie, kto dłużej wytrzyma bez golenia, i o grupie na Facebooku o baterii w telefonie. Główne wątki to Radosław Sikorski w berlińskim hotelu bez polskiej telewizji oraz Google Street View w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zakład o niegolenie",
+   "summary_1_sentence": "Włodek i Karol zakładają się, kto dłużej wytrzyma bez golenia, i ustalają zasady.",
+   "tags": [
+    "zakład",
+    "golenie",
+    "wąs",
+    "mleko"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Grupa o baterii i związkach",
+   "summary_1_sentence": "Komentują grupę o baterii, która trzyma dłużej niż związek, i wspominają Nokię 6310.",
+   "tags": [
+    "facebook",
+    "bateria",
+    "nokia",
+    "związki"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Sikorski w hotelu Adlon",
+   "summary_1_sentence": "Opisują liścik ministra Radosława Sikorskiego, który narzekał na brak polskiego kanału w berlińskim hotelu.",
+   "tags": [
+    "sikorski",
+    "hotel",
+    "berlin",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Google Street View w Polsce",
+   "summary_1_sentence": "Rozmawiają o samochodach Google fotografujących polskie miasta i o dziwnych starych zdjęciach.",
+   "tags": [
+    "google",
+    "street view",
+    "kraków",
+    "euro 2012"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Odliczanie pani Kasi",
+   "summary_1_sentence": "Odcinają kolejny palec z odliczania do ostatniej pani Kasi i zapowiadają jej pożegnanie w piątek.",
+   "tags": [
+    "pani Kasia",
+    "odliczanie",
+    "piątek",
+    "pożegnanie"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Zakończenie i golenie",
+   "summary_1_sentence": "Kończą odcinek żartami o goleniu włosów na klacie i prośbą o komentarze.",
+   "tags": [
+    "golenie",
+    "komentarze",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Kasia (pani Kasia)",
+  "Radosław Sikorski",
+  "Ronaldo"
+ ],
+ "running_jokes": [
+  "Odliczanie pani Kasi",
+  "Zakład o brak golenia",
+  "Kto bogatemu zabroni"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Moja bateria trzyma dłużej niż twój związek."
+  },
+  {
+   "start_seconds": 264,
+   "text": "Odcinamy kolejną panią Kasię, zostały nam jeszcze cztery."
+  }
+ ]
+}

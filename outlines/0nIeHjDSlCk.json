@@ -1,0 +1,77 @@
+{
+ "id": "0nIeHjDSlCk",
+ "title": "Lech Wałęsa - LS #307",
+ "date": "2012-05-01",
+ "duration": 329,
+ "summary": "Odcinek na 1 maja, w którym Włodek wciela się w Lecha Wałęsę. Prowadzący opowiadają o kawiorze w Rosji i o tym, że filmy w 48 klatkach mogą zabić magię kina. Kończą parodią wywiadu z Wałęsą.",
+ "topics": [
+  {
+   "start_seconds": 14,
+   "title": "Święto pracy i Lech Wałęsa",
+   "summary_1_sentence": "Włodek parodiuje Lecha Wałęsę w święto pracy i cytuje frazę o taką Polskę walczyliśmy.",
+   "tags": [
+    "wałęsa",
+    "święto pracy",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 67,
+   "title": "Kawior i Rosja",
+   "summary_1_sentence": "Rozmawiają o NRD, Ukrainie, Rosji i zawodach w szybkim jedzeniu kawioru.",
+   "tags": [
+    "kawior",
+    "rosja",
+    "jedzenie",
+    "konkursy"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Różnice klasowe w Moskwie",
+   "summary_1_sentence": "Zastanawiają się nad podziałem na biednych i bogatych w Rosji oraz kredytami w Polsce.",
+   "tags": [
+    "moskwa",
+    "bogactwo",
+    "kredyt"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Hobbit w 48 klatkach",
+   "summary_1_sentence": "Dyskutują o Hobbicie Petera Jacksona w 48 klatkach i o kinach potrzebujących nowych projektorów.",
+   "tags": [
+    "hobbit",
+    "film",
+    "peter jackson",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "Wywiad z panem Lechem",
+   "summary_1_sentence": "Odgrywają wywiad z Wałęsą, który wciąż mówi o taką Polskę walczyłem.",
+   "tags": [
+    "wałęsa",
+    "skecz",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Lech Wałęsa",
+  "Peter Jackson",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "o taką Polskę my walczyli",
+  "Włodek jako Wałęsa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 14,
+   "text": "Ja jestem Lechem Wałęsą, o taką Polskę my walczymy, żeby było święto pracy."
+  }
+ ]
+}

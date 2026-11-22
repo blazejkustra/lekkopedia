@@ -1,0 +1,66 @@
+{
+ "id": "KFDiLjBxBow",
+ "title": "Witaj Prezesie Jarosławie! - LS #638",
+ "date": "2013-08-07",
+ "duration": 274,
+ "summary": "Parodystyczny odcinek o wizycie Jarosława Kaczyńskiego w Ropczycach, rodzinnym mieście Włodka. Prowadzący wcielają się w delegację uczniów, śpiewają piosenkę i składają życzenia prezesowi.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie prezesa w Ropczycach",
+   "summary_1_sentence": "Prowadzący z przesadną serdecznością witają Kaczyńskiego w imieniu miasta.",
+   "tags": [
+    "kaczyński",
+    "ropczyce",
+    "parodia",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Piosenka dla prezesa",
+   "summary_1_sentence": "Karol i Włodek wykonują okolicznościową piosenkę o zielonych Ropczycach i Prawie i Sprawiedliwości.",
+   "tags": [
+    "piosenka",
+    "prawo i sprawiedliwość",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Wyjaśnienie kontekstu",
+   "summary_1_sentence": "Włodek tłumaczy, że Ropczyce nigdy nie były pisowskim miastem, a politykę poruszają rzadko.",
+   "tags": [
+    "wyjaśnienie",
+    "polityka",
+    "ropczyce"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Finałowe życzenia i śpiew",
+   "summary_1_sentence": "Parodystyczne deklaracje poparcia i powtórzenie piosenki na zakończenie.",
+   "tags": [
+    "życzenia",
+    "finał",
+    "piosenka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Kaczyński",
+  "Marcin Daniec",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Ropczyce są zielone",
+  "występ uczniów klas 2D i 2F"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 107,
+   "text": "Ropczyce są zielone, Prawo i Sprawiedliwość jest najlepsza."
+  }
+ ]
+}

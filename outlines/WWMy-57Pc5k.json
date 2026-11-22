@@ -1,0 +1,64 @@
+{
+ "id": "WWMy-57Pc5k",
+ "title": "Mikołajki! - LS #464",
+ "date": "2012-12-06",
+ "duration": 396,
+ "summary": "Mikołajkowy odcinek muzyczny, w którym prowadzący śpiewają świąteczną piosenkę i luźno rozmawiają o świątecznej gonitwie i jeżu śpiącym w Krakowie. Końcówka to angielska piosenka i brawa. Napisy z tej części są bardzo zniekształcone.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piosenka na święta",
+   "summary_1_sentence": "Odcinek otwiera żartobliwa piosenka o powrocie do domu na święta, z karpiem i opłatkiem.",
+   "tags": [
+    "piosenka",
+    "święta",
+    "karp",
+    "mikołajki"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Powitanie i święta",
+   "summary_1_sentence": "Prowadzący witają widzów, komentują grudzień i narzekają na przedświąteczne zakupy, jazdę do domów i opiekę nad jeżem.",
+   "tags": [
+    "święta",
+    "zakupy",
+    "jeż",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Wyjątek muzyczny",
+   "summary_1_sentence": "Zapowiedź, że muzyczny odcinek jest wyjątkiem, a nie nową regułą.",
+   "tags": [
+    "muzyka",
+    "zapowiedź",
+    "mikołajki"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Angielska piosenka",
+   "summary_1_sentence": "Prowadzący wykonują piosenkę po angielsku, po której kończy się odcinek.",
+   "tags": [
+    "piosenka",
+    "muzyka",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Jeż, który przesypia święta"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 190,
+   "text": "To jest wyjątek od reguły potwierdzający regułę."
+  }
+ ]
+}

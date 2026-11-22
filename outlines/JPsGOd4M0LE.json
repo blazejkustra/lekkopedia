@@ -1,0 +1,127 @@
+{
+ "id": "JPsGOd4M0LE",
+ "title": "Polska Piłka Nożna - LS #943",
+ "date": "2014-10-08",
+ "duration": 367,
+ "summary": "Prowadzący opisują kanał o polskiej klasie B, czyli najniższej lidze piłkarskiej, z cyklem \"Ósma Liga Mistrzów\". Żartują z kartofliska, rezerw rezerw i amatorskich sędziów, a przy okazji wspominają prawdziwe nazwy drużyn jak Inter Gnojnica czy Błękitni Robczyce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ósma Liga Mistrzów",
+   "summary_1_sentence": "Prowadzący zapowiadają temat piłki z najniższych lig i cykl o klasie B.",
+   "tags": [
+    "klasa b",
+    "piłka nożna",
+    "niższe ligi",
+    "kanał"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Struktura niższych lig",
+   "summary_1_sentence": "Próbują policzyć, ile jest poziomów rozgrywek, i żartują o liga klasa A, B i C.",
+   "tags": [
+    "ligi",
+    "klasa a",
+    "klasa b",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Inter Gnojnica i amatorska piłka",
+   "summary_1_sentence": "Opowiadają o klubach z małych miejscowości i o tym, że amatorzy grają, by się realizować.",
+   "tags": [
+    "inter gnojnica",
+    "amatorzy",
+    "boiska",
+    "kartofliska"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Chrząstawa i wysłannik kanału",
+   "summary_1_sentence": "Autor kanału jeździ na mecze najniższych lig, na przykład do Chrząstawy.",
+   "tags": [
+    "chrząstawa",
+    "mecz",
+    "kibice",
+    "wysłannik"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Rezerwy rezerw",
+   "summary_1_sentence": "Wyjaśniają, że drugie i trzecie drużyny gromadzą rezerwowych, i żartują z ciągu coraz gorszych napastników.",
+   "tags": [
+    "rezerwy",
+    "coco jumbo",
+    "humor",
+    "napastnicy"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Sędziowie i brak technologii goal line",
+   "summary_1_sentence": "Żartują, że o golu decydują krzyki kibiców, bo na takich meczach nie ma technologii linii bramkowej.",
+   "tags": [
+    "sędziowie",
+    "gol",
+    "technologia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Pasja twórcy kanału",
+   "summary_1_sentence": "Uważają, że autor naprawdę kocha piłkę i chce pokazać niższe ligi, a nie robi tego dla beki.",
+   "tags": [
+    "pasja",
+    "niższe ligi",
+    "kibice",
+    "piłka nożna"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Pożegnanie i zapowiedź czwartku",
+   "summary_1_sentence": "Zapowiadają kolejny odcinek z ważnym społecznie tematem w czwartek.",
+   "tags": [
+    "pożegnanie",
+    "czwartek",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 348,
+   "title": "Derby gminy",
+   "summary_1_sentence": "Na koniec żartują o inauguracji sezonu w Chrząstawie i derbach z LKS Chociw.",
+   "tags": [
+    "derby",
+    "chrząstawa",
+    "humor",
+    "sezon"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Cristiano Ronaldo"
+ ],
+ "running_jokes": [
+  "Kartoflisko zamiast boiska",
+  "Rezerwy rezerw i coraz dalsze rezerwy napastników",
+  "Czwartek jako ulubiony dzień z ważnym społecznie tematem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 4,
+   "text": "Dzisiaj będziemy mieli taki temat, który chyba nigdy nie był poruszony w Lekko Stronniczym."
+  },
+  {
+   "start_seconds": 295,
+   "text": "Grają na jakimś kuźwa kartoflisku, autentycznym kartoflisku."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ce6NM2FvtBE",
+ "title": "Amazon w Polsce - LS #693",
+ "date": "2013-10-23",
+ "duration": 262,
+ "summary": "Prowadzący ironicznie komentują hejt na Amazona, który przenosi 6000 miejsc pracy z Niemiec do Polski. Dyskutują o płacach, pracy magazynowej i porównują sytuację do Apple i Foxconna.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dni tygodnia po niemiecku",
+   "summary_1_sentence": "Wstęp z niemieckimi nazwami dni tygodnia i szukaniem tematu w telefonie.",
+   "tags": [
+    "wstep",
+    "niemiecki",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Hejt na Amazona",
+   "summary_1_sentence": "Prowadzący udają oburzonych Polaków narzekających na Amazona.",
+   "tags": [
+    "amazon",
+    "hejt",
+    "praca",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Amazon przenosi pracę z Niemiec",
+   "summary_1_sentence": "Amazon przenosi oddziały logistyczne do Polski i tworzy 6000 miejsc pracy.",
+   "tags": [
+    "amazon",
+    "niemcy",
+    "miejsca pracy"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Płace i prosta praca",
+   "summary_1_sentence": "Prowadzący analizują płacę minimalną i charakter pracy w magazynie.",
+   "tags": [
+    "place",
+    "praca",
+    "magazyn"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Apple, Foxconn i lewactwo",
+   "summary_1_sentence": "Dygresja o tanich fabrykach Apple i żarty o lewactwie.",
+   "tags": [
+    "apple",
+    "foxconn",
+    "lewactwo",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Gordon Gekko"
+ ],
+ "running_jokes": [
+  "Apple wciąż się pojawia w tematach",
+  "Lewactwo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Amazon przenosi swoje oddziały logistyczne z Niemiec do Polski."
+  }
+ ]
+}

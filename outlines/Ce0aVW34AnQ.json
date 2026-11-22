@@ -1,0 +1,126 @@
+{
+ "id": "Ce0aVW34AnQ",
+ "title": "Dostaniemy 5 mln od Google",
+ "date": "2025-02-18",
+ "duration": 1011,
+ "summary": "Prowadzący zaczynają od żartów o Ropczycach, a potem omawiają pomyłkę PAP w sprawie inwestycji Google w Polsce: zamiast 5 miliardów dolarów było 5 milionów. Rozmawiają o polskim AI (model Bielik), o rezygnacji Google z celów DEI po powrocie Trumpa oraz o tym, że korporacje nie są przyjaciółmi użytkowników. Na końcu czytają mail o docenieniu montażystów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ropczyce i wstęp",
+   "summary_1_sentence": "Żartobliwe oskarżenia Włodka o zdradę Ropczyc i wyprowadzkę na studia do Krakowa.",
+   "tags": [
+    "ropczyce",
+    "żarty",
+    "wstęp",
+    "patriotyzm"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Google zainwestuje w Polsce 5 milionów dolarów",
+   "summary_1_sentence": "PAP zamienił miliardy na miliony, a konferencja Sundara Pichaia z premierem Tuskiem wywołała kpiny i pytania o jej sens.",
+   "tags": [
+    "google",
+    "inwestycja",
+    "pap",
+    "pichai",
+    "tusk"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "Polskie AI i Bielik",
+   "summary_1_sentence": "Dyskusja o tym, czy Polska powinna budować własny model AI, i o tym, jak polski Bielik zyskał rozumowanie dzięki otwartemu DeepSeekowi.",
+   "tags": [
+    "ai",
+    "bielik",
+    "deepseek",
+    "polska",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 575,
+   "title": "Google rezygnuje z celów DEI",
+   "summary_1_sentence": "Google porzuca cele rekrutacyjne dotyczące różnorodności, co prowadzący łączą z dostosowywaniem się firm do administracji Trumpa.",
+   "tags": [
+    "google",
+    "dei",
+    "trump",
+    "korporacje",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 732,
+   "title": "Korporacje to nie przyjaciele",
+   "summary_1_sentence": "Firmy podejmują takie decyzje, żeby zarabiać pieniądze, co prowadzący porównują do tęczowych flag w Pride Month.",
+   "tags": [
+    "korporacje",
+    "pride month",
+    "pieniądze",
+    "big tech"
+   ]
+  },
+  {
+   "start_seconds": 787,
+   "title": "Mail o montażystach i Ola",
+   "summary_1_sentence": "Widz Piotr zwraca uwagę na pracę montażystów, a prowadzący dziękują im i żartują o nieistniejącej Oli.",
+   "tags": [
+    "maile",
+    "montażyści",
+    "podziękowania",
+    "ola"
+   ]
+  },
+  {
+   "start_seconds": 971,
+   "title": "Zapowiedź premiery nowego produktu Apple",
+   "summary_1_sentence": "Na koniec prowadzący przypominają o jutrzejszej premierze nowego produktu i żegnają się z widzami.",
+   "tags": [
+    "apple",
+    "zakończenie",
+    "premiera"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Rod Stewart",
+  "Sundar Pichai",
+  "Donald Tusk",
+  "Andrzej Domański",
+  "Kazimiera Szczuka",
+  "Mateusz Morawiecki",
+  "Donald Trump",
+  "Jeff Bezos",
+  "Mark Zuckerberg",
+  "Elon Musk",
+  "Tim Cook",
+  "Piotr",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Włodek zdradził Ropczyce",
+  "Idź się wyspowiadaj",
+  "Pomyłka miliardów z milionami i bilionami",
+  "Ola nigdy nie istniała",
+  "Żarty o walentynkach i waleniu tynków"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Okazało się, że to nie 5 miliardów, a 5 milionów w ciągu pięciu lat."
+  },
+  {
+   "start_seconds": 759,
+   "text": "Ogromne firmy nie są twoimi przyjaciółmi. To że korzystasz z Gmaila i masz iPhone'a, nic nie znaczy."
+  },
+  {
+   "start_seconds": 945,
+   "text": "Ola nigdy nie istniała."
+  }
+ ]
+}

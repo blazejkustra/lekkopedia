@@ -1,0 +1,163 @@
+{
+ "id": "qqushaiEeo4",
+ "title": "Kto tak stanął?",
+ "date": "2026-09-10",
+ "duration": 934,
+ "summary": "Czwartkowy odcinek zaczyna się od żartów o dziurawych spodniach, a potem omawia współpracę policji z aplikacją Janosik w akcji Zwalnij przy szkołach i krytykę ze strony Miasta Jest Nasze. Prowadzący rozmawiają o Konfiturze i aferze wokół programu w Polsacie, dzieciakach na Suronach oraz poczuciu wyższości kierowców drogich aut.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Spodnie z dziurami",
+   "summary_1_sentence": "Żart o dziurawych spodniach, które Włodek troszkę pomógł zniszczyć.",
+   "tags": [
+    "spodnie",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 38,
+   "title": "Czwartkowy wstęp i Patronite",
+   "summary_1_sentence": "Prowadzący przedstawiają program i zapraszają do wspierania go w serwisie Patronite.",
+   "tags": [
+    "wstęp",
+    "patronite",
+    "program",
+    "czwartek"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Janosik po zatrzymaniu Stanowskiego",
+   "summary_1_sentence": "Omawiają real time marketing Janosika po tym, jak Krzysztof Stanowski przekroczył prędkość i stracił prawo jazdy.",
+   "tags": [
+    "janosik",
+    "stanowski",
+    "reklama",
+    "prędkość",
+    "real time marketing"
+   ]
+  },
+  {
+   "start_seconds": 141,
+   "title": "Policja i Janosik: Zwalnij przy szkołach",
+   "summary_1_sentence": "Prowadzący opisują wspólną akcję policji i Janosika oraz krytykę ze strony Miasta Jest Nasze.",
+   "tags": [
+    "policja",
+    "janosik",
+    "szkoły",
+    "miasto jest nasze",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Konfitura i fotoradary",
+   "summary_1_sentence": "Rozmowa o głosach krytyki, w tym Łukasza Zboralskiego i Konfitury, oraz o tym, czy ostrzeganie przed kontrolami służy bezpieczeństwu.",
+   "tags": [
+    "konfitura",
+    "zboralski",
+    "fotoradary",
+    "bezpieczeństwo",
+    "janosik"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Kim jest Konfitura",
+   "summary_1_sentence": "Włodek opowiada, jak poznał kanał Konfitury, który nagrywa i konfrontuje kierowców parkujących na chodnikach.",
+   "tags": [
+    "konfitura",
+    "youtube",
+    "parkowanie",
+    "chodniki"
+   ]
+  },
+  {
+   "start_seconds": 426,
+   "title": "Afera w Polsacie",
+   "summary_1_sentence": "Opisują program Polsatu, w którym Konfitura został zaproszony do materiału o sobie, a pokazano go jako osobę utrudniającą ludziom życie.",
+   "tags": [
+    "polsat",
+    "afera",
+    "reportaż",
+    "konfitura",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Samowolka czy content z misją",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy działalność Konfitury to obywatelska interwencja, czy rozrywka na YouTube.",
+   "tags": [
+    "content",
+    "youtube",
+    "misja",
+    "policja",
+    "patologie"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Dzieciaki na Suronach",
+   "summary_1_sentence": "Rozmawiają o elektrycznych motocyklach Surron, którymi dzieci jeżdżą bez rejestracji po chodnikach i ulicach.",
+   "tags": [
+    "surron",
+    "motocykle",
+    "dzieci",
+    "policja",
+    "przepisy"
+   ]
+  },
+  {
+   "start_seconds": 792,
+   "title": "Poczucie wyższości kierowców",
+   "summary_1_sentence": "Karol i Włodek analizują, dlaczego kierowcy drogich aut uważają, że mogą parkować gdziekolwiek.",
+   "tags": [
+    "kierowcy",
+    "parkowanie",
+    "drogie auta",
+    "status",
+    "miasto jest nasze"
+   ]
+  },
+  {
+   "start_seconds": 893,
+   "title": "Zaproszenie Konfitury i zakończenie",
+   "summary_1_sentence": "Żart o zaproszeniu Konfitury do programu i przemontowaniu go, a potem wzmianka o nowych iPhone'ach i pożegnanie.",
+   "tags": [
+    "zakończenie",
+    "żarty",
+    "iphone",
+    "konfitura"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Krzysztof Stanowski",
+  "Janek Śpiewak",
+  "Łukasz Zboralski",
+  "Konfitura"
+ ],
+ "running_jokes": [
+  "\"Miasto jest nasze\"",
+  "Zaproszenie gościa do programu i przemontowanie rozmowy",
+  "Janosik jako jedna z najbardziej lubianych aplikacji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 12,
+   "text": "Dziury są coraz większe z sezonu na sezon, proszę pana."
+  },
+  {
+   "start_seconds": 880,
+   "text": "Bo ja jestem ważny, a ty nie."
+  },
+  {
+   "start_seconds": 893,
+   "text": "Mógłbyś mu opowiedzieć, że pogadamy o jego działalności, a w odcinku go zaatakować."
+  }
+ ]
+}

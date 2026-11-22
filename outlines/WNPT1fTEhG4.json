@@ -1,0 +1,150 @@
+{
+ "id": "WNPT1fTEhG4",
+ "title": "Sekielski Wieczorową Porą. Nowa jakość w TVP",
+ "date": "2025-04-23",
+ "duration": 874,
+ "summary": "Karol i Włodek oglądają fragmenty nowego programu TVP1 Sekielski Wieczorową Porą i krytykują wygląd studia, muzykę oraz żarty. Zwracają uwagę na odcinek o wyborach i brak autorefleksji telewizji publicznej. W drugiej części prostują wcześniejszy błąd o aferze PISF i SFP oraz wracają do sprawy Śmigulskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstyd za pieniądze na TVP",
+   "summary_1_sentence": "Prowadzący zapowiadają temat programu Sekielskiego i wypominają telewizji publicznej, że krytykuje propagandę Kurskiego, a sama może robić to samo.",
+   "tags": [
+    "tvp",
+    "propaganda",
+    "podatki",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Pierwsze wrażenia: intro i studio",
+   "summary_1_sentence": "Oglądają intro i wygląd studia, uznając je za bezgustne, pełne ledów i niedopasowane do formatu late night.",
+   "tags": [
+    "sekielski",
+    "late night",
+    "studio",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Goście i atmosfera programu",
+   "summary_1_sentence": "Komentują gości i żarty o tym, że nie stać ich było na droższą gwiazdę, a Karol twierdzi, że za takie pieniądze program mógłby wyglądać lepiej.",
+   "tags": [
+    "goście",
+    "żarty",
+    "budżet",
+    "aim higher"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Odcinek o wyborach i garnitury kandydatów",
+   "summary_1_sentence": "Oglądają fragment o kandydatach na prezydenta, gdzie padają żarty o garniturach i pochwały dla jednego z nich.",
+   "tags": [
+    "wybory",
+    "garnitury",
+    "kandydaci",
+    "propaganda"
+   ]
+  },
+  {
+   "start_seconds": 396,
+   "title": "Wiśniewska, muzyczka i niezależna kandydatura",
+   "summary_1_sentence": "Włodek wspomina, jak dał się wrobić w rozmowę z Aleksandrą Wiśniewską, a potem komentują muzykę podkładaną pod wywiad.",
+   "tags": [
+    "wiśniewska",
+    "muzyka",
+    "łódź",
+    "koalicja obywatelska"
+   ]
+  },
+  {
+   "start_seconds": 525,
+   "title": "Comedy piano i garnitur Nawrockiego",
+   "summary_1_sentence": "Wracają do żartu o mocnych nićmi i obejmują zdjęcia kandydatów, a Karol przyznaje, że może dali się zmanipulować fragmentami.",
+   "tags": [
+    "nawrocki",
+    "garnitur",
+    "muzyka",
+    "manipulacja"
+   ]
+  },
+  {
+   "start_seconds": 605,
+   "title": "Brak autorefleksji i cyberczołgi",
+   "summary_1_sentence": "Żałują, że studio wygląda tak źle, i kpią z podniosłej opowieści o cyfrowej wojnie z Rosją i cyberczołgach.",
+   "tags": [
+    "autorefleksja",
+    "cyberwojna",
+    "studio",
+    "telewizja publiczna"
+   ]
+  },
+  {
+   "start_seconds": 657,
+   "title": "Czy w Europie jest telewizja publiczna",
+   "summary_1_sentence": "Pytają ChatGPT o media publiczne w Europie i zgadzają się, że istnieją dobre modele, z których można czerpać.",
+   "tags": [
+    "media publiczne",
+    "europa",
+    "chatgpt",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 710,
+   "title": "Sprostowanie: PISF a SFP",
+   "summary_1_sentence": "Prostują błąd z poprzedniego odcinka i wyjaśniają, że afera alkoholowa dotyczyła Stowarzyszenia Filmowców Polskich, a nie Polskiego Instytutu Sztuki Filmowej.",
+   "tags": [
+    "sprostowanie",
+    "sfp",
+    "pisf",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 787,
+   "title": "Afera Śmigulskiego i pożegnanie",
+   "summary_1_sentence": "Przypominają sprawę byłego dyrektora PISF Radosława Śmigulskiego, który miał wydawać publiczne pieniądze na prywatne cele, po czym żegnają się z widzami.",
+   "tags": [
+    "śmigulski",
+    "pisf",
+    "afera",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Sekielski",
+  "Jacek Kurski",
+  "Aleksandra Wiśniewska",
+  "Maria Sadowska",
+  "Karol Nawrocki",
+  "Radosław Śmigulski",
+  "Bartłomiej Sienkiewicz"
+ ],
+ "running_jokes": [
+  "Aim Higher",
+  "Ten pan najlepiej nosi garnitur",
+  "Comedy piano i muzyczka w tle",
+  "Cyberczołgi",
+  "Bonżur",
+  "Za dużo ledów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Jest mi wstyd, że idą na to nasze pieniądze."
+  },
+  {
+   "start_seconds": 421,
+   "text": "To piano to jest przegięcie. To jest piano jeden most za daleko."
+  },
+  {
+   "start_seconds": 579,
+   "text": "Dajmy się temu formatowi rozkręcić. Może tam jednak ktoś zaciągnie hamulec."
+  }
+ ]
+}

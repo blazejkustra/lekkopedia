@@ -1,0 +1,88 @@
+{
+ "id": "5TiDqn5rPJA",
+ "title": "Robimy sobie jaja z obostrzeń rządowych - Lekko Stronniczy 1397",
+ "date": "2021-02-09",
+ "duration": 850,
+ "summary": "Prowadzący żartują z kolejnych rządowych obostrzeń i fikcyjnego generatora zasad pobytu w Polsce, który można sobie wygenerować na stronie. Odcinek zawiera też dygresje o subskrypcji, zwrocie telewizora i krótką wzmiankę o zamachu stanu w jednym z krajów.",
+ "topics": [
+  {
+   "start_seconds": 55,
+   "title": "Subskrypcja za dolara",
+   "summary_1_sentence": "Karol opowiada, że kupił subskrypcję serwisu streamingowego za jednego dolara, i przestrzega przed automatycznym pobieraniem opłat.",
+   "tags": [
+    "subskrypcja",
+    "paypal",
+    "wstęp",
+    "dolar"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Zwrot telewizora i ogłoszenia",
+   "summary_1_sentence": "Rozmowa o zwrocie sprzętu w 30 dni i o tablicach z ogłoszeniami przy drodze.",
+   "tags": [
+    "media markt",
+    "telewizor",
+    "ogłoszenia",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Generator obostrzeń",
+   "summary_1_sentence": "Prowadzący pokazują fikcyjną stronę, która generuje absurdalne zasady dla przybywających do Polski.",
+   "tags": [
+    "obostrzenia",
+    "generator",
+    "absurd",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Niespójne zasady rządu",
+   "summary_1_sentence": "Komentarz do tego, że obostrzenia dotyczące rzeczy mniej ryzykownych bywają surowsze niż dotyczące bardziej ryzykownych.",
+   "tags": [
+    "rząd",
+    "morawiecki",
+    "covid",
+    "logika"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Strajk restauratorów",
+   "summary_1_sentence": "Wzmianka o protestach restauratorów w kilku miastach i o mandatach.",
+   "tags": [
+    "restauracje",
+    "strajk",
+    "mandaty",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 656,
+   "title": "Zamach stanu w jednym z krajów",
+   "summary_1_sentence": "Krótka wiadomość o przejęciu władzy przez wojsko i aresztowaniu noblistki.",
+   "tags": [
+    "wojsko",
+    "zamach stanu",
+    "wiadomości",
+    "polityka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz Morawiecki"
+ ],
+ "running_jokes": [
+  "Absurdalne reguły generowane na stronie sukces.pl",
+  "Sceptyczny komentarz do logiki obostrzeń"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 284,
+   "text": "Wystarczy wejść na stronę sukces.pl i sobie kliknąć generuj."
+  }
+ ]
+}

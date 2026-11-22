@@ -1,0 +1,128 @@
+{
+ "id": "iE7i4WmX2V8",
+ "title": "Jedzenie KFC: sprawdzamy jak maleją tam porcje!",
+ "date": "2023-10-24",
+ "duration": 777,
+ "summary": "Wtorkowy odcinek zaczyna się od gadżetów (Nest Hub, kontrolery, drukarka etykiet) i przechodzi do afery z malejącymi porcjami w KFC pokazanej na TikToku. Dalej prowadzący mówią o paczkomatach, uchwycie na iPhone'a jako kamerkę, KSeF i lifehacku z wysyłaniem paczek podczas rowerowej wycieczki. Odcinek kończy żartobliwa rozmowa z mechanikiem Włodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Gadżety i Nest Hub",
+   "summary_1_sentence": "Odcinek zaczyna się od demonstracji urządzenia Google Nest Hub.",
+   "tags": [
+    "gadżety",
+    "google",
+    "nest hub",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Kontrolery i Nintendo Switch",
+   "summary_1_sentence": "Rozmawiają o ergonomii padów do konsol, porównując Switcha, pad do Wii U i padów PlayStation.",
+   "tags": [
+    "konsole",
+    "switch",
+    "pady",
+    "ergonomia"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Drukarka etykiet",
+   "summary_1_sentence": "Włodek testuje drukarkę etykiet i podpisuje iPada.",
+   "tags": [
+    "drukarka",
+    "etykiety",
+    "gadżety",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Małe porcje w KFC",
+   "summary_1_sentence": "Omawiają tiktokową aferę o drogich i małych stripsach w KFC oraz artykuł o malejących porcjach.",
+   "tags": [
+    "kfc",
+    "tiktok",
+    "ceny",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 346,
+   "title": "Paczkomaty i odbiór paczek",
+   "summary_1_sentence": "Narzekają na krótki czas odbioru paczek i zbyt późne powiadomienia.",
+   "tags": [
+    "paczkomaty",
+    "paczki",
+    "kurier",
+    "narzekanie"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "iPhone jako kamerka",
+   "summary_1_sentence": "Pokazują uchwyt do przypięcia iPhone'a do MacBooka i funkcję używania telefonu jako kamery do wideokonferencji.",
+   "tags": [
+    "iphone",
+    "macbook",
+    "kamerka",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Krajowy System e-Faktur",
+   "summary_1_sentence": "Rozmawiają o planowanym KSeF i jego plusach oraz minusach dla przedsiębiorców.",
+   "tags": [
+    "ksef",
+    "faktury",
+    "infakt",
+    "księgowość"
+   ]
+  },
+  {
+   "start_seconds": 659,
+   "title": "Lifehack: rowerem z paczkami",
+   "summary_1_sentence": "Komentują sposób na podróż rowerem, w którym bagaż wysyła się paczkami na kolejne noclegi.",
+   "tags": [
+    "lifehack",
+    "rower",
+    "paczki",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Rozmowa z mechanikiem",
+   "summary_1_sentence": "Odcinek kończy żartobliwa rozmowa z mechanikiem Włodka o drogiej naprawie.",
+   "tags": [
+    "mechanik",
+    "samochód",
+    "humor",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Natalka",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "\"Kiedyś to było, teraz tego nie ma\"",
+  "Włodek odbiera paczki w ostatniej chwili",
+  "Mechanik z żartobliwym \"bulbulatorem\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 292,
+   "text": "Kiedyś to było, teraz to nie ma."
+  },
+  {
+   "start_seconds": 737,
+   "text": "Bulbulator był trochę rozregulowany, to wyszło 15 000."
+  }
+ ]
+}

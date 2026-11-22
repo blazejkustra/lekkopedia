@@ -1,0 +1,126 @@
+{
+ "id": "buH4han1bdk",
+ "title": "Warszawa - LS #984",
+ "date": "2014-12-04",
+ "duration": 466,
+ "summary": "Czwartkowy temat społeczny: Warszawa i napływ przyjezdnych, nazywanych słoikami. Prowadzący porównują nastroje w Warszawie i Krakowie, kpią z narzekania na przyjezdnych, tłumaczą mechanikę clickbaitu w mediach i opowiadają o radiowym pytaniu o Halloween.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Słoiki i bogactwo stolicy",
+   "summary_1_sentence": "Wstęp o przyjezdnych, którzy napędzają rozwój Warszawy.",
+   "tags": [
+    "słoiki",
+    "warszawa",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Energia przyjezdnych",
+   "summary_1_sentence": "Żartobliwa metafizyczna refleksja o tym, jak napływ ludzi zmienia miasto.",
+   "tags": [
+    "energia",
+    "warszawa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Mieszkania kupowane przez przyjezdnych",
+   "summary_1_sentence": "Dane o tym, że większość nowych mieszkań kupują 30-latkowie spoza stolicy.",
+   "tags": [
+    "mieszkania",
+    "30-latkowie",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Narzekanie rodowitych warszawiaków",
+   "summary_1_sentence": "Dyskusja o tym, czemu starzy mieszkańcy twierdzą, że miasto się zmieniło.",
+   "tags": [
+    "warszawiacy",
+    "zmiany",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Skarżenie się na przyjezdnych",
+   "summary_1_sentence": "Przykłady narzekań: parkingi, kina, restauracje i praca.",
+   "tags": [
+    "narzekanie",
+    "praca",
+    "przyjezdni"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Kraków a Warszawa",
+   "summary_1_sentence": "Porównanie napływu ludzi na studia do Krakowa i wrogości do przyjezdnych w Warszawie.",
+   "tags": [
+    "kraków",
+    "studenci",
+    "przywiązanie"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Kto jest właścicielem miasta",
+   "summary_1_sentence": "Absurd rozumowania o pokoleniach i fakt, że cała Polska składała się na odbudowę stolicy.",
+   "tags": [
+    "odbudowa",
+    "pokolenia",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Podatki w Warszawie i w Krakowie",
+   "summary_1_sentence": "Prowadzący przyznają, że wolą, by ich podatki szły na mniejsze miejscowości.",
+   "tags": [
+    "podatki",
+    "ropczyce",
+    "hipokryzja"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Jak działają media",
+   "summary_1_sentence": "Dlaczego media wybierają negatywne tematy zamiast neutralnych.",
+   "tags": [
+    "media",
+    "clickbait",
+    "negatywne"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Halloween w radiu",
+   "summary_1_sentence": "Anegdota o telefonie z radia i nieciekawej, spokojnej wypowiedzi o Halloween.",
+   "tags": [
+    "halloween",
+    "radio",
+    "anegdota"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radek Kotarski"
+ ],
+ "running_jokes": [
+  "Wkładanie ręki w dziurę",
+  "Karol jako hipokryta pierwszej klasy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 237,
+   "text": "Miasto jest stworzone przez ludzi i miasto nie należy do nikogo."
+  },
+  {
+   "start_seconds": 395,
+   "text": "Pamiętajcie, że w Polsce nie robi się tematów neutralnych, bo są nieciekawe."
+  }
+ ]
+}

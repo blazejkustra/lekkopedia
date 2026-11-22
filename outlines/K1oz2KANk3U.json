@@ -1,0 +1,106 @@
+{
+ "id": "K1oz2KANk3U",
+ "title": "Rakieta Muska Spadła Pod Poznaniem!",
+ "date": "2025-02-25",
+ "duration": 904,
+ "summary": "Odcinek zaczyna się od wspomnień o Lexusie, który zawsze brał olej, a potem wraca do wydarzeń z nocnego nieba nad Polską. Prowadzący omawiają deorbitację członu rakiety Falcon 9, reakcje służb i znalezisko w Komornikach pod Poznaniem. W drugiej części czytają maile widzów o turystach w Zakopanem, busiarzach i busach elektrycznych.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Lexus, który brał olej",
+   "summary_1_sentence": "Prowadzący wspominają Lexusa, żartują o dolewaniu oleju i o kosztach remontu silnika V6.",
+   "tags": [
+    "lexus",
+    "olej",
+    "motoryzacja",
+    "remont silnika",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Znaki na niebie i Falcon 9",
+   "summary_1_sentence": "Opisują nocne zjawisko widoczne na niebie nad Polską, które okazało się niekontrolowaną deorbitacją członu rakiety Falcon 9.",
+   "tags": [
+    "spacex",
+    "falcon 9",
+    "deorbitacja",
+    "niebo",
+    "elon musk"
+   ]
+  },
+  {
+   "start_seconds": 429,
+   "title": "RMF, RCB i ministerstwo obrony",
+   "summary_1_sentence": "Komentują, że instytucje o zdarzeniu dowiedziały się od mediów, choć wcześniej miały dostać ostrzeżenie.",
+   "tags": [
+    "rcb",
+    "polsa",
+    "obrona",
+    "kosiniak-kamysz",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Bojler z kosmosu w Komornikach",
+   "summary_1_sentence": "Właściciel hurtowni w Komornikach znalazł duży obiekt, który mógł być pozostałością rakiety SpaceX.",
+   "tags": [
+    "komorniki",
+    "poznań",
+    "spacex",
+    "szczątki",
+    "obiekt"
+   ]
+  },
+  {
+   "start_seconds": 589,
+   "title": "Maile: Zakopane i turyści z krajów arabskich",
+   "summary_1_sentence": "Wiktoria opisuje restauracje i hotele pod turystów z Bliskiego Wschodu oraz kolejki na Morskie Oko.",
+   "tags": [
+    "zakopane",
+    "turystyka",
+    "morskie oko",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 693,
+   "title": "Busiarze i busy elektryczne w Tatrach",
+   "summary_1_sentence": "Zuzanna opowiada o oporze busiarzy wobec biletów online i o sprzeciwie górali wobec elektrycznych busów.",
+   "tags": [
+    "busiarze",
+    "tatry",
+    "bilety online",
+    "elektryczne busy",
+    "górale"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Elon Musk",
+  "Władysław Kosiniak-Kamysz",
+  "Terlikowski",
+  "Wiktoria",
+  "Zuzanna"
+ ],
+ "running_jokes": [
+  "Lexus nie brał oleju",
+  "Pieniądz to wolność",
+  "Spór o to, co jest powodem społecznego niepokoju w Zakopanem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Lexus brał tyle oleju co twój stary pod stołem na komunii."
+  },
+  {
+   "start_seconds": 484,
+   "text": "Wszyscy widzieliśmy ten bojler, co spadł."
+  },
+  {
+   "start_seconds": 745,
+   "text": "Pieniądz to jest wolność, można w ząb wziąć."
+  }
+ ]
+}

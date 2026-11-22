@@ -1,0 +1,85 @@
+{
+ "id": "xCiQZ42W-ao",
+ "title": "Tu tururu! - LS #395",
+ "date": "2012-08-31",
+ "duration": 426,
+ "summary": "Piątkowy odcinek zaczyna się od żartów o beki z internetu i Kwejka. Prowadzący polecają film o sushi, potem rozmawiają o AMA Baracka Obamy na Reddicie i o tym, że polscy politycy nie potrafią tak działać w sieci. Karol opowiada o mężczyźnie samotnie mieszkającym na wyspie, a odcinek kończy anegdotami o remoncie i gitarze.",
+ "topics": [
+  {
+   "start_seconds": 43,
+   "title": "Piątkowy odcinek i beka",
+   "summary_1_sentence": "Żartują, że ludzie trafiają na program przypadkiem, i wspominają Kwejka oraz Demotywatory.",
+   "tags": [
+    "beka",
+    "kwejk",
+    "demotywatory",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 121,
+   "title": "Film Jiro Dreams of Sushi",
+   "summary_1_sentence": "Prowadzący polecają razem film o sushi, który jest też dla nich okazją do żartów o sieciówkach.",
+   "tags": [
+    "film",
+    "sushi",
+    "polecenie",
+    "kuchnia"
+   ]
+  },
+  {
+   "start_seconds": 148,
+   "title": "Obama na Reddicie",
+   "summary_1_sentence": "Rozmawiają o rozmowie Obamy z wyborcami na Reddicie i o tym, dlaczego polscy politycy tak nie robią.",
+   "tags": [
+    "obama",
+    "reddit",
+    "wykop",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Kucie na klatce i facet z wyspy",
+   "summary_1_sentence": "Po anegdocie o remoncie Karol opowiada o dawnym giełdowym graczu, któremu grozi eksmisja z wyspy u wybrzeży Australii.",
+   "tags": [
+    "wyspa",
+    "australia",
+    "internet",
+    "samotność"
+   ]
+  },
+  {
+   "start_seconds": 383,
+   "title": "Spadająca gitara Włodka",
+   "summary_1_sentence": "Na zakończenie wspominają gitarę, która spadła ze ściany, i życzą widzom spokoju bez wiertarki sąsiada.",
+   "tags": [
+    "gitara",
+    "weekend",
+    "remont",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Barack Obama",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Beka (z Kwejka, demotów)",
+  "Remont i wiercenie za ścianą",
+  "Nowożeńcy Włodek i Karolina"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 43,
+   "text": "Po takim wprowadzeniu niełatwo wejść w klimat."
+  },
+  {
+   "start_seconds": 90,
+   "text": "Jaka beka. Mówię ci, na fejku jest super."
+  }
+ ]
+}

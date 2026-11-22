@@ -1,0 +1,94 @@
+{
+ "id": "zXpJ_YS1fqw",
+ "title": "Dwa tygodnie - LS #104",
+ "date": "2011-07-21",
+ "duration": 329,
+ "summary": "Odcinek z gościnnym udziałem Moniczki. Karol relacjonuje wizytę na Harrym Potterze w kinie, a prowadzący spierają się o kulturę w kinie, piwo na seansie i gry komputerowe. Na koniec omawiają badanie, według którego połowa kobiet wolałaby dwa tygodnie bez seksu niż bez sieci.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Wejście i Włodek",
+   "summary_1_sentence": "Luźne otwarcie z żartami o tym, kogo da się lubić.",
+   "tags": [
+    "intro",
+    "wygłupy"
+   ]
+  },
+  {
+   "start_seconds": 43,
+   "title": "Szymborska i rok Nobla",
+   "summary_1_sentence": "Włodek nie pamięta, w którym roku Wisława Szymborska dostała Nobla, i sprawdza to w komputerze.",
+   "tags": [
+    "Szymborska",
+    "Nobel",
+    "poezja",
+    "quiz"
+   ]
+  },
+  {
+   "start_seconds": 69,
+   "title": "Harry Potter w kinie",
+   "summary_1_sentence": "Karol opowiada o seansie, hałaśliwych nastolatkach i o piwie wniesionym do kina.",
+   "tags": [
+    "Harry Potter",
+    "kino",
+    "zachowanie",
+    "piwo"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "Piwo w kinie Ars",
+   "summary_1_sentence": "Spór o to, czy picie piwa na seansie jest niekulturalne, i żarty o kinie Ars.",
+   "tags": [
+    "kino Ars",
+    "piwo",
+    "kultura"
+   ]
+  },
+  {
+   "start_seconds": 200,
+   "title": "Diablo, Minecraft i gry",
+   "summary_1_sentence": "Rozmowa o grach komputerowych, w których Moniczka gra, i o niechęci Włodka do gier z rzutem z góry.",
+   "tags": [
+    "Diablo",
+    "Minecraft",
+    "gry",
+    "Moniczka"
+   ]
+  },
+  {
+   "start_seconds": 253,
+   "title": "Sieć kontra seks",
+   "summary_1_sentence": "Omówienie badania, w którym połowa kobiet wybiera dwa tygodnie bez seksu zamiast bez internetu.",
+   "tags": [
+    "badanie",
+    "internet",
+    "seks",
+    "ankieta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Moniczka",
+  "Wisława Szymborska",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Gry Diablo i Minecraft",
+  "Pani Kasia",
+  "Wszyscy są lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 175,
+   "text": "Ars to kino dla żuli."
+  },
+  {
+   "start_seconds": 253,
+   "text": "Dwa tygodnie bez seksu albo dwa tygodnie bez sieci."
+  }
+ ]
+}

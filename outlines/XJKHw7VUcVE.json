@@ -1,0 +1,105 @@
+{
+ "id": "XJKHw7VUcVE",
+ "title": "Nowy patent Amazona - LS #757",
+ "date": "2014-01-21",
+ "duration": 247,
+ "summary": "Odcinek o patencie Amazona, który ma wysyłać paczki, zanim klient je zamówi, na podstawie jego zachowań. Prowadzący żartują o prywatności, rodzicach wkręcających dzieci i o monitorowaniu. Całość zamykają zapowiedzią odcinka dwa w jednym.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i wygłupy",
+   "summary_1_sentence": "Żartobliwe powitanie i dygresje o porannych wizytach Włodka w studiu.",
+   "tags": [
+    "wstęp",
+    "zima",
+    "kraków",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Patent Amazona",
+   "summary_1_sentence": "Amazon opatentował wysyłkę paczki, zanim klient ją zamówi, na podstawie jego zachowań i historii zakupów.",
+   "tags": [
+    "amazon",
+    "patent",
+    "wysyłka",
+    "sprzedaż"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Czas dostawy w Polsce",
+   "summary_1_sentence": "Porównanie z polskimi przesyłkami, które idą kilkanaście dni.",
+   "tags": [
+    "dostawa",
+    "polska",
+    "przesyłka",
+    "czas"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Jak system przewiduje zakupy",
+   "summary_1_sentence": "Strona śledzi kursor i historię zakupów, a paczka może krążyć w samochodzie dostawczym.",
+   "tags": [
+    "kursor",
+    "algorytm",
+    "historia",
+    "samochód"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Wkręcanie dzieci",
+   "summary_1_sentence": "Rodzice wkręcają dzieci melodyjką ciężarówki z lodami lub pudełkiem po Xboxie z swetrami.",
+   "tags": [
+    "dzieci",
+    "rodzice",
+    "lody",
+    "xbox"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Prywatność i konsumpcjonizm",
+   "summary_1_sentence": "Czy takie monitorowanie narusza prywatność i napędza konsumpcjonizm.",
+   "tags": [
+    "prywatność",
+    "konsumpcjonizm",
+    "monitoring",
+    "prime air"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Błąd systemu i pożegnanie",
+   "summary_1_sentence": "Żart o wibratorze przysłanym przed zamówieniem i zapowiedź odcinka dwa w jednym.",
+   "tags": [
+    "żart",
+    "wibrator",
+    "dwa w jednym",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Boing",
+  "Gender jako temat, którego nikt nie rozumie",
+  "Wielki czarny wibrator"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Zanim ty zamówisz paczkę, oni już wiedzą, że ty ją zamówisz."
+  },
+  {
+   "start_seconds": 210,
+   "text": "Panie, zamawiał pan trzy razy w zeszłym roku wielkiego czarnego wibratora."
+  }
+ ]
+}

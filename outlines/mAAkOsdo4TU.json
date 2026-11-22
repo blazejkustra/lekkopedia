@@ -1,0 +1,94 @@
+{
+ "id": "mAAkOsdo4TU",
+ "title": "Niemiecka kawa zabija! - LS #732",
+ "date": "2013-12-17",
+ "duration": 267,
+ "summary": "Prowadzący omawiają, czy Polska jest śmietnikiem Europy, po wypowiedzi menedżera Tesco o gorszej jakości towarów dla Polaków. W odcinku czytają komentarze z Facebooka, parodiują Mariusza Maxa Kolonkę i wspominają Indie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kominek i wprowadzenie",
+   "summary_1_sentence": "Rozmowa o przepitych sprawach Karola i wstęp do tematu.",
+   "tags": [
+    "wstęp",
+    "żart",
+    "kominek"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Polska śmietnikiem Europy",
+   "summary_1_sentence": "Szef Tesco w Wielkiej Brytanii zasugerował gorszą jakość produktów dla Europy Środkowej i Wschodniej.",
+   "tags": [
+    "tesco",
+    "jakość",
+    "europa",
+    "produkty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Komentarze z Facebooka: niemiecka kawa",
+   "summary_1_sentence": "Czytają wpisy o niemieckiej kawie dla Niemców i Polaków oraz teorie o bromie.",
+   "tags": [
+    "facebook",
+    "kawa",
+    "brom",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Max Kolonko i TV Polonia",
+   "summary_1_sentence": "Odwołują się do filmików Mariusza Kolonki na kanale Max TV.",
+   "tags": [
+    "max kolonko",
+    "tv polonia",
+    "max tv"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Bronisław Wildstein w roli gościa",
+   "summary_1_sentence": "Parodia telewizyjnej dyskusji, w której Włodek gra Bronisława Wildsteina.",
+   "tags": [
+    "bronisław wildstein",
+    "parodia",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Indie i narzekanie jako sport",
+   "summary_1_sentence": "Wspominają gorszej jakości produkty w Indiach i uznają, że w narzekaniu Polacy byliby mistrzami.",
+   "tags": [
+    "indie",
+    "nike",
+    "narzekanie",
+    "ranking"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariusz Max Kolonko",
+  "Bronisław Wildstein",
+  "Nina",
+  "Maciej"
+ ],
+ "running_jokes": [
+  "Brom w niemieckiej kawie",
+  "Parodia Bronisława Wildsteina"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 106,
+   "text": "Jest takie malutkie b w rogu. Trzeba by sprawdzić. Bardzo brom."
+  },
+  {
+   "start_seconds": 235,
+   "text": "Jakby zrobić ranking narodów, kto najbardziej potrafi marudzić, wreszcie byśmy w czymś wygrali."
+  }
+ ]
+}

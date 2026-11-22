@@ -1,0 +1,107 @@
+{
+ "id": "TuilVJz2sQs",
+ "title": "Tunel w sypialni - LS #940",
+ "date": "2014-10-03",
+ "duration": 361,
+ "summary": "Odcinek zaczyna się od historii mężczyzny, który 15 lat kopał tunel z sypialni do pubu, inspirowany Skazanymi na Shawshank. Prowadzący przechodzą do chrapania, wydarzeń z 6 listopada i zapowiedzi książki Lekko Stronniczych. Kończy się Dniem Chłopaka i otwarciem piąteczku.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Tunel z sypialni do pubu",
+   "summary_1_sentence": "Mężczyzna przez 15 lat kopał tunel do pubu, inspirując się Skazanymi na Shawshank, aż sąsiadka odkryła go przez uszkodzone rury.",
+   "tags": [
+    "tunel",
+    "shawshank",
+    "pub",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 32,
+   "title": "Chrapanie żony",
+   "summary_1_sentence": "Prowadzący zgadują, że powodem był chrap żony, i wspominają, że Karol też chrapie.",
+   "tags": [
+    "chrapanie",
+    "żona",
+    "sen",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Poduszka mówiąca Paciorek",
+   "summary_1_sentence": "Pomysł poduszki z głosem Paciorka dla osób z problemami ze snem, który okazuje się zbyt creepy.",
+   "tags": [
+    "poduszka",
+    "sen",
+    "paciorek",
+    "pomysł"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Długość tunelu i Skazani na Shawshank",
+   "summary_1_sentence": "Rozmowa o długości tunelu i o tym, jak długo trwało kopanie w filmie.",
+   "tags": [
+    "tunel",
+    "shawshank",
+    "film",
+    "stephen king"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Wydarzenia z 6 listopada",
+   "summary_1_sentence": "Szukają, co działo się 6 listopada w historii, i zapowiadają premierę swojej książki.",
+   "tags": [
+    "6 listopada",
+    "historia",
+    "książka",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Książka Lekko Stronniczych",
+   "summary_1_sentence": "Zapowiadają książkę, w której mają ujawnić wcześniej niewypowiedziane historie.",
+   "tags": [
+    "książka",
+    "premiera",
+    "reklama",
+    "skandale"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Dzień Chłopaka i piąteczek",
+   "summary_1_sentence": "Rozmowa o Dniu Chłopaka kończy się otwarciem piąteczku i zakończeniem odcinka.",
+   "tags": [
+    "dzień chłopaka",
+    "piąteczek",
+    "alkohol",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kinga Rusin",
+  "Zbigniew Messner"
+ ],
+ "running_jokes": [
+  "Poduszka mówiąca Paciorek",
+  "Chrapanie Karola",
+  "Piąteczek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 59,
+   "text": "Najbardziej z wszystkich osób, które chrapią, jakie znam, to jest Karol Paciorek."
+  },
+  {
+   "start_seconds": 268,
+   "text": "Premiera książki Lekko Stronniczy: jeszcze więcej tego, czego nie odważyli się powiedzieć nigdy wcześniej."
+  }
+ ]
+}

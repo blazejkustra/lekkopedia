@@ -1,0 +1,75 @@
+{
+ "id": "cySc3_mmYQE",
+ "title": "(فلوديك الاحتيال.) Włodek Oszust.",
+ "date": "2013-10-25",
+ "duration": 134,
+ "summary": "Krótki skecz z udziałem Włodka jako handlarza na targu, który próbuje sprzedać iPhone'a, tkaninę i rybę. Klient podejrzewa oszustwo, a scena kończy się kłótnią o pieniądze i wołaniem \"jedna ryba\". Napisy wyglądają na automatyczne tłumaczenie z arabskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Handlarz zaprasza klienta",
+   "summary_1_sentence": "Handlarz zachęca do zakupu iPhone'a po specjalnej cenie.",
+   "tags": [
+    "skecz",
+    "targ",
+    "iphone",
+    "handlarz"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Oszust i bawełna",
+   "summary_1_sentence": "Klient oskarża sprzedawcę o oszustwo i pyta, czy tkanina to bawełna.",
+   "tags": [
+    "oszustwo",
+    "bawełna",
+    "ceny",
+    "targowanie"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Odblokowana karta SIM i promocja",
+   "summary_1_sentence": "Sprzedawca zachwala odblokowanie karty SIM oraz ofertę \"kup jeden, dostaniesz jeden za darmo\".",
+   "tags": [
+    "sim",
+    "promocja",
+    "europa",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Kłótnia o pieniądze",
+   "summary_1_sentence": "Klient żąda zwrotu pieniędzy i każe puścić swoją rękę.",
+   "tags": [
+    "pieniądze",
+    "kłótnia",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Jedna ryba",
+   "summary_1_sentence": "Scena kończy się nawoływaniem do kupna ryby.",
+   "tags": [
+    "ryba",
+    "targ",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "jedna ryba",
+  "kup jeden, dostaniesz jeden za darmo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Kup jeden, dostaniesz jeden za darmo."
+  }
+ ]
+}

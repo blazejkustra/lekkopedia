@@ -1,0 +1,109 @@
+{
+ "id": "BlqHZ13DVqo",
+ "title": "Kąpiesz się we wrzątku? Okazuje się, że nie jesteś jedyną, która tak robi - Lekko Stronniczy 1875",
+ "date": "2022-12-09",
+ "duration": 999,
+ "summary": "Prowadzący zaczynają od polecenia głośników Edifier S3000 Pro, a potem komentują sklep internetowy PGE i mail Piotra Wysockiego. Dalej rozmawiają o kąpielach we wrzątku, macie do leżenia, statystykach wypadków z udziałem pieszych po zmianie przepisów oraz o serii Jordana Petersona o Księdze Wyjścia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Głośniki Edifier S3000 Pro",
+   "summary_1_sentence": "Włodek poleca aktywne głośniki Edifier S3000 Pro, które kupił za 2400 zł.",
+   "tags": [
+    "głośniki",
+    "edifier",
+    "polecajka",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Sklep internetowy PGE",
+   "summary_1_sentence": "Po mailu Piotra Wysockiego żartują z platformy handlowej PGE ze sprzętami do domu i porównują ją do sklepu Poczty Polskiej.",
+   "tags": [
+    "pge",
+    "sklep",
+    "poczta polska",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Kąpiel we wrzątku i timer pod prysznic",
+   "summary_1_sentence": "Rozmowa o zbyt długich i zbyt gorących prysznicach, w tym o wrzątku, w którym kąpie się Karolina.",
+   "tags": [
+    "prysznic",
+    "wrzątek",
+    "domowe sprawy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Mata do leżenia, która boli",
+   "summary_1_sentence": "Karol opowiada o macie od Moniki, na której boli przez pierwsze minuty, a po jakimś czasie robi się ciepło.",
+   "tags": [
+    "mata",
+    "zdrowie",
+    "monika",
+    "leżenie"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Piesi na przejściach po zmianie przepisów",
+   "summary_1_sentence": "Czytają dane z Rzeczpospolitej o wypadkach z udziałem pieszych i spierają się o skutki nowego pierwszeństwa na pasach.",
+   "tags": [
+    "piesi",
+    "przepisy",
+    "wypadki",
+    "rzeczpospolita"
+   ]
+  },
+  {
+   "start_seconds": 682,
+   "title": "Chiny, covid i Jordan Peterson o Exodusie",
+   "summary_1_sentence": "Wspominają trzy lata od pierwszego przypadku covid-19 i kontrolę telefonów w Chinach, a Karol poleca serię Petersona o Księdze Wyjścia.",
+   "tags": [
+    "jordan peterson",
+    "biblia",
+    "covid",
+    "chiny"
+   ]
+  },
+  {
+   "start_seconds": 946,
+   "title": "Zakończenie tygodnia",
+   "summary_1_sentence": "Żegnają się z widzami przed weekendem i zapowiadają spotkanie w poniedziałek.",
+   "tags": [
+    "zakończenie",
+    "weekend",
+    "żarty",
+    "kotlet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Piotr Wysocki",
+  "Jordan Peterson",
+  "Monika",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "oglądanie programu do kotleta od 8 lat",
+  "kaczka z timerem pod prysznic",
+  "Karol strzelający epitetami z butów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 1018,
+   "text": "Dajmy temu jeszcze rok. Niech się statystyki unormują."
+  },
+  {
+   "start_seconds": 946,
+   "text": "Oglądam was od 8 lat do kotleta."
+  }
+ ]
+}

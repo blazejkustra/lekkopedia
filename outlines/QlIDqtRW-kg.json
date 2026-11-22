@@ -1,0 +1,129 @@
+{
+ "id": "QlIDqtRW-kg",
+ "title": "Poszliśmy na koncert TOOL",
+ "date": "2024-06-12",
+ "duration": 857,
+ "summary": "Karol łączy się z Nowego Jorku i opowiada o opaleniźnie, a Włodek informuje o polskim obywatelstwie Darrena Aronofsky'ego i poleca aplikację z eSIM. Potem rozmawiają o filmikach motywacyjnych, które upraszczają problemy psychiczne. Odcinek kończy relacja z koncertu zespołu Tool oraz krótkie wzmianki o Europarlamencie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i opalony Karol",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek, a Karol pokazuje opaleniznę i czapkę z rejsu po Manhattanie.",
+   "tags": [
+    "intro",
+    "nowy jork",
+    "opalenizna",
+    "czapka"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Aronofsky obywatelem Polski",
+   "summary_1_sentence": "Darren Aronofsky uzyskał polskie obywatelstwo, a prowadzący żartują, że Polska ma teraz kandydata do Oskarów.",
+   "tags": [
+    "aronofsky",
+    "obywatelstwo",
+    "film",
+    "oscary"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Aplikacja Airalo i eSIM",
+   "summary_1_sentence": "Włodek poleca aplikację z wirtualną kartą SIM na wakacyjne wyjazdy poza Unię i porównuje ceny z Revolutem.",
+   "tags": [
+    "airalo",
+    "esim",
+    "internet",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Aligator w muzeum",
+   "summary_1_sentence": "Karol widział szkielet aligatora w muzeum w Waszyngtonie, a prowadzący zastanawiają się nad różnicą między aligatorem a krokodylem.",
+   "tags": [
+    "aligator",
+    "muzeum",
+    "waszyngton",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Musk, Rogan i rady dla osób z depresją",
+   "summary_1_sentence": "Oglądają fragmenty rozmów Joego Rogana oraz filmik motywacyjny i zastanawiają się, czy myślenie o problemach je pomnaża.",
+   "tags": [
+    "joe rogan",
+    "elon musk",
+    "depresja",
+    "rolki"
+   ]
+  },
+  {
+   "start_seconds": 501,
+   "title": "Uproszczenia w rolkach o zdrowiu psychicznym",
+   "summary_1_sentence": "Prowadzący krytykują sprowadzanie złożonych problemów do jednego zdania, ale przyznają, że krótkie filmiki bywają pomocne.",
+   "tags": [
+    "zdrowie psychiczne",
+    "tiktok",
+    "terapia",
+    "motywacja"
+   ]
+  },
+  {
+   "start_seconds": 709,
+   "title": "Koncert Tool w Tauron Arenie",
+   "summary_1_sentence": "Włodek i Karol wspominają koncert Tool w Krakowie i polecają zespół widzom.",
+   "tags": [
+    "tool",
+    "koncert",
+    "kraków",
+    "rock"
+   ]
+  },
+  {
+   "start_seconds": 796,
+   "title": "Europarlament i koniec odcinka",
+   "summary_1_sentence": "Przy zakończeniu pojawia się wzmianka o wypowiedziach Terlikowskiego i Jacka Ozdoby o wyniku Suwerennej Polski.",
+   "tags": [
+    "europarlament",
+    "polityka",
+    "pis",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Darren Aronofsky",
+  "Elon Musk",
+  "Joe Rogan",
+  "Tony Robbins",
+  "Brad Pitt",
+  "Joe Biden",
+  "Donald Trump",
+  "Tomasz Terlikowski",
+  "Jacek Ozdoba"
+ ],
+ "running_jokes": [
+  "Karol jako młody aktor czekający na rolę u Aronofsky'ego",
+  "Dać myy, powiedzonko o niewierzeniu",
+  "Spotkania ze sławnymi osobami na ulicach Ameryki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Minęła godzina 18:00, a to znaczy, że pora na Lekko Stronniczo."
+  },
+  {
+   "start_seconds": 294,
+   "text": "Oczywiście Joego Bidena spotkałem bez żadnego problemu."
+  },
+  {
+   "start_seconds": 658,
+   "text": "Mi się to wydało ciekawe, że myślenie o problemach zwiększa problemy, a nie je rozwiązuje."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "kJbzDhSdHxg",
+ "title": "Zainwestowaliśmy w złoto",
+ "date": "2025-10-23",
+ "duration": 866,
+ "summary": "Prowadzący zaczynają od rozmowy o polskim rapie i programie Rhythm and Flow, spierają się o gust muzyczny, a potem komentują wiadomości o niemieckim sprzeciwie wobec chat control i stratach NBP na złocie. Dalej Karol opowiada historię japońskiego zlecenia zabójstwa przekazywanego z rąk do rąk, a na koniec czytają list od pary podróżującej kamperem.",
+ "topics": [
+  {
+   "start_seconds": 15,
+   "title": "Rap i Pezet",
+   "summary_1_sentence": "Rozmowa o piosenkach Pezeta i o tym, które kawałki raperów im się podobają.",
+   "tags": [
+    "rap",
+    "pezet",
+    "muzyka",
+    "gust"
+   ]
+  },
+  {
+   "start_seconds": 66,
+   "title": "Rhythm and Flow i talent show",
+   "summary_1_sentence": "Prowadzący omawiają Rhythm and Flow Polska i swoje zdziwienie, że dawni outsiderzy zostają jurorami.",
+   "tags": [
+    "talent show",
+    "sokół",
+    "rap",
+    "netflix"
+   ]
+  },
+  {
+   "start_seconds": 168,
+   "title": "Spór o piosenkę o kawie",
+   "summary_1_sentence": "Dyskusja o tym, czy lepsze są kawałki o imprezach i drogich samochodach, czy luźna piosenka o piciu kawy.",
+   "tags": [
+    "muzyka",
+    "teksty",
+    "kawa",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Niemcy blokują chat control",
+   "summary_1_sentence": "Komentarz do informacji, że Niemcy zatrzymały unijny pomysł masowego skanowania prywatnych wiadomości.",
+   "tags": [
+    "chat control",
+    "niemcy",
+    "inwigilacja",
+    "unia europejska"
+   ]
+  },
+  {
+   "start_seconds": 349,
+   "title": "NBP i złoto",
+   "summary_1_sentence": "Włodek ironizuje na temat artykułu o rzekomych stratach NBP na inwestycji w złoto i o wiarygodności serwisu, który go opublikował.",
+   "tags": [
+    "nbp",
+    "złoto",
+    "bitcoin",
+    "dezinformacja"
+   ]
+  },
+  {
+   "start_seconds": 478,
+   "title": "Łańcuch zleceń zabójstwa w Japonii",
+   "summary_1_sentence": "Historia pięciu osób, które po kolei przejmowały zlecenie zabójstwa za coraz mniejszą kwotę, aż wszystkie trafiły do aresztu.",
+   "tags": [
+    "japonia",
+    "zabójstwo",
+    "darknet",
+    "ciekawostka"
+   ]
+  },
+  {
+   "start_seconds": 643,
+   "title": "List od pary z kampera",
+   "summary_1_sentence": "Para, która poznała się dzięki wspólnemu oglądaniu programu, pisze z podróży po Europie własnoręcznie zbudowanym kamperem.",
+   "tags": [
+    "widzowie",
+    "kamper",
+    "list",
+    "randka"
+   ]
+  },
+  {
+   "start_seconds": 823,
+   "title": "Zakończenie i śmiech z żartu",
+   "summary_1_sentence": "Prowadzący dziękują za oglądanie, zachęcają do wsparcia na Patronite i sprzeczają się, czy żart był śmieszny.",
+   "tags": [
+    "patronite",
+    "zakończenie",
+    "żarty",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Pezet",
+  "Sokół",
+  "Jimek",
+  "Bartek",
+  "Jacek Kawalec"
+ ],
+ "running_jokes": [
+  "„Swój poznał swego”",
+  "„Ja tylko dywidendę” w historii o zleceniu zabójstwa",
+  "Zara Home i Loro Piana",
+  "Sceptycyzm wobec serwisu finansowego z artykułu o NBP",
+  "„To nie było aż tak śmieszne”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 400,
+   "text": "NBP popełnił ogromny błąd, że nie zainwestował w AMD, Nvidię i Oracle."
+  },
+  {
+   "start_seconds": 643,
+   "text": "Dzięki wam swój poznał swego."
+  },
+  {
+   "start_seconds": 823,
+   "text": "To nie było aż tak śmieszne."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ww3SNLfDoe8",
+ "title": "Zabawy Jarczmarczne! - LS #394",
+ "date": "2012-08-30",
+ "duration": 414,
+ "summary": "Czwartkowy odcinek: Karol żartuje o tostach, przypomina o evencie na Bonarce, a potem omawia powrót Wojewódzkiego do radia, tym razem z Bartoszem Węglarczykiem. Główny temat to sesja zdjęciowa dla 120 polityków PiS za prawie 200 tysięcy złotych oraz różnica między fotografem artystą i rzemieślnikiem. Na koniec są parodie Michała Figurskiego i Amber Gold.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Tosty i Bonarka",
+   "summary_1_sentence": "Karol chwali się swoimi tostami i przypomina o niedzielnym evencie w Bonarce.",
+   "tags": [
+    "tosty",
+    "bonarka",
+    "costa",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Wojewódzki wraca do radia",
+   "summary_1_sentence": "Rozmowa o tym, że Wojewódzki ma prowadzić audycję z Bartoszem Węglarczykiem zamiast z Figurskim.",
+   "tags": [
+    "wojewódzki",
+    "radio",
+    "węglarczyk",
+    "figurski"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Sesja dla polityków PiS",
+   "summary_1_sentence": "Karol jako fotograf rozważa, czy 196 tysięcy złotych za sesję 120 polityków było przesadą.",
+   "tags": [
+    "fotografia",
+    "pis",
+    "pieniądze",
+    "sesja"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Fotograf artysta czy rzemieślnik",
+   "summary_1_sentence": "Karol tłumaczy różnicę między fotografami artystami i rzemieślnikami i żartuje o wywiadzie o fotografii.",
+   "tags": [
+    "fotografia",
+    "rzemiosło",
+    "wywiad",
+    "artyści"
+   ]
+  },
+  {
+   "start_seconds": 309,
+   "title": "Parodie Figurskiego i Amber Gold",
+   "summary_1_sentence": "Prowadzący odgrywają scenki z Michałem Figurskim, a na koniec parodiują przesłuchanie w sprawie Amber Gold.",
+   "tags": [
+    "parodia",
+    "figurski",
+    "amber gold",
+    "scenka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba Wojewódzki",
+  "Michał Figurski",
+  "Bartosz Węglarczyk",
+  "Marcin Plichta",
+  "Okrasa",
+  "Pascal",
+  "Paganini"
+ ],
+ "running_jokes": [
+  "Kupidyńskie żarty i plebejskie dowcipy",
+  "Przedstawianie się cudzymi imionami po Figurskim"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 389,
+   "text": "Wystarczy tych kupidyńskich żartów, plebejskich dowcipów i zabawy jarmarcznej."
+  },
+  {
+   "start_seconds": 25,
+   "text": "Ty jesteś prawdziwym Paganinim jajek na twardo."
+  }
+ ]
+}

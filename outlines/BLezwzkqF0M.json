@@ -1,0 +1,117 @@
+{
+ "id": "BLezwzkqF0M",
+ "title": "Otwieramy prezent - jedyny TAKI w Polsce - Lekko Stronniczy 1990",
+ "date": "2023-05-19",
+ "duration": 992,
+ "summary": "Prowadzący otwierają prezent w postaci limitowanego kalendarza Pirelli i komentują maile od widzów. Wątki to Jordan Peterson, mail o pozwoleniu na broń, przesunięcie terminu zmiany standardu telewizji naziemnej oraz dyskusja o płatnym wolontariacie na festiwalach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Prezent: limitowany kalendarz Pirelli",
+   "summary_1_sentence": "Karol otwiera paczkę z limitowaną edycją kalendarza Pirelli i komentuje jej wygląd.",
+   "tags": [
+    "kalendarz pirelli",
+    "prezent",
+    "paczka",
+    "emma summerton"
+   ]
+  },
+  {
+   "start_seconds": 126,
+   "title": "Jordan Peterson i darmowa wejściówka",
+   "summary_1_sentence": "Żarty o odcinku z Jordanem Petersonem oraz przyznanie darmowej wejściówki na odcinek 2001 widzowi Danielowi.",
+   "tags": [
+    "jordan peterson",
+    "wejściówka",
+    "widzowie",
+    "live"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Kolor matching kamer i komentarze",
+   "summary_1_sentence": "Narzekanie na balans kolorów między kamerami oraz przegląd komentarzy pod filmem.",
+   "tags": [
+    "kamery",
+    "kolor",
+    "montaż",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 347,
+   "title": "Mail o pozwoleniu na broń",
+   "summary_1_sentence": "Czytanie wyjaśnień widza o limitach broni, pozwoleniu kolekcjonerskim i magazynie na ponad 50 sztuk.",
+   "tags": [
+    "broń",
+    "pozwolenie",
+    "mail",
+    "policja",
+    "msbs grot"
+   ]
+  },
+  {
+   "start_seconds": 540,
+   "title": "Dekodery i wyjątek dla TVP",
+   "summary_1_sentence": "Rozmowa o przesunięciu standardu DVB-T2 i o tym, że wyjątek objął tylko multipleks z TVP.",
+   "tags": [
+    "dvb-t2",
+    "dekodery",
+    "tvp",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 669,
+   "title": "Wolontariat na festiwalach i kaucja",
+   "summary_1_sentence": "Dyskusja o kaucji 950 zł dla wolontariuszy festiwalu i o tym, czy za sprzątanie powinno się płacić.",
+   "tags": [
+    "wolontariat",
+    "festiwal",
+    "kaucja",
+    "open'er",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 961,
+   "title": "Pożegnanie na weekend",
+   "summary_1_sentence": "Podziękowanie za cały tydzień i zaproszenie na kolejne odcinki.",
+   "tags": [
+    "pożegnanie",
+    "weekend",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Emma Summerton",
+  "Jordan Peterson",
+  "Daniel",
+  "Marcin",
+  "Tomasz",
+  "Kasia",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "Mati jako montażysta odpowiedzialny za kolor",
+  "Daniel wysyłający screen zamiast pliku",
+  "gołe baby w kalendarzu Pirelli"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 126,
+   "text": "Daniel, dostajesz darmową wejściówkę na 2001 odcinek."
+  },
+  {
+   "start_seconds": 907,
+   "text": "Ja kupuję wolontariat, który jest jasno opisany."
+  },
+  {
+   "start_seconds": 935,
+   "text": "Za pracę sprzątającą trzeba zapłacić, nawet mało, ale trzeba."
+  }
+ ]
+}

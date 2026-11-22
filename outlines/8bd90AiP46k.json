@@ -1,0 +1,128 @@
+{
+ "id": "8bd90AiP46k",
+ "title": "Dlaczego ludzie z Warszawy są TACY?",
+ "date": "2024-03-20",
+ "duration": 930,
+ "summary": "Odcinek obejmuje zniknięcie Kate Middleton i przerobione zdjęcie rodzinne, wyciek oleju na Bałtyku oraz artykuł o problemach mieszkańców Wilanowa. Prowadzący rozmawiają też o szacunku dla czasu innych w kolejce i o smutnej historii chłopca, którego dom zajęli sąsiedzi. Na koniec pojawia się żart z Olą w tle.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Gdzie jest Ola",
+   "summary_1_sentence": "Na początku prowadzący żartują o zniknięciu Oli, która montuje odcinki.",
+   "tags": [
+    "ola",
+    "intro",
+    "montaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Kate Middleton i przerobione zdjęcie",
+   "summary_1_sentence": "Prowadzący omawiają brak publicznych występów księżnej, zabieg w pałacu Buckingham i zdjęcie z adnotacją o modyfikacji.",
+   "tags": [
+    "kate middleton",
+    "pałac",
+    "zdjęcie",
+    "photoshop"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Plama oleju na Bałtyku",
+   "summary_1_sentence": "Karol informuje o nieznanej substancji na powierzchni 61 hektarów w pobliżu naftoportu i żartuje, że to nie jego sprawka.",
+   "tags": [
+    "bałtyk",
+    "zanieczyszczenie",
+    "ekologia",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 296,
+   "title": "Problemy mieszkańców Wilanowa",
+   "summary_1_sentence": "Artykuł z wyborcza.pl o mieszkańcach miasteczka Wilanów, zbulwersowanych zmianą komunikatu domofonu, staje się pretekstem do żartów.",
+   "tags": [
+    "wilanów",
+    "wyborcza",
+    "domofon",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 490,
+   "title": "Szacunek dla czasu w kolejce",
+   "summary_1_sentence": "Prowadzący zgadzają się, że w kawiarni widać, czy ktoś szanuje czas innych, więc długie wahanie w kolejce uznają za sygnał ostrzegawczy.",
+   "tags": [
+    "kolejka",
+    "szacunek",
+    "starbucks",
+    "zachowanie"
+   ]
+  },
+  {
+   "start_seconds": 679,
+   "title": "Dom dziecka zajęty przez sąsiadów",
+   "summary_1_sentence": "Polsat Interwencja opisuje chłopca, który odziedziczył dom po ojcu, ale nie może wejść do środka, bo zajęli go sąsiedzi powołujący się na ustną umowę.",
+   "tags": [
+    "spadek",
+    "prawo",
+    "polsat interwencja",
+    "dom"
+   ]
+  },
+  {
+   "start_seconds": 866,
+   "title": "Blur na dom i plakat z hasłem",
+   "summary_1_sentence": "Prowadzący komentują rozmazanie domu w materiale i śmieją się z plakatu „Rodzina” funkcjonującego jako mem.",
+   "tags": [
+    "blur",
+    "mem",
+    "plakat",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 923,
+   "title": "Ola na deser",
+   "summary_1_sentence": "Na końcu pojawia się krótki fragment z Olą, która prosi, by się nie denerwować.",
+   "tags": [
+    "ola",
+    "pożegnanie",
+    "żarty",
+    "deser"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kate Middleton",
+  "książę William",
+  "książę Harry",
+  "Rafał Trzaskowski",
+  "Paweł",
+  "Grzegorz",
+  "Kamila",
+  "Kacper",
+  "Ola"
+ ],
+ "running_jokes": [
+  "„otwieram lokal” zamiast „otwieram apartament”",
+  "Wilanów jako Los Angeles lub Beverly Hills Warszawy",
+  "Karol z pięcioma palcami u dłoni jako dowód, że żyje",
+  "blur na dom"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 347,
+   "text": "Mieszkańcy bloku w miasteczku Wilanów mają pretensje, że zmieniono nagranie w domofonie."
+  },
+  {
+   "start_seconds": 401,
+   "text": "Wilanów, stary, mieszkasz jak w amerykańskim filmie albo serialu."
+  },
+  {
+   "start_seconds": 866,
+   "text": "Ja nie wierzę, że ludzie kupują go nieironicznie."
+  }
+ ]
+}

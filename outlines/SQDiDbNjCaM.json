@@ -1,0 +1,152 @@
+{
+ "id": "SQDiDbNjCaM",
+ "title": "Jak to jest z tym OZE",
+ "date": "2026-03-16",
+ "duration": 967,
+ "summary": "Poniedziałkowy odcinek zaczyna się od żartów o kolacji z Januszem Palikotem w apartamentowcu, mody na wąsy i widza, który zniknął po anglicyzmach. Prowadzący komentują zapowiedź Czarnka o demontażu paneli fotowoltaicznych i sondaże. Dalej rozmawiają o Asterixie i Obelixie, wywiadzie Channel 5 i siłowni, po czym Włodek prosi o historie seniorów.",
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Wstęp i Palikot",
+   "summary_1_sentence": "Żartobliwy początek odcinka z wyobrażeniem kolacji u Palikota i wódki do pomidora.",
+   "tags": [
+    "wstęp",
+    "palikot",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Fryzura i moda na wąsy",
+   "summary_1_sentence": "Prowadzący komentują fryzurę Karola i uznają, że wąsy są już modą spóźnioną.",
+   "tags": [
+    "wąsy",
+    "moda",
+    "fryzura",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 143,
+   "title": "Płatna kolacja u Janusza Palikota",
+   "summary_1_sentence": "Rozmowa o kolacji dla obserwatorów Palikota w apartamentowcu Kosmopolitan i o tym, czy warto za nią płacić.",
+   "tags": [
+    "palikot",
+    "kolacja",
+    "bankructwo",
+    "mindset"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Widz wyłączający odcinki po anglicyzmach",
+   "summary_1_sentence": "Dochodzenie Matiego w sprawie komentującego, który obiecał wyłączać odcinki po anglicyzmach i zniknął, co kończy się porównaniem do Satoshiego.",
+   "tags": [
+    "anglicyzmy",
+    "komentarze",
+    "satoshi",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Panele fotowoltaiczne i Czarnek",
+   "summary_1_sentence": "Komentarz do zapowiedzi demontażu paneli ze swojego dachu przez Czarnka, dane o stratach górnictwa i sondaż Wirtualnej Polski.",
+   "tags": [
+    "czarnek",
+    "oze",
+    "fotowoltaika",
+    "polityka",
+    "górnictwo"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Asterix i Obelix oraz dygresje",
+   "summary_1_sentence": "Luźna rozmowa o życiu bez polityki, filmie o Asterixie i Obelixie oraz o tym, co jest poza kościołem.",
+   "tags": [
+    "asterix",
+    "film",
+    "dygresje",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 606,
+   "title": "Wywiad Channel 5 z osobą w kryzysie",
+   "summary_1_sentence": "Dyskusja o etyce przeprowadzania wywiadu z kimś w kryzysie zdrowia psychicznego i o formacie Channel 5 Andrew Callaghana.",
+   "tags": [
+    "channel 5",
+    "wywiad",
+    "etyka",
+    "kryzys psychiczny"
+   ]
+  },
+  {
+   "start_seconds": 714,
+   "title": "Siłownia i godziny treningów",
+   "summary_1_sentence": "Prowadzący opowiadają o polowaniu na maszyny na siłowni i o najlepszych porach na trening.",
+   "tags": [
+    "siłownia",
+    "maszyny",
+    "trening",
+    "codzienność"
+   ]
+  },
+  {
+   "start_seconds": 817,
+   "title": "Prośba o historie seniorów",
+   "summary_1_sentence": "Włodek prosi widzów o maile z historiami starszych osób z całej Polski do nowego projektu.",
+   "tags": [
+    "prośba",
+    "seniorzy",
+    "projekt",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 922,
+   "title": "Szkoda Octavia",
+   "summary_1_sentence": "Odcinek kończy się mailowym dowcipem o śmierci Gajusa Oktawiusza i szkodzie Octavii.",
+   "tags": [
+    "dowcip",
+    "octavia",
+    "szkoda",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Janusz Palikot",
+  "Przemysław Czarnek",
+  "Dawid Podsiadło",
+  "Andrew Callaghan",
+  "Satoshi Nakamoto",
+  "Jeffrey Epstein",
+  "Radek",
+  "Kacper",
+  "Mati"
+ ],
+ "running_jokes": [
+  "anglicyzmy i widz, który wyłączył odcinek",
+  "kolacja u Palikota",
+  "szkoda Octavia",
+  "stuprocentowo pewne 'stary' w opowieściach o siłowni"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 168,
+   "text": "Tylko Bóg może mnie sądzić."
+  },
+  {
+   "start_seconds": 305,
+   "text": "To jest jak Satoshi. Ten, co Bitcoina wymyślił i zniknął."
+  },
+  {
+   "start_seconds": 947,
+   "text": "Szkoda Oktavia."
+  }
+ ]
+}

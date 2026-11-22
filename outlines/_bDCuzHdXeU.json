@@ -1,0 +1,93 @@
+{
+ "id": "_bDCuzHdXeU",
+ "title": "Second hand - LS #909",
+ "date": "2014-08-21",
+ "duration": 440,
+ "summary": "Odcinek zaczyna parodia wywiadu śniadaniowego z Karolem jako autorem książki. Potem prowadzący rozmawiają o tym, że ubrania wrzucane do kontenerów trafiają do second handów, a nie do potrzebujących, oraz o kradzieży ubrań z kontenera. Kończą żartami o nazwach takich jak ciuchland i o joystiku.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Parodia programu śniadaniowego",
+   "summary_1_sentence": "Karol i Włodek odgrywają wywiad z autorem książki, rozmawiając o talent show i sztucznych gwiazdach.",
+   "tags": [
+    "parodia",
+    "książka",
+    "talent show",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Stare ciuchy",
+   "summary_1_sentence": "Dyskusja o tym, co robić ze starymi ubraniami i pomysł uciętych spodenek.",
+   "tags": [
+    "ubrania",
+    "ciuchy",
+    "recykling",
+    "pomysły"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Kontenery i second handy",
+   "summary_1_sentence": "Prowadzący tłumaczą, że ubrania z kontenerów trafiają do sklepów z używaną odzieżą, a nie do potrzebujących.",
+   "tags": [
+    "kontenery",
+    "second hand",
+    "ciuchland",
+    "pck"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Rozwalony kontener",
+   "summary_1_sentence": "Anegdota o worku z ubraniami rozerwanym na chodniku i kontenerze rozwalonym łomem.",
+   "tags": [
+    "anegdota",
+    "kontener",
+    "kradzież",
+    "wyprowadzka"
+   ]
+  },
+  {
+   "start_seconds": 349,
+   "title": "Nazwy second hand i joystick",
+   "summary_1_sentence": "Żartobliwa dyskusja o angielskich zapożyczeniach i polskich nazwach typu szmateks czy ciuchland.",
+   "tags": [
+    "język",
+    "nazwy",
+    "joystick",
+    "second hand"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Zakończenie i książka",
+   "summary_1_sentence": "Karol raz jeszcze zachęca do kupna swojej książki jako prezentu dla kogoś, kto nie umie czytać.",
+   "tags": [
+    "książka",
+    "zakończenie",
+    "żarty",
+    "prezent"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Książka Karola z zakładkami i rozdziałem o talent show",
+  "Odcinek odpływa od tematu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 349,
+   "text": "Ciuchy z drugiej ręki. One mogą być z ósmej ręki."
+  },
+  {
+   "start_seconds": 403,
+   "text": "Jak macie kogoś, kto nie potrafi czytać, kupcie mu taką książkę."
+  }
+ ]
+}

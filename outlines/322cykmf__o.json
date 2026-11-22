@@ -1,0 +1,166 @@
+{
+ "id": "322cykmf__o",
+ "title": "Martin Stankiewicz | KWTW wywiady odc. 1",
+ "date": "2016-11-13",
+ "duration": 1024,
+ "summary": "Pierwszy odcinek wywiadów, w którym Karol Paciorek rozmawia z Martinem Stankiewiczem o nagrodzie dla treści sponsorowanych, wizerunku, kryzysie twórczym i o życiu po YouTubie. Druga część to kłótnia o to, kto naprawdę pisze książki YouTuberów, oraz spór o książkę Sekret.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Nagroda i sprzedawanie się",
+   "summary_1_sentence": "Stankiewicz przyznaje, że sporo zarabia na współpracach, ale odrzucił wiele propozycji, które nie pasowały do jego marki.",
+   "tags": [
+    "nagroda",
+    "współprace",
+    "marka",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Wizerunek i depresja",
+   "summary_1_sentence": "Rozmowa o tym, czy śmiech bywa maską, i o niechęci Stankiewicza do publicznego opowiadania o swoich problemach.",
+   "tags": [
+    "wizerunek",
+    "depresja",
+    "internet",
+    "autentyczność"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Książka i związek z Laurą",
+   "summary_1_sentence": "Paciorek chwali fragmenty o związku z Laurą i żartuje, że wszyscy YouTuberzy piszą swoje książki sami.",
+   "tags": [
+    "książka",
+    "laura",
+    "pisanie",
+    "youtuberzy"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Krytyka i stereotypy w komedii",
+   "summary_1_sentence": "Stankiewicz mówi, że lubi krytykę, i chce odejść od humoru opartego na stereotypach w stronę czegoś ambitniejszego.",
+   "tags": [
+    "krytyka",
+    "humor",
+    "stereotypy",
+    "ambicja"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Wyświetlenia i efekt chorągiewki",
+   "summary_1_sentence": "Rozmówcy zastanawiają się, jak statystyki wpływają na twórcę i dlaczego warto iść za głosem serca.",
+   "tags": [
+    "wyświetlenia",
+    "statystyki",
+    "twórczość",
+    "populizm"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Kryzys twórczy",
+   "summary_1_sentence": "Stankiewicz opisuje frustrację z powodu wyczerpania tematów, odcinek o myciu naczyń i bycie niewolnikiem własnego kanału.",
+   "tags": [
+    "kryzys twórczy",
+    "pomysły",
+    "youtube",
+    "frustracja"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Czemu nie zrobić przerwy",
+   "summary_1_sentence": "Przerwa jest ryzykowna, bo widzowie szybko zapominają o twórcy.",
+   "tags": [
+    "przerwa",
+    "algorytm",
+    "widzowie",
+    "presja"
+   ]
+  },
+  {
+   "start_seconds": 395,
+   "title": "Co po YouTubie",
+   "summary_1_sentence": "Porównanie kariery YouTubera do kariery piłkarza i rozważania o montażu lub szkole filmowej.",
+   "tags": [
+    "kariera",
+    "przyszłość",
+    "film",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Pieniądze z YouTube'a",
+   "summary_1_sentence": "Obaj uważają, że nie ma co ukrywać zarobków, choć pieniądze nie dają im satysfakcji ani spełnienia.",
+   "tags": [
+    "zarobki",
+    "pieniądze",
+    "szczerość",
+    "satysfakcja"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Po co YouTuberzy piszą książki",
+   "summary_1_sentence": "Spór o to, czy autorzy sami piszą książki, jaki udział ma redakcja i czy to jeszcze pisanie, czy produkt książkowy.",
+   "tags": [
+    "książki",
+    "redakcja",
+    "pisanie",
+    "wydawnictwo"
+   ]
+  },
+  {
+   "start_seconds": 814,
+   "title": "Spór o Sekret",
+   "summary_1_sentence": "Paciorek krytykuje pozytywne podejście Stankiewicza do książki Sekret, a on broni jej jako motywacji dla osób na dnie.",
+   "tags": [
+    "sekret",
+    "motywacja",
+    "krytyka",
+    "bullshit"
+   ]
+  },
+  {
+   "start_seconds": 969,
+   "title": "Trasa i zakończenie",
+   "summary_1_sentence": "Rozmowa kończy się żartami o trasie promującej książkę i braku występu w Krakowie.",
+   "tags": [
+    "trasa",
+    "kraków",
+    "zakończenie",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Martin Stankiewicz",
+  "Karol Paciorek",
+  "Laura",
+  "Paulina Mikuła"
+ ],
+ "running_jokes": [
+  "Wszyscy YouTuberzy piszą sami książki",
+  "Gołębie w Krakowie",
+  "Kiwaj kiwaj podczas komplementów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 107,
+   "text": "Wszyscy YouTuberzy piszą sami książki."
+  },
+  {
+   "start_seconds": 290,
+   "text": "Jestem niewolnikiem własnego kanału."
+  },
+  {
+   "start_seconds": 395,
+   "text": "YouTuber to jest kariera piłkarza."
+  }
+ ]
+}

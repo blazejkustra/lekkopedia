@@ -1,0 +1,87 @@
+{
+ "id": "OsnegLXT4Iw",
+ "title": "Złoto za kilogramy - LS #987",
+ "date": "2014-12-09",
+ "duration": 285,
+ "summary": "Prowadzący żartują o festiwalu Orange i zdjęciach z występu, a potem omawiają akcję w Dubaju, gdzie płaci się złotem za zrzucone kilogramy. Proponują polską wersję z cebulą, rozmawiają o niebezpieczeństwie szybkiego chudnięcia i noworocznych postanowieniach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ciemna Warszawa",
+   "summary_1_sentence": "Krótki wstęp o oświetleniu w studiu.",
+   "tags": [
+    "studio",
+    "warszawa",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Orange i FM Group",
+   "summary_1_sentence": "Żartobliwe prezentowanie zdjęć ze sceny festiwalu jako sukcesu firmy MLM.",
+   "tags": [
+    "orange",
+    "fm group",
+    "mlm",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Złoto za schudnięcie w Dubaju",
+   "summary_1_sentence": "Akcja w Dubaju nagradza złotem za każdy zrzucony kilogram, a artykuł o niej krążył od lipca.",
+   "tags": [
+    "dubaj",
+    "otyłość",
+    "złoto"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Polska wersja z cebulą",
+   "summary_1_sentence": "Pomysł nagradzania kilogramów kilogramami cebuli, pomidorów albo jabłek.",
+   "tags": [
+    "cebula",
+    "pomysł",
+    "hanna gronkiewicz-waltz"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Lekarze ostrzegają",
+   "summary_1_sentence": "Szybkie chudnięcie dla nagrody nie zmienia nawyków i może zaszkodzić.",
+   "tags": [
+    "lekarze",
+    "dieta",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Rekordy i noworoczne postanowienia",
+   "summary_1_sentence": "Przykłady drastycznego chudnięcia i żart o siłowniach w styczniu.",
+   "tags": [
+    "siłownia",
+    "nowy rok",
+    "chudnięcie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Hanna Gronkiewicz-Waltz"
+ ],
+ "running_jokes": [
+  "FM Group i MLM jako żart o festiwalu Orange",
+  "Cebula jako polska waluta nagród"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 140,
+   "text": "Za każdy zrzucony kilogram ciała dawać kilogram cebuli, będzie i polsko, i zdrowo."
+  },
+  {
+   "start_seconds": 239,
+   "text": "31 grudnia siłownie puste, 1 stycznia siłownie pełne, 2 stycznia siłownie puste."
+  }
+ ]
+}

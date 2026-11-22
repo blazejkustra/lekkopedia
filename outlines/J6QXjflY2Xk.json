@@ -1,0 +1,99 @@
+{
+ "id": "J6QXjflY2Xk",
+ "title": "Włodek był na wakacjach",
+ "date": "2026-05-15",
+ "duration": 817,
+ "summary": "Karol opowiada o artystce Murphy Campbell, której twórczość skopiowano przez AI i zgłoszono roszczenie praw autorskich. Włodek relacjonuje majówkę we Włoszech: domek z mrówkami, kemping pełen Polaków i podróż z licznymi postojami. Na koniec rozmawiają o gali Fryderyków we Wrocławiu i o prowadzącym Jasinie Rykale.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Rejs po Adriatyku",
+   "summary_1_sentence": "Prowadzący żartobliwie zapraszają na wycieczkę z Lekko Stronniczymi po Adriatyku za 4000 zł tygodniowo.",
+   "tags": [
+    "żarty",
+    "wycieczka",
+    "adriatyk",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 40,
+   "title": "Murphy Campbell i AI",
+   "summary_1_sentence": "Karol opowiada o folkowej artystce, której piosenki skopiowano przez AI, a potem zgłoszono do nich roszczenie praw autorskich przeciwko niej samej.",
+   "tags": [
+    "ai",
+    "murphy campbell",
+    "prawa autorskie",
+    "spotify",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Majówka we Włoszech",
+   "summary_1_sentence": "Włodek opowiada o domku pełnym mrówek, wymianie na lepszy domek i kempingu, na którym wszędzie słychać było polski.",
+   "tags": [
+    "włochy",
+    "kemping",
+    "wakacje",
+    "polacy",
+    "mrówki"
+   ]
+  },
+  {
+   "start_seconds": 379,
+   "title": "Podróż z postojami",
+   "summary_1_sentence": "Rozmawiają o spokojnej jeździe z wieloma przystankami, wolnym tempie auta, noclegu w Wiedniu i płaceniu na dobrą wolę.",
+   "tags": [
+    "podróż",
+    "autostrada",
+    "wiedeń",
+    "postoje",
+    "prędkość"
+   ]
+  },
+  {
+   "start_seconds": 532,
+   "title": "Fryderyki i Jasin Rykała",
+   "summary_1_sentence": "Czytają mail o gali muzyki klasycznej Fryderyk Festival we Wrocławiu, którą prowadził Jasin Rykała, a on sam dziękuje w nagraniu.",
+   "tags": [
+    "fryderyki",
+    "wrocław",
+    "jasin rykała",
+    "gala",
+    "muzyka klasyczna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Murphy Campbell",
+  "sombr",
+  "Monika",
+  "Karolina",
+  "Jasin Rykała",
+  "Katarzyna Sanocka",
+  "Andrzej Panufnik"
+ ],
+ "running_jokes": [
+  "„Znowu AI”",
+  "Mrówki w domku",
+  "Polacy na każdym kempingu",
+  "i wszystko jasne"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 92,
+   "text": "Pani Campbell tworzy muzykę i roboty powiedziały: hej, kradniesz naszą muzykę."
+  },
+  {
+   "start_seconds": 354,
+   "text": "Czułem się, jakbym nigdy nie wyjechał z Polski."
+  },
+  {
+   "start_seconds": 735,
+   "text": "Złośliwość rzeczy martwych polega na tym, że może coś się stać."
+  }
+ ]
+}

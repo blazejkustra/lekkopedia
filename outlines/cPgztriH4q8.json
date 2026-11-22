@@ -1,0 +1,55 @@
+{
+ "id": "cPgztriH4q8",
+ "title": "Podryw - LS #683",
+ "date": "2013-10-09",
+ "duration": 249,
+ "summary": "Prowadzący komentują film z Instagrama, w którym mężczyzna podrywa dziewczynę ze Starbucksa, oraz prowokację Philipa Heisera na Fashion Week. Zastanawiają się, ile osób dało się nabrać.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Podryw ze Starbucksa na Instagramie",
+   "summary_1_sentence": "Mężczyzna po zdobyciu numeru nagrał wideo dla dziewczyny, która uznała je za zabawne.",
+   "tags": [
+    "podryw",
+    "starbucks",
+    "instagram",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Prowokacja Philipa Heisera na Fashion Week",
+   "summary_1_sentence": "Philip Heiser, wzorując się na Jimmym Kimmelu, pytał blogerów o nieistniejący duet i wielu dało się nabrać.",
+   "tags": [
+    "heiser",
+    "fashion week",
+    "prowokacja",
+    "blogerzy"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Zapowiedź odcinka do kina o Grawitacji i pożegnanie.",
+   "tags": [
+    "grawitacja",
+    "zakonczenie",
+    "do kina"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Philip Heiser",
+  "Jimmy Kimmel",
+  "Drake"
+ ],
+ "running_jokes": [
+  "Wysoka grzywka bohatera wideo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 87,
+   "text": "Ja się nie śmieję z ludzi, memów."
+  }
+ ]
+}

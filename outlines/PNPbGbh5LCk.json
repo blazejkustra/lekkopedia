@@ -1,0 +1,104 @@
+{
+ "id": "PNPbGbh5LCk",
+ "title": "Zastanów się czy na pewno chcesz to oglądać",
+ "date": "2026-03-26",
+ "duration": 846,
+ "summary": "W czwartkowym odcinku prowadzący żartują z żartu 'that's what she said' i z nazwy Włodarol, a potem komentują DLSS 5 od Nvidii, która przerabia twarze w grach przy pomocy AI. Rozmawiają też o GTA 6, telewizji Silver TV, generatorze losowych tematów i mailu o BMW X6 z Katowic.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Żart i nazwa Włodarol",
+   "summary_1_sentence": "Odcinek zaczyna się od historii z czytnikiem kart i żartem, po czym prowadzący wymyślają, czym mogłaby być firma Włodarol.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "włodarol",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Nvidia DLSS 5 i AI w grach",
+   "summary_1_sentence": "Omawiają artykuł CD Action o DLSS 5 i porównują twarze w grach z AI i bez niego, uznając, że całość wygląda 'AI-owo'.",
+   "tags": [
+    "nvidia",
+    "dlss",
+    "ai",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Grafika kontra fabuła i GTA 6",
+   "summary_1_sentence": "Karol narzeka, że gry skupiają się na grafice, a potem rozmawiają o premierze GTA 6 i o tym, jak to wpłynie na nagrania.",
+   "tags": [
+    "gta 6",
+    "grafika",
+    "fabuła",
+    "premiera"
+   ]
+  },
+  {
+   "start_seconds": 426,
+   "title": "Silver TV i sposoby na poprawę nastroju",
+   "summary_1_sentence": "Oglądają fragmenty telewizji dla seniorów z poradami o radości i oddechu, i uznają, że takie programy mogą komuś pomóc.",
+   "tags": [
+    "silver tv",
+    "seniorzy",
+    "nastrój",
+    "oddychanie"
+   ]
+  },
+  {
+   "start_seconds": 636,
+   "title": "Generator losowych tematów",
+   "summary_1_sentence": "Włodek ćwiczy improwizację na wylosowany temat baterii w pilocie, a prowadzący polecają stronę osobom chcącym trenować rozmowę.",
+   "tags": [
+    "generator tematów",
+    "przemawianie",
+    "baterie",
+    "ćwiczenie"
+   ]
+  },
+  {
+   "start_seconds": 767,
+   "title": "Mail o BMW X6 z Katowic",
+   "summary_1_sentence": "Dawid przesyła zdjęcie krzywo zaparkowanego BMW X6 oraz przypomina o ilustracji 'szczur się nie przeciśnie'.",
+   "tags": [
+    "mail",
+    "bmw",
+    "parkowanie",
+    "szczur"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Ola",
+  "Dawid",
+  "Virgil van Dijk",
+  "Andrew Huberman",
+  "Wojciech Fibak"
+ ],
+ "running_jokes": [
+  "Magiczna kula, która ocenia, czy odcinek będzie śmieszny",
+  "Dokuczanie kierowcom BMW",
+  "Szczur się nie przeciśnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 289,
+   "text": "To nie jest tak, że to wygląda jak film, tylko to wygląda AI-owo."
+  },
+  {
+   "start_seconds": 62,
+   "text": "Włodarol brzmi jak polska firma założona w latach 90, zajmująca się coś z wodociągami."
+  },
+  {
+   "start_seconds": 835,
+   "text": "Szczur się nie przeciśnie."
+  }
+ ]
+}

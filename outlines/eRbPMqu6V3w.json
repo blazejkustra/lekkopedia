@@ -1,0 +1,107 @@
+{
+ "id": "eRbPMqu6V3w",
+ "title": "Po wysłuchaniu tej historii już nic nie będzie takie samo - Lekko Stronniczy 1564",
+ "date": "2021-09-30",
+ "duration": 970,
+ "summary": "Karol opowiada o swojej pierwszej przygodzie z internetem u brata. Dalej są przystanek Matki Bożej Fatimskiej Curie w Tarnowie, sprostowanie widzów o odporności i oporności oraz film Fatima. Druga połowa to dyskusja o słowach posłanki o starych drzewach i o mapach wycinek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Powitanie widzów i żarty z udziałem psa.",
+   "tags": [
+    "wstęp",
+    "pies",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Pierwszy internet u brata",
+   "summary_1_sentence": "Karol opowiada o pierwszym kontakcie z internetem i niezręcznej historii z kontem mailowym brata.",
+   "tags": [
+    "internet",
+    "historia",
+    "brat",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Przystanek Fatimskiej Curie",
+   "summary_1_sentence": "Omówienie przystanku w Tarnowie i poprawnej pisowni nazwiska Marii Skłodowskiej-Curie.",
+   "tags": [
+    "tarnów",
+    "przystanek",
+    "curie",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Odporność i oporność",
+   "summary_1_sentence": "Czytanie sprostowania widzów o różnicy między odpornością organizmu a opornością bakterii.",
+   "tags": [
+    "antybiotyki",
+    "odporność",
+    "oporność",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 529,
+   "title": "Film Fatima",
+   "summary_1_sentence": "Rozmowa o filmie Fatima i cudzie słońca oraz o rzetelności źródeł.",
+   "tags": [
+    "fatima",
+    "film",
+    "cud słońca",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 606,
+   "title": "Posłanka o starych drzewach",
+   "summary_1_sentence": "Omówienie wypowiedzi posłanki o tym, że stare drzewa nie produkują tlenu.",
+   "tags": [
+    "drzewa",
+    "sejm",
+    "tlen",
+    "ekologia"
+   ]
+  },
+  {
+   "start_seconds": 770,
+   "title": "Mapy wycinek",
+   "summary_1_sentence": "Rozmowa o zdjęciach satelitarnych pokazujących wycinki lasu i wątpliwościach co do ich interpretacji.",
+   "tags": [
+    "lasy",
+    "wycinki",
+    "mapa",
+    "satelita"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Maria Skłodowska-Curie",
+  "Maria Kurowska",
+  "Karaczun",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Sprostowania od widzów i poprawianie błędów prowadzących",
+  "Żarty z pisowni nazwiska Skłodowska-Curie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 477,
+   "text": "Odporność to zdolność organizmu do walki z patogenami, a oporność to mechanizm bakterii przeciw antybiotykowi."
+  },
+  {
+   "start_seconds": 606,
+   "text": "Wytłumacz nam wszystkim, po co ścinać stare drzewa."
+  }
+ ]
+}

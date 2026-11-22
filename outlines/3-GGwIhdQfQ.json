@@ -1,0 +1,45 @@
+{
+ "id": "3-GGwIhdQfQ",
+ "title": "Relacja z wyjazdu do Maroka",
+ "date": "2013-10-29",
+ "duration": 139,
+ "summary": "Fragmentaryczna relacja z wyjazdu do Maroka. Widać Starą Medynę i spacery po mieście oraz wymianę walut.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Przygoda w Maroku i Coca-Cola",
+   "summary_1_sentence": "Krótki fragment początkowy z napisami o Coca-Coli.",
+   "tags": [
+    "maroko",
+    "coca cola",
+    "relacja"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "W medynie, czyli Starym Mieście",
+   "summary_1_sentence": "Prowadzący pokazują spacer po medynie i zwracają się do Heleny.",
+   "tags": [
+    "medyna",
+    "stare miasto",
+    "helena"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Wymiana pieniędzy i zwiedzanie",
+   "summary_1_sentence": "Karol idzie zwiedzać, a w napisach pada kurs dirhama w przeliczeniu na złotówki.",
+   "tags": [
+    "dirham",
+    "pieniadze",
+    "zwiedzanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Helena",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [],
+ "quotes": []
+}

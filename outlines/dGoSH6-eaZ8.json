@@ -1,0 +1,92 @@
+{
+ "id": "dGoSH6-eaZ8",
+ "title": "Jak poprawnie wymawiać nazwy win? - Lekko Stronniczy 1535",
+ "date": "2021-08-20",
+ "duration": 936,
+ "summary": "Prowadzący przeglądają mapę klasyków internetu z polskimi memami i nagraniami. Potem omawiają francuskich hakerów i fałszywe certyfikaty szczepień, a w międzyczasie spierają się o wymowę słów takich jak filet i TVN Style. Na koniec żartują o kodzie do Windowsa XP.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i zmęczenie po nagraniach",
+   "summary_1_sentence": "Początek odcinka to luźna rozmowa o zmęczeniu, wstawaniu na nagranie i pomyłkach.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "odpowiedzialność"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Mapa klasyków internetu",
+   "summary_1_sentence": "Oglądają mapę Polski z naniesionymi znanymi filmikami i memami, takimi jak Ivona, stodoły i kontrolka w Alfie.",
+   "tags": [
+    "memy",
+    "internet",
+    "mapa",
+    "klasyki"
+   ]
+  },
+  {
+   "start_seconds": 553,
+   "title": "Francja: hakerzy i fałszywe certyfikaty",
+   "summary_1_sentence": "Omawiają ustawę o przepustkach zdrowotnych i włamania na konta lekarzy, którzy wystawiali fałszywe certyfikaty szczepień.",
+   "tags": [
+    "francja",
+    "certyfikaty",
+    "szczepienia",
+    "haker"
+   ]
+  },
+  {
+   "start_seconds": 672,
+   "title": "Ryba filet i TVN Style",
+   "summary_1_sentence": "Rozmawiają o pomyleniu Bordeaux z bordo, o ulubionej rybie filet oraz o poprawnej wymowie TVN Style.",
+   "tags": [
+    "ryby",
+    "tvn style",
+    "wymowa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 805,
+   "title": "Sprzedaż fałszywych kodów QR",
+   "summary_1_sentence": "Wracają do tematu pracowników ośrodków szczepień, którzy sprzedawali fałszywe kody, i zastanawiają się, jak działa weryfikacja.",
+   "tags": [
+    "kod qr",
+    "szczepienia",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 857,
+   "title": "Klucz do Windowsa XP",
+   "summary_1_sentence": "Żartują o starym kluczu do Windowsa XP i o potrzebie wirtualnej maszyny do starego programu.",
+   "tags": [
+    "windows",
+    "technologia",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Emmanuel Macron"
+ ],
+ "running_jokes": [
+  "Moja ulubiona ryba filet",
+  "Wymowa TVN Style",
+  "Wstawanie na nagranie jako sprawa odpowiedzialności"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 805,
+   "text": "Moja ulubiona ryba filet."
+  },
+  {
+   "start_seconds": 55,
+   "text": "Na tym polega odpowiedzialność, trzeba wstawać."
+  }
+ ]
+}

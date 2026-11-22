@@ -1,0 +1,89 @@
+{
+ "id": "M9JxyBELm54",
+ "title": "PKP - LS #110",
+ "date": "2011-07-28",
+ "duration": 379,
+ "summary": "Prowadzący zaczynają od grupy o dużych męskich koszulkach, po czym komentują wakacyjne statystyki bezrobocia i porzeczki. Druga część dotyczy PKP: przepełnionych pociągów, sprzedaży biletów na te same miejsca i okienkowych absurdów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Za duże męskie koszulki",
+   "summary_1_sentence": "Grupa na Facebooku o dziewczynach w za dużych męskich koszulkach i swobodnym stylu.",
+   "tags": [
+    "koszulki",
+    "dziewczyny",
+    "grupa",
+    "styl"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Wakacyjne bezrobocie",
+   "summary_1_sentence": "Prowadzący kpią z optymistycznych statystyk, które rosną dzięki pracom sezonowym.",
+   "tags": [
+    "bezrobocie",
+    "statystyki",
+    "wakacje",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Porzeczki i iPady",
+   "summary_1_sentence": "Żarty o zbieraniu owoców, żeby kupić sprzęt Apple.",
+   "tags": [
+    "porzeczki",
+    "ipad",
+    "apple",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Seriale i House",
+   "summary_1_sentence": "Krótka dygresja o oglądaniu serialu House i anegdocie kolegi studenta medycyny.",
+   "tags": [
+    "house",
+    "seriale",
+    "medycyna",
+    "bartek"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Bunt w PKP",
+   "summary_1_sentence": "Pociąg z Krakowa do Kołobrzegu, sprzedaż dwa razy więcej biletów niż miejsc i skecz przy okienku.",
+   "tags": [
+    "pkp",
+    "bilety",
+    "pociąg",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bartek",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia na koniec",
+  "Żarty o PKP",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "W Polsce bezrobocie maleje jak co roku w wakacje."
+  },
+  {
+   "start_seconds": 259,
+   "text": "PKP sprzedaje dwa razy więcej miejsc, bo nie ma systemu koordynowania sprzedaży biletów."
+  },
+  {
+   "start_seconds": 313,
+   "text": "Nie jedźcie z Krakowa do Kołobrzegu."
+  }
+ ]
+}

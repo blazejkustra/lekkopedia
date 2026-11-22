@@ -1,0 +1,83 @@
+{
+ "id": "h4wSjlKDQao",
+ "title": "Żyć wiecznie - LS #238",
+ "date": "2012-01-25",
+ "duration": 377,
+ "summary": "Odcinek zaczyna się od parodii reklamy preparatu \"alkohol\", który rzekomo podwaja długość życia, i od badań, według których alkohol wydłuża życie nicieni. W drugiej części prowadzący komentują nominacje do Oscarów, w tym nominację dla Agnieszki Holland.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Reklama preparatu alkohol",
+   "summary_1_sentence": "Parodia reklamy, w której alkohol miałby podwajać długość życia.",
+   "tags": [
+    "reklama",
+    "alkohol",
+    "parodia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Badanie o alkoholu i nicieniach",
+   "summary_1_sentence": "Alkohol przedłuża życie dwukrotnie, ale tylko u nicieni, co prowadzący komentują z ironią.",
+   "tags": [
+    "alkohol",
+    "badania",
+    "nicienie",
+    "nagłówki"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Grupa na Facebooku i pani Kasia",
+   "summary_1_sentence": "Żartują o sąsiadach wychodzących na papierosa i o roli pani Kasi.",
+   "tags": [
+    "pani kasia",
+    "facebook",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 202,
+   "title": "Nominacje do Oscarów",
+   "summary_1_sentence": "Omawiają nominacje, w tym Agnieszki Holland, i pytają, dlaczego Ryan Gosling ich nie dostał.",
+   "tags": [
+    "oscary",
+    "nominacje",
+    "film",
+    "agnieszka holland"
+   ]
+  },
+  {
+   "start_seconds": 281,
+   "title": "Dziewczyna z tatuażem i typy widzów",
+   "summary_1_sentence": "Rozmawiają o filmie Finchera, powtórnym oglądaniu filmów i pytają widzów o typy na Oscary.",
+   "tags": [
+    "fincher",
+    "dziewczyna z tatuażem",
+    "oscary",
+    "twitter"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Agnieszka Holland",
+  "Ryan Gosling",
+  "Martin Scorsese",
+  "David Fincher"
+ ],
+ "running_jokes": [
+  "alkohol jako preparat na długie życie",
+  "Ryan Gosling",
+  "Włodek jako DJ Hubertus"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Alkohol, alkohol, alkohol. Wlewasz i żyjesz dwa razy dłużej."
+  }
+ ]
+}

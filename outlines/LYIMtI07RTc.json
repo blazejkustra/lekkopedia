@@ -1,0 +1,130 @@
+{
+ "id": "LYIMtI07RTc",
+ "title": "Zniszczą dobre boisko",
+ "date": "2024-07-03",
+ "duration": 875,
+ "summary": "Odcinek środowy zaczyna się od festiwalu z udziałem Beaty Kozidrak i jej wyroku za jazdę po pijanemu, a potem zajmuje się sądem, który nakazał likwidację boiska w Poznaniu. Dalej pojawiają się Pudzianowski na dworcu, Euro 2024, odpadnięcie Polski i ligowe żarty o Ekstraklasie, a na koniec mem Nadszedł dzień dzisiejszy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i powrót intro",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek, żartują o starym intro i o tym, że święta zbliżają się szybciej niż lato.",
+   "tags": [
+    "wstęp",
+    "intro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Festiwal Kozidrak i wyrok za jazdę po pijanemu",
+   "summary_1_sentence": "Omawiają wyrok dla Beaty Kozidrak z sierpnia 2022 roku i uwagi Jana Śpiewaka, że sąd traktuje znanych wyjątkowo ulgowo.",
+   "tags": [
+    "kozidrak",
+    "wyrok",
+    "festiwal",
+    "jan śpiewak"
+   ]
+  },
+  {
+   "start_seconds": 162,
+   "title": "Boisko w Poznaniu",
+   "summary_1_sentence": "Komentują wyrok nakazujący likwidację boiska z budżetu obywatelskiego po skardze na hałas i zastanawiają się, jak to wpływa na sąsiedztwo.",
+   "tags": [
+    "poznań",
+    "boisko",
+    "hałas",
+    "sąd",
+    "budżet obywatelski"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Biblioteka i Moniczka",
+   "summary_1_sentence": "Włodek opowiada, że do biblioteki poszedł tylko raz, bo prosiła o to Monika, w której był wtedy zakochany.",
+   "tags": [
+    "biblioteka",
+    "monika",
+    "wspomnienia",
+    "uniwersytet"
+   ]
+  },
+  {
+   "start_seconds": 424,
+   "title": "Pudzianowski w pociągu na Euro",
+   "summary_1_sentence": "Wspominają zapowiedź podróży Pudzianowskiego pociągiem na mecz i to, że wysiadł w Warszawie Zachodniej.",
+   "tags": [
+    "pudzianowski",
+    "euro 2024",
+    "pociąg",
+    "pkp"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Polska odpada z Euro 2024",
+   "summary_1_sentence": "Żartują, że polska reprezentacja pokazała najlepszą radę na imprezy: przyjść ostatni i wyjść pierwszy, oraz rozmawiają o wychodzeniu po angielsku.",
+   "tags": [
+    "euro 2024",
+    "reprezentacja",
+    "imprezy",
+    "gruzja"
+   ]
+  },
+  {
+   "start_seconds": 610,
+   "title": "Ekstraklasa i Puszcza Niepołomice",
+   "summary_1_sentence": "Dyskutują o Ekstraklasie i o utrzymaniu się Puszczy Niepołomice oraz oglądają kanalplusowe klipy z przymrużeniem oka.",
+   "tags": [
+    "ekstraklasa",
+    "puszcza",
+    "liga",
+    "kanał plus"
+   ]
+  },
+  {
+   "start_seconds": 766,
+   "title": "Nadszedł dzień dzisiejszy",
+   "summary_1_sentence": "Wspominają mem z wypowiedzią Kamila Grosickiego, który zakończył karierę reprezentacyjną, i podsumowują Polskę na euro.",
+   "tags": [
+    "grosicki",
+    "mem",
+    "euro 2024",
+    "reprezentacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Beata Kozidrak",
+  "Jan Śpiewak",
+  "Mariusz Pudzianowski",
+  "Kamil Grosicki",
+  "Robert Lewandowski",
+  "Cristiano Ronaldo",
+  "Kylian Mbappé",
+  "Ola",
+  "Monika",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Nie można krytykować prawomocnych wyroków sądu",
+  "Nadszedł dzień dzisiejszy",
+  "Najlepsza liga świata, czyli Ekstraklasa",
+  "Przychodzisz ostatni, wychodzisz pierwszy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 188,
+   "text": "Wyrok w imieniu Rzeczypospolitej Polskiej: nie można grać w piłkę na boisku."
+  },
+  {
+   "start_seconds": 532,
+   "text": "Przychodzisz ostatni i wychodzisz jako pierwszy."
+  },
+  {
+   "start_seconds": 766,
+   "text": "Nadszedł dzień dzisiejszy."
+  }
+ ]
+}

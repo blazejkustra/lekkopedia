@@ -1,0 +1,101 @@
+{
+ "id": "CbsyVX6hzVU",
+ "title": "Puchwa - LS #138",
+ "date": "2011-09-07",
+ "duration": 342,
+ "summary": "Środowy odcinek zaczyna się od zaproszenia na piwo w krakowskim House of Beer 17 września. Dalej prowadzący omawiają mobbing w pracy, blogerkę narzekającą na zniewieściałych facetów i Natasza Urbańską w Tańcu z gwiazdami. Kończą grupą na Facebooku o zapominaniu żelazka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piwo w Krakowie w House of Beer",
+   "summary_1_sentence": "Zapraszają krakowskich widzów na spotkanie 17 września o 18:00 w House of Beer.",
+   "tags": [
+    "kraków",
+    "piwo",
+    "spotkanie",
+    "ogłoszenie"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Mobbing w pracy",
+   "summary_1_sentence": "Komentują statystyki zgłoszeń mobbingu do Państwowej Inspekcji Pracy i żartują ze zgłoszeń od mężczyzn.",
+   "tags": [
+    "mobbing",
+    "praca",
+    "statystyki",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Polska jesień",
+   "summary_1_sentence": "Żartują o złotych liściach i wczesnej jesieni, po czym przechodzą do tematu mężczyzn.",
+   "tags": [
+    "jesień",
+    "pogoda",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Faceci to ciapy według blogerki",
+   "summary_1_sentence": "Odpowiadają na wpis blogerki twierdzącej, że mężczyźni stali się zniewieściali, i pytają dziewczyny, czy ich facet to ciapa.",
+   "tags": [
+    "faceci",
+    "blog",
+    "stereotypy",
+    "męskość"
+   ]
+  },
+  {
+   "start_seconds": 296,
+   "title": "Natasza Urbańska i Taniec z gwiazdami",
+   "summary_1_sentence": "Komentują udział Nataszy Urbańskiej w programie tanecznym i jej występ w Stanach.",
+   "tags": [
+    "taniec z gwiazdami",
+    "natasza urbańska",
+    "telewizja",
+    "taniec"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Grupa na Facebooku: żelazko",
+   "summary_1_sentence": "Kończą odcinek grupą o wrażeniu zapomnienia żelazka przy wyjeździe.",
+   "tags": [
+    "facebook",
+    "grupa na dziś",
+    "zakończenie",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Natasza Urbańska",
+  "Janusz Józefowicz"
+ ],
+ "running_jokes": [
+  "Grupa na Facebooku na dziś",
+  "Pani Kasia jako gość",
+  "Zgłoszenia z SMS-em na Taniec z gwiazdami",
+  "Piękne dziewczyny z polibudy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 270,
+   "text": "Ja chciałem się dowiedzieć zupełnie serio: czy wasz facet to ciapa?"
+  },
+  {
+   "start_seconds": 215,
+   "text": "Nawet nie mówimy już, że wszystkie kobiety z polibudy są brzydkie."
+  },
+  {
+   "start_seconds": 296,
+   "text": "Związek z Józefowiczem nie gwarantuje dobrej prezencji w telewizji."
+  }
+ ]
+}

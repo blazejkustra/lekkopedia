@@ -1,0 +1,85 @@
+{
+ "id": "AmZnipFptxI",
+ "title": "Wykrywacz emocji w Soczi - LS #777",
+ "date": "2014-02-18",
+ "duration": 264,
+ "summary": "Prowadzący omawiają system wykrywania emocji w bramkach w Soczi i inne wpadki Rosjan. Dalej mowa o badaniu telefonów komórkowych a nowotworami i o niebezpieczeństwach nadmiernego monitorowania emocji.",
+ "topics": [
+  {
+   "start_seconds": 16,
+   "title": "Wykrywacz emocji w Soczi",
+   "summary_1_sentence": "Rosyjska firma opracowała bramki, które analizują mimikę twarzy i emocje wchodzących.",
+   "tags": [
+    "soczi",
+    "elsys",
+    "bramki",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 42,
+   "title": "Igrzyska Putina i bezpieczeństwo",
+   "summary_1_sentence": "Prowadzący żartują z organizacji igrzysk, śniegu przy 18 stopniach i licznych policjantów.",
+   "tags": [
+    "putin",
+    "soczi",
+    "śnieg",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 95,
+   "title": "Jak działa vibraimage",
+   "summary_1_sentence": "Technologia mierzy drgania mięśni głowy i szyi i ma wyłapywać złe zamiary.",
+   "tags": [
+    "vibraimage",
+    "bramki",
+    "technologia",
+    "lotniska"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "Telefony komórkowe a rak",
+   "summary_1_sentence": "Brytyjskie badanie z 11 lat uznało telefony za bezpieczne, co prowadzący komentują sceptycznie.",
+   "tags": [
+    "telefony",
+    "rak",
+    "badania",
+    "tytoń"
+   ]
+  },
+  {
+   "start_seconds": 197,
+   "title": "Ryzyko zatrzymania za nerwy",
+   "summary_1_sentence": "Prowadzą rozmowę o tym, co się stanie, gdy ktoś zostanie zatrzymany tylko dlatego, że był zdenerwowany.",
+   "tags": [
+    "prywatność",
+    "eutanazja emocjonalna",
+    "przyszłość",
+    "kontrola"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Władimir Putin",
+  "Kamil Stoch",
+  "Simon Ammann"
+ ],
+ "running_jokes": [
+  "Rosjanie mają tyle złotych medali co Polacy",
+  "Pigułki na spokój i zero złości"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 197,
+   "text": "Dążymy do spokoju, do pełnej eutanazji emocjonalnej."
+  },
+  {
+   "start_seconds": 146,
+   "text": "Przeczytaliśmy też, że telefon komórkowy nie powoduje nowotworów."
+  }
+ ]
+}

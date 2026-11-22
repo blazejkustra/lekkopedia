@@ -1,0 +1,119 @@
+{
+ "id": "2WzfDbB_iR4",
+ "title": "Ale debil! - LS #418",
+ "date": "2012-10-03",
+ "duration": 458,
+ "summary": "Prowadzący tłumaczą, dlaczego śpiewają na początku odcinków, i wspominają jak kręcili materiał pod plakatami Jerzego Połomskiego. Dalej komentują grecką budowę toru Formuły 1, Bogusława Lindę w reklamie i to, dlaczego reklamy dla starszych są drewniane, a oglądanie ich programu przyjemne.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Śpiewany początek",
+   "summary_1_sentence": "Karol i Włodek zaczynają odcinek piosenką „Czekolada” Jerzego Połomskiego w parodii ich własnej czołówki.",
+   "tags": [
+    "śpiew",
+    "intro",
+    "połomski",
+    "czekolada"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Dlaczego ludzie lubią oglądać wygłupy",
+   "summary_1_sentence": "Rozmowa o tym, że ludzie lubią oglądać kogoś głupszego od siebie, i że łatwo być cwaniakiem przed kamerą.",
+   "tags": [
+    "wygłupy",
+    "kamera",
+    "widzowie",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Jerzy Połomski pod filharmonią",
+   "summary_1_sentence": "Wspomnienie kręcenia materiału pod filharmonią, na której wisiały plakaty z okazji 55-lecia pracy Jerzego Połomskiego na estradzie.",
+   "tags": [
+    "jerzy połomski",
+    "filharmonia",
+    "plakaty",
+    "wspomnienie"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Bogate dzieciaki i delfiny",
+   "summary_1_sentence": "Oglądanie bogatych dzieci Instagramu, żarty o delfinach i losowy fakt o Supermanie, który w pierwszych komiksach nie latał.",
+   "tags": [
+    "bogate dzieci",
+    "delfiny",
+    "losowy fakt",
+    "superman"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Grecja buduje tor Formuły 1",
+   "summary_1_sentence": "Kpiny z tego, że bankrutująca Grecja buduje tor Formuły 1 za 100 milionów euro, a unijne pieniądze zostały „należycie zużyte”.",
+   "tags": [
+    "grecja",
+    "formuła 1",
+    "unia europejska",
+    "kryzys"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Bogusław Linda w reklamie",
+   "summary_1_sentence": "Komentarz do oburzenia na występ Bogusława Lindy w reklamie herbaty i do tego, że ludzie mają utrwalone skojarzenia z gwiazdami.",
+   "tags": [
+    "bogusław linda",
+    "reklama",
+    "gwiazdy",
+    "skojarzenia"
+   ]
+  },
+  {
+   "start_seconds": 337,
+   "title": "Dlaczego ludzie oglądają Lekko Stronniczych",
+   "summary_1_sentence": "Komentarz widza pyta, dlaczego widzowie ich lubią, a prowadzący porównują to do chodzenia do McDonalda bez głodu.",
+   "tags": [
+    "widzowie",
+    "komentarz",
+    "mcdonald",
+    "oglądalność"
+   ]
+  },
+  {
+   "start_seconds": 363,
+   "title": "Reklamy dla starszych",
+   "summary_1_sentence": "Parodie drewnianych reklam kierowanych do seniorów i żart, że starsi ludzie za dużo mówią o umieraniu.",
+   "tags": [
+    "reklamy",
+    "starsi",
+    "pogrzeb",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jerzy Połomski",
+  "Bogusław Linda",
+  "Kora"
+ ],
+ "running_jokes": [
+  "śpiewanie na początku odcinka",
+  "bogate dzieci Instagramu",
+  "losowy fakt na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Ludzie lubią oglądać jak ktoś jest głupszy od nich."
+  },
+  {
+   "start_seconds": 389,
+   "text": "Mam wrażenie, że ludzie starsi za dużo mówią o umieraniu."
+  }
+ ]
+}

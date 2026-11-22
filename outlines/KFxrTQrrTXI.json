@@ -1,0 +1,138 @@
+{
+ "id": "KFxrTQrrTXI",
+ "title": "Niesamowite iluzje dźwiękowe",
+ "date": "2023-10-06",
+ "duration": 787,
+ "summary": "W tygodniu bez Karola Włodek i Dawid prowadzą odcinek w naukowo-ciekawostkowym stylu: dane z LHC, potwór z Loch Ness, iluzja słuchowa i antymateria. Kończą rozmową o teorii strun, wielkich fizykach i bombach jądrowych.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Tydzień bez Karola",
+   "summary_1_sentence": "Karol nie dojechał, więc prowadzący żartują o zielonym swetrze do wykluczenia przez montażystów.",
+   "tags": [
+    "karol",
+    "nieobecność",
+    "montaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Tablice w alfabecie Braille'a bez wypukłości",
+   "summary_1_sentence": "Komentują tablice dla niewidomych, które wydrukowano bez możliwości odczytu dotykiem.",
+   "tags": [
+    "braille",
+    "tablice",
+    "wpadka",
+    "dostępność"
+   ]
+  },
+  {
+   "start_seconds": 84,
+   "title": "Taśma z danymi z LHC",
+   "summary_1_sentence": "Rozmowa o magnetycznej taśmie z danymi z Wielkiego Zderzacza Hadronów i o przechowywaniu danych.",
+   "tags": [
+    "lhc",
+    "dane",
+    "taśma",
+    "cern"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Potwór z Loch Ness",
+   "summary_1_sentence": "Dyskusja o popularności legendy i najsłynniejszym zdjęciu potwora z lat 30.",
+   "tags": [
+    "loch ness",
+    "potwór",
+    "legenda",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Iluzja słuchowa",
+   "summary_1_sentence": "Prowadzący testują dźwięk, który mózg interpretuje zależnie od tego, na co patrzy.",
+   "tags": [
+    "iluzja",
+    "dźwięk",
+    "mózg",
+    "percepcja"
+   ]
+  },
+  {
+   "start_seconds": 398,
+   "title": "Antymateria i grawitacja",
+   "summary_1_sentence": "Rozmowa o badaniach CERN, które pokazały, że antymateria reaguje na grawitację jak zwykła materia.",
+   "tags": [
+    "antymateria",
+    "cern",
+    "grawitacja",
+    "fizyka"
+   ]
+  },
+  {
+   "start_seconds": 501,
+   "title": "Teoria względności i teoria strun",
+   "summary_1_sentence": "Próby wytłumaczenia E=mc kwadrat oraz teorii strun w dwóch zdaniach.",
+   "tags": [
+    "teoria względności",
+    "teoria strun",
+    "fizyka",
+    "wyjaśnienia"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Ulubiony naukowiec",
+   "summary_1_sentence": "Dawid wybiera Newtona, a Włodek Ernesta Rutherforda, po czym wspominają Stanisława Ulama.",
+   "tags": [
+    "newton",
+    "rutherford",
+    "ulam",
+    "naukowcy"
+   ]
+  },
+  {
+   "start_seconds": 687,
+   "title": "Bomby i auta wodorowe",
+   "summary_1_sentence": "Krótka rozmowa o bombie wodorowej i dowcip o autach na wodór na koniec tygodnia.",
+   "tags": [
+    "bomba wodorowa",
+    "ulam",
+    "teller",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dawid Myśliwiec",
+  "Isaac Newton",
+  "Ernest Rutherford",
+  "Stanisław Ulam",
+  "Edward Teller",
+  "Robert Oppenheimer"
+ ],
+ "running_jokes": [
+  "Zielony sweter do wykluczenia przez montażystów",
+  "Tydzień bez Karola",
+  "Pytanie o auta wodorowe",
+  "Rutherford bluzgający na sprzęt"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 346,
+   "text": "Jak mózg nie ma informacji, co tam jest, będzie szukał wskazówek, żeby rozwikłać niejednoznaczność."
+  },
+  {
+   "start_seconds": 635,
+   "text": "Chciałbym osiągnąć tyle co Newton, ale on był dupkiem."
+  },
+  {
+   "start_seconds": 766,
+   "text": "Pod patronatem Dawida Myśliwca wszyscy jesteśmy stronniczy."
+  }
+ ]
+}

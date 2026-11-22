@@ -1,0 +1,83 @@
+{
+ "id": "otxhe2y15ak",
+ "title": "Polacy czytają! - LS #933",
+ "date": "2014-09-24",
+ "duration": 333,
+ "summary": "Na luźnym początku prowadzący żartują o wózkach sklepowych i umowach, takich jak ślub, po czym przechodzą do czytelnictwa w Polsce na podstawie artykułu z Wyborczej. Omawiają statystyki sprzedaży książek i ebooków, a na koniec zapowiadają własną książkę.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wózki sklepowe i złotówka",
+   "summary_1_sentence": "Prowadzący żartują o pożyczaniu wózków z marketu i tym, na czym polega transakcja ze złotówką.",
+   "tags": [
+    "wózek",
+    "market",
+    "żart",
+    "złotówka"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Umowy i przysięga ślubna",
+   "summary_1_sentence": "Wywód o tym, że nikt nie zna wszystkich konsekwencji umów, w tym ślubu cywilnego.",
+   "tags": [
+    "ślub",
+    "umowa",
+    "obowiązki",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Czytelnictwo w Polsce",
+   "summary_1_sentence": "Artykuł z Wyborczej mówi o niewielkim wzroście czytelnictwa w 2013 roku i o stawce VAT na książki.",
+   "tags": [
+    "czytelnictwo",
+    "VAT",
+    "książki",
+    "Wyborcza"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Ebooki i Kindle",
+   "summary_1_sentence": "Sprzedaż ebooków rośnie, a prowadzący zastanawiają się, jak Amazon wpłynął na czytelnictwo w Stanach.",
+   "tags": [
+    "ebooki",
+    "Kindle",
+    "Amazon",
+    "czytelnictwo"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Zapowiedź książki Lekko Stronniczego",
+   "summary_1_sentence": "Prowadzący opowiadają o planowanej książce, jej podtytule i felietonach, które napiszą o sobie nawzajem.",
+   "tags": [
+    "książka",
+    "felietony",
+    "podtytuł",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek"
+ ],
+ "running_jokes": [
+  "Radek i wózek z banku",
+  "Felietony o sobie nawzajem, których nikt nie przeczyta przed premierą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Kto raz nie wypożyczył wózka z marketu, ten nigdy nie żył."
+  },
+  {
+   "start_seconds": 261,
+   "text": "Lekko stronniczy: jeszcze więcej pierdolenia, ale wydawnictwo się nie zgodziło."
+  }
+ ]
+}

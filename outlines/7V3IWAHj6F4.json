@@ -1,0 +1,88 @@
+{
+ "id": "7V3IWAHj6F4",
+ "title": "Wiadomości na żywo - LS #318",
+ "date": "2012-05-16",
+ "duration": 415,
+ "summary": "Odcinek stylizowany na wiadomości na żywo: prowadzący parodiują telefony do ekspertów i wejścia reporterskie. Omawiają dziwne przepisy Unii Europejskiej (samogasnące papierosy, ślimaki jako ryby), a potem perfumy o zapachu nowego laptopa Apple i ekstremalną mieszankę zapachową. Na koniec pojawia się parodia unboxingu iPhone'a.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Telefon w sprawie papierosów",
+   "summary_1_sentence": "Włodek dzwoni z pytaniem o samogasnące papierosy i słyszy, że Unia dba bardziej o środowisko niż o ludzi.",
+   "tags": [
+    "papierosy",
+    "unia europejska",
+    "parodia",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Studio informacyjne i dziwne przepisy UE",
+   "summary_1_sentence": "Karol w roli prezentera łączy się z Włodkiem na żywo, by omówić najdziwniejsze przepisy Unii, w tym ślimaki jako ryby i ziemniak jako owoc.",
+   "tags": [
+    "unia europejska",
+    "ślimaki",
+    "parodia wiadomości",
+    "przepisy"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Facebook, bieganie i inne obszary mózgu",
+   "summary_1_sentence": "Przerywnik o grupie na Facebooku i żarty o tym, jak wpadło się na dziwne pomysły.",
+   "tags": [
+    "facebook",
+    "żarty",
+    "mózg"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Perfumy o zapachu nowego laptopa",
+   "summary_1_sentence": "Rozmowa z udawanym konsultantem o perfumach pachnących nowym Makiem oraz o drogiej mieszance zapachów budzącej obrzydzenie.",
+   "tags": [
+    "apple",
+    "perfumy",
+    "zapach",
+    "parodia",
+    "dziwne produkty"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Parodia unboxingu iPhone'a",
+   "summary_1_sentence": "Po napisach pojawia się angielskojęzyczna parodia nieudolnego unboxingu iPhone'a.",
+   "tags": [
+    "unboxing",
+    "iphone",
+    "parodia",
+    "apple"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Władimir Małotki"
+ ],
+ "running_jokes": [
+  "parodia wiadomości na żywo z gośćmi online",
+  "problemy z łącznością w trakcie rozmowy",
+  "unboxing produktów Apple"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Czyli Unia bardziej dba o środowisko niż o nas."
+  },
+  {
+   "start_seconds": 156,
+   "text": "Ziemniak to owoc? Tak, to owoc, jak najbardziej."
+  },
+  {
+   "start_seconds": 327,
+   "text": "Zapraszamy po napisach na unboxing najnowszego iPhone'a firmy Apple."
+  }
+ ]
+}

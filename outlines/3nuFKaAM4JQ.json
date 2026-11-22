@@ -1,0 +1,74 @@
+{
+ "id": "3nuFKaAM4JQ",
+ "title": "Przeklinamy - LS #681",
+ "date": "2013-10-07",
+ "duration": 263,
+ "summary": "Prowadzący komentarzem do artykułu o tym, że Polacy coraz więcej przeklinają, zastanawiają się nad wiarygodnością badań. Wspominają pierścionki z zawleczek i szkolne sympatie. Kończą przyrzeczeniem, że w LS nie będą przeklinać.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Weekend i urodziny koleżanki",
+   "summary_1_sentence": "Luźny wstęp o weekendowej imprezie i prezencie w postaci jednego kwiatka.",
+   "tags": [
+    "wstep",
+    "weekend",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Polacy przeklinają",
+   "summary_1_sentence": "Artykuł bez podanego źródła twierdzi, że 80 proc. Polaków przeklina, a prowadzący wątpią w szczerość ankietowanych.",
+   "tags": [
+    "przeklinanie",
+    "badania",
+    "polacy",
+    "jezyk"
+   ]
+  },
+  {
+   "start_seconds": 141,
+   "title": "Sondaże i pierścionki",
+   "summary_1_sentence": "Porównanie ankiet o przekleństwach do sondaży przedwyborczych i ankiety o pierścionkach.",
+   "tags": [
+    "sondaze",
+    "pis",
+    "pierscionki"
+   ]
+  },
+  {
+   "start_seconds": 167,
+   "title": "Pierścionki z zawleczek i sympatie",
+   "summary_1_sentence": "Wspominki szkolne o pierścionkach z zawleczek i o pani dyrektor mówiącej o sympatiach.",
+   "tags": [
+    "szkola",
+    "wspomnienia",
+    "pierscionki"
+   ]
+  },
+  {
+   "start_seconds": 219,
+   "title": "Przyrzeczenie nieprzeklinania",
+   "summary_1_sentence": "Prowadzący obiecują nie przeklinać w LS i zapowiadają konkurs z opaskami i frotkami.",
+   "tags": [
+    "przeklenstwa",
+    "konkurs",
+    "zakonczenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Palikot",
+  "Tusk"
+ ],
+ "running_jokes": [
+  "Wojewodzie, nie smrodzie",
+  "PiS w sondażach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 219,
+   "text": "My jako lekko stronniczy od dziś przyrzekamy: nie przeklinamy w LS-ie."
+  }
+ ]
+}

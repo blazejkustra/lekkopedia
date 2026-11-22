@@ -1,0 +1,94 @@
+{
+ "id": "_50rGlAzvNE",
+ "title": "Segregacja śmieci - LS #321",
+ "date": "2012-05-21",
+ "duration": 426,
+ "summary": "Odcinek zaczyna się od hiphopowego wstępu i żartów o głosie Karola po meczu. Główne tematy to segregacja kubków po piwie na Juwenaliach, kibic Jimmy Jump wskakujący na boiska oraz Remy Gaillard i finał Ligi Mistrzów. Na końcu prowadzący rozmawiają o muzyce Kalibra.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp po meczu i hip-hopowy cytat",
+   "summary_1_sentence": "Prowadzący witają się po meczu, żartują z zachrypniętych głosów i cytują hiphopowy tekst.",
+   "tags": [
+    "wstęp",
+    "mecz",
+    "hip-hop",
+    "głos"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Segregacja kubków po piwie na Juwenaliach",
+   "summary_1_sentence": "Organizatorzy Juwenaliów dają zniżkę lub piwo za zwrot kubków, co pomaga środowisku i sprzątaniu.",
+   "tags": [
+    "juwenalia",
+    "segregacja",
+    "piwo",
+    "środowisko"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Segregacja śmieci w USA",
+   "summary_1_sentence": "Karol opowiada, jak w Stanach pilnują segregacji, a Włodek żartuje o karze robót publicznych.",
+   "tags": [
+    "usa",
+    "segregacja",
+    "śmieci",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Jimmy Jump i finał Ligi Mistrzów",
+   "summary_1_sentence": "Omówienie kibica wskakującego na boiska, jego zapowiedzi wejścia na Euro i pomysłu Remy'ego Gaillarda na wbiegnięcie na finał.",
+   "tags": [
+    "jimmy jump",
+    "liga mistrzów",
+    "euro",
+    "piłka nożna",
+    "drogba"
+   ]
+  },
+  {
+   "start_seconds": 353,
+   "title": "Kaliber 44 i strach przed muzyką",
+   "summary_1_sentence": "Rozmowa o piosenkach Kalibra 44 i o tym, jak przestraszył się utworu „Plus i minus”.",
+   "tags": [
+    "kaliber 44",
+    "muzyka",
+    "hip-hop",
+    "metal"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Jimmy Jump",
+  "Remi Gaillard",
+  "Didier Drogba",
+  "Grubson",
+  "Kaliber 44"
+ ],
+ "running_jokes": [
+  "zachrypnięty głos Karola",
+  "Włodek jako przeciwnik polskiego segregowania",
+  "żarty o „lekko stronniczy” jako nowej stronie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 82,
+   "text": "Kto piwo segreguje, ten jest dobrym człowiekiem."
+  },
+  {
+   "start_seconds": 282,
+   "text": "Cały mecz Drogba wzdłuż linii, nieszczęśliwy mecz piłkarza Chelsea."
+  },
+  {
+   "start_seconds": 385,
+   "text": "Ja się nigdy nie bałem w życiu aż tak bardzo takiego kawałka."
+  }
+ ]
+}

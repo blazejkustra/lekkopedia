@@ -1,0 +1,87 @@
+{
+ "id": "P1-UtNk92LM",
+ "title": "Jak podróżować pociągiem?",
+ "date": "2025-03-28",
+ "duration": 908,
+ "summary": "Odcinek zaczyna się od relaksacji w pociągu, opasek na oczy i zamawiania jedzenia przez aplikację Intercity. Potem prowadzący komentarzują wątek na Twitterze o miesięcznych oszczędnościach, planowane dłuższe godziny pracy urzędów oraz maile słuchaczy o BIK-u i scoringu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Relaks w pociągu",
+   "summary_1_sentence": "Rozmowa o opasce na oczy, słuchawkach i odcinaniu się od bodźców podczas podróży.",
+   "tags": [
+    "pociąg",
+    "relaks",
+    "opaska",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Jedzenie w Intercity i wagony ciszy",
+   "summary_1_sentence": "Włodek chwali zamawianie jedzenia przez aplikację Intercity i dyskutują o wagonach ciszy.",
+   "tags": [
+    "intercity",
+    "jedzenie",
+    "wars",
+    "wagon ciszy"
+   ]
+  },
+  {
+   "start_seconds": 379,
+   "title": "Ile realnie odkładacie miesięcznie",
+   "summary_1_sentence": "Komentarze do popularnego wątku na Twitterze o oszczędnościach i własne doświadczenia prowadzących.",
+   "tags": [
+    "oszczędności",
+    "pieniądze",
+    "twitter",
+    "kredyt"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Nowe godziny pracy urzędów",
+   "summary_1_sentence": "Rząd planuje wydłużenie pracy urzędów do 18:00 w jednym dniu tygodnia, co prowadzący przyjmują z uznaniem.",
+   "tags": [
+    "urzędy",
+    "rząd",
+    "rozporządzenie",
+    "godziny pracy"
+   ]
+  },
+  {
+   "start_seconds": 694,
+   "title": "Maile: Jeden z Dziesięciu i BIK",
+   "summary_1_sentence": "Wyjaśnienie turnieju mistrzów w teleturnieju oraz dyskusja, czy zapytania do BIK-u obniżają scoring.",
+   "tags": [
+    "maile",
+    "bik",
+    "scoring",
+    "kredyt",
+    "teleturniej"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodzimierz Markowicz",
+  "Donald Tusk",
+  "Kuba",
+  "Paulina"
+ ],
+ "running_jokes": [
+  "Włodek jako RoboCop w opasce i słuchawkach",
+  "Prośba o powtórzenie konfiguracji (\"jeszcze raz wytłumacz mi tę konfigurację\")",
+  "Żarty o paszporcie ze ściany nazwanej akwarelistą narodu austriackiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 273,
+   "text": "Siedzisz, nic nie ruszasz się, nic nie ma cię, w apce se klikasz, mówisz: jajecznica."
+  },
+  {
+   "start_seconds": 594,
+   "text": "Ja bym bardzo o to prosił, jeszcze bardziej bym prosił, żeby nie trzeba było chodzić do urzędu w ogóle."
+  }
+ ]
+}

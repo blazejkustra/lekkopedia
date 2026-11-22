@@ -1,0 +1,121 @@
+{
+ "id": "bJxYizCewJQ",
+ "title": "Karol opowiada kawał o...",
+ "date": "2023-11-02",
+ "duration": 847,
+ "summary": "Czwarty odcinek nagrywany w NOSPR zaczyna się od żartu o śpiączce i Creedzie, a potem prowadzący rozmawiają o hali sportowej w Krakowie, o Tusku lecącym do Brukseli i o Sylwestrze Wardędze. Kończą wiadomością o śmierci najstarszego psa świata.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żart o śpiączce",
+   "summary_1_sentence": "Karol próbuje opowiedzieć dowcip o śpiączce, a Włodek reaguje jeszcze przed puentą.",
+   "tags": [
+    "żart",
+    "śpiączka",
+    "Karol",
+    "reakcja"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Czwarty odcinek w NOSPR",
+   "summary_1_sentence": "Omawiają akustykę sali, brzozowe drewno i to, że mają czas tylko do 13.",
+   "tags": [
+    "NOSPR",
+    "akustyka",
+    "sala",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Creed i koncert",
+   "summary_1_sentence": "Wspominają zespół Creed i porównują fanowskie emocje z oczekiwaniem na powrót odcinków.",
+   "tags": [
+    "Creed",
+    "koncert",
+    "muzyka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 269,
+   "title": "Głośnik do drzwi",
+   "summary_1_sentence": "Karol obiecuje kupić Włodkowi dziwny gadżet z YouTube Shorts.",
+   "tags": [
+    "gadżety",
+    "prezent",
+    "internet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 349,
+   "title": "Hala sportowa w Krakowie",
+   "summary_1_sentence": "Czytają o szkole, w której dyrektorka miała wynajmować nową halę zamiast udostępniać ją uczniom.",
+   "tags": [
+    "Kraków",
+    "szkoła",
+    "hala",
+    "skandal"
+   ]
+  },
+  {
+   "start_seconds": 532,
+   "title": "Tusk w samolocie do Brukseli",
+   "summary_1_sentence": "Komentują materiał z podróży Donalda Tuska i zachowanie mediów.",
+   "tags": [
+    "Tusk",
+    "media",
+    "samolot",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 619,
+   "title": "Sylwester Wardęga i odejście w cień",
+   "summary_1_sentence": "Porównują wyznanie Wardęgi o zmęczeniu do własnej kariery w internecie.",
+   "tags": [
+    "Wardęga",
+    "internet",
+    "kariera",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 722,
+   "title": "Najstarszy pies świata",
+   "summary_1_sentence": "Kończą informacją o Bobbym, psie, który dożył 31 lat.",
+   "tags": [
+    "pies",
+    "Bobby",
+    "rekord",
+    "ciekawostki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marin Alsop",
+  "Mariusz Pudzianowski",
+  "Donald Tusk",
+  "Sylwester Wardęga",
+  "Bobby"
+ ],
+ "running_jokes": [
+  "Ja też nie wiem",
+  "mogę powiedzieć, że 500",
+  "Creed Reunion"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 619,
+   "text": "Chciałem tylko powiedzieć, Sylwester, że znamy się od tyle lat, a ty nie dzwonisz."
+  },
+  {
+   "start_seconds": 722,
+   "text": "Bobby miał 31 lat i 163 dni."
+  }
+ ]
+}

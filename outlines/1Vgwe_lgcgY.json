@@ -1,0 +1,150 @@
+{
+ "id": "1Vgwe_lgcgY",
+ "title": "To nie są tanie rzeczy",
+ "date": "2026-04-29",
+ "duration": 945,
+ "summary": "Karol i Włodek zaczynają od wspomnień ze spotkania w Warszawie i obserwacji o tym, jak otwarta Amerykanka z parku zmienia relacje między psiarzami. Potem omawiają karę UOKiK dla Live Nation, wycofanie się RegioJet z Polski i mail o spotkaniu Saurona w Żabce. Na końcu wracają do sporu Michała Piekosia z Grzegorzem Jankowskim i rozmawiają o tym, jaki właściwie jest Lekko Stronniczy.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Ola montuje, Warszawa i kładka Trzaskowskiego",
+   "summary_1_sentence": "Żarty o Oli i jej imprezowaniu na spotkaniu w Warszawie oraz o spacerze Włodka z placu Konesera do hotelu przez kładkę Trzaskowskiego.",
+   "tags": [
+    "warszawa",
+    "ola",
+    "kładka",
+    "spotkanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Spacery z psem i Amerykanka w parku",
+   "summary_1_sentence": "Włodek opowiada, jak jedna Amerykanka na spacerach z psem sprawia, że Polacy chętniej ze sobą rozmawiają i zadają pytania o pracę.",
+   "tags": [
+    "psy",
+    "amerykanie",
+    "kultura",
+    "przestrzeń publiczna",
+    "obserwacje"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Kara UOKiK dla Live Nation",
+   "summary_1_sentence": "UOKiK nałożył 15 mln zł kary na Live Nation za niejasne zasady zwrotów i zakaz wnoszenia bagażu na koncerty.",
+   "tags": [
+    "live nation",
+    "uokik",
+    "koncerty",
+    "konsumenci",
+    "bagaż"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Monopol, tablety i ChatGPT",
+   "summary_1_sentence": "Ironiczna dyskusja o zaletach monopolu przechodzi w żart o rządowym tablecie i o pytaniach, które lepiej zadawać po cichu chatbotom.",
+   "tags": [
+    "monopol",
+    "ekonomia",
+    "żart",
+    "ai",
+    "tablet"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "RegioJet wycofuje się z Polski",
+   "summary_1_sentence": "Czeski przewoźnik znika z polskiego rynku po anulowaniu połowy kursów, a prowadzący zastanawiają się, co jest nie tak z rynkiem kolejowym i czy pomoże Leo Express.",
+   "tags": [
+    "regiojet",
+    "kolej",
+    "leo express",
+    "pociągi",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Mail o Sauronie w Żabce",
+   "summary_1_sentence": "Widz pisze, że spotkał w Warszawie Saurona pracującego w Żabce, co prowadzi do żartów i deklaracji o dokuczaniu na 25 procent.",
+   "tags": [
+    "sauron",
+    "mail",
+    "żabka",
+    "dokuczanie",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 710,
+   "title": "Pieńkoś, Jankowski i populizm",
+   "summary_1_sentence": "Włodek wypomina Karolowi złośliwość w sprawie wyjaśniania mu populizmu Grzegorza Jankowskiego, a obaj się przepraszają.",
+   "tags": [
+    "jankowski",
+    "pieńkoś",
+    "populizm",
+    "przeprosiny",
+    "relacja"
+   ]
+  },
+  {
+   "start_seconds": 790,
+   "title": "Jaki jest Lekko Stronniczy",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy zgodność ich poglądów i trudna do zaszufladkowania linia programu szkodzą oglądalności, porównując się do Kanału Zero.",
+   "tags": [
+    "program",
+    "oglądalność",
+    "kanał zero",
+    "poglądy",
+    "samokrytyka"
+   ]
+  },
+  {
+   "start_seconds": 893,
+   "title": "Zakończenie i wigilia majówki",
+   "summary_1_sentence": "Podziękowania dla Oli i patronów oraz informacja, że w piątek 1 maja nie będzie odcinka.",
+   "tags": [
+    "zakończenie",
+    "majówka",
+    "patroni",
+    "ola"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ola",
+  "Rafał Trzaskowski",
+  "Igor Herbut",
+  "Kendrick Lamar",
+  "Peja",
+  "Władimir Putin",
+  "Sauron",
+  "Józio",
+  "Wojciech Fibak",
+  "Michał Pieńkoś",
+  "Grzegorz Jankowski",
+  "Kuba Wojewódzki"
+ ],
+ "running_jokes": [
+  "Dokuczanie Włodkowi na 25 procent, bo go kocha",
+  "Maile podpisane jako wysłane z telefonu Wojciecha Fibaka",
+  "Ola jako montażystka, której należy się zachowywać",
+  "Zgadzam się z przedmówcą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 371,
+   "text": "Dobra zabawa na koncercie nie powinna zaczynać się od zderzenia z regulaminem, który gra przeciwko konsumentowi."
+  },
+  {
+   "start_seconds": 710,
+   "text": "Ja dokuczam Włodkowi na 25%, bo go kocham."
+  },
+  {
+   "start_seconds": 790,
+   "text": "Najnudniejsze programy są jak dwóch chłopów siedzi i się ze sobą zgadza."
+  }
+ ]
+}

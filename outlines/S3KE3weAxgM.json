@@ -1,0 +1,106 @@
+{
+ "id": "S3KE3weAxgM",
+ "title": "TWÓJ STARY",
+ "date": "2024-10-04",
+ "duration": 920,
+ "summary": "Prowadzący oglądają wywiad z inżynierami Pioneera Kuro i spierają się, czy stary telewizor Kuro bije dzisiejsze OLED-y. Pytają ChatGPT i Claude, na czym Christopher Nolan wolałby oglądać swój film. Na koniec wracają do mema o młodym menadżerze MLM.",
+ "topics": [
+  {
+   "start_seconds": 32,
+   "title": "Wywiad z inżynierami Pioneera Kuro",
+   "summary_1_sentence": "Oglądają rozmowę z twórcami legendarnych telewizorów Kuro i komentują ich nostalgię.",
+   "tags": [
+    "kuro",
+    "pioneer",
+    "telewizory",
+    "inżynierowie"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Cena i upadek Kuro",
+   "summary_1_sentence": "Spierają się, ile kosztował telewizor Kuro i dlaczego firma nie utrzymała się na rynku.",
+   "tags": [
+    "cena",
+    "biznes",
+    "kuro",
+    "led"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Sprzęt hi-fi i mityczny głośnik",
+   "summary_1_sentence": "Rozmowa o dawnym luksusowym sprzęcie, wielkich kolumnach i trendzie chowania sprzętu.",
+   "tags": [
+    "hi-fi",
+    "głośniki",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 303,
+   "title": "Stare chłopy idealizują przeszłość",
+   "summary_1_sentence": "Karol twierdzi, że starzy opowiadają o przeszłości przesadnie, jak w gadce wędkarzy.",
+   "tags": [
+    "nostalgia",
+    "kłamiesz",
+    "przesada"
+   ]
+  },
+  {
+   "start_seconds": 380,
+   "title": "Co wybrałby Nolan?",
+   "summary_1_sentence": "Pytają ChatGPT i Claude, na jakim telewizorze Nolan wolałby obejrzeć swój film.",
+   "tags": [
+    "nolan",
+    "chatgpt",
+    "claude",
+    "lg g3"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Projektor, łóżko i dzieci",
+   "summary_1_sentence": "Dyskutują o oglądaniu filmów na projektorze i o tym, czy rodzic może robić coś, czego dziecku nie wolno.",
+   "tags": [
+    "projektor",
+    "dzieci",
+    "wychowanie"
+   ]
+  },
+  {
+   "start_seconds": 745,
+   "title": "Mem o menadżerze MLM",
+   "summary_1_sentence": "Wracają do wywiadu Michała, najmłodszego menadżera na świecie, i stołu z sushi.",
+   "tags": [
+    "mlm",
+    "mem",
+    "sushi",
+    "michał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Christopher Nolan",
+  "Patryk",
+  "Michał",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Karol powtarza \"kłamiesz\" przy gadce starych",
+  "Pretensje o to, że Karol ma Kuro, a Włodek nie",
+  "Sushi, którego nikt nie jadł w wywiadzie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 355,
+   "text": "Człowieku, czy ty normalny, czy walnięty, powiedz mi."
+  },
+  {
+   "start_seconds": 885,
+   "text": "To jest trudne pytanie, ale dokładnie o to samo zapytał mnie mój ojciec."
+  }
+ ]
+}

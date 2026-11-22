@@ -1,0 +1,91 @@
+{
+ "id": "3JT46i89c9g",
+ "title": "Czy newsy szkodzą? - LS #735",
+ "date": "2013-12-20",
+ "duration": 287,
+ "summary": "Prowadzący omawiają artykuł z The Guardian o tym, że wiadomości szkodzą zdrowiu i produktywności. Rozmowa dotyczy rozmytego obrazu prawdy, toksycznego wpływu newsów i trudności z czytaniem dłuższych form.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Marynarki i wiarygodność",
+   "summary_1_sentence": "Włodek ma mieć pięć marynarek na każdy dzień, aby wyglądać wiarygodnie.",
+   "tags": [
+    "marynarka",
+    "wiarygodność",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Artykuł z The Guardian",
+   "summary_1_sentence": "Autor artykułu twierdzi, że wiadomości okłamują i otępiają, i od 4 lat ich nie czyta.",
+   "tags": [
+    "guardian",
+    "wiadomości",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Snowden i Guardian",
+   "summary_1_sentence": "Żartują z Edwarda Snowdena, który trafił do Guardiana, a potem do Rosji.",
+   "tags": [
+    "snowden",
+    "rosja",
+    "putin"
+   ]
+  },
+  {
+   "start_seconds": 75,
+   "title": "Wiadomości dają rozmyty obraz",
+   "summary_1_sentence": "Wiadomości skupiają się na historii człowieka, zamiast na przyczynie katastrofy mostu.",
+   "tags": [
+    "newsy",
+    "kontekst",
+    "most"
+   ]
+  },
+  {
+   "start_seconds": 126,
+   "title": "Newsy i stres",
+   "summary_1_sentence": "Omawiają hormony stresu, powtarzalność informacji i zmarnowany czas w pracy.",
+   "tags": [
+    "stres",
+    "produktywność",
+    "hormony"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Skupienie i czytanie",
+   "summary_1_sentence": "Przyznają, że przez internet trudniej im czytać dłuższe formy, i polecają iPada, a zapowiadają odcinek świąteczny.",
+   "tags": [
+    "skupienie",
+    "czytanie",
+    "ipad",
+    "konkurs"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Edward Snowden",
+  "Władimir Putin"
+ ],
+ "running_jokes": [
+  "Marynarka dla wiarygodności",
+  "Snowden wypchany trocinami",
+  "Konkurs na iPada"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Chodzi o to, że wiadomości was okłamują i otępiają."
+  },
+  {
+   "start_seconds": 212,
+   "text": "Wygraj od Karola i Włodka, niech biegnie za tobą czotka."
+  }
+ ]
+}

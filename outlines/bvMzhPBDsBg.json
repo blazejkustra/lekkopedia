@@ -1,0 +1,130 @@
+{
+ "id": "bvMzhPBDsBg",
+ "title": "Świąteczny poradnik zakupowy",
+ "date": "2024-11-25",
+ "duration": 842,
+ "summary": "Włodek opowiada wigilijną anegdotę o Karolu, potem rozmowa dotyczy kolana, tanich chińskich gadżetów z Łowców Chin i śniegu w Warszawie. W środku odcinka prowadzący komentarzem pochylają się nad wyborami prezydenckimi 2025, a na koniec Karol z Włodkiem parodiują wspólną kampanię «Paciorek Markowicz 2025».",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Opowieść wigilijna o skąpym Karolu",
+   "summary_1_sentence": "Włodek żartobliwie opowiada o Karolu, który rozstawił choinkę już w listopadzie, a rozmowa schodzi na buty.",
+   "tags": [
+    "święta",
+    "żarty",
+    "kraków",
+    "buty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Kolano i ćwiczenia czwórki",
+   "summary_1_sentence": "Karol opowiada o rehabilitacji kolana i wizycie u ortopedy.",
+   "tags": [
+    "kolano",
+    "ortopeda",
+    "ćwiczenia",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Łowcy Chin i helikopter za 4 zł",
+   "summary_1_sentence": "Przegląd tanich gadżetów z chińskich sklepów, takich jak airpodsy za dychę i helikopter za 4 zł.",
+   "tags": [
+    "łowcy chin",
+    "promocje",
+    "gadżety",
+    "aliexpress"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Dlaczego chińskie rzeczy są tak tanie",
+   "summary_1_sentence": "Karol streszcza filmik o fabrykach pracujących 24/7 i o komponentach różnych klas jakości w power bankach.",
+   "tags": [
+    "power bank",
+    "chiny",
+    "jakość",
+    "produkcja",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Polska jak w lesie i pierwszy śnieg",
+   "summary_1_sentence": "Prowadzący wspominają pierwszy śnieg w Warszawie i porównują go z pogodą w Krakowie, a Karol wymienia swoje opony.",
+   "tags": [
+    "śnieg",
+    "pogoda",
+    "warszawa",
+    "kraków",
+    "opony"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Wybory prezydenckie 2025",
+   "summary_1_sentence": "Rozmowa o kandydatach Nawrockim, Trzaskowskim, Czarnku, Sikorskim i Hołowni oraz o tym, na kogo prowadzący by zagłosowali.",
+   "tags": [
+    "wybory",
+    "prezydent",
+    "nawrocki",
+    "trzaskowski",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 683,
+   "title": "Hobby horsing i motocykle",
+   "summary_1_sentence": "Od żartów z hobby horsingu przechodzą do motocykli, prawa jazdy i wad silników trzycylindrowych.",
+   "tags": [
+    "hobby horsing",
+    "motocykl",
+    "prawo jazdy",
+    "silniki"
+   ]
+  },
+  {
+   "start_seconds": 787,
+   "title": "Parodia kampanii Paciorek Markowicz 2025",
+   "summary_1_sentence": "Na koniec Karol ogłasza własną kandydaturę, a Włodek zostaje jego wiceprezydentem w żartobliwym spocie wyborczym.",
+   "tags": [
+    "parodia",
+    "kampania",
+    "wiceprezydent",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Szymon Hołownia",
+  "Przemysław Czarnek",
+  "Radosław Sikorski",
+  "Miłosz Kłeczek"
+ ],
+ "running_jokes": [
+  "Karol kandydatem na prezydenta, Włodek wiceprezydentem",
+  "Łowcy Chin i tanie gadżety",
+  "konserwa jako żart o Nawrockim",
+  "Karol, który jeszcze nie ma prawa jazdy na motocykl"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 367,
+   "text": "Grecja jak na Helu, Polska jak w lesie."
+  },
+  {
+   "start_seconds": 603,
+   "text": "Chciałbym ogłosić start w wyborach prezydenckich, a na wiceprezydenta nominować mojego przyjaciela Włodka Markowicza."
+  },
+  {
+   "start_seconds": 787,
+   "text": "Gwarantujemy niskie składki zdrowotne, obiecujemy obronę granic państwa i silną rękę."
+  }
+ ]
+}

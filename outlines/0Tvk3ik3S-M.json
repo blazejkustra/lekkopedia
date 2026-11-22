@@ -1,0 +1,124 @@
+{
+ "id": "0Tvk3ik3S-M",
+ "title": "IMPREZA FIRMOWA",
+ "date": "2025-02-28",
+ "duration": 913,
+ "summary": "Piątkowy odcinek zaczyna się od pączków i oglądania archiwalnego filmu o imprezie firmowej kompleksu Młyn w Wągrowcu z 2002 roku, z występem Tadeusza Drozdy i pokazem tancerek. Później prowadzący rozmawiają o prognozach demograficznych dla Polski i pytają o nie ChatGPT. Na koniec żartują z książki Remigiusza Mroza i pomysłu, by zorganizować imprezę Lekko Stronniczego w Wągrowcu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piątek, pączki i cukier puder",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek od żartów o zjedzonych pączkach i obiecują, że za chwilę pokażą coś wyjątkowego.",
+   "tags": [
+    "pączki",
+    "piątek",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Archiwum Wągrowiec: kompleks Młyn",
+   "summary_1_sentence": "Oglądają film korporacyjny przedsiębiorstwa zbożowo-młynarskiego z 2002 roku, z certyfikatami ISO, dyplomami i uściskami dłoni.",
+   "tags": [
+    "archiwum",
+    "wągrowiec",
+    "kompleks młyn",
+    "film korporacyjny",
+    "2002"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Bankiet z Tadeuszem Drozdą i pokazem tancerek",
+   "summary_1_sentence": "Część bankietowa imprezy obejmuje występ Tadeusza Drozdy i pokaz tancerek, a prowadzący komentują reakcje gości i ich żon.",
+   "tags": [
+    "impreza firmowa",
+    "tadeusz drozda",
+    "bankiet",
+    "tancerki"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Bogdanówka Winter Cup",
+   "summary_1_sentence": "Kolejne archiwalne nagranie pokazuje amatorski konkurs skoków na przydomowej skoczni w Bogdanówce.",
+   "tags": [
+    "skoki narciarskie",
+    "bogdanówka",
+    "amatorzy",
+    "archiwum"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Demografia Polski i imigracja",
+   "summary_1_sentence": "Na podstawie wykresu z Business Insidera prowadzący dyskutują o spadku liczby ludności, dzietności i konieczności przyjmowania ludzi z zagranicy.",
+   "tags": [
+    "demografia",
+    "dzietność",
+    "imigracja",
+    "ekonomia",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 606,
+   "title": "ChatGPT o dzietności w Europie",
+   "summary_1_sentence": "Pytają asystenta głosowego o najgorszą sytuację demograficzną w Europie, a rozmowa kończy się wzajemnym przerywaniem.",
+   "tags": [
+    "chatgpt",
+    "dzietność",
+    "europa",
+    "sztuczna inteligencja"
+   ]
+  },
+  {
+   "start_seconds": 736,
+   "title": "Impreza Lekko Stronniczego w Wągrowcu",
+   "summary_1_sentence": "Prowadzący rozważają zorganizowanie własnej imprezy w Wągrowcu, skoro tamtejsi ludzie potrafią robić takie wydarzenia.",
+   "tags": [
+    "wągrowiec",
+    "impreza",
+    "żarty",
+    "kompleks młyn"
+   ]
+  },
+  {
+   "start_seconds": 763,
+   "title": "Autobiograficzna książka Remigiusza Mroza",
+   "summary_1_sentence": "Czytają opis nowej książki Remigiusza Mroza i żartują, czy wydawnictwo chce wspierać takiego twórcę oraz czy warto zlecić ChatGPT jej streszczenie.",
+   "tags": [
+    "remigiusz mróz",
+    "książka",
+    "chatgpt",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tadeusz Drozda",
+  "Remigiusz Mróz",
+  "Giorgia Meloni"
+ ],
+ "running_jokes": [
+  "Kompleks Młyn jako symbol sukcesu i tradycji",
+  "Cukier puder jako kokaina",
+  "Remigiusz Mróz jako bezwzględny manipulator",
+  "Wysyłanie PDF-a książki do ChatGPT zamiast czytania"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Nazwijmy to lukrem, tarchomiński cukier puder."
+  },
+  {
+   "start_seconds": 268,
+   "text": "Pomyśl o tym jak o gimnastyce artystycznej."
+  },
+  {
+   "start_seconds": 319,
+   "text": "Nie sądziłem, że w 2002 roku można taką usługę wynająć w Polsce na imprezie firmowej."
+  }
+ ]
+}

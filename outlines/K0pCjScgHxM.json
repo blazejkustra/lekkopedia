@@ -1,0 +1,129 @@
+{
+ "id": "K0pCjScgHxM",
+ "title": "Jak smakuje kiełbasa wyborcza?",
+ "date": "2025-03-06",
+ "duration": 948,
+ "summary": "Odcinek poświęcony wizycie prezydenta Andrzeja Dudy w Ropczycach, jego przemówieniom i dowcipom oraz zamieszaniu wokół kiełbasy Karola Nawrockiego. Prowadzący komentują też sondaże wyborcze, czytają maila o Oli i na koniec oglądają demontaże.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Prezydent przyjechał do Ropczyc",
+   "summary_1_sentence": "Prowadzący zapowiadają wizytę prezydenta Dudy w małym podkarpackim mieście i wygłupiają się z reakcjami mieszkańców.",
+   "tags": [
+    "andrzej duda",
+    "ropczyce",
+    "wizyta",
+    "podkarpacie"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Odznaczenia i burmistrz",
+   "summary_1_sentence": "Komentują nadanie odznaczeń lokalnym działaczom oraz wynik burmistrza wygrany minimalną liczbą głosów.",
+   "tags": [
+    "odznaczenia",
+    "burmistrz",
+    "wybory",
+    "ropczyce"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Przemówienie Dudy i dowcip o rektorach",
+   "summary_1_sentence": "Oglądają fragment spotkania z mieszkańcami, w tym dowcip o rektorach zjedzonych przez kanibali.",
+   "tags": [
+    "przemówienie",
+    "dowcip",
+    "agh",
+    "tadeusiewicz"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Ukraina i uzbrojenie",
+   "summary_1_sentence": "Komentują wypowiedź prezydenta o pomocy dla Ukrainy i historyczne porównania z II wojną światową.",
+   "tags": [
+    "ukraina",
+    "uzbrojenie",
+    "historia",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 493,
+   "title": "Kiełbasa wyborcza Nawrockiego",
+   "summary_1_sentence": "Omawiają wyborcze zdjęcia Karola Nawrockiego jedzącego kiełbasę i spór o pytania dziennikarzy w telewizji publicznej.",
+   "tags": [
+    "nawrocki",
+    "kiełbasa",
+    "wybory",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 743,
+   "title": "Sondaże wyborcze",
+   "summary_1_sentence": "Analizują trendy w sondażach, w których Trzaskowski utrzymuje 34 proc., a Nawrocki lekko spada.",
+   "tags": [
+    "sondaże",
+    "trzaskowski",
+    "mentzen",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 767,
+   "title": "Mail o Oli",
+   "summary_1_sentence": "Czytają mail widzki zdezorientowanej informacją, że Ola nie żyje, i wyjaśniają, że Oli po prostu nie ma.",
+   "tags": [
+    "maile",
+    "ola",
+    "żart",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 820,
+   "title": "Demontaże",
+   "summary_1_sentence": "Kończą odcinek oglądaniem nagrania z demontażu, zachwycając się klimatem i klapkami.",
+   "tags": [
+    "demontaże",
+    "wideo",
+    "internet",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Andrzej Duda",
+  "Karol Nawrocki",
+  "Zbigniew Ziobro",
+  "Jacek Ozdoba",
+  "Rafał Trzaskowski",
+  "Sławomir Mentzen",
+  "Ryszard Tadeusiewicz",
+  "Ola",
+  "Kasia"
+ ],
+ "running_jokes": [
+  "Ola, której nie ma",
+  "Kiełbasa wyborcza",
+  "Demontaże jako topka internetu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 4,
+   "text": "Prezydent Andrzej Duda przyjechał do Ropczyc. Szok, rozpacz, niedowierzanie."
+  },
+  {
+   "start_seconds": 291,
+   "text": "Wszyscy rektorzy zostali zjedzeni, poza jednym, bo wódz plemienia był jego kolegą ze studiów na AGH."
+  },
+  {
+   "start_seconds": 800,
+   "text": "Oli nie ma, ale Ola będzie."
+  }
+ ]
+}

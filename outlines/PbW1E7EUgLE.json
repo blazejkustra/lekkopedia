@@ -1,0 +1,79 @@
+{
+ "id": "PbW1E7EUgLE",
+ "title": "Czy James Bond przez zły placement skończy jak Amber Gold? - Lekko Stronniczy 1395",
+ "date": "2021-02-05",
+ "duration": 898,
+ "summary": "Odcinek zaczyna się od luźnych dygresji o diecie, paleniu i podróżach, a potem przechodzi do apelu o wspólne europejskie zasady podróżowania. Główny wątek dotyczy kłopotów z lokowaniem produktu w filmie o Bondzie, w którym podobno trzeba było dokręcać sceny z telefonem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dieta, palenie i dygresje",
+   "summary_1_sentence": "Luźna rozmowa o jedzeniu, napojach i paleniu na balkonie.",
+   "tags": [
+    "wstęp",
+    "dieta",
+    "palenie",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Podróże i kino domowe",
+   "summary_1_sentence": "Pomysły na wyjazdy na Bali lub do Meksyku i rozmowa o jakości obrazu w streamingu.",
+   "tags": [
+    "podróże",
+    "bali",
+    "netflix",
+    "kino domowe"
+   ]
+  },
+  {
+   "start_seconds": 225,
+   "title": "Apel o wspólne zasady podróżowania",
+   "summary_1_sentence": "Omówienie artykułu z The Lancet wzywającego do ujednolicenia reguł podróżowania w Europie i komentarz do testów oraz kwarantanny.",
+   "tags": [
+    "lancet",
+    "europa",
+    "podróże",
+    "kwarantanna"
+   ]
+  },
+  {
+   "start_seconds": 405,
+   "title": "Bond i lokowanie produktu",
+   "summary_1_sentence": "Rozmowa o przesuniętej premierze i o tym, że trzeba kręcić od nowa sceny z telefonem w roli reklamy.",
+   "tags": [
+    "james bond",
+    "placement",
+    "telefon",
+    "premiera"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Beata Szydło i Amber Gold",
+   "summary_1_sentence": "Żart o reklamie i porównanie sytuacji z filmu do afery Amber Gold.",
+   "tags": [
+    "beata szydło",
+    "amber gold",
+    "reklama",
+    "satyra"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "James Bond",
+  "Beata Szydło"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 405,
+   "text": "Trzeba od nowa kręcić scenę z lokowaniem produktu."
+  },
+  {
+   "start_seconds": 661,
+   "text": "Beata Szydło, proszę państwa, Amber Gold."
+  }
+ ]
+}

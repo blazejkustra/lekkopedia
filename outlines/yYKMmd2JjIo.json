@@ -1,0 +1,98 @@
+{
+ "id": "yYKMmd2JjIo",
+ "title": "Ciągnij Siwek! - LS #33",
+ "date": "2011-04-12",
+ "duration": 409,
+ "summary": "Poranny odcinek, w którym prowadzący żartują o zimnie po prysznicu i o obrażaniu się, po czym wracają do sprawy Zbigniewa Hołdysa i „Wprost”. Główny temat to kradzież kabla w Gruzji i Armenii, która odcięła tam internet, oraz wizja podobnej katastrofy w Polsce. Całość kończą pozdrowienia, głupie prawo ze Stanów i nieudane rymowanie Włodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i spizga",
+   "summary_1_sentence": "Prowadzący witają się z Panią Kasią i Panem Andrzejem oraz żartują o zimnie po wyjściu spod prysznica.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "pan andrzej",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Hołdys wraca do „Wprost”",
+   "summary_1_sentence": "Wątek z początków programu: Zbigniew Hołdys odchodził z gazety przez odejście Terlikowskiego, a Lis pozwala mu pisać, co chce.",
+   "tags": [
+    "hołdys",
+    "wprost",
+    "lis",
+    "terlikowski",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Kradzież kabla w Gruzji i Armenii",
+   "summary_1_sentence": "Zbieraczka złomu ukradła kabel i odcięła internet w dwóch krajach, co prowadzi do obaw o polskie łącze.",
+   "tags": [
+    "internet",
+    "gruzja",
+    "armenia",
+    "kabel",
+    "absurdy"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Ciągnij, Siwek!",
+   "summary_1_sentence": "Wizja rolnika, który orze pole i przerywa kabel internetowy, po czym kończy się upload na YouTube.",
+   "tags": [
+    "siwek",
+    "pług",
+    "internet",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Pozdrowienia i głupie prawo",
+   "summary_1_sentence": "Pozdrowienie dla Sylwii Misiewicz i prawo ze stanu Nowy Jork o karze śmierci za skok z budynku.",
+   "tags": [
+    "pozdrowienia",
+    "głupie prawo",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Rymowanie i zakończenie",
+   "summary_1_sentence": "Włodek nie potrafi zarymować, a prowadzący zachęcają do wysyłania maili i przypominają o godzinie publikacji odcinków.",
+   "tags": [
+    "rymowanie",
+    "outro",
+    "lekkostroniczy.tv"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Zbigniew Hołdys",
+  "Tomasz Lis",
+  "Tomasz Terlikowski",
+  "Sylwia Misiewicz",
+  "Pani Kasia",
+  "Pan Andrzej"
+ ],
+ "running_jokes": [
+  "Pan Andrzej w ciemnych okularach",
+  "Włodek nie umie rymować",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 211,
+   "text": "Wystarczy przeciąć jeden kabel, żeby odciąć internet w dwóch krajach."
+  },
+  {
+   "start_seconds": 237,
+   "text": "Ciągnij, siwek, ciągnij. Siwek pociągnie."
+  }
+ ]
+}

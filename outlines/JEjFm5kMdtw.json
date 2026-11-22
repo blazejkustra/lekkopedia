@@ -1,0 +1,99 @@
+{
+ "id": "JEjFm5kMdtw",
+ "title": "Flagi świata QUIZ. Sprawdź swoją wiedzę",
+ "date": "2024-01-17",
+ "duration": 845,
+ "summary": "Włodek i Karol zgadują flagi świata w quizie na kilku poziomach trudności, od Easy do Impossible, i często się mylą. Odcinek kończy się wnioskiem, że znają flagi gorzej niż przed quizem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zasady quizu z flagami",
+   "summary_1_sentence": "Prowadzący witają widzów i tłumaczą, że będą zgadywać flagi na różnych poziomach trudności.",
+   "tags": [
+    "quiz",
+    "flagi",
+    "zasady",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Poziom Easy",
+   "summary_1_sentence": "Zgadują łatwiejsze flagi, mylą Austrię z Peru i kłócą się, czy Wielka Brytania jest krajem.",
+   "tags": [
+    "easy",
+    "flagi",
+    "austria",
+    "wielka brytania"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Ekwador kontra Kolumbia",
+   "summary_1_sentence": "Pomyłki przy flagach Kolumbii i Ekwadoru oraz spór o Norwegię i Islandię.",
+   "tags": [
+    "ekwador",
+    "kolumbia",
+    "norwegia",
+    "islandia"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Poziom Medium",
+   "summary_1_sentence": "Na średnim poziomie błądzą przy flagach Monako, Indonezji i Węgier, przy których Włodek przyznaje, że ich nie zna.",
+   "tags": [
+    "medium",
+    "węgry",
+    "monako",
+    "indonezja"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Poziom Hard",
+   "summary_1_sentence": "Trudniejsze flagi, w tym Kurakao i Gruzja, wywołują zgadywanie na ślepo i spory o zasady.",
+   "tags": [
+    "hard",
+    "kurakao",
+    "gruzja",
+    "zgadywanie"
+   ]
+  },
+  {
+   "start_seconds": 726,
+   "title": "Impossible i podsumowanie",
+   "summary_1_sentence": "Po poziomie Impossible prowadzący stwierdzają, że znają flagi gorzej niż przed quizem, i zapowiadają odcinek 100.",
+   "tags": [
+    "impossible",
+    "podsumowanie",
+    "zakończenie",
+    "best of"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Donald Tusk",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Norwegia i Islandia na odwrót",
+  "Włodek nie zna flagi Węgier",
+  "Pomylone Ekwador i Kolumbia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 320,
+   "text": "My jesteśmy najmniej oryginalną flagą, jaka może być."
+  },
+  {
+   "start_seconds": 427,
+   "text": "Nigdy się nie zastanawiałem nad tym, jaka jest flaga Węgier."
+  },
+  {
+   "start_seconds": 726,
+   "text": "Mam wrażenie, że jeszcze gorzej znam flagi niż zanim zaczęliśmy."
+  }
+ ]
+}

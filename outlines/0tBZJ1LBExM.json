@@ -1,0 +1,132 @@
+{
+ "id": "0tBZJ1LBExM",
+ "title": "Zakaz sprzedaży alkoholu",
+ "date": "2024-05-24",
+ "duration": 841,
+ "summary": "Prowadzący omawiają stronę ciszaalkoholowa.pl i pomysł zakazu nocnej sprzedaży alkoholu, a potem przechodzą do nowego prezydenta Krakowa Aleksandra Miszalskiego i jego filmików z gabinetu. W drugiej części polecają film „Perfect Days”, wspominają filmy akcji, żartują o akademikach i parodiują reportaż z więzienia.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Cisza alkoholowa i ograniczanie sprzedaży",
+   "summary_1_sentence": "Omawiają stronę o zakazie nocnej sprzedaży alkoholu, spadek interwencji policji w Krakowie i własne doświadczenia z nocnymi zakupami.",
+   "tags": [
+    "alkohol",
+    "zakaz",
+    "wolność",
+    "kraków",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Konsultacje w Warszawie i gabinet Miszalskiego",
+   "summary_1_sentence": "Żartują o konsultacjach miejskich dla Trzaskowskiego, a potem oglądają filmiki z Instagrama nowego prezydenta Krakowa.",
+   "tags": [
+    "trzaskowski",
+    "miszalski",
+    "instagram",
+    "kraków",
+    "samorząd"
+   ]
+  },
+  {
+   "start_seconds": 276,
+   "title": "Który to prezydent Krakowa?",
+   "summary_1_sentence": "Pytają ChatGPT o liczbę prezydentów miasta, po czym wspominają polityczną przeszłość Miszalskiego.",
+   "tags": [
+    "chatgpt",
+    "kraków",
+    "miszalski",
+    "sld",
+    "pzpr"
+   ]
+  },
+  {
+   "start_seconds": 434,
+   "title": "Film „Perfect Days”",
+   "summary_1_sentence": "Włodek poleca film o pracowniku myjącym toalety w Tokio, a Karol przyznaje, że nie lubi filmów o prostym życiu.",
+   "tags": [
+    "perfect days",
+    "film",
+    "tokio",
+    "oskar",
+    "rekomendacja"
+   ]
+  },
+  {
+   "start_seconds": 543,
+   "title": "Filmy akcji na zmęczenie",
+   "summary_1_sentence": "Wspominają starsze filmy akcji, takie jak „Ścigany”, „Godzina zemsty” z Melem Gibsonem i „Specjalista” ze Sharon Stone.",
+   "tags": [
+    "filmy akcji",
+    "ścigany",
+    "mel gibson",
+    "sharon stone",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 629,
+   "title": "Stare nagranie z pokoju w akademiku",
+   "summary_1_sentence": "Przypomina im się dawny filmik pokazujący pokój w akademiku i jego bałagan.",
+   "tags": [
+    "akademik",
+    "pokój",
+    "wspomnienia",
+    "kulisy"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Parodia reportażu z więzienia w Białołęce",
+   "summary_1_sentence": "Odgrywają scenkę w stylu reportażu z zakładu karnego w Białołęce, żartując z celi i wspólnego pokoju.",
+   "tags": [
+    "białołęka",
+    "parodia",
+    "więzienie",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 767,
+   "title": "Weekend, akademiki i sprzątanie pokoju",
+   "summary_1_sentence": "Na zakończenie wspominają mieszkanie w pokojach wieloosobowych i sprzątanie tylko własnej części pokoju.",
+   "tags": [
+    "akademik",
+    "sprzątanie",
+    "weekend",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarek Śpiewak",
+  "Rafał Trzaskowski",
+  "Aleksander Miszalski",
+  "Jacek Majchrowski",
+  "Mel Gibson",
+  "Sharon Stone",
+  "Mateusz",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Azbest i „Hej Mercedes” jako żarty z AI",
+  "Przytyki o niedokończonych studiach",
+  "Prośby o pokazanie kolejnych rzeczy: „daj, pokaż”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 85,
+   "text": "Pewnego dnia to się nazywa gotowanie żaby i się nie zorientujesz, a zabiorą ci wolność."
+  },
+  {
+   "start_seconds": 219,
+   "text": "Ten filmik bez tej muzyki byłby lepszy."
+  },
+  {
+   "start_seconds": 486,
+   "text": "Ja nie lubię filmów o prostym życiu."
+  }
+ ]
+}

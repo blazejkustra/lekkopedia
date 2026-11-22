@@ -1,0 +1,109 @@
+{
+ "id": "i91Zb_d6pnw",
+ "title": "Podsumowanie roku 2013 - TV Włodzisław #742",
+ "date": "2013-12-31",
+ "duration": 645,
+ "summary": "Sylwestrowa parodia lokalnej telewizji TV Włodzisław z podsumowaniem roku 2013 w gminie, kraju i świecie. Prowadzący czytają absurdalne wiadomości o sportowcach, zapomogach, sponsorach i wyłączaniu sygnału analogowego. Całość zamyka dłuższe podsumowanie i życzenia dla widzów.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Powitanie i pomyłki w czytaniu",
+   "summary_1_sentence": "Prowadzący witają widzów w TV Włodzisław i mylą się w datach i odmianie słów.",
+   "tags": [
+    "tv włodzisław",
+    "parodia",
+    "wstęp",
+    "pomyłki"
+   ]
+  },
+  {
+   "start_seconds": 32,
+   "title": "Wiadomości z gminy",
+   "summary_1_sentence": "Zapowiedź sylwestra na rynku, sportowa wiadomość o Katarzynie Kuleji, zapomogi i demografia gminy.",
+   "tags": [
+    "gmina",
+    "sylwester",
+    "zapomogi",
+    "demografia"
+   ]
+  },
+  {
+   "start_seconds": 172,
+   "title": "Sponsorzy telewizji",
+   "summary_1_sentence": "Czytanie absurdalnych reklam lokalnych firm, w tym komisu samochodowego z regulacją przebiegów.",
+   "tags": [
+    "sponsorzy",
+    "reklamy",
+    "komis",
+    "przebiegi"
+   ]
+  },
+  {
+   "start_seconds": 251,
+   "title": "Polska: nowe miejscowości i Wałbrzych",
+   "summary_1_sentence": "Zmiany nazw miejscowości i odzyskanie przez Wałbrzych statusu miasta na prawach powiatu.",
+   "tags": [
+    "polska",
+    "miejscowości",
+    "wałbrzych",
+    "nazwy"
+   ]
+  },
+  {
+   "start_seconds": 305,
+   "title": "Cyfryzacja i festiwal w Opolu",
+   "summary_1_sentence": "Wyłączenie sygnału analogowego w gminie oraz nieudane występy gminnych artystów w Opolu.",
+   "tags": [
+    "cyfryzacja",
+    "opole",
+    "telewizja",
+    "festiwal"
+   ]
+  },
+  {
+   "start_seconds": 414,
+   "title": "Podsumowanie roku TV Włodzisław",
+   "summary_1_sentence": "Wikipedia, oglądalność, Orkan Xawery prowadzący dziennik oraz ciekawostki ze świata.",
+   "tags": [
+    "oglądalność",
+    "orkan",
+    "ibisz",
+    "podsumowanie"
+   ]
+  },
+  {
+   "start_seconds": 578,
+   "title": "Życzenia sylwestrowe",
+   "summary_1_sentence": "Prowadzący dziękują widzom i apelują, by nie oglądali odcinka na podwójnym gazie.",
+   "tags": [
+    "sylwester",
+    "życzenia",
+    "widzowie",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Katarzyna Kuleja",
+  "Andrzej Kania",
+  "Krzysztof Ibisz",
+  "Władysław Gomułka",
+  "Roman Abramowicz",
+  "Grzegorz Lubczyński"
+ ],
+ "running_jokes": [
+  "Błędy w odczytywaniu daty 2013",
+  "Absurdalne reklamy sponsorów",
+  "Wójt i pleban jako odbiorcy telewizji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 88,
+   "text": "Źle stanęła i teraz kuleje."
+  },
+  {
+   "start_seconds": 278,
+   "text": "Miejscowość Potoczyska zmieniła nazwę na Tęga Gruba Baba."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "BWkp2UpDWJs",
+ "title": "Afera z pociągami NEWAG. Sprawa trafiła do prokuratury",
+ "date": "2023-12-15",
+ "duration": 859,
+ "summary": "Odcinek o aferze związanej z pociągami Newag Impuls, które po serwisie w niezależnym warsztacie miały się nie uruchamiać. Prowadzący opisują odkrycie hakerów z Dragon Sector, porównują sprawę do prawa do naprawy i spierają się, czy sprawa jest już udowodniona.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp do odcinka",
+   "summary_1_sentence": "Żartobliwe powitanie i przygotowanie do tematu.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "powitanie",
+    "odcinek"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Zapowiedź afery Newag",
+   "summary_1_sentence": "Pytają widzów z Nowego Sącza, czy znają firmę Newag, i wprowadzają temat afery.",
+   "tags": [
+    "newag",
+    "afera",
+    "nowy sącz",
+    "pociągi"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Impuls i Koleje Dolnośląskie",
+   "summary_1_sentence": "Opisują pociągi Impuls i potrzebę okresowych przeglądów, które Newag chciał wykonać sam.",
+   "tags": [
+    "impuls",
+    "koleje dolnośląskie",
+    "przegląd",
+    "serwis"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Przetarg i SPS",
+   "summary_1_sentence": "Tańszą ofertę serwisu złożyła firma Serwis Pojazdów Szynowych, więc zamówienie trafiło do niej.",
+   "tags": [
+    "przetarg",
+    "sps",
+    "oferta",
+    "serwis"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Pociągi nie chcą ruszyć",
+   "summary_1_sentence": "Po serwisie pociągi nie startowały, a kary dla przewoźnika rosły.",
+   "tags": [
+    "awarie",
+    "kary",
+    "impuls",
+    "blokada"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Hakerzy i reverse engineering",
+   "summary_1_sentence": "Specjaliści odkryli w kodzie blokady związane z lokalizacją i datą.",
+   "tags": [
+    "hakerzy",
+    "kod",
+    "gps",
+    "dragon sector"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Dieselgate i prawo do naprawy",
+   "summary_1_sentence": "Porównują sprawę do dieselgate i do walki Louisa Rossmanna o prawo do naprawiania sprzętu.",
+   "tags": [
+    "dieselgate",
+    "rossmann",
+    "prawo do naprawy",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Jakubas i reakcje mediów",
+   "summary_1_sentence": "Money.pl i Business Insider opisują zarzuty, a Zbigniew Jakubas odpiera oskarżenia.",
+   "tags": [
+    "jakubas",
+    "media",
+    "onet",
+    "newag"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Stanowisko spółki i notowania",
+   "summary_1_sentence": "Cytują oświadczenie o manipulacji akcjami i spadku notowań Newagu.",
+   "tags": [
+    "oświadczenie",
+    "akcje",
+    "notowania",
+    "giełda"
+   ]
+  },
+  {
+   "start_seconds": 471,
+   "title": "Spór o bulwers",
+   "summary_1_sentence": "Karol i Włodek spierają się, czy sprawa jest już udowodniona i czy można ufać hakerom.",
+   "tags": [
+    "spór",
+    "dowody",
+    "zaufana trzecia strona",
+    "hakerzy"
+   ]
+  },
+  {
+   "start_seconds": 626,
+   "title": "Cieszyński i mindset",
+   "summary_1_sentence": "Wskazują wpis Janusza Cieszyńskiego i dyskutują o tym, czy blokowanie napraw w kodzie byłoby uczciwe.",
+   "tags": [
+    "cieszyński",
+    "mindset",
+    "umowa",
+    "transparentność"
+   ]
+  },
+  {
+   "start_seconds": 728,
+   "title": "Żarty o hakerach",
+   "summary_1_sentence": "Żartują, jak wyobrażają sobie hakerów z Thinkpadami i dystrybucją Linuxa, i pozdrawiają Dragon Sector.",
+   "tags": [
+    "dragon sector",
+    "żarty",
+    "thinkpad",
+    "hakerzy"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Scrum master",
+   "summary_1_sentence": "Kończą hermetycznym żartem o scrum masterze jako najbardziej przepłacanej posadzie, a po napisach pojawia się dogrywka o head of product.",
+   "tags": [
+    "scrum master",
+    "żart",
+    "praca it",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zbigniew Jakubas",
+  "Janusz Cieszyński",
+  "Louis Rossmann",
+  "Jakub Stępniewicz",
+  "Sergiusz Bazański",
+  "Michał Kowalczyk"
+ ],
+ "running_jokes": [
+  "scrum master jako najbardziej przepłacana posada",
+  "pudełko klocków Lego i długi list od prawników",
+  "hakerzy z Thinkpadami",
+  "head of product w dogrywce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 445,
+   "text": "Oni nie wyglądają jak ludzie, którzy chcą kłamać."
+  },
+  {
+   "start_seconds": 780,
+   "text": "Ja pozdrawiam serdecznie chłopaków z Dragon Sector."
+  },
+  {
+   "start_seconds": 806,
+   "text": "Scrum master to najbardziej przepłacana posada."
+  }
+ ]
+}

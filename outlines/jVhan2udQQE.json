@@ -1,0 +1,136 @@
+{
+ "id": "jVhan2udQQE",
+ "title": "Poczta Polska vs. InPost",
+ "date": "2024-03-19",
+ "duration": 948,
+ "summary": "Prowadzący zaczynają od merchu od Dawida i żartów o Radku Kotarskim, a potem omawiają plany InPostu wobec listów i Poczty Polskiej. Opisują też skargę mieszkańca Strzałkowa i zarobki listonoszy, po czym poprawiają wątek o wynajmie aut na kartę debetową. Na koniec Włodek i Karol czytają mail Adriana o zbiórce na DMD i żartują o programie Goats.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bluzy od Dawida i start odcinka",
+   "summary_1_sentence": "Prowadzący pokazują koszulkę i bluzę od Dawida Myśliwca i żartują o tym, który prezent jest fajniejszy.",
+   "tags": [
+    "merch",
+    "dawid myśliwiec",
+    "bluza",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Radek Kotarski i Kamera Cafe",
+   "summary_1_sentence": "Prowadzący żartują o konkurencyjnym programie Radka, który współtworzy serial Kamera Cafe, i porównują wyświetlenia.",
+   "tags": [
+    "radek kotarski",
+    "kamera cafe",
+    "youtube",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Linux przekroczył 4 procent rynku",
+   "summary_1_sentence": "Włodek zachęca widzów do pisania maili o Linuxie i żartuje z komendy ls w terminalu.",
+   "tags": [
+    "linux",
+    "maile",
+    "terminal",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Fragment z udziałem Radka",
+   "summary_1_sentence": "Prowadzący oglądają fragment, w którym bohaterowie organizują imprezę z dymem i nagłośnieniem, i komentują go.",
+   "tags": [
+    "kamera cafe",
+    "serial",
+    "impreza",
+    "fragment"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "InPost kontra Poczta Polska",
+   "summary_1_sentence": "InPost wchodzi w listy i mini paczki za 11,99 zł, a prowadzący porównują to z ceną listu priorytetowego i argumentują za wolnym rynkiem.",
+   "tags": [
+    "inpost",
+    "poczta polska",
+    "paczkomaty",
+    "listy"
+   ]
+  },
+  {
+   "start_seconds": 457,
+   "title": "Listonosz w sanatorium i pensja 4023 zł",
+   "summary_1_sentence": "Czytają skargę mieszkańca Strzałkowa, który od miesiąca nie dostaje listów, oraz informację, że stawka rekrutacyjna listonosza jest niższa niż płaca minimalna.",
+   "tags": [
+    "poczta polska",
+    "listonosz",
+    "zarobki",
+    "skarga"
+   ]
+  },
+  {
+   "start_seconds": 666,
+   "title": "Poprawka o karcie debetowej i depozycie",
+   "summary_1_sentence": "Karol broni swojej wypowiedzi o wynajmie aut na kartę debetową i tłumaczy różnicę między depozytem a dodatkową opłatą.",
+   "tags": [
+    "wynajem auta",
+    "karta debetowa",
+    "depozyt",
+    "poprawka"
+   ]
+  },
+  {
+   "start_seconds": 774,
+   "title": "Zbiórka na DMD i mail Adriana",
+   "summary_1_sentence": "Czytają mail Adriana, który choruje na dystrofię mięśniową i dziękuje za nagłośnienie zbiórki na terapię genową dla dzieci.",
+   "tags": [
+    "dmd",
+    "zbiórka",
+    "maile",
+    "pomoc"
+   ]
+  },
+  {
+   "start_seconds": 879,
+   "title": "Goats i pożegnanie",
+   "summary_1_sentence": "Prowadzący żartują z programu Goats z udziałem Wengi i kończą nagranie.",
+   "tags": [
+    "goats",
+    "wenga",
+    "żarty",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dawid Myśliwiec",
+  "Radek Kotarski",
+  "Krzysztof Stanowski",
+  "Rafał Brzoska",
+  "Adrian",
+  "Wenga"
+ ],
+ "running_jokes": [
+  "Radek Kotarski kradnie widzów i tematy",
+  "merch od Dawida: kto dostał fajniejszą rzecz",
+  "„jedna złośliwość”",
+  "maile o Linuxie i komenda ls"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Jeżeli na paczkomacie jest reklama infaktu, to na poziomie mojego krocza jest skrytka."
+  },
+  {
+   "start_seconds": 614,
+   "text": "My tu jesteśmy od picia kawki i jedzenia Delicji, mam przerwę śniadaniową."
+  },
+  {
+   "start_seconds": 720,
+   "text": "Sprawdźcie sobie znaczenie słowa depozyt."
+  }
+ ]
+}

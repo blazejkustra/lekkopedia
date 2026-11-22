@@ -1,0 +1,139 @@
+{
+ "id": "PMLoEqj9Gs8",
+ "title": "iPhone Duo. Hit czy kit?",
+ "date": "2026-09-15",
+ "duration": 853,
+ "summary": "Odcinek poświęcony zapowiedzianemu przez Apple składanemu iPhone'owi Duo. Prowadzący komentują wpis Grzegorza Marczaka, porównują Duo z Samsungiem Fold, zastanawiają się, czy w ogóle kupiliby pierwszą wersję składaka, i na koniec zachwycają się latarką w zegarku Garmin.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Apple wraca z iPhone Duo",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek o nowościach Apple i żartują z początku nagrania.",
+   "tags": [
+    "apple",
+    "iphone duo",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Wpis Grzegorza Marczaka",
+   "summary_1_sentence": "Czytają wpis Grzegorza Marczaka na X, według którego Duo sprzeda się, bo zrobił go Apple.",
+   "tags": [
+    "grzegorz marczak",
+    "apple",
+    "ekosystem",
+    "x",
+    "składak"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Rysik i Steve Jobs",
+   "summary_1_sentence": "Żart z tego, że telefon obsłuży rysik, o który Steve Jobs kiedyś pogardzał.",
+   "tags": [
+    "rysik",
+    "steve jobs",
+    "żarty",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Co dygnie w składaku",
+   "summary_1_sentence": "Prowadzący sprawdzają, czy telefon im \"dygnął\", i pokazują dostępne sposoby otwierania i ustawiania urządzenia.",
+   "tags": [
+    "dygnął",
+    "składak",
+    "funkcje",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Samsung Fold i ceny",
+   "summary_1_sentence": "Porównanie Duo z Galaxy Fold 8, pytanie o cenę i wzmianka, że Krzysztof Stanowski ma folda.",
+   "tags": [
+    "samsung",
+    "galaxy fold",
+    "cena",
+    "stanowski",
+    "android"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Czy kupić pierwszą wersję",
+   "summary_1_sentence": "Włodek i Karol dyskutują o bugach pierwszych modeli, zawiasie i ryzyku zepsucia telefonu.",
+   "tags": [
+    "pierwsza wersja",
+    "zawias",
+    "ubezpieczenie",
+    "cena",
+    "bugi"
+   ]
+  },
+  {
+   "start_seconds": 442,
+   "title": "Trzy powody i multitasking",
+   "summary_1_sentence": "Włodek prosi o trzy racjonalne powody zakupu, a Karol przekonuje, że multitasking na dużym ekranie nie ma sensu.",
+   "tags": [
+    "multitasking",
+    "ekran",
+    "ipad mini",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 571,
+   "title": "Konferencja Apple po Jobsie",
+   "summary_1_sentence": "Włodek krytykuje obecną konferencję Apple za sprzedażowy ton w porównaniu z prezentacjami Steve'a Jobsa.",
+   "tags": [
+    "konferencja",
+    "steve jobs",
+    "tim cook",
+    "apple",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 678,
+   "title": "Garmin, Apple Watch i latarka",
+   "summary_1_sentence": "Prowadzący chwalą latarkę w zegarku, pokazują własne tarcze Garmina i dyskutują o body battery oraz poziomie stresu.",
+   "tags": [
+    "garmin",
+    "apple watch",
+    "latarka",
+    "body battery",
+    "smartwatch"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Grzegorz Marczak",
+  "Steve Jobs",
+  "Tim Cook",
+  "Krzysztof Stanowski"
+ ],
+ "running_jokes": [
+  "\"Dygnął\" jako miara zachwytu nowym produktem",
+  "\"Wow, an amazing\" z prezentacji Apple",
+  "\"Zgadzam się z przedmówcą\"",
+  "Latarka w zegarku jako najlepszy feature"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 345,
+   "text": "Pokaż mi swój telefon, a powiem ci kim jesteś. A jak nie masz telefonu, jesteś nikim."
+  },
+  {
+   "start_seconds": 395,
+   "text": "Ja nie chcę być betatesterem Apple za takie pieniądze."
+  },
+  {
+   "start_seconds": 700,
+   "text": "To się wydaje takie głupie, a to jest the best feature ever."
+  }
+ ]
+}

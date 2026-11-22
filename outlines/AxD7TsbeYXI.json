@@ -1,0 +1,77 @@
+{
+ "id": "AxD7TsbeYXI",
+ "title": "Piersi a intelekt - LS #189",
+ "date": "2011-11-17",
+ "duration": 347,
+ "summary": "Pierwszy odcinek nagrany w nowym miejscu: prowadzący witają się w nowym wnętrzu, wprowadzają nowy dział z mailami od widzów i żartują o pani Kasi oraz grupie na Facebooku. W tematach pojawia się artykuł z Forum o tym, jak mężczyźni postrzegają kobiety, oraz ślady po kulach w oknach Białego Domu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowe miejsce i pani Kasia",
+   "summary_1_sentence": "Karol i Włodek witają widzów w nowej scenerii, pokazują dekoracje i przedstawiają panią Kasię oraz grupę na Facebooku.",
+   "tags": [
+    "intro",
+    "nowe miejsce",
+    "pani kasia",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Jak faceci postrzegają kobiety",
+   "summary_1_sentence": "Na podstawie artykułu z Forum prowadzący żartują, że mężczyźni oceniają kobietę całą po jednej ładnej cesze, na przykład piersiach, i dopisują jej resztę zalet.",
+   "tags": [
+    "kobiety",
+    "stereotypy",
+    "piersi",
+    "forum"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Kule w Białym Domu",
+   "summary_1_sentence": "Omawiają ślady kul w kuloodpornych oknach Białego Domu i żartują, że strzelał ktoś, kto nie wiedział o szybach, albo trafił w archiwum.",
+   "tags": [
+    "biały dom",
+    "zamach",
+    "usa",
+    "kule"
+   ]
+  },
+  {
+   "start_seconds": 255,
+   "title": "Nowy dział z mailami",
+   "summary_1_sentence": "Prowadzący zapraszają do pisania maili i odpowiadają na pytanie Eweliny o to, dlaczego odszedł Tomek, i o hasło Hugh Jackman.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "tomek",
+    "hugh jackman"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "Ewelina",
+  "Tomek",
+  "Hugh Jackman"
+ ],
+ "running_jokes": [
+  "Proszę pana",
+  "pani Kasia i grupa na Facebooku na dziś",
+  "mail na Kasia małpa lekkostronniczy TV",
+  "żarty o piersiach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Proszę pana, ja panu nie wchodzę pod kołdrę i ja panu nie wymieniam pościeli."
+  },
+  {
+   "start_seconds": 299,
+   "text": "Mam nadzieję że jutro będziecie mieli super wypasiony humor."
+  }
+ ]
+}

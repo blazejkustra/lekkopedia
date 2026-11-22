@@ -1,0 +1,97 @@
+{
+ "id": "ykfg0-QczVc",
+ "title": "iPolska - LS #726",
+ "date": "2013-12-09",
+ "duration": 243,
+ "summary": "Parodia wywiadu z Jarosławem Gowinem, który rzekomo założył partię Polska Razem z logiem przypominającym jabłko Apple i planuje przekształcić ją w iPolskę. Skecz miesza żarty o sprzęcie Apple, jednostkach pojemności w gowinach i polityce, a kończy się konkursem na iPada.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wywiad z Jarosławem Gowinem",
+   "summary_1_sentence": "Parodia wywiadu z Gowinem o jego nowej partii Polska Razem.",
+   "tags": [
+    "gowin",
+    "polityka",
+    "skecz",
+    "polska razem"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Logo jabłko i Apple",
+   "summary_1_sentence": "Prowadzący dopytują o jabłko w logo, a polityk przekonuje, że Apple robi najlepszy sprzęt.",
+   "tags": [
+    "logo",
+    "apple",
+    "gowin",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "iPolska i pojemność w gowinach",
+   "summary_1_sentence": "Partia ma po wejściu do Sejmu stać się iPolską sprzedającą sprzęt, a pojemność dysków mierzy się w gowinach.",
+   "tags": [
+    "ipolska",
+    "sprzęt",
+    "gowiny",
+    "time capsule"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Internet kpi z Gowina",
+   "summary_1_sentence": "Odwołanie do internetowych memów o tym, że Gowin założył Apple, i grafiki z jego rzekomą rolą współzałożyciela.",
+   "tags": [
+    "memy",
+    "internet",
+    "apple",
+    "gowin"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Tusk, Miller i plany na 2015",
+   "summary_1_sentence": "Polityk wyrywa Polskę ze szponów Tuska i nie odda jej Millerowi, a do wyborów w 2015 roku zajmie się PR-em.",
+   "tags": [
+    "tusk",
+    "miller",
+    "wybory",
+    "pr"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Konkurs z iPadem",
+   "summary_1_sentence": "Odcinek okazuje się sponsorowany przez Gowina i Polskę Razem, a widzowie mogą wygrać iPada.",
+   "tags": [
+    "konkurs",
+    "ipad",
+    "sponsor",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Gowin",
+  "Donald Tusk",
+  "Leszek Miller",
+  "Steve Jobs",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "gowiny jako jednostka pojemności",
+  "iPolska",
+  "partia, która ma się \"nic\" zajmować i zbierać pieniążki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Na przykład dysk o pojemności trzech Gowinów."
+  },
+  {
+   "start_seconds": 93,
+   "text": "Może być wersja na jednego Gowina, może być wersja do trzech Gowinów."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "Hu__4tfGF20",
+ "title": "Co psuje wzrok powered by szkła Transitions | KWTW",
+ "date": "2016-05-10",
+ "duration": 310,
+ "summary": "Odcinek sponsorowany przez szkła Transitions opowiada o historii ochrony i poprawiania wzroku, od starożytnych soczewek po okulary i monokle. Autor omawia też mity o telewizji i czytaniu oraz wpływ promieniowania UV na oczy.",
+ "topics": [
+  {
+   "start_seconds": 21,
+   "title": "Oko i jego znaczenie",
+   "summary_1_sentence": "Wstęp o wzroku jako zmyśle ważnym także kulturowo, i o ludzkich próbach ochrony oczu.",
+   "tags": [
+    "wzrok",
+    "kultura",
+    "oko",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 72,
+   "title": "Pierwsze soczewki i kamienie do czytania",
+   "summary_1_sentence": "Od asyryjskiej soczewki, przez Senekę, po dzieło Ibn al-Hajsama o optyce.",
+   "tags": [
+    "soczewka",
+    "seneka",
+    "optyka",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 98,
+   "title": "Pierwsze okulary",
+   "summary_1_sentence": "Okulary powstały w Treviso około 1260 roku i szybko stały się też elementem stylu.",
+   "tags": [
+    "okulary",
+    "treviso",
+    "styl",
+    "średniowiecze"
+   ]
+  },
+  {
+   "start_seconds": 124,
+   "title": "Lorgnon i monokl",
+   "summary_1_sentence": "Lorgnon i monokl były oznaką statusu, a monokl wyszedł z mody przez skojarzenia z nazistowskimi oficerami.",
+   "tags": [
+    "lorgnon",
+    "monokl",
+    "status",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Mity o ekranach",
+   "summary_1_sentence": "Siedzenie blisko telewizora jest mitem, ale zmęczenie oczu przy komputerze wynika z długotrwałego napięcia mięśni.",
+   "tags": [
+    "telewizja",
+    "mity",
+    "komputer",
+    "zmęczenie oczu"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Słońce i promieniowanie UV",
+   "summary_1_sentence": "Rodzaje UV, ślepota śnieżna i długotrwałe narażenie szczególnie groźne dla osób o jasnych tęczówkach.",
+   "tags": [
+    "uv",
+    "słońce",
+    "ślepota śnieżna",
+    "tęczówki"
+   ]
+  },
+  {
+   "start_seconds": 277,
+   "title": "Reklama Transitions",
+   "summary_1_sentence": "Autor opowiada o okularach, które ściemniają się w słońcu, i o wspomnieniu bycia jedynym okularnikiem w klasie.",
+   "tags": [
+    "transitions",
+    "okulary",
+    "reklama",
+    "wspomnienie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Seneka Młodszy",
+  "Ibn al-Hajsam"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 157,
+   "text": "Chyba każdy z nas słyszał od mamy, żeby nie siedzieć za blisko kineskopu."
+  },
+  {
+   "start_seconds": 277,
+   "text": "Byłem jedynym dzieciakiem, które nosiło okulary."
+  },
+  {
+   "start_seconds": 302,
+   "text": "Teraz już okulary tylko dodają mi IQ."
+  }
+ ]
+}

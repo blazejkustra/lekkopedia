@@ -1,0 +1,139 @@
+{
+ "id": "cN20BMXYg58",
+ "title": "Co jest nie tak z naszym systemem edukacji - Lekko Stronniczy 1578",
+ "date": "2021-10-20",
+ "duration": 1053,
+ "summary": "Prowadzący zaczynają od reklam i żartów o oglądaniu seriali i zamawianiu paczek z Niemiec, a potem przechodzą do głównego tematu: absurdów polskiej szkoły, w tym zadań z babeczkami i klucza odpowiedzi. Dyskutują, czy winny jest system, czy nauczyciele, i ile z szkolnej wiedzy w ogóle zostaje w głowie. Dalej wracają do Robina Williamsa, Asterixa i Obelixa, maila o rozmowie z Tomaszem Rożkiem i śmiania się z ludzi, a odcinek kończy zapowiedź filmu Wesele.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Reklama podcastu o polskich filmach",
+   "summary_1_sentence": "Prowadzący zachwalają podcast, w którym redaktorzy dyskutują o najlepszych polskich filmach, i wchodzą w żarty o Asterixie i Obelixie.",
+   "tags": [
+    "reklama",
+    "podcast",
+    "polskie filmy",
+    "asterix"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Oglądanie seriali i paczki z Niemiec",
+   "summary_1_sentence": "Żartobliwa rozmowa o 72-godzinnym dostępie do odcinków, wypożyczaniu filmów, zamawianiu paczek z Niemiec i wirtualnej karcie amerykańskiej.",
+   "tags": [
+    "streaming",
+    "paczki",
+    "niemcy",
+    "zakupy online"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Artykuł o ocenianiu według klucza",
+   "summary_1_sentence": "Czytają artykuł z parenting.pl o tym, że uczeń ma odpowiadać ściśle według klucza, i komentują przykłady zadań.",
+   "tags": [
+    "szkoła",
+    "edukacja",
+    "klucz odpowiedzi",
+    "parenting"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Babeczki i zeszyty: matematyka bez rozumienia",
+   "summary_1_sentence": "Rozbierają zadania, w których poprawna odpowiedź dziecka została przekreślona, i zastanawiają się, czy nauczyciel powinien wyjaśniać błędy.",
+   "tags": [
+    "matematyka",
+    "zadania",
+    "nauczyciele",
+    "oceny"
+   ]
+  },
+  {
+   "start_seconds": 457,
+   "title": "Matura, klucz i subiektywna ocena",
+   "summary_1_sentence": "Opowieść o Tomaszu Rożku i jego tekście na maturze, a potem spór o to, czy ocenianie bez klucza byłoby lepsze, czy gorsze.",
+   "tags": [
+    "matura",
+    "rożek",
+    "ocenianie",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 586,
+   "title": "Wina systemu i to, co zostaje po szkole",
+   "summary_1_sentence": "Zastanawiają się, kto tworzy system edukacji, i przyznają, że z lekcji prawie nic nie pamiętają.",
+   "tags": [
+    "system",
+    "edukacja",
+    "pamięć",
+    "stowarzyszenie umarłych poetów"
+   ]
+  },
+  {
+   "start_seconds": 691,
+   "title": "Robin Williams i Asterix i Obelix",
+   "summary_1_sentence": "Żarty z fałszywej zapowiedzi filmu z Robinem Williamsem i rozmowa o filmie Asterix i Obelix: Misja Kleopatra oraz o memach.",
+   "tags": [
+    "robin williams",
+    "asterix",
+    "memy",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 826,
+   "title": "Mail o Rożku i granice żartów",
+   "summary_1_sentence": "Czytają maila o wywiadzie z Tomaszem Rożkiem w Hyde Parku i rozmawiają o tym, kiedy śmiech z ludzi jest dopuszczalny, a potem o formatach Stanowskiego i Mazurka.",
+   "tags": [
+    "rożek",
+    "szczepienia",
+    "humor",
+    "stanowski"
+   ]
+  },
+  {
+   "start_seconds": 983,
+   "title": "Wesele Smarzowskiego i zakończenie",
+   "summary_1_sentence": "Na koniec zapowiadają jutrzejszy odcinek i komentują recenzje filmu Wesele Wojciecha Smarzowskiego.",
+   "tags": [
+    "smarzowski",
+    "wesele",
+    "recenzje",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tomasz Rożek",
+  "Krzysztof Stanowski",
+  "Robin Williams",
+  "Cezary Pazura",
+  "Magda Różczka",
+  "Mazurek",
+  "Wojciech Smarzowski",
+  "Ewelina"
+ ],
+ "running_jokes": [
+  "Na tym polega odpowiedzialność",
+  "Żarty z zamawiania wszystkiego z Niemiec",
+  "Karol i Włodek jako zwaśnione duo na wzór Stanowskiego i Mazurka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 184,
+   "text": "Uczeń ma odpowiadać ściśle według klucza, inaczej odpowiedź jest błędna."
+  },
+  {
+   "start_seconds": 638,
+   "text": "Ja ze szkoły nic prawie nie pamiętam o fizyce, chemii, biologii, historii."
+  },
+  {
+   "start_seconds": 663,
+   "text": "Co to jest za edukacja, którą się zapomina po wyjściu ze szkoły?"
+  }
+ ]
+}

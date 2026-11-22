@@ -1,0 +1,104 @@
+{
+ "id": "X1eSnQvds3s",
+ "title": "Wisłostrada zalana! - LS #606",
+ "date": "2013-06-24",
+ "duration": 372,
+ "summary": "Odcinek o zalanej Wisłostradzie, Hannie Gronkiewicz-Waltz i warszawiakach oraz o ogłoszeniu koncertu charytatywnego w klubie Barometr. Prowadzący komentują też rekordowy wzrost zakupów Polaków w internecie, a rozmowa kończy się absurdalnym wątkiem wycierania ślin i warzywa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Żartobliwy początek, w którym Karol robi z Włodka mechanika z Bostonu.",
+   "tags": [
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Koncert w klubie Barometr",
+   "summary_1_sentence": "Ogłaszają koncert charytatywny, gdzie 10 zł z wejściówki trafia do domu dziecka, a na licytację mają trafić przerobione gadżety.",
+   "tags": [
+    "koncert",
+    "barometr",
+    "dom dziecka",
+    "charytatywność"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Zalana Wisłostrada i Hanna Gronkiewicz-Waltz",
+   "summary_1_sentence": "Komentują zalanie Wisłostrady w Warszawie i parodiują przeprosiny prezydent miasta.",
+   "tags": [
+    "warszawa",
+    "wisłostrada",
+    "gronkiewicz-waltz",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 196,
+   "title": "Warszawiacy i słoiki",
+   "summary_1_sentence": "Żartują z braku dystansu warszawiaków do siebie, metra i słoików, a potem porównują do Krakowa.",
+   "tags": [
+    "warszawiacy",
+    "słoiki",
+    "kraków",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 222,
+   "title": "Polacy kupują w internecie",
+   "summary_1_sentence": "Omawiają statystyki zakupów online, które wzrosły do prawie 6 miliardów, i przypominają swoje pierwsze zakupy.",
+   "tags": [
+    "zakupy",
+    "internet",
+    "statystyki",
+    "allegro"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Ślina, warzywo i wycieranie",
+   "summary_1_sentence": "Rozmowa o wycieraniu tajemniczej plamy zamienia się w absurdalny dialog o tym, czy Włodek wytarłby Karola, gdyby był warzywem.",
+   "tags": [
+    "żarty",
+    "absurd",
+    "warzywo",
+    "improwizacja"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "Laptop za 2000 zł i zakończenie",
+   "summary_1_sentence": "Zastanawiają się, co kupiliby przy sporym budżecie, i kończą odcinek pożegnaniem.",
+   "tags": [
+    "zakupy",
+    "laptop",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Hanna Gronkiewicz-Waltz",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Warszawiacy i ich brak dystansu",
+  "Warzywo, które Włodek mógłby wytrzeć",
+  "Wisłostrada w ciągłej naprawie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 170,
+   "text": "Przepraszał wszystkich, że to tak długo trwało, ale dzisiaj już możemy powiedzieć, że Wisłostrada jest gotowa do jazdy."
+  },
+  {
+   "start_seconds": 196,
+   "text": "Wy nie macie kompletnie dystansu do siebie, uważając, że jesteście najlepsi na świecie."
+  }
+ ]
+}

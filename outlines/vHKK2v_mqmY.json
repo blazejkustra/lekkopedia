@@ -1,0 +1,88 @@
+{
+ "id": "vHKK2v_mqmY",
+ "title": "Koninka! - LS #557",
+ "date": "2013-04-16",
+ "duration": 442,
+ "summary": "Odcinek zaczyna się od skeczu w przychodni, po którym prowadzący opowiadają o klopsikach z koniną w Ikei i skeczu o zamawianiu koniny w restauracji. Potem omawiają badanie o wpływie alkoholu na ośrodek nagrody i kończą długą sceną z podpisanym iPadem.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Skecz w przychodni i wyprawa do Ikei",
+   "summary_1_sentence": "Krótki skecz o hemoroidach prowadzi do planów wizyty w Ikei na klopsiki.",
+   "tags": [
+    "skecz",
+    "ikea",
+    "klopsiki",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 32,
+   "title": "Konina w klopsikach Ikei",
+   "summary_1_sentence": "W Szwecji klopsiki z koniną mają wrócić do sprzedaży po niższej cenie, z dochodem na cele charytatywne.",
+   "tags": [
+    "konina",
+    "ikea",
+    "klopsiki",
+    "szwecja"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Sarna, kupowanie od myśliwego i Android",
+   "summary_1_sentence": "Rozmowa o cenie dziczyzny i o tym, że ludziom trzeba coś dać, bo sami nie wiedzą, czego chcą, z przykładem telefonu z Androidem.",
+   "tags": [
+    "dziczyzna",
+    "sarna",
+    "android",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Alkohol i ośrodek nagrody",
+   "summary_1_sentence": "Badanie z Indiany pokazuje, że nawet małe dawki alkoholu pobudzają wydzielanie dopaminy w mózgu.",
+   "tags": [
+    "alkohol",
+    "dopamina",
+    "badanie",
+    "mózg"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Bronx i naklejka na iPadzie",
+   "summary_1_sentence": "Spór o słowo Bronks jako nazwę piwa kończy się pokazaniem iPada podpisanego Włodek Markowicz.",
+   "tags": [
+    "bronks",
+    "ipad",
+    "podpis",
+    "bochnia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Konina",
+  "Bronks",
+  "Podpisany iPad",
+  "Gała"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 135,
+   "text": "Konina dla pana. Koninka, proszę pana."
+  },
+  {
+   "start_seconds": 399,
+   "text": "Podpisujcie swoje rzeczy, bo nigdy nie wiadomo."
+  },
+  {
+   "start_seconds": 346,
+   "text": "Dobrze, że podpisałem w takim razie."
+  }
+ ]
+}

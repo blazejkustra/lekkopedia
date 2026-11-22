@@ -1,0 +1,123 @@
+{
+ "id": "hhO0sgTxzxU",
+ "title": "Gdańska myśl inżynieryjna, czyli stacja atrapa i schody donikąd - Lekko Stronniczy 1538",
+ "date": "2021-08-25",
+ "duration": 966,
+ "summary": "Odcinek zaczyna się od żartów o Sylwestrze Wardędze, walce w oktagonie i przygotowaniu auta do sprzedaży. Potem prowadzący komentują newsy: Hindusa, który ugryzł węża, oraz gdańską stację atrapę ze schodami donikąd. Pod koniec rozmawiają o inflacji, o spotkaniach z widzami na żywo i czytają maile.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Mikrofon i start odcinka",
+   "summary_1_sentence": "Prowadzący zaczynają od zamieszania z mikrofonem i luźnych żartów przed właściwym programem.",
+   "tags": [
+    "wstęp",
+    "mikrofon",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Sylwester Wardęga, walka i sprzedaż auta",
+   "summary_1_sentence": "Żartują o ewentualnej walce z Sylwestrem Wardęgą, kredycie i przygotowaniu Lexusa do sprzedaży.",
+   "tags": [
+    "wardęga",
+    "walka",
+    "kredyt",
+    "auto"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Hindus, który ugryzł węża",
+   "summary_1_sentence": "Omawiają wiadomość o mężczyźnie w Indiach, który po ukąszeniu zagryzł węża, oraz o podobnym przypadku z 2019 roku.",
+   "tags": [
+    "wąż",
+    "indie",
+    "newsy",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Netflix: filmy o filmach",
+   "summary_1_sentence": "Krótka dygresja o serii dokumentalnej na Netfliksie o filmach z młodości i pracy nad nimi.",
+   "tags": [
+    "netflix",
+    "filmy",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 450,
+   "title": "Gdańska stacja atrapa i schody donikąd",
+   "summary_1_sentence": "Czytają o przystanku-atrapie w Gdańsku ze schodami zaczynającymi się metr nad ziemią i drwią z tłumaczeń PKP.",
+   "tags": [
+    "gdańsk",
+    "pkp",
+    "schody",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Odcinki na żywo z publicznością",
+   "summary_1_sentence": "Zastanawiają się, czy zrobić spotkania z widzami, i żartują o występach w małych miastach.",
+   "tags": [
+    "spotkania",
+    "publiczność",
+    "małe miasta"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Inflacja w Polsce i Unii",
+   "summary_1_sentence": "Komentują dane Eurostatu o inflacji w Polsce i innych krajach oraz pomysł dodrukowywania pieniędzy.",
+   "tags": [
+    "inflacja",
+    "eurostat",
+    "ekonomia",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 767,
+   "title": "Maile od widzów",
+   "summary_1_sentence": "Czytają listy od Agaty, która nie czuje się biedna, oraz od Aleksandra o poczuciu humoru i psychologu.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "lidl",
+    "psycholog"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sylwester Wardęga",
+  "Misiewicz",
+  "Agata",
+  "Aleksander",
+  "Monika",
+  "Tom Hanks"
+ ],
+ "running_jokes": [
+  "Żarty o walce z Sylwestrem Wardęgą",
+  "Włodek jako ktoś o aparycji proroka sprzed dwóch tysięcy lat",
+  "Tęsknota za odcinkami na żywo i występami w małych miastach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 767,
+   "text": "Chciałam uroczyście ogłosić, że nie jestem biedna."
+  },
+  {
+   "start_seconds": 435,
+   "text": "Powstał nie przystanek, a jego atrapa."
+  },
+  {
+   "start_seconds": 4,
+   "text": "Nie zaczynaj beze mnie, nie odchodź."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "laouf-xFLJU",
+ "title": "Jazda za darmo w Norwegii - LS #867",
+ "date": "2014-06-24",
+ "duration": 312,
+ "summary": "Odcinek o norweskich zachętach dla aut elektrycznych, z których korzystają nabywcy drogich Tesli, oraz o aferze podsłuchowej z restauracji Sowy i Przyjaciół. Prowadzący żartują też o Jarosławie Krecie i Beacie Tadli oraz o wrzucaniu ludzi do szufladek.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Nieprofesjonalny początek",
+   "summary_1_sentence": "Żarty o kręcącej się kamerze i karcie prezentowej.",
+   "tags": [
+    "wstęp",
+    "kamera",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Norwegia i Tesla",
+   "summary_1_sentence": "Norweskie ulgi dla aut elektrycznych sprawiają, że kupuje się drogie Tesle, które wyprzedzają Golfa w sprzedaży.",
+   "tags": [
+    "Norwegia",
+    "Tesla",
+    "elektryki",
+    "ulgi"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Podsłuchana kolacja za 1500 zł",
+   "summary_1_sentence": "Porównanie rachunku z restauracji Sowa i Przyjaciele do minimalnej pensji.",
+   "tags": [
+    "afera podsłuchowa",
+    "Belka",
+    "restauracja"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "BMW i8 i akcja",
+   "summary_1_sentence": "Rozmowa o BMW i8 i przypomnienie o akcji charytatywnej.",
+   "tags": [
+    "BMW i8",
+    "akcja",
+    "koszulki"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Jarosław Kret i Beata Tadla",
+   "summary_1_sentence": "Żartobliwa rozmowa o prezenterach pogody i telewizji, w której Karol broni Jarosława Kreta.",
+   "tags": [
+    "Kret",
+    "Tadla",
+    "telewizja",
+    "pogoda"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Szufladki społeczne",
+   "summary_1_sentence": "Karol oskarżany o wrzucanie grup społecznych do półeczek, na przykład kur domowych oglądających telewizję.",
+   "tags": [
+    "stereotypy",
+    "szufladki",
+    "telewizja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Kret",
+  "Beata Tadla",
+  "Marek Belka"
+ ],
+ "running_jokes": [
+  "Półeczka dla każdej grupy społecznej",
+  "Kuguary i kury domowe"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 161,
+   "text": "Mógłbym sprzedać ciebie, wszystkie twoje sekrety za BMW i8."
+  },
+  {
+   "start_seconds": 268,
+   "text": "Wsadzasz każdą grupę społeczną do swojej półeczki."
+  }
+ ]
+}

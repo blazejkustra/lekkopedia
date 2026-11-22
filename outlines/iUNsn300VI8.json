@@ -1,0 +1,133 @@
+{
+ "id": "iUNsn300VI8",
+ "title": "Odcinek w stylu GOATS - Lekko Stronniczy 2015",
+ "date": "2023-09-22",
+ "duration": 887,
+ "summary": "Odcinek zaczyna się od rekrutacji Włodka do zespołu produktu, a potem prowadzący oglądają materiały o BMW E39, ostrym burgerze i parodii sitcomu. Dalej rozmawiają o czasie spędzanym na wybieraniu filmów na streamingu i o poleconych tytułach. Na końcu wspierają Karola przed maratonem.",
+ "topics": [
+  {
+   "start_seconds": 34,
+   "title": "Włodek szuka ludzi do zespołu produktu",
+   "summary_1_sentence": "Włodek zachęca widzów z doświadczeniem w produktach cyfrowych do aplikowania do jego zespołu.",
+   "tags": [
+    "rekrutacja",
+    "produkt",
+    "praca",
+    "zespół"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "BMW E39 i poradniki naprawcze",
+   "summary_1_sentence": "Przeglądanie filmów o naprawach BMW E39 kończy się żartami o kupowaniu grata.",
+   "tags": [
+    "bmw",
+    "e39",
+    "samochody",
+    "naprawa"
+   ]
+  },
+  {
+   "start_seconds": 167,
+   "title": "Przebiegi i VIN w ogłoszeniach",
+   "summary_1_sentence": "Rozmowa o kłamstwach w ogłoszeniach samochodowych, cofniętych licznikach i fałszywych numerach VIN.",
+   "tags": [
+    "samochody",
+    "przebieg",
+    "vin",
+    "ogłoszenia"
+   ]
+  },
+  {
+   "start_seconds": 357,
+   "title": "Burger Demon Challenge",
+   "summary_1_sentence": "Prowadzący oglądają youtubera testującego bardzo ostrego burgera o mocy 16 milionów jednostek Scoville'a.",
+   "tags": [
+    "jedzenie",
+    "burger",
+    "ostre",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 466,
+   "title": "Sitcom bez śmiechu z puszki",
+   "summary_1_sentence": "Fragment sceny z usuniętą ścieżką śmiechu, który nagle wygląda niepokojąco.",
+   "tags": [
+    "sitcom",
+    "śmiech",
+    "creepy",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 547,
+   "title": "Badanie o wyborze filmu na streamingu",
+   "summary_1_sentence": "Raport Nielsena pokazuje, że wybór filmu zajmuje widzom średnio ponad 10 minut.",
+   "tags": [
+    "streaming",
+    "netflix",
+    "nielsen",
+    "vod"
+   ]
+  },
+  {
+   "start_seconds": 685,
+   "title": "Polecane filmy i seriale",
+   "summary_1_sentence": "Prowadzący wymieniają tytuły, które uznali za dobre, między innymi Tetris i Wyzwolenie.",
+   "tags": [
+    "filmy",
+    "seriale",
+    "polecenia",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 736,
+   "title": "Wyjazd firmowy i survival",
+   "summary_1_sentence": "Żartobliwa rozmowa o firmowym wyjeździe w góry z elementami survivalu.",
+   "tags": [
+    "wyjazd",
+    "survival",
+    "praca",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 816,
+   "title": "Rekrutacja do zespołu i wsparcie dla Karola",
+   "summary_1_sentence": "Włodek powtarza ofertę pracy w zespole produktu, a potem motywuje Karola przed maratonem w Berlinie.",
+   "tags": [
+    "rekrutacja",
+    "maraton",
+    "karol",
+    "wsparcie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek",
+  "Monika",
+  "Nielsen"
+ ],
+ "running_jokes": [
+  "Nowa praca Włodka w produkcie",
+  "Kupowanie grata z przebiegiem 188 000"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 60,
+   "text": "Najtrudniejsze jest wybieranie, czego nie robimy."
+  },
+  {
+   "start_seconds": 816,
+   "text": "Kim jesteś? Jesteś zwycięzcą."
+  },
+  {
+   "start_seconds": 167,
+   "text": "Stary, jak ludzie kłamią w twarz, sprzedają auta z 2003 z przebiegiem 188 000."
+  }
+ ]
+}

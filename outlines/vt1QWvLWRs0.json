@@ -1,0 +1,87 @@
+{
+ "id": "vt1QWvLWRs0",
+ "title": "Armatka nie strzela - LS #555",
+ "date": "2013-04-12",
+ "duration": 512,
+ "summary": "Odcinek zaczyna skecz u urologa, po którym prowadzący omawiają plany hipermarketów dotyczące budowy stacji benzynowych oraz skracanie basenów o centymetry, żeby uniknąć drugiego ratownika. Dalej odgrywają rozmowę z hałaśliwym sąsiadem i reklamują podcast w iTunes, żartując z Androida.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Skecz w przychodni",
+   "summary_1_sentence": "Pacjent z problemami z prostatą nazywa swój narząd armatą napoleońską w rozmowie z lekarzem.",
+   "tags": [
+    "skecz",
+    "urolog",
+    "przychodnia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 84,
+   "title": "Hipermarkety budują stacje benzynowe",
+   "summary_1_sentence": "Sieci handlowe planują stacje przy drogach głównych ze sklepikami, które mogą handlować także w dni objęte zakazem.",
+   "tags": [
+    "stacje benzynowe",
+    "hipermarkety",
+    "cpn",
+    "zakaz handlu"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Krótsze baseny",
+   "summary_1_sentence": "Baseny o długości 24,96 m wymagają tylko jednego ratownika, co daje 100 000 zł oszczędności rocznie.",
+   "tags": [
+    "baseny",
+    "ratownicy",
+    "bochnia",
+    "oszczędności"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Rozmowa z hałaśliwym sąsiadem",
+   "summary_1_sentence": "Skecz, w którym sąsiad prosi rodziców Mikołaja o ciszę, a oni bronią wolności dziecka.",
+   "tags": [
+    "sąsiedzi",
+    "mikołaj",
+    "skecz",
+    "hałas"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Podcast w iTunes i spór o Androida",
+   "summary_1_sentence": "Prowadzący zapowiadają audycję w iTunes i żartują o faworyzowaniu użytkowników Apple kosztem Androida.",
+   "tags": [
+    "itunes",
+    "podcast",
+    "android",
+    "apple"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Figurski",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mikołaj",
+  "Zośka",
+  "Małgaśka"
+ ],
+ "running_jokes": [
+  "Armata nie strzela",
+  "Mikołaj biegający nad głowami",
+  "Android kontra Apple"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 5,
+   "text": "Nie działa karabin. Armata nie strzela. Coś nie tak."
+  },
+  {
+   "start_seconds": 215,
+   "text": "Postanowiłem skrócić basen o 4 cm, więc będzie miał 24,96. Nikt nie zauważy."
+  }
+ ]
+}

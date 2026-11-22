@@ -1,0 +1,134 @@
+{
+ "id": "ex0v6_6dAF8",
+ "title": "Sukiennice - LS #425",
+ "date": "2012-10-12",
+ "duration": 532,
+ "summary": "Prowadzący opowiadają o swoich poglądach i o tym, że są tubą propagandową, a potem przechodzą do głównego tematu: Carrefour Express w krakowskich Sukiennicach. Rozmawiają o zamianie kościołów na sklepy, o filmach historycznych i lekturach oraz o karcie McDonalda, a kończą zachętą do weekendu.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Poglądy polityczne i tuba propagandowa",
+   "summary_1_sentence": "Żarty o konserwatywnych i liberalnych poglądach oraz o tym, że prowadzący są tubą propagandową.",
+   "tags": [
+    "polityka",
+    "poglądy",
+    "propaganda",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Sarkazm a Alzheimer",
+   "summary_1_sentence": "Losowy fakt, że używanie sarkazmu jest zdrowe dla mózgu i pomaga w terapii alzheimera.",
+   "tags": [
+    "sarkazm",
+    "losowy fakt",
+    "zdrowie",
+    "mózg"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Carrefour Express w Sukiennicach",
+   "summary_1_sentence": "Omówienie wiadomości, że w Sukiennicach powstał sklep Carrefour Express, o którym władze miasta dowiedziały się dopiero po otwarciu.",
+   "tags": [
+    "sukiennice",
+    "kraków",
+    "carrefour",
+    "rynek"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Kościoły zamieniane w sklepy",
+   "summary_1_sentence": "Rozmowa o zachodnich świątyniach zamienianych na biblioteki i markety, w tym o Tesco otwartym w bazylice.",
+   "tags": [
+    "kościoły",
+    "tesco",
+    "zachód",
+    "laicyzacja"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Czy sklep zabija klimat miejsca",
+   "summary_1_sentence": "Spór o to, czy Carrefour bardziej psuje klimat Sukiennic niż sklepy z pamiątkami, i pomysł sondy na Facebooku.",
+   "tags": [
+    "klimat",
+    "suweniry",
+    "sondaż",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Sonda i parodie dziennikarzy",
+   "summary_1_sentence": "Przygotowanie sondy na Facebooku i parodie Janiny Paradowskiej oraz Jacka Żakowskiego, którzy wypowiadają się o Sukiennicach.",
+   "tags": [
+    "parodia",
+    "paradowska",
+    "żakowski",
+    "sonda"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Filmy historyczne i lektury w kinie",
+   "summary_1_sentence": "Wspomnienia szkolnych wycieczek do kina na ekranizacje lektur i żarty o „Ogniem i mieczem” oraz „Bitwie pod Wiedniem”.",
+   "tags": [
+    "kino",
+    "lektury",
+    "film historyczny",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 443,
+   "title": "Karta McDonalda numer 98000",
+   "summary_1_sentence": "Anegdota o gościu w McDonaldzie, który płacił kartą z numerem 98000, i pytanie, skąd takie karty wziąć.",
+   "tags": [
+    "mcdonald",
+    "karta",
+    "anegdota",
+    "numer"
+   ]
+  },
+  {
+   "start_seconds": 495,
+   "title": "Weekend i pożegnanie",
+   "summary_1_sentence": "Życzenia udanego weekendu, żart o wódce niezależnej od kataru i pozdrowienia dla znajomych oraz „lekko stronniczych” widzów.",
+   "tags": [
+    "weekend",
+    "wódka",
+    "pożegnanie",
+    "pozdrowienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Janina Paradowska",
+  "Jacek Żakowski",
+  "Daniel Olbrychski",
+  "Marek Kondrat",
+  "Jurek Markowicz",
+  "Karolina",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "tuba propagandowa",
+  "bogate dzieciaki Instagramu",
+  "Bitwa pod Wiedniem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "My jesteśmy tubą propagandową."
+  },
+  {
+   "start_seconds": 184,
+   "text": "Do czego nie posunie się Tesco, żeby sprzedać swoje produkty w najdziwniejszym miejscu."
+  }
+ ]
+}

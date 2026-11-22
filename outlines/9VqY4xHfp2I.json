@@ -1,0 +1,40 @@
+{
+ "id": "9VqY4xHfp2I",
+ "title": "Karol Paciorek dla WOŚP",
+ "date": "2015-01-09",
+ "duration": 67,
+ "summary": "Krótkie nagranie Karola Paciorka dla WOŚP. Licytuje kultową bluzę z programu Lekko Stronniczy, a zwycięzca dostaje zaproszenie na kolację w Warszawie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Licytacja bluzy",
+   "summary_1_sentence": "Karol zachęca do licytacji pomarańczowej bluzy Nike reprezentacji Holandii z programu.",
+   "tags": [
+    "wośp",
+    "bluza",
+    "licytacja",
+    "allegro"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Kolacja ze zwycięzcą",
+   "summary_1_sentence": "Osoba, która wylicytuje bluzę, zostaje zaproszona na kolację w Warszawie.",
+   "tags": [
+    "kolacja",
+    "warszawa",
+    "zachęta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Możesz wylicytować kultową bluzę z programu Lekko Stronniczy, cały dochód idzie na WOŚP."
+  }
+ ]
+}

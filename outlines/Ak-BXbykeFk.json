@@ -1,0 +1,104 @@
+{
+ "id": "Ak-BXbykeFk",
+ "title": "Test znajomości Karola Paciorka: SPRAWDŹ - Lekko Stronniczy #1273",
+ "date": "2020-08-19",
+ "duration": 779,
+ "summary": "Prowadzący czytają maile, m.in. o pijących na ławeczkach w Lublinie i o rolniku koszącym pole między blokami. Potem przechodzą do żartobliwego testu znajomości Karola z czasów liceum i nawiązań do Monty Pythona. Na końcu opowiadają, jak poznali swoje żony.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Powitanie i adres mailowy",
+   "summary_1_sentence": "Wstęp i przypomnienie adresu do wysyłania wiadomości.",
+   "tags": [
+    "wstęp",
+    "maile",
+    "adres"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Ławeczki na Kościuszki",
+   "summary_1_sentence": "Mail od pana Piotra o nietrzeźwych, którzy zajmują ławeczki i zniechęcają mieszkańców do spacerów.",
+   "tags": [
+    "lublin",
+    "ławki",
+    "alkohol",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Zamiatanie pod dywan",
+   "summary_1_sentence": "Komentarz o przesuwaniu ludzi z reprezentacyjnych miejsc i braku programu aktywizacji.",
+   "tags": [
+    "straż miejska",
+    "rozwiązania",
+    "lublin",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Rolnik między blokami",
+   "summary_1_sentence": "Historia osiedlowych żniw na polu otoczonym nowymi blokami.",
+   "tags": [
+    "rolnik",
+    "pole",
+    "bloki",
+    "deweloper"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Test o Karolu z liceum",
+   "summary_1_sentence": "Rozwiązywanie zabawnego testu znajomości Karola, napisanego przez kolegę z liceum.",
+   "tags": [
+    "test",
+    "liceum",
+    "karol",
+    "quiz"
+   ]
+  },
+  {
+   "start_seconds": 560,
+   "title": "Monty Python i konkurs",
+   "summary_1_sentence": "Nawiązania do Monty Pythona i konkurs dla widzów w komentarzach.",
+   "tags": [
+    "monty python",
+    "konkurs",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 668,
+   "title": "Jak poznali się z żonami",
+   "summary_1_sentence": "Mail z pytaniem o poznanie żon i odpowiedzi prowadzących.",
+   "tags": [
+    "żony",
+    "karolina",
+    "mail",
+    "historia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Beata Szydło",
+  "Piotr (widz)",
+  "Karolina",
+  "Monty Python"
+ ],
+ "running_jokes": [
+  "Lublin jako ulubione miasto",
+  "Wyłapywanie nieścisłości logicznych u Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 190,
+   "text": "To jest przesuwanie ludzi z reprezentacyjnego punktu miasta, a nie rozwiązanie problemu."
+  },
+  {
+   "start_seconds": 704,
+   "text": "Widzisz, to jest miłość."
+  }
+ ]
+}

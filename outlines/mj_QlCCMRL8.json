@@ -1,0 +1,143 @@
+{
+ "id": "mj_QlCCMRL8",
+ "title": "LS Music Game: śpiewamy utwory Metallica, Celine Dion, Justin Bieber - Lekko Stronniczy 1435",
+ "date": "2021-04-02",
+ "duration": 966,
+ "summary": "W Wielki Piątek prowadzący grają w muzyczną grę skojarzeń, rozmawiają o filmach i tradycjach wielkopostnych, a także czytają policyjną historię z Tarnobrzega o zgłoszeniu zgonu hałaśliwego sąsiada. Odcinek obejmuje reklamę karty Zen, opowieść o oszuście udającym oficera i świąteczne życzenia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Początek nagrania",
+   "summary_1_sentence": "Powitanie i przygotowania do nagrania z żartami o gotowości.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Olejek do brody i zapachy",
+   "summary_1_sentence": "Luźna rozmowa o olejku do brody i zapachach, w tym ziemistym zapachu kartofli.",
+   "tags": [
+    "broda",
+    "olejek",
+    "zapach",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "LS Music Game",
+   "summary_1_sentence": "Prowadzący grają w grę, w której po podanym słowie trzeba zaśpiewać fragment piosenki i podać tytuł, wśród przykładów są Baby Biebera i My Heart Will Go On.",
+   "tags": [
+    "gra",
+    "piosenki",
+    "justin bieber",
+    "celine dion",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Wielki Piątek i film Scorsese",
+   "summary_1_sentence": "Rozmowa o filmach związanych z Wielkanocą, w tym o kontrowersyjnym filmie Martina Scorsese o Jezusie.",
+   "tags": [
+    "wielki piątek",
+    "film",
+    "scorsese",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 327,
+   "title": "Trójka, Marek Niedźwiecki i post",
+   "summary_1_sentence": "Wspominają wielkopiątkową audycję Marka Niedźwieckiego i zasady ścisłego postu w Kościele katolickim.",
+   "tags": [
+    "trójka",
+    "marek niedźwiecki",
+    "post",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "Data Wielkanocy i astronomia",
+   "summary_1_sentence": "Żartobliwie opowiadają, jak Kościół wyliczał termin Wielkanocy według faz księżyca i astronomów z Egiptu.",
+   "tags": [
+    "wielkanoc",
+    "księżyc",
+    "astronomia",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 433,
+   "title": "Tarnobrzeg: zgłoszenie zgonu sąsiada",
+   "summary_1_sentence": "Czytają policyjną relację o mężczyźnie, który zgłosił śmierć sąsiada, bo ten przestał hałasować, i o planowanym wniosku o ukaranie zgłaszającego.",
+   "tags": [
+    "tarnobrzeg",
+    "policja",
+    "sąsiad",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 620,
+   "title": "Reklama karty Zen",
+   "summary_1_sentence": "Zachęcają do karty Zen, która pomaga w sporach ze sprzedawcami, i podają kod promocyjny dla widzów.",
+   "tags": [
+    "zen",
+    "reklama",
+    "zakupy",
+    "płatności"
+   ]
+  },
+  {
+   "start_seconds": 724,
+   "title": "Oszust udający oficera",
+   "summary_1_sentence": "Czytają o mężczyźnie, który oszukiwał kobiety poznane online i występował w mundurze oficera Wojska Polskiego.",
+   "tags": [
+    "oszustwo",
+    "wojsko",
+    "newsy",
+    "przestępstwo"
+   ]
+  },
+  {
+   "start_seconds": 858,
+   "title": "Świąteczne życzenia",
+   "summary_1_sentence": "Na zakończenie życzą widzom głębszego przeżycia Wielkiego Postu i Triduum oraz rozsądku w święta w czasie pandemii.",
+   "tags": [
+    "życzenia",
+    "triduum",
+    "pandemia",
+    "święta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Martin Scorsese",
+  "Marek Niedźwiecki",
+  "Szymon Wydra",
+  "Justin Bieber",
+  "Celine Dion",
+  "Happysad",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Tarnobrzeg jako miasto zbrodni",
+  "Karol hałasujący i sąsiad, który się zmartwił",
+  "olejek do brody"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 433,
+   "text": "Tarnobrzeg, miasto, które słynie ze zbrodni i ciemnych spraw."
+  },
+  {
+   "start_seconds": 912,
+   "text": "Życzę wam, żeby to nie były ostatnie święta, podczas których widzicie swoich najbliższych."
+  }
+ ]
+}

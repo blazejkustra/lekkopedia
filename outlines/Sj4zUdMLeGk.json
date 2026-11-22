@@ -1,0 +1,111 @@
+{
+ "id": "Sj4zUdMLeGk",
+ "title": "Zamieniliśmy się miejscami - LS #288",
+ "date": "2012-04-04",
+ "duration": 371,
+ "summary": "Prowadzący zamieniają się miejscami i osobowościami. Rozmawiają o szpilkach, o utracie słuchu z wiekiem i dzwonkach nieslyszalnych dla starszych, a potem o audiofilach i podróbkach na Allegro.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Zamiana miejsc",
+   "summary_1_sentence": "Prowadzący witają się w odwróconych rolach i zapowiadają tematy.",
+   "tags": [
+    "intro",
+    "zamiana",
+    "osobowość"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Pani Kasia i cycki",
+   "summary_1_sentence": "Krótki żart z dojrzałym podejściem do pani Kasi i grupy na Facebooku.",
+   "tags": [
+    "pani kasia",
+    "facebook",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Szpilki i moda",
+   "summary_1_sentence": "Rozmowa o kobietach noszących niewygodne i drogie buty.",
+   "tags": [
+    "szpilki",
+    "moda",
+    "buty"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Słuch i wysokie dźwięki",
+   "summary_1_sentence": "Z wiekiem człowiek traci słyszenie wysokich częstotliwości, więc młodzi używają dzwonków niesłyszalnych dla starszych.",
+   "tags": [
+    "słuch",
+    "dzwonki",
+    "wiek",
+    "dźwięk"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Audiofile i kable za tysiące",
+   "summary_1_sentence": "Żarty o audiofilskich kablach kupowanych tanio i odsprzedawanych drogo oraz o efekcie placebo.",
+   "tags": [
+    "audiofile",
+    "kable",
+    "placebo",
+    "allegro"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Podróbki na Allegro",
+   "summary_1_sentence": "Skecz o sprzedawcy słuchawek w wersji OEM i ostrzeżenie przed fałszywymi markami.",
+   "tags": [
+    "allegro",
+    "podróbki",
+    "słuchawki",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Pani Kasia przesunięta",
+   "summary_1_sentence": "Prowadzący obiecują panią Kasię w następnym odcinku.",
+   "tags": [
+    "pani kasia",
+    "obietnica"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "Infinity Blade",
+   "summary_1_sentence": "Włodek ucieka od tematu, chcąc pokazać grę Infinity Blade.",
+   "tags": [
+    "infinity blade",
+    "gra",
+    "dygresja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Pani Kasia"
+ ],
+ "running_jokes": [
+  "Włodek i Infinity Blade",
+  "Ucieczka od tematu",
+  "Pani Kasia przesuwana na później"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Może zabije się w tych szpilkach, ale przynajmniej umrę w ładnych butach."
+  },
+  {
+   "start_seconds": 246,
+   "text": "Prosto z fabryki leci, pan się nie martwi."
+  }
+ ]
+}

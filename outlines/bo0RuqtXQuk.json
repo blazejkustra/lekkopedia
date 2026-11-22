@@ -1,0 +1,117 @@
+{
+ "id": "bo0RuqtXQuk",
+ "title": "STARY NIE WYTRZYMAŁ",
+ "date": "2023-12-26",
+ "duration": 803,
+ "summary": "Odcinek nagrany w drugi dzień świąt. Włodek kupuje PS4, mimo że sprzedał Steam Decka, a prowadzący wspominają tęsknotę za Maciejem Gądkiem i bójkę o rower z podstawówki. Dalej Karol żartuje, że Włodek powinien otworzyć lombard, a potem rozmawiają o sylwetce Kuby Midla i wyzwaniu codziennych ćwiczeń.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Włodek i PS4",
+   "summary_1_sentence": "Rozmowa zaczyna się od pytania, dlaczego Włodek kupuje PS4, skoro sprzedał Steam Decka.",
+   "tags": [
+    "ps4",
+    "steam deck",
+    "intro",
+    "konsola"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Drugi dzień świąt i zapowiedź sądowej historii",
+   "summary_1_sentence": "Wzmianka o odsunięciu Kamińskiego i Wąsika, żart o wujku przy whisky i obietnica opowiedzenia kiedyś historii z sali sądowej.",
+   "tags": [
+    "święta",
+    "polityka",
+    "kamiński",
+    "wąsik",
+    "sąd"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Tęsknota za Maciejem Gądkiem",
+   "summary_1_sentence": "Prowadzący z humorem wspominają dawnego współpracownika Macieja Gądka i jego zdjęcia.",
+   "tags": [
+    "maciej gądek",
+    "wspomnienia",
+    "żarty",
+    "tęsknota"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Bójka o rower w podstawówce",
+   "summary_1_sentence": "Włodek opowiada, jak w czwartej klasie dostał w twarz od starszego kolegi po tym, jak ten rzucił jego nowym rowerem firmy Grand.",
+   "tags": [
+    "rower",
+    "podstawówka",
+    "bójka",
+    "leszczyna",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Xbox mini i kupno PS4",
+   "summary_1_sentence": "Karol i Włodek rozmawiają o tym, czy Xbox One można nazwać mini, oraz o szukaniu PS4 na Olx.",
+   "tags": [
+    "xbox",
+    "ps4",
+    "olx",
+    "konsole"
+   ]
+  },
+  {
+   "start_seconds": 524,
+   "title": "Włodek jako handlarz i lombard",
+   "summary_1_sentence": "Karol przekonuje, że Włodek powinien otworzyć lombard albo komis, bo i tak ciągle kupuje i sprzedaje sprzęt.",
+   "tags": [
+    "lombard",
+    "handlarz",
+    "sprzedaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Sylwetka Kuby Midla i wyzwanie ćwiczeń",
+   "summary_1_sentence": "Po obejrzeniu rolki Kuby Midla z Instagrama Włodek rzuca sobie wyzwanie godziny ćwiczeń dziennie, a Karol wątpi w jego wytrwałość.",
+   "tags": [
+    "kuba midel",
+    "siłownia",
+    "wyzwanie",
+    "instagram",
+    "sylwetka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariusz Kamiński",
+  "Maciej Wąsik",
+  "Maciej Gądek",
+  "Conor McGregor",
+  "Kuba Midel"
+ ],
+ "running_jokes": [
+  "Włodek kupuje i sprzedaje konsole, w tym Steam Decka",
+  "Włodek jako handlarz i właściciel lombardu",
+  "Włodek rzuca sobie wyzwania, których Karol nie bierze na serio"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Czemu kupujesz PS4? Bo nie szkoda mi pieniędzy na PS5, tylko żeby pograć jedną grę."
+  },
+  {
+   "start_seconds": 207,
+   "text": "Miałem nowy rower firmy Grand, z bocznym amortyzatorem."
+  },
+  {
+   "start_seconds": 550,
+   "text": "Ty lombard powinieneś otworzyć."
+  }
+ ]
+}

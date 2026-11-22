@@ -1,0 +1,114 @@
+{
+ "id": "g9mHcTucApk",
+ "title": "VITKAC w Krakowie - Lekko Stronniczy #1156",
+ "date": "2020-03-09",
+ "duration": 649,
+ "summary": "Odcinek nagrany w konwencji koncertu i występu scenicznego, z żartami o koronawirusie i zasadach higieny. W drugiej połowie prowadzący zwiedzają temat Vitkaca, luksusowego domu handlowego, który otwiera się w Krakowie, i komentują ceny torebek i ubrań.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Występ na scenie",
+   "summary_1_sentence": "Odcinek zaczyna się jako zapowiedź koncertu z żartami i śpiewaniem.",
+   "tags": [
+    "intro",
+    "występ",
+    "koncert",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Koronawirus i higiena",
+   "summary_1_sentence": "Rozmawiają o strachu przed zakażeniem i przypominają, żeby nie dotykać twarzy.",
+   "tags": [
+    "koronawirus",
+    "higiena",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Co robić przy objawach",
+   "summary_1_sentence": "Przypominają, że przy podejrzeniu zakażenia lepiej zadzwonić niż jechać na pogotowie.",
+   "tags": [
+    "zdrowie",
+    "porady",
+    "sanepid"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Jubileusz zespołu i przejście do luksusu",
+   "summary_1_sentence": "Zapowiadają koncert jubileuszowy i płynnie przechodzą do tematu luksusowych towarów.",
+   "tags": [
+    "koncert",
+    "przejście",
+    "luksus"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Vitkac w Krakowie",
+   "summary_1_sentence": "Komentują otwarcie sklepu w Krakowie i przypominają, że warszawski dom handlowy powstał w 2013 roku.",
+   "tags": [
+    "vitkac",
+    "kraków",
+    "luksus",
+    "dom handlowy"
+   ]
+  },
+  {
+   "start_seconds": 477,
+   "title": "Futerał na gitarę z Bottegi Venety",
+   "summary_1_sentence": "Żartują o drogim futerale na gitarę i innych luksusowych przedmiotach.",
+   "tags": [
+    "bottega veneta",
+    "żart",
+    "ceny",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "Makeover i shopping",
+   "summary_1_sentence": "Zapowiadają wyprawę do Krakowa na zakupy i metamorfozę.",
+   "tags": [
+    "zakupy",
+    "makeover",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 591,
+   "title": "Pożegnanie",
+   "summary_1_sentence": "Zachęcają do subskrypcji i zapowiadają kolejny występ w sobotę.",
+   "tags": [
+    "outro",
+    "subskrypcja",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stefan Kuryłowicz"
+ ],
+ "running_jokes": [
+  "Śpiewane Sock it to me, powtarzane wielokrotnie",
+  "Żarty z cen luksusowych towarów",
+  "Przypominanie, że wszyscy w końcu umrzemy, ale lepiej nie dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 157,
+   "text": "Wszyscy kiedyś umrzemy, ale lepiej nie dziś."
+  },
+  {
+   "start_seconds": 397,
+   "text": "Torebka za 60 tysięcy, sukienka za 18 tysięcy."
+  },
+  {
+   "start_seconds": 301,
+   "text": "Bądźmy rozsądni i przede wszystkim nie dotykajmy dłońmi twarzy."
+  }
+ ]
+}

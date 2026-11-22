@@ -1,0 +1,142 @@
+{
+ "id": "13CVH-Xrl9Q",
+ "title": "Jaki będzie film (albo serial) Lalka?",
+ "date": "2026-09-09",
+ "duration": 862,
+ "summary": "Prowadzący zaczynają od koszulki Pittsburgh Steelers, opuszczonych kościołów w USA i ustawy pozwalającej wspólnotom blokować Airbnb. Dalej rozmawiają o smrodzie gnojowicy i kurzenic na wsi, a Karol opowiada o pokazie filmu \"Lalka\" i nadchodzącym wywiadzie z Cezarym Żakiem. W mailach pojawia się zabawa ze zdrapkami na weselu i historia o panu Wiesławie ze wstawek \"Jedziemy, panowie\".",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Koszulka Steelers i Pittsburgh",
+   "summary_1_sentence": "Włodek pokazuje koszulkę Pittsburgh Steelers, a rozmowa schodzi na historię miasta, wyjazd na mecz baseballu i opuszczone kościoły, w których można zamieszkać.",
+   "tags": [
+    "pittsburgh",
+    "koszulka",
+    "usa",
+    "kościoły",
+    "baseball"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Ustawa o Airbnb",
+   "summary_1_sentence": "Prowadzący omawiają projekt ustawy dającej wspólnotom mieszkaniowym prawo blokowania Airbnb oraz poprawki Polski 2050 i uciążliwość najemców krótkoterminowych.",
+   "tags": [
+    "airbnb",
+    "sejm",
+    "wspólnoty",
+    "mieszkania",
+    "ustawa"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Gnojowica i kurzenice na wsi",
+   "summary_1_sentence": "Karol opowiada o smrodzie nawozu na polu obok domu, rozmowa dotyczy kurzeńca, wyroku Sądu Najwyższego i ferm kurzych.",
+   "tags": [
+    "wieś",
+    "gnojowica",
+    "kurzenice",
+    "ferma",
+    "sąd najwyższy"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Przyjmę gruz i maile do LS",
+   "summary_1_sentence": "Żartobliwe porównanie tabliczek \"przyjmę gruz\" do maili, które dostaje program, w których szuka się diamentów.",
+   "tags": [
+    "gruz",
+    "maile",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Film \"Lalka\" i pokaz dla dziennikarzy",
+   "summary_1_sentence": "Karol opowiada o pokazie nieukończonej wersji filmu \"Lalka\" z gwiazdorską obsadą, o premierze 30 września i wywiadzie z Cezarym Żakiem.",
+   "tags": [
+    "lalka",
+    "film",
+    "premiera",
+    "obsada",
+    "żak"
+   ]
+  },
+  {
+   "start_seconds": 505,
+   "title": "Mail Izy: zdrapki na weselu",
+   "summary_1_sentence": "Iza opisuje ślub siostry ze zdrapkami z hosztami LS do znalezienia, co prowadzi do rozmowy o piciu na brudzia.",
+   "tags": [
+    "maile",
+    "wesele",
+    "zdrapki",
+    "brudzia",
+    "pozdrowienia"
+   ]
+  },
+  {
+   "start_seconds": 629,
+   "title": "Pan Wiesław ze wstawek \"Jedziemy, panowie\"",
+   "summary_1_sentence": "Słuchacz-DJ opisuje spotkanie z panem Wiesławem z zespołu Pendrive, który narzekał, że bez dyskietki nikt nie zagra.",
+   "tags": [
+    "maile",
+    "dj",
+    "wesele",
+    "pendrive",
+    "wstawka"
+   ]
+  },
+  {
+   "start_seconds": 765,
+   "title": "Dlaczego muzycy lubią wesela",
+   "summary_1_sentence": "Karol i Włodek spierają się, czy grać na weselach to męka, czy przyjemność, i zamykają odcinek podziękowaniami.",
+   "tags": [
+    "wesele",
+    "muzycy",
+    "zespół",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radosław Drabik",
+  "Cezary Żak",
+  "Marek Kondrat",
+  "Dorociński",
+  "Kamila Urzędowska",
+  "Maja Komorowska",
+  "Agata Kulesza",
+  "Andrzej Seweryn",
+  "Karolina Gruszka",
+  "Mateusz Damięcki",
+  "Maria Dębska",
+  "Krystyna Janda",
+  "Maja Ostaszewska",
+  "Iza",
+  "Sylwia",
+  "Kamil",
+  "pan Wiesław"
+ ],
+ "running_jokes": [
+  "\"Jedziemy, panowie\" jako propozycja do intra",
+  "Przerywanie wątków i niekończenie tematów",
+  "Wzmianki o Lunie, psie Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 238,
+   "text": "Nie ma to jak na wsi rankiem, gównem i rumiankiem."
+  },
+  {
+   "start_seconds": 693,
+   "text": "Dziś bez dyskietki to już nikt nie zagra."
+  },
+  {
+   "start_seconds": 818,
+   "text": "Czemu tego nie ma w intro u nas?"
+  }
+ ]
+}

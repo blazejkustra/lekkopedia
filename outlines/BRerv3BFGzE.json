@@ -1,0 +1,108 @@
+{
+ "id": "BRerv3BFGzE",
+ "title": "7 Oskarów dla Oppenheimera",
+ "date": "2024-03-11",
+ "duration": 910,
+ "summary": "Odcinek otwiera komentarz do gali Oscarów, na której Oppenheimer zgarnął siedem statuetek, a prowadzący wspominają też inne nagrodzone filmy. Potem wracają do rozmowy w studiu o reklamie przed Diuną, zjawisku situationship, wyprawie do Portugalii z surfingiem i pastéis de nata.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Oscary i triumf Oppenheimera",
+   "summary_1_sentence": "Komentarz do gali: Oppenheimer wygrywa, Nolan, Downey Jr. i Murphy dostają pierwsze Oscary, a nagrody wpisują się w temat wojny.",
+   "tags": [
+    "oscary",
+    "oppenheimer",
+    "nolan",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Barbenheimer i filmy z Oscarami",
+   "summary_1_sentence": "Rozmowa o tym, że branża filmowa jest największym zwycięzcą, o American Fiction, Chłopcu i czapli i szansach Zielonej granicy.",
+   "tags": [
+    "barbenheimer",
+    "american fiction",
+    "zielona granica",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Powrót do studia i reklama przed Diuną",
+   "summary_1_sentence": "Żarty o dostępie do kanału, reklamie w Multikinach przed Diuną i o tym, że Włodek chciał zobaczyć siebie na IMAX-ie.",
+   "tags": [
+    "diuna",
+    "multikino",
+    "reklama",
+    "imax",
+    "kanał"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Situationship",
+   "summary_1_sentence": "Prowadzący czytają maila o situationship, porównują go z friends with benefits i z relacją z Lalki Prusa.",
+   "tags": [
+    "situationship",
+    "związki",
+    "lalka",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Portugalia: Ryanair, domek i surfing",
+   "summary_1_sentence": "Opowieść o podróży do Portugalii, wiejskim domku z kurami i próbach surfowania zakończonych deską w twarz.",
+   "tags": [
+    "portugalia",
+    "surfing",
+    "ryanair",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 787,
+   "title": "Pastéis de nata i McDonald's za granicą",
+   "summary_1_sentence": "Prowadzący opisują słynne ciastka z Belém i dyskutują o McDonaldzie w Portugalii.",
+   "tags": [
+    "pastéis de nata",
+    "belém",
+    "jedzenie",
+    "lizbona"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Christopher Nolan",
+  "Robert Downey Jr.",
+  "Cillian Murphy",
+  "Bradley Cooper",
+  "Da'Vine Joy Randolph",
+  "Alexander Payne",
+  "Hayao Miyazaki",
+  "Bolesław Prus",
+  "Dominik Boss",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Reklama w Multikinach przed Diuną i oglądanie własnej twarzy",
+  "Żartobliwa groźba odebrania Karolowi dostępu do kanału",
+  "Deska surfingowa w twarz"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 120,
+   "text": "W tym roku największym wygranym Oscarów jest branża filmowa. Long live cinema."
+  },
+  {
+   "start_seconds": 375,
+   "text": "W naszych wspaniałych polskich lekturach jest idealny przykład situationship: relacja z Lalki."
+  },
+  {
+   "start_seconds": 812,
+   "text": "To jest trochę ciasta francuskiego z budyniem, nadziewane miłością."
+  }
+ ]
+}

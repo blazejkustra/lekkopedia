@@ -1,0 +1,116 @@
+{
+ "id": "Tx7YS7VB1h8",
+ "title": "Prezydent Duda - Orędzie Prezydenta jest git, ciekawe jak poszło posiedzenie sejmu?",
+ "date": "2023-11-15",
+ "duration": 719,
+ "summary": "W odcinku prowadzący komentują orędzie prezydenta Dudy, powstawanie nowego rządu i swoje plany na weekend. Rozmawiają o Ferrero Rocher i aferze z datami ważności, a potem o nowych filmach i serialach oraz o urządzeniu z projektorem na dłoni i prywatności.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Sweterek bibliotekarza i orędzie prezydenta",
+   "summary_1_sentence": "Żartują z wyglądu Karola, a potem chwalą nową realizację orędzia prezydenta Andrzeja Dudy.",
+   "tags": [
+    "andrzej duda",
+    "orędzie",
+    "realizacja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Nowy rząd Morawieckiego",
+   "summary_1_sentence": "Ironiczne komentarze o tym, jak poszło skompletowanie rządu i pierwsze posiedzenie Sejmu.",
+   "tags": [
+    "rząd",
+    "polityka",
+    "morawiecki",
+    "sejm"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Seaside Festival i plany na jutro",
+   "summary_1_sentence": "Rozmowa o gdańskim festiwalu, jego składzie i wyjeździe Karola.",
+   "tags": [
+    "festiwal",
+    "gdańsk",
+    "muzyka",
+    "seaside"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Ferrero Rocher i afera z datami",
+   "summary_1_sentence": "Zastanawiają się nad historią marki Ferrero i omawiają doniesienia o zmienianiu dat ważności przeterminowanych produktów w polskiej fabryce.",
+   "tags": [
+    "ferrero",
+    "żywność",
+    "afera",
+    "daty ważności"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Ferrari Michaela Manna i nowy serial",
+   "summary_1_sentence": "Zapowiedź filmu Ferrari z Adamem Driverem i dyskusja o nowym serialu o ucieczce z więzienia.",
+   "tags": [
+    "film",
+    "serial",
+    "michael mann",
+    "ferrari"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Gorączka Michaela Manna",
+   "summary_1_sentence": "Wspominają film Gorączka, rolę Ala Pacino i opowiadają anegdotę o oglądaniu go z Karoliną.",
+   "tags": [
+    "gorączka",
+    "al pacino",
+    "film",
+    "michael mann"
+   ]
+  },
+  {
+   "start_seconds": 526,
+   "title": "Urządzenie z projektorem na dłoni i prywatność",
+   "summary_1_sentence": "Oglądają wideo z urządzeniem, które wyświetla obraz na dłoni, i dyskutują o dostępie do danych z telefonu i prywatności.",
+   "tags": [
+    "technologia",
+    "prywatność",
+    "ai",
+    "wearables"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Andrzej Duda",
+  "Mateusz Morawiecki",
+  "Michael Mann",
+  "Adam Driver",
+  "Al Pacino",
+  "Kim Nowak",
+  "Brodka",
+  "Leszek Możdżer",
+  "Nils Frahm",
+  "Bartek Wąsik",
+  "Karolina",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Sweterek bibliotekarza i wujek na kolanku",
+  "Ferrero Rocher jako nasz sponsor",
+  "Sformułowanie \"na pewno się udało\" w kontekście rządu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Można wszystko powiedzieć o Andrzeju, ale przynajmniej to wygląda dobrze."
+  },
+  {
+   "start_seconds": 447,
+   "text": "Gorączka Michaela Manna jest tak dobrym filmem, że Karolina z drugiego pokoju zapytała, co oglądam beze mnie."
+  }
+ ]
+}

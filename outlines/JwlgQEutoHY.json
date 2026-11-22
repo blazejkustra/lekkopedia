@@ -1,0 +1,100 @@
+{
+ "id": "JwlgQEutoHY",
+ "title": "NSA ogląda Twoje nagie fotki - LS #886",
+ "date": "2014-07-21",
+ "duration": 398,
+ "summary": "Prowadzący wracają z licytacją ubrania z teledysku i żartami o wakacjach Radka. Główny temat to wypowiedź Edwarda Snowdena, że NSA przy przeglądaniu danych natrafia na nagie zdjęcia, oraz rozmowa o profesjonalizmie pracowników służb. Odcinek kończy się żartem o trzyliterowych skrótach służb i najważniejszych postaciach świata.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Licytacja ubrania z teledysku",
+   "summary_1_sentence": "Zwycięzca licytacji ubrania z teledysku się nie odzywa, więc prowadzący ogłaszają licytację od nowa.",
+   "tags": [
+    "licytacja",
+    "teledysk",
+    "charytatywność"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Wakacje Radka",
+   "summary_1_sentence": "Prowadzący żartują o wyjeździe Radka do gorących źródeł i o tym, że zostawił po sobie kota.",
+   "tags": [
+    "radek",
+    "wakacje",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Snowden i nagie fotki w NSA",
+   "summary_1_sentence": "Snowden twierdzi, że wśród przejmowanych informacji NSA trafiają się nagie zdjęcia, które analitycy mogą sobie nawzajem przesyłać.",
+   "tags": [
+    "snowden",
+    "nsa",
+    "prywatność",
+    "inwigilacja"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Czy to nam przeszkadza i profesjonalizm",
+   "summary_1_sentence": "Karol i Włodek spierają się, czy można zaakceptować takie praktyki, i rozmawiają o profesjonalizmie pracowników agencji rządowych.",
+   "tags": [
+    "profesjonalizm",
+    "nsa",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 258,
+   "title": "Analogia z ginekologiem",
+   "summary_1_sentence": "Włodek ilustruje problem przykładem ginekologa, który fotografuje pacjentkę i wysyła zdjęcie koledze po fachu.",
+   "tags": [
+    "analogia",
+    "ginekolog",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Trzy litery i trzy głowy",
+   "summary_1_sentence": "Żartobliwa dyskusja o służbach i skrótach z trzech liter, zakończona porównaniem do Hydry z mitu o Herkulesie.",
+   "tags": [
+    "służby",
+    "żarty",
+    "putin",
+    "obama"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Edward Snowden",
+  "Władimir Putin",
+  "Barack Obama",
+  "Bronisław Komorowski",
+  "Radek",
+  "Robert Pasut",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Radek na wakacjach w gorących źródłach i bogacz bez zmartwień",
+  "Trzyliterowe skróty służb i serwisów (KGB, SBU, ABW, WWW)",
+  "Zdanie, że Putin ustalił, że Obama wymyślił internet"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "NSA oglądało wasze nagie fotki."
+  },
+  {
+   "start_seconds": 223,
+   "text": "Tam gdzie jest profesjonalizm, ludzie nawet kiedy nikt nie patrzy im na ręce, potrafią go zachować."
+  },
+  {
+   "start_seconds": 363,
+   "text": "W Herkulesie była Hydra i ona miała więcej niż trzy głowy."
+  }
+ ]
+}

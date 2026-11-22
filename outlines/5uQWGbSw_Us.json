@@ -1,0 +1,112 @@
+{
+ "id": "5uQWGbSw_Us",
+ "title": "Bobery - LS #454",
+ "date": "2012-11-22",
+ "duration": 361,
+ "summary": "Karol wraca z koncertu Stinga w Łodzi, a potem prowadzący próbują przez jeden odcinek być dla siebie mili z okazji Święta Dziękczynienia. Główny temat to bobry w Małopolsce, szkody, które wyrządzają, i pomysły na ich rozwiązanie, a poza tym mowa o energii słonecznej na małej wyspie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol na koncercie Stinga",
+   "summary_1_sentence": "Karol opowiada o koncercie Stinga w Łodzi i o próbie trollowania reportera telewizyjnego.",
+   "tags": [
+    "sting",
+    "koncert",
+    "łódź",
+    "troll"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Święto Dziękczynienia i bycie miłym",
+   "summary_1_sentence": "Prowadzący postanawiają przez jeden odcinek być dla siebie mili, co kończy się niewymuszonymi złośliwościami.",
+   "tags": [
+    "dziękczynienie",
+    "miły",
+    "żarty",
+    "prowadzący"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Plaga bobrów w Małopolsce",
+   "summary_1_sentence": "Rozmowa o rosnących szkodach powodowanych przez bobry i pytanie, kto ma za nie płacić.",
+   "tags": [
+    "bobry",
+    "małopolska",
+    "szkody",
+    "plaga"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Odstrzał i paczki dla Niemców",
+   "summary_1_sentence": "Żartobliwy pomysł, żeby bobry wysłać Niemcom prezydenckim samolotem.",
+   "tags": [
+    "odstrzał",
+    "niemcy",
+    "absurd",
+    "samolot"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Wyspa na energii słonecznej",
+   "summary_1_sentence": "Prowadzący opisują terytorium zależne od Nowej Zelandii, w całości zasilane energią słoneczną.",
+   "tags": [
+    "energia słoneczna",
+    "nowa zelandia",
+    "wyspa",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Humanitarne metody i WWF",
+   "summary_1_sentence": "Omówienie rur odprowadzających wodę i kładek dla bobrów oraz wspomnienie wizyty ludzi z WWF.",
+   "tags": [
+    "wwf",
+    "rury",
+    "humanitarne metody",
+    "bobry"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Zapowiedź 500. odcinka",
+   "summary_1_sentence": "Prowadzący zachęcają widzów do podsuwania pomysłów na 500. odcinek.",
+   "tags": [
+    "500 odcinek",
+    "widzowie",
+    "zapowiedź",
+    "pomysły"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Sting",
+  "Paweł Średziński",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Próba bycia miłym dla siebie nawzajem",
+  "Prezydencki samolot jako sposób na zrzucanie bobrów",
+  "Prezydent lecący nad Niemcami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Niech z własnej kieszeni wyciągają."
+  },
+  {
+   "start_seconds": 106,
+   "text": "Jakby nie mieli żadnego planu, wiesz, może to jest pięciolatka."
+  },
+  {
+   "start_seconds": 263,
+   "text": "Nie przekonują mnie pomysły z czapy."
+  }
+ ]
+}

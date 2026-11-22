@@ -1,0 +1,97 @@
+{
+ "id": "kSvaOnIxEkQ",
+ "title": "Nadużywanie 112 - LS #758",
+ "date": "2014-01-22",
+ "duration": 283,
+ "summary": "Odcinek o nadużywaniu numeru alarmowego 112, na który około trzy czwarte połączeń nie wymaga interwencji. Prowadzący wspominają własne dziecięce żarty telefoniczne i opisują, jak działają centra powiadamiania. Na koniec polecają recenzję filmu Pod Mocnym Aniołem.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Zapowiedź tematu",
+   "summary_1_sentence": "Prowadzący zapowiadają głupszy temat o tym, że ok. 3/4 telefonów na 112 nie wymaga interwencji.",
+   "tags": [
+    "112",
+    "numer alarmowy",
+    "wstęp",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 38,
+   "title": "Skecz z operatorem",
+   "summary_1_sentence": "Żartobliwa rozmowa z operatorką o pizzerii i głodzie.",
+   "tags": [
+    "skecz",
+    "pizza",
+    "operator",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Centra powiadamiania i plaga telefonów",
+   "summary_1_sentence": "W Polsce jest 17 centrów powiadamiania, które zmagają się z telefonami przypadkowymi, a nawet z garażem.",
+   "tags": [
+    "centra",
+    "telefony",
+    "pierdoły",
+    "garaż"
+   ]
+  },
+  {
+   "start_seconds": 126,
+   "title": "Dzwonienie na 0800",
+   "summary_1_sentence": "Wspomnienie dziecięcych żartów telefonicznych na darmowe numery i rozmów po angielsku z infoliniami.",
+   "tags": [
+    "0800",
+    "żarty",
+    "dzieciństwo",
+    "angielski"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Karol Paciorek Origins",
+   "summary_1_sentence": "Opowieść o dzwonieniu z budki pod szkołą na linie erotyczne i automatyczne sekretarki.",
+   "tags": [
+    "budka",
+    "dzieciństwo",
+    "infolinia",
+    "sekretarka"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Pod Mocnym Aniołem i pożegnanie",
+   "summary_1_sentence": "Polecenie recenzji Pod Mocnym Aniołem i Sekretnego życia Waltera Mitty'ego.",
+   "tags": [
+    "do kina",
+    "smarzowski",
+    "więckiewicz",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Wojciech Smarzowski",
+  "Robert Więckiewicz",
+  "Karolina",
+  "Monika",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Karol Paciorek Origins",
+  "Nie mogę wyjechać z garażu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 11,
+   "text": "Około trzy czwarte telefonów na 112 w ogóle nie wymaga interwencji."
+  },
+  {
+   "start_seconds": 100,
+   "text": "Najfajniejsze było mówienie po angielsku do pań, które nie znają angielskiego."
+  }
+ ]
+}

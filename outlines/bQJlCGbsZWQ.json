@@ -1,0 +1,95 @@
+{
+ "id": "bQJlCGbsZWQ",
+ "title": "Click2Drink - LS #713",
+ "date": "2013-11-20",
+ "duration": 267,
+ "summary": "Po scence z naprawą komputera prowadzący opowiadają o Amerykaninie, który zadzwonił na policję, bo sąsiedzi nie chcieli się z nim napić. Z tej historii wyciągają pomysł na portal Click2Drink do znajdowania towarzystwa do picia i żartobliwie szukają anioła biznesu z pół miliona złotych.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Scenka z naprawą komputera",
+   "summary_1_sentence": "Skecz o technik, którego klient wezwał tylko dlatego, że chciał się z nim napić.",
+   "tags": [
+    "skecz",
+    "informatyk",
+    "komputer",
+    "alkohol"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "James Collins i urodziny bez towarzystwa",
+   "summary_1_sentence": "Mieszkaniec Fort Pierce dzwonił na policję, gdy sąsiedzi nie chcieli pić z nim w urodziny.",
+   "tags": [
+    "usa",
+    "policja",
+    "newsy",
+    "urodziny"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Pomysł na startup",
+   "summary_1_sentence": "Prowadzący proponują portal, który łączy ludzi chcących wyjść na piwo, i żartują o żądaniu pieniędzy od inwestora.",
+   "tags": [
+    "startup",
+    "pomysł",
+    "biznes",
+    "alkohol"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Jak miałby działać Click2Drink",
+   "summary_1_sentence": "Użytkownicy podawaliby zainteresowania i ulubione lokale, a system wyświetlałby osoby gotowe do wyjścia w okolicy.",
+   "tags": [
+    "click2drink",
+    "portal",
+    "aplikacja",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Anioł biznesu i pół miliona",
+   "summary_1_sentence": "Włodek żartuje, że nie ujawni sekretów i że anioł biznesu ma czas na decyzję do dzisiaj.",
+   "tags": [
+    "inwestor",
+    "anioł biznesu",
+    "finansowanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Beczeć jak beksa i prawdziwy facet",
+   "summary_1_sentence": "Rozważają, co znaczy zachowywać się jak prawdziwy facet, i kończą odcinek apelem o niedzwonienie na policję.",
+   "tags": [
+    "męskość",
+    "stereotypy",
+    "zakończenie",
+    "policja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "James Collins",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Click2Drink",
+  "pół miliona od anioła biznesu",
+  "beczeć jak beksa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Jeździmy ratować kotki na drzewach, a człowiekiem, który nie ma się z kim napić, się nie zajmiemy."
+  },
+  {
+   "start_seconds": 206,
+   "text": "Ma honor, ale bez przesady."
+  }
+ ]
+}

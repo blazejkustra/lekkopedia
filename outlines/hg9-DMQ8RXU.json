@@ -1,0 +1,116 @@
+{
+ "id": "hg9-DMQ8RXU",
+ "title": "Nasz WSPÓLNY wyjazd camperem",
+ "date": "2026-03-13",
+ "duration": 1014,
+ "summary": "Prowadzący zaczynają od żartu o wspólnym wyjeździe kamperem i filmikach Piotra Wiśniewskiego z firmy Camper for Mountain. Potem omawiają artykuł o przyczepie za 220 tys. zł, której serwis nie chce wymienić zawilgoconej podłogi. W drugiej części parodiują program ekonomiczny o stratach przez problemy ze snem i czytają maile o eutanazji, wieku widzów oraz Thermomiksach.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Wstęp i zdjęcie z romperem",
+   "summary_1_sentence": "Powitanie i żarty wokół zdjęcia przyczepy z internetu.",
+   "tags": [
+    "wstęp",
+    "przyczepa",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 45,
+   "title": "Plan wspólnego wyjazdu kamperem",
+   "summary_1_sentence": "Prowadzący żartują o nagrywaniu odcinka w kamperze i o filmikach Piotra Wiśniewskiego z Camper for Mountain.",
+   "tags": [
+    "kamper",
+    "wyjazd",
+    "piotr wiśniewski",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "Historia przyczepy z pleśnią",
+   "summary_1_sentence": "Omówienie reportażu o nowej przyczepie za 220 tys. zł z pękniętym brodzikiem i serwisem, który nie chce wymienić podłogi.",
+   "tags": [
+    "przyczepa",
+    "reklamacja",
+    "serwis",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Skecz o problemach ze snem w gospodarce",
+   "summary_1_sentence": "Prowadzący parodiują ekonomiczny program o stratach 9 mld zł przez złą jakość snu Polaków.",
+   "tags": [
+    "skecz",
+    "sen",
+    "gospodarka",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 747,
+   "title": "Niepopularna opinia o eutanazji",
+   "summary_1_sentence": "Mail z opinią, że ludzie powinni móc decydować o eutanazji tak jak zwierzęta, i krótkie stanowiska prowadzących.",
+   "tags": [
+    "niepopularne opinie",
+    "eutanazja",
+    "etyka",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 850,
+   "title": "Mail Roksany, lat 17",
+   "summary_1_sentence": "Siedemnastoletnia widzka pisze, że ogląda program od 11. roku życia, a prowadzący żartują ze swojego wieku.",
+   "tags": [
+    "wiek",
+    "widzowie",
+    "maile",
+    "milenialsi"
+   ]
+  },
+  {
+   "start_seconds": 903,
+   "title": "Thermomiksy i okręg Białystok",
+   "summary_1_sentence": "Mateusz opisuje sprzedaż Thermomiksów w okręgu Białystok, a prowadzący wracają do tematu nagradzanych BMW.",
+   "tags": [
+    "thermomix",
+    "sprzedaż",
+    "bmw",
+    "maile"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Piotr Wiśniewski",
+  "Hubert",
+  "Roksana",
+  "Mateusz",
+  "Radek",
+  "Mati",
+  "Edvard Munch"
+ ],
+ "running_jokes": [
+  "Piotr Wiśniewski, firma Camper for Mountain",
+  "'Co to było?' po skeczach",
+  "BMW dla sprzedawczyń Thermomiksów",
+  "nagrywanie LS-a w kamperze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 96,
+   "text": "Cześć, Piotr Wiśniewski, firma Camper for Mountain."
+  },
+  {
+   "start_seconds": 458,
+   "text": "Nie da się na minus dwa."
+  },
+  {
+   "start_seconds": 747,
+   "text": "Młodzi ludzie, zapłaczecie. Ja, stary dziad, wam to mówię."
+  }
+ ]
+}

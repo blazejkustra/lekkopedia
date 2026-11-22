@@ -1,0 +1,135 @@
+{
+ "id": "wp9aPRPfwAU",
+ "title": "Tłusty Czwartek",
+ "date": "2025-02-27",
+ "duration": 885,
+ "summary": "Odcinek z okazji Tłustego Czwartku zaczyna się od pączków i rozmowy z ChatGPT o bieganiu i emocjach. Prowadzący komentują też japońską kobietę aresztowaną za ściskanie bułek, sushi terroryzm oraz powrót Fiata Punto i test Lexusa LS430. W końcówce czytają maile widzów o lampce wina i zapowiadają film o kompleksie Młyn.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Tłusty Czwartek i pączki",
+   "summary_1_sentence": "Prowadzący jedzą pączki z wiśnią i oceniają, czy są prawilne.",
+   "tags": [
+    "tłusty czwartek",
+    "pączki",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Rozmowa z ChatGPT o bieganiu i pączkach",
+   "summary_1_sentence": "Pytają asystenta, ile trzeba biegać po dwóch pączkach, a potem o jego emocje i szczerość.",
+   "tags": [
+    "chatgpt",
+    "bieganie",
+    "kalorie",
+    "emocje",
+    "sztuczna inteligencja"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Bułki zgniecione w Fukuoce",
+   "summary_1_sentence": "Omawiają aresztowanie Japonki za ściskanie bułek w sklepie i porównują to z macaniem pieczywa w Polsce.",
+   "tags": [
+    "japonia",
+    "bułki",
+    "sklep",
+    "prawo",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Sushi terroryzm",
+   "summary_1_sentence": "Rozmowa przechodzi na ludzi psujących jedzenie na sushi barach z taśmą i tych, którzy robią to specjalnie.",
+   "tags": [
+    "sushi",
+    "japonia",
+    "obrzydliwe",
+    "restauracje"
+   ]
+  },
+  {
+   "start_seconds": 401,
+   "title": "Fiat Punto wróci",
+   "summary_1_sentence": "Komentują zapowiedź powrotu Fiata Punto i rozmawiają o elektryfikacji oraz samochodach elektrycznych.",
+   "tags": [
+    "fiat punto",
+    "motoryzacja",
+    "elektryki",
+    "byd"
+   ]
+  },
+  {
+   "start_seconds": 509,
+   "title": "Test Lexusa LS430",
+   "summary_1_sentence": "Oglądają fragment filmu o starym Lexusie LS430, jego zawieszeniu pneumatycznym i kosztach napraw.",
+   "tags": [
+    "lexus",
+    "ls430",
+    "motoryzacja",
+    "zawieszenie",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 670,
+   "title": "Maile: żart o IT i kserokopiarce",
+   "summary_1_sentence": "Przechodzą do wiadomości od widzów i odgrywają scenkę o zepsutej kserokopiarce i pomocy działu IT.",
+   "tags": [
+    "maile",
+    "it",
+    "skecz",
+    "biuro"
+   ]
+  },
+  {
+   "start_seconds": 724,
+   "title": "Lampka wina czy kieliszek wina",
+   "summary_1_sentence": "Mail od widza o poprawności określenia lampka wina prowadzi do sporu o język, który rozstrzyga ChatGPT.",
+   "tags": [
+    "język polski",
+    "wino",
+    "lampka",
+    "chatgpt",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 859,
+   "title": "Zapowiedź filmu o kompleksie Młyn",
+   "summary_1_sentence": "Zapowiadają jutrzejszy odcinek poświęcony archiwalnemu filmowi z Wągrowca.",
+   "tags": [
+    "zapowiedź",
+    "kompleks młyn",
+    "wągrowiec"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz",
+  "Marysia",
+  "Radek"
+ ],
+ "running_jokes": [
+  "Za wolność naszą i waszą",
+  "Pączek prawilny",
+  "Lampka, która świeci",
+  "ChatGPT jako cyfrowy przyjaciel rozstrzygający spory"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Jak to jest, że w tym polskim kraju pracujemy jak króliki w kołowrotku cały rok, żeby zjeść pączka?"
+  },
+  {
+   "start_seconds": 562,
+   "text": "Jestem panem kierowcą samochodu najwyższej klasowej ligi, jeżeli chodzi o wczesne lata 2000."
+  },
+  {
+   "start_seconds": 724,
+   "text": "Wino nalewamy do kieliszka, lampka świeci."
+  }
+ ]
+}

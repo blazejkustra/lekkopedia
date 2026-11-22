@@ -1,0 +1,123 @@
+{
+ "id": "hY0oMkfZLrA",
+ "title": "Jest jeden element w samolocie, którego lepiej nie dotykać",
+ "date": "2026-05-28",
+ "duration": 909,
+ "summary": "Luźny odcinek z degustacją czekolady Feastables, newsami o guzikach w mundurach brytyjskiej marynarki i phishingu podszywającym się pod Booking. Prowadzący omawiają też najbrudniejsze miejsce w samolocie, promocję polskich ziemniaków oraz frytki. Na koniec dyskutują, jak często prać dżinsy.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wstęp i czekolada",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek bez trudów dnia codziennego i zaczynają od czekolady.",
+   "tags": [
+    "wstęp",
+    "feastables",
+    "czekolada",
+    "luz"
+   ]
+  },
+  {
+   "start_seconds": 70,
+   "title": "Guziki w mundurach Royal Navy",
+   "summary_1_sentence": "Brytyjska marynarka musi przeszyć damskie mundury z powodu źle umieszczonych guzików.",
+   "tags": [
+    "wielka brytania",
+    "marynarka",
+    "mundury",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 122,
+   "title": "Phishing i Booking",
+   "summary_1_sentence": "Włodek opowiada o fałszywych wiadomościach z poprawnymi danymi rezerwacji, które przyszły po bookingu hotelu.",
+   "tags": [
+    "phishing",
+    "booking",
+    "oszustwo",
+    "whatsapp"
+   ]
+  },
+  {
+   "start_seconds": 227,
+   "title": "Gramatura czekolady i Żabka z Igorem",
+   "summary_1_sentence": "Rozmowa o cenie czekolady przechodzi w historię o wymienianiu monet w Żabce z młodym Igorem.",
+   "tags": [
+    "czekolada",
+    "ceny",
+    "żabka",
+    "igor"
+   ]
+  },
+  {
+   "start_seconds": 359,
+   "title": "Najbrudniejsze miejsce w samolocie",
+   "summary_1_sentence": "Okazuje się, że chodzi o kieszeń w oparciu fotela, a prowadzący żartują z trzymania tam telefonu.",
+   "tags": [
+    "samolot",
+    "bakterie",
+    "kieszeń",
+    "stewardesa"
+   ]
+  },
+  {
+   "start_seconds": 513,
+   "title": "Polskie ziemniaki i frytki",
+   "summary_1_sentence": "Ministerialna akcja promocji ziemniaków zamienia się w dyskusję o robieniu idealnych frytek.",
+   "tags": [
+    "ziemniaki",
+    "frytki",
+    "promocja",
+    "gotowanie"
+   ]
+  },
+  {
+   "start_seconds": 696,
+   "title": "Czy prać dżinsy",
+   "summary_1_sentence": "Prowadzący sprawdzają, skąd wzięła się rada, żeby dżinsów nie prać, i jak działa produkcja denimu.",
+   "tags": [
+    "dżinsy",
+    "pranie",
+    "denim",
+    "levis"
+   ]
+  },
+  {
+   "start_seconds": 883,
+   "title": "Pytanie do widzów o pranie",
+   "summary_1_sentence": "Prośba o szczere odpowiedzi, jak często widzowie piorą dżinsy i zmieniają pościel.",
+   "tags": [
+    "widzowie",
+    "pościel",
+    "ankieta",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor",
+  "Monika",
+  "Józef"
+ ],
+ "running_jokes": [
+  "To jest totalnie dziecko Moniki",
+  "Ciumkający czołg",
+  "Liżący telefon z kieszeni fotela w samolocie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 122,
+   "text": "Ja się boję fishingu."
+  },
+  {
+   "start_seconds": 462,
+   "text": "Kto z was nie liże telefonu?"
+  },
+  {
+   "start_seconds": 669,
+   "text": "Frytki to muszą być frytki, a nie jakaś popierdółka."
+  }
+ ]
+}

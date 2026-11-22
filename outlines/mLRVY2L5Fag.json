@@ -1,0 +1,83 @@
+{
+ "id": "mLRVY2L5Fag",
+ "title": "PKP podsłuchuje - LS #918",
+ "date": "2014-09-03",
+ "duration": 303,
+ "summary": "Prowadzący opowiadają o drogim salonie fryzjerskim w Krakowie i o spotkaniach z bezdomnymi, w tym o historii z rolmopsami. Główny temat to nagrywanie dźwięku przez kamery w pociągach PKP i obawy związane z prywatnością rozmów. Kończą wymyśloną sceną o policji i meksykańskim towarze.",
+ "topics": [
+  {
+   "start_seconds": 15,
+   "title": "Drogi fryzjer w Krakowie",
+   "summary_1_sentence": "Włodek opowiada o salonie na rynku, gdzie strzyżenie u właściciela kosztuje 350 zł.",
+   "tags": [
+    "fryzjer",
+    "kraków",
+    "ceny",
+    "salon"
+   ]
+  },
+  {
+   "start_seconds": 42,
+   "title": "Żul i rolmopsy",
+   "summary_1_sentence": "Anegdota o bezdomnym, który prosił o chleb i rolmopsy, i o próbach znalezienia ich w sklepie.",
+   "tags": [
+    "bezdomny",
+    "rolmopsy",
+    "zakupy",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Wyraz twarzy na ulicy",
+   "summary_1_sentence": "Rozmowa o tym, że bezdomni podchodzą do Włodka, i żarty o mimice i uśmiechu.",
+   "tags": [
+    "twarz",
+    "ulica",
+    "żarty",
+    "uśmiech"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "PKP podsłuchuje",
+   "summary_1_sentence": "Omówienie kamer z dźwiękiem w wagonach PKP, które nagrywają rozmowy pasażerów.",
+   "tags": [
+    "pkp",
+    "podsłuch",
+    "prywatność",
+    "kamery"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "Wymyślona scena z policją",
+   "summary_1_sentence": "Hipotetyczny przykład, jak nagrana rozmowa o towarze może trafić do policji.",
+   "tags": [
+    "policja",
+    "scenka",
+    "nagrania",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Żart, że bezdomny chce na pączka",
+  "Fryzura Karola przyciąga żuli"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Mam nadzieję, że wiecie, jak nie wiecie, to przez ostatnią minutę pierdoła."
+  },
+  {
+   "start_seconds": 275,
+   "text": "Wszystko się może zdarzyć."
+  }
+ ]
+}

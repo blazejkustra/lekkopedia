@@ -1,0 +1,117 @@
+{
+ "id": "dY1K0Ud6LE4",
+ "title": "W Kielcach mamy raj na Ziemi. Korwin już był - Lekko Stronniczy 1752",
+ "date": "2022-06-21",
+ "duration": 899,
+ "summary": "Prowadzący rozmawiają o dokumencie z kolorowanych archiwaliów, serialach i szybkim zasypianiu, a potem Karol opowiada o wycieczce z mofetami i spływie. Omawiają newsy o poparzonych na imprezie korporacyjnej, kielecki basen odwiedzony przez Korwina i zamek w Mosznie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i muzyka",
+   "summary_1_sentence": "Luźna rozmowa o muzyce i kolegach z dawnych lat.",
+   "tags": [
+    "wstęp",
+    "muzyka",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Dokument z materiałów archiwalnych",
+   "summary_1_sentence": "Polecają dokument złożony z pokolorowanych nagrań z pierwszej wojny światowej i omawiają format obrazu.",
+   "tags": [
+    "dokument",
+    "wojna",
+    "format obrazu",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Streaming i serial o Elizabeth Holmes",
+   "summary_1_sentence": "Rozmawiają o platformach streamingowych i o serialu na podstawie historii Elizabeth Holmes.",
+   "tags": [
+    "netflix",
+    "elizabeth holmes",
+    "serial",
+    "startup"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Szybkie zasypianie",
+   "summary_1_sentence": "Dyskutują, jak szybko zasypiają, i o mikrodrgawkach przed snem.",
+   "tags": [
+    "sen",
+    "zasypianie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Mofety i chodzenie po węglach",
+   "summary_1_sentence": "Karol opowiada o ciepłych źródłach z dwutlenkiem węgla, a potem czytają o poparzonych na firmowej imprezie.",
+   "tags": [
+    "mofety",
+    "węgle",
+    "impreza firmowa",
+    "wycieczka"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Spływ Popradem i Capri-Sun",
+   "summary_1_sentence": "Wspominają spływ Popradem, a rozmowa przechodzi na skład soków Capri-Sun i ceny na Allegro.",
+   "tags": [
+    "spływ",
+    "poprad",
+    "capri-sun",
+    "sok"
+   ]
+  },
+  {
+   "start_seconds": 664,
+   "title": "Imprezy dawniej",
+   "summary_1_sentence": "Opowiadają historie o dawnych imprezach, w tym o kradzieży chleba spod piekarni po wydaniu pieniędzy na alkohol.",
+   "tags": [
+    "imprezy",
+    "młodość",
+    "chleb",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 743,
+   "title": "Kielce, Korwin i zamek w Mosznie",
+   "summary_1_sentence": "Oglądają zdjęcia tropikalnego basenu w Kielcach z Korwinem i porównują opinie o zamku w Mosznie.",
+   "tags": [
+    "kielce",
+    "korwin",
+    "moszna",
+    "zamek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Elizabeth Holmes",
+  "Steve Jobs",
+  "Janusz Korwin-Mikke",
+  "Pan Andrzej"
+ ],
+ "running_jokes": [
+  "Kielce i basen odwiedzony przez Korwina",
+  "Żartobliwe uwagi o cukrze w soku Capri-Sun"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 530,
+   "text": "Nie skaczemy, przechodzimy po nich stałym, szybkim krokiem."
+  },
+  {
+   "start_seconds": 854,
+   "text": "Janusz Korwin-Mikke był na basenie."
+  }
+ ]
+}

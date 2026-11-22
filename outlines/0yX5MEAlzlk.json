@@ -1,0 +1,121 @@
+{
+ "id": "0yX5MEAlzlk",
+ "title": "TVN24 czy Republika? Sprawdzamy ",
+ "date": "2026-04-17",
+ "duration": 1065,
+ "summary": "Prowadzący omawiają eksperyment kanału Nazwex, który obejrzał po 48 godzin TV Republika i TVN24, oraz różnice w produkcji i stronniczości obu stacji. Potem czytają maile, w tym prośbę o kultowe nagranie z Psychostachem, i kończą radą o zmianie aliasu w Gmailu.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Sauron Vlog i subskrypcje",
+   "summary_1_sentence": "Otwarcie wspomnieniem pierwszego nagrania Sauron Vlog i żartami o utraconym subskrybencie.",
+   "tags": [
+    "sauron vlog",
+    "youtube",
+    "suby",
+    "klasyki internetu"
+   ]
+  },
+  {
+   "start_seconds": 99,
+   "title": "Eksperyment Nazwexa: oglądanie TV Republika i TVN24",
+   "summary_1_sentence": "Karol opisuje pomysł kanału Nazwex, który przez dwa dni oglądał każdą ze stacji, i swój własny niezrealizowany pomysł.",
+   "tags": [
+    "nazwex",
+    "tvn24",
+    "republika",
+    "eksperyment",
+    "stronniczość"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Republika kontra TVN24: panel komentatorów a materiały własne",
+   "summary_1_sentence": "Karol zwraca uwagę, że Republika opiera się na komentowaniu, a TVN24 ma więcej reporterów w terenie, i dodaje, że komentowanie dotyczy też Kanału Zero.",
+   "tags": [
+    "republika",
+    "tvn24",
+    "komentarze",
+    "kanał zero",
+    "wartość produkcyjna"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Czy prowadzący są po którejś stronie",
+   "summary_1_sentence": "Włodek dopytuje Karola, czy jest ani po stronie TVN, ani Republiki, a rozmowa kończy się wnioskami z materiału Nazwexa.",
+   "tags": [
+    "stronniczość",
+    "mainstream",
+    "tusk",
+    "wnioski",
+    "rzetelność"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Mail o kolekcji w Empiku i kamperze Włodka",
+   "summary_1_sentence": "Słuchaczka zachęca Włodka, by biegł do Empiku po rzeczy w motywie wymarzonego wystroju kampera.",
+   "tags": [
+    "mail",
+    "empik",
+    "kamper",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 651,
+   "title": "Kultowe nagranie z Psychostachem",
+   "summary_1_sentence": "Na prośbę Antoniny prowadzący odtwarzają całe nagranie z Psychostachem, który żąda busa dla swojej ekipy.",
+   "tags": [
+    "psychostach",
+    "mail",
+    "kultowy filmik",
+    "bus",
+    "klasyki internetu"
+   ]
+  },
+  {
+   "start_seconds": 961,
+   "title": "Alias w Gmailu zamiast starego adresu",
+   "summary_1_sentence": "Praktyczna rada, że Gmail pozwala dodać nową nazwę do istniejącego konta, a żarty o dostępnych adresach.",
+   "tags": [
+    "gmail",
+    "alias",
+    "poradnik",
+    "praca"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Nazwex",
+  "Andy Weir",
+  "Psychostach",
+  "Antonina",
+  "Milena",
+  "Mati",
+  "Donald Tusk",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Za ile będzie bus?",
+  "Turbo, turbo, turbo",
+  "Jestem filantropem, latam samolotami",
+  "Nie idź, biegnij (kamper Włodka)",
+  "Ani po jednej, ani po drugiej stronie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 677,
+   "text": "Za ile będzie bus?"
+  },
+  {
+   "start_seconds": 909,
+   "text": "Jestem filantropem. Ja latam samolotami, stary."
+  },
+  {
+   "start_seconds": 934,
+   "text": "Ja 15000 euro zarabiam dziennie, stary."
+  }
+ ]
+}

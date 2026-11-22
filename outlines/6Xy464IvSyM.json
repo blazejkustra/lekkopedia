@@ -1,0 +1,100 @@
+{
+ "id": "6Xy464IvSyM",
+ "title": "Najgorszy zakup EVER. Pobawisz się 5 min i do kosza - Lekko Stronniczy 1502",
+ "date": "2021-07-06",
+ "duration": 843,
+ "summary": "Prowadzący zaczynają od Ukrainy i Lwowa, a potem komentują lokalne newsy: wąż w Kamionce, karambol we Wrocławiu i żabkowy paragon. W drugiej części czytają maile o Ropczycach i sklepach Żabka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ukraina i Lwów",
+   "summary_1_sentence": "Wspominają wyjazd do Lwowa i klimat Ukrainy.",
+   "tags": [
+    "ukraina",
+    "lwów",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Mikrofony i prośba o łapki w górę",
+   "summary_1_sentence": "Żartują o drugim mikrofonie i o tym, jak bardzo widzowie są spragnieni odcinka.",
+   "tags": [
+    "wstęp",
+    "mikrofon",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Wąż w Kamionce",
+   "summary_1_sentence": "Żmija zygzakowata okazała się niegroźnym gniewoszem plamistym, którego strażacy wypuścili do lasu.",
+   "tags": [
+    "wąż",
+    "straż pożarna",
+    "kamionka",
+    "lokalne newsy"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Wypadek we Wrocławiu i historia z Żabki",
+   "summary_1_sentence": "Opisują karambol pięciu aut na ulicy Strzegomskiej oraz dziwną sytuację z paragonem na 46 groszy.",
+   "tags": [
+    "wypadek",
+    "wrocław",
+    "żabka",
+    "paragon"
+   ]
+  },
+  {
+   "start_seconds": 435,
+   "title": "Minibasen z Auchan",
+   "summary_1_sentence": "Narzekają na drogi basen dla dzieci, który daje piętnaście minut zabawy.",
+   "tags": [
+    "zakupy",
+    "basen",
+    "auchan"
+   ]
+  },
+  {
+   "start_seconds": 640,
+   "title": "Mail o Ropczycach i sklepach",
+   "summary_1_sentence": "Widz skarży się na brak sklepu przy dworcu w Ropczycach, co prowadzących wyraźnie bawi.",
+   "tags": [
+    "maile",
+    "ropczyce",
+    "żabka",
+    "dworzec"
+   ]
+  },
+  {
+   "start_seconds": 743,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Żegnają się, przypominając o środowym odcinku o godzinie 18.",
+   "tags": [
+    "zakończenie",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Sokołowski",
+  "Dawid Podsiadło",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Żabka jako źródło absurdalnych historii",
+  "Rysowanie wypadku na tablicy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 273,
+   "text": "Kto nie ryzykuje, ten nie pije szampana."
+  },
+  {
+   "start_seconds": 329,
+   "text": "Lotto, podatek od marzeń."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "xeqv7-tgPtk",
+ "title": "Orędzie - LS #112",
+ "date": "2011-08-01",
+ "duration": 347,
+ "summary": "Odcinek krąży wokół higieny, związków i wyglądu: prowadzący spierają się o codzienne mycie, bekon i zapach niemowląt oraz retusz zdjęć na Facebooku. Kończą parodią prezydenckiego orędzia pełną żartów o Polsce i biustonoszach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Woda czy wóda",
+   "summary_1_sentence": "Początkowy skecz o rozwodnionym alkoholu i filtrowaniu spirytusu przez chleb.",
+   "tags": [
+    "alkohol",
+    "woda",
+    "skecz",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Czy trzeba się codziennie myć",
+   "summary_1_sentence": "Prowadzący opowiadają o pani Kasi i wyjeździe w Bieszczady oraz o tym, jak często należy się myć.",
+   "tags": [
+    "higiena",
+    "bieszczady",
+    "pani kasia",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Bekon kontra niemowlę",
+   "summary_1_sentence": "Żartobliwa sonda o tym, czy mężczyźni wolą zapach bekonu od zapachu niemowlęcia.",
+   "tags": [
+    "bekon",
+    "niemowlęta",
+    "sonda",
+    "związki"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Makijaż i naturalne piękno",
+   "summary_1_sentence": "Rozmowa o męskim makijażu, Photoshopie i naturalnym pięknie.",
+   "tags": [
+    "makijaż",
+    "photoshop",
+    "piękno",
+    "wygląd"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Fotoshop na zdjęciach",
+   "summary_1_sentence": "Dyskusja, czy lepiej oglądać wyretuszowane zdjęcia i czy trzeba być purystą.",
+   "tags": [
+    "zdjęcia",
+    "retusz",
+    "facebook",
+    "purysta"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Małżeństwo przed seksem",
+   "summary_1_sentence": "Grupa na Facebooku o braku małżeństwa przed seksem oraz maile widzów o chodzeniu nago.",
+   "tags": [
+    "małżeństwo",
+    "seks",
+    "grupa",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Orędzie dla narodu",
+   "summary_1_sentence": "Parodia prezydenckiego orędzia o kwitnącej Polsce i biustonoszach.",
+   "tags": [
+    "orędzie",
+    "polska",
+    "parodia",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Mensa NASA"
+ ],
+ "running_jokes": [
+  "Pani Kasia",
+  "Bekon kontra niemowlę",
+  "Odważne decyzje lekkostronnicze",
+  "Parodia orędzia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Ta reprezentatywna próba uważa, że lepiej pachnie bekon."
+  },
+  {
+   "start_seconds": 132,
+   "text": "Za grzechy wszystkich facetów zaraz odpowiem ja."
+  },
+  {
+   "start_seconds": 289,
+   "text": "Rodacy, Polska kwitnie."
+  }
+ ]
+}

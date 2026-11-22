@@ -1,0 +1,92 @@
+{
+ "id": "ZFU0oRpSnkQ",
+ "title": "Dzień Dobry Włodka - LS #298",
+ "date": "2012-04-18",
+ "duration": 323,
+ "summary": "Prowadzący zaczynają od dzień dobry i porównania z Bono, a potem opisują pokój bezechowy, który wywołuje halucynacje. Komentują też słabe polskie filmy w 3D i francuskie prawo o odszkodowaniu za kiepski seks, a kończą zapowiedzią bitwy Androida z iOS.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dzień dobry jak u Bono",
+   "summary_1_sentence": "Włodek żartuje z efektu witania się z kimś, kto śpiewa.",
+   "tags": [
+    "dzień dobry",
+    "bono",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Grupa na Facebooku o pustych myślach",
+   "summary_1_sentence": "Grupa fanów opisuje opróżnianie głowy z myśli, a Włodek odgrywa to w scence.",
+   "tags": [
+    "facebook",
+    "myśli",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Najcichszy pokój świata",
+   "summary_1_sentence": "Sala pochłaniająca 99,9 procent dźwięku wywołuje halucynacje po kilkudziesięciu minutach.",
+   "tags": [
+    "sala bezechowa",
+    "guinness",
+    "halucynacje",
+    "dźwięk"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Polskie filmy i 3D",
+   "summary_1_sentence": "Kłócą się o wspieranie polskiego kina i wspominają, że Bitwa Warszawska dostała Węża jako najgorszy film w 3D.",
+   "tags": [
+    "polskie filmy",
+    "3D",
+    "bitwa warszawska",
+    "kultura"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Odszkodowanie za kiepski seks",
+   "summary_1_sentence": "We Francji kobieta pozwała męża za brak współżycia, co prowadzi do dyskusji o polskim prawie i białych małżeństwach.",
+   "tags": [
+    "francja",
+    "prawo",
+    "małżeństwo",
+    "seks"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Zapowiedź bitwy Android versus iOS",
+   "summary_1_sentence": "Prowadzący zapowiadają kolejny odcinek i szukają tabletu z Androidem.",
+   "tags": [
+    "android",
+    "zapowiedź",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bono"
+ ],
+ "running_jokes": [
+  "Prowadzący odgrywają to, o czym mówią",
+  "Włodek pogardza polską kulturą",
+  "Udawany angielski w polskich filmach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 150,
+   "text": "Strasznie nie lubię, jak biorą polskich aktorów i każą im grać amerykańca."
+  },
+  {
+   "start_seconds": 261,
+   "text": "To są tak zwane biało małżeństwa, dostają jakieś specjalne odznaczenia."
+  }
+ ]
+}

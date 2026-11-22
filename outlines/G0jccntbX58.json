@@ -1,0 +1,106 @@
+{
+ "id": "G0jccntbX58",
+ "title": "Audiofile - LS #994",
+ "date": "2014-12-18",
+ "duration": 422,
+ "summary": "Prowadzący rozmawiają o audiofilach, ich sprzęcie, kablach i tajnych spotkaniach. Dyskutują o jakości dźwięku, winylach, MP3, słuchawkach Apple i Beats, a na koniec pytają widzów o najlepszą płytę 2014 roku.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Audiofilskie kable",
+   "summary_1_sentence": "Żarty o kablach i tym, czym przesyłać dźwięk.",
+   "tags": [
+    "kable",
+    "audiofil",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 68,
+   "title": "Tajne spotkania audiofilów",
+   "summary_1_sentence": "Artykuł o spotkaniach ludzi wydających całe wypłaty na sprzęt i płyty.",
+   "tags": [
+    "audiofile",
+    "spotkania",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 121,
+   "title": "Słuchawki Beats",
+   "summary_1_sentence": "Rozmowa o drogich słuchawkach bez realnej jakości dźwięku.",
+   "tags": [
+    "beats",
+    "słuchawki",
+    "jakość"
+   ]
+  },
+  {
+   "start_seconds": 176,
+   "title": "Audiofil kontra słuchanie muzyki",
+   "summary_1_sentence": "Różnica między słuchaniem muzyki a słuchaniem jakości dźwięku.",
+   "tags": [
+    "audiofil",
+    "flac",
+    "spotify"
+   ]
+  },
+  {
+   "start_seconds": 202,
+   "title": "Piano Możdżera i nagrania",
+   "summary_1_sentence": "Wspomnienie płyty Leszka Możdżera z opisem procesu nagrania.",
+   "tags": [
+    "możdżer",
+    "piano",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 254,
+   "title": "Hołdys o winylach",
+   "summary_1_sentence": "Rozmowa o historii winyli i kompromisach przy masteringu.",
+   "tags": [
+    "winyl",
+    "hołdys",
+    "mastering"
+   ]
+  },
+  {
+   "start_seconds": 281,
+   "title": "Białe słuchawki Apple",
+   "summary_1_sentence": "Dlaczego słuchawki od Apple stały się popularne.",
+   "tags": [
+    "apple",
+    "słuchawki",
+    "ipod"
+   ]
+  },
+  {
+   "start_seconds": 360,
+   "title": "MP3 i płyta roku",
+   "summary_1_sentence": "Rozmowa o kodeku MP3 i pytanie do widzów o najlepszą płytę 2014.",
+   "tags": [
+    "mp3",
+    "320",
+    "płyta roku"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zbigniew Hołdys",
+  "Leszek Możdżer",
+  "Audio-Technica"
+ ],
+ "running_jokes": [
+  "Tajne spotkania ludzi",
+  "Puszczanie muzyki od tyłu, gdzie jest szatan"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 340,
+   "text": "Weź poprawkę na to, jak dużo ludzi ma w dupie dźwięk."
+  }
+ ]
+}

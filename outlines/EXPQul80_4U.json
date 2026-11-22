@@ -1,0 +1,79 @@
+{
+ "id": "EXPQul80_4U",
+ "title": "Źle Zabezpieczone Karty SIM - LS #630",
+ "date": "2013-07-26",
+ "duration": 243,
+ "summary": "Prowadzący komentują doniesienia o 750 milionach słabo zabezpieczonych kart SIM oraz swobodnie dygresyjnie żartują o kabaretach, podsłuchach i prostacie. Pojawia się też opowieść o kupującym samochód z miernikiem lakieru.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Polskie kabarety",
+   "summary_1_sentence": "Ironiczna rozmowa o kabaretach, których nie wolno hejtować, bo bawią miliony.",
+   "tags": [
+    "kabarety",
+    "ironia",
+    "tusk"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "750 milionów źle zabezpieczonych kart SIM",
+   "summary_1_sentence": "Omówienie wiadomości o lukach w kartach SIM i zapewnień polskich operatorów.",
+   "tags": [
+    "karty sim",
+    "bezpieczeństwo",
+    "operatorzy"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Amerykanin podsłuchujący telefon Włodka",
+   "summary_1_sentence": "Scenka o podsłuchu, w którym agent słucha rozmów o zakupach i zagrożeniu od Rosjan.",
+   "tags": [
+    "podsłuch",
+    "scenka",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Miernik lakieru i puenta o dokładności",
+   "summary_1_sentence": "Historia kupca samochodu, który sprawdził cały lakier miernikiem, ale przeoczył pukniętą część.",
+   "tags": [
+    "samochód",
+    "anegdota",
+    "puenta"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Badanie prostaty",
+   "summary_1_sentence": "Zakończenie z apelem o badanie prostaty i żartem o dojrzałości mężczyzn.",
+   "tags": [
+    "prostata",
+    "zdrowie",
+    "apel"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Donald Tusk"
+ ],
+ "running_jokes": [
+  "badanie prostaty palcem",
+  "wina Tuska",
+  "praca licencjacka Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Wtedy ja idę tą ulicą i sobie myślę, przecież to wina Tuska."
+  },
+  {
+   "start_seconds": 238,
+   "text": "Dorosły mężczyzna charakteryzuje się tym, że ten temat go nie śmieszy."
+  }
+ ]
+}

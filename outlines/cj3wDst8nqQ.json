@@ -1,0 +1,86 @@
+{
+ "id": "cj3wDst8nqQ",
+ "title": "Siedmiusetsęcioma - LS #575",
+ "date": "2013-05-10",
+ "duration": 471,
+ "summary": "Piątkowy odcinek łączy dwa tematy o odcięciu od internetu: rok offline Paula Millera i 25 lat Michaela Santosa w więzieniu. Prowadzący porównują, jak internet zmienił życie i czy da się bez niego funkcjonować. Dużo humoru wokół polskiej odmiany słowa siedemset.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piątkowy wstęp",
+   "summary_1_sentence": "Prowadzący witają widzów w początku weekendu i wygłupiają się przed właściwym tematem.",
+   "tags": [
+    "piątek",
+    "wstęp",
+    "weekend",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Paul Miller rok bez internetu",
+   "summary_1_sentence": "Dziennikarz odciął się od sieci na rok, wrócił 1 maja i opowiada, że było trudno, choć pisał lepiej i miał więcej zajęć.",
+   "tags": [
+    "internet",
+    "eksperyment",
+    "Paul Miller",
+    "offline"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Michael Santos i 25 lat w więzieniu",
+   "summary_1_sentence": "Skazany w 1987 roku mężczyzna wyszedł po 25 latach i zafascynował się internetem, o którym wcześniej tylko czytał.",
+   "tags": [
+    "więzienie",
+    "internet",
+    "historia",
+    "Santos"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Siedmiuset osób",
+   "summary_1_sentence": "Santos wystąpił przed 700 osobami, co prowadzi do sporu o poprawną polską odmianę liczebnika siedemset.",
+   "tags": [
+    "język polski",
+    "liczebniki",
+    "wykład",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Zakończenie i domówka na Chłodnej",
+   "summary_1_sentence": "Prowadzący życzą widzom weekendu offline i zapraszają na domówkę, a na koniec żartują z klawiatury Windows.",
+   "tags": [
+    "weekend",
+    "domówka",
+    "zakończenie",
+    "Windows"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Paul Miller",
+  "Michael Santos",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "internet jako narzędzie szatana",
+  "czytanie o internecie jak czytanie o seksie",
+  "siedmiuset osobami, język polski",
+  "Windows na klawiaturze do Maca"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 234,
+   "text": "W świecie wirtualnym jest rzeczywistość, a w świecie realnym sporo wirtualności."
+  },
+  {
+   "start_seconds": 286,
+   "text": "Czytać o internecie to jak czytać o seksie."
+  }
+ ]
+}

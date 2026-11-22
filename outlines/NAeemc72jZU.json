@@ -1,0 +1,82 @@
+{
+ "id": "NAeemc72jZU",
+ "title": "Ile potrafisz wypić? - LS #769",
+ "date": "2014-02-06",
+ "duration": 289,
+ "summary": "Prowadzący komentują internetową zabawę NekNomination polegającą na wypiciu dużej ilości alkoholu naraz, parodiują ją i przestrzegają przed mieszaniem wódki z Red Bullem. Pod koniec Karol opowiada o grze w Tabu i o nadgorliwym kolegu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro z mikrofonem",
+   "summary_1_sentence": "Włodek ma kłopot z mikrofonem, a prowadzący zapowiadają niebezpieczną internetową grę.",
+   "tags": [
+    "intro",
+    "mikrofon",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "NekNomination i parodia",
+   "summary_1_sentence": "Karol pokazuje przykładowy filmik, w którym zamiast wódki pije kilka herbat.",
+   "tags": [
+    "neknomination",
+    "alkohol",
+    "parodia",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Dlaczego ludzie to robią",
+   "summary_1_sentence": "Rozmowa o tym, że dzieci to widzą, a ludzie w wieku licealnym chcą się popisywać.",
+   "tags": [
+    "młodzież",
+    "popisy",
+    "internet",
+    "alkohol"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Wódka z Red Bullem",
+   "summary_1_sentence": "Prowadzący wyjaśniają, dlaczego barmani nie mieszają wódki z Red Bullem w jednym kubku.",
+   "tags": [
+    "red bull",
+    "wódka",
+    "zdrowie",
+    "energetyki"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Gra w Tabu i nadgorliwość",
+   "summary_1_sentence": "Karol opowiada o grze w Tabu, w której kolega pilnował słów zakazanych z przesadną gorliwością.",
+   "tags": [
+    "tabu",
+    "gry towarzyskie",
+    "nadgorliwość",
+    "kalambury"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Nadgorliwość gorsza od faszyzmu",
+  "Karol jako nazista w grach",
+  "Czwarteczek to prawie piąteczek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Nadgorliwość gorsza od faszyzmu, jak zobaczysz człowieka nadgorliwego, uciekaj w drugą stronę."
+  },
+  {
+   "start_seconds": 182,
+   "text": "Karol jest strasznym nazistą, jeśli chodzi o gry."
+  }
+ ]
+}

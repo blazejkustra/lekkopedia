@@ -1,0 +1,123 @@
+{
+ "id": "ORX_SVfEYFo",
+ "title": "Nie będzie polskiej Tesli",
+ "date": "2024-12-27",
+ "duration": 910,
+ "summary": "Przedświąteczny odcinek zaczyna się od żartów o fikcyjnej firmie i inwestorach, po czym przechodzi do afery z memecoinem Hawk Tuah i rozmowy o szybkim bogaceniu się. Druga połowa to los projektu polskiego samochodu Izera, a na koniec nostalgiczny filmik kanału Demontaże i pożegnanie.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Nowa koszula i żarty inwestorskie",
+   "summary_1_sentence": "Świąteczne otwarcie z żartami o nowej koszuli Karola i fikcyjnym IPO firmy.",
+   "tags": [
+    "święta",
+    "koszula",
+    "inwestorzy",
+    "ipo"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Memecoin Hawk Tuah",
+   "summary_1_sentence": "Omówienie kryptowaluty stworzonej przez popularną dziewczynę z internetu, która szybko straciła wartość.",
+   "tags": [
+    "memecoin",
+    "hawk tuah",
+    "krypto",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 229,
+   "title": "Dlaczego każdy robi coina",
+   "summary_1_sentence": "Rozmowa o tym, dlaczego twórcy internetowi tak często wypuszczają własne monety bez realnej wartości.",
+   "tags": [
+    "kryptowaluty",
+    "dogecoin",
+    "marka",
+    "hype"
+   ]
+  },
+  {
+   "start_seconds": 282,
+   "title": "Gorączka złota i akcje Nvidii",
+   "summary_1_sentence": "Porównanie krypto do gorączki złota i dywagacje o tym, czy warto było kupić akcje Nvidii.",
+   "tags": [
+    "inwestowanie",
+    "nvidia",
+    "złoto",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 385,
+   "title": "Scenka z polskiej komedii",
+   "summary_1_sentence": "Przywołanie żartów o kontach i złocie oraz wiązanie ich z internetowymi oszustwami.",
+   "tags": [
+    "komedia",
+    "konto",
+    "złoto",
+    "cytaty"
+   ]
+  },
+  {
+   "start_seconds": 441,
+   "title": "Koniec projektu Izera",
+   "summary_1_sentence": "Minister Jakub Jaworowski ogłasza koniec Izery, a prowadzący oglądają stare materiały i komentują, czy auto kiedykolwiek istniało.",
+   "tags": [
+    "izera",
+    "samochód elektryczny",
+    "polityka",
+    "kpo"
+   ]
+  },
+  {
+   "start_seconds": 650,
+   "title": "Nowy film Demontaży",
+   "summary_1_sentence": "Wspólne oglądanie nostalgicznego filmu kanału Demontaże o ulubionych wnętrzach i miejscach.",
+   "tags": [
+    "demontaże",
+    "youtube",
+    "nostalgia",
+    "wnętrza"
+   ]
+  },
+  {
+   "start_seconds": 846,
+   "title": "Pożegnanie i życzenia",
+   "summary_1_sentence": "Zakończenie z życzeniami do końca roku i żartem o prawach autorskich.",
+   "tags": [
+    "zakończenie",
+    "życzenia",
+    "prawa autorskie",
+    "nowy rok"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol",
+  "Włodek",
+  "Jakub Jaworowski",
+  "Mati"
+ ],
+ "running_jokes": [
+  "prawa autorskie i wycinanie żartów w montażu",
+  "polska Tesla, która nigdy nie istniała",
+  "żarty o fikcyjnym IPO",
+  "klameczki w Izerze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 450,
+   "text": "To jest tak zwana halucynacja PiS-u, nie ma projektu Izery."
+  },
+  {
+   "start_seconds": 546,
+   "text": "Może dlatego go nie ma, że go nigdy nie było. To jest moja teoria."
+  },
+  {
+   "start_seconds": 4,
+   "text": "Życzę wam, żebyście mieli w życiu chociaż jedną osobę, która patrzy na was tak jak Karol."
+  }
+ ]
+}

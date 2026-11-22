@@ -1,0 +1,105 @@
+{
+ "id": "y73hGJHZEAQ",
+ "title": "OSTRZEŻENIE: po tym odcinku znajdziesz miłość swojego życia",
+ "date": "2024-09-10",
+ "duration": 835,
+ "summary": "Prowadzący testują stronę z Linuxem uruchamianym w przeglądarce i komentują, jak wolno i niepraktycznie działa Ubuntu. Potem sprawdzają hiszpański trend z ananasem w koszyku oraz darmową jogę śmiechu na Ursynowie, żartując z mediów powielających niepewne newsy. Na końcu czytają mail od widzki z fragmentem The Grand Tour o kamperach.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Lama Krystal i wstęp",
+   "summary_1_sentence": "Odcinek zaczyna się żartami o lamie Krystal i jej obecności w studiu.",
+   "tags": [
+    "lama",
+    "krystal",
+    "wstęp",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Linux w przeglądarce",
+   "summary_1_sentence": "Testują stronę z dystrybucjami Linuxa i uruchamiają Ubuntu bez instalacji, które działa bardzo wolno.",
+   "tags": [
+    "linux",
+    "ubuntu",
+    "przeglądarka",
+    "dystrybucje",
+    "test"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "Ananas w koszyku",
+   "summary_1_sentence": "Omawiają hiszpański trend z ananasem w koszyku jako sposobem na znalezienie partnera w supermarkecie.",
+   "tags": [
+    "ananas",
+    "hiszpania",
+    "mercadona",
+    "tiktok",
+    "randki"
+   ]
+  },
+  {
+   "start_seconds": 542,
+   "title": "Joga śmiechu na Ursynowie",
+   "summary_1_sentence": "Komentują darmowe zajęcia z jogi śmiechu i sceptycznie podchodzą do deklarowanych korzyści zdrowotnych.",
+   "tags": [
+    "joga śmiechu",
+    "ursynów",
+    "zajęcia",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 723,
+   "title": "Mail od Ewy i The Grand Tour",
+   "summary_1_sentence": "Czytają mail Ewy z fragmentem The Grand Tour o kamperach i przyczepie.",
+   "tags": [
+    "mail",
+    "the grand tour",
+    "kampery",
+    "clarkson",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 800,
+   "title": "Podsumowanie i zakończenie",
+   "summary_1_sentence": "Podsumowują, czego nauczył ich odcinek, i żegnają się z widzami.",
+   "tags": [
+    "podsumowanie",
+    "zakończenie",
+    "krystal"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krystal",
+  "Jeremy Clarkson",
+  "Richard Hammond",
+  "Ewa"
+ ],
+ "running_jokes": [
+  "Lama Krystal w studiu",
+  "Karol krytykuje Linuxa, którego nigdy nie używał",
+  "Odczep się ode mnie",
+  "Media powielają niepotwierdzone newsy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 220,
+   "text": "Możemy tu 30 minut siedzieć i patrzeć w ekran."
+  },
+  {
+   "start_seconds": 660,
+   "text": "Śmiejemy się xd."
+  },
+  {
+   "start_seconds": 800,
+   "text": "Linux przez przeglądarkę bez sensu, ananasy w koszyku nie próbujcie tego."
+  }
+ ]
+}

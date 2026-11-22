@@ -1,0 +1,120 @@
+{
+ "id": "Pc1ZoreB8nw",
+ "title": "Na jeden dzień zostałem gwiazdą rocka - Lekko Stronniczy 1928",
+ "date": "2023-02-22",
+ "duration": 975,
+ "summary": "Prowadzący wracają do wspomnień z Egiptu, a potem omawiają Bentleya sprzedanego za grosze z licytacji komorniczej i rosnący wiek polskich samochodów. W środku odcinka rozmawiają o Wielkim Poście i aplikacji Pogłębiarka, a Karol wspomina, jak przebrał się na karnawał za gwiazdę rocka. Na koniec czytają mail od Jakuba, który od zera zaczął karierę dziennikarza MMA.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Fryzury i wspomnienia z Egiptu",
+   "summary_1_sentence": "Żartują z fryzury Karola i z pierwszych zdjęć z Egiptu, w tym billboardu z Misji Kleopatra.",
+   "tags": [
+    "egipt",
+    "fryzura",
+    "żarty",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Bentley z licytacji komorniczej",
+   "summary_1_sentence": "Komentują sprzedaż Bentleya z 2008 roku w Zakopanem za około 100 tysięcy złotych po nieudanej aukcji.",
+   "tags": [
+    "bentley",
+    "komornik",
+    "licytacja",
+    "auta"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Wiek polskich samochodów",
+   "summary_1_sentence": "Omawiają dane o tym, że prawie połowa Polaków jeździ autami co najmniej szesnastoletnimi, i o wzroście cen aut.",
+   "tags": [
+    "samochody",
+    "statystyki",
+    "ceny",
+    "wiek aut"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Wielki Post i aplikacja Pogłębiarka",
+   "summary_1_sentence": "Rozmawiają o postanowieniach na Wielki Post i polecają aplikację do medytacji chrześcijańskiej Pogłębiarka.",
+   "tags": [
+    "wielki post",
+    "medytacja",
+    "aplikacja",
+    "pogłębiarka",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 540,
+   "title": "Karol jako gwiazda rocka",
+   "summary_1_sentence": "Karol opowiada o przebraniu na imprezę karnawałową i razem z Włodkiem odgrywają scenkę z fanem gwiazdy rocka.",
+   "tags": [
+    "karnawał",
+    "przebranie",
+    "scenka",
+    "rock"
+   ]
+  },
+  {
+   "start_seconds": 657,
+   "title": "Mail od Jakuba, dziennikarza MMA",
+   "summary_1_sentence": "Czytają mail od widza, który po wywiadzie z nimi na 1000. odcinku zaczął karierę dziennikarską w TV i komentował walki UFC.",
+   "tags": [
+    "mail",
+    "mma",
+    "dziennikarstwo",
+    "ufc",
+    "kariera"
+   ]
+  },
+  {
+   "start_seconds": 941,
+   "title": "Parodia konferansjera gali MMA",
+   "summary_1_sentence": "Na koniec odgrywają zapowiedź gali MMA w narożnikach z fighterami, nawiązując do Mateusza Rębeckiego.",
+   "tags": [
+    "mma",
+    "parodia",
+    "gala",
+    "rębecki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Nina",
+  "Monika",
+  "ojciec Mietek",
+  "Jakub",
+  "Andrzej Janisz",
+  "Jan Błachowicz",
+  "Mateusz Rębecki",
+  "Nick Fiore",
+  "Max Kolonko"
+ ],
+ "running_jokes": [
+  "Ukryty w mieście krzyk jako piosenka, którą Karol cytuje w roli gwiazdy rocka",
+  "Aplikacja mówi użytkownikowi, że jest kochany, ale też słaby",
+  "Rozkręcanie się programu po tylu latach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Mogłeś sobie kupić Bentleya za 100 koła i ktoś kupił już."
+  },
+  {
+   "start_seconds": 629,
+   "text": "Nikt mnie nie rozumie, ale jesteś kochany."
+  },
+  {
+   "start_seconds": 788,
+   "text": "My też się dopiero cały czas rozkręcamy."
+  }
+ ]
+}

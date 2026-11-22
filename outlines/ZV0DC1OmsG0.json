@@ -1,0 +1,89 @@
+{
+ "id": "ZV0DC1OmsG0",
+ "title": "Przystojniak ze sklepu - LS #966",
+ "date": "2014-11-10",
+ "duration": 333,
+ "summary": "Prowadzący rozmawiają o Alexie, nastolatku, który zdobył ogromną popularność dzięki wyglądowi. Dyskutują, czym jest celebryta, porównują jego zasięgi z politykami i kończą odcinek scenką z psychologiem oraz zaproszeniem do kupna książki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Cofnij to",
+   "summary_1_sentence": "Krótki wstęp z żartem o bójkach zaczynających się od słów \"cofnij to\".",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "bójka"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Przystojniak z kolejki",
+   "summary_1_sentence": "Opisują chłopaka, który zasłynął w internecie, bo ładnie wyglądał, pakując zakupy.",
+   "tags": [
+    "alex",
+    "internet",
+    "zdjęcia",
+    "viral"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Czym jest celebryta",
+   "summary_1_sentence": "Zastanawiają się, czy sam wygląd uprawnia do sławy i czy to talent.",
+   "tags": [
+    "celebryta",
+    "wygląd",
+    "talent",
+    "sława"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Zasięgi na Twitterze",
+   "summary_1_sentence": "Porównują 700 tysięcy obserwujących Alexa z Radosławem Sikorskim i rozważają, co dalej z taką popularnością.",
+   "tags": [
+    "twitter",
+    "followersi",
+    "sikorski",
+    "bieber"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Psycholog w studiu",
+   "summary_1_sentence": "Przeprowadzają żartobliwą scenkę z psychologiem w programie publicystycznym.",
+   "tags": [
+    "scenka",
+    "psycholog",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Książka i zakończenie",
+   "summary_1_sentence": "Kończą informacją, że książka sprzedaje się świetnie.",
+   "tags": [
+    "książka",
+    "sprzedaż",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Alex",
+  "Radosław Sikorski",
+  "Justin Bieber",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "kupujcie naszą książkę",
+  "scenki z udawanymi ekspertami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Już dawno zeszliśmy z drzew, Karol, a ty jeszcze banana."
+  }
+ ]
+}

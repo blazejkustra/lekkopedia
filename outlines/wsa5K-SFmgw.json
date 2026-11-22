@@ -1,0 +1,114 @@
+{
+ "id": "wsa5K-SFmgw",
+ "title": "Odzyskaj swój numer Gadu-Gadu",
+ "date": "2024-04-23",
+ "duration": 820,
+ "summary": "Prowadzący opowiadają, jak odzyskać stary numer Gadu-Gadu, i wspominają dawne komunikatory. Następnie przechodzą do sporu o czcionki Arial i Helvetica oraz do decyzji niemieckiego kraju związkowego o rezygnacji z Windowsa na rzecz Linuxa, co prowadzi do dyskusji o otwartym oprogramowaniu w administracji.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odzyskiwanie numeru Gadu-Gadu",
+   "summary_1_sentence": "Można odzyskać stary numer GG przez kontakt z obsługą, a prowadzący porównują, kto jaki numer miał.",
+   "tags": [
+    "gadu-gadu",
+    "numer",
+    "nostalgia",
+    "komunikator"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "RODO i utrata listy kontaktów",
+   "summary_1_sentence": "Lista kontaktów mogła przepaść po 2018 roku, jeśli użytkownik nie zaakceptował zmian związanych z RODO.",
+   "tags": [
+    "rodo",
+    "kontakty",
+    "archiwum",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Nasza Klasa i Messenger",
+   "summary_1_sentence": "Próbują ustalić, z jakich komunikatorów korzystali, zanim pojawił się Facebook.",
+   "tags": [
+    "nasza klasa",
+    "messenger",
+    "facebook",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Arial jako kopia Helvetiki",
+   "summary_1_sentence": "Karol opowiada o artykule wyjaśniającym, że Microsoft zamówił Ariala, żeby uniknąć opłat licencyjnych za Helvetikę.",
+   "tags": [
+    "arial",
+    "helvetica",
+    "czcionki",
+    "microsoft",
+    "design"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Dokument o Helvetice",
+   "summary_1_sentence": "Włodek poleca dokument z 2007 roku o Helvetice i resztę trylogii tego reżysera o designie i miastach.",
+   "tags": [
+    "dokument",
+    "helvetica",
+    "design",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 497,
+   "title": "Niemiecki land porzuca Windowsa",
+   "summary_1_sentence": "Szlezwik-Holsztyn przechodzi na Linuxa i LibreOffice w imię suwerenności cyfrowej, a prowadzący zastanawiają się, czy Polska poszłaby tą drogą.",
+   "tags": [
+    "linux",
+    "windows",
+    "administracja",
+    "niemcy",
+    "open source"
+   ]
+  },
+  {
+   "start_seconds": 663,
+   "title": "Linux i open source w urzędach",
+   "summary_1_sentence": "Spierają się, czy Linux jest wystarczająco przyjazny dla urzędników i kto ponosi odpowiedzialność za darmowe oprogramowanie w razie luki.",
+   "tags": [
+    "linux",
+    "urzędy",
+    "bezpieczeństwo",
+    "open source",
+    "rodo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Gary Hustwit",
+  "Mati",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Przepisy RODO jako rzekomo związane z ogródkami działkowymi",
+  "Karol przynosi newsy, które Włodek zna od lat",
+  "Rączki jak z bursztynu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Przepisy RODO to są te związane z ogródkami działkowymi."
+  },
+  {
+   "start_seconds": 157,
+   "text": "Wiesz co mówią, lepsze 15 sekund w niebie niż 10 sekund w niebie."
+  },
+  {
+   "start_seconds": 262,
+   "text": "W świecie designerskim uważa się, że Arial jest obciachowy, a Helvetica spoko."
+  }
+ ]
+}

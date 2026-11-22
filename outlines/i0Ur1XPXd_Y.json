@@ -1,0 +1,88 @@
+{
+ "id": "i0Ur1XPXd_Y",
+ "title": "Jesteś zwycięzcą! - LS #667",
+ "date": "2013-09-17",
+ "duration": 243,
+ "summary": "Odcinek jest parodią motywacyjnego przekazu branży MLM z powtarzanym hasłem Kim jesteś? Jesteś zwycięzcą. Prowadzący odwołują się do filmików Piotra, zachwalają spotkania, na których umawia się kolejne spotkania, i kończą mrocznym żartem o zastawie domu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kim jesteś? Jesteś zwycięzcą",
+   "summary_1_sentence": "Prowadzący zaczynają od krzyczanego hasła motywacyjnego rodem z MLM.",
+   "tags": [
+    "mlm",
+    "motywacja",
+    "zwycięzca"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Branża MLM kwitnie",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek jako motywację dla widzów, nawiązując do wcześniejszego filmu o panu Piotrze z branży MLM.",
+   "tags": [
+    "mlm",
+    "parodia",
+    "motywacja"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Sukces za pięć lat",
+   "summary_1_sentence": "Pan Piotr z filmików obiecuje samochód już za pięć lat dzięki zaangażowaniu w MLM.",
+   "tags": [
+    "mlm",
+    "samochód",
+    "obietnice"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Spotkania, na których umawia się spotkania",
+   "summary_1_sentence": "Parodia opisu pracy w MLM, gdzie głównym zajęciem jest umawianie kolejnych spotkań.",
+   "tags": [
+    "mlm",
+    "spotkania",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 148,
+   "title": "Ćwiczenie z szelestem banknotów",
+   "summary_1_sentence": "Włodek opisuje poranny rytuał szeleszczenia banknotami przy uchu śpiącej żony.",
+   "tags": [
+    "pieniądze",
+    "rytuał",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 201,
+   "title": "Zakończenie i dom pod zastaw",
+   "summary_1_sentence": "Odcinek kończy się anegdotą o ojcu, którego niepokój wynika z tego, że cały dom jest pod zastaw.",
+   "tags": [
+    "zakończenie",
+    "żart",
+    "długi"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Piotr Alczyszyn",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Kim jesteś? Jesteś zwycięzcą",
+  "Spotkania, na których umawia się kolejne spotkania"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 106,
+   "text": "Umawiamy kolejne spotkania."
+  },
+  {
+   "start_seconds": 227,
+   "text": "Bo cały dom jest pod zastaw."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "fJda_rKviM0",
+ "title": "Spisek ludzi kawy - LS #310",
+ "date": "2012-05-04",
+ "duration": 431,
+ "summary": "Piątkowy odcinek z kącikiem poleceń. Prowadzący żartują o spiskach, mediach i teoriach dotyczących kawy, a potem sprawdzają, który profil twarzy jest ładniejszy. Na końcu Karol próbuje wyjaśnić niejasne kulisy powstawania programu.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Muzyka i Czesław",
+   "summary_1_sentence": "Zaczynają od rozmowy o zespołach, Metallice i opinii Czesława o ich programie.",
+   "tags": [
+    "muzyka",
+    "metallica",
+    "czesław"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Kącik poleceń",
+   "summary_1_sentence": "Polecają podcast o fotografii i żartują o programie X Factor.",
+   "tags": [
+    "polecenia",
+    "podcast",
+    "fotografia"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Spisek w mediach",
+   "summary_1_sentence": "Żartują z tajnych raportów o telewizji i programach takich jak Trudne sprawy.",
+   "tags": [
+    "spisek",
+    "telewizja",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Spisek wokół kawy",
+   "summary_1_sentence": "Zastanawiają się, czy kawa powoduje raka, i porównują kawę rozpuszczalną z mieloną.",
+   "tags": [
+    "kawa",
+    "spisek",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Zarabiamy tyle samo",
+   "summary_1_sentence": "Prowadzący rozmyślają nad tym, że zarabiają równo i różnią się tylko włosami, brodą i poglądami.",
+   "tags": [
+    "pieniądze",
+    "przyjaźń",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Który profil jest ładniejszy",
+   "summary_1_sentence": "Cytują odkrywcy.pl o tym, że lewy profil twarzy jest atrakcyjniejszy dla patrzącego.",
+   "tags": [
+    "profil",
+    "twarz",
+    "nauka",
+    "odkrywcy.pl"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Kulisy lekko stronniczego",
+   "summary_1_sentence": "Karol zapewnia, że relacje z Włodkiem są przejrzyste, a Włodek reaguje oburzeniem.",
+   "tags": [
+    "kulisy",
+    "skecz",
+    "konflikt"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Czesław"
+ ],
+ "running_jokes": [
+  "stowarzyszenie ludzi niekręcących się",
+  "odkrywcy.pl jako źródło wiedzy",
+  "spisek wokół wszystkiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Mam raporty, tajne raporty służb specjalnych, które wyciekły."
+  }
+ ]
+}

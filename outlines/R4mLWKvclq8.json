@@ -1,0 +1,140 @@
+{
+ "id": "R4mLWKvclq8",
+ "title": "Debata TVP - kto wygra wybory 2023?",
+ "date": "2023-10-09",
+ "duration": 861,
+ "summary": "Odcinek zaczyna się parodią debaty w TVP z Januszem i sporem o zegarek. Potem prowadzący komentują prawdziwą debatę, oglądają materiały wyborcze z 1991 roku i mówią o Maternie i Mannie. Na koniec dziękują Dawidowi za tydzień zastępstwa i pytają, z kim mogliby prowadzić gościnne tygodnie.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Parodia debaty w TVP",
+   "summary_1_sentence": "Scenka debaty z kłótnią o zegarek, medal z flagą Deutschland i oskarżeniami o osiem lat rządów.",
+   "tags": [
+    "parodia",
+    "debata",
+    "tvp",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Czego brakuje w debatach",
+   "summary_1_sentence": "Prowadzący marzą o ostrych, klasycznych debatach i komentują przesunięcie godziny prawdziwej debaty.",
+   "tags": [
+    "debata",
+    "tvp",
+    "wybory",
+    "format"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Na kogo głosować i sondaże",
+   "summary_1_sentence": "Włodek mówi, że zdecyduje po ostatnim racjonalnym sondażu.",
+   "tags": [
+    "wybory",
+    "sondaże",
+    "decyzja"
+   ]
+  },
+  {
+   "start_seconds": 327,
+   "title": "Materiały wyborcze z 1991 roku",
+   "summary_1_sentence": "Oglądają stare spoty wyborcze i komentują ich amatorską jakość, w tym Piotra Ikonowicza.",
+   "tags": [
+    "1991",
+    "spoty",
+    "wybory",
+    "archiwa"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Materna i Mann z nowym podcastem",
+   "summary_1_sentence": "Rozmowa o podcaście Krzysztofa Materny i Wojciecha Manna jako o dowodzie, że można robić to długo.",
+   "tags": [
+    "materna",
+    "mann",
+    "podcast",
+    "wiek"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Polska Partia Przyjaciół Piwa",
+   "summary_1_sentence": "Przypomnienie, że w 1991 roku do Sejmu weszła partia promująca piwo zamiast wódki.",
+   "tags": [
+    "ppp",
+    "piwo",
+    "sejm",
+    "1991"
+   ]
+  },
+  {
+   "start_seconds": 667,
+   "title": "Podziękowania dla Dawida",
+   "summary_1_sentence": "Karol dziękuje Dawidowi Myśliwcowi za prowadzenie programu podczas jego choroby.",
+   "tags": [
+    "dawid",
+    "podziękowania",
+    "covid",
+    "zastępstwo"
+   ]
+  },
+  {
+   "start_seconds": 747,
+   "title": "Gościnne tygodnie",
+   "summary_1_sentence": "Prowadzący proponują okresowe tygodnie z gościnnym prowadzącym i pytają widzów o pomysły.",
+   "tags": [
+    "goście",
+    "plany",
+    "remigiusz mróz",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 824,
+   "title": "Mail o przystojnym Dawidzie",
+   "summary_1_sentence": "Odcinek kończy mail od widzki z wyznaniem o przystojności Dawida.",
+   "tags": [
+    "maile",
+    "dawid",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Janusz",
+  "Donald Tusk",
+  "Lech Wałęsa",
+  "Jarosław Kaczyński",
+  "Władysław Kosiniak-Kamysz",
+  "Jan Miodek",
+  "Piotr Ikonowicz",
+  "Krzysztof Materna",
+  "Wojciech Mann",
+  "Janusz Rewiński",
+  "Dawid Myśliwiec",
+  "Remigiusz Mróz"
+ ],
+ "running_jokes": [
+  "Janusz uciszany przez prowadzącego",
+  "Kłótnia o medal z flagą Deutschland",
+  "Lista zwierząt leśnych",
+  "Dawid jest bardzo przystojny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 138,
+   "text": "Proszę popatrzeć milionom Polaków w oczy i powiedzieć, co zrobiliście przez ostatnie 8 lat."
+  },
+  {
+   "start_seconds": 560,
+   "text": "Jeżeli oni mogą, to znaczy, że my też możemy, jeżeli się tylko nie pokłócimy za bardzo."
+  },
+  {
+   "start_seconds": 773,
+   "text": "Mam takie marzenie, żeby poprowadzić jeden tydzień LSA z Remigiuszem Mrozem."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "3XWE8M9FsIM",
+ "title": "Kto zwycięży mundial?",
+ "date": "2026-06-11",
+ "duration": 911,
+ "summary": "Odcinek zaczyna się od internetowego żartu o tym, jakim budynkiem ZUS-u jest dana osoba. Potem Paulina Mikuła poleca mało znanych twórców, a prowadzący rozmawiają o podbijaniu do obcych ludzi i o mundialu. Na końcu czytają maile o Włodku po Monsterku oraz o Jimku Imponderabilii.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Którym budynkiem ZUS-u jesteś",
+   "summary_1_sentence": "Czytanie internetowego żartu, który przypisuje osobowości do budynków ZUS-u w różnych miastach.",
+   "tags": [
+    "zus",
+    "żarty",
+    "internet",
+    "miasta"
+   ]
+  },
+  {
+   "start_seconds": 202,
+   "title": "Polecani twórcy z małą liczbą followersów",
+   "summary_1_sentence": "Paulina poleca Asię F, Grzegorza i Damiana Kubę, a Karol decyduje, kogo zaobserwuje.",
+   "tags": [
+    "twórcy",
+    "instagram",
+    "follow",
+    "rekomendacje"
+   ]
+  },
+  {
+   "start_seconds": 563,
+   "title": "Podbijanie do obcych ludzi",
+   "summary_1_sentence": "Rozmowa o umiejętności zagadywania nieznajomych i o doświadczeniach z sond ulicznych.",
+   "tags": [
+    "sondy uliczne",
+    "komfort",
+    "rozmowy",
+    "twórcy"
+   ]
+  },
+  {
+   "start_seconds": 617,
+   "title": "Komu kibicować na mundialu",
+   "summary_1_sentence": "Prowadzący wspominają drużyny i piłkarzy, którym kibicowali, i mówią o rekordowej liczbie 48 drużyn.",
+   "tags": [
+    "mundial",
+    "piłka nożna",
+    "kibicowanie",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 720,
+   "title": "Maile o Monsterku i Jimku",
+   "summary_1_sentence": "Widzowie piszą o Włodku po napoju energetycznym oraz potwierdzają, że Jimek Imponderabilia jest bardzo miły.",
+   "tags": [
+    "maile",
+    "monsterek",
+    "jimek",
+    "włodek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Paulina Mikuła",
+  "Włodek Markowicz",
+  "Asia F",
+  "Kornelia",
+  "Grzegorz",
+  "Damian Kuba",
+  "Harry Styles",
+  "Carlo Ancelotti",
+  "David Beckham",
+  "Frank Lampard",
+  "John Terry",
+  "Gianluigi Buffon",
+  "Zinedine Zidane",
+  "Fabien Barthez",
+  "Pavel Nedvěd",
+  "Petr Čech",
+  "Mateusz",
+  "Gosia",
+  "Jimek"
+ ],
+ "running_jokes": [
+  "Jakim budynkiem ZUS-u jesteś",
+  "Dwa follow na trzy propozycje",
+  "Włodek po Monsterku",
+  "Pytanie, czy w ogóle powiedzieli coś sensownego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 43,
+   "text": "Powiem ci jakim budynkiem ZUSu jesteś."
+  },
+  {
+   "start_seconds": 690,
+   "text": "Szkoda, że nie grają Polacy, bo bym chyba kibicował Polakom, tak szczerze."
+  },
+  {
+   "start_seconds": 767,
+   "text": "Monsterek przed nagrywkami must have."
+  }
+ ]
+}

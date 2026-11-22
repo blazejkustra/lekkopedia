@@ -1,0 +1,99 @@
+{
+ "id": "sLlGMy35WWM",
+ "title": "Zarobki - LS #545",
+ "date": "2013-03-29",
+ "duration": 379,
+ "summary": "Wielkopiątkowy, spokojniejszy odcinek, w którym prowadzący rozmawiają o zarobkach i o tym, ile pieniędzy wystarcza do spokojnego życia. Wychodzi na to, że wraz z zarobkami rosną wydatki, a kredyt hipoteczny, rata za auto i dzieci szybko zjadają kwotę 5000 zł na rękę. Na koniec proszą widzów o wpisywanie w komentarzach kwot, które uznaliby za wystarczające.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wielkopiątkowe powitanie",
+   "summary_1_sentence": "Prowadzący zapowiadają spokojny odcinek i żartują o koszyczku wielkanocnym z jajkiem niespodzianką.",
+   "tags": [
+    "wielkanoc",
+    "intro",
+    "koszyczek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Bilet na autobus z Indii",
+   "summary_1_sentence": "Karol pokazuje bilet z Indii i opowiada, że za bilet w kasie zapłacili dwa razy więcej niż miejscowi.",
+   "tags": [
+    "indie",
+    "podróże",
+    "bilet",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Czy 5000 zł na rękę wystarczy",
+   "summary_1_sentence": "Dyskusja o tym, że każdy ma swoją granicę dostatku i że 1000 zł w małym mieście znaczy co innego niż w dużym.",
+   "tags": [
+    "zarobki",
+    "pieniądze",
+    "5000 zł",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Kredyt hipoteczny i życie w związku",
+   "summary_1_sentence": "Prowadzący żartują o kredycie hipotecznym jako 30-letnim towarzyszu życia, a także o dzieciach i podziale kosztów w związku.",
+   "tags": [
+    "kredyt",
+    "mieszkanie",
+    "dzieci",
+    "związek"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Sushi z Figurskim i rosnące wydatki",
+   "summary_1_sentence": "Z większymi zarobkami rosną wydatki, bo kupujesz auto, które pali więcej, i dokładasz kolejne raty.",
+   "tags": [
+    "sushi",
+    "figurski",
+    "wydatki",
+    "auto",
+    "rata"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Kwoty w komentarzach",
+   "summary_1_sentence": "Prowadzący proszą widzów o wpisywanie realnych miesięcznych kwot, które dałyby im komfort, wraz z informacją, czym się zajmują.",
+   "tags": [
+    "komentarze",
+    "widzowie",
+    "zarobki",
+    "ankieta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Figurski",
+  "Karol Strasburger"
+ ],
+ "running_jokes": [
+  "Sushi z Figurskim jako wyznacznik bogactwa",
+  "Kredyt hipoteczny jako prawdziwy przyjaciel",
+  "Jajko niespodzianka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 181,
+   "text": "Kredyt hipoteczny to jest twój prawdziwy przyjaciel. On ci prawdę powie."
+  },
+  {
+   "start_seconds": 233,
+   "text": "Jest bardzo dużo możliwości iść na sushi z Figurskim."
+  },
+  {
+   "start_seconds": 6,
+   "text": "Nie będzie absolutnie nic o seksie, nic o używkach, nic o niedozwolonych rzeczach."
+  }
+ ]
+}

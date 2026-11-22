@@ -1,0 +1,95 @@
+{
+ "id": "_giOThQIgkQ",
+ "title": "Celebrytyzm - LS #450",
+ "date": "2012-11-16",
+ "duration": 367,
+ "summary": "Prowadzący zaczynają od kaca i omawiają grę Ingress od Google, która wymaga biegania po mieście z telefonem. Potem rozmawiają o celebrytyzmie i o tym, czy Kuba Wojewódzki jest celebrytą.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kac po winie",
+   "summary_1_sentence": "Rozpoczynają od losowego faktu i żartów o kacu po winie.",
+   "tags": [
+    "random fact",
+    "kac",
+    "wino",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Gry i problemy z graniem",
+   "summary_1_sentence": "Żartują o uzależnieniu od gier, a potem omawiają Ingress, czyli grę Google, w której chodzi się po mieście.",
+   "tags": [
+    "ingress",
+    "google",
+    "gry",
+    "android"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Wątpliwości co do Ingressa",
+   "summary_1_sentence": "Obawiają się, że zima i brak popularności grę zabiją, i przypominają o farmach na Facebooku.",
+   "tags": [
+    "ingress",
+    "zima",
+    "facebook",
+    "popularność"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Wojewódzki i celebrytyzm",
+   "summary_1_sentence": "Rozmawiają o słowach Kuby Wojewódzkiego, że nie jest celebrytą, bo nie celebruje własnego życia.",
+   "tags": [
+    "celebryci",
+    "wojewódzki",
+    "prywatność",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Co znaczy być celebrytą",
+   "summary_1_sentence": "Uważają, że celebryta to po prostu ktoś znany, a producent jelit też może być celebrytą.",
+   "tags": [
+    "celebryta",
+    "popularność",
+    "jelita",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "Zakończenie i opłatek",
+   "summary_1_sentence": "Żartują o łamaniu się opłatkiem z celebrytami i życzą miłego weekendu.",
+   "tags": [
+    "zakończenie",
+    "opłatek",
+    "weekend",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kuba Wojewódzki",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karol nie nosi majtek",
+  "producent jelit jako celebryta",
+  "nie każdy odcinek musi być śmieszny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 290,
+   "text": "Celebryta to jest ktoś, kto jest po prostu znany, od angielskiego celebrity."
+  },
+  {
+   "start_seconds": 342,
+   "text": "Pamiętajcie, że nie każdy odcinek musi być śmieszny."
+  }
+ ]
+}

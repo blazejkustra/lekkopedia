@@ -1,0 +1,86 @@
+{
+ "id": "rMRgiRjTy2s",
+ "title": "Troll Włodek - LS #358",
+ "date": "2012-07-11",
+ "duration": 404,
+ "summary": "Włodek próbuje prowadzić poranną audycję, a Karol żartuje, że zamienił się w skowronka. Prowadzący rozmawiają o frondzie, o poliamorii i artykule o tym, że pieniądze nie dają szczęścia. Odcinek zamyka żart o przysłowiu \"stary jak dzik\".",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Poranna audycja Włodka",
+   "summary_1_sentence": "Włodek chciałby prowadzić audycję poranną, a Karol drwi z jego nagrywania o 9:00.",
+   "tags": [
+    "wstęp",
+    "radio",
+    "poranek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Fronda i Terlikowski",
+   "summary_1_sentence": "Prowadzący żartują o publicystyce na fronda.pl i o szukaniu informacji na stronie Terlikowskiego.",
+   "tags": [
+    "fronda",
+    "terlikowski",
+    "publicystyka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Piwo LS i 500 dzień",
+   "summary_1_sentence": "Wspomnienie niedzielnego piwa, które wypadło w pięćsetnym dniu od rozpoczęcia programu.",
+   "tags": [
+    "piwo",
+    "rocznica",
+    "skacowani",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Poliamoria",
+   "summary_1_sentence": "Rozmowa o związkach wielu osób i o Kalinie Jędrusik, której mąż zatwierdzał kochanków.",
+   "tags": [
+    "poliamoria",
+    "związki",
+    "jędrusik",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Pieniądze szczęścia nie dają",
+   "summary_1_sentence": "Dyskusja o tym, że status społeczny i satysfakcja z pracy dają więcej szczęścia niż same pieniądze, z przykładem nowobogackich.",
+   "tags": [
+    "pieniądze",
+    "szczęście",
+    "status",
+    "kulczyk"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Terlikowski",
+  "Kalina Jędrusik",
+  "Kulczyk"
+ ],
+ "running_jokes": [
+  "Nowe powiedzonka i przysłowia Włodka",
+  "\"Stary jak dzik\"",
+  "Nagrywanie o 9:00 rano"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 227,
+   "text": "Włodek Markowicz, nowe powiedzonka, nowe przysłowia."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Włodek z największego śpiocha pod słońcem zamienił się w skowronka."
+  }
+ ]
+}

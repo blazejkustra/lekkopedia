@@ -1,0 +1,96 @@
+{
+ "id": "x84DM8XtPuU",
+ "title": "Tym pasażerom nie było do śmiechu - Lekko Stronniczy 1406",
+ "date": "2021-02-22",
+ "duration": 832,
+ "summary": "Prowadzący zaczynają od żartów o inwestowaniu i wakacjach, a potem komentują awarię silnika w Boeingu 777. Dalej jest biuro poselskie w knajpie, wybuch keczupu na Targówku i licytacja pierwszego numeru magazynu Bez Półek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Inwestorzy i wakacje",
+   "summary_1_sentence": "Rozmowa o pasywnym pomnażaniu aktywów i marzeniach o wakacjach.",
+   "tags": [
+    "inwestycje",
+    "wakacje",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Awaria silnika Boeinga 777",
+   "summary_1_sentence": "Prowadzący komentują samolot, któremu odpadła obudowa silnika, i zachowanie pasażerów.",
+   "tags": [
+    "samolot",
+    "Boeing 777",
+    "awaria",
+    "pasażerowie"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Biuro poselskie w knajpie",
+   "summary_1_sentence": "Lokal przy obostrzeniach działa jako biuro poselskie, a prowadzący komentują nagrania zespołu weselnego z Ropczyc.",
+   "tags": [
+    "biuro poselskie",
+    "obostrzenia",
+    "Ropczyce",
+    "zespół weselny"
+   ]
+  },
+  {
+   "start_seconds": 487,
+   "title": "Wybuch keczupu na Targówku",
+   "summary_1_sentence": "Pani Wanda pokazuje zniszczenia po wybuchu keczupu w kuchni, a prowadzący żartują z jej zdjęć.",
+   "tags": [
+    "keczup",
+    "Targówek",
+    "pani Wanda",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 670,
+   "title": "Magazyn Bez Półek",
+   "summary_1_sentence": "Prowadzący dziękują osobom, które wylicytowały pierwszy numer magazynu Bez Półek.",
+   "tags": [
+    "licytacja",
+    "magazyn",
+    "Bez Półek",
+    "podziękowania"
+   ]
+  },
+  {
+   "start_seconds": 802,
+   "title": "Zapowiedź specjalnego odcinka",
+   "summary_1_sentence": "Prowadzący zapowiadają specjalny odcinek w środę z okazji 10 lat programu.",
+   "tags": [
+    "zapowiedź",
+    "środa",
+    "jubileusz",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Pani Wanda",
+  "Dawid",
+  "Kamil"
+ ],
+ "running_jokes": [
+  "keczup jako sposób na ukrycie zbrodni",
+  "Palą się Ropczyce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 514,
+   "text": "Czy to nie jest sprytny sposób na zatuszowanie zabójstwa? Keczup zdemolował mi kuchnię."
+  },
+  {
+   "start_seconds": 618,
+   "text": "A może Pani Wanda tuszuje morderstwo w ten sposób."
+  }
+ ]
+}

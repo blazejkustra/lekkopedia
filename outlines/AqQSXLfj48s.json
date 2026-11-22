@@ -1,0 +1,75 @@
+{
+ "id": "AqQSXLfj48s",
+ "title": "Jak szybiej czytać? - LS #785",
+ "date": "2014-02-28",
+ "duration": 292,
+ "summary": "Piątkowy odcinek zaczyna się od rozmowy o tym, co rozbija związki, w tym nieszczerości. Potem prowadzący omawiają aplikację Spritz, która wyświetla tekst słowo po słowie, i zastanawiają się, czy da się dzięki niej czytać szybciej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Co rozbija związki",
+   "summary_1_sentence": "Rozmowa o nieszczerości w związkach, od planowania wakacji po liczbę byłych partnerów.",
+   "tags": [
+    "związki",
+    "nieszczerość",
+    "wakacje",
+    "rozstania"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Spritz: czytanie słowo po słowie",
+   "summary_1_sentence": "Opis aplikacji, która wyświetla po jednym słowie z prędkością od 250 słów na minutę.",
+   "tags": [
+    "spritz",
+    "szybkie czytanie",
+    "aplikacja",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Czerwona litera i język polski",
+   "summary_1_sentence": "Wątpliwości, czy podświetlanie litery zadziała w polskim i czy nadaje się do książek.",
+   "tags": [
+    "czerwona litera",
+    "polski",
+    "książki",
+    "ergonomia"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Zrozumienie tekstu i testy",
+   "summary_1_sentence": "Prowadzący proponują testy zrozumienia tekstu przy różnych prędkościach.",
+   "tags": [
+    "testy",
+    "zrozumienie",
+    "innowacje"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Czytanie dla przyjemności",
+   "summary_1_sentence": "Po co przyspieszać czytanie, skoro książki czyta się dla przyjemności i czasem celowo wolniej.",
+   "tags": [
+    "książki",
+    "przyjemność",
+    "czytanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Specjalne użycie słowa \"spektrum\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 234,
+   "text": "Ja tak miałem wiele razy, że książka mi się tak podoba, że specjalnie ją czytam wolno."
+  }
+ ]
+}

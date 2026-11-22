@@ -1,0 +1,96 @@
+{
+ "id": "RwUR6up0wXg",
+ "title": "Niepapierowe Gazety - LS #378",
+ "date": "2012-08-08",
+ "duration": 431,
+ "summary": "Prowadzący zaczynają od awarii Wikipedii spowodowanej przeciętym kablem i od klasyfikacji medalowej igrzysk w przeliczeniu na mieszkańca, w której prowadzi Grenada. Potem wspominają pierwsze wspólne zdjęcia nad Wisłą, rozmawiają o płatnych gazetach internetowych i o tym, że nie mogą znaleźć gazety dopasowanej do siebie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wikipedia nie działa",
+   "summary_1_sentence": "Wikipedia przez dwie godziny nie działała, bo ktoś przeciął kabel, a prowadzący żartują o orającym rolniku.",
+   "tags": [
+    "wikipedia",
+    "internet",
+    "awaria",
+    "kabel"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Medale na mieszkańca i Grenada",
+   "summary_1_sentence": "Grenada prowadzi w klasyfikacji medalowej przeliczonej na liczbę mieszkańców, co prowadzący uznają za zajebisty pomysł.",
+   "tags": [
+    "igrzyska",
+    "medale",
+    "grenada",
+    "ranking"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Malowanie i remont",
+   "summary_1_sentence": "Włodek ma przyjść malować mieszkanie Karola, a prowadzący żartują o kosztach pomocy.",
+   "tags": [
+    "malowanie",
+    "remont",
+    "pomoc",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Pierwsze wspólne zdjęcia",
+   "summary_1_sentence": "Karol wspomina zdjęcia z pierwszych odcinków na bulwarach i panią, która wezwała policję z powodu projektora.",
+   "tags": [
+    "wspomnienia",
+    "bulwary",
+    "policja",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Płatne gazety w internecie",
+   "summary_1_sentence": "Amerykańskie gazety wprowadzają płatną prenumeratę elektroniczną, a prowadzący porównują to z przejściem od płyt do MP3.",
+   "tags": [
+    "gazety",
+    "prenumerata",
+    "internet",
+    "new york times"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Gazety dopasowane do czytelnika",
+   "summary_1_sentence": "Żaden magazyn nie pasuje do ich gustu, a Włodek lubi najbardziej artykuły o tym, jak ubierają się gwiazdy.",
+   "tags": [
+    "prasa",
+    "magazyny",
+    "moda",
+    "gust"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Czesław",
+  "Andrzej"
+ ],
+ "running_jokes": [
+  "pan Andrzej i Siwek orzący kabel",
+  "malowanie i remont",
+  "dotacje na imprezowanie Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 285,
+   "text": "Ja nie chcę czytać w określonym kierunku, ja chcę, żeby gazeta była troszkę ekstrawagancka."
+  },
+  {
+   "start_seconds": 207,
+   "text": "Wszyscy myśleli, że nikt nie będzie płacił za gazety w formie elektronicznej."
+  }
+ ]
+}

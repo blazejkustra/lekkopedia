@@ -1,0 +1,157 @@
+{
+ "id": "x74lDXrKLZg",
+ "title": "Nie chcemy iść do wojska - Lekko Stronniczy 1877",
+ "date": "2022-12-13",
+ "duration": 1105,
+ "summary": "Odcinek poświęcony zapowiedzi ćwiczeń wojskowych dla nawet 200 tysięcy osób w 2023 roku: prowadzący analizują, kogo mogą dotyczyć, i krytykują chaotyczną komunikację. Dalej czytają mail o leżakowaniu w przedszkolu oraz historie widzów z Omegle. Na koniec Karol śpiewa piosenkę o powołaniu do wojska.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żarty o wojsku i musztrze",
+   "summary_1_sentence": "Prowadzący zaczynają od żartów o tym, jak wyglądałaby ich służba, pompki i nocna musztra.",
+   "tags": [
+    "wojsko",
+    "musztra",
+    "żarty",
+    "pompki"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Powołania na ćwiczenia i reakcje ludzi",
+   "summary_1_sentence": "Omawiają informację o wezwaniu nawet 200 tysięcy osób na ćwiczenia i reakcje internautów, w tym protest zapowiedziany na Wykopie.",
+   "tags": [
+    "wojsko",
+    "ćwiczenia",
+    "powołanie",
+    "wykop"
+   ]
+  },
+  {
+   "start_seconds": 220,
+   "title": "Kategorie zdolności i wywiad z pułkownikiem Brysiem",
+   "summary_1_sentence": "Czytają kategorie zdolności do służby i komentują wywiad z pułkownikiem Brysiem w programie Michała Rachonia.",
+   "tags": [
+    "kategorie zdolności",
+    "pułkownik bryś",
+    "michał rachoń",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 354,
+   "title": "Rezerwa pasywna i nieprecyzyjny język",
+   "summary_1_sentence": "Wyjaśniają pojęcie rezerwy pasywnej i narzekają na wymijające słowa używane w rozmowach o powołaniach.",
+   "tags": [
+    "rezerwa pasywna",
+    "tvp",
+    "komunikacja",
+    "rachoń"
+   ]
+  },
+  {
+   "start_seconds": 435,
+   "title": "Specjaliści IT na poligonie",
+   "summary_1_sentence": "Zastanawiają się, czy informatyk i inni specjaliści powinni biegać po poligonie, czy raczej wykorzystywać swoją wiedzę.",
+   "tags": [
+    "informatycy",
+    "specjaliści",
+    "poligon",
+    "szkolenia"
+   ]
+  },
+  {
+   "start_seconds": 615,
+   "title": "Limity z projektu rozporządzenia",
+   "summary_1_sentence": "Czytają liczby z projektu rozporządzenia: do 200 tysięcy osób, w tym rezerwiści, ochotnicy i ćwiczenia weekendowe.",
+   "tags": [
+    "rozporządzenie",
+    "limity",
+    "rezerwiści",
+    "ćwiczenia"
+   ]
+  },
+  {
+   "start_seconds": 698,
+   "title": "Rezerwa pasywna a aktywna",
+   "summary_1_sentence": "Wyjaśniają różnicę między rezerwą pasywną a aktywną oraz granice wieku do 55 i 63 lat.",
+   "tags": [
+    "rezerwa aktywna",
+    "wiek",
+    "ustawa",
+    "ziemkiewicz"
+   ]
+  },
+  {
+   "start_seconds": 748,
+   "title": "Mail z przedszkola Mali Bohaterowie",
+   "summary_1_sentence": "Pani Martyna zaprasza Karola do przedszkola w Śremie na leżakowanie, co wywołuje spór, czy Śrem jest większy od Ropczyc.",
+   "tags": [
+    "przedszkole",
+    "śrem",
+    "ropczyce",
+    "leżakowanie"
+   ]
+  },
+  {
+   "start_seconds": 801,
+   "title": "Historie widzów z Omegle",
+   "summary_1_sentence": "Czytają maile o Omegle: o pokazywaniu się nieznajomym, ale też o znajomości, która skończyła się wieloletnim związkiem.",
+   "tags": [
+    "omegle",
+    "maile",
+    "internet",
+    "znajomości"
+   ]
+  },
+  {
+   "start_seconds": 985,
+   "title": "Zakończenie i zapowiedź wyroku na Make Life Harder",
+   "summary_1_sentence": "Karol zapowiada jutrzejszy wyrok na serwisie Make Life Harder i żegna widzów.",
+   "tags": [
+    "zakończenie",
+    "make life harder",
+    "zapowiedź",
+    "jutro"
+   ]
+  },
+  {
+   "start_seconds": 1018,
+   "title": "Piosenka o powołaniu do wojska",
+   "summary_1_sentence": "Na koniec rozbrzmiewa piosenka o informatyku, który dostaje powołanie i gra w CS-a nocami.",
+   "tags": [
+    "piosenka",
+    "powołanie",
+    "informatyk",
+    "cs"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał Rachoń",
+  "pułkownik Bryś",
+  "Rafał Ziemkiewicz",
+  "Donald Tusk",
+  "Putin",
+  "Martyna",
+  "Zuza",
+  "Klaudia"
+ ],
+ "running_jokes": [
+  "pompki i musztra o trzeciej w nocy",
+  "Śrem kontra Ropczyce",
+  "leżakowanie jako rozwiązanie wszystkich problemów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 774,
+   "text": "Włodku, ciebie też zapraszamy. Śrem większy niż Ropczyce, ale to nadal małe miasto."
+  },
+  {
+   "start_seconds": 1045,
+   "text": "Dziś moje imię i nazwisko na drogę krzyż, tygodnie dwa, może cztery mnie czekają."
+  }
+ ]
+}

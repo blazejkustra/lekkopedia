@@ -1,0 +1,100 @@
+{
+ "id": "VM5mWoAjDtM",
+ "title": "Rocky Balboa - LS #259",
+ "date": "2012-02-23",
+ "duration": 359,
+ "summary": "Odcinek zaczyna się od żartów o filmie Dziewczyna z tatuażem i o paznokciach, po czym prowadzący zastanawiają się, skąd wzięła się moda na sześciopak, wspominając Marka Wahlberga. Dalej omawiają, jak rozpoznać fałszywe konta na portalach randkowych, i wracają do piosenki Pszczółka Maja. Na koniec ostrzegają przed ludźmi z wąsikami i zapowiadają rocznicowy odcinek.",
+ "topics": [
+  {
+   "start_seconds": 16,
+   "title": "Dziewczyna z tatuażem",
+   "summary_1_sentence": "Prowadzący pytają o ilość seansów filmu i żartują z fascynacji Włodka.",
+   "tags": [
+    "film",
+    "żarty",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 48,
+   "title": "Paznokcie hybrydowe i melanż",
+   "summary_1_sentence": "Parodia rozmowy o paznokciach przechodzi w grupę na Facebooku o melanżu.",
+   "tags": [
+    "paznokcie",
+    "facebook",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Skąd moda na sześciopak",
+   "summary_1_sentence": "Zastanawiają się, skąd wzięło się przekonanie o idealnym brzuchu, i wspominają Marka Wahlberga, który ćwiczył w więzieniu.",
+   "tags": [
+    "sześciopak",
+    "mark wahlberg",
+    "siłownia",
+    "kult piękna"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Fejkowe konta na portalach randkowych",
+   "summary_1_sentence": "Fałszywe profile można rozpoznać po braku słowa „ja” i unikaniu pozytywnych sformułowań.",
+   "tags": [
+    "randki",
+    "fejki",
+    "internet",
+    "psychologia"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Pszczółka Maja i Wodecki",
+   "summary_1_sentence": "Karol z dziecięcą naiwnością pyta, co autor miał na myśli w piosence, że Maja „bzyka tu i tam”.",
+   "tags": [
+    "pszczółka maja",
+    "wodecki",
+    "cygan",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Wąsik, trójkąty i zaproszenie na rocznicę",
+   "summary_1_sentence": "Apelują, by nie ufać ludziom z wąsikiem, doradzają w sprawie trójkątów i zapraszają na rocznicowy odcinek.",
+   "tags": [
+    "wąsik",
+    "trójkąt",
+    "rocznica",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mark Wahlberg",
+  "Zbigniew Wodecki",
+  "Jacek Cygan"
+ ],
+ "running_jokes": [
+  "Grupa na Facebooku na dziś",
+  "Włodek jako fan Dziewczyny z tatuażem",
+  "Nie ufajcie ludziom z wąsikiem",
+  "Rocznica programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 268,
+   "text": "Pszczółka Maja bzyka tu i tam."
+  },
+  {
+   "start_seconds": 294,
+   "text": "Nie ufajcie ludziom z takim dziwnym wąsikiem."
+  },
+  {
+   "start_seconds": 321,
+   "text": "Jeżeli idzie o trójkąty, to zawsze musicie wziąć ze sobą więcej akcesoriów, na przykład ekierkę."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "EG8uRuq8tbw",
+ "title": "Rozmowy w pociągu - LS #845",
+ "date": "2014-05-23",
+ "duration": 330,
+ "summary": "Prowadzący omawiają felieton Katarzyny Kolendy-Zaleskiej o rozmowach przez telefon w pociągu i robią z niego serię skeczów. Dochodzą do wspomnień o hałaśliwych współpasażerach, rozmowach w kinie i w sklepie. Na końcu żegnają się i przypominają o konkursie Orange.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Oczekiwanie na odcinek",
+   "summary_1_sentence": "Skecz o nerwowym odświeżaniu strony w niedzielę wieczorem.",
+   "tags": [
+    "skecz",
+    "f5",
+    "niedziela",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Kolenda-Zaleska w pociągu",
+   "summary_1_sentence": "Skecz o tym, jak motorniczy i kontroler reagują na dziennikarkę w pociągu.",
+   "tags": [
+    "kolenda-zaleska",
+    "pociąg",
+    "skecz",
+    "dziennikarka"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Felieton w Wyborczej",
+   "summary_1_sentence": "Dziennikarka wyraziła żal i pogardę wobec ludzi rozmawiających przez telefon w pociągach.",
+   "tags": [
+    "wyborcza",
+    "felieton",
+    "telefon",
+    "pociąg"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Historie z pociągów",
+   "summary_1_sentence": "Karol opowiada o panu, który przez trzy godziny rozstawał się z dziewczyną przez telefon.",
+   "tags": [
+    "pociąg",
+    "anegdota",
+    "rozmowa",
+    "rozstanie"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Kino i latarka",
+   "summary_1_sentence": "Karol zapowiada zapalanie latarki w twarz osobom rozmawiającym w kinie.",
+   "tags": [
+    "kino",
+    "latarka",
+    "kultura",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Telefon przy kasie",
+   "summary_1_sentence": "Prowadzący są zirytowani ludźmi rozmawiającymi przez telefon przy kasie w sklepie.",
+   "tags": [
+    "sklep",
+    "telefon",
+    "buractwo",
+    "kasa"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Życzenia na weekend i przypomnienie o konkursie na bilety na Orange Festival.",
+   "tags": [
+    "weekend",
+    "konkurs",
+    "orange",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Katarzyna Kolenda-Zaleska"
+ ],
+ "running_jokes": [
+  "F5 jako nerwowe odświeżanie strony",
+  "Latarka w twarz w kinie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 216,
+   "text": "Przepraszam, czy mógłby pan przestać rozmawiać?"
+  },
+  {
+   "start_seconds": 263,
+   "text": "Jaki to jest przejaw buractwa, że na 30 sekund nie dało się przerwać."
+  }
+ ]
+}

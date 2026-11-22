@@ -1,0 +1,133 @@
+{
+ "id": "_kS3UQECi44",
+ "title": "Sejm na żywo w kinie, Tusk premierem, Morawiecki bez wotum zaufania",
+ "date": "2023-12-12",
+ "duration": 810,
+ "summary": "Karol chwali się występem w Dzień Dobry TVN w roli eksperta od młodzieży, a prowadzący żartują ze zmian w mediach po zmianie władzy, z parodii Rachonia i Jakimowicza. Rozmawiają też o transmisji Sejmu w Kinotece, wykształceniu Hołowni, młodzieżowych słowach roku i książce American Psycho.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol w Dzień Dobry TVN",
+   "summary_1_sentence": "Karol chwali się, że w niedzielę wystąpi w Dzień Dobry TVN jako ekspert od młodzieży, i ćwiczy swój wstęp.",
+   "tags": [
+    "Dzień Dobry TVN",
+    "młodzież",
+    "chwalenie się",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Zwolnienia w TVN i Michał Ogórek",
+   "summary_1_sentence": "Prowadzący wspominają zwolnienia w Dzień Dobry TVN i spekulują o losach Filipa Chajzera.",
+   "tags": [
+    "TVN",
+    "zwolnienia",
+    "Filip Chajzer",
+    "Michał Ogórek"
+   ]
+  },
+  {
+   "start_seconds": 222,
+   "title": "Michał Rachoń i parodia",
+   "summary_1_sentence": "Rozmowa o zniknięciu Rachonia z radiowych anten i krótka parodia jego stylu prowadzenia.",
+   "tags": [
+    "Michał Rachoń",
+    "Polskie Radio",
+    "parodia",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 302,
+   "title": "Jakimowicz jako ekspert",
+   "summary_1_sentence": "Kolejna skeczowa parodia, w której Włodek gra Jarosława Jakimowicza komentującego sytuację w Polsce.",
+   "tags": [
+    "Jakimowicz",
+    "skecz",
+    "parodia",
+    "TVP"
+   ]
+  },
+  {
+   "start_seconds": 383,
+   "title": "Sejm na żywo w Kinotece",
+   "summary_1_sentence": "Kinoteka PKiN pokazuje obrady Sejmu za darmo, w dniu głosowania nad wotum zaufania dla rządu Morawieckiego.",
+   "tags": [
+    "Sejm",
+    "Kinoteka",
+    "wotum zaufania",
+    "Morawiecki"
+   ]
+  },
+  {
+   "start_seconds": 515,
+   "title": "Hołownia i jego wykształcenie",
+   "summary_1_sentence": "Prowadzący komentują ciętą wymianę zdań marszałka Hołowni z Morawieckim oraz jego wykształcenie.",
+   "tags": [
+    "Hołownia",
+    "Morawiecki",
+    "marszałek",
+    "wykształcenie"
+   ]
+  },
+  {
+   "start_seconds": 620,
+   "title": "Młodzieżowe słowo roku",
+   "summary_1_sentence": "Rozmowa o słowie roku „rel” oraz o tym, czym jest sigma i gigachad.",
+   "tags": [
+    "młodzieżowe słowo roku",
+    "sigma",
+    "gigachad",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 700,
+   "title": "American Psycho",
+   "summary_1_sentence": "Włodek opowiada o brutalnej książce American Psycho, a Karol porównuje ją z innymi mocnymi lekturami.",
+   "tags": [
+    "American Psycho",
+    "książka",
+    "film",
+    "literatura"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał Ogórek",
+  "Filip Chajzer",
+  "Anna Kalczyńska",
+  "Andrzej Sołtysik",
+  "Małgorzata Ohme",
+  "Agnieszka Woźniak-Starak",
+  "Małgorzata Rozenek-Majdan",
+  "Michał Rachoń",
+  "Jarosław Jakimowicz",
+  "Donald Tusk",
+  "Mateusz Morawiecki",
+  "Szymon Hołownia",
+  "Christian Bale"
+ ],
+ "running_jokes": [
+  "Karol w Dzień Dobry TVN, a Włodek nie",
+  "„Jedziemy, panowie” w stylu Rachonia",
+  "Włodek jako Jakimowicz z korespondentem z Bliskiego Wschodu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 222,
+   "text": "Jedziemy, panowie."
+  },
+  {
+   "start_seconds": 302,
+   "text": "Drodzy państwo, myślą, że mogą nam tutaj zamydlić oczy."
+  },
+  {
+   "start_seconds": 540,
+   "text": "Przecież pana rząd będzie tu jeszcze przez 100 godzin."
+  }
+ ]
+}

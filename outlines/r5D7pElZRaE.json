@@ -1,0 +1,111 @@
+{
+ "id": "r5D7pElZRaE",
+ "title": "KONIEC LEKKO STRONNICZEGO",
+ "date": "2025-06-06",
+ "duration": 846,
+ "summary": "Odcinek z 6 czerwca 2025 w całości kręci się wokół eksperymentu z generowaniem LSA w Veo 3. Prowadzący tłumaczą, jak zdobyć dostęp, oglądają wygenerowane filmy i oceniają ich realizm oraz generyczny humor. W środku wtrącają temat kary UOKiK dla dwóch sklepów internetowych za wieczną promocję.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Jak zdobyć dostęp do Veo 3",
+   "summary_1_sentence": "Opisują obejście ograniczeń regionalnych przez VPN, nowe konto Google i miesięczny darmowy okres Gemini Pro.",
+   "tags": [
+    "veo 3",
+    "gemini",
+    "vpn",
+    "dostęp"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Pierwsze wygenerowane filmy",
+   "summary_1_sentence": "Oglądają trzy wygenerowane wideo, w tym regał Kallax i postacie przypominające prowadzących, i oceniają ich wygląd.",
+   "tags": [
+    "veo 3",
+    "prompty",
+    "wideo",
+    "kallax"
+   ]
+  },
+  {
+   "start_seconds": 380,
+   "title": "Refleksje o szybkości generowania",
+   "summary_1_sentence": "Zastanawiają się, jak szybko działa technologia i jak ważny jest szczegółowy, literacki prompt.",
+   "tags": [
+    "ai",
+    "prompt",
+    "technologia",
+    "refleksja"
+   ]
+  },
+  {
+   "start_seconds": 457,
+   "title": "Prompt napisany przez ChatGPT",
+   "summary_1_sentence": "Proszą ChatGPT o prompt do filmu w stylu LSA i skracają film do ośmiu sekund.",
+   "tags": [
+    "chatgpt",
+    "prompt",
+    "veo 3",
+    "skrócenie"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Kara UOKiK za wieczną promocję",
+   "summary_1_sentence": "Omawiają prawie 15 milionów kary od UOKiK dla sklepów Rene i Born to Be za fałszywe promocje z licznikami czasu.",
+   "tags": [
+    "uokik",
+    "promocje",
+    "e-commerce",
+    "kara"
+   ]
+  },
+  {
+   "start_seconds": 612,
+   "title": "Ocena wygenerowanego programu",
+   "summary_1_sentence": "Komentują wygenerowany film jako odtwórczy, z pruskim mundurem i generycznym żartem, mimo że koncepcja jest dobra.",
+   "tags": [
+    "veo 3",
+    "ocena",
+    "odtwórczość",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 745,
+   "title": "Generyczny tekst i pożegnanie",
+   "summary_1_sentence": "Dziwią się, że model napisał tak banalny żart, i żegnają się z widzami.",
+   "tags": [
+    "tekst",
+    "ai",
+    "generyczność",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jarek Kuźniar"
+ ],
+ "running_jokes": [
+  "regał Kallax wygląda dobrze",
+  "czeski akcent wygenerowanych postaci",
+  "AI robi LSA, więc koniec programu",
+  "kamper z ledami po bokach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 508,
+   "text": "Świat wirtualny właśnie nas dogonił."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Jak szybko przestajemy być w ogóle pod wrażeniem."
+  },
+  {
+   "start_seconds": 420,
+   "text": "Dla mnie zadziwiające jest, jak szybko to działa."
+  }
+ ]
+}

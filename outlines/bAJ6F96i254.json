@@ -1,0 +1,115 @@
+{
+ "id": "bAJ6F96i254",
+ "title": "Koń zwalony",
+ "date": "2025-03-12",
+ "duration": 926,
+ "summary": "Karol i Włodek zaczynają odcinek w mieszkaniu Włodka, gdzie przeszkadza im piesek Roman. Omawiają sprawę konia umytego myjką ciśnieniową na myjni samochodowej, potem Breaking Bad, Jacoba Colliera i Chrisa Martina oraz dawny samochód z subwooferem. Na koniec komentują kradzieże radiowęzłów w Ramach 1500 i kontrowersyjną reklamę producenta zamków.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Powitanie i piesek Roman",
+   "summary_1_sentence": "Prowadzący witają widzów, a piesek Roman warczy na Karola i domaga się głaskania.",
+   "tags": [
+    "intro",
+    "piesek",
+    "mieszkanie",
+    "Karolina"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Koń umyty na myjni",
+   "summary_1_sentence": "Omawiają śledztwo w sprawie mycia konia myjką ciśnieniową, które zakończono bez kary, bo biegły uznał, że zwierzę nie cierpiało.",
+   "tags": [
+    "koń",
+    "myjnia",
+    "prokuratura",
+    "znęcanie się",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Breaking Bad po obejrzeniu",
+   "summary_1_sentence": "Karol dzieli się wrażeniami po całym serialu, chwali scenariusz i zakończenie, choć uważa, że długo się rozkręca.",
+   "tags": [
+    "breaking bad",
+    "seriale",
+    "sukcesja",
+    "sopranos"
+   ]
+  },
+  {
+   "start_seconds": 422,
+   "title": "Jacob Collier i Chris Martin",
+   "summary_1_sentence": "Dyskutują o prostocie w muzyce i o tym, czy Collier jest lepszym muzykiem od Chrisa Martina.",
+   "tags": [
+    "muzyka",
+    "jacob collier",
+    "coldplay",
+    "melodie"
+   ]
+  },
+  {
+   "start_seconds": 558,
+   "title": "Stare auto z subwooferem",
+   "summary_1_sentence": "Wspominają Audi Włodka z subwooferem w bagażniku i jego sprzedaż za około 3700 zł.",
+   "tags": [
+    "samochód",
+    "audi",
+    "subwoofer",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 695,
+   "title": "Kradzieże radiowęzłów w Ramach 1500",
+   "summary_1_sentence": "Policja ostrzega przed kradzieżami systemów rozrywkowych, które w tych pickupach da się zdemontować dwiema śrubkami.",
+   "tags": [
+    "kradzież",
+    "ram 1500",
+    "policja",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 762,
+   "title": "Reklama producenta zamków",
+   "summary_1_sentence": "Na koniec oglądają reklamę zamków do drzwi, która przypomina wstęp do taniego filmu dla dorosłych, i porównują ją do własnych reklam.",
+   "tags": [
+    "reklama",
+    "zamki",
+    "kompleks młyn",
+    "internet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Roman (piesek)",
+  "Jacob Collier",
+  "Chris Martin",
+  "Maciek"
+ ],
+ "running_jokes": [
+  "Kompleks Młyn",
+  "Opel Astra kontra koń jako środek transportu",
+  "Zakończenie odcinka z Smashing Pumpkins"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Żeby wjechać na myjnię z koniem w styczniu przy temperaturze 6 stopni, to się dzieje zwykle w wyniku wypadku."
+  },
+  {
+   "start_seconds": 626,
+   "text": "Wycieraczki są, biorę po 500 zł z konta każdej drużyny."
+  },
+  {
+   "start_seconds": 762,
+   "text": "Ten klucz otwiera wiele zamków, ale zamek, który daje się otworzyć wieloma kluczami, to jest słaby zamek."
+  }
+ ]
+}

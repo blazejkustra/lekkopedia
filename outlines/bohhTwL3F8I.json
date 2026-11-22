@@ -1,0 +1,91 @@
+{
+ "id": "bohhTwL3F8I",
+ "title": "Nowy teledysk Clean Bandit - Stronger",
+ "date": "2015-02-24",
+ "duration": 367,
+ "summary": "Vlog z wyjazdu Karola Paciorka i Włodka do Londynu, gdzie wygrali konkurs na wspólny teledysk z zespołem Clean Bandit. Widzimy studio, siedzibę Warner Music, próbę tancerzy i plan zdjęciowy do klipu Stronger z 50 telefonami nagrywającymi w 4K.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Konkurs i wyjazd",
+   "summary_1_sentence": "Wspomnienie wygranego konkursu i lotu do Londynu, wraz z żartami o kanapkach.",
+   "tags": [
+    "konkurs",
+    "londyn",
+    "clean bandit"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Studio nagraniowe",
+   "summary_1_sentence": "Zwiedzanie topowego studia, gra w ping-ponga i szafa grająca z utworami nagranymi w tym miejscu.",
+   "tags": [
+    "studio",
+    "ping-pong",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Zmiany planów klipu",
+   "summary_1_sentence": "Pomysł na teledysk kilkakrotnie się zmieniał, a lokalizacje przenosiły się z Meksyku do Londynu.",
+   "tags": [
+    "teledysk",
+    "plany",
+    "stronger"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Powrót do Londynu i Warner Music",
+   "summary_1_sentence": "Podróż metrem i wizyta w siedzibie Warner Music.",
+   "tags": [
+    "warner music",
+    "metro",
+    "londyn"
+   ]
+  },
+  {
+   "start_seconds": 198,
+   "title": "Plan filmowy i 50 telefonów",
+   "summary_1_sentence": "Na planie powstaje klip o kierowcy piętrowego autobusu nagrywany układem 50 telefonów.",
+   "tags": [
+    "plan filmowy",
+    "autobus",
+    "4k"
+   ]
+  },
+  {
+   "start_seconds": 304,
+   "title": "Efekt Matrixa i finał",
+   "summary_1_sentence": "Prób do efektu zamrożonego czasu, scena chwały i pożegnanie.",
+   "tags": [
+    "matrix",
+    "efekt",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek",
+  "Clean Bandit",
+  "Adele",
+  "Arctic Monkeys"
+ ],
+ "running_jokes": [
+  "Karol i czerwone skarpetki",
+  "Karol źle tańczy przez buty",
+  "Kanapki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Ja przespałem moją możliwość kanapki."
+  },
+  {
+   "start_seconds": 304,
+   "text": "Zrobiliśmy Matrixa, ja za każdym razem spadałem na plecy, bo chciałem, żeby wyglądało realistycznie."
+  }
+ ]
+}

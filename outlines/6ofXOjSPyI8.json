@@ -1,0 +1,102 @@
+{
+ "id": "6ofXOjSPyI8",
+ "title": "Toster za ponad 1000 pln!",
+ "date": "2024-11-06",
+ "duration": 806,
+ "summary": "Odcinek kulinarny: prowadzący testują zaimportowany z Japonii toster na jedną kromkę za 1100 zł, zasilany przez przetwornicę. W trakcie opiekania omawiają pingwina Pesto, rosyjski pozew wobec YouTube na astronomiczną kwotę oraz wspominają jedzenie z dzieciństwa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i nowa bluza",
+   "summary_1_sentence": "Odcinek zaczyna się od żartów o bluzie Karola i zapowiedzi odcinka lekko kulinarnego.",
+   "tags": [
+    "intro",
+    "bluza",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Japoński toster i przetwornica",
+   "summary_1_sentence": "Karol prezentuje toster na jedną kromkę, który wymaga przetwornicy napięcia, i robi w nim kanapki z masłem.",
+   "tags": [
+    "toster",
+    "japonia",
+    "przetwornica",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Pingwin Pesto i młode hipopotamy",
+   "summary_1_sentence": "Prowadzący rozmawiają o ogromnym pisklęciu pingwina Pesto i o drugiej internetowej gwieździe, hipopotamie.",
+   "tags": [
+    "pingwin",
+    "pesto",
+    "zwierzęta",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 393,
+   "title": "Rosja pozywa Google na 20 kwintylianów dolarów",
+   "summary_1_sentence": "Śmieją się z rosyjskiego roszczenia wobec YouTube, które przekracza ilość pieniędzy na świecie.",
+   "tags": [
+    "rosja",
+    "youtube",
+    "google",
+    "pieniądze",
+    "sąd"
+   ]
+  },
+  {
+   "start_seconds": 579,
+   "title": "Werdykt w sprawie tostera",
+   "summary_1_sentence": "Karol ocenia toster, a prowadzący porównują go z opiniami z Amazona i innymi zbędnymi zakupami.",
+   "tags": [
+    "toster",
+    "werdykt",
+    "amazon",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 631,
+   "title": "Chleb i mleko z dzieciństwa",
+   "summary_1_sentence": "Wspominają bułkę na mleku i niekończący się cykl jedzenia starego chleba w domach rodzinnych.",
+   "tags": [
+    "dzieciństwo",
+    "chleb",
+    "lata 90",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Paulina Lis",
+  "Pesto",
+  "Moo Deng",
+  "Anna Lewandowska"
+ ],
+ "running_jokes": [
+  "Dużo masła",
+  "Przetwornica o za małej mocy",
+  "Francuski chleb z formy z Aromy",
+  "Cykl jedzenia starego chleba All Day All Night"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 129,
+   "text": "To jest toster dla samotnego Japończyka."
+  },
+  {
+   "start_seconds": 445,
+   "text": "Rosja chce więcej od YouTube niż jest w ogóle na świecie pieniędzy."
+  },
+  {
+   "start_seconds": 710,
+   "text": "Cykl jedzenia starego chleba, All Day, All Night."
+  }
+ ]
+}

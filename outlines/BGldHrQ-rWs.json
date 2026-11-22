@@ -1,0 +1,72 @@
+{
+ "id": "BGldHrQ-rWs",
+ "title": "Jak decydować - LS #437",
+ "date": "2012-10-30",
+ "duration": 407,
+ "summary": "Prowadzący zaczynają od żartów o kacu i losowego faktu o najlepszej porze na ważne decyzje. Potem rozmawiają o wejściu Spotify do Polski i o tym, czy Karol psuje Włodkowi seanse w kinie. Odcinek kończy zapowiedź filmu Skyfall.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Kac i pora na decyzje",
+   "summary_1_sentence": "Włodek zapewnia, że kaca nie ma, a losowy fakt mówi, że ważne decyzje najlepiej podejmować o 11:59 i w kwietniu.",
+   "tags": [
+    "kac",
+    "random fact",
+    "decyzje",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Spotify wchodzi do Polski",
+   "summary_1_sentence": "Włodek tłumaczy, czym jest Spotify, porównuje go do Deezera i Grooveshark i cytuje opinię z serwisu Spider's Web.",
+   "tags": [
+    "spotify",
+    "muzyka",
+    "streaming",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Czy Karol psuje seanse w kinie",
+   "summary_1_sentence": "Włodek twierdzi, że Karol przeszkadza w kinie śmiechem, a Karol zakłada grupę wsparcia na Facebooku dla poszkodowanych.",
+   "tags": [
+    "kino",
+    "zachowanie",
+    "facebook",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 319,
+   "title": "Kino o poranku i Skyfall",
+   "summary_1_sentence": "Prowadzący opowiadają o chodzeniu na poranne seanse i zapowiadają film Skyfall, na który idą w garniakach.",
+   "tags": [
+    "kino",
+    "skyfall",
+    "orange",
+    "recenzje"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karol psuje Włodkowi seanse w kinie",
+  "grupa wsparcia na Facebooku dla poszkodowanych przez Karola",
+  "podejmowanie życiowych decyzji o 2:00 w nocy przy wódce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 31,
+   "text": "Jeśli macie do podjęcia ważną decyzję, najlepiej podejmować ją o godzinie 11:59."
+  },
+  {
+   "start_seconds": 292,
+   "text": "Chcę mieć taką grupkę wsparcia: facebook.com Karol Paciorek zepsuł mi seans."
+  }
+ ]
+}

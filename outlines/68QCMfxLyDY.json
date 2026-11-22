@@ -1,0 +1,119 @@
+{
+ "id": "68QCMfxLyDY",
+ "title": "Koncerty wróciły! - Lekko Stronniczy 1440",
+ "date": "2021-04-09",
+ "duration": 929,
+ "summary": "Wielkopiątkowy odcinek zaczyna się anegdotą o Monice i szynce, potem przechodzi do pierwszego koncertu z publicznością w Hiszpanii. Główną część wypełniają dziwne wiadomości: kobieta z głową pod kaloryferem w Hrubieszowie, awantura o maseczkę w Tarnowie i łapówka w postaci opiekacza. Na koniec są komentarze widzów, reklama i podziękowania.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wielki Piątek, Monika i szynka",
+   "summary_1_sentence": "Karol opowiada, jak Monika tłumaczyła mamie, że w Wielki Piątek nie można jeść szynki.",
+   "tags": [
+    "wielki piątek",
+    "monika",
+    "post",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Koncert z publicznością w Hiszpanii",
+   "summary_1_sentence": "Rozmowa o pierwszym koncercie z publicznością po pandemicznej przerwie i o testowaniu uczestników.",
+   "tags": [
+    "hiszpania",
+    "koncert",
+    "pandemia",
+    "branża muzyczna"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Kobieta z głową pod kaloryferem",
+   "summary_1_sentence": "Czytają policyjną relację z Hrubieszowa o 23-latce, która schowała się pod kaloryferem i nie mogła wyciągnąć głowy, oraz żartują z podobnych filmików z internetu.",
+   "tags": [
+    "hrubieszów",
+    "policja",
+    "kaloryfer",
+    "alkohol",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 470,
+   "title": "Awantura o maseczkę w Tarnowie",
+   "summary_1_sentence": "Oglądają nagranie interwencji policji wobec mężczyzny jedzącego fast food bez zasłoniętych ust.",
+   "tags": [
+    "tarnów",
+    "maseczki",
+    "policja",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 548,
+   "title": "Łapówka z opiekacza",
+   "summary_1_sentence": "Omawiają korupcję w Akademii Wojsk Lądowych we Wrocławiu, gdzie wśród prezentów dla oficerów był opiekacz do chleba.",
+   "tags": [
+    "korupcja",
+    "wrocław",
+    "wojsko",
+    "przetargi"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Widzowie: prysznic i reklama z muzyką",
+   "summary_1_sentence": "Czytają wiadomość Julii o chłopaku oglądającym program pod prysznicem oraz pytanie o muzykę w reklamie specyfiku, którą ludzie robią w programach typu GarageBand.",
+   "tags": [
+    "widzowie",
+    "komentarze",
+    "reklamy",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 791,
+   "title": "Statystyka nazwisk i podziękowania",
+   "summary_1_sentence": "Czytają dane o liczbie osób noszących nazwiska Markowicz i Paciorek, po czym zaczynają ironiczne podziękowania.",
+   "tags": [
+    "nazwiska",
+    "statystyka",
+    "podziękowania",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 873,
+   "title": "Zakończenie i rada na kaloryfer",
+   "summary_1_sentence": "Pod koniec żartobliwie radzą, co zrobić, gdy głowa utknie pod kaloryferem.",
+   "tags": [
+    "zakończenie",
+    "żarty",
+    "kaloryfer",
+    "miniaturki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Monika",
+  "Julia",
+  "Damian",
+  "Morawiecki"
+ ],
+ "running_jokes": [
+  "głowa pod kaloryferem",
+  "Tarnów trzyma fason",
+  "ironiczne dziękowanie premierowi Morawieckiemu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 574,
+   "text": "Wszyscy wiemy, jak trudno kupić dobry opiekacz, który się nie łamie po pół roku."
+  },
+  {
+   "start_seconds": 899,
+   "text": "Jeżeli utknęliście ze znakami, to po prostu spróbujcie wyjść drugą stroną."
+  }
+ ]
+}

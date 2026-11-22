@@ -1,0 +1,77 @@
+{
+ "id": "VTSa7LZ2y0Y",
+ "title": "Portal dla bezdomnych - LS #807",
+ "date": "2014-04-01",
+ "duration": 307,
+ "summary": "Odcinek primaaprilisowy z żartami na początek, a potem poważniejszy temat portalu Empatia za 49 milionów złotych dla bezdomnych i ubogich. Prowadzący krytykują wykonanie projektu i zastanawiają się, jak lepiej pomagać, wskazując na inicjatywy charyzmatycznych działaczy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Primaaprilisowe żarty",
+   "summary_1_sentence": "Prowadzący udają, że programu nie ma, i dowcipkują o prima aprilis.",
+   "tags": [
+    "prima aprilis",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Portal Empatia za 49 milionów",
+   "summary_1_sentence": "Omawiają portal empatia.mpips.gov.pl dla osób ubogich i bezdomnych, który kosztował 49 mln zł.",
+   "tags": [
+    "empatia",
+    "portal",
+    "bezdomni",
+    "pieniądze publiczne"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Koszty utrzymania portalu",
+   "summary_1_sentence": "Żartują z kosztów utrzymania portalu i z pomysłu, że bezdomni rejestrują się w serwisie.",
+   "tags": [
+    "koszty",
+    "internet",
+    "bezdomni",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Jak lepiej wydać 50 milionów",
+   "summary_1_sentence": "Zastanawiają się, jak sensownie wydać takie pieniądze i czy lepsze są inicjatywy oddolne.",
+   "tags": [
+    "pomoc społeczna",
+    "organizacje",
+    "pomysły"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Kotański, Ochojska, Owsiak",
+   "summary_1_sentence": "Wskazują charyzmatyczne osoby, które skutecznie tworzą organizacje pomocowe.",
+   "tags": [
+    "kotański",
+    "ochojska",
+    "owsiak",
+    "wolontariat"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marek Kotański",
+  "Janina Ochojska",
+  "Jerzy Owsiak"
+ ],
+ "running_jokes": [
+  "Błotko \"ciap ciap\" w żartach o politykach",
+  "Ryba a wędka i Jezus"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Jak zrobić z ryby wędkę? Tego nawet Jezus nie zrobił."
+  }
+ ]
+}

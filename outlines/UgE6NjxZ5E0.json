@@ -1,0 +1,124 @@
+{
+ "id": "UgE6NjxZ5E0",
+ "title": "CAMPING = SURVIVAL",
+ "date": "2024-04-24",
+ "duration": 843,
+ "summary": "Odcinek zaczyna się od gościa Szymona i wątku o tym, jak Amerykanie żyją od wypłaty do wypłaty. Potem pojawiają się chrupki Pepis, woda gazowana i statystyki turystów w Polsce. Główną częścią jest dyskusja o kempingu i kamperach po mailu Bartosza ze Szwajcarii, w której Karol protestuje przeciwko kamperom, a Włodek je poleca.",
+ "topics": [
+  {
+   "start_seconds": 38,
+   "title": "Szymon przedstawia się widzom",
+   "summary_1_sentence": "Pojawia się Szymon, student kulturoznawstwa i twórca internetowy z Bielska-Białej.",
+   "tags": [
+    "szymon",
+    "gość",
+    "student",
+    "twórca"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Amerykanie żyją od wypłaty do wypłaty",
+   "summary_1_sentence": "Omawiają badania o finansach Amerykanów, spłacalności kredytów i boomie na luksusowe marki w pandemii.",
+   "tags": [
+    "usa",
+    "finanse",
+    "kredyty",
+    "pandemia",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Chrupki Pepis i słodycze",
+   "summary_1_sentence": "Karol i Włodek wspominają reklamę chrupek Pepis i rozmawiają o niezdrowych przekąskach w domu.",
+   "tags": [
+    "pepis",
+    "reklama",
+    "słodycze",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 304,
+   "title": "Woda gazowana i Soda Stream",
+   "summary_1_sentence": "Rozmawiają o piciu wody gazowanej zamiast coli oraz o kłopotach z wymianą butli w saturatorze.",
+   "tags": [
+    "woda gazowana",
+    "soda stream",
+    "napoje",
+    "kuchnia"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "Zagraniczni turyści w Polsce",
+   "summary_1_sentence": "Według danych GUS w 2023 roku w polskich obiektach nocowało 7,1 miliona zagranicznych gości, a prowadzący komentują uciążliwość turystów w Krakowie.",
+   "tags": [
+    "turystyka",
+    "gus",
+    "kraków",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 460,
+   "title": "Majówka i mail Bartosza o kempingach w Szwajcarii",
+   "summary_1_sentence": "Karol czyta mail słuchacza z wypowiedzią o tanich kempingach w Szwajcarii i trasie Grand Tour.",
+   "tags": [
+    "kemping",
+    "szwajcaria",
+    "mail",
+    "majówka",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 568,
+   "title": "Volkswagen California i życie w kamperze",
+   "summary_1_sentence": "Oglądają test Volkswagena California z podnoszonym dachem, łóżkiem na górze i prowizorycznymi rozwiązaniami sanitarnymi.",
+   "tags": [
+    "kamper",
+    "volkswagen",
+    "test",
+    "kemping"
+   ]
+  },
+  {
+   "start_seconds": 672,
+   "title": "Karol odrzuca kampery",
+   "summary_1_sentence": "Karol żartobliwie oświadcza, że woli siedzieć w domu, a Włodek zapowiada spotkanie z autorem maila.",
+   "tags": [
+    "karol",
+    "kemping",
+    "żarty",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Szymon",
+  "Bartosz",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karol nie znosi kamperów i kempingów",
+  "Chrupki Pepis z dawnej reklamy",
+  "Bożena i jeleń przy namiocie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 169,
+   "text": "Paradoksalnie w pandemii bardzo dobrze radziły sobie marki luksusowe."
+  },
+  {
+   "start_seconds": 646,
+   "text": "Każda minuta tego materiału mnie coraz bardziej przekonuje."
+  },
+  {
+   "start_seconds": 672,
+   "text": "Wolę siedzieć w domu."
+  }
+ ]
+}

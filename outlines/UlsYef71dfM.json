@@ -1,0 +1,92 @@
+{
+ "id": "UlsYef71dfM",
+ "title": "Polska się buduje! - LS #373",
+ "date": "2012-08-01",
+ "duration": 370,
+ "summary": "Odcinek nagrywany na zewnątrz z powodu remontu w mieszkaniu Włodka, który opisuje wiercenie, cięcie rurek i nowe piony. Prowadzący komentują też sprawę komendanta z Łeby, wczorajszego lajwa i klub anonimowych grubasów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Polska się buduje",
+   "summary_1_sentence": "Odcinek zaczyna się w ogrodzie, a Włodek opowiada o remoncie i wierceniu.",
+   "tags": [
+    "remont",
+    "wiercenie",
+    "ogród",
+    "start"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Hydraulicy w mieszkaniu",
+   "summary_1_sentence": "Włodek opisuje, jak robotnicy obcięli rurki od kaloryferów i zaczęli puszczać nowe piony.",
+   "tags": [
+    "remont",
+    "kaloryfery",
+    "piony",
+    "mieszkanie"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Komendant z Łeby",
+   "summary_1_sentence": "Prowadzący omawiają nagranie, na którym komendant doradza radykalne metody wobec kogoś, a nagrywający twierdzi potem, że to były żarty.",
+   "tags": [
+    "komendant",
+    "łeba",
+    "nagranie",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Wczorajszy live i igrzyska",
+   "summary_1_sentence": "Wspominają lajwa z grą Big Bang i rozmawiają o medalach Michaela Phelpsa.",
+   "tags": [
+    "live",
+    "igrzyska",
+    "phelps",
+    "gra"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Klub anonimowych grubasów",
+   "summary_1_sentence": "Wracają do wczorajszej dyskusji o otyłości i komentarza widza, że w klubie anonimowych grubasów trudno o anonimowość.",
+   "tags": [
+    "otyłość",
+    "komentarze",
+    "klub",
+    "dyskusja"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Zakończenie na zewnątrz",
+   "summary_1_sentence": "Włodek pokazuje funkcję w telefonie, a Karol podsumowuje odcinek jako najgłupszy i zastraszony.",
+   "tags": [
+    "telefon",
+    "zakończenie",
+    "kamera",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radosław Sikorski",
+  "Donald Tusk",
+  "Michael Phelps"
+ ],
+ "running_jokes": [
+  "Włodek ma kaloryfery w wersji WiFi",
+  "Nagrywanie odcinków pod okiem sąsiadów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Mam teraz kaloryfery w wersji WiFi, nie potrzeba kabli."
+  }
+ ]
+}

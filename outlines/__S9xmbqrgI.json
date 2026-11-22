@@ -1,0 +1,141 @@
+{
+ "id": "__S9xmbqrgI",
+ "title": "Porównanie Pioneera Kuro i Philipsa OLED 855 - Lekko Stronniczy Special",
+ "date": "2020-12-12",
+ "duration": 1676,
+ "summary": "Odcinek specjalny, w którym Włodek i Karol porównują 12-letni plazmowy Pioneer Kuro z nowym Philipsem OLED 855. Omawiają funkcje Philipsa, czerń, kolory, HDR, odwzorowanie ruchu i input lag, a na końcu podsumowują, że stary telewizor wciąż wypada zaskakująco dobrze.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź pojedynku",
+   "summary_1_sentence": "Przedstawienie telewizorów: starego plazmowego Pioneera Kuro i nowego Philipsa OLED 855.",
+   "tags": [
+    "pioneer kuro",
+    "philips oled",
+    "porównanie",
+    "telewizory"
+   ]
+  },
+  {
+   "start_seconds": 32,
+   "title": "Prezentacja Philipsa OLED 855",
+   "summary_1_sentence": "Włodek opisuje wsparcie dla HDR10+ i Dolby Vision, tryb gry, podświetlany pilot i wyszukiwanie głosowe.",
+   "tags": [
+    "philips",
+    "hdr",
+    "dolby vision",
+    "tryb gry",
+    "pilot"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Ambilight",
+   "summary_1_sentence": "Omówienie podświetlenia za telewizorem, trybu śledzenia obrazu i funkcji budzenia oraz zasypiania.",
+   "tags": [
+    "ambilight",
+    "podświetlenie",
+    "funkcje",
+    "philips"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Promocja, Spotify i dźwięk",
+   "summary_1_sentence": "Informacja o voucherze na filmy na Rakuten TV, Spotify na Androidzie TV i głośnikach Philipsa.",
+   "tags": [
+    "rakuten tv",
+    "spotify",
+    "android tv",
+    "dźwięk",
+    "promocja"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Plan porównania i różnice technologii",
+   "summary_1_sentence": "Wyjaśnienie, jak działają plazma i OLED, dlaczego plazmy wymarły i czym różni się czerń w obu technologiach.",
+   "tags": [
+    "plazma",
+    "oled",
+    "czerń",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Android TV i pierwsze wrażenia",
+   "summary_1_sentence": "Ocena Androida TV, wyszukiwania głosowego po polsku i aplikacji takich jak GeForce Now.",
+   "tags": [
+    "android tv",
+    "aplikacje",
+    "geforce now",
+    "ok google"
+   ]
+  },
+  {
+   "start_seconds": 1163,
+   "title": "HDR i Dolby Vision",
+   "summary_1_sentence": "Pokaz różnicy między SDR a HDR na przykładzie serialu The Crown.",
+   "tags": [
+    "hdr",
+    "dolby vision",
+    "the crown",
+    "kontrast"
+   ]
+  },
+  {
+   "start_seconds": 1247,
+   "title": "Odwzorowanie ruchu",
+   "summary_1_sentence": "Plazma Kuro lepiej oddaje ruch i daje wrażenie kinowe, a OLED zbliża się do wyglądu telewizji.",
+   "tags": [
+    "ruch",
+    "plazma",
+    "oled",
+    "klatki"
+   ]
+  },
+  {
+   "start_seconds": 1376,
+   "title": "Gry i input lag",
+   "summary_1_sentence": "Porównanie opóźnienia obrazu w grach i wniosek, że w praktyce oba telewizory reagują podobnie.",
+   "tags": [
+    "gry",
+    "input lag",
+    "konsole",
+    "pomiar"
+   ]
+  },
+  {
+   "start_seconds": 1508,
+   "title": "Podsumowanie",
+   "summary_1_sentence": "Włodek jest zaskoczony jakością starego Pioneera, a Karol docenia pakiet funkcji nowego Philipsa i prosi o opinie widzów.",
+   "tags": [
+    "podsumowanie",
+    "werdykt",
+    "ceneo",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Wojtek"
+ ],
+ "running_jokes": [
+  "Telewizor Philipsa twierdzi, że „lekko stronniczy” jest śmieszny",
+  "Sprzedaż zasilacza do Pioneera Kuro w referencyjnej cenie",
+  "Pozostańcie lekko referencyjni"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 108,
+   "text": "Telewizor sam tak podpowiada, bo czemu by inaczej pisał tutaj śmieszne filmiki?"
+  },
+  {
+   "start_seconds": 1626,
+   "text": "Mam na sprzedaż zasilacz do Pioneera Kuro, w bardzo referencyjnej cenie."
+  }
+ ]
+}

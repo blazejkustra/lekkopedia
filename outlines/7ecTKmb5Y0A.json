@@ -1,0 +1,121 @@
+{
+ "id": "7ecTKmb5Y0A",
+ "title": "Młody Cezary Pazura, najszczęśliwszy kraj na świecie i polskie zabawy weselne! Lekko Stronniczy 1955",
+ "date": "2023-03-31",
+ "duration": 920,
+ "summary": "Odcinek zaczyna się od starych filmów i ról, a potem przechodzi do kontrowersji z TVN i Januszem Rewińskim. Prowadzący omawiają światowy ranking szczęścia z Finlandią na czele, zabawy weselne ze szkodliwymi pomysłami oraz reklamy leków w aptekach. Kończą cenami polskich filmów historycznych.",
+ "topics": [
+  {
+   "start_seconds": 37,
+   "title": "Książka i stare filmy",
+   "summary_1_sentence": "Zaczynają od lektury książki o psychoterapii i oglądają archiwalne materiały, w tym fragmenty filmu Killer.",
+   "tags": [
+    "filmy",
+    "killer",
+    "archiwum",
+    "psychoterapia"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Koledzy Morawieckiego",
+   "summary_1_sentence": "Żartują, że trzeba nagrać aktualną wersję piosenki z nowym tekstem o kolegach Morawieckiego.",
+   "tags": [
+    "piosenka",
+    "morawiecki",
+    "humor",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Rewiński i TVN w 1999 roku",
+   "summary_1_sentence": "Czytają o aferze z żartem Janusza Rewińskiego o komunii w TVN i wspominają jego późniejszy spot wyborczy.",
+   "tags": [
+    "rewiński",
+    "tvn",
+    "kontrowersje",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Światowy ranking szczęścia",
+   "summary_1_sentence": "Omawiają World Happiness Report, w którym Polska jest na 39. miejscu, a Finlandia prowadzi, i konkurs na wyjazd do Finlandii.",
+   "tags": [
+    "ranking",
+    "szczęście",
+    "finlandia",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Zabawy weselne",
+   "summary_1_sentence": "Czytają mail Małgorzaty o najgorszej zabawie weselnej z butelkami po piwie i wracają do łańcucha z Polaków.",
+   "tags": [
+    "wesele",
+    "zabawy",
+    "mail od widza",
+    "cringe"
+   ]
+  },
+  {
+   "start_seconds": 672,
+   "title": "Reklamy w aptece",
+   "summary_1_sentence": "Opowiadają o reklamach leków na erekcję w aptece i o ustawie ograniczającej reklamy produktów medycznych.",
+   "tags": [
+    "apteka",
+    "reklama",
+    "ustawa",
+    "leki"
+   ]
+  },
+  {
+   "start_seconds": 853,
+   "title": "Koszt filmu o rotmistrzu Pileckim",
+   "summary_1_sentence": "Komentują, że film o rotmistrzu Pileckim ma kosztować 40 milionów złotych, i żegnają się z widzami.",
+   "tags": [
+    "film",
+    "pilecki",
+    "budżet",
+    "polska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Cezary Pazura",
+  "Bogdan de Barbaro",
+  "Janusz Rewiński",
+  "Krzysztof Piasecki",
+  "Mateusz Morawiecki",
+  "Leszek Miller",
+  "Małgorzata",
+  "Kacper",
+  "Gosia",
+  "Daniel Craig",
+  "Witold Pilecki",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Koledzy Morawieckiego jako przeróbka piosenki",
+  "Łańcuch z Polaków",
+  "Prośba o zamknięcie odcinka przez Daniela Craiga",
+  "Polecamy zgłoszenie się na konkurs, ale linku nie wrzucimy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 209,
+   "text": "Powinniśmy zrobić aktualną piosenkę i tylko zamienić na: koledzy Morawieckiego."
+  },
+  {
+   "start_seconds": 853,
+   "text": "40 milionów złotych to będzie dobry film, skoro tyle kosztuje."
+  },
+  {
+   "start_seconds": 904,
+   "text": "Poprosimy jeszcze Daniela Craiga o zamknięcie oficjalne."
+  }
+ ]
+}

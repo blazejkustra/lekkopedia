@@ -1,0 +1,90 @@
+{
+ "id": "I1rji5tww30",
+ "title": "Pan Płaci, Pani Płaci - LS #563",
+ "date": "2013-04-24",
+ "duration": 415,
+ "summary": "Odcinek zaczyna się od żartobliwego występu wokalnego Karola, po czym prowadzący omawiają spór Play z T-Mobile o stawki hurtowe. Następnie opisują bieżnię z systemem Reading Mate do czytania w trakcie biegu i stojące biurka, kończąc żartem o spisku koncernów.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Śpiew Karola",
+   "summary_1_sentence": "Karol zapowiadany jako światowej klasy tenor śpiewa, a Włodek komentuje jego brzmienie.",
+   "tags": [
+    "śpiew",
+    "żarty",
+    "intro",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Play kontra T-Mobile",
+   "summary_1_sentence": "Omawiają zarzut T-Mobile, że Play zarobił miliardy dzięki asymetrii stawek hurtowych za połączenia.",
+   "tags": [
+    "play",
+    "t-mobile",
+    "operatorzy",
+    "stawki",
+    "telekomunikacja"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Reklamy Play i celebryci",
+   "summary_1_sentence": "Żartują, że każdy Polak zapłacił za reklamy z celebrytami.",
+   "tags": [
+    "reklama",
+    "celebryci",
+    "play",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Bieżnia Reading Mate",
+   "summary_1_sentence": "Opisują system z kamerką na uchu, który stabilizuje tekst na ekranie, żeby można było czytać podczas biegu.",
+   "tags": [
+    "bieżnia",
+    "reading mate",
+    "technologia",
+    "bieganie"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Stojące biurka i spisek",
+   "summary_1_sentence": "Rozmawiają o pracy na stojąco i żartobliwie oskarżają Włodka o branie łapówek od koncernów produkujących biurka.",
+   "tags": [
+    "biurka",
+    "praca",
+    "zdrowie",
+    "spisek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Czesław Mozil",
+  "Kuba Wojewódzki",
+  "Agnieszka Dygant",
+  "Żebrowski",
+  "Bednarek",
+  "Małgorzata Socha"
+ ],
+ "running_jokes": [
+  "Włodek opłacony przez koncerny produkujące stojące biurka",
+  "Konto w banku na Kajmanach",
+  "Tuba propagandowa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 344,
+   "text": "Prawdopodobnie Włodek jest opłacony przez koncerny produkujące stojące biurka."
+  },
+  {
+   "start_seconds": 395,
+   "text": "Myślisz, że to jest przypadek, że nie mówimy nic o PiS-ie?"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "Ok7zbtBsPSI",
+ "title": "Zapach zakochanych | KWTW",
+ "date": "2015-07-15",
+ "duration": 387,
+ "summary": "Karol Paciorek sprawdza, czy feromony sprzedawane na Allegro naprawdę pomagają w podrywie. Tłumaczy, czym są feromony, wspomina odkrycie bombykolu i narząd Jacobsona, i opisuje wątpliwości naukowe. Kończy żartem o podrywie na wakacjach i odesłaniem do filmu Zapach kobiety.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wakacyjny podryw i tutoriale",
+   "summary_1_sentence": "Paciorek zapowiada odcinek o metodach podrywu i żartobliwie przegląda tutoriale z YouTube'a.",
+   "tags": [
+    "podryw",
+    "youtube",
+    "wstęp",
+    "lato"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Feromony z Allegro",
+   "summary_1_sentence": "Paciorek porównuje oferty feromonów do opisów na Allegro i żartuje o kupowaniu rzeczy, którymi się nie chwalimy.",
+   "tags": [
+    "allegro",
+    "feromony",
+    "żart",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Czym są feromony",
+   "summary_1_sentence": "Feromony to substancje semiochemiczne służące komunikacji wewnątrzgatunkowej, a pierwszy wyizolowano w 1959 roku u jedwabnika.",
+   "tags": [
+    "feromony",
+    "bombykol",
+    "jedwabnik",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Narząd Jacobsona i świnie",
+   "summary_1_sentence": "Człowiek ma narząd Jacobsona, ale brak dowodów na jego połączenie z mózgiem, a syntetyczne feromony powstają na bazie świńskich.",
+   "tags": [
+    "narząd jacobsona",
+    "świnie",
+    "badania",
+    "feromony"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Zapach człowieka i genetyka",
+   "summary_1_sentence": "Zapach niesie informacje o podobieństwie genetycznym i orientacji, a Nobla za badania węchu przyznano dopiero w 2004 roku.",
+   "tags": [
+    "zapach",
+    "genetyka",
+    "nobel",
+    "węch"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Ślepe testy i rynek feromonów",
+   "summary_1_sentence": "W ślepych testach feromony zwykle nie wygrywają, ale rynek ma w 2020 roku sięgnąć 2,5 miliarda dolarów.",
+   "tags": [
+    "testy",
+    "rynek",
+    "feromony",
+    "dolary"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Podsumowanie i Zapach kobiety",
+   "summary_1_sentence": "Paciorek odradza kupowanie perfum z Allegro i radzi zamiast coachów podrywu obejrzeć film Zapach kobiety.",
+   "tags": [
+    "podsumowanie",
+    "al pacino",
+    "film",
+    "podryw"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Al Pacino"
+ ],
+ "running_jokes": [
+  "Żarty o dziesięcioletnim Passacie z Austrii z Allegro (babcia jeździła nim do zboru)",
+  "Kupowanie feromonów jak kupowanie wyświetleń i lajków",
+  "Pytanie za kolegę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 45,
+   "text": "Wiecie, jak to jest z Allegro: jeżeli coś jest opisane, to tak musi być w rzeczywistości."
+  },
+  {
+   "start_seconds": 245,
+   "text": "Po spryskaniu się tymi feromonami z Allegro nie polecałbym iść do obory."
+  },
+  {
+   "start_seconds": 294,
+   "text": "Nieźle jak na perfumy, które nie pachną."
+  }
+ ]
+}

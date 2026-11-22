@@ -1,0 +1,109 @@
+{
+ "id": "y3L3fe8w5WY",
+ "title": "Liczba Dunbara - LS #114",
+ "date": "2011-08-03",
+ "duration": 357,
+ "summary": "Prowadzący omawiają liczbę Dunbara i ograniczenia liczby prawdziwych znajomych na Facebooku, zachęcając do czystek wśród kontaktów. Dalej żartują z mandatów prezydentów i immunitetu dyplomatycznego, a kończą skeczem o składnikach lodówki.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Ilu macie znajomych na Fejsie",
+   "summary_1_sentence": "Włodek pyta widzów o liczbę znajomych i sprawdza, kto przekracza 150.",
+   "tags": [
+    "facebook",
+    "znajomi",
+    "pytanie",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Liczba Dunbara",
+   "summary_1_sentence": "Tłumaczenie, że człowiek może utrzymać bliskie relacje z około 150 osobami.",
+   "tags": [
+    "dunbar",
+    "relacje",
+    "mózg",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Awatary i czystki",
+   "summary_1_sentence": "Żarty o znaczeniu awatara i zachęta do zrobienia czystki wśród znajomych na Facebooku.",
+   "tags": [
+    "awatar",
+    "czystki",
+    "facebook",
+    "znajomi"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Obama i mandaty",
+   "summary_1_sentence": "Karol i Włodek komentują niezapłacone mandaty prezydenta Obamy i jego ochrony.",
+   "tags": [
+    "obama",
+    "mandat",
+    "prezydent",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Immunitet dyplomatyczny",
+   "summary_1_sentence": "Rozmowa o zwolnieniu korpusu dyplomatycznego z opłat i żarty o łacinie.",
+   "tags": [
+    "dyplomacja",
+    "łacina",
+    "prawo",
+    "euro trip"
+   ]
+  },
+  {
+   "start_seconds": 330,
+   "title": "Skecz o lodówce",
+   "summary_1_sentence": "Zakończenie w stylu kuchennej rozmowy o produktach z lodówki.",
+   "tags": [
+    "skecz",
+    "lodówka",
+    "jedzenie",
+    "kobieta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Robin Dunbar",
+  "Barack Obama",
+  "Kamil",
+  "Rysiek",
+  "Agnieszka",
+  "Natalia",
+  "Tomek",
+  "Kuba",
+  "Jola",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia",
+  "Nie wyspałem się (AŚ nie wyspałem)",
+  "Mandat Obamy",
+  "Lekko stronniczy na zakończenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 50,
+   "text": "Był taki mądry pan Dunbar."
+  },
+  {
+   "start_seconds": 155,
+   "text": "Zróbcie sobie czystki na Facebooku. 150 max."
+  },
+  {
+   "start_seconds": 180,
+   "text": "Obama ciągle nie zapłacił mandatu."
+  }
+ ]
+}

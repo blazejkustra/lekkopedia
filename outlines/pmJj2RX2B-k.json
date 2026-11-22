@@ -1,0 +1,142 @@
+{
+ "id": "pmJj2RX2B-k",
+ "title": "Kto dba o wizerunek Karola?",
+ "date": "2025-09-25",
+ "duration": 801,
+ "summary": "Odcinek obejmuje wiele krótkich wątków: wyjątkowo długi pociąg z Gdańska do Warszawy, luksusowe kampery Concord i przeciążone Iveco z Lublina. Potem Rosjanka sprzedaje duszę za 100 tys. rubli, a prowadzący oglądają rosyjskie wersje filmów z Van Damme'em i serial Bandycki Petersburg. Na koniec czytają maile widzów i pytają Karola o menedżera.",
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Pociąg Gdańsk-Warszawa jedzie 11 godzin",
+   "summary_1_sentence": "Karol sprawdza na żywo informację o absurdalnie długim połączeniu PKP i okazuje się, że pociąg jedzie dookoła.",
+   "tags": [
+    "pkp",
+    "pociągi",
+    "intercity",
+    "gdańsk",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 118,
+   "title": "Kamper Concord za miliony",
+   "summary_1_sentence": "Prowadzący oglądają luksusowy kamper klasy premium i marzą o takim pojeździe.",
+   "tags": [
+    "kampery",
+    "concord",
+    "luksus",
+    "marzenia"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Iveco z 9,5 tony",
+   "summary_1_sentence": "Kontrola w Lublinie wykryła dostawczaka ważącego prawie trzy razy więcej niż dopuszczalne 3,5 tony.",
+   "tags": [
+    "lublin",
+    "kontrola",
+    "przeciążenie",
+    "iveco"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Rosjanka sprzedaje duszę",
+   "summary_1_sentence": "Karina odpowiedziała na ogłoszenie z Telegrama i sprzedała duszę za 100 tysięcy rubli, które wydała na zabawki i koncert.",
+   "tags": [
+    "rosja",
+    "telegram",
+    "dusza",
+    "fejk"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Van Damme po rosyjsku i Bandycki Petersburg",
+   "summary_1_sentence": "Oglądają zwiastun z rosyjskim lektorem i fragmenty serialu Bandycki Petersburg z dublionkami.",
+   "tags": [
+    "van damme",
+    "rosja",
+    "seriale",
+    "lektor",
+    "vhs"
+   ]
+  },
+  {
+   "start_seconds": 509,
+   "title": "Parkowanie jachtów i kampery",
+   "summary_1_sentence": "Porównanie kampowania z jachtami zaparkowanymi równolegle, przez które trzeba przechodzić na brzeg.",
+   "tags": [
+    "jachty",
+    "kampery",
+    "porty",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 562,
+   "title": "Maile od widzów",
+   "summary_1_sentence": "Czytają mail operatora kamery z Wieści Rolniczych, który chce zmontować odcinek LSA.",
+   "tags": [
+    "maile",
+    "montaż",
+    "rzeczpospolita",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 640,
+   "title": "Czy Karol ma menedżera",
+   "summary_1_sentence": "Włodek dopytuje Karola o menedżera, a on odpowiada, że nie ma, i żartują o ofercie Włodka.",
+   "tags": [
+    "menedżer",
+    "kariera",
+    "żarty",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 693,
+   "title": "Prośba o wyjaśnienie dram Makówki",
+   "summary_1_sentence": "Włodek prosi widzów o wiadomości wyjaśniające, kim jest Makówka Music i jakie dramy z nią związane.",
+   "tags": [
+    "tiktok",
+    "makówka music",
+    "widzowie",
+    "dramy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karina",
+  "Dmitri",
+  "Jean-Claude Van Damme",
+  "Borys Jelcyn",
+  "Władimir Putin",
+  "Bogusław Linda",
+  "Makówka Music",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "bomboklat i Rich Millionaire",
+  "live reaction",
+  "marzenie Karola o kamperze",
+  "żart o Soroszu i Rzeczpospolitej",
+  "rosyjski lektor „niekuda”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 195,
+   "text": "Ja nie wiem jak zawieszenie nie siadło w ogóle."
+  },
+  {
+   "start_seconds": 247,
+   "text": "Karina zgłosiła się na ogłoszenie na telegramie, że zapłaci 100 000 rubli, jeżeli sprzedasz mu swoją duszę."
+  },
+  {
+   "start_seconds": 693,
+   "text": "Wybierzmy taką odpowiedź, że mnie po prostu na ciebie nie stać."
+  }
+ ]
+}

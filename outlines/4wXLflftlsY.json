@@ -1,0 +1,140 @@
+{
+ "id": "4wXLflftlsY",
+ "title": "Koniec Apple - Lekko Stronniczy 1854",
+ "date": "2022-11-10",
+ "duration": 1041,
+ "summary": "Odcinek zaczyna się od żartów o meczu Lecha Poznań i pozdrowień dla Grzegorza Marczaka z AntyWeb, po czym prowadzący komentują NFT i afery wokół influencerki. Dalej omawiają AirTagi, spór Niebezpiecznika z Apple o nazwę serialu, maile widzów i wpadkę Remigiusza Mroza z Wikipedią.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piłka nożna i koszulka Legii",
+   "summary_1_sentence": "Żartobliwy początek o wygranej Lecha Poznań i koszulce Legii oraz o tym, że prowadzący znają się lepiej na technologii niż na futbolu.",
+   "tags": [
+    "lech poznań",
+    "piłka nożna",
+    "legia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Grzegorz Marczak i AntyWeb",
+   "summary_1_sentence": "Pozdrowienia dla Grzegorza Marczaka, który jako jeden z pierwszych zauważył program na Facebooku w 2011 roku.",
+   "tags": [
+    "grzegorz marczak",
+    "antyweb",
+    "urodziny",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 168,
+   "title": "NFT i afera influencerki",
+   "summary_1_sentence": "Rozmowa o NFT, o których prowadzący twierdzą, że ich nie rozumieją, oraz o głośnej sprawie influencerki, która przyznała się do ustawki.",
+   "tags": [
+    "nft",
+    "influencerka",
+    "afera",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "AirTagi i śledzenie",
+   "summary_1_sentence": "Włodek i Karol omawiają użycie lokalizatorów AirTag w bagażu i ryzyko podrzucania ich innym osobom.",
+   "tags": [
+    "airtag",
+    "lokalizator",
+    "prywatność",
+    "apple",
+    "bagaż"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Niebezpiecznik kontra Apple",
+   "summary_1_sentence": "Piotr Konieczny z Niebezpiecznika protestuje przeciwko użyciu nazwy serwisu jako polskiego tytułu serialu Apple.",
+   "tags": [
+    "niebezpiecznik",
+    "apple",
+    "serial",
+    "nazwa",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 741,
+   "title": "Mail o paczce z Walczaka",
+   "summary_1_sentence": "Radek Kotarski opowiada, jak zamówił książkę przez wątek z odcinka i dostał szybkie powiadomienia o nadaniu paczki.",
+   "tags": [
+    "maile",
+    "inpost",
+    "książka",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 793,
+   "title": "Hostel na Sycylii",
+   "summary_1_sentence": "Widzowie piszą ze Sycylii, a prowadzący wspominają zalety i wady spania w hostelach.",
+   "tags": [
+    "maile",
+    "sycylia",
+    "hostel",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 875,
+   "title": "Remigiusz Mróz i drugie imię w Wikipedii",
+   "summary_1_sentence": "Mail wolontariusza Wikipedii o próbie usunięcia drugiego imienia Mroza, które pozostało widoczne w infoboxie.",
+   "tags": [
+    "remigiusz mróz",
+    "wikipedia",
+    "maile",
+    "bogusław"
+   ]
+  },
+  {
+   "start_seconds": 976,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Pożegnanie z pozdrowieniami dla Bogusława Mroza.",
+   "tags": [
+    "zakończenie",
+    "pożegnanie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Grzegorz Marczak",
+  "Piotr Konieczny",
+  "Radek Kotarski",
+  "Remigiusz Mróz",
+  "Kevin Rose",
+  "Wardęga",
+  "Borek",
+  "Smokowski"
+ ],
+ "running_jokes": [
+  "Bogusław Mróz",
+  "Niezrozumienie NFT",
+  "Grzegorz jest po naszej stronie dziadersów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 168,
+   "text": "NFT to jest nowy internet, stary, zaczynam płynąć na fali, że nie będziemy gadać."
+  },
+  {
+   "start_seconds": 710,
+   "text": "Jedyne co się zmieni, to to, że niebezpiecznik będzie miał większy ruch na stronie."
+  },
+  {
+   "start_seconds": 905,
+   "text": "Remigiusz od dzisiaj Bogusław."
+  }
+ ]
+}

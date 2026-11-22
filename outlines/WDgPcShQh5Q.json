@@ -1,0 +1,123 @@
+{
+ "id": "WDgPcShQh5Q",
+ "title": "Sprawdzam jak ceny w sklepach są zmanipulowane / Zabawy weselne [Pierwszy taniec]",
+ "date": "2023-12-28",
+ "duration": 886,
+ "summary": "Odcinek o licealnych zespołach, weselnych pierwszych tańcach i cenach w sklepach, które potrafią wprowadzać w błąd, bo dotyczą kilku sztuk naraz. Dalej jest reklama ekspresu do kawy, materiał o nowym mini dworcu w Dwikozach, wybuch przy budowie obwodnicy Opatowa oraz maile widzów, w tym o spotkaniu Włodka w Krakowie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Licealne zespoły i studniówki",
+   "summary_1_sentence": "Prowadzący oglądają nagranie licealnego zespołu i spierają się, kto na scenie wygląda najlepiej.",
+   "tags": [
+    "liceum",
+    "zespół",
+    "studniówka",
+    "granie"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Pierwszy taniec na weselu",
+   "summary_1_sentence": "Szukanie najczęściej wybieranej piosenki na pierwszy taniec i oglądanie weselnych nagrań.",
+   "tags": [
+    "wesele",
+    "pierwszy taniec",
+    "piosenki"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Ceny w sklepach i cena za jedną sztukę",
+   "summary_1_sentence": "Rozmowa o tym, że cena na półce często dotyczy zakupu kilku sztuk, a cena za jedną sztukę jest zapisana najmniejszym drukiem.",
+   "tags": [
+    "ceny",
+    "sklepy",
+    "konsumenci",
+    "manipulacja",
+    "promocje"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Kawa i ekspres automatyczny",
+   "summary_1_sentence": "Pogawędka o roli kawy w życiu prowadzących połączona z reklamą RTV Euro AGD i ekspresów automatycznych.",
+   "tags": [
+    "kawa",
+    "ekspres",
+    "rtv euro agd",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Mini dworzec w Dwikozach",
+   "summary_1_sentence": "Prowadzący komentują materiał o nowym przystanku z toaletą w Dwikozach i żartują z lokalnej infrastruktury.",
+   "tags": [
+    "dwikozy",
+    "dworzec",
+    "toaleta",
+    "lokalne wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 679,
+   "title": "Wybuch przy budowie obwodnicy Opatowa",
+   "summary_1_sentence": "Krótki materiał o wybuchu prawdopodobnie pocisku podczas prac przy budowie obwodnicy Opatowa.",
+   "tags": [
+    "opatów",
+    "wybuch",
+    "lokalne wiadomości",
+    "obwodnica"
+   ]
+  },
+  {
+   "start_seconds": 704,
+   "title": "Krzesła z odcinka z Kubą",
+   "summary_1_sentence": "Włodek tłumaczy, dlaczego jego krzesło chwieje się po złym skręceniu, nawiązując do odcinka z Kubą.",
+   "tags": [
+    "krzesło",
+    "kuba",
+    "odcinek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 763,
+   "title": "Maile widzów i dzwonek z Infaktu",
+   "summary_1_sentence": "Martyna pisze, że regularnie widywała Włodka w Krakowie, a Włodek żartuje o przypominaniu o płatnościach w Infakcie.",
+   "tags": [
+    "maile",
+    "martyna",
+    "infakt",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek",
+  "Kuba",
+  "Martyna"
+ ],
+ "running_jokes": [
+  "Włodek dzwoni do klientów z Infaktu w sprawie opłacenia faktury",
+  "Pizzeria w Dwikozach liczy się za bar",
+  "Dwóch księgowych dla ceny za jedną sztukę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 183,
+   "text": "Cena za jedną sztukę przy zakupie dwóch sztuk. Nawet nie widzę, gdzie mam patrzeć."
+  },
+  {
+   "start_seconds": 445,
+   "text": "Czy już nie trzeba sikać na drzewo, kiedy wracasz z baru?"
+  },
+  {
+   "start_seconds": 815,
+   "text": "Cześć, tu Włodek z Infaktu. Właśnie upłynął termin na opłacenie abonamentu."
+  }
+ ]
+}

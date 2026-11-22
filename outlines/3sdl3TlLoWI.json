@@ -1,0 +1,80 @@
+{
+ "id": "3sdl3TlLoWI",
+ "title": "Solarium - LS #218",
+ "date": "2011-12-28",
+ "duration": 314,
+ "summary": "Odcinek w środę zaczyna się narzekaniem na wizażystów i fluid, a potem grupa o kobietach, które są złe bez powodu. Dalej jest rozmowa o solarium od 18 lat i film z Jimmym Kimmelem, w którym rodzice dają dzieciom paskudne prezenty.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wizażyści i fluid",
+   "summary_1_sentence": "Prowadzący narzekają na zbyt gruby fluid nakładany przed nagraniem i porównują się z panią Kasią.",
+   "tags": [
+    "wizaż",
+    "fluid",
+    "pani kasia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Grupa o obrażonych kobietach",
+   "summary_1_sentence": "Żartobliwa scenka o kobiecie, która jest zła i oczekuje, że facet się domyśli.",
+   "tags": [
+    "facebook",
+    "kobiety",
+    "związki",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Solarium od 18 lat",
+   "summary_1_sentence": "Odkrywcy.pl piszą o ograniczeniu solarium do pełnoletnich, a prowadzący ironizują o opalonych dziewczynach z fluidem.",
+   "tags": [
+    "solarium",
+    "odkrywcy.pl",
+    "prawo",
+    "opalenizna"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Jimmy Kimmel i prezenty dla dzieci",
+   "summary_1_sentence": "Widzowie dawali dzieciom zły prezent, na przykład nadgryzioną kanapkę, a prowadzący oglądają reakcje dzieciaków.",
+   "tags": [
+    "jimmy kimmel",
+    "dzieci",
+    "prezenty",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Dzieci i Mikołaj",
+   "summary_1_sentence": "Rozmowa o tym, co dzieci myślą, gdy dostają zły prezent od rzekomego Mikołaja.",
+   "tags": [
+    "mikołaj",
+    "dzieci",
+    "prezenty",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Jimmy Kimmel"
+ ],
+ "running_jokes": [
+  "Wizażysta i fluid",
+  "Nadgryziona kanapka jako prezent"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 256,
+   "text": "Dzieci przecież nie wiedzą i myślą, że faktycznie przynosi Mikołaj."
+  }
+ ]
+}

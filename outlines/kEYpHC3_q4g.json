@@ -1,0 +1,114 @@
+{
+ "id": "kEYpHC3_q4g",
+ "title": "Euro 2012 - LS #335",
+ "date": "2012-06-08",
+ "duration": 479,
+ "summary": "Odcinek nagrany w dniu meczu Polski. Prowadzący żartują z typowania wyników i Franciszka Smudy, opowiadają o Szwecji i obrazie Zlatana, a potem omawiają pozew przeciwko producentowi Nutelli oraz mylącą reklamę Heja porównującą się do Skype'a.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Typowanie meczu i taktyka Smudy",
+   "summary_1_sentence": "Żartobliwe przewidywania wyniku meczu Polski i rady dla trenera Franciszka Smudy.",
+   "tags": [
+    "euro 2012",
+    "smuda",
+    "mecz",
+    "typowanie"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Truskawki i dacza",
+   "summary_1_sentence": "Rozmowa o truskawkach na mecz i o słowie 'dacza', które Karol poznał w Szwecji.",
+   "tags": [
+    "truskawki",
+    "dacza",
+    "język",
+    "szwecja"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Szwecja i obraz Zlatana",
+   "summary_1_sentence": "Żarty o szwedzkiej reprezentacji i o obrazie 'Stopy Zlatana' namalowanym rzekomo przez samego piłkarza.",
+   "tags": [
+    "szwecja",
+    "zlatan",
+    "obraz",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Pozew przeciwko Nutelli",
+   "summary_1_sentence": "Amerykanki wygrały proces z Ferrero, bo reklama Nutelli sugerowała pełnowartościowy posiłek, a Nutella musiała wypłacać odszkodowania.",
+   "tags": [
+    "nutella",
+    "usa",
+    "proces",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Reklama Heja i Skype",
+   "summary_1_sentence": "Krytyka reklamy komunikatora Hej, który podaje Skype'a jako działającego tylko w wi-fi, choć działa też przez 3G.",
+   "tags": [
+    "hej",
+    "skype",
+    "reklama",
+    "3g"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Activia i reklamy",
+   "summary_1_sentence": "Wspomnienie o prezenterce z reklamy Activii i żarty o tym, co zamiast jogurtu można reklamować.",
+   "tags": [
+    "activia",
+    "reklama",
+    "jogurt",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Rosjanie w Warszawie i bilet z Allegro",
+   "summary_1_sentence": "Uwagi o marszu Rosjan ulicami Warszawy oraz historia biletu kupionego na Allegro z odbiorem po meczu.",
+   "tags": [
+    "rosja",
+    "warszawa",
+    "allegro",
+    "bilet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Franciszek Smuda",
+  "Zlatan Ibrahimović",
+  "Jerzy Dudek",
+  "Euzebiusz Smolarek",
+  "Marek Citko"
+ ],
+ "running_jokes": [
+  "Typowanie wyników jako jasnowidze",
+  "Stopy Zlatana",
+  "Pierwszy mecz o otwarcie, drugi o wszystko, trzeci o honor"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Toż to sama czekolada, przecież mogłam ich równie dobrze karmić czekoladą."
+  },
+  {
+   "start_seconds": 391,
+   "text": "Pierwszy mecz jest o otwarcie, drugi o wszystko, trzeci o honor."
+  },
+  {
+   "start_seconds": 437,
+   "text": "W opisie aukcji było napisane: do odbioru po meczu."
+  }
+ ]
+}

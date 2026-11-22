@@ -1,0 +1,82 @@
+{
+ "id": "fcw0sK8vePI",
+ "title": "Hacele - LS #570",
+ "date": "2013-05-03",
+ "duration": 406,
+ "summary": "Prowadzący wspominają dziecięce zabawy, w tym picie Sprite'a z kieliszka, i próbują sobie przypomnieć grę w hacele z końskich podków. Potem żartują o spadku liczby użytkowników Facebooka w Stanach i wracają do hacel, czytając opis z Wikipedii.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Wstęp i dziecięce zabawy",
+   "summary_1_sentence": "Zaczynają od skeczu, po czym wspominają podstawówkę i Sprite'a pitego z kieliszka.",
+   "tags": [
+    "dzieciństwo",
+    "podstawówka",
+    "sprite",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Hacele i słoneczko",
+   "summary_1_sentence": "Ustalają, że nikt z nich nie grał w słoneczko, i próbują opisać metalowe klocki z wycinkami.",
+   "tags": [
+    "hacele",
+    "słoneczko",
+    "gry podwórkowe",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Facebook traci użytkowników",
+   "summary_1_sentence": "Komentują informację o odejściu milionów użytkowników z Facebooka w Stanach i żartują, gdzie będą pokazywać zdjęcia.",
+   "tags": [
+    "facebook",
+    "użytkownicy",
+    "internet",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Etymologia hacel z Wikipedii",
+   "summary_1_sentence": "Czytają, że hacel to element podkowy i że gra polegała na podrzucaniu i łapaniu pięciu elementów.",
+   "tags": [
+    "hacele",
+    "wikipedia",
+    "podkowy",
+    "refleks"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Łapanie raków i ryb",
+   "summary_1_sentence": "Dygresja o tym, jak dzieci łapały raki w rzece i ryby gołymi rękami.",
+   "tags": [
+    "raki",
+    "ryby",
+    "dzieciństwo",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radek Liszewski"
+ ],
+ "running_jokes": [
+  "Hacele jako klocki z końskich podków",
+  "Dzieci z gołymi dupami na wsi",
+  "Pytanie o słoneczko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 89,
+   "text": "Hacele to są takie metalowe klocki z wycinkami."
+  },
+  {
+   "start_seconds": 270,
+   "text": "Etymon nazwy gry to hacel, czyli element podków końskich."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "aGhMKHwvFko",
+ "title": "Starcie MAZUREK - WIPLER w Kanale Zero",
+ "date": "2025-02-10",
+ "duration": 803,
+ "summary": "Prowadzący komentują starcie Roberta Mazurka z Przemysławem Wiplerem w Kanale Zero, w którym rozmówcy wypytują się o wspólne picie alkoholu. Sami wspominają własne imprezy, analizują mowę ciała polityka, a potem rozmawiają o wywiadach autoryzowanych, pożarze domu znanego twórcy i mailach od widzów, w tym o telewizorze z Wielunia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kto z kim pił alkohol",
+   "summary_1_sentence": "Prowadzący zaczynają od serii pytań o to, w jakich lokalach i na jakich imprezach pili razem, wspominając paletę Tyskiego i House of Beer.",
+   "tags": [
+    "alkohol",
+    "imprezy",
+    "wspomnienia",
+    "tyskie"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Wino na Chłodnej i wywiad dla Rzeczpospolitej",
+   "summary_1_sentence": "Z klipu wynika, że Mazurek i Wipler wspominają wspólne wino oraz wywiad, z którego część wypowiedzi została wycięta.",
+   "tags": [
+    "wino",
+    "wywiad",
+    "mazurek",
+    "wipler",
+    "rzeczpospolita"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Mowa ciała Wiplera i Mazurka",
+   "summary_1_sentence": "Karol i Włodek oceniają, kto wypada pewniej w starciu, i żartują o rozpoznawaniu kłamstwa po gestach oraz o lupusie.",
+   "tags": [
+    "mowa ciała",
+    "wipler",
+    "kłamstwo",
+    "lupus"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "Skandik w Gdańsku i inne wspólne imprezy",
+   "summary_1_sentence": "Prowadzący przypominają sobie libację w hotelu Scandic i pytają widzów, czy pamiętają knajpy, w których z nimi pili.",
+   "tags": [
+    "gdańsk",
+    "hotel",
+    "libacja",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 374,
+   "title": "Autoryzacja wywiadów i dziennikarstwo Mazurka",
+   "summary_1_sentence": "Rozmowa o tym, czy Mazurek robi jeszcze prawdziwe dziennikarstwo, i o problemie autoryzowania wywiadów pisanych.",
+   "tags": [
+    "dziennikarstwo",
+    "autoryzacja",
+    "kanał zero",
+    "mazurek"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Wywiad dla Pressa i wyjazd do Teksasu",
+   "summary_1_sentence": "Wspominają własny wywiad do Pressa, który kosztował ich wiele nerwów, i żartują o bilecie do Austin za 20 dolarów.",
+   "tags": [
+    "press",
+    "wywiad",
+    "teksas",
+    "austin"
+   ]
+  },
+  {
+   "start_seconds": 480,
+   "title": "Pożar domu, MacBook i Kendrick Lamar",
+   "summary_1_sentence": "Dyskusja o twórcy, któremu spłonął dom, i o tym, czy bogaty celebryta może mówić, że jest z ludu, z odniesieniem do Kendricka Lamara i Compton.",
+   "tags": [
+    "pożar",
+    "celebryci",
+    "kendrick lamar",
+    "compton",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 652,
+   "title": "Zdjęcie z pierwszego komercyjnego eventu",
+   "summary_1_sentence": "Widzowie przysłali zdjęcie z Dni Mechanika, pierwszego płatnego eventu prowadzonego przez Karola i Włodka.",
+   "tags": [
+    "maile",
+    "event",
+    "wspomnienia",
+    "politechnika"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Telewizor LG z Wielunia i Konfederacja",
+   "summary_1_sentence": "Mail ze screenshotem ogłoszenia o telewizorze prowadzi do żartów o Braunie i Cejrowskim w polityce.",
+   "tags": [
+    "maile",
+    "telewizor",
+    "braun",
+    "cejrowski",
+    "konfederacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Mazurek",
+  "Przemysław Wipler",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paweł Nowak",
+  "Jan Śpiewak",
+  "Kendrick Lamar",
+  "Drake",
+  "Grzegorz Braun",
+  "Wojciech Cejrowski"
+ ],
+ "running_jokes": [
+  "wymienianie wszystkich knajp i okazji, w których wspólnie pili alkohol",
+  "lupus jako odpowiedź na wszystko (żart z Doktora House'a)",
+  "nudny kolega płacący za wino i kolację"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Dostaliśmy paletę Tyskiego, strasznie dużo. Wypiliśmy przez całe wakacje."
+  },
+  {
+   "start_seconds": 242,
+   "text": "Ja rozjeżdżam gości, nie goście mnie."
+  },
+  {
+   "start_seconds": 2880,
+   "text": "Pójdziemy na wino i kolację, rachunek jak kolega przyszedł."
+  }
+ ]
+}

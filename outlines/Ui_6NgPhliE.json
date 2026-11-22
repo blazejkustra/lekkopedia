@@ -1,0 +1,118 @@
+{
+ "id": "Ui_6NgPhliE",
+ "title": "Czytamy, ale nie rozumiemy",
+ "date": "2026-01-19",
+ "duration": 929,
+ "summary": "Włodek wspomina scenę z Marcinem Dańcem, a prowadzący żartują z łacińskiego \"Durex Lex\" i komentarzy o Złotych Globach. Główny temat to raport OECD o umiejętnościach czytania Polaków, który zamienia się w dyskusję o czytaniu książek. Odcinek kończy się żartami z urodzinowych prezentów i deklaracją, że czytelnictwo jest realnym problemem.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Reality show i początek tygodnia",
+   "summary_1_sentence": "Luźny wstęp o koszulkach, siłowni i tym, że LS jest trochę reality show.",
+   "tags": [
+    "wstęp",
+    "siłownia",
+    "reality tv",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Trauma z Marcinem Dańcem",
+   "summary_1_sentence": "Włodek opowiada o imprezie, na której zapowiedział Marcina Dańca z widowni, a ten mocno przedłużył występ.",
+   "tags": [
+    "marcin daniec",
+    "impreza",
+    "prowadzenie",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Durex Lex",
+   "summary_1_sentence": "Pomyłka przy łacińskiej sentencji \"dura lex, sed lex\" zamienia się w żarty o reklamie prezerwatyw.",
+   "tags": [
+    "łacina",
+    "durex",
+    "żarty",
+    "social media"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Złote Globy i filmy",
+   "summary_1_sentence": "Rozmowa o ceremonii, serialu \"Task\" i nagrodach dla \"One Battle After Another\" oraz Paula Thomasa Andersona.",
+   "tags": [
+    "złote globy",
+    "film",
+    "serial",
+    "pta",
+    "nagrody"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Blue Monday i raport OECD o czytaniu",
+   "summary_1_sentence": "Omawiają dane o analfabetyzmie funkcjonalnym w Polsce i o tym, jak trudno się porozumieć mimo umiejętności czytania.",
+   "tags": [
+    "oecd",
+    "czytanie",
+    "analfabetyzm funkcjonalny",
+    "statystyki",
+    "blue monday"
+   ]
+  },
+  {
+   "start_seconds": 762,
+   "title": "Ile książek przeczytali prowadzący",
+   "summary_1_sentence": "Rozmawiają o niedokończonych książkach i o poradniku biznesowym Radical Candor.",
+   "tags": [
+    "książki",
+    "czytelnictwo",
+    "poradniki",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 813,
+   "title": "Prezenty urodzinowe i czytelnictwo",
+   "summary_1_sentence": "Żartują z urodzinowego prezentu z Britney Spears, a potem podsumowują, że czytelnictwo jest realnym problemem.",
+   "tags": [
+    "prezenty",
+    "britney spears",
+    "czytelnictwo",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin Daniec",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paul Thomas Anderson",
+  "Rafał Ziemkiewicz",
+  "Britney Spears",
+  "Radek"
+ ],
+ "running_jokes": [
+  "Marcin Daniec jako trauma Włodka",
+  "Durex Lex zamiast Dura Lex",
+  "Radiohead jako muzyka dla inteligentnych",
+  "Włodek nie przeczytał ze zrozumieniem artykułu o czytaniu ze zrozumieniem",
+  "Podział, kto jest Włodkiem, a kto Karolem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 319,
+   "text": "Durex Lex to brzmi trochę jak hasło z reklamy prezerwatyw, a nie łacina."
+  },
+  {
+   "start_seconds": 684,
+   "text": "Na pewno mniej czytania. Czytanie jest dla tych inteligencików."
+  },
+  {
+   "start_seconds": 736,
+   "text": "Przeczytałeś ten artykuł o tym, że Polacy nie potrafią czytać ze zrozumieniem. I nie przeczytałeś go ze zrozumieniem."
+  }
+ ]
+}

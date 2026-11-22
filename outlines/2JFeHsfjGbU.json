@@ -1,0 +1,147 @@
+{
+ "id": "2JFeHsfjGbU",
+ "title": "Co lata nad naszymi głowami?",
+ "date": "2026-02-10",
+ "duration": 866,
+ "summary": "Odcinek zaczyna się od szpagatu i zgadywania, czy zdjęcie lasu jest prawdziwe, a potem wraca do ulubionego tematu, czyli Alfy Romeo, i do tego, że żarty z marki zwiększają jej popularność. Najdłuższa część dotyczy przemytu papierosów balonami przez granicę z Białorusią. Kończą rozpakowywaniem prezentów od widzów, w tym albumu zespołu Octo Tanker.",
+ "topics": [
+  {
+   "start_seconds": 15,
+   "title": "Szpagat i giętkość",
+   "summary_1_sentence": "Prowadzący żartują z szpagatu i z tego, po co się rozciągać.",
+   "tags": [
+    "szpagat",
+    "sprawność",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 68,
+   "title": "Prawdziwe zdjęcie lasu i Seattle",
+   "summary_1_sentence": "Zgadują, czy zdjęcie lasu deszczowego jest prawdziwe, i wspominają podróż do Kanady.",
+   "tags": [
+    "zdjęcie",
+    "las",
+    "seattle",
+    "kanada",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 172,
+   "title": "Alfa Romeo wraca",
+   "summary_1_sentence": "Czytają komentarze widzów, którzy dzięki programowi kupują Alfę, i śmieją się z efektu własnych żartów.",
+   "tags": [
+    "alfa romeo",
+    "komentarze",
+    "niezawodność",
+    "żarty",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 304,
+   "title": "Latające papierosy i kreatywność",
+   "summary_1_sentence": "Włodek zapowiada temat balonów z papierosami, a prowadzący żartują o kreatywności i muzyce z Guardians of the Galaxy.",
+   "tags": [
+    "papierosy",
+    "kreatywność",
+    "żarty",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "Playlista Zuckerberga",
+   "summary_1_sentence": "Komentują playlistę, którą Mark Zuckerberg udostępnił jako muzykę do kodowania Facebooka.",
+   "tags": [
+    "zuckerberg",
+    "playlista",
+    "muzyka",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 433,
+   "title": "Przemyt papierosów balonami",
+   "summary_1_sentence": "Straż Graniczna rozbiła grupę przerzucającą papierosy z Białorusi balonami meteorologicznymi z GPS.",
+   "tags": [
+    "przemyt",
+    "balony",
+    "papierosy",
+    "straż graniczna",
+    "białoruś"
+   ]
+  },
+  {
+   "start_seconds": 588,
+   "title": "Rozpakowywanie prezentów",
+   "summary_1_sentence": "Otwierają paczkę od widzów ze słoikami i albumem Octo Tanker oraz komiksem zespołu.",
+   "tags": [
+    "prezenty",
+    "octo tanker",
+    "winyl",
+    "komiks",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 725,
+   "title": "Siłownia i CD",
+   "summary_1_sentence": "Czytają komentarze o Włodku na siłowni i żartują o płytach CD zamiast iPoda.",
+   "tags": [
+    "siłownia",
+    "cd",
+    "żarty",
+    "steve jobs",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 783,
+   "title": "Cisza jako akcent",
+   "summary_1_sentence": "Kończą odcinek rozważaniem o ciszy w muzyce i o odpalaniu zimą samochodu typu Alfa.",
+   "tags": [
+    "cisza",
+    "muzyka",
+    "zakończenie",
+    "alfa romeo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mark Zuckerberg",
+  "Wojciech Kardyś",
+  "Andrzej Sapkowski",
+  "Sun Tzu",
+  "Wojciech Cejrowski",
+  "Steve Jobs",
+  "Karolina P.",
+  "Marcin Głąbowski",
+  "Rafał Bielski",
+  "Tomasz Krymski"
+ ],
+ "running_jokes": [
+  "Alfa Romeo",
+  "Sun Tzu jako źródło cytatów",
+  "Ten, kto często zmienia zdanie, ma rację",
+  "Siłownia Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 277,
+   "text": "Ten, kto często zmienia zdanie, ten często ma rację."
+  },
+  {
+   "start_seconds": 304,
+   "text": "Latające papierosy przejęły granicę."
+  },
+  {
+   "start_seconds": 810,
+   "text": "Cisza jest najmocniejszym akcentem w muzyce."
+  }
+ ]
+}

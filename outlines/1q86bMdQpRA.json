@@ -1,0 +1,105 @@
+{
+ "id": "1q86bMdQpRA",
+ "title": "Uber Berlin - LS #907",
+ "date": "2014-08-19",
+ "duration": 585,
+ "summary": "Prowadzący dyskutują o zablokowaniu aplikacji Uber w Berlinie, tłumacząc najpierw, na czym polega usługa. Włodek i Karol spierają się o konkurencję, regulacje i standard usług taksówkowych, używając przykładu taniego chleba. Pod koniec wspominają o wejściu Ubera do Warszawy i krakowskich przewozach osób z ochroną.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp off the record",
+   "summary_1_sentence": "Żarty z mikrofonu i nagrywania na początku odcinka.",
+   "tags": [
+    "wstęp",
+    "mikrofon",
+    "żarty",
+    "kamera"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Berlin blokuje Ubera",
+   "summary_1_sentence": "Wprowadzenie do tematu zakazu Ubera w Berlinie i żarty o geografii.",
+   "tags": [
+    "uber",
+    "berlin",
+    "zakaz",
+    "aplikacje"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Czym jest Uber",
+   "summary_1_sentence": "Wyjaśnienie, że Uber to aplikacja łącząca kierowców prywatnych z pasażerami, podobna do BlaBlaCar w mniejszej skali.",
+   "tags": [
+    "uber",
+    "blablacar",
+    "taksówki",
+    "aplikacje"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Korporacje taksówkowe i standard",
+   "summary_1_sentence": "Spór o to, czy droższe korporacje gwarantują jakość, bezpieczeństwo i odzyskanie rzeczy zostawionych w aucie.",
+   "tags": [
+    "taksówki",
+    "jakość",
+    "korporacje",
+    "regulacje"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Przykład z chlebem",
+   "summary_1_sentence": "Włodek tłumaczy na przykładzie taniego chleba, dlaczego sama cena nie powinna regulować rynku.",
+   "tags": [
+    "konkurencja",
+    "rynek",
+    "chleb",
+    "regulacje"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Los taksówkarzy",
+   "summary_1_sentence": "Rozmowa o tym, że Uber odbiera rynek zwykłym taksówkarzom, a jednocześnie powiększa cały rynek przewozów.",
+   "tags": [
+    "taksówkarze",
+    "rynek",
+    "uber",
+    "transport"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Uber w Warszawie i przewozy z ochroną",
+   "summary_1_sentence": "Zapowiedź otwarcia siedziby Ubera w Warszawie i anegdota o przewozie osób reklamującym się jako ochrona.",
+   "tags": [
+    "warszawa",
+    "przewozy",
+    "ochrona",
+    "kraków"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Korwin-Mikke"
+ ],
+ "running_jokes": [
+  "Berlin w Czechach",
+  "Przewóz osób z ochroną i maczetą w Krakowie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 54,
+   "text": "Zacznijmy od łatwiejszego. Gdzie jest Berlin? Berlin jest w Czechach."
+  },
+  {
+   "start_seconds": 504,
+   "text": "Jak jedziemy i ktoś nas zaatakuje, to nas będzie chronił?"
+  }
+ ]
+}

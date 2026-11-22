@@ -1,0 +1,140 @@
+{
+ "id": "9pGK5QM7pZM",
+ "title": "Po***ało ich do reszty?",
+ "date": "2025-04-29",
+ "duration": 897,
+ "summary": "Odcinek zaczyna się od zmiany w regulaminie Oskarów, która zobowiązuje jurorów do obejrzenia wszystkich nominowanych filmów, i od wspomnień o kontrowersyjnych zwycięzcach. Potem Włodek czyta maile widzów o Całunie Turyńskim i spór przechodzi w rozmowę o dowodach na istnienie Boga. Dalej pojawiają się maile o znaku pokoju w kościele i o tym, że widzowie czerpią wiedzę o świecie z programu, a na koniec krótki wątek wyborów prezydenckich.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowy regulamin Oskarów",
+   "summary_1_sentence": "Akademia Filmowa wprowadza od 98. gali obowiązek obejrzenia wszystkich nominowanych filmów, a prowadzący żartują o Harveyu Weinsteinie i screenerach.",
+   "tags": [
+    "oskary",
+    "akademia filmowa",
+    "regulamin",
+    "weinstein",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Niezasłużeni zdobywcy Oskara",
+   "summary_1_sentence": "Wspominają Zakochanego Szekspira i Crash jako filmy, które dostały Oskara kosztem lepszych konkurentów.",
+   "tags": [
+    "zakochany szekspir",
+    "crash",
+    "oskary",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Gdyby LSA miało taki regulamin",
+   "summary_1_sentence": "Wyobrażają sobie, że program musiałby czytać wszystkie tematy i że ktoś wymusiłby na nich takie zasady.",
+   "tags": [
+    "lsa",
+    "regulamin",
+    "żarty",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Wardęga i maile o Całunie Turyńskim",
+   "summary_1_sentence": "Włodek prostuje wypowiedź o Sylwestrze Wardędze i czyta mail z dowodami za autentycznością Całunu, a Karol tłumaczy, czemu sam szuka jednego solidnego dowodu.",
+   "tags": [
+    "całun turyński",
+    "wardęga",
+    "wiara",
+    "maile widzów",
+    "dowody"
+   ]
+  },
+  {
+   "start_seconds": 566,
+   "title": "Film z Banderasem o szkielecie Jezusa",
+   "summary_1_sentence": "Przypominają film o księdzu wysłanym do Jerozolimy i o tym, co by się stało, gdyby odnaleziono ciało Chrystusa, oraz o tym, czy dowody pomagają w wierze.",
+   "tags": [
+    "antonio banderas",
+    "film",
+    "wiara",
+    "dowody",
+    "jezus"
+   ]
+  },
+  {
+   "start_seconds": 697,
+   "title": "Znak pokoju w kościele",
+   "summary_1_sentence": "Czytają mail widzki o stresie introwertyka przy podawaniu ręki i dopowiadają, że kiwnięcie głową po pandemii bywa ulgą.",
+   "tags": [
+    "kościół",
+    "znak pokoju",
+    "introwertyk",
+    "maile widzów"
+   ]
+  },
+  {
+   "start_seconds": 802,
+   "title": "Widzowie o tym, skąd czerpią newsy",
+   "summary_1_sentence": "Mama czterolatka pisze, że dowiaduje się o świecie z LSA, a prowadzący zapowiadają, że będą mówić także o rzeczach, które wszyscy podobno już znają.",
+   "tags": [
+    "widzowie",
+    "maile",
+    "newsy",
+    "oblivion",
+    "macierzyństwo"
+   ]
+  },
+  {
+   "start_seconds": 856,
+   "title": "Wybory i pożegnanie",
+   "summary_1_sentence": "Krótko komentują notowania Nawrockiego i Trzaskowskiego, żartują o koronacji bractwa kurkowego i żegnają się parodiami prezenterek.",
+   "tags": [
+    "wybory",
+    "nawrocki",
+    "trzaskowski",
+    "bractwo kurkowe",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Harvey Weinstein",
+  "Christopher Nolan",
+  "Sylwester Wardęga",
+  "Maciej (autor maila)",
+  "Zbigniew Treppa",
+  "Bruno Barberis",
+  "Antonio Banderas",
+  "Dan Brown",
+  "Albert Einstein",
+  "Justyna (widzka)",
+  "Andrzej Duda",
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Grażyna Szapołowska",
+  "Bożena Rogalska",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Zakochany Szekspir jako symbol niezasłużonego Oskara",
+  "„Harvey dzwonił co roku”",
+  "Absurdalne dowody na autentyczność Całunu (jeden na 200 miliardów ukrzyżowań)",
+  "Pożegnanie jako Szapołowska i Rogalska"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 386,
+   "text": "Nie potrzeba 100 000, będzie jeden dowód, który obala moją teorię. Jeden dobry."
+  },
+  {
+   "start_seconds": 514,
+   "text": "Na 200 miliardów hipotetycznych ukrzyżowań mógł istnieć tylko jeden człowiek o takich cechach jak Jezus Chrystus."
+  },
+  {
+   "start_seconds": 646,
+   "text": "Wszystko, co potrzebujemy, żeby uwierzyć w Boga, już mamy."
+  }
+ ]
+}

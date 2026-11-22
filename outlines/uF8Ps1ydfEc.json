@@ -1,0 +1,136 @@
+{
+ "id": "uF8Ps1ydfEc",
+ "title": "Życie przed czterdziestką",
+ "date": "2026-10-13",
+ "duration": 880,
+ "summary": "Odcinek zaczyna się od żartów o tym, że prowadzący są już czterdziestolatkami, którzy oglądają filmy na raty i zasypiają przed telewizorem. Dalej omawiają film „Lalka”, Terminatora, konferencję Apple i fragment z Steve'em Jobsem o Siri. Na końcu przechodzą do maila o różnicach cen w sieciówkach, czyli „klastrach”.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ekstradycja i życie przed czterdziestką",
+   "summary_1_sentence": "Prowadzący żartują, że oglądają filmy na raty, i że zachowują się jak seniorzy.",
+   "tags": [
+    "ekstradycja",
+    "wiek",
+    "oglądanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 37,
+   "title": "Skecz o wizycie u lekarza i Audi",
+   "summary_1_sentence": "Wizyta u lekarza przechodzi w żarty o Audi A4 Multitronic, które kiedyś miał Karol, i o audiarzach.",
+   "tags": [
+    "skecz",
+    "audi",
+    "lekarz",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 171,
+   "title": "Film „Lalka”",
+   "summary_1_sentence": "Włodek chwali ekranizację „Lalki” za to, że jest po prostu filmem bez dopisywania do niego tezy.",
+   "tags": [
+    "lalka",
+    "film",
+    "kino",
+    "ekranizacja"
+   ]
+  },
+  {
+   "start_seconds": 277,
+   "title": "Poranne żarty i myśli o sensie",
+   "summary_1_sentence": "Rozmowa o porannych przemyśleniach przechodzi w żart o stolcu i to, co robi się rano.",
+   "tags": [
+    "żarty",
+    "ranek",
+    "ołdziarz"
+   ]
+  },
+  {
+   "start_seconds": 331,
+   "title": "Telewizor w sypialni",
+   "summary_1_sentence": "Prowadzący opowiadają, jak zasypiają przy włączonym telewizorze i co o tym myślą ich partnerki.",
+   "tags": [
+    "telewizor",
+    "sen",
+    "sypialnia",
+    "małżeństwo"
+   ]
+  },
+  {
+   "start_seconds": 389,
+   "title": "Terminator: jedynka kontra dwójka",
+   "summary_1_sentence": "Włodek i Karol spierają się, czy lepszy jest pierwszy czy drugi Terminator.",
+   "tags": [
+    "terminator",
+    "kino",
+    "filmy",
+    "sequel"
+   ]
+  },
+  {
+   "start_seconds": 497,
+   "title": "Konferencja Apple i pomysł z Siri",
+   "summary_1_sentence": "Prowadzący zastanawiają się, co Apple pokaże na konferencji, a Karol przedstawia hot take o tym, jak wyglądałoby AI, gdyby Steve Jobs żył.",
+   "tags": [
+    "apple",
+    "siri",
+    "steve jobs",
+    "ai",
+    "konferencja"
+   ]
+  },
+  {
+   "start_seconds": 686,
+   "title": "Ceny w sieciówkach i klastry",
+   "summary_1_sentence": "Czytają maila o tym, że sieci gastronomiczne różnicują ceny według lokalizacji, i zastanawiają się, czy to prawda w Polsce.",
+   "tags": [
+    "ceny",
+    "mcdonald's",
+    "klastry",
+    "gastronomia"
+   ]
+  },
+  {
+   "start_seconds": 817,
+   "title": "Zakończenie i opad",
+   "summary_1_sentence": "Odcinek kończy się żartami o tym, co się opuszcza po czterdziestce, i podziękowaniami dla patronów.",
+   "tags": [
+    "zakończenie",
+    "patroni",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Natalia",
+  "Mati",
+  "Kacper",
+  "Steve Jobs",
+  "Jean-Claude Van Damme",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Dziś sam jestem dziadkiem",
+  "Audiarz",
+  "Znana postać, postać znana"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Ten program to jest oddział geriatryczny."
+  },
+  {
+   "start_seconds": 502,
+   "text": "Ja zawsze będę team jedynka. Jedynka jest OG."
+  },
+  {
+   "start_seconds": 814,
+   "text": "No ale opadł. No ale kochasz mnie jeszcze?"
+  }
+ ]
+}

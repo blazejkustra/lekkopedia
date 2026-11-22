@@ -1,0 +1,129 @@
+{
+ "id": "CKQD70jJrdQ",
+ "title": "Ten robot przyrządzi Ci najlepszą parówę",
+ "date": "2026-06-16",
+ "duration": 866,
+ "summary": "Prowadzący zaczynają od żartów o panelach dyskusyjnych, a potem oglądają robota, który robi hot dogi w Żabce, i wspominają pierwszy polski sklep internetowy z 1997 roku. Dłuższy wątek dotyczy Krzysztofa Stanowskiego, afery z pizzą z krewetkami i stawek VAT. Odcinek kończy się dyskusją o tym, jak działa VAT w gastronomii.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Panele dyskusyjne i telefon Karola",
+   "summary_1_sentence": "Żartobliwa rozmowa o grupie ministrantów, stosunku do paneli dyskusyjnych i udziale Karola w panelu.",
+   "tags": [
+    "panele",
+    "żarty",
+    "wstęp",
+    "ministranci"
+   ]
+  },
+  {
+   "start_seconds": 69,
+   "title": "Robot robiący hot dogi",
+   "summary_1_sentence": "Prowadzący oglądają film z robotem, który składa hot dogi, i śmieją się, gdy maszyna się myli.",
+   "tags": [
+    "robot",
+    "hot dog",
+    "żabka",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 199,
+   "title": "Reklamacja za parówkę",
+   "summary_1_sentence": "Karol odgrywa scenkę reklamacji parówki, której robot nie wydał.",
+   "tags": [
+    "scenka",
+    "reklamacja",
+    "parówka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 251,
+   "title": "Hot dogi ze stacji i z Żabki",
+   "summary_1_sentence": "Rozmowa o tym, czy prowadzący jedli kiedyś hot dogi w Żabce i na stacjach paliw.",
+   "tags": [
+    "jedzenie",
+    "żabka",
+    "stacje paliw",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Pierwszy polski sklep internetowy",
+   "summary_1_sentence": "Oglądanie materiału o warszawskim sklepie internetowym z 1997 roku i porównywanie cen koszulek z dzisiejszymi.",
+   "tags": [
+    "e-commerce",
+    "1997",
+    "internet",
+    "ceny",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 458,
+   "title": "Stanowski i afera z pizzą z krewetkami",
+   "summary_1_sentence": "Spór o to, czy warto zajmować się Krzysztofem Stanowskim, i o wpis Piotrka Juszczyka w sprawie urzędniczki skarbowej.",
+   "tags": [
+    "stanowski",
+    "afera",
+    "internet",
+    "algorytmy",
+    "vat"
+   ]
+  },
+  {
+   "start_seconds": 641,
+   "title": "Mail o aucie Włodka",
+   "summary_1_sentence": "Widz Adrian pisze o tylnej kanapie w nowym aucie Włodka, a prowadzący żartują o bezpieczeństwie i pasach.",
+   "tags": [
+    "maile",
+    "samochód",
+    "włodek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 693,
+   "title": "Stawki VAT na pizzę i pączki",
+   "summary_1_sentence": "Prowadzący próbują zrozumieć, jak działa VAT, gdy produkty z różnych stawek trafiają do jednej potrawy.",
+   "tags": [
+    "vat",
+    "pizza",
+    "pączki",
+    "gastronomia",
+    "podatki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krzysztof Stanowski",
+  "Piotrek Juszczyk",
+  "Janusz Korwin-Mikke",
+  "Adrian",
+  "Ola"
+ ],
+ "running_jokes": [
+  "„Ja jestem na nie z panelami”",
+  "Aluzje seksualne przy parówce",
+  "„Wybrałem przemoc”",
+  "Batożenie urzędników, którzy dają wyższe stawki VAT"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 148,
+   "text": "No dużo aluzji, dużo aluzji seksualnych mi się tutaj przychodzi na raz."
+  },
+  {
+   "start_seconds": 278,
+   "text": "Nie, nie miałem jeszcze nic ciepłego w ustach dzisiaj."
+  },
+  {
+   "start_seconds": 847,
+   "text": "Wybrałem przemoc."
+  }
+ ]
+}

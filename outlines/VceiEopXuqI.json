@@ -1,0 +1,53 @@
+{
+ "id": "VceiEopXuqI",
+ "title": "Lekko Stronniczy - WOŚP + Wszystko",
+ "date": "2012-01-05",
+ "duration": 147,
+ "summary": "Krótki odcinek specjalny o dwóch aplikacjach na iPhone'a. Pierwsza to oficjalna aplikacja Wielkiej Orkiestry Świątecznej Pomocy z grami odblokowywanymi kodami z puszek, druga to zaktualizowana aplikacja \"Wszystko\" z odcinkami Lekko Stronniczych. Obie powstały z krakowskim studiem Cocolab.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Aplikacja WOŚP",
+   "summary_1_sentence": "Oficjalna aplikacja Orkiestry zawiera cztery gry odblokowywane kodami z puszek wolontariuszy oraz licznik zebranych pieniędzy.",
+   "tags": [
+    "wośp",
+    "aplikacja",
+    "iphone",
+    "gry",
+    "cocolab"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Aktualizacja aplikacji \"Wszystko\"",
+   "summary_1_sentence": "Nowa wersja z grafiką pod retinę, powiadomieniami push i zakładką odcinków specjalnych czeka na akceptację w App Store.",
+   "tags": [
+    "aplikacja",
+    "app store",
+    "retina",
+    "odcinki"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Podsumowanie i życzenia",
+   "summary_1_sentence": "Prowadzący streszczają obie aplikacje i dziękują Cocolabowi.",
+   "tags": [
+    "podsumowanie",
+    "cocolab",
+    "wośp"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Jest to jedyna oficjalna prawdziwa aplikacja."
+  }
+ ]
+}

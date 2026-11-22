@@ -1,0 +1,117 @@
+{
+ "id": "ugeFI8jM5T0",
+ "title": "Nie jesteśmy tacy sami - Lekko Stronniczy 1916",
+ "date": "2023-02-06",
+ "duration": 958,
+ "summary": "Włodek i Karol zaczynają od różowych okularów i słonecznej Warszawy, wspominają upadek podczas biegania w Krakowie i omawiają krakowskiego pasjonata Japonii, który zaatakował kuzyna kataną. Potem jest o Tomexie, wizycie u dentysty i przeprosinach za pomyłkę w sprawie torebki Fendi. Na koniec mail Basi o robocie dostarczającym jedzenie w Katowicach.",
+ "topics": [
+  {
+   "start_seconds": 27,
+   "title": "Różowe okulary i słoneczna Warszawa",
+   "summary_1_sentence": "Karol tłumaczy, dlaczego nosi okulary w środku, bo po raz pierwszy od dawna w Warszawie świeci słońce.",
+   "tags": [
+    "warszawa",
+    "okulary",
+    "pogoda",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 117,
+   "title": "Życie w Warszawie i upadek na biegu w Krakowie",
+   "summary_1_sentence": "Karol broni życia w dużym mieście i opowiada, jak potknął się o kołpak podczas biegania nad Wisłą.",
+   "tags": [
+    "warszawa",
+    "kraków",
+    "bieganie",
+    "upadek"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Krakowski samuraj z katan",
+   "summary_1_sentence": "Prowadzący omawiają sprawę mężczyzny, który według kodeksu Bushido zaatakował kuzyna kataną i dostał wyrok, a sąd odmówił zwrotu miecza.",
+   "tags": [
+    "kraków",
+    "katana",
+    "bushido",
+    "sąd",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 461,
+   "title": "Tomex i ubiór jak Dawid Podsiadło",
+   "summary_1_sentence": "Wspominają targowisko Tomex i porównują swój styl ubierania do wyglądu Dawida Podsiadły.",
+   "tags": [
+    "tomex",
+    "moda",
+    "podsiadło",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 564,
+   "title": "Wizyta u dentysty",
+   "summary_1_sentence": "Karol chwali panią dentystkę i opowiada o czyszczeniu zębów z dwuznacznymi skojarzeniami.",
+   "tags": [
+    "dentysta",
+    "zęby",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 643,
+   "title": "Przeprosiny za Fendi i rozmowa o markach torebek",
+   "summary_1_sentence": "Prowadzący przyznają, że marka Fendi istnieje, i rozmawiają o cenach torebek oraz upadku wizerunku Michaela Korsa.",
+   "tags": [
+    "fendi",
+    "torebki",
+    "moda",
+    "michael kors",
+    "przeprosiny"
+   ]
+  },
+  {
+   "start_seconds": 851,
+   "title": "Mail Basi: robot Pasibusa w Katowicach",
+   "summary_1_sentence": "Basia pisze o robocie dostarczającym jedzenie, który jeździł po Katowicach, a prowadzący przypominają o wizycie w TV Trwam.",
+   "tags": [
+    "roboty",
+    "katowice",
+    "pasibus",
+    "tv trwam",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Dawid Podsiadło",
+  "Robert (krakowski samuraj)",
+  "Konrad",
+  "Michael Kors",
+  "Ola",
+  "Basia"
+ ],
+ "running_jokes": [
+  "torebka Fendi z bursztynu, w tym syfie chodzą najbogatsi ludzie",
+  "występ w TV Trwam w niedzielę",
+  "Tomex i spodnie z giełdy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 407,
+   "text": "Prawdziwy samuraj okazuje miłosierdzie."
+  },
+  {
+   "start_seconds": 538,
+   "text": "Czym ten człowiek jest lepszy ode mnie, szczerze?"
+  },
+  {
+   "start_seconds": 904,
+   "text": "Bardzo mi przykro, człowieku."
+  }
+ ]
+}

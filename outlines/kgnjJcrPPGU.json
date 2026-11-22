@@ -1,0 +1,137 @@
+{
+ "id": "kgnjJcrPPGU",
+ "title": "Oceniamy SZCZERZE swój wygląd. Urodę swoją - Lekko Stronniczy 1683",
+ "date": "2022-03-16",
+ "duration": 1106,
+ "summary": "Prowadzący zaczynają od siłowni i rutyny dnia z psem, potem narzekają na klatkaż 24/25 w HBO Max. Główna część to szczera ocena własnej urody w świetle badań i efektu Dunninga-Krugera, po czym zahaczają o Makłowicza, poprawność języka i dziurawą elewację w Poznaniu.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Siłownia i sauna",
+   "summary_1_sentence": "Żarty o odwołanych treningach i o tym, czy mężczyźni mogą siedzieć w saunie w majtkach.",
+   "tags": [
+    "siłownia",
+    "sauna",
+    "żart",
+    "męskość"
+   ]
+  },
+  {
+   "start_seconds": 164,
+   "title": "Dzień z psem i karma w Kongu",
+   "summary_1_sentence": "Karol opisuje swój dzień z psem, w tym karmienie z mrożonej gumowej zabawki.",
+   "tags": [
+    "pies",
+    "rutyna",
+    "karma",
+    "kong"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Film z Denzelem Washingtonem",
+   "summary_1_sentence": "Omawiają słaby, kanciasty film kryminalny z Denzelem Washingtonem i Jaredem Leto.",
+   "tags": [
+    "film",
+    "denzel washington",
+    "jared leto",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "HBO Max i klatkaż 24/25",
+   "summary_1_sentence": "Narzekają, że amerykańskie filmy w serwisie skaczą co sekundę przez konwersję 24 na 25 klatek.",
+   "tags": [
+    "hbo max",
+    "klatki",
+    "telewizja",
+    "technikalia"
+   ]
+  },
+  {
+   "start_seconds": 456,
+   "title": "Czy umiemy ocenić własną urodę",
+   "summary_1_sentence": "Omawiają badanie, według którego ludzie nieatrakcyjni zawyżają ocenę siebie, a atrakcyjni zaniżają.",
+   "tags": [
+    "uroda",
+    "badania",
+    "atrakcyjność",
+    "samoocena"
+   ]
+  },
+  {
+   "start_seconds": 618,
+   "title": "Efekt Dunninga-Krugera",
+   "summary_1_sentence": "Porównują samoocenę urody do krzywej Dunninga-Krugera i oceniają własne wyglądy na dziesięciopunktowej skali.",
+   "tags": [
+    "dunning-kruger",
+    "skala",
+    "samoocena",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 746,
+   "title": "Kto jest atrakcyjny",
+   "summary_1_sentence": "Oceniają urodę Remigiusza Mroza, Marcina Prokopa i Iana Somerhaldera.",
+   "tags": [
+    "celebryci",
+    "uroda",
+    "mróz",
+    "prokop"
+   ]
+  },
+  {
+   "start_seconds": 885,
+   "title": "Robert Makłowicz ideałem męskiego piękna",
+   "summary_1_sentence": "Żartobliwie ogłaszają Makłowicza ideałem urody, a potem rozmawiają o \"na Ukrainie\" i \"w Ukrainie\".",
+   "tags": [
+    "makłowicz",
+    "język",
+    "ukraina",
+    "miodek"
+   ]
+  },
+  {
+   "start_seconds": 964,
+   "title": "Elewacja w Poznaniu",
+   "summary_1_sentence": "Czytają mail o spółdzielni, która po miesiącach zabezpieczyła odpadającą elewację w pięć minut.",
+   "tags": [
+    "poznań",
+    "spółdzielnia",
+    "elewacja",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Denzel Washington",
+  "Jared Leto",
+  "Remigiusz Mróz",
+  "Marcin Prokop",
+  "Ian Somerhalder",
+  "Robert Makłowicz",
+  "Jerzy Bralczyk",
+  "Jan Miodek",
+  "David Dunning",
+  "Justin Kruger"
+ ],
+ "running_jokes": [
+  "Kontrola jakości ocen urody przez widzów w komentarzach.",
+  "Robert Makłowicz jako ideał męskiego piękna.",
+  "Zrzędzenie na techniczne wady streamingu."
+ ],
+ "quotes": [
+  {
+   "start_seconds": 746,
+   "text": "Ja uważam, że Remigiusz Mróz nie jest jakoś super atrakcyjny, jest normalny."
+  },
+  {
+   "start_seconds": 885,
+   "text": "Robert Makłowicz to jest Polska, w której chcę żyć. W jednej ręce lampka wina."
+  }
+ ]
+}

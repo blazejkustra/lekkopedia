@@ -1,0 +1,106 @@
+{
+ "id": "kopnRwV7p9A",
+ "title": "Z tym 5G jest gorzej niż myśleliśmy",
+ "date": "2025-05-22",
+ "duration": 876,
+ "summary": "Odcinek poświęcony mailom od widzów: prowadzący czytają panikarski post o tym, że 5G zabija ludzi, oraz otwierają paczkę od zespołu Koniec Listopada. Poza tym rozmawiają o dzieciach bawiących się w rodziców, starej duszy i znów o kamperach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Maile i dziecięce zabawy w rodziców",
+   "summary_1_sentence": "Zapowiedź skrzynki mailowej i anegdota o dzieciach, które bawią się w prowadzących.",
+   "tags": [
+    "maile",
+    "dzieci",
+    "rodzina",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 72,
+   "title": "Stara dusza i młoda dusza",
+   "summary_1_sentence": "Prowadzący spierają się, który z nich ma starą duszę, i wspominają kampery.",
+   "tags": [
+    "stara dusza",
+    "żarty",
+    "kampery",
+    "charakter"
+   ]
+  },
+  {
+   "start_seconds": 152,
+   "title": "Post o 5G zabijającym dzieci",
+   "summary_1_sentence": "Czytają dramatyczny post o szkodliwym promieniowaniu 5G i komentują jego niekonsekwencje.",
+   "tags": [
+    "5G",
+    "teorie spiskowe",
+    "promieniowanie",
+    "maile",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 465,
+   "title": "Paczka od zespołu Koniec Listopada",
+   "summary_1_sentence": "Rozpakowują paczkę z płytą, koszulką i słodyczami od zespołu Koniec Listopada, który prosi o wsparcie i opisuje swój sen.",
+   "tags": [
+    "paczka",
+    "muzyka",
+    "zespół",
+    "słodycze"
+   ]
+  },
+  {
+   "start_seconds": 682,
+   "title": "Bombonierka, kubki i pendrive",
+   "summary_1_sentence": "Oglądają słodycze i drobne prezenty od widzów, między innymi pendrive i kubeczki.",
+   "tags": [
+    "prezenty",
+    "słodycze",
+    "pendrive",
+    "fani"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Znowu kamper i muzyka od zespołów",
+   "summary_1_sentence": "Włodek mówi o kamperze wynajmowanym innym, a prowadzący słuchają fragmentów utworów od zespołu Trackstone.",
+   "tags": [
+    "kampery",
+    "Trackstone",
+    "muzyka",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sara",
+  "Adam Szustak",
+  "Grzegorz Hermanowicz",
+  "Igor",
+  "Nina",
+  "Monika",
+  "Malcolm XD"
+ ],
+ "running_jokes": [
+  "kampery wracające w każdej rozmowie",
+  "marcepanowe Mercy jako znak nienawiści",
+  "anteny 5G i pozorne niekonsekwencje spisku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Różni się od 4G, 3G, 2G, tak jak dźwięk skrzypiących drzwi różni się od krzyku w ciemnym lesie."
+  },
+  {
+   "start_seconds": 465,
+   "text": "Koszuleczka jest zajebongo."
+  },
+  {
+   "start_seconds": 752,
+   "text": "Shit. Here we go again. A co ty na to? Jakbyśmy wyruszyli w podróż kamperem?"
+  }
+ ]
+}

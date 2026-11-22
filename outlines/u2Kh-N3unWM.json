@@ -1,0 +1,88 @@
+{
+ "id": "u2Kh-N3unWM",
+ "title": "Prywatność - LS #707",
+ "date": "2013-11-12",
+ "duration": 250,
+ "summary": "Odcinek zaczyna się parodią poradnika o prowadzeniu programu, po czym przechodzi do prywatności. Prowadzący rozmawiają o zaklejaniu kamerek w laptopach, o możliwości zdalnego podglądania przez spyware i o tym, czy dioda w MacBooku naprawdę chroni użytkowników.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Poradnik dla prezenterów",
+   "summary_1_sentence": "Parodiują film instruktażowy o chemii między prowadzącymi i kosztach produkcji.",
+   "tags": [
+    "parodia",
+    "poradnik",
+    "prowadzący"
+   ]
+  },
+  {
+   "start_seconds": 36,
+   "title": "Czy zasłaniasz kamerkę?",
+   "summary_1_sentence": "Wprowadzają temat zasłaniania kamerek i opisują przypadek kobiety, której kamerka poruszała się sama.",
+   "tags": [
+    "prywatność",
+    "kamerka",
+    "spyware",
+    "laptop"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Opinia eksperta z Niebezpiecznika",
+   "summary_1_sentence": "Powołują się na Piotra Koniecznego, który potwierdza, że podglądanie przez kamerkę jest możliwe.",
+   "tags": [
+    "niebezpiecznik",
+    "bezpieczeństwo",
+    "ekspert",
+    "kamera"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Informatyk i komunikat o zepsutej kamerce",
+   "summary_1_sentence": "Przypominają historię informatyka, który podglądał kobiety, wmawiając im, że kamerka naprawi się w parze.",
+   "tags": [
+    "historia",
+    "spyware",
+    "kobiety",
+    "przestępstwo"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Dioda w MacBooku",
+   "summary_1_sentence": "Dyskutują, czy dioda w MacBooku zapobiega ukrytemu włączeniu kamery i co z innymi laptopami.",
+   "tags": [
+    "macbook",
+    "dioda",
+    "apple",
+    "hardware"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Kończą odcinek, polecając Do kina z recenzją dwóch filmów, i apelują o ochronę danych.",
+   "tags": [
+    "pożegnanie",
+    "do kina",
+    "dane"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Piotr Konieczny"
+ ],
+ "running_jokes": [
+  "Nokia 3310 jako rozwiązanie wszystkich problemów z kamerką",
+  "zaklejone kamery podczas pożegnania"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 90,
+   "text": "A jak będę musiał zrobić zdjęcie, kupujemy Nokię 3310."
+  }
+ ]
+}

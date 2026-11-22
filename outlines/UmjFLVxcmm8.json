@@ -1,0 +1,116 @@
+{
+ "id": "UmjFLVxcmm8",
+ "title": "Wielka bitwa Allegro vs InPost",
+ "date": "2025-10-08",
+ "duration": 1075,
+ "summary": "Odcinek biznesowy o rywalizacji InPostu z Allegro i planach Rafała Brzoski dotyczących zakupów autonomicznych z AI. Potem prowadzący rozmawiają o pszczołach przy paczkomacie, trudnych testach olimpiady z angielskiego i chińskim kleju do kości, a kończą wspomnieniami z dzieciństwa.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Antystresowa zabawka i wstęp",
+   "summary_1_sentence": "Odcinek zaczyna się od zabawy gnieciuchem w kształcie ramenu i jamnika.",
+   "tags": [
+    "zabawka",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Wojna InPostu z Allegro",
+   "summary_1_sentence": "Prowadzący omawiają zapowiedź wejścia InPostu na rynek e-commerce od 1 stycznia 2026.",
+   "tags": [
+    "InPost",
+    "Allegro",
+    "e-commerce",
+    "Brzoska",
+    "paczkomaty"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Algorytmy AI i zakupy autonomiczne",
+   "summary_1_sentence": "Dyskusja o wizji Brzoski, według której algorytm AI sam wybierze sklep i cenę, oraz o odmiennym stanowisku prezesa Allegro.",
+   "tags": [
+    "AI",
+    "algorytm",
+    "Brzoska",
+    "Allegro",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 422,
+   "title": "Pszczoły przy paczkomacie",
+   "summary_1_sentence": "Komentarz do interwencji straży pożarnej w Tęczynku, gdzie z uszkodzonej paczki wyciekł miód.",
+   "tags": [
+    "pszczoły",
+    "paczkomat",
+    "straż pożarna",
+    "miód"
+   ]
+  },
+  {
+   "start_seconds": 549,
+   "title": "Olimpiada z angielskiego",
+   "summary_1_sentence": "Włodek i Karol kłócą się, czy trudne testy olimpijskie naprawdę mierzą znajomość języka.",
+   "tags": [
+    "angielski",
+    "olimpiada",
+    "testy",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 783,
+   "title": "Chiński klej do kości",
+   "summary_1_sentence": "Omówienie wynalazku Bone-02, który ma w kilka minut zrastać złamane kości.",
+   "tags": [
+    "medycyna",
+    "Chiny",
+    "kości",
+    "klej"
+   ]
+  },
+  {
+   "start_seconds": 856,
+   "title": "Złamania i wspomnienia z dzieciństwa",
+   "summary_1_sentence": "Opowieści o złamanym obojczyku, upadku z huśtawki i dziecięcych lękach, zakończone refleksją o życiu jako przejażdżce.",
+   "tags": [
+    "dzieciństwo",
+    "złamania",
+    "wspomnienia",
+    "Bill Hicks"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał Brzoska",
+  "Marcin Kuśmierz",
+  "Bill Hicks",
+  "Jurek",
+  "Steve Jobs"
+ ],
+ "running_jokes": [
+  "Włodek jako konsultant firmy Infakt",
+  "Ciekawe po kogo jedzie karetka",
+  "Karol, który nie wygrywa olimpiad",
+  "Mów głośniej chłopcze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 464,
+   "text": "To jest olimpiada, nie musisz na nią iść."
+  },
+  {
+   "start_seconds": 947,
+   "text": "Myślałem, że mam raka."
+  },
+  {
+   "start_seconds": 1013,
+   "text": "To jest tylko przejażdżka."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "vr7bmacbfl4",
+ "title": "Co mówią: KELNERZY - Lekko Stronniczy 1776",
+ "date": "2022-07-25",
+ "duration": 907,
+ "summary": "Poniedziałkowy odcinek zaczyna się od problemów technicznych i żartów o oglądaniu LS przed sądem, po czym rozmowa schodzi na oszczędzanie Polaków i drogie restauracje. Największą częścią jest żart o kelnerskim \"No pewnie, że tak\" oraz maile widzów, w tym o Dżemie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowy układ planu i drobne kłótnie",
+   "summary_1_sentence": "Prowadzący narzekają na ustawienie mikrofonu i kamery.",
+   "tags": [
+    "intro",
+    "plan",
+    "mikrofon"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "LS przed sądem",
+   "summary_1_sentence": "Żartują o sędzim oglądającym LS i o autocenzurze.",
+   "tags": [
+    "sąd",
+    "cenzura",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Wyjazd na Spitsbergen",
+   "summary_1_sentence": "Opowiadają o nagrywaniu odcinków z wyjazdu i o namiocie z Dawidem Myśliwcem.",
+   "tags": [
+    "spitsbergen",
+    "dawid",
+    "namiot"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Polacy oszczędzają",
+   "summary_1_sentence": "Omawiają dane o zamiennikach, tańszych zakupach i rezygnacjach z drobnych przyjemności.",
+   "tags": [
+    "oszczędzanie",
+    "ceny",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 441,
+   "title": "Telefony i wesele",
+   "summary_1_sentence": "Włodek i Karol kłócą się o to, kto dzwonił do kogo w czasie wesela.",
+   "tags": [
+    "telefon",
+    "wesele",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 569,
+   "title": "Jedzenie z fast foodu i drogie restauracje",
+   "summary_1_sentence": "Rozmawiają o tym, że za dobrą obsługę warto zapłacić bardziej niż za samo jedzenie.",
+   "tags": [
+    "jedzenie",
+    "restauracje",
+    "obsługa"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Kelner mówi \"No pewnie, że tak\"",
+   "summary_1_sentence": "Parodiują kelnerów, którzy każdy wybór klienta nazywają najlepszym.",
+   "tags": [
+    "kelner",
+    "parodia",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 713,
+   "title": "Maile widzów",
+   "summary_1_sentence": "Czytają o zwrocie \"dają czadu nadal\" oraz list Sary o koncercie Dżemu.",
+   "tags": [
+    "maile",
+    "dżem",
+    "tauron arena"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dawid Myśliwiec",
+  "Monika",
+  "Sara",
+  "Kinga",
+  "wujek Władek"
+ ],
+ "running_jokes": [
+  "Kelnerskie \"No pewnie, że tak\"",
+  "Dają czadu nadal",
+  "Oszczędzanie Karola na papierze toaletowym",
+  "Spór o dzwonienie do ludzi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 660,
+   "text": "No pewnie, że tak, to najlepszy wybór."
+  },
+  {
+   "start_seconds": 767,
+   "text": "Dają czadu nadal."
+  },
+  {
+   "start_seconds": 897,
+   "text": "Pamiętajcie, że i wy wszyscy jesteście lekko stronniczy."
+  }
+ ]
+}

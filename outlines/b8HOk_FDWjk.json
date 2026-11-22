@@ -1,0 +1,100 @@
+{
+ "id": "b8HOk_FDWjk",
+ "title": "Komu przeszkadza Dino na Wilanowie?",
+ "date": "2025-09-05",
+ "duration": 976,
+ "summary": "W odcinku montowanym przez Matiego prowadzący komentują lot z wymiotującym pasażerem, film z ulicznym wywiadem o szczęściu, protest przeciwko Dino na Wilanowie i w Białych Błotach oraz kałużę na placu Defilad. Rozmawiają też o nowym filmie Taco Hemingwaya, krytykując jego treść, i o przeprowadzce do nowego domu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Lot z Manchesteru do Abu Dhabi",
+   "summary_1_sentence": "Karol opowiada o pasażerze, który wymiotował 30 razy podczas sześciogodzinnego lotu po zjedzeniu kanapki z jajkiem i makaronu.",
+   "tags": [
+    "lot",
+    "etihad",
+    "zatrucie",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "Spadek AdSense i wywiad na ulicy",
+   "summary_1_sentence": "Prowadzący żartują ze spadku przychodu z AdSense i oglądają ulicznego rozmówcę mówiącego o szczęściu i miłości.",
+   "tags": [
+    "adsense",
+    "wywiad",
+    "szczęście",
+    "miłość"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Dino na Wilanowie i w Białych Błotach",
+   "summary_1_sentence": "Omawiają protesty mieszkańców Wilanowa i Białych Błot przeciwko budowie sklepu Dino.",
+   "tags": [
+    "dino",
+    "wilanów",
+    "białe błota",
+    "protest",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 543,
+   "title": "Kałuża na placu Defilad",
+   "summary_1_sentence": "Rozmawiają o słynnej kałuży na placu przy Muzeum Sztuki Nowoczesnej i porównują ją z podobnym rozwiązaniem w Bordeaux.",
+   "tags": [
+    "kałuża",
+    "plac defilad",
+    "warszawa",
+    "bordeaux"
+   ]
+  },
+  {
+   "start_seconds": 648,
+   "title": "Nowy film Taco Hemingwaya",
+   "summary_1_sentence": "Włodek tłumaczy, dlaczego polubił krytyczny post o filmie Selfmade, i rozmawia z Karolem o kondycji polskiego rapu.",
+   "tags": [
+    "taco hemingway",
+    "selfmade",
+    "rap",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 854,
+   "title": "Przeprowadzka i meble",
+   "summary_1_sentence": "Karol zapowiada przeprowadzkę do nowego domu, możliwość nagrywania LS w pustym domu i prosi widzów o historie ze stolarzami.",
+   "tags": [
+    "przeprowadzka",
+    "meble",
+    "stolarz",
+    "maile"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mati",
+  "Taco Hemingway",
+  "Quebonafide"
+ ],
+ "running_jokes": [
+  "Mati montuje odcinek",
+  "Alfa Romeo i jej niezawodność",
+  "Karoluj do mnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2255,
+   "text": "Pasażer wymiotował 30 razy podczas sześciogodzinnego lotu."
+  },
+  {
+   "start_seconds": 2255,
+   "text": "Ja już mam fotowoltaikę w domu."
+  },
+  {
+   "start_seconds": 2255,
+   "text": "Dino z Wilanowa stało się wiralem."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "uEnN8modIxk",
+ "title": "Czy kubek z papieżem obraża?",
+ "date": "2024-12-05",
+ "duration": 888,
+ "summary": "Odcinek zaczyna się żartem o kubku z papieżem i pytaniem, czy to obraza uczuć religijnych. Dalej prowadzący omawiają najpopularniejsze hasła internetowe, grant OpenAI na badania moralności AI, zmiany w internecie od czasów początków YouTube oraz swoją niechęć do dzwonienia. Na końcu czytają mail ze ścianki wspinaczkowej.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Kubek z papieżem",
+   "summary_1_sentence": "Żartobliwa dyskusja, czy kubek z pikselowym Janem Pawłem II obraża uczucia religijne, i dlaczego twarz jest żółta.",
+   "tags": [
+    "kubek",
+    "papież",
+    "jan paweł ii",
+    "żarty",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Najpopularniejsze hasła",
+   "summary_1_sentence": "Omawiają raport o najczęściej używanych hasłach, w którym wygrywa 123456, i o tym, jak firmy sprawdzają wycieki.",
+   "tags": [
+    "hasła",
+    "123456",
+    "bezpieczeństwo",
+    "raport"
+   ]
+  },
+  {
+   "start_seconds": 305,
+   "title": "OpenAI i moralność AI",
+   "summary_1_sentence": "Rozmawiają o grancie OpenAI dla uniwersytetu Duke na badania nad algorytmami wydającymi moralne osądy, na przykład w sprawie przeszczepów nerek.",
+   "tags": [
+    "openai",
+    "ai",
+    "moralność",
+    "duke",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 432,
+   "title": "Internet kiedyś i dziś",
+   "summary_1_sentence": "Wspominają początki YouTube, Facebooka i Naszej Klasy oraz obawiają się, że firmy AI zdobędą podobną władzę nad rzeczywistością.",
+   "tags": [
+    "social media",
+    "ai",
+    "youtube",
+    "facebook",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 538,
+   "title": "Pani Ewa Wojdyło",
+   "summary_1_sentence": "Podziwiają urodzoną w 1939 roku Ewę Wojdyło za otwartość na naukę i aktywność zawodową.",
+   "tags": [
+    "ewa wojdyło",
+    "wiek",
+    "nauka",
+    "podziw"
+   ]
+  },
+  {
+   "start_seconds": 590,
+   "title": "Superhuman i maile",
+   "summary_1_sentence": "Omawiają płatny program do poczty Superhuman, jego cennik i swoje podejście do maili.",
+   "tags": [
+    "superhuman",
+    "mail",
+    "cennik",
+    "produktywność"
+   ]
+  },
+  {
+   "start_seconds": 669,
+   "title": "Niechęć do dzwonienia i Zoom",
+   "summary_1_sentence": "Deklarują nienawiść do rozmów telefonicznych i narzekają na spotkania na Zoomie.",
+   "tags": [
+    "telefon",
+    "zoom",
+    "komunikacja",
+    "spotkania"
+   ]
+  },
+  {
+   "start_seconds": 748,
+   "title": "Mail ze ścianki wspinaczkowej",
+   "summary_1_sentence": "Pracownicy ścianki Spin opisują spotkanie z Włodkiem, a prowadzący żartują o swojej wspinaczce i o Aleksandrze Mirosław.",
+   "tags": [
+    "mail",
+    "spin",
+    "wspinaczka",
+    "aleksandra mirosław"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jan Paweł II",
+  "Donald Tusk",
+  "Mark Zuckerberg",
+  "Ewa Wojdyło",
+  "Aleksandra Mirosław",
+  "Wiktoria",
+  "Michał",
+  "Ola",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Kubek z papieżem w pikselach",
+  "Hasło 123456 i hasło „Polska”",
+  "Nienawiść do dzwonienia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 37,
+   "text": "Intencja używania tego kubeczka to przede wszystkim zrobienie dobrze moim kolegom."
+  },
+  {
+   "start_seconds": 669,
+   "text": "Spośród rzeczy, których nienawidzę, miałbym wymienić nazizm i dzwonienie do ludzi."
+  },
+  {
+   "start_seconds": 696,
+   "text": "Jeżeli żaden z tych powodów nie jest spełniony, SMS normalnie jak człowiek."
+  }
+ ]
+}

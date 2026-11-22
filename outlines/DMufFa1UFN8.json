@@ -1,0 +1,138 @@
+{
+ "id": "DMufFa1UFN8",
+ "title": "Detektyw Rutkowski powraca",
+ "date": "2026-10-20",
+ "duration": 1160,
+ "summary": "Odcinek zaczyna się od pamiątki z Wadowic, a potem Karol relacjonuje Włodkowi aferę wokół Michała Kołodziejczaka i angaż Krzysztofa Rutkowskiego. Prowadzący omawiają też pomysł testów narkotykowych w parlamentach, maile słuchaczy o numeracji torów i peronów oraz spotkanie Cejrowskiego z Wojewódzkim.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Pamiątka z Wadowic",
+   "summary_1_sentence": "Włodek pokazuje prezent z Wadowic związany z kremówką Jana Pawła II, co prowadzi do żartów o skandalach.",
+   "tags": [
+    "wadowice",
+    "jan paweł ii",
+    "kremówka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Afera Kołodziejczaka",
+   "summary_1_sentence": "Karol opowiada, co wiadomo z doniesień o oskarżeniach wobec Michała Kołodziejczaka, a Włodek dopytuje o szczegóły.",
+   "tags": [
+    "kołodziejczak",
+    "polityka",
+    "kanał zero",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Rutkowski wkracza do akcji",
+   "summary_1_sentence": "Żartują o tym, jak Krzysztof Rutkowski mógł wejść do sprawy, i zastanawiają się, kto ma lepszą skuteczność, on czy Jackowski.",
+   "tags": [
+    "rutkowski",
+    "detektyw",
+    "jackowski",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Jak sprawa trafiła do Kanału Zero",
+   "summary_1_sentence": "Odtwarzają fragment wywiadu opisującego, jak informacja trafiła do redakcji, i zastrzegają, że sami nie śledzili sprawy.",
+   "tags": [
+    "kanał zero",
+    "dziennikarstwo",
+    "dowody",
+    "kołodziejczak"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Testy narkotykowe w parlamentach",
+   "summary_1_sentence": "Omawiają węgierski pomysł niezapowiedzianych testów na alkohol i narkotyki oraz historię komiksu z Flintstonami narysowanego przez posła Fideszu.",
+   "tags": [
+    "węgry",
+    "testy",
+    "sejm",
+    "magyar",
+    "fidesz"
+   ]
+  },
+  {
+   "start_seconds": 546,
+   "title": "Numeracja torów i peronów PKP",
+   "summary_1_sentence": "Czytają dwa maile o zasadach numeracji torów i peronów, ale nadal ich nie rozumieją.",
+   "tags": [
+    "pkp",
+    "tory",
+    "perony",
+    "maile",
+    "kolej"
+   ]
+  },
+  {
+   "start_seconds": 862,
+   "title": "Programiści i użytkownicy końcowi",
+   "summary_1_sentence": "Karol zauważa, że system sensowny dla pracowników kolei bywa niezrozumiały dla pasażerów, i porównuje to do projektowania w Apple.",
+   "tags": [
+    "ux",
+    "apple",
+    "programiści",
+    "kolej"
+   ]
+  },
+  {
+   "start_seconds": 889,
+   "title": "Cejrowski u Wojewódzkiego",
+   "summary_1_sentence": "Komentują spotkanie Cejrowskiego z Wojewódzkim i to, jak zmieniły się ich pozycje w mediach.",
+   "tags": [
+    "cejrowski",
+    "wojewódzki",
+    "podcast",
+    "popularność"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Kołodziejczak",
+  "Krzysztof Rutkowski",
+  "Krzysztof Jackowski",
+  "Donald Tusk",
+  "Jan Paweł II",
+  "Monia Krześniak",
+  "Stan",
+  "Péter Magyar",
+  "János Pócs",
+  "Wojciech Cejrowski",
+  "Kuba Wojewódzki",
+  "Piotr Kędzierski",
+  "Filip Chajzer",
+  "Mikołaj",
+  "Michał",
+  "Testo",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Włodek nie chce o tym wiedzieć, a jednocześnie trochę chce",
+  "Mariusz z IT, który jedyny wie, jak działa system",
+  "Prośby do Matiego o wyświetlenie obrazka lub grafiki",
+  "Rutkowski jako najbardziej medialny detektyw"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Dobra, tak się umawiamy. Oni przestają, ty przestałeś."
+  },
+  {
+   "start_seconds": 862,
+   "text": "Kiedy programiści programują coś z myślą o innych programistach, a nie o końcowych użytkownikach."
+  },
+  {
+   "start_seconds": 889,
+   "text": "Kuźwa Mariusz z IT wie jak to działa. Jak Mariusz będzie miał skręconą kostkę, firma leży."
+  }
+ ]
+}

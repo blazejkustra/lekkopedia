@@ -1,0 +1,100 @@
+{
+ "id": "h2dYHHpsZY0",
+ "title": "Teleturnieje Polskie - LS #776",
+ "date": "2014-02-17",
+ "duration": 339,
+ "summary": "Prowadzący zaczynają od nagłego wzrostu fanów z Turcji na fanpage'u, potem wspierają zespół Piotra Szumlasa i Kuby Zaborskiego. Główny temat to polskie teleturnieje, wspomnienia Marka Krukowskiego i zmiany w show z udziałem Radosława Kotarskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Fani z Turcji",
+   "summary_1_sentence": "Prowadzący żartują, że nagle polubiło ich tysiące Turków, i parodiują wywiad z tureckim fanem.",
+   "tags": [
+    "turcja",
+    "fanpage",
+    "facebook",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Wsparcie dla Szumlasa i Zaborskiego",
+   "summary_1_sentence": "Laureaci Must Be The Music chcą wydać płytę i borykają się z wytwórniami.",
+   "tags": [
+    "muzyka",
+    "piotr szumlas",
+    "kuba zaborski",
+    "płyta"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Wielka Gra i Marek Krukowski",
+   "summary_1_sentence": "Wspomnienie teleturnieju Wielka Gra i zawodowego uczestnika, który zarobił kilkaset tysięcy złotych.",
+   "tags": [
+    "teleturnieje",
+    "wielka gra",
+    "marek krukowski",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Radosław Kotarski w teleturnieju",
+   "summary_1_sentence": "Prowadzący parodiują prowadzącego teleturniej i żartują z Radosława Kotarskiego.",
+   "tags": [
+    "radosław kotarski",
+    "teleturnieje",
+    "parodia",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Kiedyś było lepiej",
+   "summary_1_sentence": "Karol i Włodek narzekają, że Milionerzy i castingi zastąpiły dawne eliminacje.",
+   "tags": [
+    "milionerzy",
+    "castingi",
+    "eliminacje",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Familiada",
+   "summary_1_sentence": "Rozmowa o Familiadzie i parodia absurdalnych odpowiedzi z pytań o zwierzęta.",
+   "tags": [
+    "familiada",
+    "krzysztof ibisz",
+    "pytania",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Piotr Szumlas",
+  "Kuba Zaborski",
+  "Marek Krukowski",
+  "Radosław Kotarski",
+  "Krzysztof Ibisz",
+  "Elżbieta Jaworowicz"
+ ],
+ "running_jokes": [
+  "Gwiazda Turcji",
+  "Radosław Kotarski i degradacja teleturniejów",
+  "Tablica Mendelejewa jako wygląd"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Pamiętaj, że rozmawiasz z prawdziwą gwiazdą Turcji."
+  },
+  {
+   "start_seconds": 183,
+   "text": "Ci potrzebują kogoś, kto nie wygląda jak odwrócona tablica Mendelejewa."
+  }
+ ]
+}

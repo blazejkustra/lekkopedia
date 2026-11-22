@@ -1,0 +1,116 @@
+{
+ "id": "njNzkRp7cKI",
+ "title": "GMO - LS #101",
+ "date": "2011-07-17",
+ "duration": 421,
+ "summary": "W odcinku gościnnie występuje Monika. Prowadzący omawiają ustawę o GMO w Polsce i żartują o genetycznie modyfikowanej żywności, apelu przeciwko niej i o dzieciach. Odcinek kończy zapowiedź rozdawania koszulek od Kapsel.pl.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Gościnnie Monika",
+   "summary_1_sentence": "Powitanie Moniki zamiast Karoliny i piosenka lekko stronniczych.",
+   "tags": [
+    "Monika",
+    "intro",
+    "piosenka"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Pani Kasia w setnym odcinku",
+   "summary_1_sentence": "Wyjaśnienie, że w setnym odcinku wystąpiły dwie pani Kasie, i żart o skasowanych ścinkach.",
+   "tags": [
+    "pani Kasia",
+    "setny odcinek",
+    "ścinki"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "GMO i ustawa",
+   "summary_1_sentence": "Omówienie ustawy przegłosowanej przez posłów PO i PSL i żarty o jedzeniu w fast foodach.",
+   "tags": [
+    "GMO",
+    "ustawa",
+    "żywność",
+    "Sejm"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Czy GMO jest gorsze",
+   "summary_1_sentence": "Rozmowa o tym, czy GMO jest naprawdę szkodliwe, i o zakazach w innych krajach UE.",
+   "tags": [
+    "GMO",
+    "zdrowie",
+    "zakazy",
+    "Francja"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Apel przeciw GMO",
+   "summary_1_sentence": "Odczytanie apelu o brak zgody na GMO w Polsce i komentarz do niego.",
+   "tags": [
+    "apel",
+    "GMO",
+    "uprawy",
+    "korporacje"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Zalety dzieci",
+   "summary_1_sentence": "Żartobliwe wyliczanie, co dzieci mogą, a dorośli nie.",
+   "tags": [
+    "dzieci",
+    "rodzina",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "Dzień po egzaminie",
+   "summary_1_sentence": "Skecz o znajomej, która pisze na Facebooku, że egzamin był lajtowy.",
+   "tags": [
+    "egzamin",
+    "facebook",
+    "skecz",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 349,
+   "title": "Koszulki od Kapsel.pl",
+   "summary_1_sentence": "Zapowiedź rozdawania pięciu koszulek w środę o 19:00 na lekkostronniczy.tv.",
+   "tags": [
+    "Kapsel",
+    "koszulki",
+    "konkurs",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Monika",
+  "Karolina",
+  "pani Kasia",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Piąteczki z Moniką",
+  "Pani Kasia",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 238,
+   "text": "Dzieci są fajne, nie mają problemów, nie muszą płacić podatków."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Żeby życie miało smaczek, raz dziewczynka, raz chłopaczek."
+  }
+ ]
+}

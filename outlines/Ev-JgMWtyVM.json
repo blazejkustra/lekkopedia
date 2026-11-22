@@ -1,0 +1,96 @@
+{
+ "id": "Ev-JgMWtyVM",
+ "title": "Anonimowi w Google - LS #582",
+ "date": "2013-05-21",
+ "duration": 350,
+ "summary": "Odcinek zaczyna się pytaniem, jak wyglądałby świat bez Androida, a potem przechodzi do tragicznej historii mężczyzny, który skoczył z budynku na Grójeckiej. Prowadzący opowiadają też o sopelach lodu i relacjonują zarzuty byłego pracownika Google dotyczące podatków. Na koniec mówią o Tor mail i grupie Anonymous.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Świat bez Androida",
+   "summary_1_sentence": "Prowadzący zastanawiają się, jak wyglądałyby telefony, gdyby Google nie stworzył Androida.",
+   "tags": [
+    "Android",
+    "Google",
+    "telefony",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Buty Converse i pomyłki w sklepie",
+   "summary_1_sentence": "Skecz o zakupie butów kończy się dygresją o chińskich rączkach, które je robią.",
+   "tags": [
+    "skecz",
+    "buty",
+    "Converse",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Skok z siódmego piętra na Grójeckiej",
+   "summary_1_sentence": "Mężczyzna skoczył z budynku i spadł na przechodzącą kobietę, co prowadzi do gorzkich uwag o odpowiedzialności.",
+   "tags": [
+    "Warszawa",
+    "wypadek",
+    "tragedia",
+    "refleksja"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Sople w Krakowie",
+   "summary_1_sentence": "Wspominają niebezpieczeństwo spadających sopli i historię Karoliny na Floriańskiej.",
+   "tags": [
+    "sople",
+    "Kraków",
+    "zima",
+    "niebezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Były pracownik Google i podatki",
+   "summary_1_sentence": "Były pracownik twierdzi, że ma 100000 maili dowodzących nieetycznych praktyk podatkowych Google przez Irlandię i raje podatkowe.",
+   "tags": [
+    "Google",
+    "podatki",
+    "Irlandia",
+    "raje podatkowe"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Tor mail i Anonymous",
+   "summary_1_sentence": "Rozmawiają o bezpiecznej poczcie Tor mail i o akcjach Anonymous.",
+   "tags": [
+    "Tor",
+    "Anonymous",
+    "hakerzy",
+    "prywatność"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karolina",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Android i telefony",
+  "Wyspy Dziewicze, na których nie ma dziewic",
+  "Tor mail od Anonymous",
+  "sople na Floriańskiej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Jak już skaczesz, to przynajmniej zobacz, czy ktoś nie idzie."
+  },
+  {
+   "start_seconds": 211,
+   "text": "Wyspy Dziewicze podejrzanie brzmią."
+  }
+ ]
+}

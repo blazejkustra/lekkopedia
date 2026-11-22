@@ -1,0 +1,96 @@
+{
+ "id": "DxALGuPeyjs",
+ "title": "Wielki Dyskurs - LS #350",
+ "date": "2012-06-29",
+ "duration": 479,
+ "summary": "Odcinek stylizowany jest na dyskurs dwóch intelektualistów i parodiuje trudne słownictwo. Prowadzący rozmawiają o modzie na Michela Foucaulta, o numinosum Rudolfa Otto i o nauce angielskiego na uczelniach. Kończą wspomnieniami o studiach i zapowiedzią niedzielnego piwa.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Parodia dyskursu",
+   "summary_1_sentence": "Włodek i Karol zaczynają od zdań pełnych wzniosłych terminów, żeby zaprezentować dyskurs dwóch intelektualistów.",
+   "tags": [
+    "parodia",
+    "dyskurs",
+    "słownictwo",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Moda na Foucaulta",
+   "summary_1_sentence": "Rozmowa o artykule o modzie na Michela Foucaulta i o tym, że trudne słowa służą do imponowania w knajpach.",
+   "tags": [
+    "foucault",
+    "filozofia",
+    "moda",
+    "książki"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Filozofia i Rudolf Otto",
+   "summary_1_sentence": "Karol i Włodek rozmawiają o studiowaniu filozofii i o pojęciu numinosum z książki Rudolfa Otto.",
+   "tags": [
+    "filozofia",
+    "rudolf otto",
+    "numinosum",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Angielski na uczelniach",
+   "summary_1_sentence": "Dyskusja o liście studentów Politechniki Rzeszowskiej narzekających na zbyt małą liczbę godzin angielskiego.",
+   "tags": [
+    "angielski",
+    "studia",
+    "uczelnia",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Studenckie opowieści",
+   "summary_1_sentence": "Anegdoty o grupach uciekających z zajęć i o profesorach, którzy nie lubią kabli.",
+   "tags": [
+    "studia",
+    "zajęcia",
+    "anegdota",
+    "profesorowie"
+   ]
+  },
+  {
+   "start_seconds": 369,
+   "title": "Języki na studiach",
+   "summary_1_sentence": "Wspomnienia o japońskim, łacinie i ściągach, a potem zapowiedź piwa i pożegnanie przed weekendem.",
+   "tags": [
+    "japoński",
+    "łacina",
+    "ściągi",
+    "piwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michel Foucault",
+  "Rudolf Otto",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Parodiowanie pseudointelektualnego słownictwa",
+  "Przypominanie o niedzielnym piwie LS"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 57,
+   "text": "Żeby zabłysnąć jasno niczym Gwiazda Polarna, trzeba mieć odpowiednie słownictwo."
+  },
+  {
+   "start_seconds": 137,
+   "text": "Z filozofią jest tak, że na dobrą sprawę w ogóle nie przydaje się w życiu."
+  }
+ ]
+}

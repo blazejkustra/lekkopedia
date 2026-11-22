@@ -1,0 +1,120 @@
+{
+ "id": "tQwY_XKpEwM",
+ "title": "Jesteśmy parą",
+ "date": "2024-04-03",
+ "duration": 789,
+ "summary": "W odcinku prowadzący żartują, że widzowie biorą ich za parę, po czym omawiają strajk warszawskich taksówkarzy i stawkę 3 zł za kilometr. Dalej Wilanów, apartamenty zamienione na lokale i ulica Rukoli, a na koniec quiz muzyczny o Ericu Claptonie i rozmowa o filmach z 1991 roku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czy jesteśmy parą?",
+   "summary_1_sentence": "Prowadzący opowiadają, że część widzów uważa ich za parę, i wspominają pomyłki w przedstawianiu się.",
+   "tags": [
+    "intro",
+    "para",
+    "widzowie",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Strajk taksówkarzy",
+   "summary_1_sentence": "Rozmowa o strajku warszawskich taksówkarzy i o stawce 3 zł za kilometr, której nie zmieniano od 22 lat, oraz o pytaniu, czy Rafał Trzaskowski wiedział.",
+   "tags": [
+    "taksówkarze",
+    "strajk",
+    "warszawa",
+    "trzaskowski",
+    "stawki"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Wielki Post",
+   "summary_1_sentence": "Krótka wymiana zdań o tym, czy da się zjeść obiad bez mięsa i o czekoladzie w Wielkim Poście.",
+   "tags": [
+    "wielki post",
+    "jedzenie",
+    "czekolada"
+   ]
+  },
+  {
+   "start_seconds": 339,
+   "title": "Wilanów i ulica Rukoli",
+   "summary_1_sentence": "Żarty o Miasteczku Wilanów, o zamianie apartamentów na lokale i o zmianie nazwy ulicy z Rzeżuchowej na Rukoli.",
+   "tags": [
+    "wilanów",
+    "rukola",
+    "warszawa",
+    "apartamenty"
+   ]
+  },
+  {
+   "start_seconds": 494,
+   "title": "Quiz o Ericu Claptonie",
+   "summary_1_sentence": "Karol zgaduje, czyja to gitara, a rozmowa schodzi na Tears in Heaven i smutną historię syna Claptona.",
+   "tags": [
+    "clapton",
+    "muzyka",
+    "tears in heaven",
+    "quiz"
+   ]
+  },
+  {
+   "start_seconds": 599,
+   "title": "Filmy i rok 1991",
+   "summary_1_sentence": "Dyskusja o Fear and Loathing in Las Vegas, Fisher Kingu, Milczeniu owiec i Terminatorze 2 oraz o roli Vala Kilmera jako Jima Morrisona.",
+   "tags": [
+    "filmy",
+    "1991",
+    "kilmer",
+    "hunter thompson"
+   ]
+  },
+  {
+   "start_seconds": 704,
+   "title": "Zapowiedź wymiany opon",
+   "summary_1_sentence": "Włodek zapowiada na jutro opowieść z zakładu wulkanizacyjnego, a prowadzący żartują o pogodzie i zimowych oponach.",
+   "tags": [
+    "opony",
+    "pogoda",
+    "zapowiedź",
+    "wulkanizacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał Trzaskowski",
+  "Pan Stanisław z Wrocławia",
+  "Eric Clapton",
+  "Bruce Springsteen",
+  "Hunter S. Thompson",
+  "Jeff Bridges",
+  "Val Kilmer",
+  "Jim Morrison",
+  "Ewelina",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Pan Stanisław z Wrocławia i jego taksówkarski strajk",
+  "Nagroda 5 ton melanżu za dowód, że Rafał Trzaskowski wiedział",
+  "Wiedział albo nie wiedział",
+  "Włodek i Karol jako para"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 182,
+   "text": "Jest nagroda 5 ton, jeśli ktoś udowodni, że Rafał Trzaskowski wiedział."
+  },
+  {
+   "start_seconds": 390,
+   "text": "Na Wilanowie my jemy rukolę, a wy jecie rzeżuchę."
+  },
+  {
+   "start_seconds": 524,
+   "text": "To może być oczywiście Eric Clapton, ale nie jestem do końca przekonany."
+  }
+ ]
+}

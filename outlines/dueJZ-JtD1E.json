@@ -1,0 +1,100 @@
+{
+ "id": "dueJZ-JtD1E",
+ "title": "Wakacyjny podryw - LS #118",
+ "date": "2011-08-10",
+ "duration": 414,
+ "summary": "Prowadzący rozmawiają o tym, jak wygląd wpływa na pracę i relacje, z żartami o brodzie i podnośnikach hydraulicznych. Potem przechodzą do wakacyjnego podrywu i marnych tekstów na plaży, łowienia ryb i muzyki z lat 70.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Ładne kobiety w pracy",
+   "summary_1_sentence": "Rozmowa o tym, jak uroda wpływa na życie zawodowe kobiet.",
+   "tags": [
+    "uroda",
+    "praca",
+    "kobiety",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Wygląd i broda",
+   "summary_1_sentence": "Dyskusja o tym, czy wygląd definiuje to, co robimy, wraz z żartami o brodzie Karola.",
+   "tags": [
+    "wygląd",
+    "broda",
+    "okulary",
+    "styl"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Przedstawicielka handlowa",
+   "summary_1_sentence": "Skecz o sprzedawczyni, która oferuje podnośniki hydrauliczne z rabatem.",
+   "tags": [
+    "skecz",
+    "podnośniki",
+    "sprzedaż",
+    "akwizytor"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Wakacyjny podryw",
+   "summary_1_sentence": "Prowadzący rozważają, czy istnieje skuteczna linijka na podryw, i podają przykłady tekstów na plażę.",
+   "tags": [
+    "podryw",
+    "wakacje",
+    "teksty",
+    "plaża"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Łowienie ryb",
+   "summary_1_sentence": "Karol i Włodek spierają się o sens wędkowania i hejtowanie rzeczy, których się nie przeżyło.",
+   "tags": [
+    "wędkowanie",
+    "ryby",
+    "hejt",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Muzyka z lat 70.",
+   "summary_1_sentence": "Grupa na Facebooku o chęci urodzenia się w latach 70., żeby przeżyć powstawanie dobrej muzyki.",
+   "tags": [
+    "muzyka",
+    "lata 70",
+    "nirvana",
+    "grupa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Golum"
+ ],
+ "running_jokes": [
+  "Brak brody",
+  "Podnośniki hydrauliczne",
+  "Linijka na podryw",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Jeżeli miałbym wybierać między tobą a Golumem, wybieram ciebie."
+  },
+  {
+   "start_seconds": 236,
+   "text": "Nie ma takiej linijki, która gwarantuje ci seks u każdej z dziewczyn."
+  },
+  {
+   "start_seconds": 366,
+   "text": "Chciałbym się urodzić w siedemdziesiątym, żeby przeżyć okres powstawania zajebistej muzyki."
+  }
+ ]
+}

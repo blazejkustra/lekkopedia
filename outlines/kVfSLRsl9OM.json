@@ -1,0 +1,121 @@
+{
+ "id": "kVfSLRsl9OM",
+ "title": "Mega fajne poidła dla koni w Zakopanem",
+ "date": "2026-11-18",
+ "duration": 992,
+ "summary": "Odcinek zaczyna się od ciastek w Intercity i herbatników petit beurre, po czym prowadzący przechodzą do najbardziej znanych ludzi z Niemiec. Główny temat to historia z Zakopanego, gdzie biznesmen postawił domki letniskowe, twierdząc, że to poidła dla koni. Dalej Karol pokazuje akustyczne obrazy z wełny i prezent urodzinowy, a na koniec rozmawiają o small talku i hotelu z termami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ciasteczka i skład petit beurre",
+   "summary_1_sentence": "Przy ciasteczkach z Intercity prowadzący sprawdzają, czy w herbatnikach petit beurre jest masło.",
+   "tags": [
+    "ciastka",
+    "intercity",
+    "petit beurre",
+    "skład"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Najsłynniejsi ludzie z Niemiec",
+   "summary_1_sentence": "Rozmowa o mapie najsłynniejszych ludzi z krajów schodzi na Niemców, piłkarzy i austriackiego malarza, a potem na ostrożność w żartach.",
+   "tags": [
+    "niemcy",
+    "ii wojna światowa",
+    "mapa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Poidła dla koni w Zakopanem",
+   "summary_1_sentence": "Quiz Włodka prowadzi do historii domków letniskowych na Bachledzkim Wierchu, które właściciel nazywał poidłami dla koni, i do tego, że sąd nakazał rozbiórkę, ale domki zmieniły właściciela.",
+   "tags": [
+    "zakopane",
+    "samowola budowlana",
+    "sąd",
+    "domki",
+    "poidła dla koni"
+   ]
+  },
+  {
+   "start_seconds": 466,
+   "title": "Hasz Atelier i obrazy akustyczne",
+   "summary_1_sentence": "Karol poleca obrazy z wełny Agaty z Hasz Atelier, które łączą sztukę z tłumieniem dźwięku.",
+   "tags": [
+    "hasz atelier",
+    "obrazy",
+    "akustyka",
+    "wełna",
+    "polecenie"
+   ]
+  },
+  {
+   "start_seconds": 570,
+   "title": "Obraz z widokiem na Leszczynę",
+   "summary_1_sentence": "Karol pokazuje prezent na 40. urodziny, czyli namalowany ze zdjęcia widok z balkonu rodzinnego domu w Leszczynie.",
+   "tags": [
+    "urodziny",
+    "prezent",
+    "leszczyna",
+    "obraz"
+   ]
+  },
+  {
+   "start_seconds": 724,
+   "title": "Klip Seinfelda i small talk",
+   "summary_1_sentence": "Po klipie z Jerrym Seinfeldem rozmawiają o lubieniu lub nielubieniu pogaduszek o niczym i o wizycie u znajomej z portretem Piłsudskiego.",
+   "tags": [
+    "seinfeld",
+    "small talk",
+    "rozmowy",
+    "piłsudski"
+   ]
+  },
+  {
+   "start_seconds": 890,
+   "title": "Hotel z termami w Zakopanem",
+   "summary_1_sentence": "Włodek narzeka, że hotel Aquarion zlikwidował pakiet bez limitu i teraz woli jeździć do hotelu na Słowacji.",
+   "tags": [
+    "hotel",
+    "termy",
+    "zakopane",
+    "słowacja",
+    "ceny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Martin Schmitt",
+  "Oliver Kahn",
+  "Szopen",
+  "Józef G-M",
+  "Agata",
+  "Mark Rothko",
+  "Jerry Seinfeld",
+  "Józef Piłsudski",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Poidła dla koni z dostępem do internetu i parkingiem",
+  "Austriacki malarz zamiast nazwiska",
+  "Karol nie mieszka w centrum"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 260,
+   "text": "Odpowiedź brzmi: poidła dla koni."
+  },
+  {
+   "start_seconds": 337,
+   "text": "Albo te konie są ze złota, albo te konie potrzebują kilku pokoi z dostępem do internetu."
+  },
+  {
+   "start_seconds": 63,
+   "text": "To jest tylko segway do tego, żeby przejść do Zakopanego."
+  }
+ ]
+}

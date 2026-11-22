@@ -1,0 +1,140 @@
+{
+ "id": "XjJCDqH6yYg",
+ "title": "Elon Musk ma chłopski rozum i jest super gościem - Lekko Stronniczy 1874",
+ "date": "2022-12-08",
+ "duration": 1147,
+ "summary": "Odcinek zaczyna się od nowej płyty Pezeta i zapowiedzi gości wywiadów, wśród nich Darii Zawiałow i Martyny Wojciechowskiej. Główna część to omówienie zasad pracy w Tesli, które przekazał Elon Musk, w wersji filmu Caseya, z komentarzem prowadzących o spotkaniach, statusach i narzędziach takich jak Jira i Trello. Na końcu czytają maile.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowa płyta Pezeta",
+   "summary_1_sentence": "Prowadzący słuchają intra z nowej płyty Pezeta i przeglądają listę najpopularniejszych albumów w sprzedaży.",
+   "tags": [
+    "pezet",
+    "muzyka",
+    "płyta",
+    "olx"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Zapowiedź gości wywiadów",
+   "summary_1_sentence": "Karol zdradza, że planuje wywiady z licznymi gośćmi, w tym Pezetem, Darią Zawiałow i Martyną Wojciechowską.",
+   "tags": [
+    "wywiady",
+    "goście",
+    "zapowiedź",
+    "radek kotarski"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Zasady pracy Elona Muska w Tesli",
+   "summary_1_sentence": "Omawiają wyciekły mail Elona Muska do pracowników Tesli i film Caseya, który go komentuje.",
+   "tags": [
+    "elon musk",
+    "tesla",
+    "praca",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Unikaj dużych spotkań",
+   "summary_1_sentence": "Dyskutują o pierwszej zasadzie, czyli o tym, ile osób to już za duże spotkanie i kiedy ludzie boją się zabierać głos.",
+   "tags": [
+    "spotkania",
+    "korporacja",
+    "efektywność",
+    "zespół"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Dojazdy do klientów i koszt zebrań",
+   "summary_1_sentence": "Wspominają wyjazdy do Warszawy na krótkie spotkania i liczą, ile kosztuje czas wielu osób na jednym spotkaniu.",
+   "tags": [
+    "warszawa",
+    "klienci",
+    "zoom",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 562,
+   "title": "Jasny język w firmie",
+   "summary_1_sentence": "Rozmawiają o mówieniu zrozumiale do osób spoza branży i o niebezpieczeństwie ładnie brzmiących, ale pustych zasad.",
+   "tags": [
+    "komunikacja",
+    "marketing",
+    "żargon",
+    "programiści"
+   ]
+  },
+  {
+   "start_seconds": 667,
+   "title": "Statusy, Jira, Trello i Slack",
+   "summary_1_sentence": "Oceniają cykliczne spotkania statusowe i porównują narzędzia do zarządzania zadaniami.",
+   "tags": [
+    "statusy",
+    "jira",
+    "trello",
+    "slack"
+   ]
+  },
+  {
+   "start_seconds": 824,
+   "title": "Chłopski rozum i Casey",
+   "summary_1_sentence": "Podsumowują zasady jako rozsądne, ale bez konkretów, i zastanawiają się, kto z nich naprawdę korzysta.",
+   "tags": [
+    "chłopski rozum",
+    "seneka",
+    "casey",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 983,
+   "title": "Maile: infakt i przedszkolak",
+   "summary_1_sentence": "Czytają mail z Infaktu o odcinku, w którym Karol i Włodek wypadli jako wielcy, oraz historię przedszkolaka tłumaczącego spóźnienie.",
+   "tags": [
+    "maile",
+    "infakt",
+    "przedszkole",
+    "leżakowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Pezet",
+  "Jimek",
+  "Martyna Wojciechowska",
+  "Daria Zawiałow",
+  "Michał Żurawski",
+  "Krzysztof Zalewski",
+  "Radek Kotarski",
+  "Maciek Dąbrowski",
+  "Wojciech Szczęsny",
+  "Tomek Smokowski",
+  "Elon Musk",
+  "Casey Neistat",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "Mateusz jako montażysta, który czuje się pominięty",
+  "tęsknota za leżakowaniem i drzemkami",
+  "Karol zadający pytania o niekończącą się kolejkę doradców"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 877,
+   "text": "Gdzie jest moja książka ze złotymi cytatami Seneki?"
+  },
+  {
+   "start_seconds": 1062,
+   "text": "Sorry za spóźnienie, ktoś na skrzyżowaniu w dupę wjechał."
+  }
+ ]
+}

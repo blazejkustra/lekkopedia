@@ -1,0 +1,107 @@
+{
+ "id": "HwyveonBZtI",
+ "title": "Śmierć - LS #532",
+ "date": "2013-03-12",
+ "duration": 318,
+ "summary": "Po żartach o angielskich rozmówkach prowadzący omawiają kawiarnie śmierci (Café Mortel), w których ludzie piją kawę i rozmawiają o umieraniu. Dyskutują, dlaczego tak wiele osób czuje dyskomfort przy tym temacie, wspominają marsz pogrzebowy Chopina i fantazjują o własnej knajpce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Angielskie rozmówki i Pepsi",
+   "summary_1_sentence": "Włodek opowiada anegdotę o wizycie u Karola, rozmówkach angielskich i nalanej Pepsi.",
+   "tags": [
+    "wstęp",
+    "angielski",
+    "żarty",
+    "pepsi"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Kawiarnie śmierci",
+   "summary_1_sentence": "Prowadzący opisują Café Mortel, które zaczęły się w 2004 roku i rozeszły po Europie jako miejsca rozmów o śmierci przy kawie.",
+   "tags": [
+    "kawiarnie śmierci",
+    "café mortel",
+    "śmierć",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Dyskomfort przy rozmowie o śmierci",
+   "summary_1_sentence": "Rozmowa o tym, że 70 proc. ludzi czuje dyskomfort przy temacie, który dotknie każdego.",
+   "tags": [
+    "śmierć",
+    "tabu",
+    "psychologia",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Marsz pogrzebowy Chopina",
+   "summary_1_sentence": "Włodek wyznaje, że lubi grać na pianinie marsz pogrzebowy, za co zawsze dostaje burę.",
+   "tags": [
+    "pianino",
+    "chopin",
+    "muzyka",
+    "marsz pogrzebowy"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Książki w kawiarni śmierci",
+   "summary_1_sentence": "Prowadzący wyobrażają sobie regały z literaturą o śmierci i rozmowy gości o tym, co jest po drugiej stronie.",
+   "tags": [
+    "książki",
+    "kawiarnia",
+    "kraków",
+    "literatura"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Kto chodzi do kawiarni śmierci",
+   "summary_1_sentence": "Okazuje się, że przychodzą zwyczajnie ubrani ludzie, a prowadzący zastanawiają się, czy sami by tam poszli.",
+   "tags": [
+    "goci",
+    "stereotypy",
+    "kawiarnia",
+    "rozmowy"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Włodek jako pianista i własna knajpka",
+   "summary_1_sentence": "Żart o zatrudnieniu się w kawiarni śmierci z oświetlonym pianinem i o kupnie knajpki w Krakowie.",
+   "tags": [
+    "pianino",
+    "kraków",
+    "biznes",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Fryderyk Chopin",
+  "Monika",
+  "Jurek"
+ ],
+ "running_jokes": [
+  "Marsz pogrzebowy Chopina grany na pianinie",
+  "Pepsi zamiast kawy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 111,
+   "text": "70 proc. ludzi czuje dyskomfort żeby mówić o czymś co się przydarzy wszystkim."
+  },
+  {
+   "start_seconds": 293,
+   "text": "Taki snop światła na ciebie i grałbym tylko to o 21."
+  }
+ ]
+}

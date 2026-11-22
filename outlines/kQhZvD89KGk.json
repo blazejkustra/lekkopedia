@@ -1,0 +1,127 @@
+{
+ "id": "kQhZvD89KGk",
+ "title": "Jak widzimy AI za 10 lat?",
+ "date": "2026-02-11",
+ "duration": 882,
+ "summary": "Włodek chwali się tekstem w magazynie CD-Action o Switchu, a prowadzący komentują reklamy Claude'a i żartują z własnych deklaracji o braku reklam. Dalej: nowa piosenka Fisza, rozstanie Webera z Łoną, narzędzie Anti-render i badanie o kreatywności AI. Odcinek kończą predykcje na dziesięć lat do przodu.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Włodek w CD-Action Switch",
+   "summary_1_sentence": "Włodek prezentuje swój tekst w magazynie o Nintendo Switch i prowadzący rozmawiają o ulubionych grach.",
+   "tags": [
+    "cd-action",
+    "switch",
+    "nintendo",
+    "zelda",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Reklamy Claude'a",
+   "summary_1_sentence": "Oglądają reklamy Anthropic wymierzone w OpenAI i omawiają ich styl oraz muzykę.",
+   "tags": [
+    "claude",
+    "reklama",
+    "openai",
+    "ai",
+    "dr dre"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Program bez reklam?",
+   "summary_1_sentence": "Żartują z własnych zapewnień, że w LSA nigdy nie będzie reklam, i dyskutują o płynnej granicy.",
+   "tags": [
+    "reklamy",
+    "sponsorzy",
+    "program",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 413,
+   "title": "Fisz i rozstanie Webera z Łoną",
+   "summary_1_sentence": "Rozmawiają o nowej piosence Fisza i o rozpadzie duetu Weber i Łona.",
+   "tags": [
+    "fisz",
+    "łona",
+    "weber",
+    "muzyka",
+    "tworzywo sztuczne"
+   ]
+  },
+  {
+   "start_seconds": 516,
+   "title": "Anti-render i deweloperzy",
+   "summary_1_sentence": "Oglądają narzędzie AI, które pokazuje mieszkania z renderów w szarym, listopadowym świetle.",
+   "tags": [
+    "anti-render",
+    "deweloperzy",
+    "mieszkania",
+    "ai",
+    "render"
+   ]
+  },
+  {
+   "start_seconds": 699,
+   "title": "Kreatywność AI",
+   "summary_1_sentence": "Komentują badanie, według którego AI dorównuje przeciętnemu człowiekowi, ale ustępuje najbardziej kreatywnym.",
+   "tags": [
+    "ai",
+    "kreatywność",
+    "badanie",
+    "poezja"
+   ]
+  },
+  {
+   "start_seconds": 752,
+   "title": "Predykcje na 10 lat",
+   "summary_1_sentence": "Prowadzący zapisują prognozy o AI, nowym urządzeniu zamiast iPhone'a i humanoidalnych robotach w domach.",
+   "tags": [
+    "predykcje",
+    "ai",
+    "iphone",
+    "roboty",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 864,
+   "title": "Zakończenie i pompka",
+   "summary_1_sentence": "Kończą odcinek żartem o pompce Włodka.",
+   "tags": [
+    "zakończenie",
+    "pompka",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Fisz",
+  "Łona",
+  "Adam Zieliński",
+  "Weber",
+  "Ola",
+  "Quaz"
+ ],
+ "running_jokes": [
+  "Ola jako osoba decydująca o treści tekstu",
+  "Reklamy, których miało nigdy nie być",
+  "Zapisywanie odcinka 2573 dla potomności",
+  "Żarty o wieku i Switchu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 272,
+   "text": "W Lekko stronniczym nigdy nie było i nigdy nie będzie reklam."
+  },
+  {
+   "start_seconds": 752,
+   "text": "Jest niezerowe prawdopodobieństwo, że LS będzie istniał za 10, 20 lat."
+  }
+ ]
+}

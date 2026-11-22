@@ -1,0 +1,94 @@
+{
+ "id": "pLWA3CDAlw0",
+ "title": "Chomikuj - LS #360",
+ "date": "2012-07-13",
+ "duration": 393,
+ "summary": "Karol ogłasza, że zapisał się do bazy dawców szpiku, a prowadzący opowiadają, jak to zrobić. Potem komentują zapowiadany pozew wobec serwisu Chomikuj i opowiadają o nauczycielu z Olsztyna, który ogolił się po maturze swoich uczniów. Odcinek zawiera też zapowiedź nowych programów na fanpage'u.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol dawcą szpiku",
+   "summary_1_sentence": "Karol tłumaczy, że po spotkaniu akcji na skwerze Kościuszki w Gdyni zapisał się do bazy dawców i opisuje dwie metody rejestracji, w tym zestaw od fundacji DKMS.",
+   "tags": [
+    "dawca szpiku",
+    "dkms",
+    "gdynia",
+    "opener"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Nowe programy i fanpage",
+   "summary_1_sentence": "Prowadzący zapraszają na stronę i fanpage, gdzie pojawiły się trzy nowe programy, w tym jeden o koncertach.",
+   "tags": [
+    "fanpage",
+    "facebook",
+    "nowe programy",
+    "koncerty"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Zamknięcie Chomikuj",
+   "summary_1_sentence": "Rozmowa o pozwie zbiorowym przeciwko Chomikuj.pl, piractwie książek i opłacalności pisania, połączona z żartem w stylu wypowiedzi rzecznika serwisu.",
+   "tags": [
+    "chomikuj",
+    "piractwo",
+    "książki",
+    "pozew"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Nauczyciel z Olsztyna",
+   "summary_1_sentence": "Historia polonisty, który założył się z uczniami, że ogoli głowę i brodę, jeśli wszyscy zdadzą maturę, i trafił do TVN24.",
+   "tags": [
+    "nauczyciel",
+    "olsztyn",
+    "matura",
+    "tvn24"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Filmy i muzyka",
+   "summary_1_sentence": "Krótka wymiana poleceń: Memento, soundtrack z Cosmopolis i muzyka z Parku Jurajskiego.",
+   "tags": [
+    "memento",
+    "cosmopolis",
+    "soundtrack",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Krystyna z Olsztyna",
+   "summary_1_sentence": "Skecz o sławie nauczyciela w Olsztynie i sąsiadce Krystynie, która się w nim podkochuje.",
+   "tags": [
+    "skecz",
+    "olsztyn",
+    "krystyna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Janusz Korwin-Mikke",
+  "Piotr Hałasiewicz",
+  "Jarosław Kuźniar"
+ ],
+ "running_jokes": [
+  "Włodek nie będzie mógł już ściągać plików z Chomika"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Karol zapisał się jako dawca szpiku."
+  },
+  {
+   "start_seconds": 238,
+   "text": "Ej, czy jest ktoś na sali, kto uważa, że książki na chomiku są nielegalne?"
+  }
+ ]
+}

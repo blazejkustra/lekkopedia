@@ -1,0 +1,86 @@
+{
+ "id": "4HjDUOtvXEw",
+ "title": "Pan Tomek - LS #109",
+ "date": "2011-07-27",
+ "duration": 412,
+ "summary": "Prowadzący żartują z milionów z komunii, nachalnych telefonów z banków i możliwości zajęcia konta za niezapłacony mandat, po czym dyskutują o filmach w 3D. Odcinek kończy się humorystycznym pożegnaniem postaci pana Tomasza.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Gdzie są moje miliony z komunii",
+   "summary_1_sentence": "Grupa na Facebooku o pieniądzach z komunii i żarty o wujkach ze Stanów.",
+   "tags": [
+    "komunia",
+    "pieniądze",
+    "facebook",
+    "grupa"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Banki sprzedają dane",
+   "summary_1_sentence": "Karol opowiada o natarczywych telefonach z banku i telemarketingu.",
+   "tags": [
+    "bank",
+    "telemarketing",
+    "dane",
+    "telefony"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Mandat i dostęp policji do konta",
+   "summary_1_sentence": "Rozmowa o tym, że policja teoretycznie może zająć środki z konta za niezapłacony mandat, wraz ze skeczem w banku.",
+   "tags": [
+    "mandat",
+    "policja",
+    "bank",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Filmy w 3D",
+   "summary_1_sentence": "Dyskusja o tym, że 3D bywa gorsze od 2D, i o niewygodzie okularów.",
+   "tags": [
+    "3d",
+    "kino",
+    "okulary",
+    "transformers"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Odejście pana Tomasza",
+   "summary_1_sentence": "Prowadzący żegnają postać pana Tomasza, który ma zniknąć na Bahamach.",
+   "tags": [
+    "pan tomasz",
+    "pożegnanie",
+    "skecz",
+    "pani kasia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pan Tomasz",
+  "pani Kasia",
+  "Alfred"
+ ],
+ "running_jokes": [
+  "Pan Tomasz",
+  "Pani Kasia",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Gdzie są moje miliony z komunii? Rodzice, wujkowie, zabraliście je."
+  },
+  {
+   "start_seconds": 314,
+   "text": "Pan Tomasz odszedł i nigdy go już nie będzie."
+  }
+ ]
+}

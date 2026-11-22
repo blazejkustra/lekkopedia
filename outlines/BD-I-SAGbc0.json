@@ -1,0 +1,82 @@
+{
+ "id": "BD-I-SAGbc0",
+ "title": "Bożena - LS #622",
+ "date": "2013-07-16",
+ "duration": 361,
+ "summary": "Odcinek otwiera skecz o rozstaniu Bożeny i Czesława, a potem prowadzący opowiadają o dziwnej telewizji oglądanej w wynajętym mieszkaniu w Gdańsku. W drugiej części wracają do Limanowej i historii kierowcy z rurami PCV.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Skecz o Bożenie i Włodku",
+   "summary_1_sentence": "Parodia rozmowy o rozstaniu, kredycie i skarpetkach na podłodze.",
+   "tags": [
+    "skecz",
+    "rozstanie",
+    "parodia",
+    "relacje"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Telewizja w gdańskim mieszkaniu",
+   "summary_1_sentence": "Prowadzący odkrywają kanał Love TV pokazujący prawdziwe śluby i programy w stylu Trudnych spraw.",
+   "tags": [
+    "telewizja",
+    "love tv",
+    "śluby",
+    "gdańsk"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Niezwykłe programy telewizyjne",
+   "summary_1_sentence": "Wspomnienie nocnego bloku z ujęciami zachodu słońca, konia i jeża w trawie.",
+   "tags": [
+    "telewizja",
+    "nocny program",
+    "natura",
+    "dziwności"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Limanowa i rury PCV",
+   "summary_1_sentence": "Kierowca z Limanowej przewoził rury wystające z auta i dostał mandat za ograniczanie widoczności.",
+   "tags": [
+    "limanowa",
+    "policja",
+    "mandat",
+    "rury pcv"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Tatar za 30 złotych",
+   "summary_1_sentence": "Włodek żali się na obrzydliwego tatara i na wydane pieniądze.",
+   "tags": [
+    "tatar",
+    "jedzenie",
+    "narzekanie",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bożena",
+  "Czesław",
+  "Krysia",
+  "Ryszard"
+ ],
+ "running_jokes": [
+  "Limanowa jako miasto niezwykłych zdarzeń",
+  "Telewizja jako medium nie do zrozumienia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Telewizja jest medium, którego nigdy nie zrozumiemy."
+  }
+ ]
+}

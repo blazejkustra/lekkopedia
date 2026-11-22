@@ -1,0 +1,140 @@
+{
+ "id": "vl9tHLKCIYE",
+ "title": "Muzyka, za którą idziesz do więzienia",
+ "date": "2024-05-16",
+ "duration": 921,
+ "summary": "Prowadzący zaczynają od czeczeńskiego prawa, które dopuszcza tylko piosenki o tempie 80-116 BPM, i od pomysłu, żeby w razie awantur w tłumie puszczać odcinki zamiast muzyki. Potem polecają sobie książki (o Kaczyńskim i o pracy zespołowej), oglądają zdjęcia z Google Memories i czytają wzruszający mail od widza, który oglądał program w trakcie leczenia chłoniaka.",
+ "topics": [
+  {
+   "start_seconds": 50,
+   "title": "Czeczeński zakaz szybkiej i wolnej muzyki",
+   "summary_1_sentence": "W Czeczenii piosenki wolniejsze niż 80 i szybsze niż 116 BPM są nielegalne, więc prowadzący sprawdzają tempo znanych utworów.",
+   "tags": [
+    "czeczenia",
+    "bpm",
+    "muzyka",
+    "prawo",
+    "zachód"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Dave Grohl i uspokajanie tłumu",
+   "summary_1_sentence": "Dave Grohl na koncertach Foo Fighters przerywa utwory, gdy w tłumie robi się niebezpiecznie, a prowadzący wyobrażają sobie polską wersję tego pomysłu.",
+   "tags": [
+    "foo fighters",
+    "koncert",
+    "podsiadło",
+    "podcast"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Marcin i fingerstyle",
+   "summary_1_sentence": "Prowadzący zachwycają się grą Marcina, gitarzysty fingerstyle, i życzą mu występu na Eurowizji.",
+   "tags": [
+    "gitara",
+    "talent",
+    "eurowizja",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 500,
+   "title": "Książka Krasowskiego o Kaczyńskim",
+   "summary_1_sentence": "Karol opowiada o książce \"Klucz do Kaczyńskiego\", według której nadrzędnym celem prezesa PiS było utrzymanie władzy w partii, a nie rządzenie państwem.",
+   "tags": [
+    "książka",
+    "kaczyński",
+    "krasowski",
+    "polityka",
+    "pis"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Pięć dysfunkcji pracy zespołowej",
+   "summary_1_sentence": "Włodek omawia książkę o dysfunkcjach zespołów, zilustrowaną historią nowej szefowej w firmie z zarządem, który sobie nie ufa.",
+   "tags": [
+    "książka",
+    "zespół",
+    "zarządzanie",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 630,
+   "title": "Audiofilskie głośniki i Edifiery",
+   "summary_1_sentence": "Rozmowa o ostatecznym audiofilskim zestawie, nowym modelu Edifierów i o tym, czy zdejmować maskownice przy dzieciach.",
+   "tags": [
+    "głośniki",
+    "audiofile",
+    "edifier",
+    "sprzęt",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Recenzja jedzenia ze zdjęć",
+   "summary_1_sentence": "Prowadzący oglądają zdjęcia posiłków z Google Memories przysłane przez widza Krzysia i recenzują je jak jedzenie na pielgrzymce.",
+   "tags": [
+    "jedzenie",
+    "zdjęcia",
+    "google",
+    "krzysiek",
+    "pielgrzymka"
+   ]
+  },
+  {
+   "start_seconds": 821,
+   "title": "Mail od widza po chorobie",
+   "summary_1_sentence": "Krzysztof opisuje chłoniaka Burkitta, trzy sepsy i rok w szpitalu, w którym oglądanie programu pomagało mu się oderwać, a prowadzący życzą mu zdrowia.",
+   "tags": [
+    "mail od widza",
+    "choroba",
+    "szpital",
+    "wzruszenie",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 875,
+   "title": "Pozdrowienia i piłka",
+   "summary_1_sentence": "Na koniec prowadzący pozdrawiają fanów klubów piłkarskich i komentują, że ich drużyna nie wygrała Pucharu Polski.",
+   "tags": [
+    "pożegnanie",
+    "piłka nożna",
+    "puchar polski",
+    "pozdrowienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dave Grohl",
+  "Dawid Podsiadło",
+  "Robert Krasowski",
+  "Jarosław Kaczyński",
+  "Andrzej Duda",
+  "Moby",
+  "Jamiroquai",
+  "Marcin",
+  "Krzysiek",
+  "Krzysztof",
+  "Asia"
+ ],
+ "running_jokes": [
+  "Puszczanie odcinków podcastu jako kara dla tłumu, tak jak Grohl puszcza muzykę",
+  "Pozdrawianie fanów kolejnych klubów piłkarskich na koniec odcinka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Piosenki z wolniejszym tempem niż 80 i szybszym niż 116 są nielegalne."
+  },
+  {
+   "start_seconds": 526,
+   "text": "On nigdy nie chciał być premierem."
+  }
+ ]
+}

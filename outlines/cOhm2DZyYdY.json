@@ -1,0 +1,122 @@
+{
+ "id": "cOhm2DZyYdY",
+ "title": "Kultura Japonii i fast pass do restauracji",
+ "date": "2026-10-08",
+ "duration": 983,
+ "summary": "Prowadzący zaczynają od narzekania na miniaturki w stylu AI, a potem omawiają dynamiczne ceny w McDonald's i płatne ominięcie kolejek w japońskich restauracjach. Dalej rozmawiają o Japonii (onigiri, Tokio, PewDiePie) oraz o skupowaniu japońskich książek do trenowania AI i polskich modelach językowych, takich jak Bielik.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Okropne miniaturki",
+   "summary_1_sentence": "Prowadzący komentują nowe miniaturki wideo i to, jak łatwo robi się je dziś z pomocą AI.",
+   "tags": [
+    "miniaturki",
+    "youtube",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Dynamiczne ceny w McDonald's",
+   "summary_1_sentence": "McDonald's w USA testuje ceny dopasowywane algorytmem do okolicy, a Karol uważa, że takie rozwiązanie się przyjmie.",
+   "tags": [
+    "mcdonalds",
+    "ceny",
+    "ai",
+    "kapitalizm"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Apple i europejskie regulacje",
+   "summary_1_sentence": "Funkcje AI od Apple są niedostępne w Europie, ale prowadzącym specjalnie ich nie brakuje.",
+   "tags": [
+    "apple",
+    "ai",
+    "unia europejska"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Płatny fast pass do restauracji w Japonii",
+   "summary_1_sentence": "Japońskie restauracje sprzedają szybkie wejście bez kolejki, a prowadzący opowiadają o własnych doświadczeniach z kolejkami i o kulturze jakości.",
+   "tags": [
+    "japonia",
+    "restauracje",
+    "kolejki",
+    "turystyka"
+   ]
+  },
+  {
+   "start_seconds": 466,
+   "title": "Podróż do Japonii i onigiri",
+   "summary_1_sentence": "Włodek chciałby lecieć do Japonii jeść, a rozmowa schodzi na onigiri i żabkowe odpowiedniki.",
+   "tags": [
+    "japonia",
+    "jedzenie",
+    "onigiri",
+    "żabka"
+   ]
+  },
+  {
+   "start_seconds": 543,
+   "title": "Tokio, PewDiePie i Gonciarz",
+   "summary_1_sentence": "Rozmowa o tym, dokąd jechać w Japonii, o przeprowadzce PewDiePiego i o aktualnym sporze Krzysztofa Gonciarza.",
+   "tags": [
+    "tokio",
+    "pewdiepie",
+    "gonciarz",
+    "drama"
+   ]
+  },
+  {
+   "start_seconds": 722,
+   "title": "50 tysięcy ton japońskich książek dla AI",
+   "summary_1_sentence": "Amerykańska firma skupuje japońskie książki, tnie je i skanuje, by trenować modele AI.",
+   "tags": [
+    "ai",
+    "książki",
+    "prawa autorskie",
+    "japonia"
+   ]
+  },
+  {
+   "start_seconds": 878,
+   "title": "Polskie modele językowe i Bielik",
+   "summary_1_sentence": "Pomysł darmowego dostępu polskich modeli do narodowych bibliotek oraz dyskusja o tym, kto stoi za Bielikiem.",
+   "tags": [
+    "bielik",
+    "cyfronet",
+    "ai",
+    "biblioteki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "PewDiePie",
+  "Krzysztof Gonciarz",
+  "Gimper",
+  "Aniela Olszewska"
+ ],
+ "running_jokes": [
+  "Włodek spodziewał się większego boostu",
+  "Karol i Włodek komentują, co by jedli w Japonii",
+  "Pytanie o dramę wokół Gonciarza, o której Włodek nic nie wie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 158,
+   "text": "Moim zdaniem totalnie przejdzie. Dynamiczne ceny to jest ogromna przewaga na marżach dla sprzedawców."
+  },
+  {
+   "start_seconds": 441,
+   "text": "Cena za usługę ominięcia kolejki od 500 do 4000 jenów."
+  },
+  {
+   "start_seconds": 955,
+   "text": "Nie Niemcy, proszę pana, ale Polska, bardzo się cieszę."
+  }
+ ]
+}

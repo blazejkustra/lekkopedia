@@ -1,0 +1,72 @@
+{
+ "id": "JE1KSveod0k",
+ "title": "Zazdrość prowadzi do śmierci - LS #495",
+ "date": "2013-01-18",
+ "duration": 413,
+ "summary": "Piątkowy odcinek od kuchni, w którym prowadzący rozmawiają o chorobliwej zazdrości, o tym, że ludzie się nie zmieniają, oraz o tym, co jest wyznacznikiem sukcesu. Na koniec żartują o telewizji dla psów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek od kuchni i poniedziałkowe komentarze",
+   "summary_1_sentence": "Prowadzący wracają do komentarzy o tym, że poniedziałek miał mieć jeden temat.",
+   "tags": [
+    "intro",
+    "kuchnia",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Chorobliwa zazdrość",
+   "summary_1_sentence": "Rozmowa o zazdrości, która bywa chorobą wymagającą leczenia psychiatrycznego i prowadzi do tragedii.",
+   "tags": [
+    "zazdrość",
+    "psychiatria",
+    "związki"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Czy ludzie się zmieniają?",
+   "summary_1_sentence": "Prowadzący twierdzą, że ludzie się nie zmieniają, i dyskutują o wpływie dzieciństwa i dawnych związków.",
+   "tags": [
+    "osobowość",
+    "zmiana",
+    "alkoholizm"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Wyznaczniki sukcesu",
+   "summary_1_sentence": "Dyskusja o tym, że dyrektorzy raczej nie są otyli, i o tym, czy sukces mierzy się szczęściem, czy uznaniem innych.",
+   "tags": [
+    "sukces",
+    "szczęście",
+    "rodzina",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Telewizja dla psów",
+   "summary_1_sentence": "Powstaje telewizja dostosowana do widzenia psów, co prowadzi do żartów o reklamach i pilotach dla zwierząt.",
+   "tags": [
+    "telewizja",
+    "psy",
+    "reklamy",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [],
+ "running_jokes": [
+  "Włodek wypowiadający się o rodzinie i rodzicach",
+  "Sceptyczne podejście do zmiany ludzi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 312,
+   "text": "Telewizja schodzi na psy."
+  }
+ ]
+}

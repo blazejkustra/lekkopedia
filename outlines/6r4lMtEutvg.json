@@ -1,0 +1,132 @@
+{
+ "id": "6r4lMtEutvg",
+ "title": "128kbps MP3 vs. WAV. Czy słychać różnicę? - Lekko Stronniczy 1658",
+ "date": "2022-02-09",
+ "duration": 963,
+ "summary": "Prowadzący testują online porównanie plików 128 kb/s MP3 i 320 kb/s MP3 na słuchawkach. Rozmowa przeplata się z żartami o dzikach w Dębicy i pomyśle sprowadzenia krokodyla, a później pojawia się temat ZAiKS-u i tantiem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i kawa",
+   "summary_1_sentence": "Luźny początek odcinka z żartami o herbacie, kawie i kuchni.",
+   "tags": [
+    "wstęp",
+    "kawa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Mail Karola Wnęka",
+   "summary_1_sentence": "Widz Karol Wnęk pisze do prowadzących w sprawie gotowania i kawy.",
+   "tags": [
+    "mail od widza",
+    "kawa",
+    "gotowanie"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Dziki w Dębicy i krokodyle",
+   "summary_1_sentence": "Żartobliwa rozmowa o dzikach w Dębicy i pomyśle zasiedlenia lasu zwierzętami, w tym krokodylem.",
+   "tags": [
+    "dziki",
+    "dębica",
+    "krokodyl",
+    "burmistrz"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Test 128 kb/s kontra 320 kb/s",
+   "summary_1_sentence": "Prowadzący słuchają plików MP3 w różnych jakościach na stronie NPR i sprawdzają, czy słychać różnicę.",
+   "tags": [
+    "mp3",
+    "jakość dźwięku",
+    "npr",
+    "słuchawki"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Czy to ma znaczenie na co dzień",
+   "summary_1_sentence": "Dyskusja o tym, że różnica bywa słyszalna, ale w normalnym użytkowaniu ma małe znaczenie.",
+   "tags": [
+    "audio",
+    "słuchawki",
+    "airpods",
+    "bitrate"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Krokodyl dla Dębicy",
+   "summary_1_sentence": "Rozwinięcie żartu o wniosku do burmistrza i legendzie krokodyla w Dębicy.",
+   "tags": [
+    "krokodyl",
+    "dębica",
+    "legenda",
+    "rymowanka"
+   ]
+  },
+  {
+   "start_seconds": 682,
+   "title": "ZAiKS i tantiemy",
+   "summary_1_sentence": "Omawianie maila o tantiemach i danych o pieniądzach, które zostały w kasie ZAiKS-u.",
+   "tags": [
+    "zaiks",
+    "tantiemy",
+    "pieniądze",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 816,
+   "title": "Spiskowe żarty o jakości lossless",
+   "summary_1_sentence": "Żartobliwe teorie spiskowe wokół jakości dźwięku i internetowych zakamarków.",
+   "tags": [
+    "spisek",
+    "lossless",
+    "żarty",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 927,
+   "title": "Zakończenie i zapowiedź",
+   "summary_1_sentence": "Zapowiedź kolejnego odcinka o programie Moment prawdy i żartobliwe zakończenie o jakości lossless.",
+   "tags": [
+    "zakończenie",
+    "zapowiedź",
+    "lossless"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karol Wnęk",
+  "Michael Scott",
+  "Piłsudski",
+  "Krystyna Janda"
+ ],
+ "running_jokes": [
+  "krokodyl z Dębicy jako lokalna legenda",
+  "Lekko Stronniczy zawsze w jakości lossless",
+  "spiskowe teorie o ukrywaniu różnic w jakości dźwięku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 500,
+   "text": "Krokodyl to atrakcja i lokalna legenda."
+  },
+  {
+   "start_seconds": 524,
+   "text": "Jeśli nie chcesz mojej zguby, krokodyla daj mi luby."
+  },
+  {
+   "start_seconds": 927,
+   "text": "Lekko Stronniczy jest zawsze w jakości lossless."
+  }
+ ]
+}

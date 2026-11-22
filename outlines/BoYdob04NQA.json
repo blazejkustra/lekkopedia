@@ -1,0 +1,80 @@
+{
+ "id": "BoYdob04NQA",
+ "title": "Wydra nasz przyjaciel - Lekko Stronniczy #1019",
+ "date": "2019-08-29",
+ "duration": 475,
+ "summary": "Prowadzący omawiają spór wędkarzy z wydrami, a także warszawską strefę relaksu, która ich zdaniem nie wygląda zachęcająco. W końcowej części odpowiadają na pytanie widza o to, co znajduje się za granicą kosmosu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Powitanie i żartobliwe wprowadzenie.",
+   "tags": [
+    "wstęp",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 36,
+   "title": "Poważne tematy",
+   "summary_1_sentence": "Zapowiedź tematów i uwaga o rodzinnych sporach.",
+   "tags": [
+    "zapowiedź",
+    "rodzina",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Strefa relaksu w Warszawie",
+   "summary_1_sentence": "Komentarz do drogiej strefy relaksu ze słuchawkami i kurtynami wodnymi na asfalcie.",
+   "tags": [
+    "warszawa",
+    "strefa relaksu",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Wydry kontra wędkarze",
+   "summary_1_sentence": "Wędkarze alarmują o wydrach, które zjadają ryby w jeziorze.",
+   "tags": [
+    "wydra",
+    "wędkarze",
+    "ryby"
+   ]
+  },
+  {
+   "start_seconds": 276,
+   "title": "Okrągły stół",
+   "summary_1_sentence": "Wyobrażenie spotkania wędkarzy i obrońców wydr przy jednym stole.",
+   "tags": [
+    "konflikt",
+    "okrągły stół",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 398,
+   "title": "Pytanie o granicę kosmosu",
+   "summary_1_sentence": "Widz pyta, co jest poza granicą kosmosu, a prowadzący porównują to do wiary w płaską Ziemię.",
+   "tags": [
+    "kosmos",
+    "pytanie widza",
+    "ziemia płaska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Galileusz"
+ ],
+ "running_jokes": [
+  "Wydra jako nasz przyjaciel"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 132,
+   "text": "Wydra jest ssakiem wodnym, ale też lądowym."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "cVV7W5FZx78",
+ "title": "Po tym już nigdy nie wezmą nas do telewizji... - Lekko Stronniczy 1494",
+ "date": "2021-06-24",
+ "duration": 958,
+ "summary": "W czwartkowym odcinku prowadzący komentują historię mężczyzny skaczącego autem przez rondo i wyroku w zawieszeniu. Potem omawiają wybory wójta w gminie Niedźwiedź, gdzie zabrakło jednego głosu, oraz aukcję gołębia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp czwartkowy",
+   "summary_1_sentence": "Krótkie powitanie i luźna rozmowa o upale i planach.",
+   "tags": [
+    "wstęp",
+    "czwartek",
+    "upał"
+   ]
+  },
+  {
+   "start_seconds": 225,
+   "title": "Skok autem przez rondo",
+   "summary_1_sentence": "Omawiają sprawę kierowcy, który autem przeskoczył rondo i wylądował na budynku gospodarczym.",
+   "tags": [
+    "samochody",
+    "rondo",
+    "wypadek",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 428,
+   "title": "Wyrok w zawieszeniu i grzywna",
+   "summary_1_sentence": "Kierowca dostał rok więzienia w zawieszeniu i 5 tysięcy złotych grzywny.",
+   "tags": [
+    "wyrok",
+    "sąd",
+    "grzywna"
+   ]
+  },
+  {
+   "start_seconds": 575,
+   "title": "Wybory w gminie Niedźwiedź",
+   "summary_1_sentence": "Kandydat na wójta zdobył 28 głosów, a do ważności wyboru potrzeba było 29.",
+   "tags": [
+    "wybory",
+    "niedźwiedź",
+    "samorząd",
+    "głosowanie"
+   ]
+  },
+  {
+   "start_seconds": 862,
+   "title": "Gołębie pocztowe i aukcja",
+   "summary_1_sentence": "Żartują o gołębiach pocztowych, a potem o aukcji drogiego gołębia.",
+   "tags": [
+    "gołębie",
+    "aukcja",
+    "poczta polska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marian Górniak",
+  "Meghan"
+ ],
+ "running_jokes": [
+  "Żarty o Poczcie Polskiej jako dostawcy gołębi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 602,
+   "text": "Żeby głosowanie było ważne, musi być 29 ważnych głosów."
+  }
+ ]
+}

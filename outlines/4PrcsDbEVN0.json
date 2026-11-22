@@ -1,0 +1,89 @@
+{
+ "id": "4PrcsDbEVN0",
+ "title": "Smutny autobus - LS #869",
+ "date": "2014-06-26",
+ "duration": 419,
+ "summary": "Prowadzący omawiają wiralową kampanię MSW o smutnym autobusie, który ma uczulać rodziców na stan techniczny autokarów wakacyjnych. Dyskutują, czy kreskówkowa forma była dobrym pomysłem i jaki będzie efekt, a także zapowiadają występ w Warszawie.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Zwierzak w studiu",
+   "summary_1_sentence": "Początek z zamieszaniem wokół zwierzęcia, które ma być pokazane widzom.",
+   "tags": [
+    "wstęp",
+    "zwierzak",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Smutny autobus MSW",
+   "summary_1_sentence": "Opis kampanii, w której zepsuty autobus jest odrzucany przez inne pojazdy i kończy na złomowisku.",
+   "tags": [
+    "MSW",
+    "kampania",
+    "autobus",
+    "viral"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Cel kampanii i aplikacja",
+   "summary_1_sentence": "Kampania ma się roznosić po internecie i promować możliwość sprawdzenia autobusu po numerze rejestracyjnym.",
+   "tags": [
+    "aplikacja",
+    "policja",
+    "kolonie",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Reakcje internautów",
+   "summary_1_sentence": "Rozmowa o tym, czy ludzie wzruszeni autobusem zapamiętają adres strony i czy kampania trafia do właściwych odbiorców.",
+   "tags": [
+    "reakcje",
+    "gimnazjaliści",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Żarty o czarnym humorze reklamy",
+   "summary_1_sentence": "Wyobrażanie sobie alternatywnej wersji reklamy z Tomaszem Kammelem.",
+   "tags": [
+    "parodia",
+    "Kammel",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Ostatni odcinek przed Warszawą",
+   "summary_1_sentence": "Zapowiedź nagrania odcinka w Warszawie i zaproszenie widzów.",
+   "tags": [
+    "Warszawa",
+    "zapowiedź",
+    "koncert"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Kammel",
+  "Radek Kotarski"
+ ],
+ "running_jokes": [
+  "Smutny autobus umarł",
+  "Internauci"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 82,
+   "text": "Smutny autobus jest smutny, zupełnie tak jak my."
+  },
+  {
+   "start_seconds": 262,
+   "text": "To nie jest autobus, to jest kreskówka."
+  }
+ ]
+}

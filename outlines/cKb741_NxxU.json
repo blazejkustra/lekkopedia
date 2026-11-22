@@ -1,0 +1,117 @@
+{
+ "id": "cKb741_NxxU",
+ "title": "Nowości AI w 2025 roku: VEO 2, Apple i OpenAI, oraz Apple w Chinach",
+ "date": "2025-05-27",
+ "duration": 1308,
+ "summary": "Prowadzący omawiają najnowsze zdobycze AI: Google VO3 generujące wideo z dźwiękiem, Project Astra i tłumacza symultanicznego z Google I/O. Potem komentują współpracę Jony’ego Ive’a z OpenAI i książkę „Apple in China” o tym, jak Apple wykształciło chińskich inżynierów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i spaghetti",
+   "summary_1_sentence": "Żartobliwe powitanie, w którym prowadzący sprawdzają, czy rozmówca nie jest AI, i nawiązują do generowanego jedzenia spaghetti.",
+   "tags": [
+    "wstęp",
+    "ai",
+    "spaghetti",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Google VO3",
+   "summary_1_sentence": "Prowadzący pokazują wątek Min Choia z wideo wygenerowanymi przez VO3, w których dźwięk i obraz są zsynchronizowane, i zastanawiają się, jak szybko rośnie jakość.",
+   "tags": [
+    "vo3",
+    "google io",
+    "wideo ai",
+    "min choi",
+    "postęp"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Project Astra i tłumacz symultaniczny",
+   "summary_1_sentence": "Omawiają asystenta Astra i tłumaczenie rozmów na żywo w Google Meet jako praktyczne zastosowania AI.",
+   "tags": [
+    "project astra",
+    "google meet",
+    "tłumacz",
+    "asystent",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Sławek z widowni i prompt master",
+   "summary_1_sentence": "Prowadzący udają, że z sali wychodzi widz Sławek, który miałby wygenerować odcinek o kamperach za pomocą VO3.",
+   "tags": [
+    "żart",
+    "vo3",
+    "prompt master",
+    "kampery",
+    "widownia"
+   ]
+  },
+  {
+   "start_seconds": 548,
+   "title": "Jony Ive i OpenAI",
+   "summary_1_sentence": "Rozmowa o przejęciu firmy io przez OpenAI, roli Ive’a w Apple i o tym, jakie urządzenie mogą stworzyć razem z Samem Altmanem.",
+   "tags": [
+    "jony ive",
+    "openai",
+    "apple",
+    "sam altman",
+    "hardware"
+   ]
+  },
+  {
+   "start_seconds": 1041,
+   "title": "Apple in China",
+   "summary_1_sentence": "Karol streszcza książkę Patricka McGee o tym, jak inwestycje Apple w Chinach wykształciły inżynierów i wzmocniły chińską gospodarkę.",
+   "tags": [
+    "apple",
+    "chiny",
+    "patrick mcgee",
+    "gospodarka",
+    "produkcja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Min Choi",
+  "Andrew Tate",
+  "Will Smith",
+  "Jony Ive",
+  "Sam Altman",
+  "Steve Jobs",
+  "Robert Brunner",
+  "Przemysław Pająk",
+  "Patrick McGee",
+  "Jon Stewart",
+  "Tim Cook",
+  "Mati",
+  "Sławek (widz z sali)"
+ ],
+ "running_jokes": [
+  "spaghetti i Will Smith jako miara postępu AI",
+  "Sławek, prompt master na sześciu etatach",
+  "AI nigdy nie wygeneruje historii o kamperach",
+  "Przemek Pająk ze Spider’s Web mówi, co myśleć"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "A umiesz zjeść spaghetti?"
+  },
+  {
+   "start_seconds": 497,
+   "text": "Ale wiesz, że ja zarabiam teraz 70 000 miesięcznie jako AI prompt master w pięciu firmach."
+  },
+  {
+   "start_seconds": 807,
+   "text": "Historia uczy nas, że liderzy lubią sobie zasługi przypisywać."
+  }
+ ]
+}

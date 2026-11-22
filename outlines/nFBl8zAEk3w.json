@@ -1,0 +1,94 @@
+{
+ "id": "nFBl8zAEk3w",
+ "title": "Wpływ muzyki na pracę - LS #775",
+ "date": "2014-02-14",
+ "duration": 279,
+ "summary": "Odcinek zaczyna się od zaklejania logo Apple w Soczi i sponsoringu Samsunga. Główny temat to wpływ muzyki na pracę: kiedy pomaga, a kiedy przeszkadza, oraz serwis generujący szum kawiarni.",
+ "topics": [
+  {
+   "start_seconds": 21,
+   "title": "Soczi: logo Apple i telefony Samsunga",
+   "summary_1_sentence": "Sprzęt Apple w Soczi miał zaklejone logo, bo sponsorem imprezy jest Samsung.",
+   "tags": [
+    "soczi",
+    "apple",
+    "samsung",
+    "sponsoring"
+   ]
+  },
+  {
+   "start_seconds": 74,
+   "title": "Muzyka w naszym życiu",
+   "summary_1_sentence": "Wstęp do tematu: każdy słucha innej muzyki i można ją kreatywnie wykorzystywać.",
+   "tags": [
+    "muzyka",
+    "gusta",
+    "intro tematu"
+   ]
+  },
+  {
+   "start_seconds": 100,
+   "title": "Dopamina i stare kawałki",
+   "summary_1_sentence": "Przy pracy lepiej słuchać znanych utworów, bo nowa muzyka wydziela dopaminę i rozprasza.",
+   "tags": [
+    "dopamina",
+    "koncentracja",
+    "praca",
+    "playlista"
+   ]
+  },
+  {
+   "start_seconds": 151,
+   "title": "Zadania twórcze kontra proste",
+   "summary_1_sentence": "Przy pracy wymagającej myślenia muzykę lepiej wyłączyć, a przy przepisywaniu można ją włączyć.",
+   "tags": [
+    "muzyka",
+    "praca twórcza",
+    "skupienie",
+    "magisterka"
+   ]
+  },
+  {
+   "start_seconds": 202,
+   "title": "Coffitivity",
+   "summary_1_sentence": "Strona generująca szum kawiarni pozwala pracować w domu tak, jakby człowiek siedział w knajpie.",
+   "tags": [
+    "coffitivity",
+    "kawiarnia",
+    "praca",
+    "szum"
+   ]
+  },
+  {
+   "start_seconds": 228,
+   "title": "Naganiacz i zakończenie",
+   "summary_1_sentence": "Karol opowiada o pracy naganiacza przy polowaniach i prowadzący kończą odcinek.",
+   "tags": [
+    "naganiacz",
+    "polowanie",
+    "outro",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Leszek Miller",
+  "Piotr Żyła"
+ ],
+ "running_jokes": [
+  "Włodek jako reporter z Soczi",
+  "Muzyka i filiżanka bez dopaminy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 100,
+   "text": "Jak słuchamy filiżanki, to się nie wydziela dopamina."
+  },
+  {
+   "start_seconds": 202,
+   "text": "Włączasz sobie Coffitivity i myślisz: kurde, jestem w Costa Coffee."
+  }
+ ]
+}

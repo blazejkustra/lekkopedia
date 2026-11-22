@@ -1,0 +1,139 @@
+{
+ "id": "gOLQ_XYVrEE",
+ "title": "Proza życia",
+ "date": "2026-03-25",
+ "duration": 882,
+ "summary": "Karol i Włodek rozmawiają o starzeniu się, medycynie estetycznej i tym, czy wypełnianie zmarszczek lub botoks to coś złego. Wspominają Kubę Wojewódzkiego, Krzysztofa Ibisza i Rutkowskiego, a Włodek ma wątpliwości, czy sam kiedyś sięgnie po zabiegi. Odcinek kończy się mailem o torbie Balenciagi na gali Oscarów i zdziwieniem wysypem salonów w małych miastach.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Wstęp i suplementy",
+   "summary_1_sentence": "Rozmowa z Olą na dzień dobry przechodzi w żarty o suplementach i starzeniu się Włodka.",
+   "tags": [
+    "wstęp",
+    "ola",
+    "suplementy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Dlaczego starsi mają się nie dbać o wygląd",
+   "summary_1_sentence": "Karol pyta, czemu seniorzy mieliby się zachowywać 'po babcinemu', i broni prawa do dbania o wygląd i zdrowie.",
+   "tags": [
+    "starość",
+    "wygląd",
+    "zmarszczki",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 168,
+   "title": "Wojewódzki i ludzie z mediów",
+   "summary_1_sentence": "Omawiają, że w świecie mediów wygląd jest częścią wizerunku, i przywołują przykłady Wojewódzkiego i Roberta Smitha.",
+   "tags": [
+    "wojewódzki",
+    "media",
+    "robert smith",
+    "wizerunek"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Czy Włodek zrobiłby coś ze sobą",
+   "summary_1_sentence": "Karol dopytuje Włodka o plany dotyczące zabiegów, a Włodek twierdzi, że zmarszczki mu nie przeszkadzają.",
+   "tags": [
+    "włodek",
+    "zabiegi",
+    "uszy",
+    "nos"
+   ]
+  },
+  {
+   "start_seconds": 352,
+   "title": "Życie zmierza do śmierci",
+   "summary_1_sentence": "Włodek przyznaje, że ma eschatologiczne podejście do życia, a Karol ripostuje, że estetyka służy teraz lepszemu samopoczuciu.",
+   "tags": [
+    "wielki post",
+    "śmierć",
+    "samopoczucie",
+    "eschatologia"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Medycyna estetyczna w małych miastach",
+   "summary_1_sentence": "Żartują, że salony z botoksem są już w Dębicy i Ropczycach, i zastanawiają się, kto z nich korzysta.",
+   "tags": [
+    "medycyna estetyczna",
+    "ropczyce",
+    "dębica",
+    "botoks"
+   ]
+  },
+  {
+   "start_seconds": 538,
+   "title": "Krzysztof Ibisz i kondycja ciała",
+   "summary_1_sentence": "Karol szanuje Ibisza za utrzymanie sylwetki, a Włodek przypomina, że zabiegi na twarzy nie poprawiają ogólnej kondycji.",
+   "tags": [
+    "ibisz",
+    "rutkowski",
+    "kondycja",
+    "twarz"
+   ]
+  },
+  {
+   "start_seconds": 686,
+   "title": "Mail o torbie Balenciagi na Oscarach",
+   "summary_1_sentence": "Joanna przesyła informację o plastikowej żółtej reklamówce Balenciagi na gali oscarowej.",
+   "tags": [
+    "mail",
+    "balenciaga",
+    "oscary",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 790,
+   "title": "Dlaczego dziś trzeba ćwiczyć",
+   "summary_1_sentence": "Karol uzasadnia, że siedząca praca wymusza ruch, i podsumowuje wątek zdumieniem nad liczbą salonów.",
+   "tags": [
+    "siłownia",
+    "praca",
+    "ruch",
+    "salony"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Kuba Wojewódzki",
+  "Robert Smith",
+  "Ozzy Osbourne",
+  "Krzysztof Ibisz",
+  "Krzysztof Rutkowski",
+  "Grzegorz Jankowski",
+  "Joanna"
+ ],
+ "running_jokes": [
+  "Wymiana 'mogli powiedzieć, że 500'",
+  "Zdumienie nad botoksem w Ropczycach i Dębicy",
+  "Powtarzane 'Nie mogę uwierzyć, naprawdę'"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 61,
+   "text": "A dlaczego nie mają cieszyć się życiem, cieszyć się swojego wyglądu?"
+  },
+  {
+   "start_seconds": 480,
+   "text": "W Ropczycach jest 10 miejsc, gdzie się ostrzykniesz botoksem."
+  },
+  {
+   "start_seconds": 410,
+   "text": "Wszyscy kiedyś przecież umrzemy, ale lepiej nie dziś."
+  }
+ ]
+}

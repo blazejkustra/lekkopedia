@@ -1,0 +1,84 @@
+{
+ "id": "0LmIPYl7dqo",
+ "title": "Jednym cytatem Włodek zabił Karola - Lekko Stronniczy #1244",
+ "date": "2020-07-09",
+ "duration": 728,
+ "summary": "Prowadzący zaczynają od cytatu o wydawnictwie Znak i o oddawaniu, który ich zdaniem 'zabija' Karola. Potem omawiają sprawę pasażera, który pozwał przewoźnika Viva za spóźniony autobus, i wspominają komunikację miejską z czasów studiów.",
+ "topics": [
+  {
+   "start_seconds": 78,
+   "title": "Cytat i wydawnictwo Znak",
+   "summary_1_sentence": "Przywołują wydawnictwo Znak i jego autorów w kontekście cytatu o dawaniu.",
+   "tags": [
+    "znak",
+    "cytat",
+    "książki"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "Posiadasz tylko tyle, ile oddałeś",
+   "summary_1_sentence": "Włodek powtarza cytat o tym, że posiadasz tylko tyle, ile sam oddałeś.",
+   "tags": [
+    "cytat",
+    "filozofia",
+    "dawanie"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Trzaskowski i komunikacja miejska",
+   "summary_1_sentence": "Rozmowa schodzi na komunikację miejską w Warszawie i autobus jako środek transportu polityków.",
+   "tags": [
+    "trzaskowski",
+    "autobusy",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Pozew przeciw przewoźnikowi",
+   "summary_1_sentence": "Opowiadają o pasażerze, który po spóźnionym autobusie linii 118 pozwał firmę Viva i zamówił ubera.",
+   "tags": [
+    "autobus",
+    "viva",
+    "sąd",
+    "uber"
+   ]
+  },
+  {
+   "start_seconds": 408,
+   "title": "Precedens dla pasażerów",
+   "summary_1_sentence": "Rozważają, czy wyrok mógłby wymusić na przewoźnikach większą punktualność.",
+   "tags": [
+    "precedens",
+    "rozkład jazdy",
+    "pasażerowie"
+   ]
+  },
+  {
+   "start_seconds": 540,
+   "title": "Czekanie na nocny i studia",
+   "summary_1_sentence": "Wspominają czekanie na nocne autobusy i dojazdy tramwajem na studia.",
+   "tags": [
+    "studia",
+    "nocny",
+    "tramwaj",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Rafał Trzaskowski",
+  "Czesław Miłosz",
+  "Wisława Szymborska",
+  "Jan Paweł II"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 146,
+   "text": "posiadasz tylko tyle ile sam oddałeś"
+  }
+ ]
+}

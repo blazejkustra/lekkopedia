@@ -1,0 +1,95 @@
+{
+ "id": "OYt8InA6hHE",
+ "title": "Książki zmieniają mózg - LS #745",
+ "date": "2014-01-03",
+ "duration": 275,
+ "summary": "Odcinek o badaniu amerykańskiego uniwersytetu, według którego czytanie książek wpływa na aktywność mózgu i pamięć. Prowadzący żartują z konstrukcji badania oraz z Bochni i z wypożyczania książek. Odcinek kończy zapowiedź odcinka o muzyce w 2014 roku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Depresyjny 3 stycznia",
+   "summary_1_sentence": "Żartobliwy wstęp o dołku po świętach i szerzeniu defetyzmu.",
+   "tags": [
+    "styczeń",
+    "depresja",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Badanie o książce Pompeje",
+   "summary_1_sentence": "Uniwersytet w Atlancie badał ludzi, którzy czytali książkę Roberta Harrisa, i tych, którzy jej nie czytali.",
+   "tags": [
+    "badanie",
+    "książki",
+    "harris",
+    "mózg"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Wyobraźnia i pamięć",
+   "summary_1_sentence": "Czytanie pobudza zmysły tak, że mózg zapamiętuje przeczytane jak osobiste przeżycie.",
+   "tags": [
+    "wyobraźnia",
+    "pamięć",
+    "zmysły",
+    "czytanie"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Nauczyciel matematyki",
+   "summary_1_sentence": "Anegdota o nauczycielu, który zawiesił się przy tablicy, i pasku postępu narysowanym na kartce.",
+   "tags": [
+    "matematyka",
+    "anegdota",
+    "szkoła",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Biblioteki i Bochnia",
+   "summary_1_sentence": "Wspomnienie rankingów wypożyczeń w bibliotece i opowieść o ekshibicjonistach w bocheńskim parku.",
+   "tags": [
+    "biblioteka",
+    "bochnia",
+    "ekshibicjonista",
+    "internat"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Zapowiedź odcinka o muzyce",
+   "summary_1_sentence": "Polecenie odcinka dwa w jednym o oczekiwaniach muzycznych na 2014 rok.",
+   "tags": [
+    "muzyka",
+    "2014",
+    "dwa w jednym",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Harris",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Bochnia jako dziwne miasto",
+  "Ekshibicjoniści z bocheńskiego parku",
+  "Śmiech z ludzi, którzy tego nie zrozumieją"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "100% badanych, którzy czytali książkę Pompeja, miało mózg."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Jak to mówią, Bochnia to dziwne miasto."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "zeXa_EVPFNo",
+ "title": "Curling - LS #357",
+ "date": "2012-07-10",
+ "duration": 489,
+ "summary": "Odcinek o akcji RMF z paliwem po 3 zł, która przeradza się w rozmowę o politykach i władzy. Dalej omawiają pomysł PSL o zakazie niezdrowych przekąsek w szkolnych sklepikach, sponsoring igrzysk przez McDonald's i Coca-Colę oraz kończą żartem o curlingu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i badminton",
+   "summary_1_sentence": "Rozmowa o bolących mięśniach po meczu w badmintona i początek odcinka.",
+   "tags": [
+    "intro",
+    "badminton",
+    "choroba"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Paliwo po 3 złote",
+   "summary_1_sentence": "Stacja RMF sprzedawała paliwo bez podatków po 3 złote za litr.",
+   "tags": [
+    "paliwo",
+    "rmf",
+    "akcja",
+    "korwin-mikke"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Politycy przed i po władzy",
+   "summary_1_sentence": "Prowadzący narzekają, że każda partia po dojściu do władzy robi to samo.",
+   "tags": [
+    "polityka",
+    "władza",
+    "po",
+    "pis"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Sklepiki szkolne i PSL",
+   "summary_1_sentence": "Pomysł PSL o zakazie wysokokalorycznych przekąsek w sklepikach budzi spór o jego sens.",
+   "tags": [
+    "psl",
+    "sklepiki szkolne",
+    "zdrowie",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 355,
+   "title": "McDonald's i igrzyska",
+   "summary_1_sentence": "Rozmowa o tym, czy fast food i cola to właściwi sponsorzy olimpiady.",
+   "tags": [
+    "mcdonald's",
+    "igrzyska",
+    "coca-cola",
+    "sponsoring"
+   ]
+  },
+  {
+   "start_seconds": 430,
+   "title": "Curling i pożegnanie",
+   "summary_1_sentence": "Żarty o ulubionym sporcie zimowym Włodka, curlingu, a potem pożegnanie.",
+   "tags": [
+    "curling",
+    "olimpiada",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Janusz Korwin-Mikke",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Curling jako ulubiony sport",
+  "Włodek chory"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 430,
+   "text": "Curling. Yeee!"
+  }
+ ]
+}

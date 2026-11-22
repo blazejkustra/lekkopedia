@@ -1,0 +1,77 @@
+{
+ "id": "iSVPsg10ZXc",
+ "title": "Drugi ekran w kinie - LS #782",
+ "date": "2014-02-25",
+ "duration": 265,
+ "summary": "Prowadzący omawiają holenderski film \"App\", podczas seansu którego widzowie mają używać aplikacji na smartfonie jako drugiego ekranu. Porównują to z kampanią promocyjną \"Mrocznego Rycerza\" i kończą rachunkiem sumienia po odcinku.",
+ "topics": [
+  {
+   "start_seconds": 27,
+   "title": "Holenderski film App",
+   "summary_1_sentence": "Holandia wprowadza film współpracujący z aplikacją na telefon, a prowadzący z góry oceniają go jako słaby.",
+   "tags": [
+    "film",
+    "app",
+    "holandia",
+    "trailer"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Drugi ekran w kinie",
+   "summary_1_sentence": "Dyskusja, czy aplikacja interaktywna w kinie ma sens i czy ludzie chcą w ogóle mieć telefon na seansie.",
+   "tags": [
+    "drugi ekran",
+    "kino",
+    "smartfon",
+    "aplikacja"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Promocja Mrocznego Rycerza",
+   "summary_1_sentence": "Przykład udanej kampanii wirusowej Nolana z Jokerem, w której uczestniczyło 10 milionów ludzi.",
+   "tags": [
+    "batman",
+    "nolan",
+    "promocja",
+    "joker"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Polskie promocje filmowe",
+   "summary_1_sentence": "Żartobliwe przykłady polskich filmów z udaną promocją, takich jak \"Karol\" i \"Facet niepotrzebny od zaraz\".",
+   "tags": [
+    "polskie kino",
+    "promocja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Rachunek sumienia po odcinku",
+   "summary_1_sentence": "Pomysł na notesiki, w których widzowie zapisywaliby, czego nauczyli się z odcinka.",
+   "tags": [
+    "pomysł",
+    "notesik",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Christopher Nolan",
+  "Czesław Mozil"
+ ],
+ "running_jokes": [
+  "Ciąża jako zapowiedź i promocja dziecka (brzuch, wymioty, lody z ogórkami)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Po pierwsze będzie słaby, co widać już po samym trailerze."
+  }
+ ]
+}

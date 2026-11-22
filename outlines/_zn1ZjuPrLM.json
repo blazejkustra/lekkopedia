@@ -1,0 +1,95 @@
+{
+ "id": "_zn1ZjuPrLM",
+ "title": "Lil Wayne - LS #409",
+ "date": "2012-09-20",
+ "duration": 334,
+ "summary": "Odcinek zaczyna się od ciekawostki o fanach Lil Wayne'a i wynikach testów SAT, po czym prowadzący żartują z bogatych dzieciaków Instagrama. Opowiadają też o kierowcy, któremu pomógł dopiero wpis na Facebooku, o rosyjskim ostrzeżeniu przed końcem świata 21 grudnia 2012 oraz o absurdalnych cenach iPhone'a w sklepie Wobis.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i zapowiedź odcinka",
+   "summary_1_sentence": "Włodek i Karol zapowiadają odcinek, żartując z tego, kto siedzi po której stronie i kogo obrazi.",
+   "tags": [
+    "wstęp",
+    "zapowiedź",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Random fact: fani Lil Wayne'a i testy SAT",
+   "summary_1_sentence": "Prowadzący komentują badanie, według którego osoby deklarujące Lil Wayne'a jako ulubionego wykonawcę mają najniższe wyniki w SAT.",
+   "tags": [
+    "lil wayne",
+    "random fact",
+    "sat",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Bogate dzieci Instagrama",
+   "summary_1_sentence": "Żartują z Lil Wayne'a jako bogatego dzieciaka Instagrama i zapraszają widzów do wysyłania zdjęć polskich bogatych dzieci.",
+   "tags": [
+    "instagram",
+    "rich kids",
+    "warszawa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Wypadek, ubezpieczyciel i Facebook",
+   "summary_1_sentence": "Historia właściciela auta rozbitego przez pijanego kierowcę, któremu ubezpieczyciel odmówił wypłaty, aż do czasu, gdy sprawę nagłośnił na Facebooku.",
+   "tags": [
+    "ubezpieczenie",
+    "facebook",
+    "oc",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Koniec świata 21.12.2012",
+   "summary_1_sentence": "Rozmawiają o rosyjskim polityku, który miał zalecać mediom milczenie o końcu kalendarza Majów, i o tym, czy warto brać kredyt przed apokalipsą.",
+   "tags": [
+    "apokalipsa",
+    "majowie",
+    "rosja",
+    "kredyt"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "iPhone za dziewięć tysięcy w Wobisie",
+   "summary_1_sentence": "Zszokowani ceną iPhone'a w sklepie Wobis, pomysłowo planują sprzedaż tańszych telefonów za pięć tysięcy.",
+   "tags": [
+    "wobis",
+    "iphone",
+    "apple",
+    "biznes",
+    "ceny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Lil Wayne",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "pozdrawiamy serdecznie firmę Wobis",
+  "bogate dzieci Instagrama",
+  "Karol obraża wszystkich, Włodek tylko niektórych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Lil Wayne jest bogatym dzieciakiem Instagrama."
+  },
+  {
+   "start_seconds": 292,
+   "text": "Sprzedawać iPhone'y za pięć tysięcy. To jest za połowę ceny."
+  }
+ ]
+}

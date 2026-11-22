@@ -1,0 +1,112 @@
+{
+ "id": "7VXjs_BDYk4",
+ "title": "Symptomatycznie - LS #607",
+ "date": "2013-06-25",
+ "duration": 477,
+ "summary": "Odcinek zaczyna się parodią analizy obrazu, potem prowadzący wymyślają słowo symptomatycznie jako hasło do podrywu. Głównym tematem są ubrania z marketów, w tym marka f&f w Tesco, a druga część odcinka poświęcona jest cukrowi, jego zamiennikom i słodzikom.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Analiza obrazu",
+   "summary_1_sentence": "Prowadzą parodię analizy dzieła sztuki na zdjęciu z opaską na oku.",
+   "tags": [
+    "parodia",
+    "sztuka",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Ubiór Polaków",
+   "summary_1_sentence": "Zapowiadają temat ubrań kupowanych w marketach i żartują z koszulki Karola.",
+   "tags": [
+    "moda",
+    "ubrania",
+    "polacy",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Słowo na podryw: symptomatycznie",
+   "summary_1_sentence": "Wymyślają cotygodniowe słowo na podryw i próbują włączyć do niego słowo symptomatycznie.",
+   "tags": [
+    "podryw",
+    "słowo tygodnia",
+    "symptomatycznie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "f&f i ubrania w Tesco",
+   "summary_1_sentence": "Komentują dane o rosnącej sprzedaży marki f&f w Tesco i gafy prezesa Tesco Polska w liczbach.",
+   "tags": [
+    "tesco",
+    "f&f",
+    "sprzedaż",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Ciuchy z marketów i skecz targowy",
+   "summary_1_sentence": "Rozmawiają o jakości marketowych ubrań i odgrywają skecz o targowaniu się o skórzaną marynarkę.",
+   "tags": [
+    "market",
+    "ubrania",
+    "skecz",
+    "jakość"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Cukier i jego zamienniki",
+   "summary_1_sentence": "Przechodzą do cukru, który Polacy zjadają w ogromnych ilościach, i omawiają miód, stevię, pastę daktylową i cukier trzcinowy.",
+   "tags": [
+    "cukier",
+    "zdrowie",
+    "miód",
+    "stevia"
+   ]
+  },
+  {
+   "start_seconds": 374,
+   "title": "Słodziki i Cola zero",
+   "summary_1_sentence": "Spierają się, czy słodziki są zdrowe, powołując się na oświadczenie polskich towarzystw naukowych z 2013 roku, i proszą widzów o linki do artykułów.",
+   "tags": [
+    "słodziki",
+    "cola zero",
+    "aspartam",
+    "dyskusja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Ryszard Tomaszewski"
+ ],
+ "running_jokes": [
+  "Słowo symptomatycznie jako tekst na podryw",
+  "Pała z matematyki dla prezesa Tesco Polska",
+  "Włodek i jego Cola zero",
+  "Rzeszów i jego galerie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 100,
+   "text": "Piękna jest twoja uroda, jest symptomatyczna."
+  },
+  {
+   "start_seconds": 141,
+   "text": "Panie Ryszardzie, z matematyki pała, ale jest pan człowiekiem, który ogarnia markety."
+  },
+  {
+   "start_seconds": 400,
+   "text": "Jestem pewien, że słodziki nie są zdrowe i daję za to całą moją reputację."
+  }
+ ]
+}

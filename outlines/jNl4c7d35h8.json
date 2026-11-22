@@ -1,0 +1,90 @@
+{
+ "id": "jNl4c7d35h8",
+ "title": "Wałbrzych - LS #467",
+ "date": "2012-12-11",
+ "duration": 391,
+ "summary": "Odcinek zaczyna się od reklamy Mini z psami ze schroniska uczonymi jeździć autem. Potem Wałbrzych staje się ulubionym miastem prowadzących po decyzji o zamykaniu lokali nocą, a rozmowa dotyka fotoradarów, opłat za bankomaty i Aliora.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Psy za kierownicą Mini",
+   "summary_1_sentence": "Akcja Mini z psami ze schroniska uczonymi prowadzić auto i wątpliwości, czy to dobra reklama.",
+   "tags": [
+    "mini",
+    "psy",
+    "reklama",
+    "schronisko"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Rysio z Klanu i 1% podatku",
+   "summary_1_sentence": "Żartobliwe brawa dla Rysia z Klanu za apel o przekazanie 1% podatku.",
+   "tags": [
+    "klan",
+    "podatek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Wałbrzych zamyka się na noc",
+   "summary_1_sentence": "Nowe przepisy w Wałbrzychu ograniczają działalność nocną do stacji, aptek i hoteli, a prowadzący żartują z sylwestrem do 23:50.",
+   "tags": [
+    "wałbrzych",
+    "przepisy",
+    "sylwester",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Fotoradary",
+   "summary_1_sentence": "Badanie pokazuje, że fotoradary prawie nie zmieniają prędkości kierowców, a prowadzący kwestionują wiarygodność sondaży.",
+   "tags": [
+    "fotoradary",
+    "sondaż",
+    "kierowcy",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Opłaty za bankomaty i Alior",
+   "summary_1_sentence": "Planowane opłaty za wypłaty z bankomatów oraz fala skarg na nowe opłaty w Alior Banku.",
+   "tags": [
+    "bankomaty",
+    "banki",
+    "alior",
+    "opłaty"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Podsumowanie i psia pogoda",
+   "summary_1_sentence": "Żartobliwa kampania Włodka i dygresja o psiej pogodzie bez widocznych psów.",
+   "tags": [
+    "zakończenie",
+    "pogoda",
+    "psy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Roman Szełemej",
+  "Rysio z Klanu"
+ ],
+ "running_jokes": [
+  "Wałbrzych jako ulubione miasto Polski",
+  "Psy i koty",
+  "Pytanie, gdzie leży Warszawa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 345,
+   "text": "Ja dlatego głosuję na Karola Paciorka, bo uważam, że mogę mu zaufać."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "3g1hbD25_9A",
+ "title": "Poczta Polska - zwolnienia wpływają na to ile idzie list priorytetowy",
+ "date": "2025-05-23",
+ "duration": 995,
+ "summary": "Odcinek zaczyna się od żartów o pieprzykach, potem prowadzący komentują zwolnienia i pogorszenie pracy Poczty Polskiej oraz roznoszenie emerytur. Następnie przeglądają telewizje z całego świata na stronie znalezionej na Wykopie, a na koniec omawiają głupich przestępców i pana Andrzeja z TikToka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pieprzyki i skanowanie znamion",
+   "summary_1_sentence": "Rozmowa o skanowaniu znamion i badaniu pieprzyków kamerką.",
+   "tags": [
+    "zdrowie",
+    "znamiona",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Poczta Polska i czas doręczenia",
+   "summary_1_sentence": "Karol pokazuje, że list priorytetowy idzie teraz trzy dni robocze, a prowadzący porównują to z zagranicą.",
+   "tags": [
+    "poczta",
+    "priorytet",
+    "usługi",
+    "Polska"
+   ]
+  },
+  {
+   "start_seconds": 152,
+   "title": "Przekazy, renty i listonosze",
+   "summary_1_sentence": "Dyskusja o tym, jak rzadko bywają na poczcie, o emeryturach roznoszonych przez listonoszy i o gotówce.",
+   "tags": [
+    "emerytury",
+    "listonosze",
+    "gotówka",
+    "poczta"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Telewizja z całego świata",
+   "summary_1_sentence": "Prowadzący przeglądają zagraniczne stacje telewizyjne, między innymi z Afryki, Grenlandii, Chin, Indii i Meksyku.",
+   "tags": [
+    "telewizja",
+    "świat",
+    "Wykop",
+    "internet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 671,
+   "title": "Kradzieże i kamuflaż za drzewem",
+   "summary_1_sentence": "Newsy o złodzieju busa z aktywnym GPS-em i kobiecie, która po kradzieży próbowała ukryć się za drzewem.",
+   "tags": [
+    "przestępcy",
+    "newsy",
+    "policja",
+    "kampery"
+   ]
+  },
+  {
+   "start_seconds": 812,
+   "title": "Pan Andrzej z TikToka",
+   "summary_1_sentence": "Prowadzący oglądają konto pana Andrzeja, który pokazuje konie i klasę S, i żartują o szukaniu partnerki.",
+   "tags": [
+    "TikTok",
+    "pan Andrzej",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Remigiusz Mróz",
+  "Jarek Kuźniar",
+  "pan Andrzej"
+ ],
+ "running_jokes": [
+  "kampery i ich ceny",
+  "zjadanie kilku kęsów i zwracanie jedzenia w kolejnych knajpach",
+  "pozdrowienia dla społeczności Wykopu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Poczta działa coraz gorzej. No i co z tego? Coraz gorzej."
+  },
+  {
+   "start_seconds": 512,
+   "text": "Stary, powiem ci tak. Patrzę sobie na te kampery ze 150 koła, ze 170 koła, no spoko."
+  },
+  {
+   "start_seconds": 872,
+   "text": "Pan Andrzej jest wspaniały. Ma konie, ma S klasę, wygląda na sympatycznego."
+  }
+ ]
+}

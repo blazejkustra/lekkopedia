@@ -1,0 +1,95 @@
+{
+ "id": "196Pk6eMjXU",
+ "title": "Igrzyska Olimpijskie w Sochi 2014 - LS #770",
+ "date": "2014-02-07",
+ "duration": 313,
+ "summary": "Odcinek poświęcony igrzyskom w Soczi: kosztom, przygotowaniom hoteli i absurdom z podwójnymi toaletami. Pod koniec prowadzący omawiają obniżki płac we włoskiej fabryce Electroluksa i porównują zarobki z cenami w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro i Soczi",
+   "summary_1_sentence": "Żartobliwe intro i pierwsze uwagi o mieście, w którym odbędą się igrzyska.",
+   "tags": [
+    "intro",
+    "soczi",
+    "igrzyska",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Miasto, góry i władza Putina",
+   "summary_1_sentence": "Rozmowa o położeniu Soczi i o tym, że decyzja o igrzyskach zależała od Putina.",
+   "tags": [
+    "soczi",
+    "putin",
+    "ropczyce",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Koszty i niedociągnięcia w hotelach",
+   "summary_1_sentence": "Omówienie 50 miliardów dolarów na igrzyska oraz rdzawej wody i braku klamek w pokojach.",
+   "tags": [
+    "koszty",
+    "hotele",
+    "soczi",
+    "niedociągnięcia"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Dwie toalety obok siebie",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy w sportowych pokojach zamiast bidetu wstawiono drugi sedes.",
+   "tags": [
+    "toalety",
+    "bidet",
+    "soczi",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Obniżki płac w Electroluksie",
+   "summary_1_sentence": "Włoscy pracownicy mają zarabiać mniej, a pracodawcy grożą obniżką do poziomu Polaków.",
+   "tags": [
+    "włochy",
+    "electrolux",
+    "płace",
+    "kryzys"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Problemy przedweekendowe i zakończenie",
+   "summary_1_sentence": "Karol i Włodek wyśmiewają przyszłe kłopoty widzów z cenami i żegnają się parodią kaznodziei.",
+   "tags": [
+    "ceny",
+    "zarobki",
+    "outro",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Władimir Putin"
+ ],
+ "running_jokes": [
+  "Putin kazałby klikać łapkę w górę",
+  "Bidet jako drugi kibel",
+  "Alleluja i do przodu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 76,
+   "text": "50 miliardów dolarów za organizację, nie wiem, skąd te pieniądze się wzięły."
+  },
+  {
+   "start_seconds": 259,
+   "text": "Alleluja i do przodu."
+  }
+ ]
+}

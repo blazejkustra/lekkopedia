@@ -1,0 +1,93 @@
+{
+ "id": "RETLq2_5EV8",
+ "title": "Adam Szustak OP kontra Karol Paciorek - Lekko Stronniczy #1176",
+ "date": "2020-04-06",
+ "duration": 703,
+ "summary": "Prowadzący zaczynają od żartu, że zapomnieli nazwy własnego programu, a potem Karol pokazuje, jak naprawić czarną bluzę. Większość odcinka zajmuje gra GeoGuessr, w której zgadują miejsca na mapie świata na podstawie zdjęć. Pod koniec czytają maile widzów, w tym ilustracje i miłe słowa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapomniana nazwa programu",
+   "summary_1_sentence": "Włodek i Karol udają, że nie pamiętają, jak nazywa się ich program.",
+   "tags": [
+    "wstęp",
+    "żart",
+    "nazwa programu",
+    "ten drugi"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Jak naprawić czarną bluzę",
+   "summary_1_sentence": "Karol prezentuje krótki poradnik, jak sprawić, by na czarnej bluzie nie było widać plam.",
+   "tags": [
+    "bluza",
+    "poradnik",
+    "ubrania",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "GeoGuessr: pierwsza runda",
+   "summary_1_sentence": "Zgadują miejsce na mapie świata po zdjęciach z Google Maps, a wygrywa ten, kto pinezkę wbije najbliżej.",
+   "tags": [
+    "geoguessr",
+    "gra",
+    "google maps",
+    "geografia"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Kolejne rundy gry",
+   "summary_1_sentence": "Trafiają miejsca od północy Polski po Stany i okolice Katowic, często mylnie.",
+   "tags": [
+    "geoguessr",
+    "polska",
+    "stany",
+    "pomyłki"
+   ]
+  },
+  {
+   "start_seconds": 576,
+   "title": "Podsumowanie gry",
+   "summary_1_sentence": "Żartują, że zeszli do poziomu podstawówki, ale gra daje dużo radości w czasie izolacji.",
+   "tags": [
+    "podsumowanie",
+    "gra",
+    "radość",
+    "izolacja"
+   ]
+  },
+  {
+   "start_seconds": 627,
+   "title": "Mail z ilustracjami",
+   "summary_1_sentence": "Widzka przysyła rysunki prowadzących i dziękuje za poprawę humoru w czasie kwarantanny.",
+   "tags": [
+    "mail od widza",
+    "rysunki",
+    "pochwała",
+    "kwarantanna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Zapominanie nazwy programu",
+  "Włodek jako ten drugi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 576,
+   "text": "Cały świat zeszliśmy do poziomu czwartej, szóstej klasy podstawówki, ale ile radości to daje."
+  },
+  {
+   "start_seconds": 53,
+   "text": "To lekko stronniczy, właśnie o to mi chodziło."
+  }
+ ]
+}

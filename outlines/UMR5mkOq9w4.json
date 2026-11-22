@@ -1,0 +1,97 @@
+{
+ "id": "UMR5mkOq9w4",
+ "title": "Weekend - LS #460",
+ "date": "2012-11-30",
+ "duration": 390,
+ "summary": "Piątkowy odcinek zaczyna się od PKP, które wydaje 8 milionów na ankietę o tym, co denerwuje pasażerów, a prowadzący wyliczają, ile prezes może zarabiać, byle pociągi działały. Potem następuje tyrada przeciw gołębiom, historia gołębia z szyfrem z wojny i weekendowa piosenka na pożegnanie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "PKP wydaje 8 milionów na ankietę",
+   "summary_1_sentence": "Kpiny z pomysłu zbadania, co denerwuje pasażerów, kiedy odpowiedzi są oczywiste: brud, spóźnienia, stare wagony.",
+   "tags": [
+    "pkp",
+    "koleje",
+    "absurdy",
+    "ankieta"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Ostatni wagon po katastrofie",
+   "summary_1_sentence": "Opowieść o tym, że po katastrofie kolejowej wszyscy tłoczyli się w ostatnim wagonie.",
+   "tags": [
+    "katastrofa",
+    "pociąg",
+    "strach"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Niech prezes zarabia, byle działało",
+   "summary_1_sentence": "Eskalująca wyliczanka zarobków prezesa PKP, pod warunkiem że pociągi będą jeździć sprawnie.",
+   "tags": [
+    "pkp",
+    "prezes",
+    "zarobki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Nienawiść do gołębi",
+   "summary_1_sentence": "Włodek wygłasza tyradę przeciw gołębiom i proponuje umieścić je w zoo.",
+   "tags": [
+    "gołębie",
+    "tyrada",
+    "zwierzęta"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Gołąb z zaszyfrowaną wiadomością",
+   "summary_1_sentence": "Z drugiej wojny przetrwała wiadomość od gołębia, której nie da się odszyfrować bez klucza, i prowadzący snują domysły.",
+   "tags": [
+    "gołąb",
+    "wojna",
+    "szyfr",
+    "enigma"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Weekend i piosenka",
+   "summary_1_sentence": "Pożegnanie przed weekendem i śpiewanie piosenki zespołu Weekend.",
+   "tags": [
+    "weekend",
+    "piosenka",
+    "zakończenie",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mike Tyson",
+  "Winston Churchill",
+  "Adam Mickiewicz",
+  "Juliusz Słowacki",
+  "Czesław Miłosz"
+ ],
+ "running_jokes": [
+  "Niech zarabia, ale niech działa",
+  "Nienawiść do gołębi",
+  "Odradzanie weekendowej libacji i rutinoscorbinu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 156,
+   "text": "Niech zarabia 300, ale żebym przy sikaniu w PKP nie musiał się trzymać wszystkich ścian."
+  },
+  {
+   "start_seconds": 208,
+   "text": "Nienawidzę gołębi, nie cierpię gołębi, nie znoszę gołębi."
+  }
+ ]
+}

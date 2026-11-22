@@ -1,0 +1,138 @@
+{
+ "id": "e8gYinzfGLU",
+ "title": "Szukamy miejsca na 2000 odcinek. Pomożecie? - Lekko Stronniczy 1838",
+ "date": "2022-10-19",
+ "duration": 1028,
+ "summary": "Prowadzący opowiadają o koncercie w NOSPR, o Monice i o ogólnej niechęci Karola do koncertów. Główny wątek to wybór miejsca na 2000. odcinek: Włodek proponuje dom kultury w Ropczycach, Karol woli Kraków. Na końcu czytają maile o filmie \"kropki\" na lekcji wychowawczej i o podkładkach pod monitor.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Otwarcie odcinka",
+   "summary_1_sentence": "Krótkie powitanie i luźne żarty przed właściwymi tematami.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "powitanie",
+    "luz"
+   ]
+  },
+  {
+   "start_seconds": 92,
+   "title": "Hamlet i polecany audiobook",
+   "summary_1_sentence": "Wspomnienie nieprzygotowanej odpowiedzi ustnej z Hamleta oraz polecenie audiobooka z biografią.",
+   "tags": [
+    "hamlet",
+    "liceum",
+    "audiobook",
+    "biografia"
+   ]
+  },
+  {
+   "start_seconds": 145,
+   "title": "Koncert w NOSPR",
+   "summary_1_sentence": "Włodek opowiada o wyjściu na koncert do NOSPR i o tym, że opuścił salę jako pierwszy.",
+   "tags": [
+    "nospr",
+    "koncert",
+    "katowice",
+    "wyjście"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Monika, przytulanie i niechęć do koncertów",
+   "summary_1_sentence": "Karol opowiada o wieczornym przytulaniu do Moniki, a potem tłumaczy, dlaczego koncerty na żywo nie przemawiają do niego jak nagrania studyjne.",
+   "tags": [
+    "monika",
+    "przytulanie",
+    "koncerty",
+    "sigur rós"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "2000. odcinek w domu kultury w Ropczycach",
+   "summary_1_sentence": "Włodek wymienia zalety domu kultury w Ropczycach, Karol protestuje, a obaj zastanawiają się, kto by dojechał.",
+   "tags": [
+    "2000 odcinek",
+    "ropczyce",
+    "dom kultury",
+    "publiczność"
+   ]
+  },
+  {
+   "start_seconds": 638,
+   "title": "Alternatywy w Krakowie",
+   "summary_1_sentence": "Karol proponuje Kraków i sprawdza pojemność różnych miejsc, a Włodek nie chce przepychać Ropczyc na siłę.",
+   "tags": [
+    "kraków",
+    "miejsce",
+    "pojemność",
+    "ankieta"
+   ]
+  },
+  {
+   "start_seconds": 769,
+   "title": "Gdzie jechać na jubileusz",
+   "summary_1_sentence": "Spór o to, czy wyjazd na 2000. odcinek może być daleko, i apel o pomysły do widzów.",
+   "tags": [
+    "dojazd",
+    "jubileusz",
+    "widzowie",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 849,
+   "title": "Licealiści i film \"kropki\" na godzinie wychowawczej",
+   "summary_1_sentence": "Mail uczniów 10 LO w Warszawie opisuje lekcję, na której wychowawczyni puściła film \"kropki\", a prowadzący zgadują jej intencję.",
+   "tags": [
+    "liceum",
+    "kropki",
+    "godzina wychowawcza",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 926,
+   "title": "Maile Jacka i podkładki pod monitor",
+   "summary_1_sentence": "Na zakończenie krótkie maile, w tym propozycja używania książek jako podkładek pod monitor i żarty o ich wartości kalorycznej.",
+   "tags": [
+    "home office",
+    "książki",
+    "podkładka",
+    "maile"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika",
+  "Ola",
+  "Sigur Rós",
+  "Marcin Daniec",
+  "Klara",
+  "Jacek",
+  "Remigiusz Mróz"
+ ],
+ "running_jokes": [
+  "Ropczyce jako miejsce nagrania",
+  "Karol uciekający z koncertu przed końcem",
+  "Dwie książki jako podkładka pod monitor"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 285,
+   "text": "Nic mnie tak nie podnosi na duchu jak wieczorne przytulanie."
+  },
+  {
+   "start_seconds": 740,
+   "text": "Uważam, że Kraków naprawdę jest najlepszym miejscem, żeby to zrobić."
+  },
+  {
+   "start_seconds": 980,
+   "text": "Dwie książki na podkładkę pod monitor."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "fd863EK8L9Q",
+ "title": "Gruby temat - LS #406",
+ "date": "2012-09-17",
+ "duration": 300,
+ "summary": "Odcinek wokół wywiadu Michała Figurskiego, który po zwolnieniu skarżył się, że musi liczyć wydatki i zrezygnować z cotygodniowego sushi. Prowadzący tworzą żartobliwą grupę wsparcia, a potem komentują artykuł o technologicznym rasizmie związanym z iPhone'em 5.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i chipsy Pringles",
+   "summary_1_sentence": "Random na dziś o składzie chipsów Pringles i krótkie otwarcie odcinka.",
+   "tags": [
+    "random",
+    "pringles",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Wywiad Figurskiego o braku pieniędzy",
+   "summary_1_sentence": "Michał Figurski opowiada, jak trudne jest jego życie po zwolnieniu, a prowadzący ironizują.",
+   "tags": [
+    "figurski",
+    "wywiad",
+    "pieniądze",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Grupa wsparcia dla Figurskiego",
+   "summary_1_sentence": "Żartują o założeniu grupy wsparcia i o bojkocie sushi oraz liczenia wydatków.",
+   "tags": [
+    "grupa wsparcia",
+    "sushi",
+    "bojkot",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Rasizm technologiczny",
+   "summary_1_sentence": "Omawiają artykuł katolickiego dziennika o dyskryminacji osób bez najnowszych smartfonów.",
+   "tags": [
+    "iphone 5",
+    "technologia",
+    "artykuł",
+    "rasizm"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Elita Polski i pożegnanie",
+   "summary_1_sentence": "Wspominają stronę Elita Polski i zapraszają na Facebooka.",
+   "tags": [
+    "elita polski",
+    "facebook",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał Figurski"
+ ],
+ "running_jokes": [
+  "żarty o wadze Michała Figurskiego",
+  "bojkot sushi",
+  "Rich Kids of Instagram"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 186,
+   "text": "Pomyśl o wszystkich tych bezrobotnych, którzy też nie mogą pójść na sushi."
+  }
+ ]
+}

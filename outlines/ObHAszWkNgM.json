@@ -1,0 +1,94 @@
+{
+ "id": "ObHAszWkNgM",
+ "title": "Zło Reklamowe - LS #448",
+ "date": "2012-11-14",
+ "duration": 403,
+ "summary": "Prowadzący zaczynają od najgorszej kawy i oszustwa w sklepowej prezentacji telewizorów. Komentują reklamę z głupim ojcem i krytykują reklamy, po czym omawiają badanie małp, które pokazuje, że niższa kaloryczność diety nie wydłuża życia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i kawa z cukrem",
+   "summary_1_sentence": "Żartują o propozycji zagrania w pornosie i o strasznej kawie z cukrem, którą trzeba było przepić wodą.",
+   "tags": [
+    "intro",
+    "kawa",
+    "żarty",
+    "słoneczko"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Oszustwo na telewizorach",
+   "summary_1_sentence": "Karol odkrył w sklepie, że telewizory w standardowej rozdzielczości mają specjalnie obniżony kontrast i nasycenie.",
+   "tags": [
+    "telewizory",
+    "oszustwo",
+    "high definition",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Bośniak upozorował własną śmierć",
+   "summary_1_sentence": "Opowiadają o 45-latku, który udawał, że umarł, żeby sprawdzić, kto przyjdzie na pogrzeb.",
+   "tags": [
+    "pogrzeb",
+    "bośnia",
+    "oszustwo",
+    "przyjaciele"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Reklama z głupim ojcem",
+   "summary_1_sentence": "Krytykują reklamę sera Almette, w której ojciec niczego nie wie o składnikach.",
+   "tags": [
+    "reklama",
+    "almette",
+    "barwniki",
+    "ojciec"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Wizyta u fryzjera",
+   "summary_1_sentence": "Włodek opowiada, jak śmiał się podczas mycia głowy u fryzjera, i żartują z oszustw w sklepach.",
+   "tags": [
+    "fryzjer",
+    "żarty",
+    "włosy",
+    "kontrast"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Badanie małp i dieta",
+   "summary_1_sentence": "Opisują badanie małp, w którym niższa kaloryczność diety nie wydłużyła życia, i zastanawiają się, co to oznacza dla ludzi.",
+   "tags": [
+    "dieta",
+    "badanie",
+    "małpy",
+    "długowieczność"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Stany Zjednoczone Ameryki Północnej, które są jednocześnie federacją",
+  "oszustwo z obniżonym kontrastem",
+  "Tato, a co to są sztuczne barwniki? Nie wiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 138,
+   "text": "Tato, a co to są sztuczne barwniki? Nie wiem, kochanie."
+  },
+  {
+   "start_seconds": 357,
+   "text": "Jedz tę kromkę."
+  }
+ ]
+}

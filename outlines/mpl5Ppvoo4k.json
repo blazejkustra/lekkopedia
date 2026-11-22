@@ -1,0 +1,113 @@
+{
+ "id": "mpl5Ppvoo4k",
+ "title": "Nieskuteczna antykoncepcja - LS #664",
+ "date": "2013-09-12",
+ "duration": 252,
+ "summary": "Odcinek o antykoncepcji, w którym prowadzący komentują badania pokazujące, że wiele młodych kobiet w USA nie stosuje tabletek. Przerywają go wtrącenia o Radiu Maryja i fikcyjny telefon od słuchacza Zbigniewa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź tematu antykoncepcji",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek o antykoncepcji i dzielą się rolami dobrego i złego.",
+   "tags": [
+    "intro",
+    "antykoncepcja"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Radio Maryja o Gazecie Wyborczej",
+   "summary_1_sentence": "Włodek opowiada, że w Radiu Maryja usłyszał porównanie Gazety Wyborczej do komuny, która niszczy duszę.",
+   "tags": [
+    "radio maryja",
+    "gazeta wyborcza",
+    "kościół",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Telefon od Zbigniewa",
+   "summary_1_sentence": "Fikcyjny słuchacz Zbigniew dzwoni z kościelną nutą i skarży się na teściową.",
+   "tags": [
+    "zbigniew",
+    "skecz",
+    "teściowa",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Badania o stosunku przerywanym",
+   "summary_1_sentence": "31 procent młodych Amerykanek polega na stosunku przerywanym zamiast na pigułkach.",
+   "tags": [
+    "badania",
+    "stosunek przerywany",
+    "usa",
+    "młode kobiety"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Wady pigułek i prezerwatyw",
+   "summary_1_sentence": "Prowadzący wymieniają obawy związane z pigułkami i kłopoty z kupowaniem prezerwatyw.",
+   "tags": [
+    "pigułki",
+    "prezerwatywy",
+    "wady"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Odpowiedzialność i krytyka badań",
+   "summary_1_sentence": "Karol apeluje o odpowiedzialność i krytykuje ludzi, którzy cofają się w kontroli urodzeń.",
+   "tags": [
+    "odpowiedzialność",
+    "rodzina",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Zakończenie i Riddick",
+   "summary_1_sentence": "Pożegnanie z odesłaniem do recenzji filmu Riddick.",
+   "tags": [
+    "kino",
+    "riddick",
+    "zakończenie"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Zbigniew i Michnik",
+   "summary_1_sentence": "Zbigniew dzwoni jeszcze raz, narzekając na Michnika i dawnych działaczy Solidarności.",
+   "tags": [
+    "zbigniew",
+    "michnik",
+    "solidarność",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Adam Michnik",
+  "Kanye West",
+  "Zbigniew",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Fikcyjny słuchacz Zbigniew z pozdrowieniem Pokój z tobą",
+  "Narzekanie Zbigniewa na teściową i Gazetę Wyborczą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Komuna niszczyła ciało, a Gazeta Wyborcza niszczy duszę."
+  },
+  {
+   "start_seconds": 157,
+   "text": "Świat idzie do tyłu i jeszcze okrakiem."
+  }
+ ]
+}

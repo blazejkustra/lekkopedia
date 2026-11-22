@@ -1,0 +1,122 @@
+{
+ "id": "pf8P08NjLiI",
+ "title": "Mój stary to fan wędkarstwa",
+ "date": "2023-10-11",
+ "duration": 768,
+ "summary": "Odcinek rozpoczynają scenki o wędkarzach, po których prowadzący komentują Las Vegas Sphere i czytają o składkach PZW. W środku jest blok reklamowy Rankomatu. Potem rozmawiają o miłym YouTubie, nowym przycisku w iPhonie i starych abonamentach telefonicznych.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Scenki o rybach i wersalce",
+   "summary_1_sentence": "Skecz o wędkarzach, karasiach i szczupaku jako królu wód, z dygresją o wersalce.",
+   "tags": [
+    "scenka",
+    "wędkarstwo",
+    "żarty",
+    "wersalka"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Sphere w Las Vegas",
+   "summary_1_sentence": "Prowadzący komentują animacje na zewnętrznych ekranach Sphere i ceny biletów na koncert.",
+   "tags": [
+    "las vegas",
+    "sphere",
+    "koncert",
+    "bilety"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Reklama Rankomatu",
+   "summary_1_sentence": "Prowadzący opowiadają o ubezpieczeniu mieszkania i samochodu przez Rankomat.",
+   "tags": [
+    "reklama",
+    "rankomat",
+    "ubezpieczenia",
+    "mieszkanie"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "PZW i składki wędkarskie",
+   "summary_1_sentence": "Odczytują komunikat o składkach PZW i omawiają zarzuty, że to relikt przeszłości.",
+   "tags": [
+    "pzw",
+    "wędkarstwo",
+    "składki",
+    "wykop"
+   ]
+  },
+  {
+   "start_seconds": 502,
+   "title": "Karol nie był na rybach",
+   "summary_1_sentence": "Rozmowa o tym, że Karol rzadko łowił ryby, i o rowerowych planach z dziećmi.",
+   "tags": [
+    "ryby",
+    "dzieci",
+    "rower",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Miły YouTube",
+   "summary_1_sentence": "Pochwała nagrania, w którym ktoś rozmawia z ludźmi na ulicy bez dram i pranków.",
+   "tags": [
+    "youtube",
+    "interakcje",
+    "pozytywne",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 651,
+   "title": "Przycisk w iPhonie i dawne abonamenty",
+   "summary_1_sentence": "Włodek pokazuje nowy przycisk akcji w iPhonie i wspomina minuty w abonamencie sprzed lat.",
+   "tags": [
+    "iphone",
+    "telefon",
+    "abonament",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 732,
+   "title": "Zakończenie i tydzień gościnny",
+   "summary_1_sentence": "Pomysł, aby w przyszłości poprowadzić cały tydzień z Dawidem, oraz prośba o maile.",
+   "tags": [
+    "zakończenie",
+    "dawid",
+    "maile",
+    "plany"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Hubert Urbański",
+  "Dawid Myśliwiec",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Szczupak jest królem wód",
+  "Karasie jedzą",
+  "Wersalka i wygięte łóżko",
+  "Lista zwierząt leśnych (łosie, borsuki, kuny, jenoty)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Szczupak jest królem wód."
+  },
+  {
+   "start_seconds": 317,
+   "text": "Karasie jedzą, a szczupaki są królem wód, tak jak lew jest królem dżungli."
+  },
+  {
+   "start_seconds": 555,
+   "text": "Można robić w 2023 roku miłego YouTube'a, który nie jest oparty na gnojeniu kogoś na dramach."
+  }
+ ]
+}

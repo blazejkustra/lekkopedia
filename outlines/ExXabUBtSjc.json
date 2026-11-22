@@ -1,0 +1,110 @@
+{
+ "id": "ExXabUBtSjc",
+ "title": "Film z wesela i kamerzysta weselny, czyli Karola opowieść o weselu",
+ "date": "2025-03-04",
+ "duration": 952,
+ "summary": "Włodek jest w marynarce, a odcinek zaczyna się od kanapki i planów gry na gitarze. Prowadzący omawiają badanie o myszach, które reanimują nieprzytomnych kolegów, i opowiadają o weselu z kamerzystą z monopodem. Dalej mówią o asteroidzie 2024 YR4, a odcinek kończy piosenka o radykalnym centrum.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Marynarka, kanapka i gitara",
+   "summary_1_sentence": "Włodek jest w marynarce, zjadł kanapkę z Żabki i zapowiada piosenkę na koniec.",
+   "tags": [
+    "intro",
+    "gitara",
+    "kanapka",
+    "marynarka"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Myszy ratujące kolegów",
+   "summary_1_sentence": "Omawiają eksperyment, w którym mysz próbuje ocucić nieprzytomną mysz, wyciągając jej język.",
+   "tags": [
+    "myszy",
+    "badania",
+    "ratowanie",
+    "zwierzęta"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Resuscytacja u ludzi",
+   "summary_1_sentence": "Rozmawiają, jak wygląda prawidłowa pomoc nieprzytomnej osobie i czy ratownik bez przeszkolenia powinien tylko uciskać klatkę.",
+   "tags": [
+    "resuscytacja",
+    "pierwsza pomoc",
+    "klatka piersiowa",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Wesele i kamerzysta",
+   "summary_1_sentence": "Karol opowiada o weselu, na którym wódka i kamerzysta z monopodem i serwem w obiektywie byli główną atrakcją.",
+   "tags": [
+    "wesele",
+    "kamerzysta",
+    "wódka",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 496,
+   "title": "Rozmowy o polityce i zdjęcia",
+   "summary_1_sentence": "Wspominają rozmowy z rodziną o polityce, potem Włodek pokazuje zdjęcie z wakacji i żartuje o grupie na WhatsAppie.",
+   "tags": [
+    "polityka",
+    "rodzina",
+    "wakacje",
+    "whatsapp"
+   ]
+  },
+  {
+   "start_seconds": 639,
+   "title": "Asteroida 2024 YR4",
+   "summary_1_sentence": "Wspominają, że ryzyko zderzenia asteroidy z Ziemią zostało wykluczone przez NASA i ESA.",
+   "tags": [
+    "asteroida",
+    "nasa",
+    "kosmos",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 796,
+   "title": "Piosenka o radykalnym centrum",
+   "summary_1_sentence": "Odcinek kończy się piosenką o symetryście i dziwnym dialogiem o myszce, która nie oddycha.",
+   "tags": [
+    "piosenka",
+    "radykalne centrum",
+    "symetrysta",
+    "gitara"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Piosenka o radykalnym centrum i symetryście",
+  "Seks, klop i jedzenie naraz",
+  "Nie przerywaj mi teraz, bo to jest bardzo istotne"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Witam bardzo serdecznie w programie, który używacie albo do seksu, albo siedzieć na klopie, albo coś zjeść."
+  },
+  {
+   "start_seconds": 471,
+   "text": "Wideofilmowanie, kompleksowa obsługa twojej imprezy weselnej, polecam."
+  },
+  {
+   "start_seconds": 796,
+   "text": "Lubił brać pieniądze od jednych i od drugich, symetrystą jestem."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "2dos8LSZDak",
+ "title": "Efekt potwierdzenia | KWTW",
+ "date": "2015-05-27",
+ "duration": 439,
+ "summary": "Karol Paciorek tłumaczy efekt potwierdzenia, czyli filtr w mózgu, który każe nam widzieć tylko argumenty zgodne z naszymi poglądami. Ilustruje go zagadką z ciągiem 2, 4, 6, własną historią poznania Włodka Markowicza przez zakup MacBooka i przykładem koszykarza Steve'a Kerra, a radzi znaleźć kogoś, kto przedstawi argumenty przeciw.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czym jest efekt potwierdzenia",
+   "summary_1_sentence": "Wszyscy mamy uprzedzenie, które sprawia, że uważamy swoje wybory za mądrzejsze od cudzych.",
+   "tags": [
+    "efekt potwierdzenia",
+    "mózg",
+    "uprzedzenia",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Filtr w głowie i zagadka 2, 4, 6",
+   "summary_1_sentence": "Na przykładzie uczniów zgadujących klucz nauczyciela widać, że szukamy potwierdzenia własnej hipotezy zamiast jej obalenia.",
+   "tags": [
+    "confirmation bias",
+    "eksperyment",
+    "uczniowie",
+    "liczby"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Jak MacBook doprowadził do poznania Włodka",
+   "summary_1_sentence": "Paciorek opowiada, jak kupił MacBooka po obejrzeniu filmu, trafił na blog Pawła Nowaka i tak poznał Włodka Markowicza, z którym zaczął robić Lekko Stronniczego.",
+   "tags": [
+    "macbook",
+    "włodek markowicz",
+    "apple blog",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Steve Kerr i selektywna pamięć",
+   "summary_1_sentence": "Pamiętamy trafione rzuty w ostatniej sekundzie, a zapominamy o setkach nietrafionych, bo pamięć podsuwa argumenty pod nasze decyzje.",
+   "tags": [
+    "koszykówka",
+    "steve kerr",
+    "pamięć",
+    "decyzje"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Wnioski i rada: posłuchaj drugiej strony",
+   "summary_1_sentence": "Warto mieć kogoś, kto przedstawi argumenty przeciw, zanim podejmiemy ważną decyzję, bo własny filtr utrudnia ich ocenę.",
+   "tags": [
+    "decyzje",
+    "kredyt",
+    "związek",
+    "rada"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paweł Nowak",
+  "Anthony Hopkins",
+  "Ryan Gosling",
+  "Steve Kerr"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 389,
+   "text": "Otwórz się na argumenty drugiej strony i faktycznie zobacz, czy masz rację i czy to jest dobry wybór."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Pewne upośledzenie naszego mózgu, które mają wszyscy i sprawia, że jesteśmy idiotami."
+  }
+ ]
+}

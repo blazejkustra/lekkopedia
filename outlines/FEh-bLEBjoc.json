@@ -1,0 +1,103 @@
+{
+ "id": "FEh-bLEBjoc",
+ "title": "Lekarz przez telefon - LS #939",
+ "date": "2014-10-02",
+ "duration": 409,
+ "summary": "Prowadzący dyskutują o aplikacji do diagnozowania trądziku przez zdjęcia i szerzej o wizytach lekarskich na odległość. Rozważają etykę, wygodę, rolę algorytmów w medycynie, starszych pacjentów i pomysł symbolicznej opłaty za wizytę.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Aplikacja dla osób z trądzikiem",
+   "summary_1_sentence": "Opisują aplikację, w której można wysłać zdjęcia skóry lekarzowi, ale zauważają problem z receptami.",
+   "tags": [
+    "aplikacja",
+    "trądzik",
+    "lekarz",
+    "recepta"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Czy lekarz przez telefon jest etyczny",
+   "summary_1_sentence": "Zastanawiają się, czy technologia pozwala na zdalne wizyty i czy to nie psuje zawodu lekarza.",
+   "tags": [
+    "telemedycyna",
+    "etyka",
+    "lekarze",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Algorytmy zamiast lekarzy",
+   "summary_1_sentence": "Rozmowa o przyszłości, w której algorytmy i urządzenia diagnostyczne mogłyby zastąpić lekarzy, oraz o zaufaniu do maszyn.",
+   "tags": [
+    "algorytmy",
+    "diagnostyka",
+    "samochody autonomiczne",
+    "zaufanie"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Żart o zdjęciu dupy",
+   "summary_1_sentence": "Włodek ilustruje problem diagnozowania absurdalną scenką z lekarzem i zdjęciem.",
+   "tags": [
+    "żarty",
+    "lekarz",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Skrócenie procesu i profilaktyka",
+   "summary_1_sentence": "Włodek podkreśla zalety skrócenia drogi do lekarza, bo wielu ludzi z lenistwa nie idzie na wizytę mimo objawów.",
+   "tags": [
+    "profilaktyka",
+    "kolejki",
+    "służba zdrowia",
+    "diagnoza"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Urządzenia do pomiarów i starsi pacjenci",
+   "summary_1_sentence": "Dyskusja o domowych urządzeniach do pomiaru pulsu i o tym, że starsi ludzie chodzą do lekarza także po kontakt z innymi.",
+   "tags": [
+    "puls",
+    "urządzenia",
+    "seniorzy",
+    "socjalizacja"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Opłata za wizytę i scenka u lekarza",
+   "summary_1_sentence": "Pomysł symbolicznej opłaty za wizytę przechodzi w scenkę z lekarzem i pacjentem z dziwną naroślą.",
+   "tags": [
+    "opłata",
+    "stomatolog",
+    "scenka",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Zdjęcie dupy wysyłane lekarzowi",
+  "Pięta jako narośl"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 362,
+   "text": "Jest pan brzydki jak cholera, ale zdrowy. Nic się nie da zrobić, takie jednostki też mają prawo żyć."
+  },
+  {
+   "start_seconds": 386,
+   "text": "To nie jest narośl. To jest pięta."
+  }
+ ]
+}

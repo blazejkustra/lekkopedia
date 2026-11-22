@@ -1,0 +1,143 @@
+{
+ "id": "gThLxO1bBTM",
+ "title": "Zapłaciła 360 zł za taksówkę w Warszawie",
+ "date": "2024-12-25",
+ "duration": 974,
+ "summary": "Odcinek z pierwszego dnia świąt: parodia wywiadu o czytaniu książek, filmy na święta, historia pani, która zapłaciła 360 zł za taksówkę w Warszawie, i podsumowanie przeczytanych w tym roku książek. Potem prowadzący rozmawiają o Finlandii i overtourismie, o rządowych rezerwach masła, nocnej wyprawie po chleb oraz przypisywanych komuś cytatach i ChatGPT.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Skecz \"nie powiem panu\"",
+   "summary_1_sentence": "Parodia wywiadu o czytaniu książek, w którym Karol powtarza, że nie powie.",
+   "tags": [
+    "skecz",
+    "książki",
+    "wywiad",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Filmy na święta",
+   "summary_1_sentence": "Rozmowa o tym, czy Szklana pułapka jest filmem świątecznym i co obejrzeć z rodziną.",
+   "tags": [
+    "filmy",
+    "święta",
+    "szklana pułapka",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "360 zł za taksówkę",
+   "summary_1_sentence": "Historia pasażerki obciążonej 360 zł za kurs z Dworca Centralnego na Mokotów oraz porady, jak unikać takich przewozów.",
+   "tags": [
+    "taksówka",
+    "warszawa",
+    "oszustwo",
+    "taryfa"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Przeczytane książki 2024",
+   "summary_1_sentence": "Karol wymienia przeczytane tytuły, a Włodek ostrzega przed jedną książką i poleca Houellebecqa.",
+   "tags": [
+    "książki",
+    "podsumowanie",
+    "krasowski",
+    "houellebecq"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Laponia i overtourism",
+   "summary_1_sentence": "Rozmowa o wiosce Świętego Mikołaja i przeludnieniu turystycznym, wsparta wspomnieniem Karola z wyprawy do Finlandii.",
+   "tags": [
+    "finlandia",
+    "laponia",
+    "turystyka",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 551,
+   "title": "Rządowe rezerwy masła",
+   "summary_1_sentence": "Zaskoczenie, że rządowa agencja rezerw strategicznych sprzedaje z magazynów tysiąc ton masła.",
+   "tags": [
+    "masło",
+    "rars",
+    "ceny",
+    "rezerwy"
+   ]
+  },
+  {
+   "start_seconds": 604,
+   "title": "Po chleb w środku nocy",
+   "summary_1_sentence": "Wspomnienie wyprawy z Tomaszem do piekarni po chleb po alkoholu.",
+   "tags": [
+    "piekarnia",
+    "wspomnienia",
+    "chleb",
+    "tomasz"
+   ]
+  },
+  {
+   "start_seconds": 709,
+   "title": "Cytaty przypisywane znanym ludziom",
+   "summary_1_sentence": "Sprawdzanie, czy cytat o socjalizmie pochodzi od Bismarcka, i prośba do ChatGPT o prawdziwe cytaty.",
+   "tags": [
+    "cytaty",
+    "bismarck",
+    "chatgpt",
+    "einstein"
+   ]
+  },
+  {
+   "start_seconds": 865,
+   "title": "Rozmowa z ChatGPT i pożegnanie",
+   "summary_1_sentence": "Żarty z głosowego ChatGPT i zakończenie z życzeniami na drugi dzień świąt.",
+   "tags": [
+    "chatgpt",
+    "żarty",
+    "święta",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz",
+  "Karolina",
+  "Jakub Ćwiek",
+  "Robert Krasowski",
+  "Michel Houellebecq",
+  "Bismarck",
+  "Albert Einstein",
+  "Stanisław Lem",
+  "Sting",
+  "Mahatma Gandhi",
+  "Nelson Mandela",
+  "Oscar Wilde",
+  "Winston Churchill"
+ ],
+ "running_jokes": [
+  "\"Nie powiem panu\"",
+  "ostrzeżenie przed książką z \"kilkoma miesiącami z mojego życia\"",
+  "ChatGPT jako trzeci prowadzący",
+  "taksówka za 360 zł"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 106,
+   "text": "Szklana pułapka to jest dobry film świąteczny."
+  },
+  {
+   "start_seconds": 315,
+   "text": "Nie czytajcie tego, to jest dramat. To kilka miesięcy z mojego życia."
+  },
+  {
+   "start_seconds": 1111,
+   "text": "A skąd wiedziałaś, że powiedziałeś, że pierwszy dzień świąt? Nagle trzeci prowadzący."
+  }
+ ]
+}

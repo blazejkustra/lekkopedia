@@ -1,0 +1,145 @@
+{
+ "id": "FbpMeGKmt-A",
+ "title": "Jak długo będziesz żył?",
+ "date": "2023-10-05",
+ "duration": 888,
+ "summary": "Włodek Markowicz i Dawid Myśliwiec prowadzą odcinek tuż przed urodzinami Karola Paciorka. Rozmawiają o przeróbce piosenki urodzinowej, długości ludzkiego życia, antynoblach (w tym inteligentnej toalecie) i dziwnych wiadomościach ze świata. Na końcu zapowiadają, że Karol przyjeżdża następnego dnia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Maile widzów i podwyżka dla montażysty",
+   "summary_1_sentence": "Widz prosi o podwyżkę dla montażysty za nawiązania do Skyrima i Gothica, a prowadzący przekazują wyrazy uznania i wspominają, jak trudny jest montaż.",
+   "tags": [
+    "maile",
+    "montaż",
+    "gothic",
+    "skyrim"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Krzesło klęcznik i pozycja defekacyjna",
+   "summary_1_sentence": "Prowadzący oglądają krzesła w stylu klęcznika oraz toaletowe i rozmawiają o zdrowej pozycji przy wypróżnianiu.",
+   "tags": [
+    "krzesła",
+    "zdrowie",
+    "anatomia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Urodziny Karola i przeróbka piosenki",
+   "summary_1_sentence": "Dawid zna już przeróbkę piosenki urodzinowej dla Karola, który ma urodziny 15 października, tydzień po Włodku.",
+   "tags": [
+    "urodziny",
+    "karol",
+    "piosenka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Ile lat będzie żył Karol",
+   "summary_1_sentence": "Sprawdzają tablice umieralności i omawiają wpływ pieniędzy, opieki zdrowotnej i diety na długość życia.",
+   "tags": [
+    "długość życia",
+    "tablice umieralności",
+    "zdrowie",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 350,
+   "title": "Granica życia człowieka i strefy błękitne",
+   "summary_1_sentence": "Dawid opowiada o swoim filmie o biologicznym limicie życia (około 125 lat) i o miejscach, gdzie ludzie żyją wyjątkowo długo.",
+   "tags": [
+    "longevity",
+    "strefy błękitne",
+    "japonia",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 428,
+   "title": "Antynobel i inteligentna toaleta",
+   "summary_1_sentence": "Omawiają tegoroczne Ig Nobel, w tym toaletę z AI klasyfikującą stolec, oraz polski akcent wśród laureatów.",
+   "tags": [
+    "antynobel",
+    "nauka",
+    "toaleta",
+    "sztuczna inteligencja"
+   ]
+  },
+  {
+   "start_seconds": 590,
+   "title": "Perkusista w Dzień Dobry TVN",
+   "summary_1_sentence": "Oglądają występ perkusisty grającego cicho, żeby nie przeszkadzać redakcji.",
+   "tags": [
+    "telewizja",
+    "perkusja",
+    "dzień dobry tvn"
+   ]
+  },
+  {
+   "start_seconds": 635,
+   "title": "Florida Man birthday challenge",
+   "summary_1_sentence": "Wpisują swoje daty urodzin z dopiskiem Florida Man i czytają nagłówki z Florydy.",
+   "tags": [
+    "florida man",
+    "internet",
+    "challenge",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 687,
+   "title": "Ścięte drzewo i Imperium Rzymskie",
+   "summary_1_sentence": "Z brytyjskich wiadomości o 16-latku, który ściął historyczne drzewo, rozmowa przechodzi na Mur Hadriana i częste myślenie o Imperium Rzymskim oraz Marku Aureliuszu.",
+   "tags": [
+    "wielka brytania",
+    "imperium rzymskie",
+    "marek aureliusz",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 824,
+   "title": "Robowilk w Japonii",
+   "summary_1_sentence": "Japoński robot w kształcie wilka ma odstraszać niedźwiedzie, a odcinek kończy się zapowiedzią przyjazdu Karola.",
+   "tags": [
+    "japonia",
+    "robot",
+    "niedźwiedzie",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dawid Myśliwiec",
+  "Sebastian",
+  "Marek Aureliusz",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Przeróbka piosenki \"Niech żyje nam\" dla Karola",
+  "Częste myślenie o Imperium Rzymskim",
+  "Humor toaletowy wokół kupy i dupy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Jeśli ktoś miałby kłopoty z wypróżnianiem się, to to jest wygodne."
+  },
+  {
+   "start_seconds": 245,
+   "text": "Niech żyje nam prezes naszego klubu, niech żyje."
+  },
+  {
+   "start_seconds": 533,
+   "text": "Naukowcy szkolili sedes do rozpoznawania rodzaju kupy."
+  }
+ ]
+}

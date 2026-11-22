@@ -1,0 +1,94 @@
+{
+ "id": "QCR4oUuetD8",
+ "title": "Ikea - LS #505",
+ "date": "2013-02-01",
+ "duration": 493,
+ "summary": "Prowadzący omawiają różnice cen w Ikei między stroną internetową a sklepem i żartują o hot dogach z przemielonych mebli. Potem rozmawiają o asteroidzie, która 15 lutego przeleci blisko Ziemi, i o grach typu Liero. Na końcu mowa o tym, że Facebook wywołuje depresję przez porównywanie się z innymi.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i blog",
+   "summary_1_sentence": "Powitanie, reklama strony Karol i Włodek oraz żart o pisaniu o skandalicznej zbrodni.",
+   "tags": [
+    "intro",
+    "blog",
+    "youtube",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Ikea i różnice cen",
+   "summary_1_sentence": "Klientka odkryła, że ceny w sklepie Ikea są wyższe niż na stronie, a firma tłumaczy to poglądowym charakterem cen.",
+   "tags": [
+    "ikea",
+    "ceny",
+    "reklamacja",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Hot dogi z mebli",
+   "summary_1_sentence": "Żartobliwa teoria, że obite sofy są przerabiane na parówki do hot dogów.",
+   "tags": [
+    "ikea",
+    "hot dogi",
+    "żart",
+    "meble"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Asteroida 15 lutego",
+   "summary_1_sentence": "Asteroida przeleci około 27 000 km od Ziemi, więc prowadzący zastanawiają się nad skutkami uderzenia w miasto.",
+   "tags": [
+    "asteroida",
+    "ziemia",
+    "kosmos",
+    "katastrofa"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Liero i BlackBerry",
+   "summary_1_sentence": "Nostalgiczna dygresja o grze Liero, której według Włodka nikt nie kupował.",
+   "tags": [
+    "liero",
+    "gry",
+    "blackberry",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 339,
+   "title": "Facebook i depresja",
+   "summary_1_sentence": "Badanie mówi, że Facebook wywołuje zawiść, a prowadzący doradzają, by cenić prawdziwe relacje.",
+   "tags": [
+    "facebook",
+    "depresja",
+    "zawiść",
+    "wakacje"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Ikea jako fabryka hot dogów z mebli",
+  "Włodek chwaląc się blogiem i piszący skandaliczną zbrodnię",
+  "Nikt nie grał w Liero"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Ikea, cena w sklepie dużo wyższa niż w internecie."
+  },
+  {
+   "start_seconds": 443,
+   "text": "Nie przeceniajcie wagi Facebooka, a doceniajcie wagę prawdziwego życia."
+  }
+ ]
+}

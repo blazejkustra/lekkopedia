@@ -1,0 +1,107 @@
+{
+ "id": "QuWNUjjVCJI",
+ "title": "Studia znów za darmo! - LS #861",
+ "date": "2014-06-16",
+ "duration": 409,
+ "summary": "Odcinek o planowanym zniesieniu opłat za drugi kierunek studiów, o aferze podsłuchowej z udziałem Marka Belki i o przygotowaniach do charytatywnego koncertu 29 czerwca. Prowadzący żartują z bollywoodzkiego filmu kręconego w Warszawie i z filmów Liama Neesona.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bollywood w Warszawie",
+   "summary_1_sentence": "Zwiastun indyjskiego filmu kręconego w Warszawie na Moście Gdańskim i Dworcu Centralnym.",
+   "tags": [
+    "bollywood",
+    "Warszawa",
+    "film",
+    "trailer"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Fryzury i festiwal",
+   "summary_1_sentence": "Luźna rozmowa o grzywce i o powrocie z festiwalu z koncertami angielskich zespołów.",
+   "tags": [
+    "fryzura",
+    "festiwal",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Drugi kierunek studiów za darmo",
+   "summary_1_sentence": "Po orzeczeniu Trybunału Konstytucyjnego UW i Uniwersytet Szczeciński znoszą opłaty za drugi kierunek.",
+   "tags": [
+    "studia",
+    "Trybunał Konstytucyjny",
+    "ECTS",
+    "opłaty"
+   ]
+  },
+  {
+   "start_seconds": 162,
+   "title": "Kapitalizm kontra socjal",
+   "summary_1_sentence": "Żartobliwy spór o socjal i wspomnienia o oblężonych kierunkach i studentach rzucających drugi kierunek.",
+   "tags": [
+    "socjal",
+    "kapitalizm",
+    "wspomnienia",
+    "uczelnie"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Afera podsłuchowa i Belka",
+   "summary_1_sentence": "Komentarz do taśm z udziałem Marka Belki, porównanie do afery Rywina i reakcji premiera Tuska.",
+   "tags": [
+    "afera podsłuchowa",
+    "Belka",
+    "Tusk",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Koncert i niespodzianka",
+   "summary_1_sentence": "Informacje o koncercie z ostatniego weekendu czerwca i żart o supporcie dla Coldplay.",
+   "tags": [
+    "koncert",
+    "akcja",
+    "Coldplay",
+    "Warszawa"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Liam Neeson i Denzel Washington",
+   "summary_1_sentence": "Rozmowa o filmach z Liamem Neesonem i znajomym fanem Denzela Washingtona.",
+   "tags": [
+    "film",
+    "Liam Neeson",
+    "Denzel Washington"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marek Belka",
+  "Lew Rywin",
+  "Donald Tusk",
+  "Chris Martin",
+  "Liam Neeson",
+  "Denzel Washington",
+  "Krzysztof"
+ ],
+ "running_jokes": [
+  "Koncert supportowany przez Coldplay",
+  "Filmy Liama Neesona w kółko takie same"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 162,
+   "text": "Kapitalizm zagłuszył twój socjal."
+  },
+  {
+   "start_seconds": 266,
+   "text": "Od afery Rywina zaczął się systematyczny spadek jakościowy polskiej polityki."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "Gfows0tRGC0",
+ "title": "Internet ogłupia! - LS #480",
+ "date": "2012-12-28",
+ "duration": 356,
+ "summary": "Prowadzący zaczynają od żartobliwego porównania polskich mediów i ich manipulacji, a potem omawiają dentystę z USA, który zwolnił zbyt atrakcyjną asystentkę. Kolejne wątki to wypowiedź Carli Bruni o miejscu kobiety w domu, obcisłe dżinsy i teza, że internet ogłupia.",
+ "topics": [
+  {
+   "start_seconds": 23,
+   "title": "Które media są wiarygodne",
+   "summary_1_sentence": "Ironiczna dyskusja o tym, że każda stacja i gazeta jest w komentarzach oskarżana o kłamstwa.",
+   "tags": [
+    "media",
+    "tvn",
+    "tvp",
+    "wyborcza"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Dzień jednego tematu",
+   "summary_1_sentence": "Pomysł na wprowadzenie dni poważnych i lekkich tematów w programie.",
+   "tags": [
+    "format programu",
+    "dzień tematu",
+    "plany",
+    "lekkie tematy"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Dentysta zwolnił zbyt ładną asystentkę",
+   "summary_1_sentence": "Historia amerykańskiego dentysty, który zwolnił asystentkę, bo zagrażała jego małżeństwu.",
+   "tags": [
+    "dentysta",
+    "usa",
+    "sąd",
+    "asystentka"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Carla Bruni o miejscu kobiety",
+   "summary_1_sentence": "Komentarz do słów żony Sarkozy'ego, że miejsce kobiety jest w domu.",
+   "tags": [
+    "carla bruni",
+    "francja",
+    "kobiety",
+    "sarkozy"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Obcisłe dżinsy i internet ogłupia",
+   "summary_1_sentence": "Losowy fakt o dżinsach i teza eksperta, że pokolenie Google traci kreatywność.",
+   "tags": [
+    "internet",
+    "google",
+    "kreatywność",
+    "dżinsy"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Majewski i różczka",
+   "summary_1_sentence": "Krótka ocena drugiego odcinka Majewskiego i żart o różczce udającej różę.",
+   "tags": [
+    "majewski",
+    "odcinek",
+    "ocena",
+    "różczka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Carla Bruni",
+  "Nicolas Sarkozy",
+  "Majewski"
+ ],
+ "running_jokes": [
+  "Każde medium jest reżimowe w oczach komentujących",
+  "Porównania do Lamborghini w garażu",
+  "Porn.com jako zakup prowadzącego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 160,
+   "text": "To tak jakby mieć Lamborghini w garażu i nigdy nim nie jeździć."
+  },
+  {
+   "start_seconds": 77,
+   "text": "Musimy wymyślić dzień jednego tematu."
+  },
+  {
+   "start_seconds": 285,
+   "text": "Już wiem, kto kupił porn.com."
+  }
+ ]
+}

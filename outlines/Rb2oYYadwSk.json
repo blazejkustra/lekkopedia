@@ -1,0 +1,85 @@
+{
+ "id": "Rb2oYYadwSk",
+ "title": "Słoiki - LS #444",
+ "date": "2012-11-08",
+ "duration": 411,
+ "summary": "Prowadzący odpowiadają na maile widzów, ostrzegają przed wirusem policyjnym i rapują dla żartu. Główny temat to słoiki, czyli osoby przyjeżdżające do Warszawy z jedzeniem z domu. Na koniec omawiają plany Microsoftu dotyczące kamer śledzących widzów.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Maile od widzów i wirus policyjny",
+   "summary_1_sentence": "Prośba o pomysły na lepszą szkołę od Michała z Krakowa oraz ostrzeżenie przed wirusem blokującym komputer w imieniu policji.",
+   "tags": [
+    "widzowie",
+    "szkoła",
+    "wirus",
+    "komputery"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Freestyle i grubsze tematy",
+   "summary_1_sentence": "Żartobliwy rap i luźna rozmowa, w której prowadzący przekomarzają się o ciężkich tematach.",
+   "tags": [
+    "rap",
+    "żarty",
+    "freestyle",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Słoiki w Warszawie",
+   "summary_1_sentence": "Rozmawiają o pogardliwym określeniu osób przyjeżdżających do Warszawy z torbami pełnymi słoików od mamy i o napięciu Warszawa kontra reszta kraju.",
+   "tags": [
+    "słoiki",
+    "warszawa",
+    "kraków",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Skąd są widzowie",
+   "summary_1_sentence": "Zastanawiają się, ilu z widzów z Warszawy to słoiki, i czy niechęć do stolicy ma uzasadnienie.",
+   "tags": [
+    "statystyki",
+    "widzowie",
+    "warszawa",
+    "prowincja"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Microsoft i kamery w laptopach",
+   "summary_1_sentence": "Omawiają plan Microsoftu dotyczący kamer liczących widzów oglądających film i licencji ograniczonej do liczby osób.",
+   "tags": [
+    "microsoft",
+    "kamerka",
+    "licencje",
+    "technologia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Roman"
+ ],
+ "running_jokes": [
+  "szkoda bułetów w powstaniu krakowskim",
+  "słoiki od mamy w torbach w kratkę",
+  "wszędzie chipy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 185,
+   "text": "Słoik to jest określenie tego, co się zabiera od mamy z domu."
+  },
+  {
+   "start_seconds": 238,
+   "text": "Powstanie krakowskie: nikt nie strzelał, bo mu było szkoda bułetu."
+  }
+ ]
+}

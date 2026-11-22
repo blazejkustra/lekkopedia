@@ -1,0 +1,86 @@
+{
+ "id": "2njpApTkzF4",
+ "title": "Uczciwy przedsiębiorca - LS #969",
+ "date": "2014-11-13",
+ "duration": 469,
+ "summary": "Prowadzący omawiają historię Stanisława Kujawy, przedsiębiorcy, którego firma upadła po zgłoszeniu nadużyć pracownika, i wspominają Zbigniewa Stonogę. Potem żartują z miejskich legend, jak Misja na Marsa, i przestrzegają przed bezkrytycznym przyjmowaniem cudzych opinii.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Historia Stanisława Kujawy",
+   "summary_1_sentence": "Opisują przypadek przedsiębiorcy, który zgłosił wałek swojego dyrektora, a potem stracił firmę.",
+   "tags": [
+    "skarbówka",
+    "firma",
+    "nexa",
+    "vat"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Państwo kradnie",
+   "summary_1_sentence": "Rozmawiają o frustracji przedsiębiorców wobec podatków i urzędów.",
+   "tags": [
+    "podatki",
+    "przedsiębiorcy",
+    "państwo"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Zbigniew Stonoga",
+   "summary_1_sentence": "Wspominają Stonogę i jego auto oklejone hasłami przeciw fiskusowi.",
+   "tags": [
+    "stonoga",
+    "fiskus",
+    "wykop"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Stłuczka i uczciwość",
+   "summary_1_sentence": "Opowiadają anegdotę o kierowcy proponującym coraz większe łapówki, mimo że poszkodowani zadzwonili po policję.",
+   "tags": [
+    "stłuczka",
+    "łapówka",
+    "legenda",
+    "uczciwość"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Misja na Marsa",
+   "summary_1_sentence": "Omawiają miejską legendę o studentach w pudełku, która rzekomo wydarzyła się w wielu akademikach.",
+   "tags": [
+    "misja na marsa",
+    "legenda miejska",
+    "akademik",
+    "juwenalia"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Opinie i stronniczość",
+   "summary_1_sentence": "Przestrzegają, żeby nie traktować cudzej opinii, także ich własnej, jako prawdy objawionej.",
+   "tags": [
+    "opinie",
+    "stronniczość",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stanisław Kujawa",
+  "Zbigniew Stonoga"
+ ],
+ "running_jokes": [
+  "znajomy znajomego jako źródło historii",
+  "Misja na Marsa w każdym akademiku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 421,
+   "text": "Pamiętajcie, że ludzie mają taką tendencję, że jak oglądają czyjąś opinię, to traktują to jako prawdę."
+  }
+ ]
+}

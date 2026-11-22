@@ -1,0 +1,132 @@
+{
+ "id": "YqXK3BmUNYY",
+ "title": "Bilet na wydarzenie za 7500 zł",
+ "date": "2026-05-18",
+ "duration": 927,
+ "summary": "Włodek opowiada o konferencji Impact, na którą bilet kosztuje 7500 zł, a on trafił z zaproszenia Mastercard. Wspomina networking, debatę Brzoski z Kuśmierzem, wieczorną imprezę, darmową kawę i książkę Michnika. Druga część odcinka to mail słuchaczki z Nowego Jorku o koleżance z dowodem osobistym „drugiej RP” Jana Potockiego.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Dostawa biznesmenów na wolny rynek",
+   "summary_1_sentence": "Odcinek zaczyna się wstawką z kanału Demontaże, a Karol żartuje z opaski Włodka z Impactu i biletu wartego 7500 zł.",
+   "tags": [
+    "impact",
+    "bilet",
+    "żarty",
+    "demontaże"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Impact i networking",
+   "summary_1_sentence": "Włodek tłumaczy, że na Impact trafił dzięki zaproszeniu Mastercard, i opisuje networking oraz spotkanie z Michałem Kołtysiem.",
+   "tags": [
+    "impact",
+    "networking",
+    "mastercard",
+    "biznes",
+    "kołtyś"
+   ]
+  },
+  {
+   "start_seconds": 395,
+   "title": "Panele i debata Brzoski z Kuśmierzem",
+   "summary_1_sentence": "Włodek wspomina bankowe panele i debatę o przyszłości e-commerce między Rafałem Brzoską a Marcinem Kuśmierzem z Allegro.",
+   "tags": [
+    "panele",
+    "brzoska",
+    "allegro",
+    "e-commerce",
+    "debata"
+   ]
+  },
+  {
+   "start_seconds": 448,
+   "title": "Wieczorna impreza Mastercard",
+   "summary_1_sentence": "Opowiada o zamkniętej imprezie, gdzie wystąpiła Julia Wieniawa, a największą energię miał muzyk z zespołu Just Five.",
+   "tags": [
+    "impreza",
+    "mastercard",
+    "julia wieniawa",
+    "just five",
+    "koncert"
+   ]
+  },
+  {
+   "start_seconds": 526,
+   "title": "Michnik, darmowa kawa i stoiska",
+   "summary_1_sentence": "Rozmawiają o książce Michnika za 120 zł, darmowej kawie od sponsorów i o tym, że za darmo zawsze ktoś płaci.",
+   "tags": [
+    "michnik",
+    "książka",
+    "kawa",
+    "sponsorzy",
+    "kurasiński"
+   ]
+  },
+  {
+   "start_seconds": 655,
+   "title": "Mail o dowodzie drugiej RP",
+   "summary_1_sentence": "Słuchaczka z Nowego Jorku opisuje koleżankę Polkę, która ma dowód osobisty wydany przez Jana Potockiego i twierdzi, że akceptują go niektóre banki.",
+   "tags": [
+    "mail",
+    "jan potocki",
+    "druga rp",
+    "nowy jork",
+    "dowód"
+   ]
+  },
+  {
+   "start_seconds": 862,
+   "title": "Polonia i skok cywilizacyjny Polski",
+   "summary_1_sentence": "Karol zauważa, że Polonia bywa podatna na manipulacje, po czym rozmowa zahacza o to, jak daleko Polska zaszła w ostatnich latach.",
+   "tags": [
+    "polonia",
+    "polska",
+    "rozwój",
+    "zakończenie",
+    "patroni"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "George Clooney",
+  "Donald Tusk",
+  "Adam Michnik",
+  "Rafał Brzoska",
+  "Marcin Kuśmierz",
+  "Grzegorz Nawacki",
+  "Michał Kołtyś",
+  "Julia Wieniawa",
+  "Piotr Kraśko",
+  "Maciej Musiał",
+  "Oliwier Janiak",
+  "Artur Kurasiński",
+  "Jan Potocki",
+  "Beata",
+  "Ewa"
+ ],
+ "running_jokes": [
+  "„Nowa dostawa biznesmenów na wolny rynek”",
+  "Bilet za 7500 zł",
+  "Pozdrawiamy pana Michała",
+  "Mega fajna rzecz",
+  "Kurasiński jak kot spada na cztery łapy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 577,
+   "text": "Jeżeli coś jest za darmo, to ktoś inny za to płaci. Wolny rynek."
+  },
+  {
+   "start_seconds": 603,
+   "text": "Jak jesz, to nie pracujesz."
+  },
+  {
+   "start_seconds": 630,
+   "text": "Kurasiński jest jak kot. Zawsze na cztery łapy."
+  }
+ ]
+}

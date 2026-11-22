@@ -1,0 +1,88 @@
+{
+ "id": "iLhkcAZlaIE",
+ "title": "Netflix w Polsce - LS #955",
+ "date": "2014-10-24",
+ "duration": 338,
+ "summary": "Prowadzący rozmawiają o możliwym wejściu Netflixa do Polski, wspominając polskie piractwo House of Cards i wypowiedzi szefów lokalnych serwisów VOD. Debatują, czy legalna oferta za kilka dolarów wygra z Pirate Bayem, porównując to do Spotify.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Netflix i test z Pirate Bay",
+   "summary_1_sentence": "Wprowadzają temat Netflixa i żartują, że autouzupełnianie przeglądarki zdradza piratów.",
+   "tags": [
+    "netflix",
+    "pirate bay",
+    "piractwo",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "House of Cards i polskie piractwo",
+   "summary_1_sentence": "Przypominają, że Polska była drugim krajem na świecie w pobieraniu drugiego sezonu House of Cards.",
+   "tags": [
+    "house of cards",
+    "torrent",
+    "polska",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Sceptyczne wypowiedzi szefów VOD",
+   "summary_1_sentence": "Ironicznie komentują opinie osób z polskich serwisów VOD, że zagraniczne produkcje się u nas nie przyjmą.",
+   "tags": [
+    "vod",
+    "player",
+    "onet",
+    "konkurencja"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Płacić czy piracić",
+   "summary_1_sentence": "Zastanawiają się, ilu Polaków zapłaci 8 dolarów za legalną ofertę zamiast pobierać za darmo.",
+   "tags": [
+    "legalność",
+    "cena",
+    "streaming",
+    "torrenty"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Argument Spotify",
+   "summary_1_sentence": "Porównują sytuację do Spotify, który pokazał, że wygoda legalnego dostępu potrafi pokonać piractwo.",
+   "tags": [
+    "spotify",
+    "muzyka",
+    "wygoda",
+    "konkurencja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Sabina Lipska",
+  "Maciej Maciejewski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Wiarygodność osób z konkurencyjnych serwisów VOD",
+  "Zabójcza broń i Gorączka w Miami jako oferta VOD"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 31,
+   "text": "Jeśli po wpisaniu The wyjdzie ci najpierw The Pirate Bay, to jesteś oszustem."
+  },
+  {
+   "start_seconds": 135,
+   "text": "Oni na pewno kibicują Netflixowi i obiektywnie mówią, jak jest."
+  },
+  {
+   "start_seconds": 265,
+   "text": "Konkurencja zawsze jest dobra."
+  }
+ ]
+}

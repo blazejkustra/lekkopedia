@@ -1,0 +1,135 @@
+{
+ "id": "YCcWrutrdTg",
+ "title": "Chcesz coś z Avonu?",
+ "date": "2024-09-05",
+ "duration": 885,
+ "summary": "Pierwszy odcinek po wakacyjnej przerwie, w którym Karol i Włodek wracają do nagrań i rozmawiają o pracy, wieku i dzieciach. Karol promuje swoją zbiórkę przy maratonie warszawskim, potem omawiają bankructwo Avonu, grę w gry z poczuciem winy, układ świąt w kalendarzu i występ z balkonu Zamku w Poznaniu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powrót do nagrań",
+   "summary_1_sentence": "Rozmawiają o tym, czy tęsknili za nagrywaniem, o remoncie i o dorosłości.",
+   "tags": [
+    "powrót",
+    "praca",
+    "remont",
+    "wiek"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Maraton i zbiórka charytatywna",
+   "summary_1_sentence": "Karol zachęca do wpłat na fundację Dajemy Dzieciom Siłę przy okazji maratonu 29 września i swoich urodzin, a obaj podlinkowują dwie dodatkowe zbiórki.",
+   "tags": [
+    "maraton",
+    "zbiórka",
+    "charytatywność",
+    "urodziny"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Avon bankrutuje",
+   "summary_1_sentence": "Wspominają konsultantki Avonu z czasów szkolnych i rozmawiają o sprzedaży bezpośredniej oraz o Thermomiksie.",
+   "tags": [
+    "avon",
+    "sprzedaż",
+    "thermomix",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Zdjęcie dla Oli",
+   "summary_1_sentence": "Żartują z wysyłania zdjęć na grupowym czacie, a Włodek przeprasza Olę.",
+   "tags": [
+    "ola",
+    "zdjęcie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 443,
+   "title": "Wymuszanie życzeń urodzinowych",
+   "summary_1_sentence": "Rozmawiają o przypominaniu ludziom o własnych urodzinach.",
+   "tags": [
+    "urodziny",
+    "życzenia",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 494,
+   "title": "Gry i poczucie winy",
+   "summary_1_sentence": "Zastanawiają się, czy dorośli mają prawo grać i odpoczywać bez wyrzutów sumienia.",
+   "tags": [
+    "gry",
+    "relaks",
+    "czas",
+    "dorosłość"
+   ]
+  },
+  {
+   "start_seconds": 548,
+   "title": "Układ świąt i urlop",
+   "summary_1_sentence": "Sprawdzają, jak układają się święta w kalendarzu i ile dni urlopu trzeba wziąć na długi wolny okres.",
+   "tags": [
+    "urlop",
+    "święta",
+    "kalendarz"
+   ]
+  },
+  {
+   "start_seconds": 601,
+   "title": "Ronaldo na YouTubie",
+   "summary_1_sentence": "Komentują kanał Cristiano Ronaldo, jego motywy i porównują go do ewentualnego kanału Wojciecha Szczęsnego.",
+   "tags": [
+    "ronaldo",
+    "youtube",
+    "piłka nożna",
+    "subskrypcje"
+   ]
+  },
+  {
+   "start_seconds": 689,
+   "title": "Śpiew z balkonu Zamku w Poznaniu",
+   "summary_1_sentence": "Oceniają występ Marii Magdaleny Kozłowskiej z balkonu Centrum Kultury Zamek, reakcje internautów i porównania do filmu Wielkie piękno.",
+   "tags": [
+    "poznań",
+    "zamek",
+    "sztuka",
+    "internet",
+    "wielkie piękno"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Cristiano Ronaldo",
+  "Wojciech Szczęsny",
+  "Maria Magdalena Kozłowska",
+  "Danusia",
+  "Felix"
+ ],
+ "running_jokes": [
+  "Namolne przypominanie o własnych urodzinach",
+  "Ola jako widz, który ma zobaczyć odcinek",
+  "Wymuszanie podziękowań za surówkę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Życie jest gdzie indziej, nie można identyfikować się przez wykonywaną przez siebie działalność."
+  },
+  {
+   "start_seconds": 312,
+   "text": "Nie mogę sobie kupić normalnie, muszę najpierw wysłuchać dwugodzinnej tyrady jakiegoś pana."
+  },
+  {
+   "start_seconds": 764,
+   "text": "Nie jestem gotów, mi się podoba."
+  }
+ ]
+}

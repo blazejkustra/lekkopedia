@@ -1,0 +1,100 @@
+{
+ "id": "vZO_vi8hCo4",
+ "title": "Dłużej śpimy - LS #427",
+ "date": "2012-10-16",
+ "duration": 447,
+ "summary": "Odcinek zaczyna się od zmiany czasu i zaspania, a potem prowadzący żartują o Marku Zuckerbergu i organizacjach pożytku publicznego wydających fortunę na reklamy. Kończą historią o zgubionym aucie w Niemczech i dyskusją o wodzie dla jeża.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zmiana czasu i zaspanie",
+   "summary_1_sentence": "Zmiana czasu oznacza dłuższy sen, a Karol żartuje o drugim życiu Włodka w nocy i jego dziwnym stroju.",
+   "tags": [
+    "zmiana czasu",
+    "sen",
+    "żarty",
+    "kajdanki"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Nie można zablokować Zuckerberga",
+   "summary_1_sentence": "Żartobliwa rozmowa o tym, że Marka Zuckerberga nie da się zablokować na Facebooku, i o zablokowanym koncie Karola.",
+   "tags": [
+    "Facebook",
+    "Zuckerberg",
+    "blokada konta",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Organizacje pożytku publicznego i reklamy",
+   "summary_1_sentence": "Karol oburza się organizacjami, które połowę dochodów wydają na reklamy, i woli wspierać te bez billboardów.",
+   "tags": [
+    "charytatywność",
+    "reklama",
+    "billboardy",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Reklama banku z prosiakiem",
+   "summary_1_sentence": "Prowadzący drwią z reklamy banku puszczanej przed ich filmikami i parodiują jej bohaterów.",
+   "tags": [
+    "reklama",
+    "bank",
+    "prosiak",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Zaparkowane auto w Niemczech",
+   "summary_1_sentence": "Historia mężczyzny, który po imprezie zgubił auto i odnalazł je po dwóch latach dzięki mandatowi za brak przeglądu.",
+   "tags": [
+    "Niemcy",
+    "samochód",
+    "policja",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 390,
+   "title": "Woda dla jeża",
+   "summary_1_sentence": "W końcówce pada żart o butelkach z wodą dla jeża i o tym, czy jeż może pić wodę z kranu.",
+   "tags": [
+    "woda",
+    "jeż",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mark Zuckerberg",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "\"Kropka.\" jako zakończenie zdań w liście do Facebooka",
+  "Po trupach na Wawelu",
+  "Woda dla jeża"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "To jest w tą lepszą stronę. To znaczy, że dłużej śpimy."
+  },
+  {
+   "start_seconds": 154,
+   "text": "Do celu, czyli po trupach na Wawelu."
+  },
+  {
+   "start_seconds": 390,
+   "text": "W zielonych półtoralitrowych butlach jest woda dla nas."
+  }
+ ]
+}

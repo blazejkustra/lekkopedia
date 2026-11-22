@@ -1,0 +1,139 @@
+{
+ "id": "1Eb0eMKGGb0",
+ "title": "Czy czekają nas zmiany w języku polskim?",
+ "date": "2025-10-21",
+ "duration": 905,
+ "summary": "Prowadzący omawiają zmiany w polskiej pisowni, które wchodzą od stycznia, i wspominają ogłoszenie matrymonialne Kryspina Jasiejki oraz spór o formę „wziąść”. W środku pojawia się news o przepowiedni końca świata i mail od Asi o algorytmach reklamowych. Odcinek kończy się sporem, czy o życiu można sądzić dopiero po latach, i parodią motywacyjnego mówcy.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wstęp i kłótka z Krakowa",
+   "summary_1_sentence": "Na początek Karol i Włodek słuchają starego materiału o kłótce z przeciętych drutów i wspominają, gdzie go nagrywali.",
+   "tags": [
+    "wstęp",
+    "kraków",
+    "wspomnienia",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Nowe zasady pisowni",
+   "summary_1_sentence": "Prowadzący przeglądają zmiany ortograficzne od stycznia, m.in. wielkie litery w nazwach mieszkańców miast, w markach (Opel) i w członach nazw typu aleja czy plac.",
+   "tags": [
+    "pisownia",
+    "ortografia",
+    "rada języka polskiego",
+    "wielka litera"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Pół zwierząt i ogłoszenie Kryspina",
+   "summary_1_sentence": "Zasady pisowni „pół” przywołują kultowe ogłoszenie matrymonialne pana Kryspina Jasiejki, który szuka partnerki bez przodków „pół zwierząt”.",
+   "tags": [
+    "pół",
+    "ogłoszenie matrymonialne",
+    "kryspin",
+    "cytaty"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Trzy wersje pisowni i „wziąść”",
+   "summary_1_sentence": "Karol oburza się na dopuszczanie kilku wariantów pisowni, po czym dyskutują, czy mówi się „wziąć” czy „wziąść” i czy normę wyznacza Norwid.",
+   "tags": [
+    "wziąść",
+    "norma językowa",
+    "norwid",
+    "język polski"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Spektakl Radka i film dla krytyków",
+   "summary_1_sentence": "Rozmowa zbacza na sztukę Radka, na którą Włodek chce iść, i na film, który jemu się podobał, a krytykom niekoniecznie.",
+   "tags": [
+    "teatr",
+    "radek",
+    "film",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 449,
+   "title": "Kolejna przepowiednia końca świata",
+   "summary_1_sentence": "Pastor Joshua Mhlakela pomylił się z datą końca świata, a prowadzący zastanawiają się, dlaczego takie treści zawsze zdobywają zasięgi.",
+   "tags": [
+    "koniec świata",
+    "przepowiednia",
+    "pastor",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 612,
+   "title": "Mail od Asi o algorytmie",
+   "summary_1_sentence": "Asia opisuje, jak algorytm reklamowy próbował zrobić z niej matkę, a potem zestawiał ją z aplikacjami randkowymi i Sugar Daddy.",
+   "tags": [
+    "algorytmy",
+    "reklamy",
+    "mail",
+    "słuchacze"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Lambadziara i życie tu i teraz",
+   "summary_1_sentence": "Po definicji słowa „lambadziara” Karol i Włodek kłócą się, czy o słuszności decyzji można sądzić dopiero po latach i czy ważniejsze jest życie teraz czy plany.",
+   "tags": [
+    "lambadziara",
+    "życie",
+    "argument",
+    "dorosłość"
+   ]
+  },
+  {
+   "start_seconds": 870,
+   "title": "Parodia motywacyjna i gorzkie zakończenie",
+   "summary_1_sentence": "Po pożegnaniu następuje parodia motywacyjnego mówcy, a Włodek jako dziadek ponuro podsumowuje, że nie da się cofnąć czasu.",
+   "tags": [
+    "parodia",
+    "motywacja",
+    "żart",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski",
+  "Cyprian Norwid",
+  "Adam Mickiewicz",
+  "Henryk Sienkiewicz",
+  "Kryspin Jasiejko",
+  "Józef Piłsudski",
+  "Joshua Mhlakela",
+  "Asia"
+ ],
+ "running_jokes": [
+  "Ogłoszenie Kryspina Jasiejki: partnerka bez przodków „pół zwierząt”, nazwiska Spustek lub Stefaniuk",
+  "Włodkowy argument „życie jest tu i teraz” i odpowiedź Karola „zobaczysz, jak będziesz miał 60 lat”",
+  "Kolejne proroctwa końca świata, które się nie sprawdzają"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 267,
+   "text": "Nie pochodzące od pół zwierząt."
+  },
+  {
+   "start_seconds": 501,
+   "text": "Chłop będzie mówił, że się świat kończy, a ludzie w domu."
+  },
+  {
+   "start_seconds": 741,
+   "text": "Życie nie jest za 30 lat. Życie jest teraz. Dzisiaj jest życie. Jutro jest życie."
+  }
+ ]
+}

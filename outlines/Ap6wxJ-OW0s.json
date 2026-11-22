@@ -1,0 +1,97 @@
+{
+ "id": "Ap6wxJ-OW0s",
+ "title": "Wotsuka - LS #843",
+ "date": "2014-05-21",
+ "duration": 255,
+ "summary": "Odcinek zaczyna się od pomysłu okularów wirtualnej rzeczywistości dla kur, który prowadzi do dygresji o piekle, polityce i Tomaszu Adamku. Dalej prowadzący omawiają reklamę napoju Pocari Sweat, która ma powstać na Księżycu, i konkurs Google Lunar X Prize. Na końcu czytają złośliwe komentarze widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Okulary dla kur",
+   "summary_1_sentence": "Pomysł zakładania kurom na oczy ekranów, żeby myślały, że chodzą po wybiegu, i żarty o Oculusie.",
+   "tags": [
+    "kury",
+    "oculus",
+    "wirtualna rzeczywistość",
+    "pomysł"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Piekło z politykami",
+   "summary_1_sentence": "Rozważania, czy prawdziwym piekłem byłaby cela z politykami, na których głosowaliśmy.",
+   "tags": [
+    "piekło",
+    "polityka",
+    "tusk",
+    "korwin"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Tomasz Adamek i Bruksela",
+   "summary_1_sentence": "Żarty z wypowiedzi Adamka o dzieciach i kościele oraz z pomysłu wysłania go do Brukseli.",
+   "tags": [
+    "adamek",
+    "polityka",
+    "żart",
+    "bruksela"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Reklama na Księżycu",
+   "summary_1_sentence": "Japońska firma Otsuka wyśle na Księżyc puszkę napoju Pocari Sweat, żeby nagrać reklamę.",
+   "tags": [
+    "księżyc",
+    "reklama",
+    "napój",
+    "japonia"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Google Lunar X Prize",
+   "summary_1_sentence": "Prowadzący zastanawiają się, ile naprawdę kosztuje wysłanie kapsuły na Księżyc i jak ma się do tego nagroda 20 mln dolarów od Google.",
+   "tags": [
+    "google",
+    "księżyc",
+    "nagroda",
+    "kosmos"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Komentarze widzów",
+   "summary_1_sentence": "Czytanie błędów wytykanych przez widzów i obraźliwych komentarzy z żartobliwym dystansem.",
+   "tags": [
+    "komentarze",
+    "internet",
+    "wykop",
+    "błędy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Armand Ryfiński",
+  "Donald Tusk",
+  "Janusz Korwin-Mikke",
+  "Tomasz Adamek"
+ ],
+ "running_jokes": [
+  "Radar błędów w internecie",
+  "Pozdrowienia dla Wykopu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Prawdziwe piekło jest wtedy, kiedy po śmierci jesteś w tej samej celi z politykami, na których zagłosowałeś."
+  },
+  {
+   "start_seconds": 204,
+   "text": "Jak nie wiesz czegoś, celowo zrób błąd w internecie, to lepsze niż Google."
+  }
+ ]
+}

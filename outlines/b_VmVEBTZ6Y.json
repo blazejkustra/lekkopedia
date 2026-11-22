@@ -1,0 +1,97 @@
+{
+ "id": "b_VmVEBTZ6Y",
+ "title": "Plotki - LS #176",
+ "date": "2011-10-31",
+ "duration": 389,
+ "summary": "Odcinek o plotkowaniu, liczbie ludności świata i statystykach urodzeń i zgonów w Polsce i Mołdawii. Prowadzą też wątek o Orsonie Wellesie, Wojnie światów i Obywatelu Kanie. Na końcu pojawia się pani Kasia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie po rosyjsku",
+   "summary_1_sentence": "Żartobliwy początek o rosyjskim powitaniu, wschodniej granicy i pani Kasi.",
+   "tags": [
+    "powitanie",
+    "Rosja",
+    "pani kasia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Plotkowanie",
+   "summary_1_sentence": "Włodek jako specjalista od plotek i spór o to, czy faceci plotkują.",
+   "tags": [
+    "plotki",
+    "faceci",
+    "dziewczyny",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Sześć miliardów ludzi",
+   "summary_1_sentence": "Rozważania o liczbie ludności świata i ujemnym przyroście w Polsce.",
+   "tags": [
+    "demografia",
+    "statystyki",
+    "szkoła",
+    "przyrost naturalny"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Mołdawia i ginący obywatele",
+   "summary_1_sentence": "Żartobliwe wizje o codziennym ubywaniu 106 osób w Mołdawii.",
+   "tags": [
+    "Mołdawia",
+    "statystyki",
+    "żart",
+    "Katar"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Orson Welles",
+   "summary_1_sentence": "Opowieść o Wellesie, słuchowisku Wojna światów i Obywatelu Kanie.",
+   "tags": [
+    "Orson Welles",
+    "kino",
+    "radio",
+    "pycha"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Wachowscy i pani Kasia",
+   "summary_1_sentence": "Dygresja o Wachowskich po Matrixie i zakończenie z dwiema paniami Kasiami.",
+   "tags": [
+    "Wachowscy",
+    "Matrix",
+    "pani kasia",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Orson Welles",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "Wachowscy"
+ ],
+ "running_jokes": [
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Kopanie Karola po gipsie",
+  "Stomatologia kontra medycyna"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 103,
+   "text": "Prali nam mózg, stary. 20 lat przybyło półtora miliarda ludzi."
+  },
+  {
+   "start_seconds": 183,
+   "text": "Pycha przychodzi przed upadkiem."
+  }
+ ]
+}

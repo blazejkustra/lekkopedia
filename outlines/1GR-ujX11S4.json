@@ -1,0 +1,84 @@
+{
+ "id": "1GR-ujX11S4",
+ "title": "Wycofujemy groszówki z obiegu - LS #709",
+ "date": "2013-11-14",
+ "duration": 290,
+ "summary": "Prowadzący komentują plan NBP, by wycofać jedno-, dwu- i pięciogroszówki, bo ich produkcja jest droższa niż wartość. Dużą część zajmuje skecz z Karolem jako blogerem udzielającym wywiadu, w którym reklamuje swojego bloga.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Cukierki Włodka",
+   "summary_1_sentence": "Odcinek zaczyna się żartem o cukierkach, którymi Włodek nie chce się dzielić.",
+   "tags": [
+    "cukierki",
+    "żart",
+    "intro",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "NBP wycofuje groszówki",
+   "summary_1_sentence": "Omawiają wyliczenia, że produkcja grosza kosztuje więcej niż jego wartość, i porównują to z Czechami.",
+   "tags": [
+    "nbp",
+    "grosze",
+    "ekonomia",
+    "czechy"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Gubione monety",
+   "summary_1_sentence": "Przytaczają dane o milionach monet, które nie wróciły do banku, i pytają, czy Polacy szanują pieniądze.",
+   "tags": [
+    "monety",
+    "statystyka",
+    "pieniądze",
+    "polacy"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Skecz wywiadu z blogerem",
+   "summary_1_sentence": "Karol gra blogera przepytywanego przez Włodka i co chwilę reklamuje swojego bloga.",
+   "tags": [
+    "skecz",
+    "bloger",
+    "wywiad",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Cukierki i zakończenie",
+   "summary_1_sentence": "Wracają do cukierków, żartują, że Włodek jest od nich gruby, i żegnają się.",
+   "tags": [
+    "cukierki",
+    "pożegnanie",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krzysztof Gonciarz",
+  "Artur Kurasiński"
+ ],
+ "running_jokes": [
+  "cukierki Włodka",
+  "blog Karol Paciorek w świecie blogspot.com",
+  "wywiad z blogerem, który reklamuje swój blog"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 159,
+   "text": "Ja jestem blogerem, wie pani. Ja mam swoją godność człowieka."
+  },
+  {
+   "start_seconds": 263,
+   "text": "Ja mam grube kości."
+  }
+ ]
+}

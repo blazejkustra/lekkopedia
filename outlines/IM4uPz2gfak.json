@@ -1,0 +1,92 @@
+{
+ "id": "IM4uPz2gfak",
+ "title": "Słodkie Pitu Pitu - LS #616",
+ "date": "2013-07-08",
+ "duration": 391,
+ "summary": "Po wakacyjnej przerwie prowadzący zaczynają od żartów o swojej relacji, potem komentują urządzenie z MIT, które wykrywa przedmioty za ścianą dzięki WiFi. Większość odcinka zajmuje temat seriali (Breaking Bad, Dexter, Hannibal) jako inspiracji dla przestępców oraz rozmowa o tym, czy fikcja jest winna.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powrót po przerwie i żarty o relacji",
+   "summary_1_sentence": "Poniedziałkowe powitanie z przepychankami i żartami o stosunku prowadzących do siebie.",
+   "tags": [
+    "intro",
+    "żarty",
+    "relacja",
+    "poniedziałek"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "WiFi widzące przez ściany",
+   "summary_1_sentence": "Projekt z MIT pozwala wykrywać przedmioty za ścianą dzięki falom WiFi, a prowadzący narzekają na sieci bez internetu.",
+   "tags": [
+    "mit",
+    "wifi",
+    "technologia",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Breaking Bad i rozpuszczanie ciała w kwasie",
+   "summary_1_sentence": "Amerykanin oskarżony o uduszenie dziewczyny chciał pozbyć się ciała w wannie z kwasem, wzorując się na serialu.",
+   "tags": [
+    "breaking bad",
+    "kwas",
+    "zbrodnia",
+    "serial"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Dexter, Tarantino i odpowiedzialność twórców",
+   "summary_1_sentence": "Rozmowa o tym, czy twórcy filmów odpowiadają za naśladowców, z przywołaniem Tarantino.",
+   "tags": [
+    "dexter",
+    "tarantino",
+    "przemoc",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Hannibal i jedzenie przed ekranem",
+   "summary_1_sentence": "Karol opowiada, że spokojnie ogląda Hannibala podczas posiłków, choć sceny kulinarne bywają niepokojące.",
+   "tags": [
+    "hannibal",
+    "serial",
+    "jedzenie",
+    "brutalność"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Zakończenie o czerpaniu z życia",
+   "summary_1_sentence": "Pożegnanie z metaforycznym apelem o czerpanie z życia garściami.",
+   "tags": [
+    "zakończenie",
+    "metafora",
+    "600 odcinków",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Cezik",
+  "Quentin Tarantino",
+  "Lars von Trier"
+ ],
+ "running_jokes": [
+  "Przepychanki prowadzących i pytania o skłonności wobec siebie",
+  "Czarne poczucie humoru Karola o kupowaniu kwasu w OBI"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 366,
+   "text": "Życie polega na tym, żeby czerpać z życia garściami."
+  }
+ ]
+}

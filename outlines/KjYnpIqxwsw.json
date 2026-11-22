@@ -1,0 +1,119 @@
+{
+ "id": "KjYnpIqxwsw",
+ "title": "Jedziemy do Berlina - Lekko Stronniczy 1619",
+ "date": "2021-12-16",
+ "duration": 918,
+ "summary": "Włodek wybiera tematy odcinka: konkurs piękności wielbłądów w Arabii Saudyjskiej, młodzieżowe słowo roku i portal dla pokolenia Z. W części sponsorowanej prowadzący omawiają prezenty z Douglasa. Główna część dotyczy relacji z podróży pociągiem z Warszawy do Berlina na Onecie i kontaktu z jej autorką.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i poprzedni odcinek",
+   "summary_1_sentence": "Prowadzący zapowiadają poważną rozmowę, wracają do wczorajszego odcinka i oddają wybór tematów Włodkowi.",
+   "tags": [
+    "wstęp",
+    "włodek",
+    "tematy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Konkurs piękności wielbłądów",
+   "summary_1_sentence": "Rozmowa o saudyjskim konkursie, w którym zakazano botoksu i hormonów, a nagrody sięgają milionów dolarów.",
+   "tags": [
+    "wielbłądy",
+    "arabia saudyjska",
+    "botoks",
+    "konkurs"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Młodzieżowe słowo roku",
+   "summary_1_sentence": "Prowadzący przypominają kandydatów i poprzednie wybory młodzieżowego słowa roku oraz żartują o słowie z kawałka Kacpra Błońskiego.",
+   "tags": [
+    "słowo roku",
+    "młodzież",
+    "kacper błoński",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Prezenty z Douglasa",
+   "summary_1_sentence": "Pokaz prezentów z perfumerii Douglas, od kul do kąpieli i świec po perfumy i kosmetyki.",
+   "tags": [
+    "douglas",
+    "prezenty",
+    "perfumy",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 444,
+   "title": "Portal dla pokolenia Z",
+   "summary_1_sentence": "Prowadzący oglądają portal ze Stories zamiast klasycznych artykułów i porównują go z clickbaitowymi serwisami.",
+   "tags": [
+    "portal",
+    "stories",
+    "clickbait",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 548,
+   "title": "Pociągiem z Warszawy do Berlina",
+   "summary_1_sentence": "Czytanie i komentowanie relacji z Onetu o podróży PKP Intercity do Berlina oraz o cenach biletów.",
+   "tags": [
+    "berlin",
+    "pkp intercity",
+    "onet",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 702,
+   "title": "Odpowiedź pani Karoliny z Onetu",
+   "summary_1_sentence": "Prowadzący pytają, czy artykuł był sponsorowany, i czytają odpowiedź autorki, która prosi o delikatne potraktowanie.",
+   "tags": [
+    "onet",
+    "sponsorowany",
+    "dziennikarze",
+    "odpowiedź"
+   ]
+  },
+  {
+   "start_seconds": 836,
+   "title": "Parodia reklamy Galicjanki",
+   "summary_1_sentence": "Prowadzący odgrywają własną krótką reklamę wody Galicjanka i żartują z reklam w internecie.",
+   "tags": [
+    "galicjanka",
+    "reklama",
+    "parodia",
+    "woda"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kacper Błoński",
+  "Zendaya",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Galicjanka jest najlepsza, nie piłeś, spróbuj",
+  "piosenka o Mieszku, moim koleżku",
+  "pytanie, czy artykuł Onetu jest sponsorowany przez PKP"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "W Arabii Saudyjskiej trwają konkursy piękności na wielbłądów."
+  },
+  {
+   "start_seconds": 836,
+   "text": "Galicjanka jest najlepsza, nie piłeś, spróbuj."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "iLAMp9sf0s8",
+ "title": "Wyprawa Costa / Relacja z Londynu",
+ "date": "2014-03-21",
+ "duration": 257,
+ "summary": "Relacja z londyńskiej kawiarni Costa, nagrana w formie rozmów z obsługą. Barista opowiada o swojej pracy, nowym lokalu, który był tysięcznym w sieci, i o wygranych zawodach baristów. Całość ma luźny, żartobliwy ton.",
+ "topics": [
+  {
+   "start_seconds": 38,
+   "title": "Rozmowa z obsługą kawiarni",
+   "summary_1_sentence": "Autorzy witają się z pracowniczkami kawiarni i rozmawiają o kontakcie z klientami oraz o robieniu kawy.",
+   "tags": [
+    "costa",
+    "londyn",
+    "kawa",
+    "relacja"
+   ]
+  },
+  {
+   "start_seconds": 117,
+   "title": "Staż baristy i tysięczny lokal Costa",
+   "summary_1_sentence": "Barista mówi, że pracuje od 6 lat, a w nowym lokalu od 3 miesięcy, i że był to tysięczny lokal sieci.",
+   "tags": [
+    "barista",
+    "costa",
+    "londyn",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 143,
+   "title": "Zawody baristów",
+   "summary_1_sentence": "Barista chwali się dwiema wygranymi w zawodach baristów w zachodnim Londynie.",
+   "tags": [
+    "zawody",
+    "barista",
+    "londyn",
+    "gratulacje"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Julia"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 143,
+   "text": "Najlepszy w zachodnim Londynie. Gratulacje."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "DIdWN3kOCFk",
+ "title": "Dzień Dziecka - LS #330",
+ "date": "2012-06-01",
+ "duration": 379,
+ "summary": "Odcinek z okazji Dnia Dziecka: prowadzący zapowiadają start Lekko Stronniczej Akcji i żartują z tatuaży markerem. Następnie rozmawiają o artykule z Moto WP dotyczącym wyboru mechanika, z anegdotami o warsztatach i serwisach ASO, a potem o rosyjskim Facebooku (VKontakte) i założycielu rzucającym banknoty z okna.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dzień Dziecka i start akcji",
+   "summary_1_sentence": "Prowadzący obchodzą Dzień Dziecka i zapowiadają start Lekko Stronniczej Akcji.",
+   "tags": [
+    "dzień dziecka",
+    "akcja",
+    "wstęp",
+    "rodzynki"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Tatuaże markerem i podziękowania",
+   "summary_1_sentence": "Włodek pokazuje tatuaże zrobione markerem i dziękuje widzom, którzy byli z nimi o północy.",
+   "tags": [
+    "tatuaże",
+    "marker",
+    "północ",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Tęsknota za tematami z odkrywcy.pl",
+   "summary_1_sentence": "Prowadzący żartują, że bez tematów z odkrywcy.pl nie mają o czym gadać na imprezach.",
+   "tags": [
+    "odkrywcy.pl",
+    "tematy",
+    "żarty",
+    "imprezy"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Jak znaleźć dobrego mechanika",
+   "summary_1_sentence": "Na podstawie Moto WP prowadzą rozmowę o wyborze warsztatu, z historią o mechaniku 3 maja.",
+   "tags": [
+    "mechanik",
+    "samochód",
+    "moto wp",
+    "warsztat",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Serwisy ASO i absurdalne wyceny",
+   "summary_1_sentence": "Parodia wizyty w autoryzowanym serwisie, gdzie mała kratka wymaga wymiany połowy auta.",
+   "tags": [
+    "aso",
+    "serwis",
+    "wycena",
+    "parodia",
+    "samochód"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Rosyjski Facebook i banknotowe samolociki",
+   "summary_1_sentence": "Rozmowa o VKontakte i jego założycielu rzucającym samolociki z banknotów z okna.",
+   "tags": [
+    "vkontakte",
+    "rosja",
+    "samolociki",
+    "bogactwo",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 326,
+   "title": "Zakończenie: akcja i udostępnianie",
+   "summary_1_sentence": "Prowadzący zachęcają do wejścia na stronę akcji i udostępnienia filmiku.",
+   "tags": [
+    "akcja",
+    "udostępnianie",
+    "zakończenie",
+    "lekkostronniczaakcja.pl"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Włodek w czapeczce i z markerowymi tatuażami",
+  "absurdalne wyceny w ASO",
+  "tęsknota za odkrywcy.pl"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Dziś jest Dzień Dziecka, więc z tej okazji ubrałem się profesjonalnie."
+  },
+  {
+   "start_seconds": 191,
+   "text": "Trzeba wymienić cały zderzak, przedni błotnik, szybę oraz drzwi."
+  },
+  {
+   "start_seconds": 303,
+   "text": "Pierwszy milion nie trzeba kraść, wystarczy pożyczyć."
+  }
+ ]
+}

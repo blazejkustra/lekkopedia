@@ -1,0 +1,84 @@
+{
+ "id": "9k6XFyaDftc",
+ "title": "Echo! - LS #967",
+ "date": "2014-11-11",
+ "duration": 426,
+ "summary": "Prowadzący omawiają nowe urządzenie Amazon Echo sterowane głosem i oglądają jego reklamę. Żartują z jego możliwości, porównują z asystentami w smartfonach i wyobrażają sobie, jak by wyglądały zakupy z Alexą.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Interstellar i wstęp",
+   "summary_1_sentence": "Zaczynają od krótkiej wymiany zdań o filmie Interstellar.",
+   "tags": [
+    "interstellar",
+    "film",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Amazon Echo",
+   "summary_1_sentence": "Przedstawiają urządzenie z mikrofonami, które odpowiada na pytania i puszcza muzykę.",
+   "tags": [
+    "amazon echo",
+    "technologia",
+    "gadżet"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Jak działa Alexa",
+   "summary_1_sentence": "Żartują z funkcji urządzenia i z faktu, że działa tylko po angielsku.",
+   "tags": [
+    "alexa",
+    "angielski",
+    "funkcje"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Asystenci w smartfonach",
+   "summary_1_sentence": "Porównują Echo z asystentami w telefonach i zastanawiają się nad wygodą.",
+   "tags": [
+    "siri",
+    "smartfon",
+    "asystent"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Amazon kontra Apple",
+   "summary_1_sentence": "Zastanawiają się, jak odbieralibyśmy ten produkt, gdyby zrobiło go Apple.",
+   "tags": [
+    "amazon",
+    "apple",
+    "kindle",
+    "fire phone"
+   ]
+  },
+  {
+   "start_seconds": 373,
+   "title": "Lista zakupów z Alexą",
+   "summary_1_sentence": "Wyobrażają sobie zakupy przez głos, z niezdrową listą produktów.",
+   "tags": [
+    "zakupy",
+    "żarty",
+    "jedzenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Alexa jako asystent do wszystkiego",
+  "niezdrowe zakupy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 373,
+   "text": "Alexa, otwórz listę zakupów. To tak: browary, cztery chipsy, nuggetsy, Pepsi."
+  }
+ ]
+}

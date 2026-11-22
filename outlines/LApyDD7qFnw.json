@@ -1,0 +1,84 @@
+{
+ "id": "LApyDD7qFnw",
+ "title": "Flaga Rosji - LS #349",
+ "date": "2012-06-28",
+ "duration": 387,
+ "summary": "Prowadzący zaczynają od żartów o powitaniu i piwie LS w Lizard Kingu, a potem narzekają na buty z Chemii. Główne tematy to 300 nowych fotoradarów oraz wpadka TVP z flagą ZSRR zamiast flagi Rosji i zwolnieni graficy. Zachęcają też do zapisów na piwo.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i piwo LS",
+   "summary_1_sentence": "Żarty o krzyczeniu \"dzień dobry\" i zaproszenie na piwo 8 lipca w Lizard Kingu.",
+   "tags": [
+    "powitanie",
+    "piwo",
+    "lizard king",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Buty z Chemii",
+   "summary_1_sentence": "Karol opowiada o butach za 30 zł, które rozpadły się po dwóch miesiącach.",
+   "tags": [
+    "buty",
+    "zakupy",
+    "żarty",
+    "chemia"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "300 nowych fotoradarów",
+   "summary_1_sentence": "Rozmowa o planowanych 300 nowych fotoradarach i o czterech radarach w Tarczynie, które patrzą na wszystkich.",
+   "tags": [
+    "fotoradary",
+    "drogi",
+    "tarczyn",
+    "mandaty"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Flaga ZSRR w TVP",
+   "summary_1_sentence": "TVP pokazała flagę Związku Radzieckiego zamiast rosyjskiej, a prowadzący komentują zwolnienie grafików.",
+   "tags": [
+    "tvp",
+    "euro",
+    "wpadka",
+    "flaga",
+    "grafik"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Kto ponosi winę",
+   "summary_1_sentence": "Spór o to, czy odpowiedzialny jest grafik, czy ktoś, kto zlecił mu pracę, i o zwalnianiu winnych.",
+   "tags": [
+    "odpowiedzialność",
+    "praca",
+    "media",
+    "dyskusja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bartosz"
+ ],
+ "running_jokes": [
+  "Reklama radaru w Tarczynie z rymowanką",
+  "Przypominanie o piwie i przekomarzanie się o wieku 18 lat"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 209,
+   "text": "Wszystkie patrzą, wszystkie patrzą całą dobę."
+  },
+  {
+   "start_seconds": 287,
+   "text": "Czy jesteś grafikiem, czy sprzedawcą w sklepie, to cię nie zwalnia z obowiązku znajomości flagi sąsiada."
+  }
+ ]
+}

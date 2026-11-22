@@ -1,0 +1,96 @@
+{
+ "id": "Ma9tn8oCOvA",
+ "title": "Jedyny koncert Michaela Jacksona w Polsce",
+ "date": "2026-04-09",
+ "duration": 927,
+ "summary": "Odcinek zaczyna się od wspomnień o jedynym koncercie Michaela Jacksona w Polsce w 1996 roku, w tym wzruszającej historii widza i porównania z dzisiejszymi koncertami. Potem prowadzący rozmawiają o misji Artemis i toalecie w kosmosie, a na koniec oglądają musical Jasia Kapeli o aborcji.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Koncert Michaela Jacksona w Warszawie w 1996",
+   "summary_1_sentence": "Prowadzący oglądają relację z pierwszego wejścia Michaela Jacksona na scenę na Bemowie i komentują zachwyt tłumu.",
+   "tags": [
+    "michael jackson",
+    "koncert",
+    "1996",
+    "bemowo",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Historia widza o wejściu bez biletu",
+   "summary_1_sentence": "Czytają komentarz mężczyzny, który jako 11-latek z mamą dostał się na koncert bez biletów, i dyskutują o dawnych a dzisiejszych koncertach.",
+   "tags": [
+    "komentarz",
+    "dzieciństwo",
+    "bilety",
+    "taylor swift",
+    "u2"
+   ]
+  },
+  {
+   "start_seconds": 488,
+   "title": "Support i kamery na koncercie",
+   "summary_1_sentence": "Żarty z supportu w postaci DJ Bobo i Nieżywych Schabuff oraz zarekwirowanych kamer.",
+   "tags": [
+    "dj bobo",
+    "support",
+    "kamery",
+    "nieżywe schabuffy"
+   ]
+  },
+  {
+   "start_seconds": 560,
+   "title": "Prima aprilis i misja Artemis",
+   "summary_1_sentence": "Karol opowiada, jak wziął informację o starcie misji Artemis za żart prima aprilis, a prowadzący omawiają cele misji i problemy z toaletą.",
+   "tags": [
+    "artemis",
+    "księżyc",
+    "prima aprilis",
+    "kosmos",
+    "toaleta"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Jaś Kapela i musical o aborcji",
+   "summary_1_sentence": "Włodek pokazuje wykonanie tekstu Jasia Kapeli, a prowadzący komentują grant z Ministerstwa Kultury.",
+   "tags": [
+    "jaś kapela",
+    "aborcja",
+    "grant",
+    "ministerstwo kultury",
+    "poezja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michael Jackson",
+  "DJ Bobo",
+  "Taylor Swift",
+  "Jaś Kapela",
+  "U2"
+ ],
+ "running_jokes": [
+  "Polska w roli kosmity i przylot „Ameryki”",
+  "Żarty z toalety kosmicznej",
+  "Prima aprilis jako ulubiony dzień"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 80,
+   "text": "Ludzie płaczą, ludzie nie wierzą, że tam jest Michael Jackson."
+  },
+  {
+   "start_seconds": 1017,
+   "text": "Jak ja nie znoszę 1 kwietnia. Jak ja nie znoszę tych wydumanych żartów."
+  },
+  {
+   "start_seconds": 2016,
+   "text": "Dostał grant od Ministerstwa Kultury na napisanie tekstów."
+  }
+ ]
+}

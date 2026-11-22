@@ -1,0 +1,81 @@
+{
+ "id": "gy2BjxNaRtY",
+ "title": "KFS i McDonalds's - LS #593",
+ "date": "2013-06-05",
+ "duration": 312,
+ "summary": "Prowadzący zaczynają od quizu z dzwonkiem telefonu, a potem komentują powrót KFC do Zakopanego pod nazwą KFS i rezygnację McDonalda w USA z sałatek. Włodek i Karol kłócą się z humorem o zdrowotność McDonalda.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Quiz z dzwonkiem",
+   "summary_1_sentence": "Szybka zabawa w zgadywanie, z jakiego telefonu pochodzi dzwonek.",
+   "tags": [
+    "quiz",
+    "wstęp",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "KFS w Zakopanem",
+   "summary_1_sentence": "Polska marka KFS jako skrót od kurczak, frytki, sałatka wygląda podobnie do KFC.",
+   "tags": [
+    "fast food",
+    "KFS",
+    "KFC",
+    "Zakopane"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "McDonald's rezygnuje z sałatek",
+   "summary_1_sentence": "W USA McDonald's wycofuje sałatki, bo klienci nie przychodzą po warzywa.",
+   "tags": [
+    "McDonald's",
+    "sałatki",
+    "USA",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Strona dociekliwi.mcdonalds.pl",
+   "summary_1_sentence": "Żartobliwa rozmowa o zdrowotności McDonalda i stronie z informacjami o składnikach.",
+   "tags": [
+    "zdrowie",
+    "McDonald's",
+    "skład",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 269,
+   "title": "Czy przepraszać McDonalda",
+   "summary_1_sentence": "Włodek odmawia przeprosin, mówiąc, że od odstawienia McDonalda jest zdrowszy i chudszy.",
+   "tags": [
+    "przeprosiny",
+    "McDonald's",
+    "zdrowie",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Kentaki z Kędzierzyna-Koźla",
+  "Wymuszanie przeprosin dla McDonalda"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 64,
+   "text": "Ja chcę jechać do Kędzierzyna-Koźla tylko po to, żeby zrobić sobie fotkę przy tablicy."
+  },
+  {
+   "start_seconds": 188,
+   "text": "McDonald's to jest samo zdrowie, witaminy oraz jeszcze trochę zdrowia."
+  }
+ ]
+}

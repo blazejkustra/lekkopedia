@@ -1,0 +1,82 @@
+{
+ "id": "Gjdt-dKMyiI",
+ "title": "Witamy w Niebie - Lekko Stronniczy #1248",
+ "date": "2020-07-15",
+ "duration": 780,
+ "summary": "Odcinek zaczyna się skeczem o niebie, a potem pojawiają się żarty o turystyce w Chorwacji i cebuli w skarpetce. Karol sprawdza na policji, czy jest poszukiwany, prowadzący komentują alkomat, stronę dla więźniów po drugiej stronie Mississippi i rozważają kryzys wieku średniego oraz dorosłość.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Skecz o niebie",
+   "summary_1_sentence": "Odcinek otwiera sceneria nieba, w której prowadzący rozważają dobre i złe uczynki.",
+   "tags": [
+    "niebo",
+    "skecz",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Atrakcje Chorwacji i cebula w skarpetce",
+   "summary_1_sentence": "Parodia poradnika turystycznego o Chorwacji, w którym najważniejszą atrakcją jest cebula w skarpetce.",
+   "tags": [
+    "chorwacja",
+    "parodia",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Czy Karol jest poszukiwany",
+   "summary_1_sentence": "Karol pyta policjanta, czy jest poszukiwany, po historii człowieka zatrzymanego za dawny wyrok.",
+   "tags": [
+    "policja",
+    "poszukiwany",
+    "karol",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Alkomat i procedury policji",
+   "summary_1_sentence": "Komentują badanie na trzeźwość i procedurę z okazywaniem dowodu osobistego.",
+   "tags": [
+    "alkomat",
+    "policja",
+    "procedura"
+   ]
+  },
+  {
+   "start_seconds": 369,
+   "title": "Strona dla więźniów",
+   "summary_1_sentence": "Opowiadają o stronie, na której można wybrać zdjęcie więźnia i pisać do niego listy.",
+   "tags": [
+    "więźniowie",
+    "internet",
+    "listy",
+    "mississippi"
+   ]
+  },
+  {
+   "start_seconds": 570,
+   "title": "Kryzys wieku średniego i dorosłość",
+   "summary_1_sentence": "Zastanawiają się, czy zakup klasycznego auta świadczy o kryzysie, i rozmawiają o lękach związanych z dorosłością.",
+   "tags": [
+    "kryzys wieku",
+    "dorosłość",
+    "wiek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Antoni Macierewicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 209,
+   "text": "czy chciałem sprawdzić czy ja jestem poszukiwany"
+  }
+ ]
+}

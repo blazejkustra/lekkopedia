@@ -1,0 +1,82 @@
+{
+ "id": "0X-mKWUec8Y",
+ "title": "TVP vs. Polsat - LS #226",
+ "date": "2012-01-09",
+ "duration": 348,
+ "summary": "Poniedziałkowy odcinek o nowym show tanecznym w Polsacie i o konkurencji między TVP a Polsatem, z żartami o abonamencie i The Voice of Poland. W drugiej części prowadzący rozmawiają o tym, jak Facebook wpływa na związki, a na koniec odgrywają skecz o studentach z różnych uczelni.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Casting do show tanecznego",
+   "summary_1_sentence": "Żartobliwy początek o poniedziałku, pani Kasi i ładnych dziewczynach, które mówią, że są brzydkie.",
+   "tags": [
+    "pani kasia",
+    "dziewczyny",
+    "żarty",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "TVP kontra Polsat",
+   "summary_1_sentence": "Porównanie programów obu stacji, wspomnienie Nergala w The Voice of Poland i żarty o abonamencie telewizyjnym.",
+   "tags": [
+    "tvp",
+    "polsat",
+    "nergal",
+    "abonament",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Moda na głupie show",
+   "summary_1_sentence": "Dyskusja o tym, że każdy program opiera się na castingu, eliminacjach i finale, i że ta moda w końcu minie.",
+   "tags": [
+    "show",
+    "casting",
+    "telewizja",
+    "trendy"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Facebook a związki",
+   "summary_1_sentence": "Omawiają artykuł o tym, że co trzecie rozstanie wiąże się z Facebookiem, oraz o zmianach statusu i publicznym okazywaniu uczuć.",
+   "tags": [
+    "facebook",
+    "związki",
+    "ekshibicjonizm",
+    "rozstania"
+   ]
+  },
+  {
+   "start_seconds": 296,
+   "title": "Skecz o studentach",
+   "summary_1_sentence": "Karol i Włodek udają studentów Uniwersytetu Ekonomicznego i Jagiellońskiego, którzy wzajemnie się przechwalają.",
+   "tags": [
+    "skecz",
+    "studenci",
+    "uniwersytet",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Nergal"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "skecze o studentach i uczelniach",
+  "żarty o rozdawaniu pieniędzy z abonamentu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 408,
+   "text": "Nie dzielcie się wszystkim na Facebooku."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "1PUokVqvXf8",
+ "title": "Niemcy nas biją",
+ "date": "2024-09-19",
+ "duration": 762,
+ "summary": "Prowadzący opisują festiwal techno zorganizowany bez zgody na wyspie Karsibór, a potem policjanta z Bytowa wysyłającego fałszywe mandaty. W środku jest test strony z odpowiedziami AI, które usprawiedliwiają różne pomysły. Na koniec czytają maila o jeżdżeniu w słuchawkach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro o martwym internecie",
+   "summary_1_sentence": "Żartobliwe wprowadzenie, w którym prowadzący udają awatary w czasach martwego internetu.",
+   "tags": [
+    "intro",
+    "martwy internet",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Festiwal techno na wyspie Karsibór",
+   "summary_1_sentence": "Niemcy zorganizowali na prywatnej działce festiwal bez zezwolenia, a mieszkańcy skarżyli się na hałas, więc prowadzący żartują o prowokacji gliwickiej.",
+   "tags": [
+    "festiwal",
+    "techno",
+    "niemcy",
+    "policja",
+    "karsibór"
+   ]
+  },
+  {
+   "start_seconds": 330,
+   "title": "Policjant z Bytowa i fałszywe mandaty",
+   "summary_1_sentence": "Policjant robił zdjęcia kierowcom i wysyłał im podrobione mandaty z numerem własnego konta.",
+   "tags": [
+    "policja",
+    "mandaty",
+    "oszustwo",
+    "bytów",
+    "fotoradar"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Big Mac codziennie",
+   "summary_1_sentence": "Prowadzący wspominają artykuł o człowieku jedzącym codziennie Big Maca i żartują z jego zdrowia.",
+   "tags": [
+    "big mac",
+    "jedzenie",
+    "zdrowie",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 448,
+   "title": "Strona z AI, która daje przyzwolenie",
+   "summary_1_sentence": "Testują aplikację AI, która uspokaja użytkownika i pozwala na pomysły od gier po rzeczy absurdalne.",
+   "tags": [
+    "ai",
+    "chatbot",
+    "mail od widza",
+    "przyzwolenie",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 636,
+   "title": "Mail o słuchawkach i głuchych kierowcach",
+   "summary_1_sentence": "Widz oburza się na wypowiedź Karola o jeżdżeniu w słuchawkach i porównaniu z osobami głuchymi.",
+   "tags": [
+    "mail od widza",
+    "słuchawki",
+    "kierowcy",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Prowadzący dziękują za oglądanie i przypominają, że od poniedziałku do piątku jest program LSA.",
+   "tags": [
+    "zakończenie",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Donald Tusk",
+  "Nergal (Adam Darski)",
+  "Jakub"
+ ],
+ "running_jokes": [
+  "Prowokacja gliwicka jako odpowiedź na wszystko",
+  "Boga nie chcą słyszeć",
+  "Jakoby że"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 80,
+   "text": "Oni dudnią, bo oni po prostu Boga nie chcą słyszeć."
+  },
+  {
+   "start_seconds": 341,
+   "text": "Kochani, biznes jest biznes."
+  },
+  {
+   "start_seconds": 760,
+   "text": "Program, który nazywa się Lekko Stronniczy, jest niezmiennie od poniedziałku do piątku."
+  }
+ ]
+}

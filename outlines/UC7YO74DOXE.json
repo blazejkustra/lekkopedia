@@ -1,0 +1,52 @@
+{
+ "id": "UC7YO74DOXE",
+ "title": "Relacja z Barista of the Year 2014",
+ "date": "2014-08-25",
+ "duration": 165,
+ "summary": "Krótka relacja z finału Barista of the Year 2014 w warszawskiej Fabryce Trzciny. Prowadzący pokazują atmosferę wydarzenia i konkurencje, a na końcu ogłaszają zwycięzcę. Napisy są bardzo fragmentaryczne, więc część rozmów pozostaje niejasna.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wprowadzenie do finału",
+   "summary_1_sentence": "Prowadzący witają widzów w Fabryce Trzciny w Warszawie, gdzie baristy z Europy rywalizują o tytuł.",
+   "tags": [
+    "barista",
+    "warszawa",
+    "finał",
+    "relacja"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Konkurencje",
+   "summary_1_sentence": "Opis dwóch konkurencji: specialty drink oraz espresso racing na czas.",
+   "tags": [
+    "konkurencje",
+    "drink",
+    "espresso",
+    "kawa"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Zwycięzca",
+   "summary_1_sentence": "Ogłoszenie zwycięzcy o imieniu Matias i żart o uścisku dłoni.",
+   "tags": [
+    "zwycięzca",
+    "matias",
+    "finał",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Matias"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "Mam już zwycięzcę. Zwycięzcą jest Matias."
+  }
+ ]
+}

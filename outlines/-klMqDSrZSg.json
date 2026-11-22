@@ -1,0 +1,91 @@
+{
+ "id": "-klMqDSrZSg",
+ "title": "Świąteczne intro wróciło - Lekko Stronniczy 1608",
+ "date": "2021-12-01",
+ "duration": 802,
+ "summary": "Prowadzący zaczynają od rozmowy o tym, jak ludzie powołują się na zdanie \"Bóg tak chciał\". Potem omawiają wywiad Adele z australijskim dziennikarzem, który nie znał jej płyty, oraz spór wokół spektaklu \"Dziady\" w Krakowie. Dalej wraca dyskusja o telewizorze Sony XH95 i prośba o deser na koniec odcinka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bóg tak chciał",
+   "summary_1_sentence": "Rozmowa o tym, że powoływanie się na wolę Boga albo tradycję bywa wygodnym argumentem w sporach i nie czyni nikogo automatycznie prawym.",
+   "tags": [
+    "religia",
+    "argumenty",
+    "tradycja",
+    "dyskusja"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Adele i dziennikarz, który nie słuchał płyty",
+   "summary_1_sentence": "Omówienie zawieszenia australijskiego prezentera po wywiadzie z Adele, w którym przyznał, że nie znał jej albumu \"30\", oraz zastanawianie się, jak sami przygotowaliby się do takiej rozmowy.",
+   "tags": [
+    "adele",
+    "wywiad",
+    "muzyka",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 389,
+   "title": "Dziady w Krakowie i kurator Barbara Nowak",
+   "summary_1_sentence": "Dyskusja o wyprzedanym spektaklu w teatrze Słowackiego i o krytyce kurator oświaty, która zniechęcała szkoły do wyjść na przedstawienie.",
+   "tags": [
+    "teatr",
+    "dziady",
+    "polityka",
+    "kultura",
+    "cenzura"
+   ]
+  },
+  {
+   "start_seconds": 523,
+   "title": "Sony XH95 i opinie o sprzęcie",
+   "summary_1_sentence": "Spór o to, czy Włodek chwalił, czy krytykował telewizor Sony XH95, i o wiarygodność opinii ludzi, którzy często zmieniają sprzęt.",
+   "tags": [
+    "telewizory",
+    "sony",
+    "sprzęt",
+    "opinie"
+   ]
+  },
+  {
+   "start_seconds": 681,
+   "title": "Prośba o deser",
+   "summary_1_sentence": "Włodek prosi montażystkę Olę o dodanie deseru w tym odcinku, po czym prowadzący żegnają się z widzami.",
+   "tags": [
+    "deser",
+    "ola",
+    "montaż",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Adele",
+  "Matt Doran",
+  "Barbara Nowak",
+  "Adam Mickiewicz",
+  "Janusz Korwin-Mikke",
+  "Aleksander",
+  "Ola",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Włodek wymienia słuchawki co tydzień, więc jego opinie o sprzęcie budzą nieufność",
+  "Brak deseru na koniec odcinka i prośby do Oli o jego przywrócenie",
+  "Zakończenie \"lekko lotniczy\" zamiast \"lekko stronniczy\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 312,
+   "text": "No to ja bym ją zapytał, czy jej się podobam."
+  },
+  {
+   "start_seconds": 549,
+   "text": "Przestańcie słuchać opinii człowieka, który wymienia słuchawki w ciągu tygodnia trzy razy."
+  }
+ ]
+}

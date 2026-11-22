@@ -1,0 +1,120 @@
+{
+ "id": "CN5_FrhEoJE",
+ "title": "Musimy Coś Wyjaśnić",
+ "date": "2023-12-14",
+ "duration": 772,
+ "summary": "Prowadzący odpowiadają na maile widzów: o rzekomej różnicy między wyglądem w kamerze a na żywo i o wizycie w KFC po sankach. Czytają też oficjalne sprostowanie hotelu Arłamów, a na koniec komentują post Maryli Rodowicz o zakupach w Carrefourze.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przyśpiewka i pierwsze maile",
+   "summary_1_sentence": "Włodek i Karol żartują z przyśpiewki „komu się chciało” i czytają mail Marysi zaczynający się od „najdroższy Włodku”.",
+   "tags": [
+    "maile widzów",
+    "przyśpiewka",
+    "żarty",
+    "serduszka"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Czy Włodek okłamuje widzów",
+   "summary_1_sentence": "Anna pyta o kłamstwa Włodka, a Karol opowiada o wyprawie na sanki i obiedzie w KFC z dziećmi.",
+   "tags": [
+    "KFC",
+    "sanki",
+    "dzieci",
+    "maile widzów"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Prawdziwa twarz i resting face",
+   "summary_1_sentence": "Prowadzący odpowiadają na zarzut, że na ekranie wyglądają lepiej niż na żywo, i pokazują swój resting face.",
+   "tags": [
+    "wygląd",
+    "resting face",
+    "kamera",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Żałowanie dzieci",
+   "summary_1_sentence": "Karol opowiada o starszym mężczyźnie, który powiedział mu wprost, że gdyby mógł wybierać jeszcze raz, nie miałby dzieci.",
+   "tags": [
+    "rodzicielstwo",
+    "dzieci",
+    "rozmowa",
+    "życie"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Serial Dopesick",
+   "summary_1_sentence": "Włodek poleca serial o epidemii opioidów w USA, opartym na faktach i opowiadającym o chciwości koncernów farmaceutycznych.",
+   "tags": [
+    "serial",
+    "Disney+",
+    "opioidy",
+    "polecajki"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Sprostowanie hotelu Arłamów",
+   "summary_1_sentence": "Prowadzący czytają pismo hotelu Arłamów, który prostuje legendy o polowaniach, rurze ze ściekami i blokowaniu Parku Narodowego, i dołączył klocki LEGO z helikopterem.",
+   "tags": [
+    "Arłamów",
+    "sprostowanie",
+    "helikopter",
+    "LEGO",
+    "PRL"
+   ]
+  },
+  {
+   "start_seconds": 656,
+   "title": "Maryla Rodowicz i czary w Carrefourze",
+   "summary_1_sentence": "Karol i Włodek z zachwytem komentują post Maryli Rodowicz o gotówce, która co do złotówki wystarczyła na zakupy.",
+   "tags": [
+    "Maryla Rodowicz",
+    "Facebook",
+    "Carrefour",
+    "czary"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciek",
+  "Mati",
+  "Marysia",
+  "Anna",
+  "Karolina",
+  "Igor",
+  "Nina",
+  "Jakub Żulczyk",
+  "Ewelina",
+  "Maryla Rodowicz"
+ ],
+ "running_jokes": [
+  "przyśpiewka „Ty to jest LS, komu się chciało tak robić”",
+  "serduszka dla Włodka i pytanie, kim Karol jest dla Włodka",
+  "„czary” Maryli Rodowicz"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Ty to jest LS, komu się chciało tak robić."
+  },
+  {
+   "start_seconds": 526,
+   "text": "Hotel w Parku Narodowym na szczycie góry to dla nas byłby hit na skalę europejską."
+  },
+  {
+   "start_seconds": 713,
+   "text": "Pani Marylu, kocham panią. To są czary."
+  }
+ ]
+}

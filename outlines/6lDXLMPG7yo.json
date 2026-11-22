@@ -1,0 +1,160 @@
+{
+ "id": "6lDXLMPG7yo",
+ "title": "Rafał Trzaskowski u Karola, debata w Superekspresie - mamy już dość?",
+ "date": "2025-05-05",
+ "duration": 785,
+ "summary": "Karol udaje, że spotyka Rafała Trzaskowskiego z jego książką, a potem opowiada o wywiadzie z nim. Rozmawiają o debacie Super Expressu, o Braunie i Maciaku, o dziecku w programie i o sharentingu, o dzieciństwie w latach 90. i pierwszych kontaktach z internetem. Kończą mailem o stacji Robczyce i dowcipem o zmianie jej nazwy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Skecz z Trzaskowskim i książką",
+   "summary_1_sentence": "Karol w żartobliwym wstępie spotyka Trzaskowskiego z książką Kampus Polska.",
+   "tags": [
+    "trzaskowski",
+    "skecz",
+    "książka",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Wywiad z Rafałem Trzaskowskim",
+   "summary_1_sentence": "Opowiadają o nagraniu rozmowy z kandydatem i o tym, kiedy ją opublikować przed wyborami.",
+   "tags": [
+    "trzaskowski",
+    "wywiad",
+    "wybory",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Patriotyzm gospodarczy i niemieckie drzewa",
+   "summary_1_sentence": "Streszczają pytania do Trzaskowskiego o zakupy publiczne i drzewa na placu przy Pałacu Kultury.",
+   "tags": [
+    "warszawa",
+    "zamówienia",
+    "drzewa",
+    "patriotyzm gospodarczy"
+   ]
+  },
+  {
+   "start_seconds": 231,
+   "title": "Zaproszenia dla Nawrockiego i Mentzena",
+   "summary_1_sentence": "Mówią, że chcą zaprosić pozostałych kandydatów, ale część nie odpisuje na wiadomości.",
+   "tags": [
+    "nawrocki",
+    "mentzen",
+    "zaproszenia",
+    "kandydaci"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Debata Super Expressu",
+   "summary_1_sentence": "Chwalą Super Express za zorganizowanie debaty i krytykują telewizje publiczne za brak podobnej inicjatywy.",
+   "tags": [
+    "debata",
+    "super express",
+    "media",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Braun, Maciak i Putin",
+   "summary_1_sentence": "Komentują wypowiedzi Brauna i Maciaka, w tym pytanie o podziw dla Putina.",
+   "tags": [
+    "braun",
+    "maciak",
+    "putin",
+    "debata"
+   ]
+  },
+  {
+   "start_seconds": 384,
+   "title": "Skarpetki na dresach i kuzyn",
+   "summary_1_sentence": "Żartują z mody i odgrywają skecz o kuzynie z Pszczyny proszącym o zabawę.",
+   "tags": [
+    "skecz",
+    "moda",
+    "kuzyn",
+    "batory"
+   ]
+  },
+  {
+   "start_seconds": 463,
+   "title": "Nina i sharenting",
+   "summary_1_sentence": "Rozważają, czy pokazywanie dzieci w sieci ma sens, i chwalą Ninę jako naturalną w kamerze.",
+   "tags": [
+    "nina",
+    "sharenting",
+    "dzieci",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 569,
+   "title": "Dzieciństwo w latach 90. i pierwszy internet",
+   "summary_1_sentence": "Wspominają, że na wsi wszyscy mieli podobnie, i śmieją się z pierwszych wizyt w internecie.",
+   "tags": [
+    "lata 90",
+    "dzieciństwo",
+    "internet",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Konklawe 7 maja",
+   "summary_1_sentence": "Rozmawiają o dacie konklawe, o głosowaniach i o tym, kto może w nim uczestniczyć.",
+   "tags": [
+    "konklawe",
+    "papież",
+    "kardynałowie",
+    "chatgpt"
+   ]
+  },
+  {
+   "start_seconds": 648,
+   "title": "Mail o stacji Robczyce",
+   "summary_1_sentence": "Czytają list o stacji pociągowej Robczyce i pomysł zmiany jej nazwy na Włodkowice.",
+   "tags": [
+    "mail",
+    "pociąg",
+    "robczyce",
+    "włodkowice"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Rafał Trzaskowski",
+  "Karol Nawrocki",
+  "Sławomir Mentzen",
+  "Grzegorz Braun",
+  "Maciej Maciak",
+  "Putin",
+  "Nina",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Skecze z udawaną rozmową z Trzaskowskim",
+  "Wywołujące śmiech Robczyce na Włodkowice",
+  "Pomysł Karola Zalesa na kolejny przebieranki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 103,
+   "text": "Nie masz studiów wyższych. Nie trzeba mieć. Kwaśniewski nie ma."
+  },
+  {
+   "start_seconds": 130,
+   "text": "Putinowi nie chodzi o to, żebyście byli prorosyjscy. Jemu wystarczy, żebyście byli antyzachodni."
+  },
+  {
+   "start_seconds": 359,
+   "text": "A pan Maciak wyszedł w środku debaty na szluga."
+  }
+ ]
+}

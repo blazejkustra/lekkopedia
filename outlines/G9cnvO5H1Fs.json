@@ -1,0 +1,93 @@
+{
+ "id": "G9cnvO5H1Fs",
+ "title": "Krótka Miłość - LS #507",
+ "date": "2013-02-05",
+ "duration": 334,
+ "summary": "Odcinek zaczyna się od Dnia Nutelli i tezy psychologów, że romantyczna miłość trwa rok. Dalej prowadzący mówią o pomyśle darmowego WiFi w całych USA, nieopłacalnym ekspresie Kraków-Warszawa i sukcesie Minecrafta w porównaniu z Zyngą. Na koniec komentują zniesienie zakazu noszenia spodni przez kobiety w Paryżu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dzień Nutelli",
+   "summary_1_sentence": "Powitanie i żarty o scence zagranej na początku odcinka.",
+   "tags": [
+    "nutella",
+    "intro",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Romantyczna miłość trwa rok",
+   "summary_1_sentence": "Według psychologów zauroczenie przechodzi po roku w miłość z przywiązania.",
+   "tags": [
+    "miłość",
+    "psychologia",
+    "związek",
+    "rok"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "WiFi w całych Stanach",
+   "summary_1_sentence": "Propozycja FCC, by pokryć kraj WiFi, i żarty o tym, co jest gospodarstwem.",
+   "tags": [
+    "wifi",
+    "usa",
+    "internet",
+    "fcc"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Ekspres kontra TLK",
+   "summary_1_sentence": "Pociąg ekspresowy między Krakowem a Warszawą jest tylko o 15 minut szybszy od TLK, a znacznie droższy.",
+   "tags": [
+    "pkp",
+    "pociągi",
+    "ceny",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Minecraft zarabia więcej niż Zynga",
+   "summary_1_sentence": "Mała firma tworząca Minecrafta zarabia połowę tego co Zynga zatrudniająca 3000 osób.",
+   "tags": [
+    "minecraft",
+    "zynga",
+    "koszty",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Spodnie dla kobiet w Paryżu",
+   "summary_1_sentence": "31 stycznia w Paryżu zniesiono dwustuletni zakaz noszenia spodni przez kobiety.",
+   "tags": [
+    "paryż",
+    "prawo",
+    "spodnie",
+    "kobiety"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karol i Włodek liczą 3000 pracowników",
+  "Doktor medycyny z Instytutu brestologii stosowanej organoleptycznej",
+  "Ciasteczko PKP z uśmiechniętą buzią"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Według psychologów romantyczna miłość trwa rok."
+  },
+  {
+   "start_seconds": 209,
+   "text": "Nie chodzi czasem o to, żeby bardzo dużo zarabiać, chodzi o to, żeby potrafić ściąć koszty."
+  }
+ ]
+}

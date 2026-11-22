@@ -1,0 +1,65 @@
+{
+ "id": "pM8XjG9-ELg",
+ "title": "Mikołajki - LS #202",
+ "date": "2011-12-07",
+ "duration": 419,
+ "summary": "Mikołajkowy odcinek, w którym prowadzący rozdają przechodniom na krakowskim Rynku wyroby czekoladopodobne i ogłaszają konkurs z nagrodą w postaci książki Zemsta Sharon Osbourne. Skecz kończy się chaotyczną sceną z kradzieżą.",
+ "topics": [
+  {
+   "start_seconds": 16,
+   "title": "Mikołajkowe intro",
+   "summary_1_sentence": "Początek odcinka z zapowiedzią mikołajkowej pani Kasi i grupy na Facebooku z prośbą do Mikołaja.",
+   "tags": [
+    "intro",
+    "mikołajki",
+    "pani kasia",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 72,
+   "title": "Rozdawanie Mikołajów na Rynku",
+   "summary_1_sentence": "Prowadzący rozdają przechodniom czekoladopodobne Mikołaje i pytają ich, czy wierzą w magię świąt.",
+   "tags": [
+    "rynek",
+    "mikołaj",
+    "czekolada",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Konkurs kolędowy",
+   "summary_1_sentence": "Ogłaszają konkurs na najlepszy filmik z kolędą, a nagrodą jest książka Zemsta Sharon Osbourne od wydawnictwa Telbit.",
+   "tags": [
+    "konkurs",
+    "kolęda",
+    "książka",
+    "telbit"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Sharon Osbourne",
+  "pani Kasia",
+  "Mikołaj"
+ ],
+ "running_jokes": [
+  "wyrób czekoladopodobny",
+  "pani Kasia",
+  "Proszę pana",
+  "magia świąt"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Chciałem tylko ostrzec, że to jest wyrób czekoladopodobny."
+  },
+  {
+   "start_seconds": 389,
+   "text": "Mam nadzieję, że od dziś przez cały rok będziecie grzeczni."
+  }
+ ]
+}

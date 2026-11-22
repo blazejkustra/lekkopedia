@@ -1,0 +1,91 @@
+{
+ "id": "t3iGYHRUlsQ",
+ "title": "Dzisiaj pierwszy mecz Polski na Euro - Lekko Stronniczy 1486",
+ "date": "2021-06-14",
+ "duration": 962,
+ "summary": "Odcinek nagrany w dniu pierwszego meczu Polski na Euro (Polska - Słowacja), co prowadzący zapowiadają na początku. Napisy są w dużej części niezrozumiałe, ale widać fragmenty o kupnie nowego auta, wywiad z doktorem Anthonym Levatino, wzmianka o minister Witek, Chiny i USA w kosmosie oraz szkolenia deweloperskie Jacka Rozenka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Mecz Polska - Słowacja",
+   "summary_1_sentence": "Prowadzący gratulują sobie i zapowiadają, że odcinek wypada w dniu meczu Polski ze Słowacją na Euro.",
+   "tags": [
+    "euro",
+    "mecz",
+    "polska",
+    "słowacja"
+   ]
+  },
+  {
+   "start_seconds": 456,
+   "title": "Nowe auto i bezpieczeństwo rodziny",
+   "summary_1_sentence": "Rozmawiają o tym, czy warto kupić nowe, bezpieczniejsze auto zamiast starego.",
+   "tags": [
+    "auta",
+    "bezpieczeństwo",
+    "rodzina",
+    "zakup"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Wystąpienie doktora Levatino",
+   "summary_1_sentence": "Pojawia się fragment z lekarzem, który przedstawia się jako doktor Anthony Levatino.",
+   "tags": [
+    "levatino",
+    "wystąpienie",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 653,
+   "title": "Szkoła, minister Witek i książki",
+   "summary_1_sentence": "Komentują wypowiedź związaną z minister Witek oraz kwestie lektur w szkole.",
+   "tags": [
+    "witek",
+    "szkoła",
+    "książki",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 680,
+   "title": "Chiny i USA w kosmosie",
+   "summary_1_sentence": "Opowiadają o rywalizacji Chin i Stanów Zjednoczonych w eksploracji kosmosu i o zdjęciu zrobionym przez chiński łazik.",
+   "tags": [
+    "kosmos",
+    "chiny",
+    "usa",
+    "łazik"
+   ]
+  },
+  {
+   "start_seconds": 786,
+   "title": "Szkolenia deweloperskie Jacka Rozenka",
+   "summary_1_sentence": "Komentują reklamy szkoleń o marce osobistej, sprzedaży i inwestowaniu deweloperskim z Jackiem Rozenkiem.",
+   "tags": [
+    "rozenek",
+    "szkolenie",
+    "deweloper",
+    "marka osobista"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Anthony Levatino",
+  "Witek",
+  "Jacek Rozenek",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Dzisiejszy odcinek wypada równocześnie z meczem Polska - Słowacja."
+  },
+  {
+   "start_seconds": 9588,
+   "text": "Dziękuję bardzo za ten wywiad."
+  }
+ ]
+}

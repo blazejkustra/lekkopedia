@@ -1,0 +1,101 @@
+{
+ "id": "sED7Pmmop1o",
+ "title": "The Best Of - LS #400",
+ "date": "2012-09-07",
+ "duration": 1285,
+ "summary": "Jubileuszowy, specjalny odcinek Best Of z okazji 400. odcinka. Prowadzący wychodzą na krakowski rynek i szukają nowego prowadzącego programu, zaczepiając przechodniów absurdalnymi pytaniami. Całość to zbiór krótkich scenek, żartów i rozmów z ludźmi na ulicy, z wątkiem, że Karol jest jednak niezastąpiony.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Opowieść o Włodku Markowiczu",
+   "summary_1_sentence": "Karol w żartobliwym wstępie opowiada o Włodku jako szarmanckim uwodzicielu i potworze.",
+   "tags": [
+    "wstęp",
+    "włodek",
+    "parodia",
+    "jubileusz"
+   ]
+  },
+  {
+   "start_seconds": 220,
+   "title": "Casting na nowego prowadzącego",
+   "summary_1_sentence": "Włodek ogłasza 400. odcinek i wychodzi na krakowski rynek szukać zastępcy dla Karola.",
+   "tags": [
+    "rynek",
+    "kraków",
+    "casting",
+    "400 odcinek"
+   ]
+  },
+  {
+   "start_seconds": 466,
+   "title": "Ziemia się nie kręci",
+   "summary_1_sentence": "Rozmowa z przechodniem, który przekonuje, że Ziemia stoi w miejscu, a Włodek zostaje skarbnikiem stowarzyszenia.",
+   "tags": [
+    "ulica",
+    "ziemia",
+    "absurd",
+    "stowarzyszenie"
+   ]
+  },
+  {
+   "start_seconds": 736,
+   "title": "Rozmowy z obcokrajowcem i przechodniami o Karolu",
+   "summary_1_sentence": "Prowadzący pytają ludzi, czy Karol nadaje się do prowadzenia programu, i słyszą skrajne opinie.",
+   "tags": [
+    "ulica",
+    "karol",
+    "angielski",
+    "sondy"
+   ]
+  },
+  {
+   "start_seconds": 901,
+   "title": "Karol niezastąpiony i sceptyczny",
+   "summary_1_sentence": "Po kolejnych sondach Włodek przyznaje, że Karol jest niezastąpiony, po czym padają żarty o jego sceptycyzmie.",
+   "tags": [
+    "karol",
+    "sceptycyzm",
+    "podsumowanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 1091,
+   "title": "Parodie wywiadów i telefon od mamy",
+   "summary_1_sentence": "Seria skeczy: parodia giełdy, siatkarze, Ramona Rey i tekst o zazdrości o większy silnik sąsiada.",
+   "tags": [
+    "parodia",
+    "skecz",
+    "giełda",
+    "siatkówka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marek Citko",
+  "Ronaldo",
+  "Galileusz",
+  "Kopernik",
+  "Archimedes",
+  "Ramona Rey"
+ ],
+ "running_jokes": [
+  "Włodek jako uwodziciel i potwór",
+  "Karol, który do niczego się nie nadaje",
+  "pytanie przechodniów o monetkę",
+  "Karol sceptyczny od urodzenia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 220,
+   "text": "Nie muszę chyba przypominać, że oglądacie 400 odcinek Lekkostronniczych."
+  },
+  {
+   "start_seconds": 928,
+   "text": "Im dłużej szukamy, tym bardziej sobie zdaję sprawę z tego, że Karol jest niezastąpiony."
+  }
+ ]
+}

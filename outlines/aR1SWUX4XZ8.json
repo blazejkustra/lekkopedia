@@ -1,0 +1,85 @@
+{
+ "id": "aR1SWUX4XZ8",
+ "title": "Lidia przerwała nagranie odcinka! - Lekko Stronniczy #1254",
+ "date": "2020-07-23",
+ "duration": 631,
+ "summary": "Odcinek z zapowiedziami wakacyjnymi, korespondencją z Cieszyna i dwoma newsami: o znalezionym granacie i rekordowej truskawce. Na końcu prowadzący zachwalają Świnoujście i żegnają się z widzami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i żarty",
+   "summary_1_sentence": "Zaczynają od luźnych żartów i krótkich pytań.",
+   "tags": [
+    "intro",
+    "żarty",
+    "pytania",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Korespondencja z Cieszyna",
+   "summary_1_sentence": "Korespondent opowiada o Cieszynie, mieście mostów i piwie z grubą pianą.",
+   "tags": [
+    "Cieszyn",
+    "korespondent",
+    "piwo",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Granat na podwórku",
+   "summary_1_sentence": "Opisują panią, która znalazła na podwórku granat, przykryła go wiatrem i wezwała saperów.",
+   "tags": [
+    "granat",
+    "saperzy",
+    "wojna",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 355,
+   "title": "Świnoujście i hotel Radisson",
+   "summary_1_sentence": "Zachwalają Świnoujście i widok z hotelu Radisson.",
+   "tags": [
+    "Świnoujście",
+    "hotel",
+    "widok",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 446,
+   "title": "Rekordowa truskawka",
+   "summary_1_sentence": "Omawiają konkurs na największą truskawkę, w którym zwyciężyła odmiana Roksana ważąca około 183 gramy.",
+   "tags": [
+    "truskawka",
+    "rekord",
+    "konkurs",
+    "Kajetany"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Wiadomość od widza",
+   "summary_1_sentence": "Czytają wiadomość od widza Marcina z filmikiem o uspokajającej muzyce.",
+   "tags": [
+    "widz",
+    "maile",
+    "filmik",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 328,
+   "text": "saper myli się tylko raz"
+  }
+ ]
+}

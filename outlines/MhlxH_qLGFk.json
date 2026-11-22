@@ -1,0 +1,108 @@
+{
+ "id": "MhlxH_qLGFk",
+ "title": "Kurs dla początkujących - Lekko Stronniczy 1403",
+ "date": "2021-02-17",
+ "duration": 866,
+ "summary": "Prowadzący prezentują aplikację do medytacji Pogłębiarka, stworzoną przez jezuitów, i żartują, że jej nazwa brzmi jak usługa budowlana. Po drodze komentują lodowy wulkan w Kazachstanie, rozmawiają o medytacji i modlitwie, a na koniec puszczają ostatni odcinek serii Mocno stronniczy z kanału Langusta na palmie.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Zapowiedź aplikacji Pogłębiarka",
+   "summary_1_sentence": "Prowadzący zapowiadają, że pokażą aplikację na iPhone'a i Androida, i zaczynają od pomyłek w nazwach.",
+   "tags": [
+    "pogłębiarka",
+    "aplikacja",
+    "wstęp",
+    "langusta na palmie"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Lodowy wulkan w Kazachstanie",
+   "summary_1_sentence": "Czytają wiadomość o niezwykłym lodowym wulkanie przyciągającym turystów i komentują błędy w tekście.",
+   "tags": [
+    "kazachstan",
+    "wulkan",
+    "wiadomości",
+    "turyści"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Dygresja o córce i wychowaniu",
+   "summary_1_sentence": "Rozmowa o tym, co kształtuje dziecko poza wpływem rodziców.",
+   "tags": [
+    "dzieci",
+    "rodzina",
+    "wychowanie",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Pogłębiarka jako aplikacja jezuitów",
+   "summary_1_sentence": "Omówienie aplikacji z codziennymi medytacjami prowadzonymi przez jezuitę i przykładowy fragment medytacji.",
+   "tags": [
+    "medytacja",
+    "jezuici",
+    "aplikacja",
+    "pogłębiarka"
+   ]
+  },
+  {
+   "start_seconds": 508,
+   "title": "Wielki Post i Langusta na palmie",
+   "summary_1_sentence": "Informacja o starcie Wielkiego Postu, o kanale Langusta na palmie i o twórcach aplikacji, widzach Bartku Stelmaszuku i Piotrze Dębowskim.",
+   "tags": [
+    "wielki post",
+    "szustak",
+    "langusta na palmie",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 562,
+   "title": "Medytacja i modlitwa dawniej i dziś",
+   "summary_1_sentence": "Rozmowa o wyciszeniu po porannej modlitwie, modlitwie różańcowej jako formie medytacji i o tym, po co się modlić.",
+   "tags": [
+    "modlitwa",
+    "różaniec",
+    "medytacja",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 744,
+   "title": "Ostatni odcinek Mocno stronniczych",
+   "summary_1_sentence": "Prowadzący dowiadują się o zakończeniu serii parodiującej ich program i puszczają jej finałowy odcinek.",
+   "tags": [
+    "mocno stronniczy",
+    "parodia",
+    "langusta na palmie",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Daniel Wojda",
+  "Adam Szustak",
+  "Tomasz Nowak",
+  "Bartek Stelmaszuk",
+  "Piotr Dębowski"
+ ],
+ "running_jokes": [
+  "Pogłębiarka brzmi jak usługi budowlane",
+  "Mocno stronniczy jako marna podróbka Lekko Stronniczego",
+  "Karol notorycznie myli nazwy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 368,
+   "text": "Pogłębiarka jednak trochę brzmi jak usługi budowlane."
+  },
+  {
+   "start_seconds": 718,
+   "text": "Już nie będzie nigdy tej marnej podróbki Lekko Stronniczego."
+  }
+ ]
+}

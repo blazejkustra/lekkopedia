@@ -1,0 +1,115 @@
+{
+ "id": "f3ln24Q5b28",
+ "title": "Rysujemy siebie nawzajem",
+ "date": "2024-06-19",
+ "duration": 735,
+ "summary": "Włodek i Karol rysują siebie nawzajem i porównują wyniki, które mają mało wspólnego z oryginałem. Potem komentują japońską aplikację randkową władz Tokio i testują pytania do ChatGPT o kempingi i demografię. Pod koniec polecają kultową składankę Pure Moods i oglądają film od widzów uczących się języka migowego.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Zaproszenie do zabawy",
+   "summary_1_sentence": "Prowadzący zapowiadają, że narysują się nawzajem, i szukają kredek.",
+   "tags": [
+    "rysowanie",
+    "zabawa",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Rysowanie portretów",
+   "summary_1_sentence": "Obaj rysują siebie, żartując z brody, zakoli i braku talentu plastycznego.",
+   "tags": [
+    "rysowanie",
+    "portret",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Prezentacja i ocena rysunków",
+   "summary_1_sentence": "Porównują gotowe portrety, między innymi Włodka wojownika, i proszą widzów o werdykt w komentarzach.",
+   "tags": [
+    "portrety",
+    "konkurs",
+    "komentarze",
+    "włodek wojownik"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Aplikacja randkowa Tokio",
+   "summary_1_sentence": "Władze Tokio uruchamiają własną aplikację do randkowania, by walczyć z kryzysem demograficznym, co budzi mieszane reakcje.",
+   "tags": [
+    "tokio",
+    "japonia",
+    "randki",
+    "demografia"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Kemping kontra aplikacja, pytania do ChatGPT",
+   "summary_1_sentence": "Włodek proponuje wyjazdy kempingowe jako sposób na poznawanie ludzi i pyta o to czat GPT, który odpowiada ostrożnie.",
+   "tags": [
+    "kemping",
+    "chatgpt",
+    "urodzenia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 530,
+   "title": "Pure Moods, składanka z 1994 roku",
+   "summary_1_sentence": "Polecają płytę Pure Moods z utworami Enigmy, Enyi czy Mike'a Oldfielda i omawiają różnice między wydaniem z 1994 i 1997 roku.",
+   "tags": [
+    "muzyka",
+    "pure moods",
+    "spotify",
+    "lata 90"
+   ]
+  },
+  {
+   "start_seconds": 637,
+   "title": "Mail od widzek uczących się migowego",
+   "summary_1_sentence": "Dwie widzki poznane na kursie polskiego języka migowego nagrały dla prowadzących film, w którym migają hasło programu.",
+   "tags": [
+    "maile",
+    "język migowy",
+    "widzowie",
+    "film"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Igor",
+  "Ola",
+  "Jackson Pollock",
+  "Enigma",
+  "Jean-Michel Jarre",
+  "Enya",
+  "Mike Oldfield",
+  "Angelo Badalamenti"
+ ],
+ "running_jokes": [
+  "Włodek wojownik",
+  "Ironiczne uwagi o braku talentu do rysowania",
+  "Pomysł wysyłania ludzi na kemping zamiast do aplikacji randkowych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 240,
+   "text": "Widziałeś obrazy Jacksona Pollocka kiedykolwiek? No to nie przypomina obrazów Jacksona Pollocka."
+  },
+  {
+   "start_seconds": 265,
+   "text": "Igor zrobił Włodka wojownika."
+  },
+  {
+   "start_seconds": 292,
+   "text": "Władze Tokio uruchamiają aplikację do randkowania, mają nadzieję że będą z tego dzieci."
+  }
+ ]
+}

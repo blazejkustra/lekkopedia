@@ -1,0 +1,117 @@
+{
+ "id": "27jFAEiF4_U",
+ "title": "Recenzujemy nowy produkt Apple",
+ "date": "2026-03-19",
+ "duration": 866,
+ "summary": "Karol i Włodek najpierw zachwycają się policyjnym Mustangiem i zapowiadają wyjazd do pana Tomasza z audiofilskim zestawem. Potem kłócą się o nowego MacBooka Neo za około 3300 zł: Karol widzi w nim dobry ruch Apple wobec uczniów, a Włodek uważa go za zbyt okrojony. Na koniec rozmawiają o ego prezydentów i polityków.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Policyjny Mustang",
+   "summary_1_sentence": "Włodek pokazuje Karolowi Mustanga GT w barwach polskiej policji i żartują, kto za to płaci.",
+   "tags": [
+    "policja",
+    "mustang",
+    "samochody",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 42,
+   "title": "Wyjazd do pana Tomasza i Big John Machine",
+   "summary_1_sentence": "Zapowiadają wizytę u pana Tomasza i zastanawiają się nad trendem Big John Machine, w którym porównuje się brzmienie zestawów na jednym utworze.",
+   "tags": [
+    "pan tomasz",
+    "big john machine",
+    "audio",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "MacBook Neo: recenzja",
+   "summary_1_sentence": "Dyskutują o nowym MacBooku Neo z procesorem z iPhone'a, jego cenie i brakach (bez ładowarki, bez podświetlenia klawiatury, mniej głośników).",
+   "tags": [
+    "apple",
+    "macbook neo",
+    "cena",
+    "procesor"
+   ]
+  },
+  {
+   "start_seconds": 299,
+   "title": "Dla kogo jest Neo i czy to dobry deal",
+   "summary_1_sentence": "Włodek twierdzi, że za podobną cenę lepiej kupić MacBooka Air, a Karol broni Neo jako taniej oferty dla uczniów i studentów.",
+   "tags": [
+    "macbook air",
+    "uczniowie",
+    "good deal",
+    "strategia apple"
+   ]
+  },
+  {
+   "start_seconds": 464,
+   "title": "Znak czasów i waga laptopa",
+   "summary_1_sentence": "Rozmawiają o recesji, downsizingu i o tym, czy Neo powinien być przynajmniej lżejszy od Aira.",
+   "tags": [
+    "recesja",
+    "waga",
+    "downsizing",
+    "laptop"
+   ]
+  },
+  {
+   "start_seconds": 630,
+   "title": "Prezydent i ego",
+   "summary_1_sentence": "Żartują, co by zrobili jako prezydent w McDonald's, i zastanawiają się, czy da się powstrzymać ego polityków, wspominając Hołownię i Tuska.",
+   "tags": [
+    "prezydent",
+    "ego",
+    "hołownia",
+    "tusk",
+    "mcdonald's"
+   ]
+  },
+  {
+   "start_seconds": 855,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Dziękują patronom i żegnają się z widzami.",
+   "tags": [
+    "zakończenie",
+    "patroni",
+    "pożegnanie",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Pan Tomasz",
+  "Steve Jobs",
+  "Tadeusz Drozda",
+  "Sebastian Fabijański",
+  "Szymon Hołownia",
+  "Donald Tusk",
+  "Karol",
+  "Włodek"
+ ],
+ "running_jokes": [
+  "Chłopa nie ma",
+  "Good deal / not a good deal",
+  "Pora umierać (Tadeusz Drozda)",
+  "Ucisz się, Karol, obrażasz Hołownię"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 43,
+   "text": "Jedziemy do pana Tomasza, który zaprosił nas w odwiedziny."
+  },
+  {
+   "start_seconds": 212,
+   "text": "Unia Europejska musi być zniszczona."
+  },
+  {
+   "start_seconds": 394,
+   "text": "Jakbym był prezydentem, jechałbym do drive-through i pytał: kim jestem?"
+  }
+ ]
+}

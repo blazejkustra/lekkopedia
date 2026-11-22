@@ -1,0 +1,134 @@
+{
+ "id": "qXdIU0rQYl0",
+ "title": "1 z 10 rekord i remis w programie",
+ "date": "2023-12-27",
+ "duration": 859,
+ "summary": "Odcinek zaczyna się od rekwizytów i rozmowy o zmianach w telewizji publicznej, w tym o Tadeuszu Sznuku i programie Jeden z dziesięciu. Dalej są rozmowy o dzieciach i pracy, pytanie, ile pieniędzy potrzeba do godnego życia, oraz przypomnienie odcinka Jeden z dziesięciu zakończonego remisem. Na koniec Włodek czyta maile widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i rekwizyty",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek, żartując z dzisiejszych rekwizytów i strojów.",
+   "tags": [
+    "intro",
+    "rekwizyty",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Zmiany w TVP i Tadeusz Sznuk",
+   "summary_1_sentence": "Rozmowa o możliwych zmianach w telewizji publicznej i apel, by nie ruszać Sznuka w Jednym z dziesięciu.",
+   "tags": [
+    "tvp",
+    "sznuk",
+    "babiarz",
+    "brzozowski",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Dzieci, praca i prawa dziecka",
+   "summary_1_sentence": "Opowieści o pytaniach dzieci o pracę rodziców i o tym, że dzieci buntują się wobec poleceń.",
+   "tags": [
+    "dzieci",
+    "praca",
+    "wychowanie",
+    "igor",
+    "gina"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Ile trzeba zarabiać, żeby godnie żyć",
+   "summary_1_sentence": "Żarty o wypowiedzi Tomasza Hajty o kwocie potrzebnej do normalnego życia i o tym, że w programie nie kłócą się przy dzieciach.",
+   "tags": [
+    "pieniądze",
+    "hajto",
+    "polityka",
+    "remis"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "Jeden z dziesięciu z remisem",
+   "summary_1_sentence": "Przypomnienie odcinka z Markiem Krukowskim i panią Anną, który zakończył się remisem 152 punktów.",
+   "tags": [
+    "jeden z dziesięciu",
+    "remis",
+    "teleturniej",
+    "krukowski",
+    "sznuk"
+   ]
+  },
+  {
+   "start_seconds": 634,
+   "title": "Stary telewizor Trilux",
+   "summary_1_sentence": "Rozmowa o kultowych telewizorach Trilux i o ekranie, który zmienił obraz w kształt poduszki.",
+   "tags": [
+    "telewizor",
+    "trilux",
+    "retro",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 713,
+   "title": "Sprostowanie o śmigłowcu",
+   "summary_1_sentence": "Włodek czyta mail z poprawką dotyczącą wcześniejszej wypowiedzi o śmigłowcu i spiera się z Karolem o to, co powiedział.",
+   "tags": [
+    "maile",
+    "śmigłowiec",
+    "sprostowanie",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 766,
+   "title": "Mail prawnika o lekko stronniczym świadku",
+   "summary_1_sentence": "Filip, prawnik, opisuje sprawę sądową, w której prokurator zarzucił świadkowi bycie lekko stronniczym, a on odpowiedział, że wszyscy tacy są.",
+   "tags": [
+    "maile",
+    "prawnik",
+    "sąd",
+    "lekko stronniczy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tadeusz Sznuk",
+  "Przemysław Babiarz",
+  "Rafał Brzozowski",
+  "Tomasz Hajto",
+  "Adam Glapiński",
+  "Marek Krukowski",
+  "Jacek Kawalec",
+  "Igor",
+  "Gina",
+  "Radek",
+  "Olek",
+  "Filip"
+ ],
+ "running_jokes": [
+  "Dziećmi w umowie o niekłótni są montażyści",
+  "Trudno się wylosowało",
+  "Wycinanie wulgaryzmów i spór o fragmenty z rurą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 125,
+   "text": "Zmieniajcie sobie, co chcecie, ale nie zmieniajcie Tadeusza Sznuka w Jednym z dziesięciu."
+  },
+  {
+   "start_seconds": 175,
+   "text": "Ja nie jestem tylko twój."
+  },
+  {
+   "start_seconds": 786,
+   "text": "Wysoki Sądzie, wydaje mi się, że wszyscy jesteśmy lekko stronniczy."
+  }
+ ]
+}

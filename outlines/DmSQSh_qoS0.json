@@ -1,0 +1,127 @@
+{
+ "id": "DmSQSh_qoS0",
+ "title": "Czego szukaliśmy w Google w 2025 roku",
+ "date": "2026-01-01",
+ "duration": 925,
+ "summary": "Pierwszy odcinek w 2026 roku. Prowadzący zaczynają od playlist na siłownię, potem przeglądają, czego Polacy szukali w Google w 2025 roku. Komentują spór wokół Krzesimira Dębskiego i Jimka, wywiad Lewandowskiego z Rymanowskim oraz polecają pójście do filharmonii.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Playlisty na siłownię",
+   "summary_1_sentence": "Przeglądają playlisty na siłownię i żartują z doboru utworów.",
+   "tags": [
+    "muzyka",
+    "siłownia",
+    "playlisty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 168,
+   "title": "Początek roku i imprezowanie do rana",
+   "summary_1_sentence": "Rozmawiają o tym, kto jeszcze dochodzi do siebie po sylwestrze i czy jeszcze imprezują do rana.",
+   "tags": [
+    "sylwester",
+    "impreza",
+    "regeneracja",
+    "rok"
+   ]
+  },
+  {
+   "start_seconds": 219,
+   "title": "Co Polacy wpisywali w Google w 2025",
+   "summary_1_sentence": "Czytają zestawienie najpopularniejszych haseł, od polityków, przez filmy i seriale, po Tralalero Tralala.",
+   "tags": [
+    "Google",
+    "wyszukiwania",
+    "2025",
+    "polityka",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Krzesimir Dębski i Jimek",
+   "summary_1_sentence": "Komentują wypowiedź Dębskiego o synu i Jimek na występie halftime, a także kulturę komentarzy.",
+   "tags": [
+    "Jimek",
+    "Dębski",
+    "komentarze",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 581,
+   "title": "Lewandowski i wiara",
+   "summary_1_sentence": "Rozmawiają o wywiadzie Roberta Lewandowskiego z Bogdanem Rymanowskim i komentarzach o jego wierze.",
+   "tags": [
+    "Lewandowski",
+    "wiara",
+    "wywiad",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 686,
+   "title": "Pasja Mateusza i filharmonia",
+   "summary_1_sentence": "Czytają post śpiewaczki o trzygodzinnej Pasji Mateusza Bacha i polecają muzykę klasyczną jako odpoczynek od krótkich form.",
+   "tags": [
+    "muzyka klasyczna",
+    "Bach",
+    "filharmonia",
+    "szorty"
+   ]
+  },
+  {
+   "start_seconds": 816,
+   "title": "Szorty jako zło i noworoczne postanowienia",
+   "summary_1_sentence": "Narzekają na krótkie formy wideo i polecają teatr, filharmonię oraz siłownię na nowy rok.",
+   "tags": [
+    "szorty",
+    "Instagram",
+    "postanowienia",
+    "kultura"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karol Nawrocki",
+  "Robert Prevost",
+  "Rafał Trzaskowski",
+  "Justyna Steczkowska",
+  "Grzegorz Braun",
+  "Adrian Zandberg",
+  "Krzysztof Stanowski",
+  "Joanna Kołaczkowska",
+  "Chris Rea",
+  "Charlie Kirk",
+  "Krzesimir Dębski",
+  "Jimek",
+  "Anna Jurksztowicz",
+  "Snoop Dogg",
+  "Robert Lewandowski",
+  "Bogdan Rymanowski",
+  "Jan Sebastian Bach"
+ ],
+ "running_jokes": [
+  "Audiofilska era Włodka",
+  "Włodek czyta komentarze, żeby wiedzieć, co myśleć",
+  "Szorty to zło"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 504,
+   "text": "Jak nie przeczytam komentarzy, to nie wiem, co mam o tym myśleć."
+  },
+  {
+   "start_seconds": 805,
+   "text": "Mi się wydaje, że szorty to zło."
+  },
+  {
+   "start_seconds": 868,
+   "text": "Jeżeli nie byliście w filharmonii, przejdźcie raz."
+  }
+ ]
+}

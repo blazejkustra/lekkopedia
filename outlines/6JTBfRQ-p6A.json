@@ -1,0 +1,138 @@
+{
+ "id": "6JTBfRQ-p6A",
+ "title": "Ryszard Petru na kasie",
+ "date": "2024-12-23",
+ "duration": 811,
+ "summary": "Dzień przed Wigilią prowadzący komentują happening Ryszarda Petru, który ma pracować na kasie w dyskoncie, i dzielą się wrażeniami z serialu Dzień Szakala. Dalej są świąteczne życzenia, tłumy w sklepach i jarmark w Krakowie, żarty o Kinderkach oraz afera z hotelem Andrzeja Dudy w Paryżu.",
+ "topics": [
+  {
+   "start_seconds": 27,
+   "title": "Intro i zapowiedź kasy na krzywdzie",
+   "summary_1_sentence": "Zapowiedź tematu zarabiania na ludzkiej krzywdzie i nawiązanie do historii, której nie mogą jeszcze opowiedzieć.",
+   "tags": [
+    "intro",
+    "pozew",
+    "story",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Petru na kasie w Wigilię",
+   "summary_1_sentence": "Ryszard Petru pracuje w dyskoncie w Wigilię, a prowadzący oceniają jego happening i reakcje internautów.",
+   "tags": [
+    "petru",
+    "wigilia",
+    "happening",
+    "dyskont"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Happeningi polityków",
+   "summary_1_sentence": "Porównanie z Nawrockim noszącym worki i Trzaskowskim w piekarni oraz żart o kamerach przy każdym dobrym uczynku.",
+   "tags": [
+    "politycy",
+    "happening",
+    "nawrocki",
+    "trzaskowski"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Serial Dzień Szakala",
+   "summary_1_sentence": "Karol i Włodek rozmawiają o nieprawdopodobieństwach w serialu i jego obsadzie.",
+   "tags": [
+    "serial",
+    "dzień szakala",
+    "snajper",
+    "eddie redmayne"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Straszny serial i dziecko przy oknie",
+   "summary_1_sentence": "Włodek opowiada o horrorze, w którym dziecko otwiera okno mimo ostrzeżeń, i krytykuje logikę fabuły.",
+   "tags": [
+    "serial",
+    "horror",
+    "fabuła",
+    "logika"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Życzenia świąteczne",
+   "summary_1_sentence": "Rozmowa o niezręczności składania życzeń i porównanie gotowych formułek z radia i ChatGPT.",
+   "tags": [
+    "życzenia",
+    "święta",
+    "chatgpt",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 444,
+   "title": "Tłumy w sklepach i jarmark",
+   "summary_1_sentence": "Artykuł o koszmarze świątecznych zakupów zestawiony z opinią Agaty o jarmarku w Krakowie.",
+   "tags": [
+    "zakupy",
+    "jarmark",
+    "kraków",
+    "tłumy"
+   ]
+  },
+  {
+   "start_seconds": 547,
+   "title": "Kinderki",
+   "summary_1_sentence": "Żarty o dorosłych kupujących Kinder Czekolady i mail o zjedzonym metrowym opakowaniu.",
+   "tags": [
+    "kinder",
+    "czekolada",
+    "maile",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 668,
+   "title": "Hotel Andrzeja Dudy w Paryżu",
+   "summary_1_sentence": "Sprawa rezerwacji hotelu Napoleon dla prezydenta podczas igrzysk i pytania o ceny luksusowych pokoi.",
+   "tags": [
+    "duda",
+    "igrzyska",
+    "hotel",
+    "pieniądze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ryszard Petru",
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Andrzej Duda",
+  "Eddie Redmayne",
+  "Agata",
+  "Radek",
+  "Monika"
+ ],
+ "running_jokes": [
+  "kod na kajzerkę",
+  "Kinderki kupowane przez dorosłych",
+  "ChatGPT piszący życzenia",
+  "ceny hotelu Napoleon"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 157,
+   "text": "Jak Nawrocki noszący worki w Lądku-Zdroju, jak Trzaskowski w piekarni o 4:30."
+  },
+  {
+   "start_seconds": 770,
+   "text": "Jak masz być prezydentem, musisz być twardy."
+  },
+  {
+   "start_seconds": 100,
+   "text": "Przepraszam, nie wiem, jaki jest kod na kajzerkę."
+  }
+ ]
+}

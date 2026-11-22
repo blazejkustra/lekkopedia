@@ -1,0 +1,102 @@
+{
+ "id": "4UuFpgNfim4",
+ "title": "Dedukcja - LS #398",
+ "date": "2012-09-05",
+ "duration": 436,
+ "summary": "Środowy odcinek zaczyna się quizem z rozpoznawaniem celebrytów, a potem pojawiają się fakt na dziś i narzekanie na cięcia kultury w TVP. Prowadzący omawiają koszt praw do meczów reprezentacji, dedukcję Włodka i artykuł o humanistach na rynku pracy. Kończą zaproszeniem do Warszawy na wyścig baristów z Rafałem Bryndalem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Quiz z celebrytami",
+   "summary_1_sentence": "Włodek zgaduje, kim jest Tatjana Okupnik, i kończą wstęp żartami o jedzeniu na studiach.",
+   "tags": [
+    "celebryci",
+    "quiz",
+    "studia",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Fakt na dziś o alkoholu",
+   "summary_1_sentence": "Karol czyta fakt o minerałach w napojach alkoholowych i dostaje oburzoną reakcję Włodka.",
+   "tags": [
+    "random fact",
+    "alkohol",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Cięcia kultury w TVP",
+   "summary_1_sentence": "Włodek narzeka, że telewizja publiczna tnie kulturę, a promuje show i seriale.",
+   "tags": [
+    "tvp",
+    "kultura",
+    "telewizja",
+    "seriale"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Prawa do meczów reprezentacji",
+   "summary_1_sentence": "Rozmawiają o tym, że firma żąda 50 milionów za 23 mecze, a TVP zatrudnia 5700 osób.",
+   "tags": [
+    "mecze",
+    "tvp",
+    "sport",
+    "licencje"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Dedukcja Włodka",
+   "summary_1_sentence": "Karol żartobliwie analizuje tok rozumowania Włodka o TVP.",
+   "tags": [
+    "dedukcja",
+    "żart",
+    "argumentacja"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Humaniści na rynku pracy",
+   "summary_1_sentence": "Omawiają artykuł o tym, że kierunki humanistyczne mogą dawać dobrą pracę, jeśli student umie się sprzedać.",
+   "tags": [
+    "studia",
+    "humanistyka",
+    "praca",
+    "kariera"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Warszawa i Rafał Bryndal",
+   "summary_1_sentence": "Zapraszają do Galerii Mokotów na wyścig w robieniu kawy z Rafałem Bryndalem i parodiują reklamę wycieraczek.",
+   "tags": [
+    "warszawa",
+    "bryndal",
+    "kawa",
+    "reklama"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tatjana Okupnik",
+  "Kuba Wojewódzki",
+  "Rafał Bryndal"
+ ],
+ "running_jokes": [
+  "Fakt na dziś i gong",
+  "Parodie reklam",
+  "Straszenie Rafała Bryndala"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 362,
+   "text": "Zawsze chciałem poznać Rafała Bryndala."
+  }
+ ]
+}

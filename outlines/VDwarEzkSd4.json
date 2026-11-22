@@ -1,0 +1,126 @@
+{
+ "id": "VDwarEzkSd4",
+ "title": "Ile kosztuje PRZYJĘCIE WESELNE?",
+ "date": "2026-10-01",
+ "duration": 1039,
+ "summary": "Karol i Włodek zaczynają od sporu o to, czy ich profil jest „AI slopem”, i omawiają głośną sprawę powieści Telsona Aureliena, która zdobyła nagrody, a według narzędzia Pangram została napisana niemal w całości przez AI. Rozmawiają też o ekranach ciasteczkowych, o scenie z Lalką, o filmie Resident Evil i o poprawianiu filmu tuż przed premierą. Na końcu czytają list Joanny o kosztach swojego wesela (DJ, talerzyk, dodatki), wyceniając je na ok. 100 000 zł.",
+ "topics": [
+  {
+   "start_seconds": 36,
+   "title": "Zarzut o AI slop",
+   "summary_1_sentence": "Prowadzący żartują z zarzutu, że ich profil na Patronite to AI slop.",
+   "tags": [
+    "ai",
+    "żarty",
+    "patronite",
+    "kanał"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Książka Aureliena wygenerowana przez AI?",
+   "summary_1_sentence": "Omawiają nagradzaną powieść, która według narzędzia do wykrywania AI została napisana niemal w całości przez sztuczną inteligencję, oraz wcześniejsze oskarżenia autora o plagiat.",
+   "tags": [
+    "ai",
+    "literatura",
+    "nagrody",
+    "plagiat",
+    "pangram"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Zgoda na ciasteczka w przeglądarce",
+   "summary_1_sentence": "Dyskutują o polskim pomyśle, by zgodę na cookies wyrażać raz w przeglądarce, oraz o tym, że telefon i telewizor mogą nas podsłuchiwać.",
+   "tags": [
+    "cookies",
+    "przeglądarki",
+    "prywatność",
+    "reklamy",
+    "safari"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Lalka i Resident Evil",
+   "summary_1_sentence": "Rozmowa o nowej Lalce na Netflixie, o kinowej wersji i o sukcesie kolejnej części Resident Evil.",
+   "tags": [
+    "film",
+    "lalka",
+    "netflix",
+    "resident evil",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Poprawianie filmu do ostatniej chwili",
+   "summary_1_sentence": "Reżyser filmu przyznaje, że do końca poprawiał montaż, więc wersja międzynarodowa różni się od krajowej, co prowadzi do dywagacji o cyfrowej dystrybucji do kin i formatach dźwięku.",
+   "tags": [
+    "film",
+    "montaż",
+    "dcp",
+    "dźwięk",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 735,
+   "title": "Wesele za 100 000 zł",
+   "summary_1_sentence": "Czytają list Joanny o kosztach jej wesela: DJ, talerzyk, korkowe, dekoracje i mnóstwo dodatkowych opłat, które łącznie dają około 100 000 zł.",
+   "tags": [
+    "wesele",
+    "koszty",
+    "dj",
+    "sala weselna",
+    "list od widza"
+   ]
+  },
+  {
+   "start_seconds": 965,
+   "title": "Podziękowania i zakończenie",
+   "summary_1_sentence": "Zdjęcia z podróży poślubnej, gratulacje dla pary młodej i pożegnanie z patronami.",
+   "tags": [
+    "podróż poślubna",
+    "życzenia",
+    "patroni",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Telson Aurelien",
+  "Piotr Czerski",
+  "Chris Hansen",
+  "Joanna",
+  "Rafał",
+  "DJ Cynik",
+  "Remigiusz Mróz",
+  "Agatha Christie",
+  "Marek Kondrat",
+  "Steve Jobs",
+  "Milla Jovovich"
+ ],
+ "running_jokes": [
+  "Telewizor, który nagrywa prowadzących, choć ma słaby mikrofon",
+  "Przekomarzanie się o Safari kontra Chrome",
+  "Zarzut o AI slop na Patronite",
+  "Kacper źle zmontował odcinek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 4,
+   "text": "Nawet mamy potwierdzone, że mój telewizor nas nagrywa."
+  },
+  {
+   "start_seconds": 874,
+   "text": "Co to jest złoty podtalerz?"
+  },
+  {
+   "start_seconds": 2430,
+   "text": "Talerzyk to najwyraźniej tylko abonament na możliwość rozpoczęcia rozmowy o pozostałych opłatach."
+  }
+ ]
+}

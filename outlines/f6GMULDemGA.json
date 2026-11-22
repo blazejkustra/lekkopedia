@@ -1,0 +1,49 @@
+{
+ "id": "f6GMULDemGA",
+ "title": "Lekko Stronnicza Akcja 2013 - Dżentelmen Tytus Hołdys",
+ "date": "2013-05-30",
+ "duration": 106,
+ "summary": "Tytus Hołdys w parodystycznym wykładzie opisuje, jak według niego zachowuje się dżentelmen na imprezie. Scenka obejmuje taniec, wino i podryw w stylu dżentelmena.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Dżentelmen na melanżu",
+   "summary_1_sentence": "Tytus opisuje, jak dżentelmen bawi się na imprezie i imponuje partnerce.",
+   "tags": [
+    "imprezy",
+    "dżentelmen",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Taniec i wino",
+   "summary_1_sentence": "Scenka z zaproszeniem do tańca, kieliszkiem wina lub szampana i zaproszeniem na kolację.",
+   "tags": [
+    "taniec",
+    "wino",
+    "randka"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Podsumowanie i hasło",
+   "summary_1_sentence": "Tytus kończy scenkę i apeluje, by być dżentelmenami, bo styl sam się nie zrobi.",
+   "tags": [
+    "podsumowanie",
+    "styl",
+    "dżentelmen"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tytus Hołdys"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 86,
+   "text": "Pamiętajcie, bądźcie dżentelmenami. Po prostu styl sam się nie zrobi."
+  }
+ ]
+}

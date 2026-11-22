@@ -1,0 +1,125 @@
+{
+ "id": "me7emkj39KQ",
+ "title": "Jesteśmy Żugajkami",
+ "date": "2025-03-03",
+ "duration": 840,
+ "summary": "Poniedziałkowy odcinek zaczyna się szkolnymi wspomnieniami o lekcjach angielskiego i nostalgią za starymi pilotami. Prowadzący dyskutują o filmie o Julii Żugaj, o pierwszym serialu wygenerowanym wyłącznie przez AI oraz o upadku Humane AI Pin i czytają maile widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Szkoła i nauczyciele",
+   "summary_1_sentence": "Prowadzący zaczynają jako nauczyciele i wspominają lekcje angielskiego z kasetami i głośnikami.",
+   "tags": [
+    "szkoła",
+    "nauczyciele",
+    "angielski",
+    "kasety"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Film o Julii Żugaj",
+   "summary_1_sentence": "Rozmawiają o filmie o Julii Żugaj w Multikinie i o tym, czy sami nakręciliby swój film.",
+   "tags": [
+    "julia żugaj",
+    "film",
+    "multikino",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Piloty i nostalgia",
+   "summary_1_sentence": "Pokazują stare piloty uniwersalne i dyskutują o sensie ich posiadania.",
+   "tags": [
+    "piloty",
+    "nostalgia",
+    "elektronika",
+    "pioneer"
+   ]
+  },
+  {
+   "start_seconds": 326,
+   "title": "Akcesoria do Apple TV",
+   "summary_1_sentence": "Żartują z silikonowego pilota do Apple TV i dziwnych nakładek na urządzenia.",
+   "tags": [
+    "apple tv",
+    "akcesoria",
+    "pilot",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 405,
+   "title": "Nokia i składane telefony",
+   "summary_1_sentence": "Wspominają stare telefony z dziwnymi układami klawiatur oraz składane telefony.",
+   "tags": [
+    "nokia",
+    "telefony",
+    "klawiatura",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Serial Alicja stworzony przez AI",
+   "summary_1_sentence": "Oceniają pierwszy odcinek serialu w całości wygenerowanego przez AI, chwaląc twarze, ale krytykując spójność ujęć i dialogi.",
+   "tags": [
+    "ai",
+    "serial",
+    "alicja",
+    "generowanie wideo"
+   ]
+  },
+  {
+   "start_seconds": 668,
+   "title": "Upadek Humane AI Pin i tryb sexy w Groku",
+   "summary_1_sentence": "Casey Neistat żartuje o zamknięciu firmy, a prowadzący wspominają, że ich urządzenia można przeprogramować na Grok w trybie sexy.",
+   "tags": [
+    "humane",
+    "ai pin",
+    "grok",
+    "casey neistat"
+   ]
+  },
+  {
+   "start_seconds": 723,
+   "title": "Maile: samolot i stylówki",
+   "summary_1_sentence": "Czytają maile o wywiadzie dostępnym w samolocie do Korei oraz o tym, jak się ubierają na odcinki.",
+   "tags": [
+    "maile",
+    "samolot",
+    "ubrania",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Julia Żugaj",
+  "Elon Musk",
+  "Casey Neistat",
+  "Ania",
+  "Alicja (postać serialu AI)"
+ ],
+ "running_jokes": [
+  "Jesteśmy Żugajkami",
+  "Synchronizacja umysłowa przy ubieraniu się",
+  "Nie przerywaj mi teraz, bo to jest bardzo istotne"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 154,
+   "text": "A jakby był film Jesteśmy Lekko Stronniczy, to też kamery by nas śledziły przez dwa lata."
+  },
+  {
+   "start_seconds": 242,
+   "text": "Może kiedyś zrobimy swój film, może sami go zrobimy."
+  },
+  {
+   "start_seconds": 793,
+   "text": "To jest ta wielka synchronizacja umysłowa, drodzy państwo."
+  }
+ ]
+}

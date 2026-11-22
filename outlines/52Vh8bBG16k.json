@@ -1,0 +1,109 @@
+{
+ "id": "52Vh8bBG16k",
+ "title": "Czy obywatele decydują? | KWTW",
+ "date": "2015-11-30",
+ "duration": 527,
+ "summary": "Karol Paciorek tłumaczy, dlaczego referenda są ważnym narzędziem demokracji bezpośredniej, i podaje za wzór Szwajcarię. Opisuje polskie referenda lokalne i ogólnokrajowe, niską frekwencję w tegorocznym referendum oraz debatę Instytutu Spraw Obywatelskich o zmianie przepisów. Przekonuje, że trzeba dopracować instytucję referendum, żeby obywatelom chciało się w nich uczestniczyć.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Referenda i polska frekwencja",
+   "summary_1_sentence": "Paciorek zapowiada temat referendów i przypomina niską frekwencję w tegorocznym referendum prezydenckim.",
+   "tags": [
+    "referendum",
+    "frekwencja",
+    "wstęp",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Szwajcaria jako wzór",
+   "summary_1_sentence": "Szwajcarzy głosują w referendach cztery razy w roku i przyciągają do lokali wyborczych więcej ludzi niż Polska.",
+   "tags": [
+    "szwajcaria",
+    "referendum",
+    "demokracja bezpośrednia",
+    "frekwencja"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Demokracja pośrednia a referendum",
+   "summary_1_sentence": "Na przykładzie wyborcy PiS niezgadzającego się z partią w sprawie in vitro widać, po co referendum obok wyborów parlamentarnych.",
+   "tags": [
+    "demokracja pośrednia",
+    "pis",
+    "in vitro",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Debata Instytutu Spraw Obywatelskich",
+   "summary_1_sentence": "Rafał Górski opowiada o debacie nad przepisami, które uczyniłyby referenda niezależnymi od decyzji partii.",
+   "tags": [
+    "debata",
+    "inspro",
+    "przepisy",
+    "obywatele"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Referenda lokalne i ogólnokrajowe",
+   "summary_1_sentence": "Przegląd referendów na świecie i w Polsce, od Szkocji po Kraków i akcesję do UE, oraz porażka referendum z frekwencją 7,8 proc.",
+   "tags": [
+    "frekwencja",
+    "kraków",
+    "unia europejska",
+    "referendum"
+   ]
+  },
+  {
+   "start_seconds": 379,
+   "title": "Jakie zasady są potrzebne",
+   "summary_1_sentence": "Paciorek wskazuje potrzebę listy tematów zakazanych i podporządkowania referendum konstytucji oraz umowom międzynarodowym.",
+   "tags": [
+    "zasady",
+    "konstytucja",
+    "kara śmierci",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 430,
+   "title": "Podsumowanie i apel o młodą demokrację",
+   "summary_1_sentence": "Apel, by kształtować demokrację tak, żeby chciało się chodzić na referenda i wybory, oraz polecenie linków pod odcinkiem.",
+   "tags": [
+    "demokracja",
+    "podsumowanie",
+    "linki",
+    "obywatele"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Rafał Górski",
+  "Roger Federer",
+  "Hanna Gronkiewicz-Waltz"
+ ],
+ "running_jokes": [
+  "Żartobliwe przeklinanie przy ocenie nietrafionego referendum (\"cholernie nietrafione, cholernie drogie\")"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Referendum jest jednym z narzędzi najważniejszych w demokracji bezpośredniej."
+  },
+  {
+   "start_seconds": 379,
+   "text": "Tylko 7 proc. ankietowanych odpowiedziało, że są przeciwni instytucji referendum w ogóle."
+  },
+  {
+   "start_seconds": 455,
+   "text": "Powinniśmy doszlifować tę naszą młodą demokrację, żeby nam się chciało chodzić na wybory."
+  }
+ ]
+}

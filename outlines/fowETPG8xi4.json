@@ -1,0 +1,105 @@
+{
+ "id": "fowETPG8xi4",
+ "title": "Ile jemy w Wigilię? Liczymy świąteczne kalorie",
+ "date": "2025-12-24",
+ "duration": 805,
+ "summary": "Wigilijny odcinek, w którym prowadzący liczą kalorie zjadane w święta, korzystając z Gemini. Potem rozmawiają o tym, jak każdy przeżywa święta, o telewizyjnych klasykach i o obieraniu mandarynek, a kończą życzeniami.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wigilijne powitanie",
+   "summary_1_sentence": "Składają życzenia i żartują, że nie mają nic świątecznego do ubrania.",
+   "tags": [
+    "wigilia",
+    "życzenia",
+    "początek",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 94,
+   "title": "Ile kalorii zjadamy w święta",
+   "summary_1_sentence": "Czytają artykuł o 7000 kalorii dziennie w Boże Narodzenie i rozpisują amerykański scenariusz posiłków.",
+   "tags": [
+    "kalorie",
+    "jedzenie",
+    "artykuł",
+    "święta",
+    "ameryka"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Liczenie kalorii przez Gemini",
+   "summary_1_sentence": "Każdy wpisuje swoje świąteczne menu do Gemini i porównują wyniki, a Karol okazuje się większym łasuchem.",
+   "tags": [
+    "gemini",
+    "kalorie",
+    "menu",
+    "eksperyment",
+    "ciasto"
+   ]
+  },
+  {
+   "start_seconds": 432,
+   "title": "Jak przeżywamy święta",
+   "summary_1_sentence": "Rozmawiają o korkach, pośpiechu i telewizyjnych tradycjach, od koncertów po Kevina i Shreka 3.",
+   "tags": [
+    "święta",
+    "rodzina",
+    "telewizja",
+    "kevin",
+    "tradycje"
+   ]
+  },
+  {
+   "start_seconds": 630,
+   "title": "Obieranie mandarynek",
+   "summary_1_sentence": "Czytają list Jana z rzekomo jedyną słuszną metodą obierania mandarynek i oceniają, czy to działa.",
+   "tags": [
+    "mandarynki",
+    "list widza",
+    "tiktok",
+    "życiowe porady"
+   ]
+  },
+  {
+   "start_seconds": 720,
+   "title": "Świąteczne życzenia dla siebie",
+   "summary_1_sentence": "Życzą sobie nawzajem spokoju, a na koniec żegnają się kolędą.",
+   "tags": [
+    "życzenia",
+    "porsche",
+    "zakończenie",
+    "kolęda"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jan",
+  "Igor Herbut",
+  "Roksana Węgiel",
+  "Kevin"
+ ],
+ "running_jokes": [
+  "Porsche 911 jako tajne życzenie",
+  "Gemini do liczenia kalorii",
+  "Cycki Doroty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 221,
+   "text": "Ja mam tak, że w święta jak już jestem bardzo najedzony, robię się jeszcze głodny."
+  },
+  {
+   "start_seconds": 745,
+   "text": "Ja nie spełniam życzeń, ja tylko życzę."
+  },
+  {
+   "start_seconds": 740,
+   "text": "Porsche 911. Nikt o tym nie wie."
+  }
+ ]
+}

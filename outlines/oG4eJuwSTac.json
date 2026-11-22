@@ -1,0 +1,78 @@
+{
+ "id": "oG4eJuwSTac",
+ "title": "Co znalazł Włodek? - LS #324",
+ "date": "2012-05-24",
+ "duration": 317,
+ "summary": "Czwartkowy odcinek zaczyna się od udawanej kłótni i gagu o monetkach. Prowadzący opisują Włodka w żartobliwej charakterystyce, a potem rozmawiają o telefonach z mniejszą liczbą funkcji i o napojach energetycznych w czasie sesji.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Udawana kłótnia",
+   "summary_1_sentence": "Odcinek zaczyna się od zapewnień, że prowadzący się nie kłócą, po czym wybucha żartobliwa awantura.",
+   "tags": [
+    "kłótnia",
+    "żarty",
+    "wstęp",
+    "krew się poleje"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Charakterystyka Włodka i monetki",
+   "summary_1_sentence": "Karol opisuje Włodka jako człowieka łasego na monetki, który obiecuje je pomnożyć.",
+   "tags": [
+    "włodek",
+    "monetki",
+    "konsumpcjonizm",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Telefony z mniejszą liczbą funkcji",
+   "summary_1_sentence": "Prowadzący dyskutują o ludziach zmęczonych smartfonami, o telefonie Motoroli z ekranem e-ink i o starej Nokii.",
+   "tags": [
+    "telefony",
+    "smartfony",
+    "motorola",
+    "nokia",
+    "iphone"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Napoje energetyczne w sesji",
+   "summary_1_sentence": "Rozmowa o napojach energetycznych, tabletkach z guaraną i tym, że organizm szybko przyzwyczaja się do Tigera.",
+   "tags": [
+    "energetyki",
+    "sesja",
+    "studenci",
+    "tiger",
+    "kofeina"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "monetki i dzyń dzyń",
+  "krew się poleje",
+  "Włodek obiecujący pomnożyć pieniądze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Nie dawaj nigdy pieniędzy ludziom, którzy mówią, że pomnożą ci pieniądze."
+  },
+  {
+   "start_seconds": 131,
+   "text": "To jest kombajn do zbierania kur po wioskach."
+  },
+  {
+   "start_seconds": 287,
+   "text": "Jak umrzecie, to umrzecie, bo wtedy będziemy mieć jeden mniej."
+  }
+ ]
+}

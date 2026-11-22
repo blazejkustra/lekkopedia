@@ -1,0 +1,112 @@
+{
+ "id": "mEcLMTVSklc",
+ "title": "Co słychać w kinie?",
+ "date": "2026-11-10",
+ "duration": 872,
+ "summary": "Luźny odcinek zaczyna się od wideo z Podlasia, a potem prowadzący rozmawiają o końcu reprezentacyjnej kariery Cristiano Ronaldo i o tym, jak David Beckham zbudował Inter Miami. Dalej omawiają nową platformę VOD Cinobo, kino jako przestrzeń społeczną dla młodych ludzi, trend IRL oraz nowy remake Zeldy.",
+ "topics": [
+  {
+   "start_seconds": 37,
+   "title": "Podlasie i wideo z obcokrajowcem",
+   "summary_1_sentence": "Prowadzący oglądają mail z wideo z Podlasia, w którym mieszkaniec rozmawia z obcokrajowcem po swojemu, i śmieją się z akcentu.",
+   "tags": [
+    "podlasie",
+    "mail",
+    "wideo",
+    "akcent"
+   ]
+  },
+  {
+   "start_seconds": 152,
+   "title": "Ronaldo kończy karierę reprezentacyjną",
+   "summary_1_sentence": "Rozmowa o odejściu Cristiano Ronaldo z reprezentacji i o tym, czy Włodek zna kolory klubów Ronaldo i Messiego.",
+   "tags": [
+    "ronaldo",
+    "piłka nożna",
+    "al nassr",
+    "reprezentacja"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Beckham i Inter Miami",
+   "summary_1_sentence": "Karol opowiada o klauzuli w kontrakcie Beckhama, dzięki której mógł założyć klub Inter Miami i ściągnąć Messiego.",
+   "tags": [
+    "beckham",
+    "inter miami",
+    "mls",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Cinobo, nowa platforma VOD",
+   "summary_1_sentence": "Karol zachwala grecką platformę z katalogiem filmów Nolana, Lanthimosa, Haneke i Sorrentino, które trudno było znaleźć na polskich VOD.",
+   "tags": [
+    "cinobo",
+    "vod",
+    "kino",
+    "nolan",
+    "lanthimos"
+   ]
+  },
+  {
+   "start_seconds": 521,
+   "title": "Kino jako przestrzeń społeczna i trend IRL",
+   "summary_1_sentence": "Prowadzący rozmawiają o badaniach o młodych, którzy chodzą do kina głównie dla spotkania, oraz o McDonaldzie przy placu Unii jako miejscu spędzania czasu.",
+   "tags": [
+    "kino",
+    "irl",
+    "młodzi",
+    "mcdonald's",
+    "trendy"
+   ]
+  },
+  {
+   "start_seconds": 759,
+   "title": "Zelda Ocarina of Time",
+   "summary_1_sentence": "Mati porównuje nową grę z Breath of the Wild, a prowadzący żartują z ceny i z CD Projektu.",
+   "tags": [
+    "zelda",
+    "nintendo",
+    "gry",
+    "remake"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Cristiano Ronaldo",
+  "Lionel Messi",
+  "David Beckham",
+  "Christopher Nolan",
+  "Yorgos Lanthimos",
+  "Michael Haneke",
+  "Paolo Sorrentino",
+  "David Lynch",
+  "Luis Buñuel",
+  "Andrzej Żuławski",
+  "Kamil Janik",
+  "Patryk Vega",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Włodek nie wie, jakie koszulki ma Messi",
+  "Palace of Memory w budynku liceum",
+  "Podlaskie „Na Ukrainę?”",
+  "Włodek ma czytać Karolowi w myślach, jaki będzie temat"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 63,
+   "text": "Mówił łamczy. Nie rozmawiaj z obcokrajowcami."
+  },
+  {
+   "start_seconds": 258,
+   "text": "Włodek teraz wchodzi w Palace of Memory."
+  },
+  {
+   "start_seconds": 775,
+   "text": "Nie, nadal Breath of the Wild jest lepsze."
+  }
+ ]
+}

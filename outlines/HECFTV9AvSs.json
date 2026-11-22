@@ -1,0 +1,94 @@
+{
+ "id": "HECFTV9AvSs",
+ "title": "Tę pizzę zjesz po trzech latach - LS #779",
+ "date": "2014-02-20",
+ "duration": 243,
+ "summary": "Karol zaczyna odcinek samotnie, a Włodek dołącza w trakcie. Prowadzący omawiają pizzę opracowaną dla armii USA, którą można jeść po trzech latach, oraz skład jogurtów z kawałkami owoców, w których żartobliwie pojawia się bawełna.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol zaczyna sam",
+   "summary_1_sentence": "Włodek nalewa sobie coca-colę, a Karol zjada pistacje i rozpoczyna odcinek.",
+   "tags": [
+    "intro",
+    "pistacje",
+    "coca-cola",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Internet kontra telewizja",
+   "summary_1_sentence": "Karol opowiada, że w internecie można nagrywać wygodnie, bez skarpetek i w domu.",
+   "tags": [
+    "internet",
+    "telewizja",
+    "wygoda",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Pizza na trzy lata",
+   "summary_1_sentence": "Amerykańscy naukowcy opracowali pizzę dla wojska, która bez zamrażania nadaje się do jedzenia po trzech latach.",
+   "tags": [
+    "pizza",
+    "us army",
+    "jedzenie",
+    "konserwanty"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Z czego jest ta pizza",
+   "summary_1_sentence": "Pizza składa się głównie z cukrów, syropów i soli, które odbierają bakteriom pożywkę.",
+   "tags": [
+    "cukier",
+    "syropy",
+    "sól",
+    "żywność"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Jogurty z kawałkami owoców",
+   "summary_1_sentence": "Prowadzący twierdzą, że kawałki owoców w jogurtach to nie owoce, tylko zastępniki o podobnej konsystencji.",
+   "tags": [
+    "jogurty",
+    "owoce",
+    "składniki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Bawełna zamiast banana",
+   "summary_1_sentence": "Żartobliwa teoria, że kawałki owoców w jogurcie są z bawełny, a z jogurtu można utkać koszulę.",
+   "tags": [
+    "bawełna",
+    "jogurt",
+    "żarty",
+    "uran"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Jogurt z bawełny i koszula utkana z jogurtu",
+  "Jogurty z uranu, które świecą",
+  "Coca-cola jako płynna śmierć"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Włodek nalewa sobie płynnej śmierci zwanej przez niektórych coca-colą."
+  },
+  {
+   "start_seconds": 158,
+   "text": "Nie ma problemu, możemy to robić z uranu. To ja poproszę wersję uranową."
+  }
+ ]
+}

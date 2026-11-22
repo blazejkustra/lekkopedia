@@ -1,0 +1,161 @@
+{
+ "id": "jee_azuG07w",
+ "title": "Nasza wspólna starość",
+ "date": "2025-09-17",
+ "duration": 989,
+ "summary": "Odcinek miesza wygłupy z Patronite, test alarmów w iPhonie i rady o siłowni z żartami o Trzaskowskim na leżaku. Czytają maile słuchaczy (m.in. o rozszerzeniu Auction Mate), wyobrażają sobie wspólną starość w domu seniora i wracają do kreatyny Włodka.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Wstęp i Patronite",
+   "summary_1_sentence": "Chaotyczny początek z zapowiedzią Patronite i wygłupami z dźwiękiem 'no tak'.",
+   "tags": [
+    "patronite",
+    "wygłupy",
+    "początek"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Eksperyment z kreatyną i woda",
+   "summary_1_sentence": "Karol zmusza Włodka do picia wody po przyjęciu kreatyny.",
+   "tags": [
+    "kreatyna",
+    "woda",
+    "włodek",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Alarmy w iPhonie",
+   "summary_1_sentence": "Sprawdzają, czy lista alarmów w iPhonie się kończy, i żartują z Steve'a Jobsa.",
+   "tags": [
+    "iphone",
+    "alarmy",
+    "apple",
+    "steve jobs"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Zmęczenie i siłownia",
+   "summary_1_sentence": "Włodek radzi, by znaleźć lubianą aktywność fizyczną, i narzeka na szatnię na siłowni.",
+   "tags": [
+    "siłownia",
+    "zmęczenie",
+    "aktywność",
+    "szatnia"
+   ]
+  },
+  {
+   "start_seconds": 344,
+   "title": "Trzaskowski na leżaku",
+   "summary_1_sentence": "Żartują z wyglądu Rafała Trzaskowskiego po przegranej i z jego luzackich zdjęć.",
+   "tags": [
+    "trzaskowski",
+    "żarty",
+    "prezydent",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 449,
+   "title": "Słuchawki i muzyka",
+   "summary_1_sentence": "Rozmowa o słuchawkach przewodowych i bezprzewodowych oraz cenach sprzętu.",
+   "tags": [
+    "słuchawki",
+    "sprzęt",
+    "muzyka",
+    "olx"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Maile: Auction Mate i Robczyce",
+   "summary_1_sentence": "Czytają mail Anity o jej narzeczonym Konradzie, który napisał wtyczkę Auction Mate i marzy o działce w Robczycach.",
+   "tags": [
+    "maile",
+    "auction mate",
+    "robczyce",
+    "słuchacze"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Małżeńskie kłótnie i kamper",
+   "summary_1_sentence": "Wspominają historie o kłótniach par z podróży kamperem.",
+   "tags": [
+    "małżeństwo",
+    "kamper",
+    "historie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Dom seniora we dwóch",
+   "summary_1_sentence": "Wyobrażają sobie wspólną starość w domu seniora i kłótnie jak w filmie o zgryźliwych tetrykach.",
+   "tags": [
+    "dom seniora",
+    "starość",
+    "wizja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 869,
+   "title": "30 g kreatyny i ChatGPT",
+   "summary_1_sentence": "Pytają ChatGPT o skutki 30 g kreatyny i dostają porównanie do rakiety lecącej na Księżyc.",
+   "tags": [
+    "kreatyna",
+    "chatgpt",
+    "zdrowie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 949,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Zapraszają na Patronite i zapowiadają, że Włodek dalej będzie cierpiał.",
+   "tags": [
+    "patronite",
+    "zakończenie",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Terlikowski",
+  "Steve Jobs",
+  "Rafał Trzaskowski",
+  "Louis Armstrong",
+  "Monika",
+  "Anita",
+  "Konrad",
+  "Ola",
+  "Mati",
+  "Andrzej",
+  "Paweł"
+ ],
+ "running_jokes": [
+  "Dźwięk 'no tak, no tak'",
+  "Kreatyna i skutki jej przyjęcia",
+  "Patronite jako ciągły refren",
+  "10 kg karpia za 150 zł"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 370,
+   "text": "Leżę sobie na szezlągu. O nic nie muszę walczyć. Mam wąsa, stary."
+  },
+  {
+   "start_seconds": 895,
+   "text": "Wrzucenie komuś na start 30 g kreatyny to trochę jak testowanie nowej rakiety, która ma od razu lecieć na Księżyc."
+  },
+  {
+   "start_seconds": 740,
+   "text": "Wyobraź sobie: starzejemy się i lądujemy w tym samym domu seniora."
+  }
+ ]
+}

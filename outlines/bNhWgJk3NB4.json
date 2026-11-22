@@ -1,0 +1,110 @@
+{
+ "id": "bNhWgJk3NB4",
+ "title": "Jak deweloperzy robią nas w bambuko - Lekko Stronniczy 1706",
+ "date": "2022-04-18",
+ "duration": 934,
+ "summary": "Świąteczny odcinek zaczyna się od żartów o Wielkanocy, laniu wody i komunikacji niewerbalnej. Główny wątek to deweloperzy: tryby okien, doliczanie metrów pod ścianami, wyburzony dom w Krakowie. Na koniec prowadzący czytają maila o spoilerach dyskutowanych w pociągu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wielkanoc, lany poniedziałek i komunikacja niewerbalna",
+   "summary_1_sentence": "Powitanie po świętach, żarty o laniu wodą i o filmiku o komunikacji niewerbalnej youtuberów.",
+   "tags": [
+    "wielkanoc",
+    "lany poniedziałek",
+    "youtube",
+    "mowa ciała"
+   ]
+  },
+  {
+   "start_seconds": 164,
+   "title": "Okna zimowe i letnie",
+   "summary_1_sentence": "Karol opowiada, jak po wizycie serwisu przełączono docisk okien i że deweloper pobrał za to opłatę.",
+   "tags": [
+    "okna",
+    "deweloper",
+    "serwis",
+    "mieszkanie"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Trujące domy i CO2",
+   "summary_1_sentence": "Żartobliwa dygresja o szkodliwych czynnikach w domach, od dociskania okien po tlenek węgla wydychany przez ludzi.",
+   "tags": [
+    "chemia",
+    "toksyczne relacje",
+    "dom",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 356,
+   "title": "Deweloper doliczył metry pod ścianami",
+   "summary_1_sentence": "Sąd nakazał deweloperowi zwrócić pieniądze za powierzchnię pod ścianami wliczoną do metrażu mieszkania.",
+   "tags": [
+    "deweloper",
+    "metraż",
+    "sąd",
+    "nowe ptasie"
+   ]
+  },
+  {
+   "start_seconds": 434,
+   "title": "Radio Wnet i wyszukiwarka",
+   "summary_1_sentence": "Luźna dygresja o wypowiedziach w Radiu Wnet i o historii wyszukiwania Karola.",
+   "tags": [
+    "radio wnet",
+    "bartosiak",
+    "wyszukiwanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 719,
+   "title": "Wyburzony dom na Woli Justowskiej",
+   "summary_1_sentence": "Historia pana Tomasza, któremu wyburzono dom w Krakowie, a mimo wyroków musi jeszcze pokryć koszty postępowania.",
+   "tags": [
+    "kraków",
+    "wyburzenie",
+    "sąd",
+    "deweloper"
+   ]
+  },
+  {
+   "start_seconds": 805,
+   "title": "Mail o spoilerach w pociągu",
+   "summary_1_sentence": "Aleksandra prosi, by widzowie nie dyskutowali o świeżych odcinkach w komunikacji publicznej.",
+   "tags": [
+    "mail",
+    "spoilery",
+    "pociąg",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Łukasz",
+  "pan Tomasz",
+  "Aleksandra",
+  "pani Staszewska",
+  "Skowroński",
+  "Bartosiak"
+ ],
+ "running_jokes": [
+  "Deweloperzy robią nas w bambuko",
+  "Pytanie, czyim synem jest bohater historii"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 356,
+   "text": "Deweloper doliczył do metrażu mieszkań powierzchnię pod ścianami, sąd każe mu zwrócić pieniądze."
+  },
+  {
+   "start_seconds": 805,
+   "text": "Czy moglibyście zaapelować do widzów o niedyskutowanie na temat świeżych odcinków w środkach komunikacji publicznej?"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "tHBhQGOwbPA",
+ "title": "Lekko Stronniczy - Nowa lekkostronniczy.tv",
+ "date": "2012-05-24",
+ "duration": 91,
+ "summary": "Krótki odcinek zapowiadający nową stronę lekkostronniczy.tv. Prowadzący żartują z własnych umiejętności w HTML-u i z tworzenia strony na gotowym szablonie.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Nowa strona lekkostronniczy.tv",
+   "summary_1_sentence": "Prowadzący zapraszają na nową stronę programu i żartują z jej adresu.",
+   "tags": [
+    "strona",
+    "lekkostronniczy.tv",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 29,
+   "title": "Włodek i Karol jako webmasterzy",
+   "summary_1_sentence": "Karol opowiada o robieniu strony z gotowego szablonu Tumblr i o swoich umiejętnościach HTML-owych.",
+   "tags": [
+    "html",
+    "tumblr",
+    "strona",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karol jako „HTML god” i „HTML ninja”",
+  "Włodek jako znawca kodu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 29,
+   "text": "Pomyślałem, a jestem HTML god."
+  },
+  {
+   "start_seconds": 55,
+   "text": "Jestem HTML Ninja, w sensie zdupcony HTML, nic nie działa."
+  },
+  {
+   "start_seconds": 81,
+   "text": "Piszcie do mnie, jestem bogiem HTML-a."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "XxxdozWyruY",
+ "title": "Bilard w szkole - LS #98",
+ "date": "2011-07-12",
+ "duration": 348,
+ "summary": "Środowy odcinek z żartami o telefonach z banku i ubezpieczeń oraz o tym, że szkoła uczy odtwarzania zamiast myślenia. Prowadzący opisują, jak wyglądałaby idealna szkoła z bilardem, sofami i WiFi, i chwalą WiFi w komórce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czołówka i powitanie",
+   "summary_1_sentence": "Początek odcinka z czołówką i żartem o zwierzętach.",
+   "tags": [
+    "intro",
+    "czołówka"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Telefon z banku",
+   "summary_1_sentence": "Karol opowiada o telemarketerce z banku, która chciała mu wcisnąć ubezpieczenie, i o odmawianiu.",
+   "tags": [
+    "bank",
+    "ubezpieczenie",
+    "telemarketing",
+    "małżeństwo"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Szkoła bez myślenia",
+   "summary_1_sentence": "Rozmowa o tym, że szkoła wymaga odtwarzania wiedzy zamiast samodzielnego myślenia.",
+   "tags": [
+    "szkoła",
+    "myślenie",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Matura i studia",
+   "summary_1_sentence": "Wspominają maturę z polskiego, ściąganie i zakuć, zdać, zapomnieć na studiach.",
+   "tags": [
+    "matura",
+    "studia",
+    "szczęśliwy długopis"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Idealna szkoła",
+   "summary_1_sentence": "Prowadzący marzą o krótszych lekcjach, dłuższych przerwach, bilardzie, sofach i WiFi w całej szkole.",
+   "tags": [
+    "idealna szkoła",
+    "bilard",
+    "WiFi",
+    "przerwy"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "WiFi w komórce i HTC",
+   "summary_1_sentence": "Zachwyt nad telefonem z WiFi i aparatem oraz żarty o serwisach randkowych.",
+   "tags": [
+    "WiFi",
+    "HTC",
+    "telefon",
+    "serwisy randkowe"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Kim chciałeś być",
+   "summary_1_sentence": "Wspomnienia o dziecięcych planach zawodowych, m.in. o zostaniu nauczycielem.",
+   "tags": [
+    "dzieciństwo",
+    "nauczyciel",
+    "marzenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Grupa na Facebooku na dziś",
+  "Pani Kasia",
+  "Cycki jako szczęśliwe rzeczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 240,
+   "text": "Bilard w szkole, sofy, Internet WiFi w całej szkole."
+  },
+  {
+   "start_seconds": 134,
+   "text": "Zdać, zapić, zapomnieć, zajebać."
+  }
+ ]
+}

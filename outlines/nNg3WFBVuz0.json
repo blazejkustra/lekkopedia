@@ -1,0 +1,150 @@
+{
+ "id": "nNg3WFBVuz0",
+ "title": "Widzieliśmy film ZOBACZYSZ WSZYSTKO",
+ "date": "2026-10-27",
+ "duration": 1037,
+ "summary": "Odcinek zaczyna się od oczekiwania na iPhone'a Duo i rozpakowywania samego etui. Następnie prowadzący rozmawiają o filmie „Zobaczysz wszystko” bez spoilerów, porównują oceny krytyka Michała Oleszczyka i ustalają bilety do kina. Potem wchodzą wątki piractwa, maile o weselach i dłuższa dygresja o Wiśle Kraków i Krakovii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "iPhone Duo jeszcze nie przyszedł",
+   "summary_1_sentence": "Prowadzący żartują z kolejności dostaw iPhone'a Duo, a Karol rozpakowuje samo etui jak unboxing.",
+   "tags": [
+    "iphone duo",
+    "unboxing",
+    "case",
+    "apple",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Film i randka w kinie",
+   "summary_1_sentence": "Rozmowa o tym, czy iść z Moniczką na trzygodzinny film do Warszawy, i kto go już widział.",
+   "tags": [
+    "film",
+    "kino",
+    "randka",
+    "seans"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Film roku bez spoilerów",
+   "summary_1_sentence": "Karol zachwala film jako dokument, który się nie dłuży, a drugi prowadzący żałuje, że przeczytał opis z czata GPT.",
+   "tags": [
+    "spoilery",
+    "film roku",
+    "trailer",
+    "chatgpt"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Oceny Michała Oleszczyka",
+   "summary_1_sentence": "Prowadzący przeglądają oceny krytyka, w tym 5/10 dla „The Social Reckoning”, i komentują jego hojność w dawaniu dziesiątek.",
+   "tags": [
+    "michał oleszczyk",
+    "oceny",
+    "krytyka filmowa",
+    "sorkin",
+    "recenzje"
+   ]
+  },
+  {
+   "start_seconds": 496,
+   "title": "Własna ocena i próba czasu",
+   "summary_1_sentence": "Karol daje filmowi 9/10 i mówi, że o wartości dzieł decyduje to, czy przetrwają próbę czasu, jak u Kubricka.",
+   "tags": [
+    "ocena",
+    "kubrick",
+    "próba czasu",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 547,
+   "title": "Bilety do kina",
+   "summary_1_sentence": "Na żywo próbują znaleźć miejsca na seans w Warszawie, a Muranów okazuje się wyprzedany.",
+   "tags": [
+    "bilety",
+    "kino",
+    "warszawa",
+    "muranów"
+   ]
+  },
+  {
+   "start_seconds": 599,
+   "title": "Torrenty, adblocki i CDA",
+   "summary_1_sentence": "Żarty o piractwie i blokowaniu reklam przechodzą w dyskusję o płaceniu za serwisy.",
+   "tags": [
+    "piractwo",
+    "torrenty",
+    "adblock",
+    "cda",
+    "streaming"
+   ]
+  },
+  {
+   "start_seconds": 678,
+   "title": "Maile: wesele Radka i nagrania ślubne",
+   "summary_1_sentence": "Czytają maile o weselu Radka Kotarskiego, na którym byli, oraz o firmie, która nigdy nie dostarczyła nagrania ze ślubu.",
+   "tags": [
+    "maile",
+    "wesele",
+    "radek kotarski",
+    "nagrania",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 780,
+   "title": "Wisła Kraków i Krakovia",
+   "summary_1_sentence": "Wątek zaczyna się od pomyłki co do meczu i przechodzi w rozmowę o reputacji kibiców Wisły, Jarosławie Królewskim i książce Szymona Jadczaka.",
+   "tags": [
+    "wisła kraków",
+    "krakovia",
+    "kibice",
+    "jarosław królewski",
+    "piłka nożna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Steve Jobs",
+  "Moniczka",
+  "Michał Oleszczyk",
+  "Aaron Sorkin",
+  "Jeremy Strong",
+  "Mark Zuckerberg",
+  "Jack Nicholson",
+  "Stanley Kubrick",
+  "Radek Kotarski",
+  "Tomek Kamel",
+  "Jarosław Królewski",
+  "Szymon Jadczak"
+ ],
+ "running_jokes": [
+  "iPhone Duo, którego jeszcze nie ma",
+  "„Dlaczego tak niekulturalny?”",
+  "odmowa zdradzania szczegółów filmu",
+  "„stary, stary, stary”",
+  "żarty o piractwie i adblockach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 287,
+   "text": "Film roku, kochani, no film roku."
+  },
+  {
+   "start_seconds": 496,
+   "text": "Dałbym mu 9 na 10 jako film, który jest praktycznie bez wad."
+  },
+  {
+   "start_seconds": 624,
+   "text": "Filmy tylko z torrentów i CDA."
+  }
+ ]
+}

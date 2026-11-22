@@ -1,0 +1,98 @@
+{
+ "id": "0fBWox6T-Ow",
+ "title": "Pukanie - LS #183",
+ "date": "2011-11-09",
+ "duration": 326,
+ "summary": "Odcinek zaczyna się od czeskiego słowa bublin i żartów o pukaniu, potem przechodzi do robotów, Asimo i Apollo 11. Prowadzący opisują też serwis Futurememory do wysyłania listów do siebie w przyszłość.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pukanie i bublin",
+   "summary_1_sentence": "Zabawa czeskim słowem bublin i dwuznacznymi żartami o pukaniu.",
+   "tags": [
+    "pukanie",
+    "bublin",
+    "czeski",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Roboty i Asimo",
+   "summary_1_sentence": "Dyskusja o japońskich robotach w domu i zaufaniu do nich.",
+   "tags": [
+    "roboty",
+    "Asimo",
+    "Japonia",
+    "Skynet"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Kobiety i uczucia",
+   "summary_1_sentence": "Żarty o kobiecej logice i robocie do sprzątania.",
+   "tags": [
+    "kobiety",
+    "uczucia",
+    "sprzątanie",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Apollo 11 i Armstrong",
+   "summary_1_sentence": "Rebus o Louisie Armstrongu na trąbce i Neilu Armstrongu na Księżycu.",
+   "tags": [
+    "Apollo 11",
+    "Armstrong",
+    "Księżyc",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Futurememory",
+   "summary_1_sentence": "Opowieść o serwisie wysyłającym listy do siebie w przyszłość.",
+   "tags": [
+    "Futurememory",
+    "listy",
+    "internet",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Banany i zakończenie",
+   "summary_1_sentence": "Zakończenie o bananach i zapowiedź filmów na Polsce dokumentalnej.",
+   "tags": [
+    "banany",
+    "zakończenie",
+    "Polska dokumentalna",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Neil Armstrong",
+  "Louis Armstrong",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Dwuznaczne żarty o pukaniu",
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Kobieta jedząca banana w miejscu publicznym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Czemu wszystko po czesku jest takie śmieszne?"
+  },
+  {
+   "start_seconds": 290,
+   "text": "Kobieta nigdy nie powinna jeść banana w miejscu publicznym."
+  }
+ ]
+}

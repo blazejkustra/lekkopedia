@@ -1,0 +1,95 @@
+{
+ "id": "lYswzwCZcq4",
+ "title": "Maska Antykamerowa - LS #834",
+ "date": "2014-05-08",
+ "duration": 321,
+ "summary": "Odcinek o maskach antykamerowych Leo Selvaggio, które mają zmylić kamery rozpoznające twarze. Prowadzący dyskutują, czy to sztuka czy realne rozwiązanie, a na początku Włodek opowiada o telefonie z ofertą darmowego obiadu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Obiad za darmo od konsultanta",
+   "summary_1_sentence": "Włodek opowiada, jak zadzwoniła do niego konsultantka z ofertą darmowego obiadu.",
+   "tags": [
+    "telefon",
+    "obiad",
+    "konsultant",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Maski Leo Selvaggio",
+   "summary_1_sentence": "Leo Selvaggio robi maski, które mają mylić systemy analizujące rozstaw oczu, nosa i ust.",
+   "tags": [
+    "maski",
+    "kamery",
+    "selvaggio",
+    "chicago"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Maska 3D z twarzą autora",
+   "summary_1_sentence": "Maski odwzorowują twarz autora, więc kamery uznają je za prawdziwą twarz, ale cudzą.",
+   "tags": [
+    "3d",
+    "maska",
+    "twarz",
+    "kamery"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Program do podmiany twarzy w wideo",
+   "summary_1_sentence": "Rozmowa o programie nakładającym obce twarze na nagrania.",
+   "tags": [
+    "wideo",
+    "program",
+    "prywatność",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Kamery, prywatność i wyjazd",
+   "summary_1_sentence": "Prowadzący spierają się, czy przy nadmiarze kamer lepiej protestować, czy się wynieść.",
+   "tags": [
+    "google glass",
+    "nadzór",
+    "prywatność",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Bilety na Orange Warsaw Festival",
+   "summary_1_sentence": "Zapowiedź konkursu z biletami na festiwal, który zostanie ogłoszony w kolejnym odcinku.",
+   "tags": [
+    "konkurs",
+    "orange warsaw",
+    "bilety",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Leo Selvaggio",
+  "Robert Pasut"
+ ],
+ "running_jokes": [
+  "Pytanie, po co faceci mają sutki, wracające z poprzedniego odcinka",
+  "Pitu pitu o kamerach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Wiesz, jakie chodzenie w maskach jest niewygodne?"
+  },
+  {
+   "start_seconds": 112,
+   "text": "Cześć, jestem Karol Paciorek. O nie, jestem zupełnie kimś innym."
+  }
+ ]
+}

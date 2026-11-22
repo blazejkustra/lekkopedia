@@ -1,0 +1,109 @@
+{
+ "id": "Afo6akwJjcI",
+ "title": "Widzimy się we wrześniu ",
+ "date": "2026-06-30",
+ "duration": 960,
+ "summary": "Prowadzący zaczynają od filmu Gorączka i serialu L.A. Takedown Michaela Manna, a potem komentują pilotaż rowerów wodorowych Poczty Polskiej oraz jacht Roberta Lewandowskiego. Odpowiadają też na maile widzów o dźwięku na PGE Narodowym i o egzaminatorze Remigiuszu. Odcinek zamyka pożegnanie przed wakacyjną przerwą.",
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Gorączka i L.A. Takedown",
+   "summary_1_sentence": "Rozmawiają o filmie Gorączka Michaela Manna oraz o jego wcześniejszej serialowej wersji L.A. Takedown z 1989 roku.",
+   "tags": [
+    "gorączka",
+    "michael mann",
+    "film",
+    "serial"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Poczta Polska i rowery wodorowe",
+   "summary_1_sentence": "Omawiają pilotaż rowerów wodorowych firmy Groklin w Poczcie Polskiej, ich ceny i sens takiej inwestycji.",
+   "tags": [
+    "poczta polska",
+    "rowery wodorowe",
+    "groklin",
+    "pilotaż"
+   ]
+  },
+  {
+   "start_seconds": 404,
+   "title": "Jacht Roberta Lewandowskiego",
+   "summary_1_sentence": "Komentują zakup jachtu za około 33 miliony złotych i majątek Lewandowskich szacowany na kilkaset milionów.",
+   "tags": [
+    "lewandowski",
+    "jacht",
+    "majątek",
+    "katamaran"
+   ]
+  },
+  {
+   "start_seconds": 590,
+   "title": "Dźwięk na PGE Narodowym",
+   "summary_1_sentence": "Czytają maila osoby z obsługi stadionu o tym, od czego zależy jakość dźwięku na koncertach, i porównują brzmienie koncertu Maty.",
+   "tags": [
+    "pge narodowy",
+    "dźwięk",
+    "koncert",
+    "mata"
+   ]
+  },
+  {
+   "start_seconds": 770,
+   "title": "Remigiusz Mróz i prawo jazdy",
+   "summary_1_sentence": "Czytają mail Weroniki, która zdała egzamin na prawo jazdy, a egzaminator miał na imię Remigiusz, i próbują zadzwonić do pisarza.",
+   "tags": [
+    "remigiusz mróz",
+    "mail",
+    "prawo jazdy",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 897,
+   "title": "Pożegnanie przed wakacjami",
+   "summary_1_sentence": "Życzą widzom udanych wakacji i zapowiadają powrót po przerwie.",
+   "tags": [
+    "wakacje",
+    "pożegnanie",
+    "przerwa",
+    "życzenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michael Mann",
+  "Przemek Pająk",
+  "Robert Lewandowski",
+  "Anna Lewandowska",
+  "Krzysztof Stanowski",
+  "Mata",
+  "Remigiusz Mróz",
+  "Olga Tokarczuk",
+  "Weronika",
+  "Michał"
+ ],
+ "running_jokes": [
+  "Remigiusz Mróz nigdy nie odbiera telefonu",
+  "przekręcanie nazwisk i nazw",
+  "Przemek Pająk jako kolega, który ich nie kojarzy",
+  "Trubadurów jako przekręcone powitanie maila"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 142,
+   "text": "Mógłbym zadzwonić teraz do Przemka i Przemek by nie odebrał."
+  },
+  {
+   "start_seconds": 170,
+   "text": "Poczta Polska pali pieniędzmi w piecu."
+  },
+  {
+   "start_seconds": 770,
+   "text": "Widzimy się po wakacjach z małym wyjątkiem."
+  }
+ ]
+}

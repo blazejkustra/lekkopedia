@@ -1,0 +1,114 @@
+{
+ "id": "EyRSxSiqfi0",
+ "title": "Poradnik bezpieczeństwa - wideorecenzja",
+ "date": "2026-02-18",
+ "duration": 827,
+ "summary": "Prowadzący rozpakowują rządowy poradnik bezpieczeństwa i przechodzą przez jego rozdziały, żartując z zaleceń: rozmowy z dziećmi, zwierzęta domowe, plecak ewakuacyjny, zapasy na trzy dni, gaśnice i grupy krwi. Odcinek zaczyna się luźną rozmową o kurczaku i zawiera dokuczanie widzowi, który zlicza angielskie słowa.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Luźny wstęp i kurczak",
+   "summary_1_sentence": "Odcinek zaczyna się żartami o dźwięku, kolacji i smaku kurczaka.",
+   "tags": [
+    "wstęp",
+    "kurczak",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Rozpakowanie poradnika bezpieczeństwa",
+   "summary_1_sentence": "Karol pokazuje poradnik, który dostał od rzecznika, i czyta pierwsze wskazówki o angażowaniu się w obronę cywilną.",
+   "tags": [
+    "poradnik bezpieczeństwa",
+    "rozpakowanie",
+    "osp",
+    "rzecznik"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Rozmowa z dziećmi o zagrożeniach",
+   "summary_1_sentence": "Omawiają zalecenia dotyczące rozmów z dziećmi i przydzielania im ról w sytuacji kryzysowej.",
+   "tags": [
+    "dzieci",
+    "rodzina",
+    "kryzys",
+    "wychowanie"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Zwierzęta domowe i angielskie słowa",
+   "summary_1_sentence": "Rozmawiają o dokumentacji zwierząt, a potem o komentarzu widza liczącego angielskie wtrącenia.",
+   "tags": [
+    "zwierzęta",
+    "pies",
+    "chip",
+    "anglicyzmy",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Plecak ewakuacyjny i zapasy",
+   "summary_1_sentence": "Sprawdzają, co powinno być w plecaku i zapasach na trzy dni, w tym woda, apteczka i staza.",
+   "tags": [
+    "plecak ewakuacyjny",
+    "zapasy",
+    "staza",
+    "apteczka"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Higiena, schrony i gaśnice",
+   "summary_1_sentence": "Czytają o toalecie z wiadra, aplikacji ze schronami i typach gaśnic.",
+   "tags": [
+    "higiena",
+    "schrony",
+    "gaśnice",
+    "pożar"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Niepokojące zachowania i grupy krwi",
+   "summary_1_sentence": "Żartują z karty informacyjnej na telefonie i rozmawiają o tym, że warto znać grupę krwi, a tatuowanie jej bywa mylące.",
+   "tags": [
+    "grupa krwi",
+    "telefon",
+    "tatuaż",
+    "ratownik",
+    "bezpieczeństwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Piotr Błaszczyk",
+  "Mateusz Pietrasiak",
+  "Janek Świtała",
+  "Pasikowski",
+  "Wołoszański"
+ ],
+ "running_jokes": [
+  "Paróweczki, kajzereczki i czteropak",
+  "Chłopa już nie ma, szukać chłopa",
+  "Liczenie angielskich słów przez widza",
+  "Pozdrawiamy Kacpra"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 256,
+   "text": "Dzieci wyczuwają niespokojną atmosferę w domu."
+  },
+  {
+   "start_seconds": 519,
+   "text": "Wytrzymałem do 6:31, a komentarz ten będę kopiował pod każdy odcinek."
+  },
+  {
+   "start_seconds": 761,
+   "text": "Nie zawadzi wiedzieć odrobinę więcej."
+  }
+ ]
+}

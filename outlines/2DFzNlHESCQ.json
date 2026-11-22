@@ -1,0 +1,135 @@
+{
+ "id": "2DFzNlHESCQ",
+ "title": "Kilka Słów O Polskim YouTube",
+ "date": "2024-04-11",
+ "duration": 882,
+ "summary": "Odcinek zaczyna się od haków na polskich youtuberów, a głównym wątkiem jest samochód Xiaomi SU7, który wygląda jak Porsche Taycan. Prowadzący rozmawiają o autach elektrycznych, Izerze i Tesli Model Y, potem o polskim motocyklu nagrodzonym na Daytona Bike Week. Na końcu poprawiają błąd z poprzedniego odcinka o piosence „Cocaine”.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Polskie dramy na YouTube i haki",
+   "summary_1_sentence": "Karol streszcza Włodkowi polskie youtubowe dramy, a Włodek twierdzi, że wszyscy mają na siebie haki.",
+   "tags": [
+    "youtube",
+    "dramy",
+    "haki",
+    "boxdel"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Xiaomi SU7 kontra Porsche Taycan",
+   "summary_1_sentence": "Chińskie Xiaomi wypuściło elektryczny model bardzo podobny do Porsche, a prowadzący porównują wygląd i cenę.",
+   "tags": [
+    "xiaomi",
+    "su7",
+    "porsche",
+    "samochody elektryczne"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Ładowarki i elektryki w Polsce",
+   "summary_1_sentence": "Włodek przyznaje, że kupiłby elektryka, gdyby było więcej ładowarek, a Karol jest sceptyczny wobec kopiowania wyglądu.",
+   "tags": [
+    "ładowarki",
+    "elektryki",
+    "infrastruktura",
+    "kopiowanie designu"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Ekrany dotykowe w samochodach",
+   "summary_1_sentence": "Narzekanie na wnętrza, w których wszystko jest obsługiwane ekranem, brudzącym się kurzem i palcami.",
+   "tags": [
+    "ekrany",
+    "wnętrze",
+    "ergonomia",
+    "porsche"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Izera i „Polska górą”",
+   "summary_1_sentence": "Żarty o polskim elektryku Izera, renderach zamiast prawdziwego auta i haśle „Polska górą”.",
+   "tags": [
+    "izera",
+    "polska górą",
+    "render",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 373,
+   "title": "Tesla Model Y i ceny",
+   "summary_1_sentence": "Najlepiej sprzedający się samochód w Stanach, obniżki cen i zmartwienia właścicieli Tesli oraz konkurencji.",
+   "tags": [
+    "tesla",
+    "model y",
+    "ceny",
+    "rynek"
+   ]
+  },
+  {
+   "start_seconds": 508,
+   "title": "Polski motocykl na Daytona Bike Week",
+   "summary_1_sentence": "Firma Game Over Cycles z Rzeszowa wygrała dwa konkursy, a prowadzący wątpią, czy motocykl w ogóle jeździ.",
+   "tags": [
+    "motocykl",
+    "daytona",
+    "game over cycles",
+    "polska górą"
+   ]
+  },
+  {
+   "start_seconds": 639,
+   "title": "Motocykl Batmana i muzyka z menu Nintendo",
+   "summary_1_sentence": "Wspomnienia o motocyklu z Mrocznego Rycerza i słuchanie muzyczki z menu konsoli.",
+   "tags": [
+    "batman",
+    "nintendo",
+    "muzyka",
+    "switch"
+   ]
+  },
+  {
+   "start_seconds": 775,
+   "title": "Sprostowanie o „Cocaine”",
+   "summary_1_sentence": "Włodek poprawia się: autorem utworu „Cocaine” jest J.J. Cale, a Clapton tylko go spopularyzował.",
+   "tags": [
+    "clapton",
+    "cocaine",
+    "j.j. cale",
+    "sprostowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Boxdel",
+  "James Hetfield",
+  "Eric Clapton",
+  "J.J. Cale"
+ ],
+ "running_jokes": [
+  "„Polska górą” i żarty z tego hasła",
+  "Włodek kocha Porsche",
+  "Podróbki i kopiowanie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 140,
+   "text": "Nie jestem fanem tego rozwiązania, że się po prostu zrzyna."
+  },
+  {
+   "start_seconds": 267,
+   "text": "Ja czekam na Izerę."
+  },
+  {
+   "start_seconds": 801,
+   "text": "Clapton spopularyzował ten utwór, a autorem jest J.J. Cale."
+  }
+ ]
+}

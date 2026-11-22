@@ -1,0 +1,113 @@
+{
+ "id": "Oul7JvvtUgo",
+ "title": "Odcinek numer 2137",
+ "date": "2024-03-12",
+ "duration": 845,
+ "summary": "W odcinku numer 2137 prowadzący czytają fragmenty listu Jana Pawła II do artystów i rozmawiają o papieskich pielgrzymkach. Potem opowiadają o Fatimie i McDonaldzie, wspominają Portugalię (zbity reflektor w wynajętym aucie, loże lotniskowe) i promują charytatywny maraton speedrunów GSPS.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek 2137 i list do artystów",
+   "summary_1_sentence": "Z okazji numeru 2137 prowadzący czytają fragmenty listu Jana Pawła II do artystów i żartują z papieskiego tonu.",
+   "tags": [
+    "2137",
+    "jan paweł ii",
+    "list do artystów",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Sens sztuki i piękno",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy sztuka ma pokazywać piękno i jaką korzyść daje jej tworzenie.",
+   "tags": [
+    "sztuka",
+    "piękno",
+    "filozofia"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Pielgrzymki papieskie",
+   "summary_1_sentence": "Wspominają, na których pielgrzymkach Jana Pawła II byli, i porównują papieża do gwiazdy muzyki.",
+   "tags": [
+    "papież",
+    "pielgrzymki",
+    "wspomnienia",
+    "błonia"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Fatima i McDonald's",
+   "summary_1_sentence": "Z Portugalii wracają wątki zdjęć z Fatimy, zdziwienia McDonaldem obok sanktuarium i korporacyjnego charakteru Kościoła.",
+   "tags": [
+    "fatima",
+    "portugalia",
+    "mcdonald's",
+    "kościół",
+    "turystyka"
+   ]
+  },
+  {
+   "start_seconds": 419,
+   "title": "GSPS: speedruny dla dzieci",
+   "summary_1_sentence": "Karol promuje maraton speedrunów w Krakowie (13-17 marca) na rzecz dzieci chorych onkologicznie.",
+   "tags": [
+    "gsps",
+    "speedrun",
+    "charytatywne",
+    "kraków",
+    "twitch"
+   ]
+  },
+  {
+   "start_seconds": 498,
+   "title": "Wynajęte auto i zbity reflektor",
+   "summary_1_sentence": "Włodek opowiada o uszkodzonym tylnym reflektorze w aucie wynajętym w Portugalii i sporze o to, czy był zbity czy tylko pęknięty.",
+   "tags": [
+    "portugalia",
+    "wynajem auta",
+    "wypadek",
+    "civic"
+   ]
+  },
+  {
+   "start_seconds": 628,
+   "title": "Karty kredytowe i loże lotniskowe",
+   "summary_1_sentence": "Rozmowa o wynajmie aut bez karty kredytowej, darmowej Visie Platinum i wspomnienie wizyty w lounge w Intercontinentalu.",
+   "tags": [
+    "karta kredytowa",
+    "lounge",
+    "intercontinental",
+    "podróże"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jan Paweł II",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michael Jackson"
+ ],
+ "running_jokes": [
+  "Numer odcinka 2137",
+  "Idealizm Karola wobec Kościoła kontra korporacyjna rzeczywistość",
+  "Zbity czy tylko pęknięty reflektor",
+  "Strach przed wejściem do lounge"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 288,
+   "text": "Papież był jak Michael Jackson. To wygląda jak Super Bowl, tylko dla chrześcijan."
+  },
+  {
+   "start_seconds": 341,
+   "text": "Nie podobało mi się w Fatimie, że jest McDonald's."
+  },
+  {
+   "start_seconds": 570,
+   "text": "No to jest pęknięty, to nie jest rozbity."
+  }
+ ]
+}

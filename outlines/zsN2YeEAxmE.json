@@ -1,0 +1,116 @@
+{
+ "id": "zsN2YeEAxmE",
+ "title": "Skarb w piwnicy",
+ "date": "2024-07-04",
+ "duration": 909,
+ "summary": "Prowadzący opowiadają o nagrywaniu odcinków na dwa tygodnie i o marzeniach Karola o Porsche 911 Dakar na urodziny. Omawiają historię sióstr, które znalazły w piwnicy 158 milionów lirów, kąpiele w piasku, zimne kąpiele i paczkomat w Pyskowicach, a na koniec czytają mail od Alicji.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Nagrywanie na dwa tygodnie",
+   "summary_1_sentence": "Wstęp o tym, że odcinki są nagrywane z wyprzedzeniem, i o zbliżających się urodzinach Karola.",
+   "tags": [
+    "wstęp",
+    "urodziny",
+    "nagrywanie",
+    "grosicki"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Prezent urodzinowy: Porsche",
+   "summary_1_sentence": "Przeglądają ogłoszenia Porsche i zachwycają się modelem 911 Dakar jako wymarzonym prezentem.",
+   "tags": [
+    "porsche",
+    "urodziny",
+    "samochody",
+    "dakar"
+   ]
+  },
+  {
+   "start_seconds": 277,
+   "title": "158 milionów lirów w piwnicy",
+   "summary_1_sentence": "Dwie siostry z Genui znalazły u dziadka stare banknoty, których nie da się już wymienić, i piszą w tej sprawie do prezydenta Włoch.",
+   "tags": [
+    "lira",
+    "włochy",
+    "piwnica",
+    "euro",
+    "wymiana"
+   ]
+  },
+  {
+   "start_seconds": 437,
+   "title": "Kąpiele w piasku",
+   "summary_1_sentence": "Omawiają psamoterapię, czyli lecznicze zakopywanie się w rozgrzanym piasku, i porównują ją do sauny.",
+   "tags": [
+    "piasek",
+    "zdrowie",
+    "kąpiel",
+    "wellness"
+   ]
+  },
+  {
+   "start_seconds": 516,
+   "title": "Zimne kąpiele i dopamina",
+   "summary_1_sentence": "Rozmawiają o sąsiedzie z wanną z lodem i o tym, czy morsowanie podnosi poziom dopaminy.",
+   "tags": [
+    "dopamina",
+    "mors",
+    "zimna woda",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 623,
+   "title": "Paczkomat w Pyskowicach",
+   "summary_1_sentence": "Wracają do tematu paczkomatów, impreza otwarcia w Pyskowicach prowadzi do sporu o to, kto może używać nazwy paczkomat.",
+   "tags": [
+    "paczkomat",
+    "inpost",
+    "pyskowice",
+    "allegro",
+    "dhl"
+   ]
+  },
+  {
+   "start_seconds": 755,
+   "title": "Mail od Alicji",
+   "summary_1_sentence": "Czytają mail od widzki, która poznała partnera dzięki wspólnemu oglądaniu programu, i życzą im udanego związku.",
+   "tags": [
+    "mail",
+    "widzowie",
+    "związek",
+    "życzenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kamil Grosicki",
+  "Sergio Mattarella",
+  "Rafał Brzoska",
+  "Alicja",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "Porsche 911 Dakar",
+  "Nadszedł dzień dzisiejszy",
+  "Paczkomaty i Brzostek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Nadszedł dzień dzisiejszy, jak powiedział Kamil Grosicki."
+  },
+  {
+   "start_seconds": 331,
+   "text": "Ja bym im pozwolił."
+  },
+  {
+   "start_seconds": 409,
+   "text": "Jakby dziadek się dowiedział, to by się w grobie przewrócił."
+  }
+ ]
+}

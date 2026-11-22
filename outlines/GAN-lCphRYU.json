@@ -1,0 +1,98 @@
+{
+ "id": "GAN-lCphRYU",
+ "title": "Karol gra w grę - LS #326",
+ "date": "2012-05-28",
+ "duration": 406,
+ "summary": "Prowadzący zastanawiają się, czy dobrze żyje się w Polsce, na podstawie artykułu o cudzoziemcach, którzy zostali tu na stałe. Później omawiają materiał TVP Kraków o graczach z Europejskiego Festiwalu Gier Komputerowych, parodiując wyrywanie wypowiedzi z kontekstu i stereotyp uzależnionego gracza.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Dobre intencje i nowa strona",
+   "summary_1_sentence": "Wstęp o tym, że prowadzący zawsze chcą dobrze, oraz zaproszenie na nową stronę z wszystkimi odcinkami.",
+   "tags": [
+    "wstęp",
+    "strona",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Czy dobrze żyje się w Polsce",
+   "summary_1_sentence": "Parodia wywiadu z cudzoziemcem na temat życia w Polsce, z żartami o Eurowizji.",
+   "tags": [
+    "polska",
+    "eurowizja",
+    "parodia",
+    "obcokrajowcy"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Cudzoziemcy, którzy zostali w Polsce",
+   "summary_1_sentence": "Na podstawie artykułu opisują ludzi z innych krajów, którzy wolą Polskę od Londynu, i Francuza zdziwionego polskimi kompleksami.",
+   "tags": [
+    "polska",
+    "kompleksy",
+    "obcokrajowcy",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 164,
+   "title": "Drogi i przepisy w Polsce",
+   "summary_1_sentence": "Rozmowa o tym, że polskie drogi nie są złe, i o przestrzeganiu ograniczeń prędkości.",
+   "tags": [
+    "drogi",
+    "polska",
+    "ograniczenia prędkości"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Gracze w telewizji: TVP Kraków",
+   "summary_1_sentence": "Omówienie materiału TVP Kraków o festiwalu gier, który pokazywał graczy jako uzależnionych, oraz parodia takiego wywiadu.",
+   "tags": [
+    "gry",
+    "tvp kraków",
+    "uzależnienie",
+    "stereotypy",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Karol i gry",
+   "summary_1_sentence": "Karol przyznaje, że jest za stary na uzależnienie od gier, i wspomina próby grania w Alan Wake i Assassin's Creed.",
+   "tags": [
+    "gry",
+    "fifa",
+    "assassin's creed",
+    "alan wake"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Włodek jako obcokrajowiec z odległego kraju",
+  "zachrypnięty głos",
+  "parodia dziennikarza TVP"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 60,
+   "text": "Najbardziej w Polsce podoba mi się to, że w tym roku nie byli na Eurowizji."
+  },
+  {
+   "start_seconds": 258,
+   "text": "Jak widać, percepcja osób grających jest wybitnie ograniczona."
+  },
+  {
+   "start_seconds": 318,
+   "text": "Jestem za stary na uzależnienie od gier."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "zeO8ZTQq-pM",
+ "title": "Wymierające zawody - LS #802",
+ "date": "2014-03-25",
+ "duration": 248,
+ "summary": "Prowadzący rozmawiają o zawodach, które zanikają: krawcu, szewcu i zegarmistrzu. Dyskutują o słabym marketingu takich zakładów, własnych doświadczeniach z krawcową i drogich sieciówkach, po czym żartują o spodniach dzwonach i zespole ABBA.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i zapowiedź",
+   "summary_1_sentence": "Prowadzący testują dźwięk i zapowiadają odcinek o zawodach, które kiedyś były opłacalne.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Krawiec, szewc i zegarmistrz",
+   "summary_1_sentence": "Zaczynają od zawodów, z których usług kiedyś wszyscy korzystali, a które teraz wychodzą z użytku.",
+   "tags": [
+    "zawody",
+    "krawiec",
+    "szewc",
+    "zegarmistrz"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Marketing zakładów rzemieślniczych",
+   "summary_1_sentence": "Karol uważa, że takie zakłady źle wyglądają i powinny sprzedawać też produkty taniej niż galerie handlowe.",
+   "tags": [
+    "marketing",
+    "szewc",
+    "sklepy",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Sweter z H&M i krawcowa",
+   "summary_1_sentence": "Włodek opowiada, że zapłacił 20 zł za cerowanie swetera z H&M, który kosztował 49 zł.",
+   "tags": [
+    "h&m",
+    "sweter",
+    "krawcowa",
+    "sieciówki"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Drogie sieciówki i rozmiary",
+   "summary_1_sentence": "Zgadzają się, że sieciówki zrobiły się drogie i trzeba polować na promocje, a przy okazji żartują o rozmiarach koszul.",
+   "tags": [
+    "sieciówki",
+    "promocje",
+    "rozmiary",
+    "ubrania"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Dzwony i ABBA",
+   "summary_1_sentence": "Karol radzi, jak samodzielnie zrobić dzwony, i żartuje o swoich czarnych dzwonach z lat dziewięćdziesiątych.",
+   "tags": [
+    "dzwony",
+    "abba",
+    "moda",
+    "lata 70"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Podziękowania za oglądanie, odesłanie do najnowszego odcinka na dole i pożegnanie.",
+   "tags": [
+    "zakończenie",
+    "outro",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Włodek jako antyradar w dzwonach",
+  "żarty o skrzypiącym sprzęcie i dźwięku",
+  "XS-ki i wszystkie Elki wyprzedane"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Marketing tych miejsc jest ujemny."
+  },
+  {
+   "start_seconds": 132,
+   "text": "Miałem piękny sweter z H&M, za który zapłaciłem 49 zł."
+  }
+ ]
+}

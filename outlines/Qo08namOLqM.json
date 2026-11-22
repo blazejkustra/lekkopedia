@@ -1,0 +1,118 @@
+{
+ "id": "Qo08namOLqM",
+ "title": "Misiek Koterski - Kuba Wojewódzki: oglądamy WojewódzkiKędzierski - Lekko Stronniczy 1975",
+ "date": "2023-04-28",
+ "duration": 1061,
+ "summary": "Prowadzący oglądają i komentują rozmowę Miśka Koterskiego z Kubą Wojewódzkim o książce i dawnej przyjaźni. W odcinku pojawiają się też stare reklamy, wyrok lubelskiego sądu w sprawie mandatów z wideorejestratorów oraz żart o rowerze z kwadratowymi kołami. Na koniec Karol i Włodek czytają mail od widza z prośbą o wspólne zdjęcie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź i plecak do biegania",
+   "summary_1_sentence": "Po zapowiedzi oglądania wywiadu Karol pokazuje ubrania i plecak do biegania.",
+   "tags": [
+    "zapowiedź",
+    "bieganie",
+    "plecak",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Wywiad Koterskiego z Wojewódzkim",
+   "summary_1_sentence": "Prowadzący komentują rozmowę, w której Koterski wypomina Wojewódzkiemu brak kontaktu w trudnym czasie.",
+   "tags": [
+    "koterski",
+    "wojewódzki",
+    "przyjaźń",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 444,
+   "title": "Czy wywiad miał promować książkę",
+   "summary_1_sentence": "Rozmawiają o tym, czy poruszanie wątku z książki było planowane i jak odnalazł się w nim prowadzący.",
+   "tags": [
+    "książka",
+    "promocja",
+    "telewizja",
+    "kontekst"
+   ]
+  },
+  {
+   "start_seconds": 499,
+   "title": "Stare reklamy: Mars, lody i Pudzian",
+   "summary_1_sentence": "Włodek i Karol oglądają dawne reklamy, w tym reklamę z Pudzianowskim trzepiącym dywan.",
+   "tags": [
+    "reklamy",
+    "pudzian",
+    "mars",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 614,
+   "title": "Wyrok o wideorejestratorach w nieoznakowanych radiowozach",
+   "summary_1_sentence": "Lubelski sąd uznał, że wideorejestrator mierzy prędkość radiowozu, a nie pojazdu przed nim, co podważa mandaty.",
+   "tags": [
+    "wyrok",
+    "mandaty",
+    "policja",
+    "wideorejestrator",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 826,
+   "title": "Rower z kwadratowymi kołami",
+   "summary_1_sentence": "Karol czuje się oszukany po obejrzeniu filmu z rowerem o kwadratowych kołach.",
+   "tags": [
+    "rower",
+    "oszustwo",
+    "film",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 930,
+   "title": "Mail z prośbą o zdjęcie i zakończenie",
+   "summary_1_sentence": "Prowadzący czytają mail widza z Krakowa i opowiadają o spotkaniu z fanem w parku, po czym żartują o zmywarce.",
+   "tags": [
+    "widzowie",
+    "mail",
+    "zdjęcie",
+    "kraków",
+    "zmywarka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał Koterski",
+  "Kuba Wojewódzki",
+  "Piotr Kędzierski",
+  "Przemek Saleta",
+  "Andrzej Lepper",
+  "Mariusz Pudzianowski",
+  "Bernard Domaradzki"
+ ],
+ "running_jokes": [
+  "Swetry dla bogatych ludzi",
+  "Stare reklamy oglądać lubimy",
+  "Kolejny typ z dłuższymi włosami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 213,
+   "text": "Trudno mówić o naszej przyjaźni kiedy ja byłem na dnie a ty nigdy do mnie nie zadzwoniłeś."
+  },
+  {
+   "start_seconds": 393,
+   "text": "Możesz powiedzieć tylko Przepraszam cię i on tego nie powiedział."
+  },
+  {
+   "start_seconds": 904,
+   "text": "Realnie się poczułem oszukany jak to zobaczyłem."
+  }
+ ]
+}

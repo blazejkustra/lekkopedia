@@ -1,0 +1,133 @@
+{
+ "id": "MG1GtU6IkV8",
+ "title": "Karol został zastąpiony przez AI",
+ "date": "2026-11-03",
+ "duration": 914,
+ "summary": "Odcinek zaczyna się od materiału z AI, w którym podrobiony Karol rozmawia z kardiologiem, który z kolei twierdzi, że sieci apteczne to zalegalizowana mafia. Główną częścią jest rozmowa o filmie Nathana Fieldera o Elizabeth Holmes, czy to dokument, oraz porównania z Equalizerem i Johnem Wickiem, a na końcu żartobliwy vlog o wyjeździe do Pragi na IMAX 70 mm.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Karol w materiale wygenerowanym przez AI",
+   "summary_1_sentence": "Słuchaczka zwraca uwagę na film, w którym alter ego Karola z AI przeprowadza wywiad z kardiologiem, a prowadzący oglądają fragment.",
+   "tags": [
+    "ai",
+    "deepfake",
+    "kardiolog",
+    "reklama",
+    "apteki"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Wrażenia po filmie Nathana Fieldera",
+   "summary_1_sentence": "Rozmowa o tym, czy film się podobał, czy nudził w pierwszej połowie i jak działa montaż zwiastuna.",
+   "tags": [
+    "film",
+    "nathan fielder",
+    "kino",
+    "ocena",
+    "zwiastun"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Czy to jest dokument?",
+   "summary_1_sentence": "Spór o to, na ile film jest dokumentem, jak kręcono go trzema kamerami i jaką rolę ma obecność Fieldera.",
+   "tags": [
+    "dokument",
+    "kamery",
+    "a24",
+    "nathan fielder",
+    "oscary"
+   ]
+  },
+  {
+   "start_seconds": 426,
+   "title": "Elizabeth Holmes i styl Wernera Herzoga",
+   "summary_1_sentence": "Jeden z prowadzących mówi, że nie chce znać prawdy o Elizabeth Holmes i woli być zaczarowany, a Herzog nakręciłby o niej inny dokument.",
+   "tags": [
+    "elizabeth holmes",
+    "theranos",
+    "herzog",
+    "magia kina"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Equalizer i John Wick",
+   "summary_1_sentence": "Porównują filmy akcji z Denzelem Washingtonem i Keanu Reevesem oraz spierają się o to, dlaczego Equalizer ma wysokie oceny.",
+   "tags": [
+    "equalizer",
+    "john wick",
+    "kino akcji",
+    "denzel washington"
+   ]
+  },
+  {
+   "start_seconds": 709,
+   "title": "Polecane filmy i Odyseja",
+   "summary_1_sentence": "Polecają polskie i inne dokumenty oraz wracają do tego, że Odyseja im się nie podobała.",
+   "tags": [
+    "rekomendacje",
+    "dokumenty",
+    "polskie kino",
+    "odyseja"
+   ]
+  },
+  {
+   "start_seconds": 786,
+   "title": "Praga na IMAX 70 mm",
+   "summary_1_sentence": "Planują wyjazd do Pragi na IMAX 70 mm i nagrywają parodię pretensjonalnego vloga z drogi.",
+   "tags": [
+    "praga",
+    "imax",
+    "vlog",
+    "parodia",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 863,
+   "title": "Zakończenie i powrót do kardiologa",
+   "summary_1_sentence": "Wspominają, że Włodek zapisał sobie kanał kardiologa do powiadomień, i żegnają się z widzami.",
+   "tags": [
+    "zakończenie",
+    "kardiolog",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Julia (słuchaczka)",
+  "Nathan Fielder",
+  "Elizabeth Holmes",
+  "Werner Herzog",
+  "David Attenborough",
+  "Denzel Washington",
+  "Monika",
+  "Jurek"
+ ],
+ "running_jokes": [
+  "To musi być na początku odcinka przed intro",
+  "Sieci apteczne to zalegalizowana mafia",
+  "Czas pokaże",
+  "Nie ma sprawy, szefie",
+  "Jurek accuracy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 109,
+   "text": "Twierdzę, że sieci apteczne to zalegalizowana mafia. Oni was nie leczą."
+  },
+  {
+   "start_seconds": 426,
+   "text": "Ja nie chcę wiedzieć, jak jest kiełbasa robiona."
+  },
+  {
+   "start_seconds": 863,
+   "text": "Moje wypowiedzi to było takie 90 do 95 procent Włodek. Jurek accuracy."
+  }
+ ]
+}

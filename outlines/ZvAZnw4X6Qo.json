@@ -1,0 +1,93 @@
+{
+ "id": "ZvAZnw4X6Qo",
+ "title": "PRZYSZŁOŚĆ JEST TUTAJ. Latająca Tesla",
+ "date": "2026-10-19",
+ "duration": 927,
+ "summary": "Prowadzący komentują event Tesli z latającym i skaczącym Roadsterem, żartując przy okazji o cenach papierowych gazet. Później omawiają polskie gry z okazji Dni Polskich Gier Wideo oraz wspominają stare gry: tekstową, Scorch i Marienbad na komputerze Odra 1003.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Spóźnione newsy i cena gazet",
+   "summary_1_sentence": "Włodek i Karol żartują, że wszyscy znają już event Tesli, i wyliczają, ile zarobiliby, gdyby widzowie płacili 8 zł za odcinek.",
+   "tags": [
+    "gazety",
+    "ceny",
+    "żarty",
+    "wyborcza"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Latający Roadster Tesli",
+   "summary_1_sentence": "Omawiają event Tesli, na którym Roadster skakał, obracał się i przyssał do sufitu, oraz wątpią w homologację takiego auta.",
+   "tags": [
+    "tesla",
+    "roadster",
+    "latające auta",
+    "event",
+    "homologacja"
+   ]
+  },
+  {
+   "start_seconds": 499,
+   "title": "Design Roadstera i polskie gry",
+   "summary_1_sentence": "Karol chwali wygląd samochodu, a potem rozmowa przechodzi do promocji w ramach Dni Polskich Gier Wideo.",
+   "tags": [
+    "design",
+    "gry",
+    "polskie gry",
+    "promocje",
+    "wiedźmin"
+   ]
+  },
+  {
+   "start_seconds": 658,
+   "title": "Gry tekstowe i Scorch",
+   "summary_1_sentence": "Wspominają starą polską grę tekstową i słynny Scorch ze strzelającymi czołgami.",
+   "tags": [
+    "gry tekstowe",
+    "scorch",
+    "retro",
+    "zx spectrum"
+   ]
+  },
+  {
+   "start_seconds": 759,
+   "title": "Marienbad na Odrze 1003",
+   "summary_1_sentence": "Oglądają, jak grało się w pierwszą polską grę w zapałki na komputerze Odra 1003, i zapowiadają kolejny odcinek.",
+   "tags": [
+    "odra 1003",
+    "elwro",
+    "retro",
+    "komputery",
+    "gry"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radek",
+  "Adam Michnik",
+  "Karolina",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Ile zarobiliby, gdyby każdy widz płacił 8 zł za odcinek",
+  "Radek wymusza temat, a potem sam jest nim zaskoczony",
+  "Kick flip jako jedyny sensowny powód latającego auta",
+  "Karol zgaduje, do czego służą przyciski na starym komputerze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 136,
+   "text": "8 zł stary za coś co wczoraj wszyscy wiedzieli, bo przeczytali na Xie."
+  },
+  {
+   "start_seconds": 391,
+   "text": "To wygląda jak duże dzieci, które dorwały się do zabawek dla dużych dzieci."
+  },
+  {
+   "start_seconds": 888,
+   "text": "Żeby wygrać, trzeba oszukiwać."
+  }
+ ]
+}

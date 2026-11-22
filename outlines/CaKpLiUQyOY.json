@@ -1,0 +1,125 @@
+{
+ "id": "CaKpLiUQyOY",
+ "title": "Najgłupsze trendy na TikToku",
+ "date": "2024-07-16",
+ "duration": 953,
+ "summary": "Odcinek z magazynu Morele o automatyzacji, Porsche Karola i Red Bullu oraz o trendzie „raw dog a flight”. Prowadzący omawiają limitery prędkości w nowych autach, pomysł zakazu słuchania muzyki w samochodzie i zarobki europosłów. Na końcu żegnają grupę Darwin i pozdrawiają Kacpra za montaż.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Automatyzacja w magazynie Morele",
+   "summary_1_sentence": "Prowadzący pokazują zautomatyzowany system przenoszenia paczek i zachwycają się dostawą następnego dnia.",
+   "tags": [
+    "morele",
+    "magazyn",
+    "automatyzacja",
+    "paczki"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Red Bull i Porsche Karola",
+   "summary_1_sentence": "Żarty o gwiazdorstwie Karola, który przyjechał Porsche 911 i zastawił innych kierowców.",
+   "tags": [
+    "porsche",
+    "red bull",
+    "karol",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Raw dog a flight",
+   "summary_1_sentence": "Prowadzący rozmawiają o trendzie na TikToku polegającym na całym długim locie bez rozrywek i jedzenia.",
+   "tags": [
+    "tiktok",
+    "trend",
+    "lot",
+    "raw dog"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Limiter prędkości w nowych autach",
+   "summary_1_sentence": "Od 7 lipca nowe samochody w UE mają ograniczać prędkość według GPS, co dotyczy też Porsche.",
+   "tags": [
+    "limiter",
+    "unia europejska",
+    "samochody",
+    "prędkość"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Zakaz słuchania muzyki w aucie",
+   "summary_1_sentence": "Posłowie chcą statystyk o mandatach za zbyt głośną muzykę, a prowadzący uważają to za nierealne.",
+   "tags": [
+    "muzyka",
+    "kierowcy",
+    "poseł",
+    "przepisy"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Zarobki europosłów",
+   "summary_1_sentence": "Rozmowa o tym, ile zarabia europoseł, i o ironicznym marzeniu, by nim zostać.",
+   "tags": [
+    "europarlament",
+    "zarobki",
+    "cypr",
+    "politycy"
+   ]
+  },
+  {
+   "start_seconds": 741,
+   "title": "Koniec grupy Darwin",
+   "summary_1_sentence": "Grupa Darwin kończy działalność na YouTube, a prowadzący wspominają ich wkład w polskie internety.",
+   "tags": [
+    "darwin",
+    "youtube",
+    "koniec",
+    "wielkie konflikty"
+   ]
+  },
+  {
+   "start_seconds": 921,
+   "title": "Pozdrowienia dla Kacpra",
+   "summary_1_sentence": "Prowadzący dziękują Kacprowi za zastępstwo przy montażu i żartują z mikrofonów.",
+   "tags": [
+    "kacper",
+    "montaż",
+    "mikrofony",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz (montażysta)",
+  "Kacper",
+  "Jarosław Sachajko",
+  "Krzysztof Stanowski"
+ ],
+ "running_jokes": [
+  "Red Bull dla gwiazdy",
+  "Porsche 911 Karola",
+  "Nowe mikrofony",
+  "Wolność zabierana przez limiter"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "Wystarczy wcześniej wstawać, nie pić kawy na mieście."
+  },
+  {
+   "start_seconds": 715,
+   "text": "Ja chcę być europosłem, każdy ma być europosłem."
+  },
+  {
+   "start_seconds": 844,
+   "text": "Polski YouTube bez darwinów to jednak jest trochę smuteczek."
+  }
+ ]
+}

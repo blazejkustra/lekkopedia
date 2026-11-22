@@ -1,0 +1,85 @@
+{
+ "id": "7NLVwSu2zZo",
+ "title": "Tłumacz - LS #729",
+ "date": "2013-12-12",
+ "duration": 255,
+ "summary": "Odcinek zaczyna się skeczem z tłumaczem języka migowego i przechodzi do skandalu z fałszywym tłumaczem na memoriale Nelsona Mandeli. Prowadzący komentują też ironiczne zbiegi okoliczności z biografiami i parodiują ekspertów w TVN.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol jako tłumacz migowy",
+   "summary_1_sentence": "Włodek przedstawia Karola jako tłumacza języka migowego i prowadzą krótki skecz.",
+   "tags": [
+    "skecz",
+    "język migowy",
+    "tłumacz"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Fałszywy tłumacz na memoriale Mandeli",
+   "summary_1_sentence": "Tłumacz przy przemówieniu Baracka Obamy nie znał języka migowego, co oburzyło osoby niesłyszące.",
+   "tags": [
+    "mandela",
+    "obama",
+    "tłumacz",
+    "skandal"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Biografie tuż przed śmiercią",
+   "summary_1_sentence": "Zauważają, że filmy i książki biograficzne wychodzą tuż przed śmiercią bohaterów, np. Jobsa.",
+   "tags": [
+    "biografia",
+    "jobs",
+    "film",
+    "mandela"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Polska na świecie",
+   "summary_1_sentence": "Żart, że Polska nikogo na świecie nie interesuje, a znany jest tylko Szopen.",
+   "tags": [
+    "polska",
+    "szopen",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Eksperci w TVN i koszulki",
+   "summary_1_sentence": "Parodia zaproszenia do telewizji na dyskusję o kolorze paznokci, a na koniec nowe koszulki w sklepie.",
+   "tags": [
+    "tvn",
+    "eksperci",
+    "koszulki",
+    "sklep"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Nelson Mandela",
+  "Barack Obama",
+  "Idris Elba",
+  "Steve Jobs",
+  "Fryderyk Chopin"
+ ],
+ "running_jokes": [
+  "Prowadzący jako eksperci w TVN",
+  "Pytania o garnki ceramiczne i teflon"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 54,
+   "text": "Trzeba mieć odwagę, żeby tłumaczyć Baracka Obamę na język migowy, nie znając języka migowego."
+  },
+  {
+   "start_seconds": 161,
+   "text": "Polska jest taką popierdółką, znany jest tylko Szopen."
+  }
+ ]
+}

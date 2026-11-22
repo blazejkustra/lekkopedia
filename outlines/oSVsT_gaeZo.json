@@ -1,0 +1,116 @@
+{
+ "id": "oSVsT_gaeZo",
+ "title": "Nie zgadnicie kto jest nowym sąsiadem Włodka",
+ "date": "2025-09-11",
+ "duration": 890,
+ "summary": "Odcinek z 11 września zaczyna się od wspomnienia relacji radiowej Howarda Sterna z ataków na WTC. Potem prowadzący komentują zniesienie limitu płynów na lotnisku w Krakowie, planowane vlogi byłego prezydenta Dudy i jego wywiad o Zełenskim. Na końcu pojawiają się Kamil i Vinci 2, poziom Wisły w Warszawie i sąsiedztwo Włodka z Dudą.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "11 września i Howard Stern",
+   "summary_1_sentence": "Rozmowa o rocznicy ataków na WTC i o archiwalnej audycji Howarda Sterna zsynchronizowanej z obrazem CNN.",
+   "tags": [
+    "11 września",
+    "howard stern",
+    "wtc",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 251,
+   "title": "Lotnisko w Krakowie znosi limit płynów",
+   "summary_1_sentence": "Kraków jako pierwszy w Polsce znosi limit 100 ml dzięki skanerom CT, a prowadzący wspominają wyrzucane kosmetyki.",
+   "tags": [
+    "kraków",
+    "lotnisko",
+    "płyny",
+    "skanery"
+   ]
+  },
+  {
+   "start_seconds": 380,
+   "title": "Duda i jego vlogi",
+   "summary_1_sentence": "Komentują zapowiedź kanału byłego prezydenta Andrzeja Dudy i jego wywiad, w którym mówił o Zełenskim.",
+   "tags": [
+    "duda",
+    "zełenski",
+    "prezydent",
+    "kanał zero",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 617,
+   "title": "Czechy i numer kierunkowy",
+   "summary_1_sentence": "Żart o jedzeniu w różnych krajach i o tym, że kierunkowy do Czech to 420.",
+   "tags": [
+    "czechy",
+    "podróże",
+    "żart",
+    "420"
+   ]
+  },
+  {
+   "start_seconds": 668,
+   "title": "Kamil, Vinci 2 i kino Kijów",
+   "summary_1_sentence": "Rozmawiają o Kamilu, producencie Vinci 2, o premierze filmu i o projektorze w krakowskim kinie Kijów.",
+   "tags": [
+    "vinci 2",
+    "kamil",
+    "film",
+    "kino kijów"
+   ]
+  },
+  {
+   "start_seconds": 745,
+   "title": "Wisła ma 4 cm",
+   "summary_1_sentence": "Prowadzący dziwią się niskiemu stanowi Wisły w Warszawie i spekulują, czy rzeka może wyschnąć.",
+   "tags": [
+    "wisła",
+    "susza",
+    "warszawa",
+    "klimat"
+   ]
+  },
+  {
+   "start_seconds": 822,
+   "title": "Włodek i nowy sąsiad Duda",
+   "summary_1_sentence": "Okazuje się, że Włodek zamieszka niedaleko Dudy i brata rozmówcy, co kończy odcinek żartami.",
+   "tags": [
+    "sąsiedztwo",
+    "duda",
+    "warszawa",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Andrzej Duda",
+  "Wołodymyr Zełenski",
+  "Howard Stern",
+  "Krzysztof Stanowski",
+  "Bogdan Rymanowski",
+  "Kamil",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Włodek mieszka obok Dudy",
+  "Duda w kolejce do konfesjonału",
+  "Nic nie zmieniający się dźwięk w control center"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 300,
+   "text": "Po prostu mądrze wydajemy pieniądze."
+  },
+  {
+   "start_seconds": 537,
+   "text": "To jest bardzo mało prezydenckie, że przestaje się być prezydentem i się chodzi paple jęzorem na lewo i prawo."
+  },
+  {
+   "start_seconds": 848,
+   "text": "Nie mów mi, że idę rano i będzie Duda w kolejce do konfesjonału."
+  }
+ ]
+}

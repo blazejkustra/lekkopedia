@@ -1,0 +1,42 @@
+{
+ "id": "uCe8yR8Ni4Q",
+ "title": "Finał konkursu 'Nokia za Dzień Dobry!",
+ "date": "2012-02-01",
+ "duration": 50,
+ "summary": "Krótki odcinek z finałem konkursu na najlepsze dzień dobry, w którym nagrodą była Nokia Lumia 800. Prowadzący ogłaszają zwycięzcę Krystiana i dziękują wszystkim uczestnikom.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ogłoszenie zwycięzcy konkursu",
+   "summary_1_sentence": "Krystian wygrywa Nokię Lumia 800, a prowadzący gratulują także finalistom.",
+   "tags": [
+    "konkurs",
+    "nokia",
+    "lumia 800",
+    "krystian"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Podziękowania i głosy widzów",
+   "summary_1_sentence": "Dziękują za udział, informują o ponad 2500 oddanych głosach i zapowiadają kolejne konkursy.",
+   "tags": [
+    "głosowanie",
+    "podziękowania",
+    "konkursy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krystian",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 4,
+   "text": "Krystianie drogi, gratulujemy ci wygrania tej Noki. Lumia 800 wędruje do ciebie."
+  }
+ ]
+}

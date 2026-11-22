@@ -1,0 +1,93 @@
+{
+ "id": "J46qHFV_x9E",
+ "title": "One Pound Fish - LS #496",
+ "date": "2013-01-21",
+ "duration": 451,
+ "summary": "Dzień jednego tematu z wieloma dygresjami: wafle z trutką na szczury z fabryki w Lubsku, płyn do spryskiwaczy z metanolem oraz długa rozmowa o toaletach publicznych, drewnianej desce sedesowej i Kickstarterze na podstawkę pod nogi. Odcinek kończy ścieżka z piosenką One Pound Fish.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i dzień jednego tematu",
+   "summary_1_sentence": "Prowadzący wyznają, że przygotowali cztery tematy, choć to dzień jednego.",
+   "tags": [
+    "intro",
+    "dzień jednego tematu",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Wafle z trutką na szczury",
+   "summary_1_sentence": "Sanepid wykrył w fabryce wafli w Lubsku zanieczyszczenia, a produkty wycofano ze sklepów.",
+   "tags": [
+    "wafle",
+    "sanepid",
+    "lubsko",
+    "trutka"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Metanol w płynie do spryskiwaczy",
+   "summary_1_sentence": "Prowadzący ostrzegają przed tanim metanolem, który może wpływać na wzrok.",
+   "tags": [
+    "metanol",
+    "płyn do spryskiwaczy",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Skecz o fabryce wafli",
+   "summary_1_sentence": "Parodia rozmowy o tym, jak w fabryce trutka na szczury trafiła do mleka w proszku.",
+   "tags": [
+    "skecz",
+    "fabryka",
+    "szczury",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Toalety publiczne i drewniana deska",
+   "summary_1_sentence": "Rozmowa o foliowych nakładkach na sedes i o tym, że drewniana deska jest cieplejsza od ceramicznej.",
+   "tags": [
+    "toaleta",
+    "deska sedesowa",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Kickstarter na podstawkę pod nogi",
+   "summary_1_sentence": "Projekt zbiórki na podstawkę pod stopy w toalecie, którą prowadzący zastępują stosem książek.",
+   "tags": [
+    "kickstarter",
+    "toaleta",
+    "zdrowie",
+    "książki"
+   ]
+  },
+  {
+   "start_seconds": 426,
+   "title": "Piosenka One Pound Fish",
+   "summary_1_sentence": "Na końcu odcinka słychać fragment popularnej piosenki sprzedawcy ryb.",
+   "tags": [
+    "one pound fish",
+    "piosenka",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [],
+ "running_jokes": [
+  "Absurdalne wyjaśnienia, jak trutka trafiła do wafli",
+  "Dygresje o toaletach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 300,
+   "text": "Nie było przyjemniejszego zakupu niż drewniana deska sedesowa."
+  }
+ ]
+}

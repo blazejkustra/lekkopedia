@@ -1,0 +1,46 @@
+{
+ "id": "165wWOBATLs",
+ "title": "Barista Of The Year - Warszawa, 8 września",
+ "date": "2012-09-05",
+ "duration": 63,
+ "summary": "Krótkie zaproszenie na drugą odsłonę Barista Of The Year w Galerii Mokotów w Warszawie w sobotę 8 września o 14:00. Karol i Włodek będą się ścigać z Rafałem Bryndalem w robieniu kawy. Prowadzący żartują z jego zdjęcia.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Zaproszenie do Galerii Mokotów",
+   "summary_1_sentence": "Zapraszają 8 września o 14:00 do Warszawy na wyścig w robieniu kawy z Rafałem Bryndalem.",
+   "tags": [
+    "warszawa",
+    "mokotów",
+    "barista",
+    "zaproszenie"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Żarty z drżącego Bryndala",
+   "summary_1_sentence": "Po Krakowie jadą szukać kolejnych baristów i żartują, że Bryndal już trzęsie portkami.",
+   "tags": [
+    "bryndal",
+    "żarty",
+    "kawa",
+    "rywalizacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał Bryndal"
+ ],
+ "running_jokes": [
+  "Zdjęcie Rafała Bryndala za okularami",
+  "Trzęsące się portki Bryndala"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Przecież jestem tylko dziennikarzem, jak ja będę teraz audycję robił?"
+  }
+ ]
+}

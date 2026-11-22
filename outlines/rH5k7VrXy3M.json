@@ -1,0 +1,87 @@
+{
+ "id": "rH5k7VrXy3M",
+ "title": "Latająca Deskorolka - LS #789",
+ "date": "2014-03-06",
+ "duration": 294,
+ "summary": "Odcinek zaczyna się od plakatu Zbigniewa Ziobry i wpadki językowej z \"Europą\". Dalej prowadzący komentarzy o braku Oscara dla DiCaprio, a na koniec o fałszywym nagraniu latającej deskorolki z Tonym Hawkiem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Plakat Ziobry i język",
+   "summary_1_sentence": "Żarty z plakatu reklamowego Zbigniewa Ziobry i polskiej fonetyki.",
+   "tags": [
+    "ziobro",
+    "plakat",
+    "język",
+    "europoseł"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Komentarz o ortografii",
+   "summary_1_sentence": "Komentarze autora wpisu i ironia o tym, kto w wieku 21 lat zna ortografię.",
+   "tags": [
+    "ortografia",
+    "internet",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Leo i rosyjski Oscar",
+   "summary_1_sentence": "Żarty o tym, że DiCaprio dostanie Oscara z Czelabińska od Putina.",
+   "tags": [
+    "dicaprio",
+    "oscary",
+    "putin",
+    "rosja"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Latająca deskorolka",
+   "summary_1_sentence": "Wirusowe nagranie deskorolki jak z Powrotu do przyszłości okazuje się fałszywką promocyjną.",
+   "tags": [
+    "deskorolka",
+    "fake",
+    "powrót do przyszłości",
+    "viral"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Tony Hawk i piraty",
+   "summary_1_sentence": "Wspomnienie gier Tony Hawk's Pro Skater i pirackich płyt po 10 zł.",
+   "tags": [
+    "tony hawk",
+    "gry",
+    "piraty",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Zbigniew Ziobro",
+  "Leonardo DiCaprio",
+  "Władimir Putin",
+  "Tony Hawk",
+  "Tomasz Kammel"
+ ],
+ "running_jokes": [
+  "Kammel i ten drugi",
+  "DiCaprio i Oscar",
+  "Nadśrodkowa siła przez czakrę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "To jest tylko program internetowy. Nic więcej."
+  },
+  {
+   "start_seconds": 176,
+   "text": "Tony Hawk's Pro Skater kłamał."
+  }
+ ]
+}

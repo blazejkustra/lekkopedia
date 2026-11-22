@@ -1,0 +1,96 @@
+{
+ "id": "5WMlNNvpsq0",
+ "title": "Wszystkie serwery Putina - LS #878",
+ "date": "2014-07-09",
+ "duration": 348,
+ "summary": "Prowadzący udają rosyjską konspirację i omawiają plany Putina: wymóg przechowywania danych na serwerach w Rosji od 2016 roku, rejestr blogerów, własny GPS Glonass i własne procesory. Żartują też z teorii, że internet to projekt CIA, w stylu Mariusza Maxa Kolonki.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Rosyjski wstęp",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek po rosyjsku i parodiują rosyjską gościnność.",
+   "tags": [
+    "rosja",
+    "parodia",
+    "wódka",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 68,
+   "title": "Konspiracja z rosyjskimi serwerami",
+   "summary_1_sentence": "Pomysł nagrania tajnego odcinka na rosyjskich serwerach z siedemnastoma wartościowymi odtworzeniami.",
+   "tags": [
+    "konspiracja",
+    "serwery",
+    "rosja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 122,
+   "title": "Internet jako projekt CIA",
+   "summary_1_sentence": "Putin twierdzi, że internet stworzyła CIA, a prowadzący szukają absurdalnych dowodów, na przykład liczby liter.",
+   "tags": [
+    "cia",
+    "putin",
+    "internet",
+    "spiskowe teorie"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "Prawo o serwerach od 2016",
+   "summary_1_sentence": "Od września 2016 strony zbierające dane Rosjan muszą mieć serwery w Rosji, a blogerzy z dużym zasięgiem mają się rejestrować.",
+   "tags": [
+    "serwery",
+    "prawo",
+    "blogerzy",
+    "cenzura"
+   ]
+  },
+  {
+   "start_seconds": 255,
+   "title": "Glonass i własne procesory",
+   "summary_1_sentence": "Rosja rozwija własny system nawigacji i procesory, żeby uniezależnić się od amerykańskiego wywiadu.",
+   "tags": [
+    "glonass",
+    "gps",
+    "procesory",
+    "niezależność"
+   ]
+  },
+  {
+   "start_seconds": 307,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Podsumowanie odcinka jako jednej wielkiej konspiracji i żart o podsłuchach w mieszkaniu.",
+   "tags": [
+    "zakończenie",
+    "podsłuchy",
+    "mieszkanie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Władimir Putin",
+  "Dmitrij Miedwiediew",
+  "Mariusz Max Kolonko",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "mówienie jak Mariusz Max Kolonko",
+  "odcinek jako konspiracja",
+  "podsłuchy w mieszkaniu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 122,
+   "text": "Putin mówi, że to jest projekt CIA, a my się z tym zgadzamy."
+  },
+  {
+   "start_seconds": 307,
+   "text": "Teraz już wiecie, dlaczego odcinek był cały jak jedna wielka konspiracja."
+  }
+ ]
+}

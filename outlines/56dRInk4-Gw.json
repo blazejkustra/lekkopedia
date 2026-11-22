@@ -1,0 +1,103 @@
+{
+ "id": "56dRInk4-Gw",
+ "title": "Eugene Goostman - LS #857",
+ "date": "2014-06-10",
+ "duration": 350,
+ "summary": "Prowadzący żartują z własnego stylu prowadzenia programu i z trików na Maca, po czym omawiają komputer Eugene Goostman, który rzekomo zdał test Turinga. Dygresje dotyczą poprawności słowa udowadnia, sztucznej inteligencji i roszczeniowej postawy. Odcinek kończy się przez przestawianie samochodu.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Jak się prowadzi program",
+   "summary_1_sentence": "Żarty o chrypce i parodie typowych prowadzących, w tym Radka.",
+   "tags": [
+    "wstęp",
+    "parodia",
+    "głos"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Recenzja Androida i triki na Maca",
+   "summary_1_sentence": "Parodia kanału technologicznego z Tizenem, Applem i komicznymi trikami na Maca.",
+   "tags": [
+    "parodia",
+    "Apple",
+    "Samsung",
+    "torrenty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Test Turinga i Eugene Goostman",
+   "summary_1_sentence": "Komputer udający 13-latka przekonał część sędziów w teście na Uniwersytecie Reading w 60. rocznicę śmierci Turinga.",
+   "tags": [
+    "test Turinga",
+    "sztuczna inteligencja",
+    "Reading"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Udowadnia czy udowadnia",
+   "summary_1_sentence": "Prowadzący spierają się o poprawną formę czasownika i przywołują profesora Miodka.",
+   "tags": [
+    "język polski",
+    "Miodek",
+    "poprawność"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Zagrożenia i sens testu",
+   "summary_1_sentence": "Rozmowa o tym, co test daje, o podszywaniu się botów pod ludzi i dlaczego wybrano 13-latka.",
+   "tags": [
+    "boty",
+    "przestępstwa",
+    "13-latek",
+    "hakowanie"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Roszczeniowa postawa",
+   "summary_1_sentence": "Żartobliwa tyrada o pokoleniu po przemianach, które pyta, co mu to daje.",
+   "tags": [
+    "roszczeniowość",
+    "komunizm",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Biedronka na obiektywie i samochód",
+   "summary_1_sentence": "Koniec odcinka przerwany pukaniem do drzwi i koniecznością przestawienia samochodu.",
+   "tags": [
+    "biedronka",
+    "samochód",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Alan Turing",
+  "Eugene Goostman",
+  "Steve Jobs",
+  "Jan Miodek",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Udowadnia kontra udowadnia",
+  "Radek prowadzący program z przesadnym entuzjazmem",
+  "Prawo nie towar"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 261,
+   "text": "Zapytaj siebie, co ty możesz dać, a nie co nam to daje."
+  },
+  {
+   "start_seconds": 134,
+   "text": "Żadnej tolerancji wobec takiej postawy być nie może."
+  }
+ ]
+}

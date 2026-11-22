@@ -1,0 +1,68 @@
+{
+ "id": "3dMx_6-z6v0",
+ "title": "Wybuchające Telefony - LS #628",
+ "date": "2013-07-24",
+ "duration": 236,
+ "summary": "Prowadzący omawiają doniesienia o wybuchających i porażających prądem telefonach (Samsung i iPhone) oraz kpią z odpowiedzi koncernów. Odcinek kończy się dyskusją o rzekomej możliwości ładowania iPhone'a w mikrofalówce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wybuchające telefony",
+   "summary_1_sentence": "Wstęp do tematu o niebezpiecznych produktach międzynarodowych koncernów.",
+   "tags": [
+    "telefony",
+    "apple",
+    "samsung",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Wybuch Samsunga w kieszeni 18-latki",
+   "summary_1_sentence": "Historia dziewczyny ze Szwajcarii, której telefon wybuchł w kieszeni, i żarty na ten temat.",
+   "tags": [
+    "samsung",
+    "galaxy",
+    "wypadek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Porażenie prądem iPhonem w Chinach",
+   "summary_1_sentence": "Apple tłumaczy incydent nieoryginalną ładowarką, a prowadzący bronią chińskich podróbek.",
+   "tags": [
+    "iphone",
+    "ładowarka",
+    "chiny",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Ładowanie iPhone'a w mikrofalówce",
+   "summary_1_sentence": "Prowadzący dyskutują o plotce, że telefon można naładować w mikrofalówce, i proszą widzów o doświadczenia.",
+   "tags": [
+    "mikrofalówka",
+    "ładowanie",
+    "plotka",
+    "iphone"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciej (koder)"
+ ],
+ "running_jokes": [
+  "Samsung wybuch, trotyl, brzoza",
+  "słyszałem, że smoki latają po świecie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 187,
+   "text": "Słyszałem, że smoki latają po świecie, ale to nie znaczy, że to jest prawda."
+  }
+ ]
+}

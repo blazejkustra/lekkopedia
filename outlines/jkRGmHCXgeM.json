@@ -1,0 +1,146 @@
+{
+ "id": "jkRGmHCXgeM",
+ "title": "Najdziwniejsze gadżety",
+ "date": "2024-03-25",
+ "duration": 834,
+ "summary": "Odcinek zaczyna się anegdotami o słuchawkach i zespole Hamulec w McDonaldzie, a potem przechodzi do perfum o zapachu frytek i wyzysku w marce Loro Piana. Dalsza część dotyczy gadżetów: urządzenia z asystentem AI od Teenage Engineering, klawiatury do iPada i pytania, po co sterować czymś głosem w miejscu publicznym. W środku jest historia o półkach oddanych pani z OLX-a i prywatne żarty o sprzedaży Xboxa.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Początek kanału i hamulec w McDonaldzie",
+   "summary_1_sentence": "Włodek opowiada, jak słuchawki połączyły się z telefonem i na całą salę w McDonaldzie poleciał utwór zespołu Hamulec.",
+   "tags": [
+    "hamulec",
+    "mcdonald's",
+    "słuchawki",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Perfumy z frytek i Loro Piana",
+   "summary_1_sentence": "Prowadzący sprawdzają żart o perfumach McDonalda, po czym omawiają reportaż o wyzysku w Loro Piana z grupy LVMH.",
+   "tags": [
+    "mcdonald's",
+    "loro piana",
+    "lvmh",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Gadżet AI od Teenage Engineering",
+   "summary_1_sentence": "Karol pokazuje czerwone urządzenie z asystentem AI, które wyprzedało się w preorderze, i wspomina współpracę z Teenage Engineering.",
+   "tags": [
+    "gadżety",
+    "ai",
+    "teenage engineering",
+    "preorder"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Xbox na sprzedaż i historia półek",
+   "summary_1_sentence": "Karol opowiada, jak oddał pani półki w kształcie heksagonów, które okazały się wystawione na OLX za 40 zł, a Włodek próbuje sprzedać Xboxa.",
+   "tags": [
+    "półki",
+    "olx",
+    "xbox",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 402,
+   "title": "Asystent AI z kamerką i korbką",
+   "summary_1_sentence": "Włodek opisuje urządzenie, które mogłoby być zwykłą apką, a ma kamerę i obrotowy element, i wymienia jego funkcje za 200 dolarów.",
+   "tags": [
+    "ai",
+    "gadżet",
+    "preorder",
+    "urządzenie"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Klawiatura zamieniająca iPada w BlackBerry",
+   "summary_1_sentence": "Karol przyznaje, że pierwszy kupił klawiaturę widzianą na YouTubie, choć jeszcze do niego nie dotarła.",
+   "tags": [
+    "klawiatura",
+    "ipad",
+    "blackberry",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 568,
+   "title": "Sterowanie głosem i Humane",
+   "summary_1_sentence": "Prowadzący nie rozumieją urządzeń sterowanych wyłącznie głosem w miejscu publicznym i porównują je do ChatGPT.",
+   "tags": [
+    "głos",
+    "humane",
+    "ai",
+    "wearable"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Serial, małżeństwa i wieczorne filmy",
+   "summary_1_sentence": "Z żartu o oglądaniu długiego serialu rozmowa schodzi na plątaninę małżeństw bohaterów i na film Salo.",
+   "tags": [
+    "serial",
+    "żarty",
+    "salo",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Brak nowych pomysłów w hardware",
+   "summary_1_sentence": "Prowadzący zastanawiają się, dlaczego nie ma nowego Jobsa, i wspominają o Apple Vision Pro oraz Elonie Musku.",
+   "tags": [
+    "hardware",
+    "vision pro",
+    "elon musk",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 783,
+   "title": "Niebieskie światło i jakość snu",
+   "summary_1_sentence": "Na koniec prowadzący zachęcają do odsunięcia ekranów przed snem i przyznają, że sami śpią kiepsko.",
+   "tags": [
+    "sen",
+    "niebieskie światło",
+    "ekrany",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Monika",
+  "Ewa",
+  "George Clooney",
+  "Elon Musk",
+  "Steve Jobs"
+ ],
+ "running_jokes": [
+  "Karol próbuje sprzedać Xboxa Series S za 700 zł",
+  "hamulec: zespół, który zagrał w McDonaldzie",
+  "„chytra baba z Radomia” po historii z półkami",
+  "tego odcinka dotyczy też wątek serialu o małżeństwach, który ktoś ogląda przed snem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 56,
+   "text": "Miałem wyciszanie włączone, a na pełny regulator leciał hamulec w McDonaldzie."
+  },
+  {
+   "start_seconds": 107,
+   "text": "Loro Piana, stary, stosuje wyzysk."
+  },
+  {
+   "start_seconds": 402,
+   "text": "Hit, to się sprzedało, od razu kolejny preorder, 200 dolarów."
+  }
+ ]
+}

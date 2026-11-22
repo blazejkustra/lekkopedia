@@ -1,0 +1,84 @@
+{
+ "id": "r0a6gaEmXmo",
+ "title": "Niezwykły Kadr - LS #550",
+ "date": "2013-04-05",
+ "duration": 398,
+ "summary": "Piątkowy odcinek z żartobliwym sponsorem w postaci mleka łaciatego. Prowadzący omawiają badanie o wpływie fast foodu na geny nicieni, słynne frytki z McDonalda i KFC w słoiku oraz pomysł sklepu w Brisbane z opłatą za wejście. Rozmawiają też o kupowaniu w sklepach stacjonarnych i online.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Sponsor: mleko łaciate",
+   "summary_1_sentence": "Żartobliwe wprowadzenie ze sponsorem odcinka i porównaniem mleka do warzywa.",
+   "tags": [
+    "sponsor",
+    "mleko",
+    "intro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Fast food i geny",
+   "summary_1_sentence": "Badanie naukowców z Massachusetts mówi, że przetworzona żywność mutowała nicienie.",
+   "tags": [
+    "fast food",
+    "geny",
+    "badanie",
+    "nicienie"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Frytki z McDonalda i KFC w słoiku",
+   "summary_1_sentence": "Karol zna słynne zdjęcie frytek po trzech latach, które według Włodka omawiali już wcześniej.",
+   "tags": [
+    "mcdonald",
+    "kfc",
+    "frytki",
+    "wykop"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Opłata za wejście do sklepu w Brisbane",
+   "summary_1_sentence": "Sklepy w Brisbane pobierają 5 dolarów za wejście, zwracane po zakupie, bo klienci oglądają towar i kupują go taniej online.",
+   "tags": [
+    "brisbane",
+    "sklepy",
+    "allegro",
+    "opłata"
+   ]
+  },
+  {
+   "start_seconds": 326,
+   "title": "Sklep czy internet",
+   "summary_1_sentence": "Rozmowa o tym, co kupować stacjonarnie, a co online, i że odzież warto przymierzyć w sklepie.",
+   "tags": [
+    "zakupy",
+    "odzież",
+    "elektronika",
+    "internet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Max Polonko",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Wykop",
+  "Tibia",
+  "Mleko łaciate"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Dzisiejszym sponsorem odcinka jest mleko łaciate. Twoje mleko, twoje łaty."
+  },
+  {
+   "start_seconds": 140,
+   "text": "Nie każdy, kto ma na imię Karol, nosi okulary, jest leworęczny, jest idiotą."
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "70mkAvZFxz4",
+ "title": "Donald Trump człowiekiem roku. A właściwie dlaczego nie Obajtek, Tusk, bądź Marianna Schreiber?",
+ "date": "2024-12-16",
+ "duration": 764,
+ "summary": "Karol i Włodek komentują, że Donald Trump został Człowiekiem Roku magazynu Time, i przeglądają listę dawnych laureatów oraz laureatów Wprostu. W dalszych wątkach pojawiają się zwiastun nowego Wiedźmina, mail o świni goniącej strusia i test szybkości odpowiedzi ChatGPT. Odcinek jest pełen drobnych żartów o prompterze, ekspresie Siemens i spotkaniu w pociągu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Gaśnica Marianny Schreiber i Ostatnie Pokolenie",
+   "summary_1_sentence": "Odcinek zaczyna się od komentarza do akcji, w której Marianna Schreiber użyła gaśnicy wobec aktywistów w pomieszczeniu.",
+   "tags": [
+    "marianna schreiber",
+    "ostatnie pokolenie",
+    "akcja",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Remont u sąsiadów",
+   "summary_1_sentence": "Włodek narzeka na remont mieszkania nad sobą i wyciąga z tego rady dotyczące kupowania w nowym budownictwie.",
+   "tags": [
+    "remont",
+    "mieszkanie",
+    "sąsiedzi",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Człowiek Roku Time i Wprost",
+   "summary_1_sentence": "Przeglądają listę laureatów od Lindbergha po Trumpa, a potem laureatów Wprostu, w tym Tuska i Kaczyńskiego.",
+   "tags": [
+    "człowiek roku",
+    "time",
+    "wprost",
+    "trump",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Spotkanie w pociągu do Krakowa",
+   "summary_1_sentence": "Karol opowiada, jak w pociągu zobaczył Włodka śpiącego dwa rzędy przed sobą i zastanawiał się, czy to na pewno on.",
+   "tags": [
+    "pociąg",
+    "kraków",
+    "anegdota",
+    "pierwsza klasa"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Zwiastun Wiedźmina i gry",
+   "summary_1_sentence": "Oglądają cinematic nowego Wiedźmina, spekulują o dacie premiery CD Projekt i porównują sytuację z naprawieniem No Man's Sky.",
+   "tags": [
+    "wiedźmin",
+    "cd projekt",
+    "cyberpunk",
+    "no man's sky",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Prompter, ekspres Siemens i mail o strusiu",
+   "summary_1_sentence": "Włodek zaskakuje Karola prompterem, a potem czytają mail Daniela o tytule „świnia goni strusia” i sprzeczają się o to, jak wyglądają na wydarzeniach.",
+   "tags": [
+    "prompter",
+    "siemens",
+    "mail od widza",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Świnia goni strusia",
+   "summary_1_sentence": "Oglądają nagranie ze wsi na Lubelszczyźnie i zastanawiają się, skąd mogły się wziąć strusie w Polsce.",
+   "tags": [
+    "struś",
+    "świnia",
+    "nagranie",
+    "lubelskie",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 696,
+   "title": "Test głosowego ChatGPT i Gemini 2.0",
+   "summary_1_sentence": "Włodek pokazuje Karolowi, jak szybko odpowiada głosowy czat, i wspomina o modelu Gemini 2.0.",
+   "tags": [
+    "chatgpt",
+    "gemini",
+    "ai",
+    "technologia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marianna Schreiber",
+  "Grzegorz Braun",
+  "Charles Lindbergh",
+  "Mahatma Gandhi",
+  "Franklin D. Roosevelt",
+  "Adolf Hitler",
+  "Józef Stalin",
+  "Władimir Putin",
+  "Wołodymyr Zełenski",
+  "Donald Trump",
+  "Georgette Mosbacher",
+  "Daniel Obajtek",
+  "Robert Lewandowski",
+  "Mariusz Błaszczak",
+  "Donald Tusk",
+  "Jarosław Kaczyński",
+  "Dominik",
+  "Daniel"
+ ],
+ "running_jokes": [
+  "Prompter od pół roku",
+  "Ekspres Siemens i partnerzy odcinka",
+  "Pytanie, kto zwraca uwagę na wygląd na wydarzeniach",
+  "Strusina jako nazwa mięsa strusia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Jak kupujesz mieszkanie w nowym budownictwie, wprowadzaj się ostatni."
+  },
+  {
+   "start_seconds": 453,
+   "text": "O mój Boże, czy ty masz prompter?"
+  },
+  {
+   "start_seconds": 671,
+   "text": "Jak się nazywa mięso strusia? Strusina."
+  }
+ ]
+}

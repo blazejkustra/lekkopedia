@@ -1,0 +1,107 @@
+{
+ "id": "EfFRkOlHbO8",
+ "title": "Ryanair - LS #580",
+ "date": "2013-05-17",
+ "duration": 412,
+ "summary": "Odcinek zaczyna się od zapowiedzi Ryanaira, że wprowadzi loty do USA za 10 euro, co prowadzi do żartów o dodatkowych opłatach i składaniu samolotu z zestawu. Druga część dotyczy receptury coca-coli z 1943 roku wystawionej na aukcji za 5 milionów dolarów. Prowadzący debatują, czy kopia smaku ma sens biznesowy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Regularność i konsekwencja",
+   "summary_1_sentence": "Prowadzący przedstawiają się i żartują o publikowaniu odcinków punktualnie o 18:00.",
+   "tags": [
+    "wstęp",
+    "regularność",
+    "internet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Ryanair leci do USA za 10 euro",
+   "summary_1_sentence": "Linia planuje loty transatlantyckie, więc prowadzący żartują o dopłatach za wszystko, nawet okna.",
+   "tags": [
+    "Ryanair",
+    "loty",
+    "tanie linie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Paliwo i szef Ryanaira",
+   "summary_1_sentence": "Michael O'Leary mówi o optymalnej ilości paliwa i tańszych lotach, co skłania do żartów o ryzyku awarii.",
+   "tags": [
+    "paliwo",
+    "O'Leary",
+    "bezpieczeństwo",
+    "oszczędność"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Aer Lingus i fuzje",
+   "summary_1_sentence": "Rozmawiają o zablokowaniu przejęcia Aer Lingusa przez Komisję Europejską i o osobnej firmie na loty do USA.",
+   "tags": [
+    "Aer Lingus",
+    "fuzja",
+    "Komisja Europejska",
+    "monopol"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Samolot składany z zestawu",
+   "summary_1_sentence": "Żartują, że pasażerowie za 10 euro dostaną element samolotu i młotek, by wspólnie go zbudować.",
+   "tags": [
+    "skecz",
+    "samolot",
+    "żarty",
+    "zestaw"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Receptura coca-coli z 1943 roku",
+   "summary_1_sentence": "Sprzedawca wystawił na aukcję rzekomą wojenną recepturę coca-coli za 5 milionów dolarów.",
+   "tags": [
+    "coca-cola",
+    "receptura",
+    "aukcja",
+    "wojna"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Czy kopia coli się sprzeda",
+   "summary_1_sentence": "Dyskutują, czy napój o identycznym smaku zdobyłby rynek, i wspominają inne zastosowania coli.",
+   "tags": [
+    "rynek",
+    "napoje",
+    "reklama",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michael O'Leary",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "siedzenie obok kóz i krów w Ryanairze",
+  "płatne wszystko, nawet okna",
+  "samolot składany z listewek",
+  "Polo Cockta jako konkurent coli"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 54,
+   "text": "Okna są tak za darmo, że ich nie ma. Wystarczy, że się zakleja taśmą."
+  },
+  {
+   "start_seconds": 239,
+   "text": "Pan znalazł recepturę na coca-colę z roku 1943."
+  }
+ ]
+}

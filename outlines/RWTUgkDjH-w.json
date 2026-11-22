@@ -1,0 +1,74 @@
+{
+ "id": "RWTUgkDjH-w",
+ "title": "Niemóc móc - LS #559",
+ "date": "2013-04-18",
+ "duration": 381,
+ "summary": "Prowadzący zaczynają od żartów z kulturalnego gościa w ładnej koszuli i przechodzą do sondy o tym, czego boją się Polacy. Potem omawiają artykuł o abonamencie RTV dla osób po 75. roku życia i o tym, jak Poczta Polska ściąga zaległe opłaty. Odcinek kończy ironiczne oświadczenie o niewłączaniu TVP.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kulturalny człowiek i robol",
+   "summary_1_sentence": "Prowadzący otwierają odcinek skeczem o kosmopolicie, który zwiedził pół Europy, i prostym robotniku.",
+   "tags": [
+    "intro",
+    "skecz",
+    "żarty",
+    "kosmopolita"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Czego boją się Polacy",
+   "summary_1_sentence": "Omawiają sondę, według której ponad połowa Polaków boi się utraty pracy, i żartują, że zwolnić może ich dyrektor programowy.",
+   "tags": [
+    "sonda",
+    "praca",
+    "lęki",
+    "zwolnienie"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "ZUS i emerytura",
+   "summary_1_sentence": "Dyskusja o tym, że gdyby ZUS nie zabierał składek, sami odłożyliby więcej, zakończona stwierdzeniem, że to wyższa matematyka.",
+   "tags": [
+    "zus",
+    "emerytura",
+    "pieniądze",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Abonament RTV po 75. roku życia",
+   "summary_1_sentence": "Na podstawie artykułu z money.pl wyjaśniają, kto jest zwolniony z abonamentu i jak Poczta Polska tropi niepłacących, bo dostaje procent od ściągniętych kwot.",
+   "tags": [
+    "abonament",
+    "poczta polska",
+    "telewizja",
+    "money.pl",
+    "tvp"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Helmut Kohl"
+ ],
+ "running_jokes": [
+  "Żarty z koszuli i kultury osobistej Włodka",
+  "Obawa przed zwolnieniem przez dyrektora programowego",
+  "Wyliczanka o burakach i cwelach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 344,
+   "text": "Strasznie długi odcinek, kończymy."
+  },
+  {
+   "start_seconds": 80,
+   "text": "Przyjdzie taki dzień i ktoś mi powie: nie możesz dłużej pracować z Karolem."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "vmTjHQS6c1M",
+ "title": "Wielki Piątek, jak wygląda piekło?",
+ "date": "2024-03-29",
+ "duration": 998,
+ "summary": "Piątkowy odcinek zaczyna się od hasła, że w piekle drzwi mają klamki od środka, i od rozmowy o tym, kto umrze pierwszy. Prowadzący komentują rekord Guinnessa w pływaniu pod lodem, płatnego Facebooka bez reklam i ugodę Apple, a potem oglądają stare materiały WFO z reklamą Poloneza. Odcinek kończy parodia dziennika telewizyjnego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Klamki od środka w piekle",
+   "summary_1_sentence": "Odcinek otwiera żart o piekle z klamkami od środka i kłótnia o wysłanie żartu znajomemu.",
+   "tags": [
+    "piekło",
+    "wielki piątek",
+    "intro",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Kto umrze pierwszy",
+   "summary_1_sentence": "Rozmowa o Apple Care, starości, śmierci i pytaniu, czy wolisz umrzeć w wieku 50 lat wśród bliskich, czy dożyć 100 lat w samotności.",
+   "tags": [
+    "śmierć",
+    "starość",
+    "pytanie",
+    "życie"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Rekord Guinnessa pod lodem",
+   "summary_1_sentence": "Komentowanie rekordu Polaka, który przepłynął pod lodem ponad 110 metrów na jednym wdechu.",
+   "tags": [
+    "rekord guinnessa",
+    "pływanie",
+    "lód",
+    "polak"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Płatny Facebook bez reklam",
+   "summary_1_sentence": "Omówienie planów Mety, by za rezygnację z reklam na Facebooku pobierać ok. 60 zł miesięcznie, oraz powodów związanych z prawem UE.",
+   "tags": [
+    "meta",
+    "facebook",
+    "reklamy",
+    "subskrypcja",
+    "unia europejska"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Apple, Tim Cook i Steve Jobs",
+   "summary_1_sentence": "Rozmowa o ugodzie Apple na 490 milionów dolarów w sprawie sprzedaży iPhone'ów w Chinach i o sensie przemowy Steve'a Jobsa o łączeniu kropek.",
+   "tags": [
+    "apple",
+    "tim cook",
+    "iphone",
+    "steve jobs",
+    "huawei"
+   ]
+  },
+  {
+   "start_seconds": 644,
+   "title": "Archiwum WFO i reklama Poloneza",
+   "summary_1_sentence": "Oglądanie kanału Wytwórni Filmów Oświatowych, w tym reklamy Poloneza z 1979 roku i filmu o gastronomii w samolotach.",
+   "tags": [
+    "wfo",
+    "polonez",
+    "reklama",
+    "prl",
+    "archiwum"
+   ]
+  },
+  {
+   "start_seconds": 785,
+   "title": "Transformacja Tomka i film z 1986 roku",
+   "summary_1_sentence": "Zapowiedź kolejnej części filmu Tomka Czukiewskiego, a potem oglądanie filmu propagandowego z cytatem z Konopnickiej.",
+   "tags": [
+    "film",
+    "konopnicka",
+    "propaganda",
+    "czukiewski"
+   ]
+  },
+  {
+   "start_seconds": 891,
+   "title": "Parodia dziennika i czarny ekran",
+   "summary_1_sentence": "Odcinek kończy parodia pożegnania prowadzących telewizyjnych oraz sekretna scena po czarnym ekranie.",
+   "tags": [
+    "parodia",
+    "tvp",
+    "zakończenie",
+    "czarny ekran"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Steve Jobs",
+  "Tim Cook",
+  "Maria Konopnicka",
+  "Tomek Czukiewski",
+  "Władysław Pasikowski"
+ ],
+ "running_jokes": [
+  "W piekle drzwi mają klamki od środka",
+  "Pytania, na które nie zna się odpowiedzi",
+  "Markowicz i Paciorek jako chłopaki z ostatniej ławki",
+  "Pożegnanie w stylu dziennika telewizyjnego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "W piekle drzwi mają klamki od środka."
+  },
+  {
+   "start_seconds": 191,
+   "text": "Jeżeli nie wychodzę z piekła, które ma klamki od środka, to w piekle jest zajebiście."
+  },
+  {
+   "start_seconds": 669,
+   "text": "To jest najlepsza reklama samochodu, jaką widziałem w historii."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "Y4vnCeGBgHE",
+ "title": "Mało Ci polskiej muzyki? Będzie jej więcej: czy tego chcesz czy nie - Lekko Stronniczy 1650",
+ "date": "2022-01-28",
+ "duration": 1067,
+ "summary": "W odcinku pojawia się żartobliwe zadanie matematyczne o myśliwych, Karol prezentuje nowy komputer do renderowania imponderabiliów, a prowadzący omawiają wpis o tym, jak wegańskie zamienniki mięsa psują zdrowotny wizerunek diety. Potem dyskutują o planowanym podniesieniu kwoty polskiej muzyki w radiu i o ostrzeżeniu przed reklamą inwestycji, w sprawie której prokuratura szuka poszkodowanych.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowy Ład i zadanie o myśliwych",
+   "summary_1_sentence": "Oglądają nagranie z tutorialem o liczeniu podatków i absurdalne rozwiązanie zadania z siedmioma myśliwymi i 28 zającami.",
+   "tags": [
+    "nowy ład",
+    "matematyka",
+    "żart",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Nowy komputer Karola",
+   "summary_1_sentence": "Karol pokazuje nowy komputer z kartą Nvidia i szacują, jak szybko wyrenderuje odcinki imponderabiliów w porównaniu z MacBookiem.",
+   "tags": [
+    "komputer",
+    "nvidia",
+    "render",
+    "imponderabilia"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Wegańskie zamienniki i zdrowa dieta",
+   "summary_1_sentence": "Omawiają wpis Damiana Parola o tym, że wysokoprzetworzone wegańskie zamienniki mięsa osłabiają zdrowotny wizerunek weganizmu.",
+   "tags": [
+    "weganizm",
+    "dieta",
+    "zamienniki mięsa",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 603,
+   "title": "Ostrzeżenie przed reklamowaną inwestycją",
+   "summary_1_sentence": "Przypominają, że prokuratura szuka poszkodowanych w sprawie internetowej reklamy obiecującej wysoką dywidendę.",
+   "tags": [
+    "oszustwo",
+    "prokuratura",
+    "inwestycje",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 683,
+   "title": "Więcej polskiej muzyki w radiu",
+   "summary_1_sentence": "Rozmawiają o projekcie Marka Suskiego, według którego rozgłośnie miałyby grać co najmniej 50 procent polskich piosenek, i o argumentach radiowców.",
+   "tags": [
+    "radio",
+    "muzyka",
+    "suski",
+    "regulacje"
+   ]
+  },
+  {
+   "start_seconds": 1002,
+   "title": "Radio, streaming i młodzi artyści",
+   "summary_1_sentence": "Spór prowadzących o to, czy radia komercyjne powinny wspierać polskich wykonawców i dlaczego młodzi raperzy rzadko trafiają na antenę.",
+   "tags": [
+    "radio",
+    "streaming",
+    "rap",
+    "maty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Patryk",
+  "Misiek Koterski",
+  "Damian Parol",
+  "Marek Suski",
+  "Robert Mazurek",
+  "Adam Czerwiński",
+  "Leszek Kozioł",
+  "Maty",
+  "Taco Hemingway"
+ ],
+ "running_jokes": [
+  "Absurdalne rozwiązanie zadania o myśliwych i ironiczne porównanie do Nobla",
+  "Karol chwali świeżo dostaną kartę graficzną i dopytuje o podświetlenie RGB",
+  "Marek Suski jako stały winowajca pomysłów o regulacji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 183,
+   "text": "Jest dowód na to, że model klasycznej fizyki się załamuje, kiedy jest się blisko czarnej dziury."
+  },
+  {
+   "start_seconds": 764,
+   "text": "Można wprowadzić obowiązek grania stu procent polskiej muzyki, tylko kto będzie tych stacji słuchał."
+  },
+  {
+   "start_seconds": 1049,
+   "text": "Komu nakazać grać polską muzykę, skoro nie nakazujemy, żeby supermarkety były polskie?"
+  }
+ ]
+}

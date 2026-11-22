@@ -1,0 +1,109 @@
+{
+ "id": "F_ACNyFHz84",
+ "title": "Znowu Włodek - LS #266",
+ "date": "2012-03-07",
+ "duration": 402,
+ "summary": "Prowadzący wracają do stołu i świętują urodziny, a potem komentują Oskary i kreacje na czerwonym dywanie, głównie Angeliny Jolie. Rozmowa schodzi na łysienie, przeszczepy włosów i reklamy z efektem przed i po.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i powrót do stołu",
+   "summary_1_sentence": "Włodek i Karol witają widzów, żartują ze studia i z własnych włosów.",
+   "tags": [
+    "intro",
+    "studio",
+    "włosy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Zdjęcie urodzinowe od Ani",
+   "summary_1_sentence": "Prowadzący pokazują zdjęcie dostane na urodziny i opowiadają o hucznym świętowaniu.",
+   "tags": [
+    "urodziny",
+    "prezent",
+    "Ania",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Oskary i sukienka Angeliny Jolie",
+   "summary_1_sentence": "Żartują z czerwonego dywanu oraz z wychylonej nogi Angeliny Jolie.",
+   "tags": [
+    "oskary",
+    "angelina jolie",
+    "moda",
+    "czerwony dywan"
+   ]
+  },
+  {
+   "start_seconds": 174,
+   "title": "Czerwony dywan i biżuteria gwiazd",
+   "summary_1_sentence": "Opisują pytania reporterów do gwiazd i porównują wartość biżuterii z własnymi zarobkami.",
+   "tags": [
+    "czerwony dywan",
+    "biżuteria",
+    "gwiazdy",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 227,
+   "title": "Łysienie i przeszczepy włosów",
+   "summary_1_sentence": "Rozmawiają o przyczynach łysienia i o przeszczepianiu włosów z tyłu głowy oraz z nóg.",
+   "tags": [
+    "łysienie",
+    "przeszczep",
+    "włosy",
+    "testosteron"
+   ]
+  },
+  {
+   "start_seconds": 304,
+   "title": "Reklamy przed i po",
+   "summary_1_sentence": "Śmieją się z reklam środków na włosy i na sześciopak z dwoma zdjęciami przed i po.",
+   "tags": [
+    "reklama",
+    "przed i po",
+    "sześciopak",
+    "kapsułki"
+   ]
+  },
+  {
+   "start_seconds": 357,
+   "title": "Łysi mężczyźni a kobiety",
+   "summary_1_sentence": "Dyskutują, czy łysi faceci mają branie u kobiet, i kończą odcinek złośliwością Karola.",
+   "tags": [
+    "łysi",
+    "kobiety",
+    "przystojni",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Ania",
+  "Angelina Jolie",
+  "Brad Pitt",
+  "Sacha Baron Cohen"
+ ],
+ "running_jokes": [
+  "Żarty o włosach i łysieniu Karola",
+  "Dwuznaczne podteksty przy każdej okazji",
+  "Sprzeczki Karola z Włodkiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Lepiej mieć burdel w pokoju niż pokój w burdelu."
+  },
+  {
+   "start_seconds": 304,
+   "text": "Przed wygląda tak jak ja, a po wygląda super."
+  }
+ ]
+}

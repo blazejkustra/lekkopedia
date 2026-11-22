@@ -1,0 +1,116 @@
+{
+ "id": "pnafYOdkIds",
+ "title": "Michał Rusinek Photography - LS #668",
+ "date": "2013-09-18",
+ "duration": 256,
+ "summary": "Prowadzący omawiają historię Michała Rusinka, byłego sekretarza Wisławy Szymborskiej, którego okradziono w krakowskiej knajpie i który zamieścił zdjęcia z monitoringu na prywatnym Facebooku. Rozmowa dotyczy prawa do wizerunku, żartów o MLM i zbiórki dla bezdomnego w Bostonie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i żarty",
+   "summary_1_sentence": "Prowadzący zaczynają od żartobliwej sprzeczki i zapowiedzi tematu.",
+   "tags": [
+    "intro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Michała Rusinka okradziono",
+   "summary_1_sentence": "Sekretarza Szymborskiej okradziono w krakowskiej knajpce, a on zdobył nagranie z monitoringu.",
+   "tags": [
+    "rusinek",
+    "kraków",
+    "kradzież",
+    "monitoring"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Zdjęcia złodziei na Facebooku",
+   "summary_1_sentence": "Rusinek opublikował zdjęcia sprawców na prywatnym profilu, a prowadzący żartują o jego popularności i nudzie.",
+   "tags": [
+    "facebook",
+    "rusinek",
+    "zdjęcia",
+    "grzegorz turnau"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Komentarze i ryzyko pozwu",
+   "summary_1_sentence": "Pod postem pojawiały się komentarze Jestem zwycięzcą, a prawnik ostrzegał, że złodzieje mogą pozwać.",
+   "tags": [
+    "prawo",
+    "komentarze",
+    "pozew",
+    "domniemanie"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Domniemanie niewinności",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy można nazywać kogoś złodziejem przed wyrokiem.",
+   "tags": [
+    "prawo",
+    "wizerunek",
+    "niewinność"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Wtręt o Monavi",
+   "summary_1_sentence": "Karol wtrąca żarty o soku i systemie sprzedaży w stylu MLM.",
+   "tags": [
+    "monavi",
+    "mlm",
+    "soki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Prywatny Facebook a prawo",
+   "summary_1_sentence": "Dyskusja o tym, czy zamknięty krąg znajomych zmienia ocenę publikacji wizerunku.",
+   "tags": [
+    "facebook",
+    "prawo",
+    "wizerunek",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Zbiórka dla bezdomnego w Bostonie",
+   "summary_1_sentence": "Bezdomny z Bostonu oddał policji torbę z 40 tysiącami dolarów i zebrano dla niego 60 tysięcy.",
+   "tags": [
+    "boston",
+    "bezdomny",
+    "zbiórka",
+    "uczciwość"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Rusinek",
+  "Wisława Szymborska",
+  "Grzegorz Turnau",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Kim jesteś? Jestem zwycięzcą",
+  "Monavi i MLM",
+  "Michał Rusinek jako najnudniejszy człowiek świata"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "W opisie napisał kim jesteś, a ludzie głównie odpisywali: Jestem zwycięzcą."
+  },
+  {
+   "start_seconds": 52,
+   "text": "Michał Rusinek to prawdopodobnie najnudniejszy człowiek świata."
+  }
+ ]
+}

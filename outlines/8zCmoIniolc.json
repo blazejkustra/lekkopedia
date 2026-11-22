@@ -1,0 +1,152 @@
+{
+ "id": "8zCmoIniolc",
+ "title": "Potrzebowaliśmy szczerej rozmowy",
+ "date": "2025-06-11",
+ "duration": 943,
+ "summary": "Odcinek z 11 czerwca 2025 to przegląd tematów od wrocławskiego zoo, przez biokomputer z ludzkich neuronów i oszustwo Builder.ai, po wędkowanie i plac Centralny w Warszawie. Prowadzący spierają się o to, co w LSA jest radością, a co obowiązkiem, i zapowiadają stoisko Infaktu przed Pałacem Kultury. Całość kończy się reklamą robaki.pl i opowieścią o czekoladzie z owadami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Marzenia o kamperze",
+   "summary_1_sentence": "Włodek narratorsko opowiada, jak marzy o kamperze z OLX-a i co by na to powiedziała żona.",
+   "tags": [
+    "kamper",
+    "olx",
+    "intro",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Rolka wrocławskiego zoo",
+   "summary_1_sentence": "Prowadzący komentują oficjalną rolkę zoo o dokarmianiu zwierząt i żartują o pozbywaniu się zwłok.",
+   "tags": [
+    "zoo",
+    "wrocław",
+    "czarny humor",
+    "rolka"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Biokomputer CL1",
+   "summary_1_sentence": "Omawiają komputer z ludzkich neuronów na chipie krzemowym, jego cenę, koszty utrzymania i krótką żywotność komórek.",
+   "tags": [
+    "biokomputer",
+    "neurony",
+    "technologia",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Builder.ai i Just Walk Out",
+   "summary_1_sentence": "Rozmawiają o oszustwie Builder.ai, za którym stało 700 indyjskich informatyków, oraz o podobnej wpadce Amazona.",
+   "tags": [
+    "builder.ai",
+    "oszustwo",
+    "amazon",
+    "startupy",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Mail o wywiadzie z Sokołem",
+   "summary_1_sentence": "Widz miał żal, że Karol nie wspomniał o LSA w wywiadzie, co prowadzi do rozmowy o radościach i przykrych obowiązkach przy robieniu programu.",
+   "tags": [
+    "lsa",
+    "wywiad",
+    "praca",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 498,
+   "title": "Wędkowanie i karczma",
+   "summary_1_sentence": "Włodek i Karol oglądają menu karczmy z pstrągami i żartują o wędkarzach oraz podobieństwie Włodka do ryby.",
+   "tags": [
+    "wędkowanie",
+    "pstrąg",
+    "karczma",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 604,
+   "title": "Warszawa i Berlin",
+   "summary_1_sentence": "Spierają się o to, czy Warszawa jest bardziej podobna do Berlina Wschodniego, i o miasto stołeczne ogólnie.",
+   "tags": [
+    "warszawa",
+    "berlin",
+    "kraków",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 681,
+   "title": "Plac Centralny i kałuża",
+   "summary_1_sentence": "Komentują nowy plac Centralny w Warszawie i słynną sadzawkę, która według tweeta jest feature'em placu.",
+   "tags": [
+    "plac centralny",
+    "warszawa",
+    "trzaskowski",
+    "kałuża"
+   ]
+  },
+  {
+   "start_seconds": 758,
+   "title": "Stoisko Infaktu przed Pałacem Kultury",
+   "summary_1_sentence": "Włodek zapowiada szklane biuro księgowe przed Pałacem Kultury 16 czerwca i zaprasza widzów.",
+   "tags": [
+    "infakt",
+    "reklama",
+    "pałac kultury",
+    "księgowość"
+   ]
+  },
+  {
+   "start_seconds": 837,
+   "title": "Jedzenie owadów i robaki.pl",
+   "summary_1_sentence": "Rozmowa o jedzeniu robaków, historia czekolady z owadami i podziękowanie partnerowi odcinka robaki.pl.",
+   "tags": [
+    "owady",
+    "robaki.pl",
+    "czekolada",
+    "partner"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał Trzaskowski",
+  "Remigiusz Mróz",
+  "Donald Tusk",
+  "Michał Wojczuk",
+  "Sokół",
+  "Karolina",
+  "Grzesiek",
+  "Piotrek"
+ ],
+ "running_jokes": [
+  "marzenie Włodka o kamperze",
+  "zwracanie się do Włodka per wódeczku",
+  "program grozi delegalizacja w reżimowym państwie Tuska",
+  "Berlin Wschodni podobny do Warszawy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 76,
+   "text": "Stary, przecież w ogóle jak zabijesz kogoś, to jest easy. Rzucasz tygrysa na pożarcie i nie masz śladów nawet."
+  },
+  {
+   "start_seconds": 7,
+   "text": "Ale potem będę musiał jej powiedzieć, ile to będzie kosztowało. Ona powie: Buźku, ty jesteś niepoważny."
+  },
+  {
+   "start_seconds": 508,
+   "text": "Kiedy wędkuję, czuję, że żyję."
+  }
+ ]
+}

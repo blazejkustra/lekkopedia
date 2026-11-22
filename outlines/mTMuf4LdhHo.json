@@ -1,0 +1,110 @@
+{
+ "id": "mTMuf4LdhHo",
+ "title": "Serwery w twoim domu - LS #973",
+ "date": "2014-11-19",
+ "duration": 406,
+ "summary": "Prowadzący omawiają pomysł firmy Cloud&Heat, która umieszcza serwery w domach ludzi, żeby ogrzewały je za darmo. Rozmowa dotyczy bezpieczeństwa danych, potem przechodzi do mówienia wolniej dla Amerykanów, zaproszenia na Torwar i opowieści o prowadzeniu Blog Forum Gdańsk.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Serwery w domu",
+   "summary_1_sentence": "Omawiają ofertę darmowej skrzynki z serwerami, która ogrzewa dom i daje internet.",
+   "tags": [
+    "serwery",
+    "ogrzewanie",
+    "internet",
+    "cloud"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Bezpieczeństwo danych",
+   "summary_1_sentence": "Rozmawiają o szyfrowaniu, hakowaniu haseł i rozproszeniu danych na wielu dyskach.",
+   "tags": [
+    "szyfrowanie",
+    "dane",
+    "hakerzy",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Dzielenie się nadwyżkami",
+   "summary_1_sentence": "Od kompanii braci przechodzą do pomysłu, żeby ciepło i jedzenie z programów kulinarnych trafiały do potrzebujących.",
+   "tags": [
+    "kompania braci",
+    "jedzenie",
+    "marnowanie",
+    "pomysł"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Czy to się firmie opłaca",
+   "summary_1_sentence": "Wątpią w opłacalność rozwożenia skrzynek po domach i uważają Cloud&Heat za startup.",
+   "tags": [
+    "biznes",
+    "startup",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Mówienie wolniej dla Amerykanów",
+   "summary_1_sentence": "Żartują, że powinni mówić wolniej dla widzów z USA uczących się polskiego.",
+   "tags": [
+    "amerykanie",
+    "język",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Zaproszenie na Torwar",
+   "summary_1_sentence": "Zapowiadają prowadzenie imprezy 6 grudnia na Torwarze i wymieniają gości.",
+   "tags": [
+    "torwar",
+    "orange video fest",
+    "zaproszenie"
+   ]
+  },
+  {
+   "start_seconds": 326,
+   "title": "Blog Forum Gdańsk",
+   "summary_1_sentence": "Wspominają, że rok wcześniej prowadzili Blog Forum Gdańsk, i żartują z Radka Kotarskiego.",
+   "tags": [
+    "blog forum gdańsk",
+    "kotarski",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 379,
+   "title": "Stopki mailowe i antywirus",
+   "summary_1_sentence": "Kończą dygresją o stopkach w mailach, komunikatach antywirusa i drukowaniu wiadomości.",
+   "tags": [
+    "maile",
+    "stopki",
+    "antywirus",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Makłowicz",
+  "Radosław Kotarski",
+  "Martin Stankiewicz",
+  "Sylwester Wardęga",
+  "Wapniak"
+ ],
+ "running_jokes": [
+  "Radek Kotarski i jego prowadzenie imprez",
+  "żarty o drukowaniu maili"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 379,
+   "text": "Drukuję maile, to jest moje ulubione hobby."
+  }
+ ]
+}

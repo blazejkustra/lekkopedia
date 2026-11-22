@@ -1,0 +1,83 @@
+{
+ "id": "wagsMjEw54s",
+ "title": "Co daje szczęście? - Lekko Stronniczy #1024",
+ "date": "2019-09-05",
+ "duration": 625,
+ "summary": "Odcinek o tym, co daje szczęście. Prowadzący komentują badanie rzekomo najszczęśliwszego człowieka na świecie, rady o medytacji i morsowaniu, a na koniec dyskutują, jak definiować szczęście i dlaczego ciągłe szukanie go bywa błędem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Zapowiedź odcinka o szczęściu i poprawianiu humoru.",
+   "tags": [
+    "wstęp",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Najszczęśliwszy człowiek na świecie",
+   "summary_1_sentence": "Omówienie badań naukowców nad mózgiem człowieka uznanego za najszczęśliwszego.",
+   "tags": [
+    "badania",
+    "mózg",
+    "szczęście"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Medytacja i toksyny mentalne",
+   "summary_1_sentence": "Rady, by szukać szczęścia w sobie i pozbywać się nienawiści.",
+   "tags": [
+    "medytacja",
+    "emocje",
+    "rady"
+   ]
+  },
+  {
+   "start_seconds": 306,
+   "title": "Siedzenie w lodzie",
+   "summary_1_sentence": "Historia człowieka, który spędził godzinę w lodowatej wodzie i wspinał się w szortach.",
+   "tags": [
+    "lód",
+    "rekord",
+    "hartowanie"
+   ]
+  },
+  {
+   "start_seconds": 387,
+   "title": "Mail o gitarze",
+   "summary_1_sentence": "Odpowiedź na pytanie widza i opowieść o gitarze kupionej na Allegro.",
+   "tags": [
+    "mail",
+    "gitara",
+    "allegro"
+   ]
+  },
+  {
+   "start_seconds": 478,
+   "title": "Czym jest szczęście",
+   "summary_1_sentence": "Rozmowa o definicji szczęścia i o coachach, którzy narzucają własną wersję.",
+   "tags": [
+    "definicja",
+    "coaching",
+    "guru",
+    "życie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Łukasz"
+ ],
+ "running_jokes": [
+  "Gitara kupiona na Allegro"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 583,
+   "text": "Najłatwiejszą drogą do bycia nieszczęśliwym jest zadawanie sobie ciągle pytania, czy jestem szczęśliwy."
+  }
+ ]
+}

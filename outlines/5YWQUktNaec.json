@@ -1,0 +1,132 @@
+{
+ "id": "5YWQUktNaec",
+ "title": "Już po nas",
+ "date": "2025-06-26",
+ "duration": 987,
+ "summary": "Odcinek zaczyna się od badania o tym, że używanie LLM-ów osłabia zdolności poznawcze, a potem prowadzący przechodzą do badania o depolaryzacji faktami i do historii Gazety Wyborczej. Włodek i Karol testują też ChatGPT, w tym jego personalizację. Na końcu rozmawiają o multitaskingu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czy LLM-y ogłupiają?",
+   "summary_1_sentence": "Omawiają badanie z EEG o słabnących zdolnościach poznawczych użytkowników LLM i zastanawiają się, czy to prawdziwy wniosek.",
+   "tags": [
+    "llm",
+    "chatgpt",
+    "badania",
+    "eeg",
+    "kreatywność"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Remigiusz Mróz i pisanie z AI",
+   "summary_1_sentence": "Żartobliwa teoria, że Remigiusz Mróz pisze książki czatem GPT, mimo że część z nich powstała dużo wcześniej.",
+   "tags": [
+    "remigiusz mróz",
+    "pisarze",
+    "teoria spiskowa",
+    "chatgpt"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Włodek pyta czat o silniki do T6",
+   "summary_1_sentence": "Karol ujawnia, że Włodek pytał ChatGPT o niezawodność silników i chip tuning jeszcze przed zakupem kampera.",
+   "tags": [
+    "chatgpt",
+    "włodek",
+    "silnik",
+    "kamper",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Badanie o polaryzacji i faktach",
+   "summary_1_sentence": "Omawiają eksperyment, w którym rzetelne fakty łagodziły poglądy uczestników, i zastanawiają się, dlaczego media mimo to polaryzują.",
+   "tags": [
+    "polaryzacja",
+    "badania",
+    "media",
+    "fakty",
+    "kliki"
+   ]
+  },
+  {
+   "start_seconds": 470,
+   "title": "Wzloty i upadki Gazety Wyborczej",
+   "summary_1_sentence": "Wracają do lat 90., kiedy Wyborcza była liderem rynku, i do tego, jak potem straciła nakład i zaufanie.",
+   "tags": [
+    "gazeta wyborcza",
+    "prasa",
+    "lata 90",
+    "nakłady",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 625,
+   "title": "ChatGPT myli prezydenta elekta",
+   "summary_1_sentence": "Czat pomylił, kto wygrał wybory prezydenckie, a prowadzący zwracają uwagę na jego sztuczny, udawany ton.",
+   "tags": [
+    "chatgpt",
+    "wybory",
+    "głos",
+    "pomyłka"
+   ]
+  },
+  {
+   "start_seconds": 677,
+   "title": "Personalizacja ChatGPT i autoportret Włodka",
+   "summary_1_sentence": "Włodek wpisuje czatowi opis siebie, a Karol wytyka mu zmyślenia o wzroście i stylu życia.",
+   "tags": [
+    "chatgpt",
+    "personalizacja",
+    "kamper",
+    "żarty",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 832,
+   "title": "Okienko YouTube i mit multitaskingu",
+   "summary_1_sentence": "Z małego okienka YouTube przechodzą do TikToka o tym, że mózg nie wykonuje wielu zadań naraz, tylko szybko przełącza uwagę.",
+   "tags": [
+    "multitasking",
+    "koncentracja",
+    "tiktok",
+    "muzyka",
+    "mózg"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Remigiusz Mróz",
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Roman Giertych",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Włodek i kamper (chip tuning, silnik T6)",
+  "wódeczek jako przezwisko",
+  "ChatGPT mówiący jak robot albo zbyt ludzko",
+  "Karol i jego Warszawa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Używanie llmów ogłupia. Byli w totalnym szoku."
+  },
+  {
+   "start_seconds": 730,
+   "text": "Jak mamy AI popchnąć do przodu, jeżeli będziemy kłamać? Wsad musi być też prawdziwy."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Jestem średniego wzrostu. Lekko przygarbionym piwniczakiem."
+  }
+ ]
+}

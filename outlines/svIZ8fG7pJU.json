@@ -1,0 +1,86 @@
+{
+ "id": "svIZ8fG7pJU",
+ "title": "Dziecko Pterodaktyl - LS #205",
+ "date": "2011-12-09",
+ "duration": 360,
+ "summary": "Piątkowy odcinek świąteczny, w którym prowadzący omawiają Stanisława Burzyńskiego i jego lek na raka, a potem becikowe obcinane do tysiąca złotych. Pojawia się też reklama programu o plotkach na Orange.pl i żart o dziecku pterodaktylu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Drugie podejście do odcinka",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek od nowa, bo za pierwszym razem Karol nie włączył mikrofonu.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "facebook",
+    "świąteczny"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Burzyński i lek na raka",
+   "summary_1_sentence": "Rozmawiają o polskim lekarzu z USA Stanisławie Burzyńskim i o tym, że lek bez patentu nie interesuje koncernów farmaceutycznych.",
+   "tags": [
+    "burzyński",
+    "rak",
+    "farmacja",
+    "patent"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Program na Orange.pl",
+   "summary_1_sentence": "Reklamują nowy program o plotkach na Orange.pl.",
+   "tags": [
+    "orange",
+    "reklama",
+    "plotki",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Becikowe obcięte do tysiąca złotych",
+   "summary_1_sentence": "Donald Tusk ogłosił obcięcie becikowego dla osób zarabiających powyżej 85 tysięcy rocznie, a prowadzący komentują tę zasiłkową kpinę.",
+   "tags": [
+    "becikowe",
+    "tusk",
+    "dzieci",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Zakończenie z pterodaktylem",
+   "summary_1_sentence": "Wątek dziecka pterodaktyla kończy odcinek żartem o oszuście i hochsztaplerze.",
+   "tags": [
+    "pterodaktyl",
+    "żarty",
+    "zakończenie",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Stanisław Burzyński",
+  "Donald Tusk"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "Proszę pana",
+  "dziecko pterodaktyl",
+  "reklama Orange"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 85,
+   "text": "Ta substancja jest tak oczywista i tak prosta, że jeżeli nie będzie opatentowana, nikt na niej nie zarobi."
+  },
+  {
+   "start_seconds": 313,
+   "text": "Pterodaktyla pan urodził."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "EKrJsZhqMXs",
+ "title": "Pisanie na klawiaturze - LS #983",
+ "date": "2014-12-03",
+ "duration": 315,
+ "summary": "Prowadzący omawiają fińską reformę, która wprowadza naukę pisania na klawiaturze zamiast kaligrafii, i wspominają Turbo Pascala z lekcji informatyki. Rozważają, czy zmiana oznacza postęp, dyskutują o książkach i e-bookach, a na koniec żartują o religii w szkołach i poradnikach Mateusza Grzesiaka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp o pisaniu na klawiaturze",
+   "summary_1_sentence": "Krótkie otwarcie tematu nauki pisania na komputerze.",
+   "tags": [
+    "klawiatura",
+    "wstęp",
+    "komputer"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Reforma w Finlandii",
+   "summary_1_sentence": "W 2016 roku dzieci mają uczyć się pisania na klawiaturze zamiast kaligrafii.",
+   "tags": [
+    "finlandia",
+    "szkoła",
+    "kaligrafia"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Turbo Pascal w liceum",
+   "summary_1_sentence": "Wspomnienie przestarzałego systemu nauczania informatyki.",
+   "tags": [
+    "turbo pascal",
+    "informatyka",
+    "liceum"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Mama Du i dzieci",
+   "summary_1_sentence": "Anegdota o koszulce z blogu parentingowego i żarty o przygotowaniu do ojcostwa.",
+   "tags": [
+    "mama du",
+    "blog",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Pismo ręczne a mózg",
+   "summary_1_sentence": "Prowadzący zgadzają się, że rzadko piszą ręcznie, ale zwracają uwagę na wartość pisania dla mózgu.",
+   "tags": [
+    "pismo odręczne",
+    "mózg",
+    "kreatywność"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Książki i e-booki",
+   "summary_1_sentence": "Wizja zastępowania papieru tabletami i dylemat podpisów na e-bookach.",
+   "tags": [
+    "książki",
+    "e-booki",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Co znaczy iść naprzód",
+   "summary_1_sentence": "Refleksja, że zmiana nie zawsze oznacza ulepszenie, i żarty o religii w fińskich szkołach.",
+   "tags": [
+    "postęp",
+    "religia",
+    "finlandia"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Mateusz Grzesiak",
+   "summary_1_sentence": "Ironiczne polecenie lektur z filmu Grzesiaka o drodze do sukcesu.",
+   "tags": [
+    "grzesiak",
+    "książki",
+    "motywacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz Grzesiak",
+  "Ania Mucha"
+ ],
+ "running_jokes": [
+  "Standardowe pytanie, kiedy to wprowadzą w Polsce",
+  "Mateusz Grzesiak i jego lektury"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 80,
+   "text": "U nas w szkole jest Turbo Pascal i pan od informatyki umie tylko Turbo Pascala."
+  },
+  {
+   "start_seconds": 183,
+   "text": "To, że coś się zmienia i idzie w pewnym kierunku, nie znaczy, że to jest naprzód."
+  }
+ ]
+}

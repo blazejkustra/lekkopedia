@@ -1,0 +1,126 @@
+{
+ "id": "_NTbxW1EdB0",
+ "title": "Audycja 'Sztuki Wyzwolone' w Radiofonii z 15.10.2012 - Lekko Stronniczy",
+ "date": "2012-10-16",
+ "duration": 1963,
+ "summary": "Karol Paciorek i Włodek Markowicz są gośćmi krakowskiej audycji \"Sztuki Wyzwolone\" w Radiofonii, prowadzonej przez Ewę Rewieńską. Opowiadają, czym jest ich codzienny program, jak się poznali, jak wygląda życie internetowych twórców i dlaczego robią lekkie, niepoważne treści.",
+ "topics": [
+  {
+   "start_seconds": 83,
+   "title": "Czym jest podcast",
+   "summary_1_sentence": "Prowadzący tłumaczą, dlaczego zrezygnowali z nazwy podcast, i definiują go jako serię audio lub wideo nadawaną w internecie.",
+   "tags": [
+    "podcast",
+    "definicje",
+    "internet",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Blog, ekshibicjonizm i format programu",
+   "summary_1_sentence": "Rozmowa o tym, czy twórcy internetowi się obnażają, oraz o 426 pięciominutowych odcinkach nadawanych codziennie o 18:00.",
+   "tags": [
+    "blog",
+    "ekshibicjonizm",
+    "format programu",
+    "odcinki"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Reklamodawcy i product placement",
+   "summary_1_sentence": "Goście opowiadają o propozycjach reklamowych, odrzucaniu głupich ofert i zabawie w domniemany sponsoring wody czy ubrań w odcinkach.",
+   "tags": [
+    "reklama",
+    "sponsoring",
+    "product placement",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 638,
+   "title": "Jak Karol i Włodek się poznali",
+   "summary_1_sentence": "Karol został zaproszony do programu o fotografii, a po zakończeniu poprzednich formatów obaj postanowili robić codzienny program.",
+   "tags": [
+    "początki",
+    "fotografia",
+    "studia",
+    "współpraca"
+   ]
+  },
+  {
+   "start_seconds": 954,
+   "title": "Blog Forum Gdańsk i blogerzy",
+   "summary_1_sentence": "Opis corocznej imprezy blogerów, rozmowy o pieniądzach w blogosferze oraz o dawnej wojnie blogera z dziennikarzem.",
+   "tags": [
+    "blog forum",
+    "Gdańsk",
+    "blogerzy",
+    "dziennikarstwo"
+   ]
+  },
+  {
+   "start_seconds": 1217,
+   "title": "Rozpoznawalność i hejt",
+   "summary_1_sentence": "Prowadzący opowiadają o autografach, zdjęciach z widzami i o tym, jak radzą sobie z negatywnymi komentarzami.",
+   "tags": [
+    "sława",
+    "hejt",
+    "komentarze",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 1481,
+   "title": "Program 20m2 Łukasza",
+   "summary_1_sentence": "Dyskusja o formule programu z gwiazdami w małym mieszkaniu i o tym, czy służy on głównie autopromocji.",
+   "tags": [
+    "20m2",
+    "autopromocja",
+    "wywiady",
+    "gwiazdy"
+   ]
+  },
+  {
+   "start_seconds": 1667,
+   "title": "Dlaczego niepoważne tematy",
+   "summary_1_sentence": "Goście odpowiadają na zarzut, że nie zajmują się poważnymi sprawami, i bronią robienia dobrze rzeczy niepoważnych oraz rozmawiają o granicach humoru.",
+   "tags": [
+    "humor",
+    "polityka",
+    "granice żartu",
+    "rozrywka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ewa Rewieńska",
+  "Patryk Gruszewski",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Tomasz Machała",
+  "Patrycja Kazadi",
+  "Doda",
+  "Łukasz (20m2 Łukasza)",
+  "Grażyna Żarko"
+ ],
+ "running_jokes": [
+  "Nazwa programu pochodzi \"z przypadku\"",
+  "Żartobliwe udawanie, że ktoś płaci im za product placement wody i ubrań"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 238,
+   "text": "My robimy od poniedziałku do piątku program około pięciominutowy, zawsze o 18:00."
+  },
+  {
+   "start_seconds": 1164,
+   "text": "Bloger nie musi być bezstronny, nie musi być obiektywny."
+  },
+  {
+   "start_seconds": 1775,
+   "text": "Rzeczy niepoważne trzeba też robić dobrze, bo inaczej nie byłoby rzeczy niepoważnych."
+  }
+ ]
+}

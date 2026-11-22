@@ -1,0 +1,94 @@
+{
+ "id": "HBTccyBV-t0",
+ "title": "Hackowanie Tibii - LS #511",
+ "date": "2013-02-11",
+ "duration": 387,
+ "summary": "W poniedziałkowym odcinku prowadzący opisują preparat Ultra Ever Dry, po którym spływa woda, i żartują o Gollumie na plakacie w toalecie Karola. Dalej mowa o dzieciach hakujących gry takie jak Tibia, sprzedaży kont i przedmiotów oraz o kradzieży w grach. Włodek wspomina, jak sam zarobił i stracił konto.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Poniedziałkowe powitanie",
+   "summary_1_sentence": "Żartobliwy wstęp o poniedziałku, który uderza w twarz.",
+   "tags": [
+    "poniedziałek",
+    "intro",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 32,
+   "title": "Ultra Ever Dry",
+   "summary_1_sentence": "Preparat z nanotechnologii sprawia, że pokryte nim rzeczy się nie moczą, i można go już kupić.",
+   "tags": [
+    "nanotechnologia",
+    "ultra ever dry",
+    "woda",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Gollum w toalecie",
+   "summary_1_sentence": "Włodek opowiada, jak trudno się zrelaksować w toalecie Karola z Gollumem patrzącym z plakatu.",
+   "tags": [
+    "gollum",
+    "toaleta",
+    "plakat",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Dzieci hakują Tibię",
+   "summary_1_sentence": "Jedenastolatkowie piszą programy do generowania złota, w które wbudowują trojany kradnące loginy.",
+   "tags": [
+    "tibia",
+    "hakowanie",
+    "gry",
+    "trojan"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Sprzedaż przedmiotów i kont",
+   "summary_1_sentence": "Prowadzący wyjaśniają, jak w grach sprzedaje się artefakty i całe postacie za prawdziwe pieniądze.",
+   "tags": [
+    "gry",
+    "konta",
+    "allegro",
+    "artefakty"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Kradzież w grze to kradzież",
+   "summary_1_sentence": "Włodek wspomina zarobki na grze i ukradzione konto z przedmiotami wartymi prawie 400 zł.",
+   "tags": [
+    "kradzież",
+    "gry",
+    "wspomnienia",
+    "konto"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Gollum"
+ ],
+ "running_jokes": [
+  "Ty jesteś głupi",
+  "Karol z Gollumem w toalecie",
+  "Karol uprawiający krowy w Tibii"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 62,
+   "text": "Jakbym ci powiedział, że jesteś głupi, Karol się tym nie przejmuje, po nim to spływa."
+  },
+  {
+   "start_seconds": 217,
+   "text": "Przecież ja tam uprawiam krowy."
+  }
+ ]
+}

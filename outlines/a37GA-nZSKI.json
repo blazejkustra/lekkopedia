@@ -1,0 +1,126 @@
+{
+ "id": "a37GA-nZSKI",
+ "title": "Wreszcie mikrofony są dobrze ustawione - Lekko Stronniczy 1540",
+ "date": "2021-08-27",
+ "duration": 1039,
+ "summary": "Odcinek zaczyna się cytatem o rowerzystach jako zagrożeniu dla gospodarki i filmem ze skoku samochodu przez rondo w Nowej Soli. Prowadzący wracają do Arrinery Husarii i dopłat do aut elektrycznych, a potem do Ikera Casillasa walczącego z pożarami. Kończą mailami widzów i żartem o przerwie po dwunastym odcinku.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Rowerzysta jako katastrofa dla gospodarki",
+   "summary_1_sentence": "Karol czyta cytat, według którego rowerzysta szkodzi gospodarce, bo nie kupuje aut, paliwa ani usług medycznych.",
+   "tags": [
+    "rower",
+    "ekonomia",
+    "cytat",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Skok przez rondo w Nowej Soli",
+   "summary_1_sentence": "Oglądają nagranie samochodu, który z dużą prędkością wyleciał w powietrze na rondzie, i porównują je z wcześniejszym podobnym przypadkiem.",
+   "tags": [
+    "rondo",
+    "Nowa Sól",
+    "wypadek",
+    "kierowca",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Arrinera Husaria i polskie projekty",
+   "summary_1_sentence": "Wracają do specyfikacji i problemów spółki Arrinera, a przy okazji wspominają elektrownię w Ostrołęce, na którą poszło półtora miliarda złotych.",
+   "tags": [
+    "Arrinera",
+    "supersamochód",
+    "Ostrołęka",
+    "Polska",
+    "akcje"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Dopłaty do aut i przywileje elektryków",
+   "summary_1_sentence": "Omawiają dopłaty do samochodów elektrycznych, limity amortyzacyjne i przywileje takie jak buspasy czy parkowanie.",
+   "tags": [
+    "auta elektryczne",
+    "dopłaty",
+    "buspasy",
+    "podatki"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Iker Casillas i pożary w Hiszpanii",
+   "summary_1_sentence": "Rozmawiają o bramkarzu Ikerze Casillasie, który pomaga gasić pożary, i o tym, jak walczy się z ogniem.",
+   "tags": [
+    "Iker Casillas",
+    "pożary",
+    "Hiszpania",
+    "wolontariusze",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 766,
+   "title": "Film z pożaru i przyczyny pożarów",
+   "summary_1_sentence": "Oglądają nagranie szybko rozprzestrzeniającego się ognia i zastanawiają się, co zapala lasy.",
+   "tags": [
+    "pożar",
+    "film",
+    "przyroda",
+    "burza",
+    "niedopałek"
+   ]
+  },
+  {
+   "start_seconds": 925,
+   "title": "Maile widzów i Rick i Morty",
+   "summary_1_sentence": "Czytają mail Kacpra o polskiej wersji Ricka i Mortiego oraz o nagraniu z Jeleniej Góry.",
+   "tags": [
+    "mail od widza",
+    "Rick i Morty",
+    "dubbing",
+    "Easter egg"
+   ]
+  },
+  {
+   "start_seconds": 1003,
+   "title": "Zapowiedź przerwy po dwunastym odcinku",
+   "summary_1_sentence": "Żartują, że po dwunastym odcinku z rzędu muszą zrobić przerwę, i żegnają się.",
+   "tags": [
+    "zakończenie",
+    "przerwa",
+    "odcinki",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Iker Casillas",
+  "Kacper"
+ ],
+ "running_jokes": [
+  "Arrinera Husaria jako polski supersamochód, który nie powstanie",
+  "Skok przez rondo porównywany do wcześniejszych przypadków",
+  "Żarty o zmęczeniu po dwunastym odcinku z rzędu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Rowerzysta to katastrofa dla gospodarki."
+  },
+  {
+   "start_seconds": 528,
+   "text": "Niech mi ktoś napisze w komentarzu, kto realnie uważa, że się uda."
+  },
+  {
+   "start_seconds": 1003,
+   "text": "Po dwunastym odcinku najlepiej żebyśmy sobie zrobili przerwę."
+  }
+ ]
+}

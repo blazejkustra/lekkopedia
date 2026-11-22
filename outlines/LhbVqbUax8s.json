@@ -1,0 +1,105 @@
+{
+ "id": "LhbVqbUax8s",
+ "title": "Łatwo zdobyć doktorat na UW - LS #945",
+ "date": "2014-10-10",
+ "duration": 351,
+ "summary": "W odcinku bez Karola prowadzi Włodek z gościem, żartobliwym kuzynem z Niemiec o imieniu Hans. Główny temat to doktorat Marka Goliszewskiego z Uniwersytetu Warszawskiego, który studenci publicznie przeczytali przez megafon z powodu niskiej jakości pracy.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Hans, kuzyn z Niemiec",
+   "summary_1_sentence": "Włodek przedstawia gościa Hansa z Berlina, który pracuje jako fryzjer, i żartuje z jego polszczyzny.",
+   "tags": [
+    "hans",
+    "humor",
+    "niemcy",
+    "fryzjer"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Doktorat Marka Goliszewskiego",
+   "summary_1_sentence": "Biznesmen i prezes Business Centre Club obronił na UW doktorat liczący około 50 stron z bardzo skromną bibliografią.",
+   "tags": [
+    "doktorat",
+    "uw",
+    "goliszewski",
+    "obrona"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Studenci czytają doktorat przez megafon",
+   "summary_1_sentence": "Studenci wyszli na kampus i publicznie czytali pracę, a służby porządkowe próbowały ich odsunąć.",
+   "tags": [
+    "studenci",
+    "protest",
+    "megafon",
+    "kampus"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Wymagania wobec doktorantów",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy doktorat nie stał się dla niektórych tylko sprawą prestiżu.",
+   "tags": [
+    "doktorat",
+    "prestiż",
+    "wyż demograficzny",
+    "wymagania"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Różnice między uczelniami",
+   "summary_1_sentence": "Żartują o rankingach UEK i UJ i o tym, czy doktorat z gorszej uczelni jest mniej wart.",
+   "tags": [
+    "uek",
+    "uj",
+    "ranking",
+    "uczelnie"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Stare uczelnie i traktowanie studentów",
+   "summary_1_sentence": "Uważają, że wiele poważnych uczelni nadal traktuje studentów jak petentów, a nie partnerów do dyskusji.",
+   "tags": [
+    "uczelnie",
+    "studenci",
+    "lata 80",
+    "system"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Powrót do Hansa i zakończenie",
+   "summary_1_sentence": "Odcinek kończy się żartami z niemieckiego akcentu Hansa.",
+   "tags": [
+    "hans",
+    "humor",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Hans",
+  "Marek Goliszewski"
+ ],
+ "running_jokes": [
+  "Hans, kuzyn Karola z Niemiec, który tylko dobrze wygląda",
+  "Hans mówi \"Good\" i łamaną polszczyzną"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 64,
+   "text": "Ty będziesz tutaj stał i dobrze wyglądał, a ja będę opowiadał."
+  },
+  {
+   "start_seconds": 142,
+   "text": "Jak na doktorat to na pewno nie jest za dużo, jak na pracę licencjacką jest za dużo."
+  }
+ ]
+}

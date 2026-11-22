@@ -1,0 +1,108 @@
+{
+ "id": "lYEk6DnbXpc",
+ "title": "Dubstep - LS #184",
+ "date": "2011-11-10",
+ "duration": 346,
+ "summary": "Czwartkowy odcinek o studentach, pracy i Facebooku w firmie, z żartami o hiphopowcach w szerokich spodniach. W drugiej części prowadzący komentują koszulki polskich piłkarzy bez orła i parodiują program Dlaczego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Początek odcinka",
+   "summary_1_sentence": "Luźny wstęp z żartem o spotkaniu w barze i zaproszeniem do lekko stronniczego.",
+   "tags": [
+    "powitanie",
+    "żart",
+    "bar",
+    "czwartek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Studenci i stereotypy",
+   "summary_1_sentence": "Grupa na Facebooku dla studentów i żarty o stereotypowym hiphopowcu.",
+   "tags": [
+    "studenci",
+    "pani kasia",
+    "hip hop",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Facebook w pracy",
+   "summary_1_sentence": "Omawiają, że młodzi chcą mieć w pracy dostęp do Facebooka.",
+   "tags": [
+    "praca",
+    "Facebook",
+    "młodzi",
+    "rozmowa kwalifikacyjna"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Szerokie spodnie i magazyn",
+   "summary_1_sentence": "Żarty o hiphopowcach w magazynie, wynoszących rzeczy w szerokich spodniach.",
+   "tags": [
+    "magazyn",
+    "hip hop",
+    "spodnie",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Koszulki bez orzełka",
+   "summary_1_sentence": "Reprezentacyjne koszulki piłkarzy nie będą miały orła i recyklingowanych butelek w Nike.",
+   "tags": [
+    "piłka nożna",
+    "koszulki",
+    "orzełek",
+    "Nike"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Skecz Dlaczego i PZPN",
+   "summary_1_sentence": "Parodia programu Dlaczego z gościem odpowiadającym tylko właśnie dlatego i dyskusja o PZPN.",
+   "tags": [
+    "Dlaczego",
+    "PZPN",
+    "skecz",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Wywiad z piłkarzem",
+   "summary_1_sentence": "Skecz o piłkarzu grającym bez orzełka, podaniach do Piszczka i Lewandowskiego.",
+   "tags": [
+    "piłkarz",
+    "Lewandowski",
+    "Piszczek",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Monika Olejnik",
+  "Lewandowski",
+  "Piszczek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Żarty z hiphopowców w szerokich spodniach",
+  "Skecze piłkarskie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 109,
+   "text": "Nie zatrudniaj hiphopowców, bo w tych szerokich spodniach strasznie dużo rzeczy wynoszą."
+  },
+  {
+   "start_seconds": 205,
+   "text": "Jedyną odpowiedzią, jakiej mogę udzielić, jest właśnie dlatego."
+  }
+ ]
+}

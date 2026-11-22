@@ -1,0 +1,95 @@
+{
+ "id": "mowdCIDEykg",
+ "title": "Muzyka w samochodzie  - LS #795",
+ "date": "2014-03-14",
+ "duration": 281,
+ "summary": "Prowadzący omawiają badanie wpływu muzyki na jazdę samochodem. Okazuje się, że heavy metal skłania do szybszej jazdy, a muzyka klasyczna do nierównej. Opowiadają o swoich playlistach i ogłaszają udział w akcji muzycznej.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Muzyka za kółkiem",
+   "summary_1_sentence": "Wstęp o artykule o wpływie muzyki na umiejętności prowadzenia auta.",
+   "tags": [
+    "samochód",
+    "muzyka",
+    "wstęp",
+    "norah jones"
+   ]
+  },
+  {
+   "start_seconds": 37,
+   "title": "Wspólne jazdy i playlisty",
+   "summary_1_sentence": "Prowadzący opowiadają, jak walczą o kontrolę nad playlistą w samochodzie.",
+   "tags": [
+    "playlista",
+    "kierowca",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 63,
+   "title": "Wyniki eksperymentu",
+   "summary_1_sentence": "Heavy metal przyspiesza, klasyczna rozregulowuje, a Black Eyed Peas to niebezpieczny wybór.",
+   "tags": [
+    "heavy metal",
+    "muzyka klasyczna",
+    "black eyed peas",
+    "badanie"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Najbezpieczniejsze piosenki",
+   "summary_1_sentence": "Bruno Mars, Elton John, Norah Jones i Coldplay na liście, plus wpadka z One Direction.",
+   "tags": [
+    "bruno mars",
+    "coldplay",
+    "one direction",
+    "lista"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "Smutna muzyka i diesel",
+   "summary_1_sentence": "Rozmowa o ulubionej muzyce w aucie, Stromae i rozrządzie w dieslu Włodka.",
+   "tags": [
+    "stromae",
+    "diesel",
+    "rozrząd",
+    "soundtrack"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Akcja muzyczna z Fryderykiem",
+   "summary_1_sentence": "Prowadzący informują, że są w jednym zespole z Marcinem Prokopem i Kasią Nosowską.",
+   "tags": [
+    "fryderyk",
+    "akcja",
+    "prokop",
+    "nosowska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Norah Jones",
+  "Bruno Mars",
+  "Elton John",
+  "Ray Charles",
+  "Marcin Prokop",
+  "Kasia Nosowska",
+  "Stromae"
+ ],
+ "running_jokes": [
+  "Zdjęcie z One Direction na Instagramie",
+  "Rozrząd w diesla Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 88,
+   "text": "Muzyka Black Eyed Peas nie nadaje się do niczego."
+  }
+ ]
+}

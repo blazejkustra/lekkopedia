@@ -1,0 +1,106 @@
+{
+ "id": "G_FEBbY03LI",
+ "title": "Człowiek magnes - LS #130",
+ "date": "2011-08-26",
+ "duration": 421,
+ "summary": "Odcinek zaczyna się od komentarza do Karla Lagerfelda, jego wizerunku i wypowiedzi o mężczyznach, po czym przechodzi do Salvadora Dalí i jego drzemek z łyżeczką. Dalej prowadzący omawiają sponsorowane wakacje celebrytów dla tabloidów i kończą skeczem o plotkach wokół Włodka.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Karl Lagerfeld i faceci w telewizji",
+   "summary_1_sentence": "Komentują wygląd i wypowiedzi Lagerfelda oraz modę na napięte twarze u prezenterów.",
+   "tags": [
+    "lagerfeld",
+    "moda",
+    "wygląd",
+    "celebryci"
+   ]
+  },
+  {
+   "start_seconds": 90,
+   "title": "Czy gej może być męski",
+   "summary_1_sentence": "Rozmawiają o stereotypach dotyczących męskości i orientacji.",
+   "tags": [
+    "męskość",
+    "stereotypy",
+    "geje",
+    "dyskusja"
+   ]
+  },
+  {
+   "start_seconds": 116,
+   "title": "Lagerfeld i rękawiczki",
+   "summary_1_sentence": "Żartują z cytatów Lagerfelda o brudnym świecie i parodiują jego wywiad.",
+   "tags": [
+    "lagerfeld",
+    "parodia",
+    "wywiad",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Salvador Dalí i łyżeczka",
+   "summary_1_sentence": "Opowiadają o dzieciństwie Dalego i jego sposobie na zapamiętywanie snów dzięki łyżeczce.",
+   "tags": [
+    "dalí",
+    "sztuka",
+    "sny",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Gwiazdy na sponsorowanych wakacjach",
+   "summary_1_sentence": "Kpią z tego, że tabloidy fundują celebrytom wyjazdy, by potem robić im zdjęcia.",
+   "tags": [
+    "tabloidy",
+    "celebryci",
+    "wakacje",
+    "ściema"
+   ]
+  },
+  {
+   "start_seconds": 356,
+   "title": "Plotki o córce Włodka",
+   "summary_1_sentence": "Skecz o tym, jak znajomi sprzedają prasie informację o rzekomym dziecku Włodka.",
+   "tags": [
+    "skecz",
+    "plotki",
+    "prasa",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karl Lagerfeld",
+  "Robert Kozyra",
+  "Salvador Dalí",
+  "Małgorzata Socha",
+  "Augustin Egurrola",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Kinga"
+ ],
+ "running_jokes": [
+  "Człowiek magnez",
+  "Pani Kasia na scenie",
+  "Wakacje na Kanarach",
+  "Plotki w tabloidach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 250,
+   "text": "Mówiłem, człowiek magnez. Jedz dużo magnezu, będziesz jak człowiek magnez."
+  },
+  {
+   "start_seconds": 194,
+   "text": "Wszystkie sny w jego głowie tworzyły się w ciągu pierwszych sekund faktycznego snu."
+  },
+  {
+   "start_seconds": 330,
+   "text": "Fajnie być gwiazdą, fajnie być dziećmi gwiazdy, ale lepiej jest być gwiazdą."
+  }
+ ]
+}

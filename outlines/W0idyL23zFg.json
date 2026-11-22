@@ -1,0 +1,159 @@
+{
+ "id": "W0idyL23zFg",
+ "title": "Dlaczego nie myjemy zębów?",
+ "date": "2026-09-11",
+ "duration": 881,
+ "summary": "Piątkowy odcinek zaczyna się od koszulki reprezentacji Polski z podpisem Tomasza Fornala, a potem przechodzi do szczoteczki Dysona z kamerą i statystyk o myciu zębów. Dalej prowadzący żartują z butów Chanel bez buta, komentują patologiczne balkony w Krakowie oraz rozmawiają o bosych stopach i czystości w komunikacji miejskiej.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Witamy w piątkowym odcinku",
+   "summary_1_sentence": "Wstęp z żartem o oglądaniu Donalda Tuska i zaproszeniem do Patronite.",
+   "tags": [
+    "wstęp",
+    "patronite",
+    "tusk",
+    "piątek"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Koszulka z podpisem Fornala",
+   "summary_1_sentence": "Karol pokazuje koszulkę reprezentacji z numerem 21 i podpisem Tomasza Fornala.",
+   "tags": [
+    "koszulka",
+    "fornal",
+    "reprezentacja",
+    "podpis"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Szczoteczka Dysona z AI",
+   "summary_1_sentence": "Omawiają drogą szczoteczkę Dysona z kamerą i natryskiem płynu, która ma doczyszczać zęby jak irygator.",
+   "tags": [
+    "dyson",
+    "szczoteczka",
+    "kamera",
+    "technologia",
+    "cena"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Oral-B iO i dentyści",
+   "summary_1_sentence": "Rozmowa o ich szczoteczkach Oral-B iO, wizytach u dentysty i nitkowaniu.",
+   "tags": [
+    "oral-b",
+    "dentysta",
+    "nitkowanie",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Rozmiar, cena i wersja 2.0",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy szczoteczka zmieści się w kosmetyczce i czy lepiej poczekać na drugą wersję.",
+   "tags": [
+    "cena",
+    "rozmiar",
+    "podróż",
+    "wersja 2.0"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Statystyki mycia zębów",
+   "summary_1_sentence": "Dyskutują o danych, według których ponad 40% dorosłych Polaków nie szczotkuje zębów dwa razy dziennie.",
+   "tags": [
+    "statystyki",
+    "mycie zębów",
+    "polacy",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 419,
+   "title": "Buty Chanel bez buta",
+   "summary_1_sentence": "Prowadzący żartują z najnowszych butów Chanel, które praktycznie nie mają buta, i z ich zwolenników.",
+   "tags": [
+    "chanel",
+    "moda",
+    "buty",
+    "stópkarze",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 524,
+   "title": "Patologiczne balkony w Krakowie",
+   "summary_1_sentence": "Komentują artykuł o balkonach w bloku na Prokocimiu i tłumaczą, że to właściwie portfenetry.",
+   "tags": [
+    "balkony",
+    "kraków",
+    "prokocim",
+    "architektura",
+    "portfenetr"
+   ]
+  },
+  {
+   "start_seconds": 628,
+   "title": "Bose stopy w miejscach publicznych",
+   "summary_1_sentence": "Rozmawiają o tym, że nie lubią widoku nagich stóp na siedzeniach i fotelach w miejscach publicznych.",
+   "tags": [
+    "stopy",
+    "komunikacja",
+    "kultura",
+    "plaża"
+   ]
+  },
+  {
+   "start_seconds": 784,
+   "title": "Ubrania z miasta i czysta pościel",
+   "summary_1_sentence": "Dyskutują o ludziach, którzy po powrocie z miasta od razu się przebierają i nie siadają na łóżku w zewnętrznych ubraniach.",
+   "tags": [
+    "czystość",
+    "komunikacja miejska",
+    "pościel",
+    "ubrania"
+   ]
+  },
+  {
+   "start_seconds": 835,
+   "title": "Zakończenie tygodnia",
+   "summary_1_sentence": "Prowadzący dziękują patronom, żartują z karpackiego i żegnają się na weekend.",
+   "tags": [
+    "zakończenie",
+    "patroni",
+    "weekend",
+    "piwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Donald Tusk",
+  "Tomasz Fornal",
+  "James Dyson",
+  "Margaret Qualley",
+  "Tomasz Kopyra"
+ ],
+ "running_jokes": [
+  "\"Stópkarze muszą być zachwyceni\"",
+  "Mycie zębów i nitkowanie",
+  "Dyson i jego dziwne wynalazki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 7,
+   "text": "Stary, w czasie przerwy między odcinkami oglądasz Donalda Tuska."
+  },
+  {
+   "start_seconds": 395,
+   "text": "Nie wydam dwóch koła na szczoteczkę."
+  },
+  {
+   "start_seconds": 460,
+   "text": "Uwaga, będzie żart. To są idealne buty dla Achillesa."
+  }
+ ]
+}

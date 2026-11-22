@@ -1,0 +1,88 @@
+{
+ "id": "br6XqeoO7eY",
+ "title": "Cejrowski - LS #404",
+ "date": "2012-09-13",
+ "duration": 527,
+ "summary": "Odcinek zaczyna się od żartów o burzach i działaniu strony programu, a potem omawia plany osiedla dla katolików w Warszawie. Główny wątek dotyczy Wojciecha Cejrowskiego: jego boso chodzenia i rad dotyczących obywatelskiego nieposłuszeństwa przy mandatach z fotoradarów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Burze i wstęp",
+   "summary_1_sentence": "Parodia prognozy pogody, potem powitanie widzów.",
+   "tags": [
+    "pogoda",
+    "wstęp",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Awaria strony i nowy iPhone",
+   "summary_1_sentence": "Strona programu padła, a prowadzący komentują premierę najnowszego iPhone'a i procesor A6.",
+   "tags": [
+    "awaria",
+    "iphone",
+    "strona",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Osiedle dla katolików na Bielanach",
+   "summary_1_sentence": "Rozmowa o planowanym osiedlu dla katolików i wspomnienia z bycia ministrantem.",
+   "tags": [
+    "osiedle",
+    "katolicy",
+    "warszawa",
+    "ministrant"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Cejrowski i chodzenie boso",
+   "summary_1_sentence": "Karol tłumaczy racjonalne podstawy chodzenia boso po dżungli.",
+   "tags": [
+    "cejrowski",
+    "boso",
+    "dżungla"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Cejrowski o mandatach",
+   "summary_1_sentence": "Omawiają jego pomysł zasypywania komendanta wnioskami o dokumentację po mandacie z fotoradaru.",
+   "tags": [
+    "mandat",
+    "fotoradar",
+    "biurokracja",
+    "nieposłuszeństwo"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Bigos TV i koziołki",
+   "summary_1_sentence": "Wspominają program, w którym tropiono źle ustawione fotoradary.",
+   "tags": [
+    "bigos tv",
+    "fotoradary",
+    "internet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Wojciech Cejrowski"
+ ],
+ "running_jokes": [
+  "Karol chcący jeździć na łapówkach",
+  "żarty o Cejrowskim i bosych stopach",
+  "Justyna w tle"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 502,
+   "text": "Władza nie lubi, kiedy człowiek ją kontroluje."
+  }
+ ]
+}

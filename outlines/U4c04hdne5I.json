@@ -1,0 +1,91 @@
+{
+ "id": "U4c04hdne5I",
+ "title": "Lekko Stronniczy #1001 - Wrócili",
+ "date": "2019-08-05",
+ "duration": 503,
+ "summary": "Odcinek #1001 to powrót programu. Prowadzący żartują o powodach powrotu i omawiają, jak niewielu Polaków uważa piwo za alkohol. Rozmawiają o świadomości alkoholowej, wyparciu problemu i bagatelizowaniu picia.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Powrót na ekrany",
+   "summary_1_sentence": "Żartobliwa piosenka o powrocie na YouTube i pieniądzach.",
+   "tags": [
+    "powrót",
+    "piosenka",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 42,
+   "title": "Czy piwo to alkohol",
+   "summary_1_sentence": "Zapowiedź tematu na podstawie sondażu, według którego tylko 46 procent Polaków uważa piwo za alkohol.",
+   "tags": [
+    "alkohol",
+    "piwo",
+    "sondaż"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Świadomość alkoholowa w Polsce",
+   "summary_1_sentence": "Rozmowa o tym, że część Polaków nie uważa wódki za alkohol.",
+   "tags": [
+    "alkohol",
+    "świadomość",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 229,
+   "title": "Jedno piwko i bagatelizowanie",
+   "summary_1_sentence": "Dyskusja o zdaniu jedno piwko i o tym, że bagatelizuje ono obecność alkoholu.",
+   "tags": [
+    "piwo",
+    "samochód",
+    "bagatelizowanie"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Artykuł na portalu",
+   "summary_1_sentence": "Prowadzący komentują artykuł porównujący ilość czystego alkoholu w piwie i innych trunkach.",
+   "tags": [
+    "artykuł",
+    "alkohol",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 358,
+   "title": "Wyparcie i alkoholizm",
+   "summary_1_sentence": "Rozmowa o osobach, które piją dużo i uważają, że to nie wpływa na życie.",
+   "tags": [
+    "alkoholizm",
+    "wyparcie",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 435,
+   "title": "Zakończenie odcinka",
+   "summary_1_sentence": "Krótkie podsumowanie i hasło lekko stronniczy.",
+   "tags": [
+    "outro",
+    "powrót",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Procentowe statystyki o piwie i alkoholu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 42,
+   "text": "Tylko czterdzieści sześć procent Polaków uważa piwo za alkohol."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "BoNf5KYmyPE",
+ "title": "Jąkała - LS #199",
+ "date": "2011-12-01",
+ "duration": 339,
+ "summary": "Prowadzący zapowiadają jutrzejszy, dwusetny odcinek i zajmują się zmową cenową operatorów w sprawie telewizji komórkowej oraz rankingiem miast najlepszych do życia, w którym Warszawa zajęła 84. miejsce. Na końcu odpowiadają Michałowi na pytanie, jak zagadać do starszej koleżanki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź odcinka 200",
+   "summary_1_sentence": "Intro z zapowiedzią, że jutro będzie dwusetny odcinek z nagimi kobietami i szybkimi samochodami.",
+   "tags": [
+    "intro",
+    "200 odcinek",
+    "zapowiedź",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Zmowa cenowa operatorów",
+   "summary_1_sentence": "Rozmawiają o kosztownej zmowie czterech operatorów, którzy mieli blokować małego konkurenta w przetargu na telewizję mobilną.",
+   "tags": [
+    "zmowa cenowa",
+    "operatorzy",
+    "telewizja mobilna",
+    "kara"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Ranking miast",
+   "summary_1_sentence": "Komentują ranking miast najlepszych do życia i narzekają, że Warszawa jest dopiero na 84. miejscu.",
+   "tags": [
+    "ranking",
+    "miasta",
+    "warszawa",
+    "wiedeń"
+   ]
+  },
+  {
+   "start_seconds": 269,
+   "title": "Mail Michała",
+   "summary_1_sentence": "Michał pyta, jak powiedzieć starszej o rok dziewczynie, że ją lubi, a prowadzący odgrywają scenkę z podrywem.",
+   "tags": [
+    "maile",
+    "podryw",
+    "michał",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "Michał"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "Proszę pana",
+  "żarty o 199 odcinkach",
+  "zapowiedź nagości w 200. odcinku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Lubię fizykę jak wszystko rozumiem, dlatego nie lubię fizyki."
+  },
+  {
+   "start_seconds": 4020,
+   "text": "Warszawa na 84 miejscu, jedna linia metra i Pałac Kultury w centrum."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "FIv3xtO8Hks",
+ "title": "Mamy 2 miliardy na TVP? Wywiad z psem - to jest dobry pomysł 1962 - Lekko Stronniczy",
+ "date": "2023-04-11",
+ "duration": 999,
+ "summary": "Prowadzący oglądają wywiad z psem w TVP3, rozmawiają o grze Super Farmer, bolących rękach po pompkach i o nowym kształcie matematycznym o nazwie Einstein. Odcinek kończy się mailem widza, który wspomina Włodka ze sceny na juwenaliach w 2012 roku.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Wstęp i Super Farmer",
+   "summary_1_sentence": "Rozmawiają o grze Super Farmer i jej autorze, profesorze Karolu Borsuku.",
+   "tags": [
+    "super farmer",
+    "gra",
+    "karol borsuk",
+    "matematyka"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Igor i kamper",
+   "summary_1_sentence": "Karol wypytuje Włodka o plany wyjazdu kamperem.",
+   "tags": [
+    "igor",
+    "kamper",
+    "wyjazd",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Bolące ręce i pompki",
+   "summary_1_sentence": "Włodek narzeka na ból po pompkach, które robi na nowych rączkach z Allegro.",
+   "tags": [
+    "pompki",
+    "ćwiczenia",
+    "ręce",
+    "motywacja"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Wywiad z psem w TVP3",
+   "summary_1_sentence": "Oglądają wywiad prowadzącej z owczarkiem niemieckim, który odgrywa psa z serialu Komisarz Alex.",
+   "tags": [
+    "tvp",
+    "wywiad",
+    "pies",
+    "komisarz alex"
+   ]
+  },
+  {
+   "start_seconds": 501,
+   "title": "Nowy kształt Einstein",
+   "summary_1_sentence": "Omawiają odkrycie nowego kształtu geometrycznego, który może pokryć płaszczyznę bez powtarzania wzoru.",
+   "tags": [
+    "matematyka",
+    "kształt",
+    "einstein",
+    "odkrycie"
+   ]
+  },
+  {
+   "start_seconds": 632,
+   "title": "Mail o juwenaliach 2012",
+   "summary_1_sentence": "Widz opisuje, jak Włodek ze sceny na juwenaliach Politechniki Łódzkiej wykluczył go z konkursu z bułką tartą.",
+   "tags": [
+    "juwenalia",
+    "mail",
+    "anegdota",
+    "politechnika łódzka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Borsuk",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Igor",
+  "Kazimierz Kaczor",
+  "Ewa Florczak",
+  "Anna Milewska",
+  "Grażyna Szapołowska",
+  "Szarik",
+  "Michał"
+ ],
+ "running_jokes": [
+  "Włodek mnie ze sceny",
+  "Małpy w cyrku",
+  "Matematycy czy matematycy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Kim my dla ciebie jesteśmy? Małpami w cyrku?"
+  },
+  {
+   "start_seconds": 392,
+   "text": "To jest mój stryjeczny dziadek, ojciec i Szarik wychowywali się na jednym podwórku."
+  },
+  {
+   "start_seconds": 820,
+   "text": "Włodek ze sceny zgasił mnie mówiąc, że na dzień dobry to już chyba za późno."
+  }
+ ]
+}

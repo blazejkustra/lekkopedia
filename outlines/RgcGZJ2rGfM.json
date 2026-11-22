@@ -1,0 +1,112 @@
+{
+ "id": "RgcGZJ2rGfM",
+ "title": "Ostateczny powód, żeby wyprowadzić się z Krakowa - Lekko Stronniczy 1430",
+ "date": "2021-03-26",
+ "duration": 851,
+ "summary": "Prowadzący nagrywają w Krakowie, oglądają nowy kawałek Iwana Komarenki i komentują jego teksty, po czym czytają o zmianach w kupowaniu biletów komunikacji miejskiej w Krakowie. Dalej opowiadają o kiełbasie, która po dziewięciu latach pomogła w złapaniu włamywacza, i o sumo w Ropczycach, a na końcu podsumowują tydzień.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i odcinek w Krakowie",
+   "summary_1_sentence": "Żartują na początku, wspominają o modzie w czasach pracy zdalnej i o nagrywaniu odcinka w Krakowie.",
+   "tags": [
+    "Kraków",
+    "wstęp",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Nowy kawałek Iwana Komarenki",
+   "summary_1_sentence": "Oglądają teledysk i krytykują teksty, czytając fragmenty i parodiując je dziecięcym wierszykiem.",
+   "tags": [
+    "Komarenko",
+    "muzyka",
+    "teksty",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Bilety komunikacji miejskiej w Krakowie",
+   "summary_1_sentence": "Czytają o zmianie w aplikacjach, które mają wymagać numeru taboru przy zakupie biletu.",
+   "tags": [
+    "Kraków",
+    "komunikacja",
+    "bilety",
+    "aplikacje"
+   ]
+  },
+  {
+   "start_seconds": 446,
+   "title": "Mandaty za bilet i parkowanie",
+   "summary_1_sentence": "Porównują wysokość kar za brak biletu i za złe parkowanie oraz relację między kierowcami a pasażerami.",
+   "tags": [
+    "mandaty",
+    "kierowcy",
+    "transport",
+    "kary"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Kiełbasa i DNA po dziewięciu latach",
+   "summary_1_sentence": "Opowiadają o włamywaczu z Niemiec, którego zdradził nadgryziony kawałek kiełbasy.",
+   "tags": [
+    "kiełbasa",
+    "DNA",
+    "Niemcy",
+    "włamanie"
+   ]
+  },
+  {
+   "start_seconds": 671,
+   "title": "Sumo w Ropczycach",
+   "summary_1_sentence": "Czytają od widza o mistrzostwach Polski w sumo w Ropczycach i żartują z podkarpackiej stolicy sportu.",
+   "tags": [
+    "sumo",
+    "Ropczyce",
+    "Podkarpacie",
+    "widz"
+   ]
+  },
+  {
+   "start_seconds": 723,
+   "title": "Podsumowanie tygodnia",
+   "summary_1_sentence": "Żegnają się przed weekendem, wspominają zmieniony harmonogram nagrywania i żartują z konkurencji.",
+   "tags": [
+    "podsumowanie",
+    "weekend",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Iwan Komarenko",
+  "Jacek Majchrowski",
+  "Sebastian Kowalczyk",
+  "Monika",
+  "Maciej"
+ ],
+ "running_jokes": [
+  "Ropczyce jako centrum świata",
+  "żarty z tekstów Iwana Komarenki",
+  "złośliwości pod adresem konkurencyjnego podcastu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 185,
+   "text": "Byle nam starczyło życia, byle nie zabrakło chęci, byle świat się opamiętał."
+  },
+  {
+   "start_seconds": 559,
+   "text": "Kawałek kiełbasy, dziewięć lat później DNA."
+  },
+  {
+   "start_seconds": 803,
+   "text": "Zawsze są i zawsze będą lekko stronnicze."
+  }
+ ]
+}

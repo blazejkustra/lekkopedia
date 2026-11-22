@@ -1,0 +1,102 @@
+{
+ "id": "GnJbonI7aZ0",
+ "title": "Wojewódzki i Figurski - LS #345",
+ "date": "2012-06-22",
+ "duration": 495,
+ "summary": "Prowadzący obiecują ograniczyć przeklinanie, po czym opowiadają o duńskim parku w Kopenhadze, w którym miasto legalizuje seks pod pewnymi warunkami. Główną część zajmuje spór o żarty o Ukrainkach w programie Wojewódzkiego i Figurskiego, a na koniec Włodek poleca książkę Umberta Eco.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przeklinanie w programie",
+   "summary_1_sentence": "Pani na ulicy zwróciła uwagę, że prowadzący za dużo przeklinają, więc obiecują się poprawić.",
+   "tags": [
+    "przeklinanie",
+    "widzowie",
+    "ulica",
+    "obietnica"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Seks w parku w Kopenhadze",
+   "summary_1_sentence": "Kopenhaga popiera seks w parku pod warunkiem, że robi się to cicho, poza godzinami 9:00-16:00 i po sobie się sprząta.",
+   "tags": [
+    "kopenhaga",
+    "park",
+    "seks",
+    "dania"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Aukcja maski",
+   "summary_1_sentence": "Przypomnienie, że w poniedziałek kończy się aukcja maski, a dochód trafi do domu dziecka.",
+   "tags": [
+    "maska",
+    "aukcja",
+    "dom dziecka",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Wojewódzki i Figurski a Ukraina",
+   "summary_1_sentence": "Rozmowa o żartach o Ukrainkach w radiu, o różnicy między amerykańską satyrą a polską mentalnością i o dystansie do siebie.",
+   "tags": [
+    "wojewódzki",
+    "figurski",
+    "ukraina",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 363,
+   "title": "Cmentarz w Pradze Umberta Eco",
+   "summary_1_sentence": "Włodek czyta powieść Eco, która zaczyna się od przeglądu narodowych stereotypów.",
+   "tags": [
+    "umberto eco",
+    "książka",
+    "stereotypy",
+    "literatura"
+   ]
+  },
+  {
+   "start_seconds": 440,
+   "title": "Zakończenie i ślad francuski",
+   "summary_1_sentence": "Pożegnanie widzów i dziwna scenka po francusku na końcu nagrania.",
+   "tags": [
+    "zakończenie",
+    "facebook",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba Wojewódzki",
+  "Michał Figurski",
+  "Czesław Mozil",
+  "Bartosz Węglarczyk",
+  "Umberto Eco"
+ ],
+ "running_jokes": [
+  "Maska Iron Mana",
+  "Obietnice nieprzeklinania",
+  "Absurdalne zestawy śniadaniowe w McDonaldzie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Pani powiedziała, że wszystko fajnie, tylko strasznie dużo panowie przeklinają."
+  },
+  {
+   "start_seconds": 128,
+   "text": "Seks w parku jest dozwolony, ale okaż szacunek, bo z parku korzystają również dzieci."
+  },
+  {
+   "start_seconds": 260,
+   "text": "Oni wzorują się na amerykańskich programach satyrycznych, a w Polsce mentalność jest zupełnie inna."
+  }
+ ]
+}

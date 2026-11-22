@@ -1,0 +1,91 @@
+{
+ "id": "PXUOuYZldHI",
+ "title": "Hyyy - LS #132",
+ "date": "2011-08-30",
+ "duration": 415,
+ "summary": "Prowadzący uczą widzów wymawiać ukraińskie h w słowie hrywna, a potem omawiają dziesięć złych nawyków niszczących zęby. Druga część odcinka to lista rzeczy, które robią źle faceci, i skecz z posłem opowiadającym o swoich zainteresowaniach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nauka wymowy hrywny",
+   "summary_1_sentence": "Włodek próbuje nauczyć Karola ukraińskiej głoski w słowie hrywna.",
+   "tags": [
+    "intro",
+    "język",
+    "ukraina",
+    "wymowa"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Dziesięć złych nawyków dla zębów",
+   "summary_1_sentence": "Omawiają artykuł o tym, co niszczy zęby, od obgryzania paznokci po zbyt mocne szczotkowanie.",
+   "tags": [
+    "zęby",
+    "zdrowie",
+    "nawyki",
+    "poradnik"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Grupa na Facebooku: po śmierci",
+   "summary_1_sentence": "Żartują z grupy na dziś, której hasłem jest zdenerwowanie, jeśli po śmierci nic nie będzie.",
+   "tags": [
+    "facebook",
+    "grupa na dziś",
+    "śmierć",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Co faceci robią źle",
+   "summary_1_sentence": "Wymieniają męskie przewinienia: włosy w wannie, za dużo perfum, narzekanie i śmieszne linki w pracy.",
+   "tags": [
+    "faceci",
+    "relacje",
+    "dobre rady",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Skecz z posłem",
+   "summary_1_sentence": "Parodia wywiadu z posłem, który przyznaje, że lubi patrzeć.",
+   "tags": [
+    "skecz",
+    "polityka",
+    "parodia",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Bogusław Linda",
+  "Płotek"
+ ],
+ "running_jokes": [
+  "Delikatnie i powoli",
+  "Głos prawdy jak u Bogusława Lindy",
+  "Pani Kasia jako ratunek przed Karolem",
+  "Karol przejęzyczający się przy hrywnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 50,
+   "text": "W Szczebrzeszynie chrząszcz brzmi w trzcinie."
+  },
+  {
+   "start_seconds": 132,
+   "text": "Powtórzcie za mną: delikatnie i powoli."
+  },
+  {
+   "start_seconds": 262,
+   "text": "Prawda jest zawsze niskim głosem, głosem Bogusława Lindy."
+  }
+ ]
+}

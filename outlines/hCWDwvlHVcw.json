@@ -1,0 +1,95 @@
+{
+ "id": "hCWDwvlHVcw",
+ "title": "Walę Tynki - LS #514",
+ "date": "2013-02-14",
+ "duration": 324,
+ "summary": "W walentynkowym odcinku prowadzący zapowiadają audycję z Radosławem Kotarskim i rozmawiają o wojnie InPostu z Pocztą Polską. Potem przechodzą do kumulacji w Lotto, kary dla Plusa za wprowadzające w błąd reklamy i przetargu na LTE. Na koniec Włodek opowiada o dziwnym telefonie z pizzerii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Walentynki i gość audycji",
+   "summary_1_sentence": "Zapowiedź jutrzejszej audycji z Radosławem Kotarskim i zachęta do zadawania pytań.",
+   "tags": [
+    "walentynki",
+    "kotarski",
+    "audycja",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "InPost kontra Poczta Polska",
+   "summary_1_sentence": "InPost wprowadza gwarancję doręczenia na drugi dzień, a prowadzący chwalą paczkomaty i krytykują gąbki na poczcie.",
+   "tags": [
+    "inpost",
+    "poczta polska",
+    "paczkomaty",
+    "dostawa"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Kumulacja w Lotto",
+   "summary_1_sentence": "Prowadzący żartują, że Lotto to podatek od głupoty, ale kuszące.",
+   "tags": [
+    "lotto",
+    "kumulacja",
+    "żart",
+    "hazard"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Kara dla Plusa",
+   "summary_1_sentence": "Plus dostał 4,5 miliona złotych kary za wprowadzające w błąd reklamy telefonii prepaid.",
+   "tags": [
+    "plus",
+    "kara",
+    "reklama",
+    "telefonia"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Play wygrywa przetarg na LTE",
+   "summary_1_sentence": "Play kupił cztery pasma LTE, a prowadzący zastanawiają się, skąd ma na to pieniądze.",
+   "tags": [
+    "play",
+    "lte",
+    "przetarg",
+    "telekomunikacja"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Telefon z pizzerii",
+   "summary_1_sentence": "Pracownica krakowskiej pizzerii oznajmiła w kilku zdaniach promocję i się rozłączyła.",
+   "tags": [
+    "pizzeria",
+    "telefon",
+    "promocja",
+    "anegdota"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radosław Kotarski",
+  "Michael Jordan"
+ ],
+ "running_jokes": [
+  "Co tak wcześnie jako audycja radiowa",
+  "Zmęczony głos z telefonicznych promocji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Ja kibicuję InPostowi, niech wygryzie pocztę."
+  },
+  {
+   "start_seconds": 267,
+   "text": "Dzień dobry, pizzeria. Mamy nową promocję, druga pizza gratis. Dziękuję, do widzenia."
+  }
+ ]
+}

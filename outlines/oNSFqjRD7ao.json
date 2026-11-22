@@ -1,0 +1,120 @@
+{
+ "id": "oNSFqjRD7ao",
+ "title": "Podsiadło Kotarski Podcast? Nie znamy. - Lekko Stronniczy 1401",
+ "date": "2021-02-15",
+ "duration": 978,
+ "summary": "Prowadzący żartują o podcaście Podsiadło Kotarski i o tym, że ich program ma konkurencję, po czym komentują debatę o podatku od mediów i dzwonią na zmyśloną infolinię wsparcia Lekko Stronniczego. Dalej pojawiają się korki w Zakopanem, spór o formy oboje i obaj, torba z Londynu oraz historia o imieniu Malwina i Maryla.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i duże kubki",
+   "summary_1_sentence": "Luźna pogawędka o kubkach, herbacie i przejęzyczeniach na początek.",
+   "tags": [
+    "wstęp",
+    "kubki",
+    "herbata",
+    "luz"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Podsiadło Kotarski Podcast",
+   "summary_1_sentence": "Prowadzący komentują nowy podcast Dawida Podsiadły i Radka Kotarskiego, żartując z własnych planów i z Polimatów.",
+   "tags": [
+    "podcast",
+    "podsiadło",
+    "kotarski",
+    "polimaty"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Podatek od mediów i TVP",
+   "summary_1_sentence": "Omówienie projektu opodatkowania mediów, cytat z Michała Rachonia i pomysł własnej infolinii wsparcia.",
+   "tags": [
+    "media",
+    "podatek",
+    "tvp",
+    "rachoń"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Infolinia wsparcia Lekko Stronniczego",
+   "summary_1_sentence": "Seria skeczów telefonicznych, w których rozmówcy bronią programu przed konkurencyjnym podcastem.",
+   "tags": [
+    "infolinia",
+    "skecz",
+    "telefon",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 565,
+   "title": "Korki w Zakopanem",
+   "summary_1_sentence": "Wiadomość o tłumach turystów po otwarciu stoków i komentarz do sprawy dzieci Jadwigi Emilewicz.",
+   "tags": [
+    "zakopane",
+    "korki",
+    "stoki",
+    "obostrzenia"
+   ]
+  },
+  {
+   "start_seconds": 728,
+   "title": "Oboje czy obaj",
+   "summary_1_sentence": "Spór o poprawną polszczyznę w sprawie form oboje, obaj i obie.",
+   "tags": [
+    "język polski",
+    "gramatyka",
+    "oboje",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 755,
+   "title": "Torba z Londynu i McDonald's",
+   "summary_1_sentence": "Rozmowa o prezencie w formie torby i o zamawianiu jedzenia w McDonald's.",
+   "tags": [
+    "torba",
+    "mcdonald's",
+    "reklama",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 839,
+   "title": "Malwina i Maryla",
+   "summary_1_sentence": "Czytają wpis widzki o imieniu Malwina, wątek z grupy o zaskakujących faktach i dowiadują się o imieniu Maryla.",
+   "tags": [
+    "imiona",
+    "malwina",
+    "maryla",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dawid Podsiadło",
+  "Radek Kotarski",
+  "Michał Rachoń",
+  "Jadwiga Emilewicz",
+  "Marina Łuczenko-Szczęsna",
+  "Maryla Rodowicz"
+ ],
+ "running_jokes": [
+  "Podsiadło Kotarski Podcast? Nie znamy",
+  "Infolinia wsparcia Lekko Stronniczy",
+  "Korki wreszcie się otworzyły"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 458,
+   "text": "Podsiadło Koterski podcast? To nie znam."
+  },
+  {
+   "start_seconds": 619,
+   "text": "Całe lato musiały być zamknięte, wreszcie otworzyły się korki."
+  }
+ ]
+}

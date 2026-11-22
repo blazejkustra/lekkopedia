@@ -1,0 +1,87 @@
+{
+ "id": "XwizIyX4Ecg",
+ "title": "KATASTROFA LOTNICZA - LS #751",
+ "date": "2014-01-13",
+ "duration": 247,
+ "summary": "Odcinek o katastrofie samolotu lecącego na Honolulu, w której przeżyli wszyscy pasażerowie. Prowadzący żartują o Owsiaku, WOŚP i o nagrywaniu kamerą GoPro zamiast ratowania się. Na koniec zapowiadają odcinek o płycie Bruce'a Springsteena.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kontrowersje wokół WOŚP",
+   "summary_1_sentence": "Żartobliwy wstęp o nagrodach filmowych i pomysłach, że Owsiak odwraca uwagę Polaków od prawdziwych problemów.",
+   "tags": [
+    "wośp",
+    "owsiak",
+    "woodstock",
+    "spiskowo"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Katastrofa lotnicza na Honolulu",
+   "summary_1_sentence": "Samolot z awarią silnika rozbił się w oceanie, ale wszyscy na pokładzie przeżyli.",
+   "tags": [
+    "samolot",
+    "honolulu",
+    "katastrofa",
+    "przeżycie"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "GoPro i nagranie lądowania",
+   "summary_1_sentence": "Pasażerowie nagrali na GoPro lądowanie na wodzie, a prowadzący wspominają własne wakacje z kamerą.",
+   "tags": [
+    "gopro",
+    "nagranie",
+    "lądowanie",
+    "kamera"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Puszka WOŚP w supermarkecie",
+   "summary_1_sentence": "Opowieść o sklepie, w którym nie można wyjść tą samą drogą, więc zbieraczy się unika.",
+   "tags": [
+    "puszka",
+    "supermarket",
+    "owsiak",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Springsteen i pożegnanie",
+   "summary_1_sentence": "Zapowiedź odcinka o płycie Bruce'a Springsteena i apel, by w katastrofie dbać o siebie, a nie tylko o nagrywanie.",
+   "tags": [
+    "springsteen",
+    "nagrywanie",
+    "społeczeństwo",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jurek Owsiak",
+  "Leonardo DiCaprio",
+  "Matthew McConaughey",
+  "Bruce Springsteen",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Nie daj Owsiakowi",
+  "Nagrywanie katastrofy zamiast ratowania się",
+  "Karol i Bruce Springsteen"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 210,
+   "text": "Ludzie zamiast myśleć o tym, żeby się uratować, myślą: aż nagram."
+  },
+  {
+   "start_seconds": 145,
+   "text": "Nie daj Owsiakowi."
+  }
+ ]
+}

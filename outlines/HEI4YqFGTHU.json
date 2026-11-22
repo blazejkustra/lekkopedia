@@ -1,0 +1,148 @@
+{
+ "id": "HEI4YqFGTHU",
+ "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
+ "date": "2025-09-23",
+ "duration": 840,
+ "summary": "Odcinek zaczyna się od niedopowiedzianej historii o Kacprze i od Imponderabiliów, a potem prowadzący omawiają wywiad ze Stevenem Bartlettem i wychowanie. Dalej pojawiają się rekordy (31 kufli piwa), tramwajowy mundial w Wiedniu, gry z dzieciństwa i bomboklatowe zakończenie.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Złoto, którego nie można opowiedzieć",
+   "summary_1_sentence": "Włodek skarży się, że Kacper opowiedział mu coś, czego nie wolno ujawnić w odcinku, i pojawia się żart o sejmiku.",
+   "tags": [
+    "kacper",
+    "żarty",
+    "sejmik",
+    "początek"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Imponderabilia z Michałem Sikorskim",
+   "summary_1_sentence": "Karol poleca rozmowy z Michałem Sikorskim, a Włodek dopytuje, czy to na pewno imponderabilia.",
+   "tags": [
+    "imponderabilia",
+    "michał sikorski",
+    "wywiady",
+    "kanał"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Wywiad ze Stevenem Bartlettem",
+   "summary_1_sentence": "Rozmowa o tym, jak Bartlett opowiada o życiu i religijnym wychowaniu oraz o zakazie słów w jego domu.",
+   "tags": [
+    "steven bartlett",
+    "wywiad",
+    "wychowanie",
+    "podcast"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Granica 18 lat i dojrzewanie mózgu",
+   "summary_1_sentence": "Prowadzący spierają się, czy 18 lat to sensowna granica dorosłości, skoro mózg mężczyzny dojrzewa do około 25 lat.",
+   "tags": [
+    "dorosłość",
+    "mózg",
+    "wychowanie",
+    "18 lat"
+   ]
+  },
+  {
+   "start_seconds": 253,
+   "title": "Metoda Bartletta i doktor K",
+   "summary_1_sentence": "Dyskusja o tym, czy ciekawe pytania trafiają na początek wywiadu, i o rozmowie z zupełnie nieprzygotowanym gościem.",
+   "tags": [
+    "bartlett",
+    "research",
+    "wywiady",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 356,
+   "title": "31 kufli piwa",
+   "summary_1_sentence": "Włodek opowiada o Bawarczyku, który próbował pobić rekord w niesieniu kufli piwa, ale skończył po kilkunastu metrach.",
+   "tags": [
+    "rekordy",
+    "piwo",
+    "niemcy",
+    "bawaria"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Tramwajowy mundial w Wiedniu",
+   "summary_1_sentence": "Poznańscy motorniczy zdobyli wicemistrzostwo świata w pierwszych zawodach motorniczych, a prowadzący żartują z wrocławskich wykolejeń.",
+   "tags": [
+    "tramwaje",
+    "mundial",
+    "poznań",
+    "wrocław",
+    "wiedeń"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Karmageddon i poziomy biedy",
+   "summary_1_sentence": "Od rozjeżdżania w grach przechodzą do wspomnień o konsolach, Pegasusach i różnych poziomach biedy graczy.",
+   "tags": [
+    "gry",
+    "karmageddon",
+    "pegasus",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 682,
+   "title": "Bomboklat i beta z drzwiami",
+   "summary_1_sentence": "Wygłupy z rich millionaire, BMW i otwieraniem drzwi pasażerowi.",
+   "tags": [
+    "bomboklat",
+    "bmw",
+    "żarty",
+    "wygłupy"
+   ]
+  },
+  {
+   "start_seconds": 785,
+   "title": "Patronite i pożegnanie",
+   "summary_1_sentence": "Zapraszają na Patronite i żartują o nowym progu za 5000.",
+   "tags": [
+    "patronite",
+    "pożegnanie",
+    "bomboklat"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kacper",
+  "Michał Sikorski",
+  "Steven Bartlett",
+  "Oliver Ful",
+  "Dominika Bocian",
+  "Dariusz Gaj",
+  "Janek Śpiewak"
+ ],
+ "running_jokes": [
+  "Rich millionaire / bomboklat",
+  "Wrocławskie tramwaje i wykolejenia",
+  "Prawda w Tiktoku zaklęta",
+  "Zaproszenia do Patronite"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 61,
+   "text": "Sejmik jest świętem demokracji. Wszyscy wtedy głosują poza chłopstwem, bo oni nie mogą."
+  },
+  {
+   "start_seconds": 447,
+   "text": "Poznańscy motorniczy wicemistrzami świata."
+  },
+  {
+   "start_seconds": 655,
+   "text": "Pierwszy poziom biedy był taki, że ktoś miał Komodorę czy coś."
+  }
+ ]
+}

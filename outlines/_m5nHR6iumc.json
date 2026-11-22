@@ -1,0 +1,116 @@
+{
+ "id": "_m5nHR6iumc",
+ "title": "Кефир, нет я за рулём - LS #423",
+ "date": "2012-10-10",
+ "duration": 411,
+ "summary": "Prowadzący zaczynają od żartów o największym konkurencie w internecie i sondażach, po czym omawiają rosyjskie ostrzeżenie, że po kefirze nie należy siadać za kierownicę. Dalej pojawiają się Huawei i ZTE oskarżane przez Amerykanów o szpiegostwo, dyskusja o prywatności i Google oraz zapowiedź odcinka solo.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piosenkowy początek",
+   "summary_1_sentence": "Odcinek otwierają śpiewane wygłupy o wódce i powrocie do domu.",
+   "tags": [
+    "śpiew",
+    "intro",
+    "wygłupy"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Główny konkurent i sondaże",
+   "summary_1_sentence": "Żart z porównania sondaży politycznych PiS do oglądalności konkurencji w internecie.",
+   "tags": [
+    "konkurent",
+    "sondaże",
+    "pis",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Denerwowanie się i kalorie",
+   "summary_1_sentence": "Losowy fakt, że denerwowanie się spala około 350 kalorii dziennie.",
+   "tags": [
+    "losowy fakt",
+    "kalorie",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Rosja ostrzega przed kefirem za kierownicą",
+   "summary_1_sentence": "Rosyjski inspektor sanitarny twierdzi, że osoby po kefirze są nietrzeźwe, i prowadzący sprawdzają, ile w tym prawdy.",
+   "tags": [
+    "kefir",
+    "rosja",
+    "alkohol",
+    "kierowca"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Limit alkoholu i korupcja",
+   "summary_1_sentence": "Rozmowa o zerowym limicie alkoholu w Rosji, z żartami o łapówkach i płynie do płukania ust.",
+   "tags": [
+    "limit alkoholu",
+    "korupcja",
+    "policja",
+    "płyn do płukania"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Huawei i ZTE oskarżone o szpiegostwo",
+   "summary_1_sentence": "Amerykańscy urzędnicy podejrzewają chińskie koncerny telekomunikacyjne o szpiegowanie, a prowadzący żartują o skarpetkach uciskowych.",
+   "tags": [
+    "huawei",
+    "zte",
+    "szpiegostwo",
+    "usa",
+    "chiny"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Google, prywatność i poczta",
+   "summary_1_sentence": "Spór o sceptyczne podejście do Google i o to, czyje dane zostaną sprzedane, zakończony porównaniem adresów pocztowych.",
+   "tags": [
+    "google",
+    "prywatność",
+    "gmail",
+    "poczta"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Zapowiedź odcinka solo",
+   "summary_1_sentence": "Ogłoszenie, że jutro Włodka zabraknie, i pytanie do widzów, czy chcą odcinek solo.",
+   "tags": [
+    "odcinek solo",
+    "zapowiedź",
+    "komentarze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Giennadij Oniszczenko",
+  "Jurek"
+ ],
+ "running_jokes": [
+  "bogate dzieci Instagramu",
+  "adresy e-mail Karola i Włodka",
+  "Rosja i kefir"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Osoby, które wypiły kefir, nie powinny siadać za kierownicą."
+  },
+  {
+   "start_seconds": 349,
+   "text": "Nigdy nie założę skrzynki na Gmailu."
+  }
+ ]
+}

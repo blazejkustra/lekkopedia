@@ -1,0 +1,92 @@
+{
+ "id": "ayV2pAmTsBg",
+ "title": "Wieśniaki - LS #445",
+ "date": "2012-11-09",
+ "duration": 379,
+ "summary": "Prowadzący zaczynają od Steama na Linuksa i losowego faktu o kąpaniu niemowląt w piwie. Potem rozmawiają o wieśniakach jako stanie umysłu i o różnicach między miastem a wsią. Dalej pojawiają się pijane słonie i zapowiedź konkursu Banku Millennium.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Steam na Linuksa",
+   "summary_1_sentence": "Rozmawiają o tym, że 26 gier ze Steama trafia na Linuksa, i żartują z jego stabilności.",
+   "tags": [
+    "steam",
+    "linux",
+    "gry",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Niemowlęta w piwie",
+   "summary_1_sentence": "Losowy fakt o kąpaniu niemowląt w piwie w Malezji.",
+   "tags": [
+    "random fact",
+    "malezja",
+    "piwo",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Wieśniaki: miasto kontra wieś",
+   "summary_1_sentence": "Omawiają artykuł o podziale na mieszkańców miast i wsi, uznając wieśniactwo za stan umysłu, a nie pochodzenie.",
+   "tags": [
+    "wieśniaki",
+    "wieś",
+    "miasto",
+    "stereotypy",
+    "obciach"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Pijane słonie w Afryce",
+   "summary_1_sentence": "Słonie zjadły owoce, wypiły alkohol i stratowały wioskę.",
+   "tags": [
+    "słonie",
+    "alkohol",
+    "afryka",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Sprytne słonie z dzwonkami",
+   "summary_1_sentence": "Włodek opowiada historię o słoniach, które zapychały sobie dzwonki błotem, żeby plądrować plantację.",
+   "tags": [
+    "słonie",
+    "historia",
+    "indie",
+    "inteligencja"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Konkurs Banku Millennium",
+   "summary_1_sentence": "Przypominają o reklamie promującej konkurs ze 100 000 zł do wygrania.",
+   "tags": [
+    "konkurs",
+    "millennium",
+    "reklama",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jan Pospieszalski"
+ ],
+ "running_jokes": [
+  "pijane słonie",
+  "100 000 zł z konkursu Banku Millennium",
+  "wieśniak jako stan umysłu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "Mówi się, że wieśniak to nie pochodzenie, ale stan umysłu."
+  }
+ ]
+}

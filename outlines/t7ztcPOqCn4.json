@@ -1,0 +1,118 @@
+{
+ "id": "t7ztcPOqCn4",
+ "title": "TVP Info - wysyłamy mail w obronie wolności słowa",
+ "date": "2023-11-01",
+ "duration": 691,
+ "summary": "Prowadzący nagrywają w NOSPR, komentują jego wnętrze i drewno, a potem sięgają po tematy z Krakowa, Śląska i kosmosu. W środku odcinka ogłaszają adres mailowy murem za LS, a na końcu wspominają dawny odcinek na Wszystkich Świętych i wykład człowieka z rakiem trzustki.",
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Wejście do NOSPR",
+   "summary_1_sentence": "Prowadzący zwiedzają salę i żartują, że są stworzeni do wyższych sfer.",
+   "tags": [
+    "NOSPR",
+    "Katowice",
+    "sala",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 92,
+   "title": "Z jakiego drewna jest sala",
+   "summary_1_sentence": "Zgadują, czy drewno jest dębowe, orzechowe czy brzozowe, i wiążą to z akustyką.",
+   "tags": [
+    "drewno",
+    "akustyka",
+    "brzoza",
+    "sala"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Szybka telefonu",
+   "summary_1_sentence": "Karol przeprasza za stłuczenie telefonu Włodka, który zaznacza, że pękła tylko szybka.",
+   "tags": [
+    "telefon",
+    "iPhone",
+    "przeprosiny",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 171,
+   "title": "Samochód przeniesiony przez studentów AGH",
+   "summary_1_sentence": "Czytają post o aucie na środku drogi i spekulują, jak studenci AGH mogli to zrobić.",
+   "tags": [
+    "Kraków",
+    "AGH",
+    "studenci",
+    "kebab"
+   ]
+  },
+  {
+   "start_seconds": 252,
+   "title": "Kosmiczny pawilon w Chorzowie",
+   "summary_1_sentence": "Omawiają zabytkowy pawilon, w którym pokazywano próbkę księżycowej ziemi.",
+   "tags": [
+    "Śląsk",
+    "Chorzów",
+    "pawilon",
+    "Księżyc"
+   ]
+  },
+  {
+   "start_seconds": 305,
+   "title": "Wyścig kosmiczny i Księżyc",
+   "summary_1_sentence": "Dyskutują o wyścigu USA i ZSRR oraz o tym, że wszystkie planety zmieściłyby się między Ziemią a Księżycem.",
+   "tags": [
+    "kosmos",
+    "Księżyc",
+    "ciekawostki",
+    "planety"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "Mail w obronie wolności słowa",
+   "summary_1_sentence": "Wymyślają wiadomości do TVP Info i ogłaszają adres murem za LS.",
+   "tags": [
+    "TVP Info",
+    "mail",
+    "wolność słowa",
+    "wsparcie"
+   ]
+  },
+  {
+   "start_seconds": 513,
+   "title": "Wszystkich Świętych i ostatni wykład",
+   "summary_1_sentence": "Wspominają dawny odcinek na 1 listopada i wykład pioniera wirtualnej rzeczywistości.",
+   "tags": [
+    "Wszystkich Świętych",
+    "wykład",
+    "VR",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "David Copperfield",
+  "Maciej Franta"
+ ],
+ "running_jokes": [
+  "Ja też nie wiem",
+  "mogę powiedzieć, że 500",
+  "drewno brzozowe"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 198,
+   "text": "Ilu studentów pierwszego roku AGH jest potrzebnych, żeby przenieść jednego Peugeota?"
+  },
+  {
+   "start_seconds": 487,
+   "text": "Piszcie nam wspierające wiadomości na murem za LS."
+  }
+ ]
+}

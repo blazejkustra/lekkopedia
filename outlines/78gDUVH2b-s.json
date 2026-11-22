@@ -1,0 +1,112 @@
+{
+ "id": "78gDUVH2b-s",
+ "title": "Telegazeta nadal działa! - Lekko Stronniczy 1607",
+ "date": "2021-11-30",
+ "duration": 963,
+ "summary": "Odcinek zaczyna się od Włodka w kurtce z PEWEX-u i wspomnienia telegazety, która nadal działa i ma miliony użytkowników. Prowadzący przeglądają jej ogłoszenia, a potem rozmawiają o kanapce drwala i o tym, co mikrofalówka robi z jedzeniem. W części z mailami pojawia się zamknięta knajpa Wypiekane, zdjęcie Tesli z Sydnejowa i wspomnienie o Tomku Samołyku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kurtka z PEWEX-u",
+   "summary_1_sentence": "Włodek prezentuje modę męską z początku lat 90. w postaci kurtki z wieloma kieszeniami i zamkami.",
+   "tags": [
+    "moda",
+    "lata 90",
+    "pewex",
+    "kurtka"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Telegazeta wciąż żyje",
+   "summary_1_sentence": "Prowadzący przeglądają telegazetę, w tym kalendarium, ogłoszenia towarzyskie i motoryzacyjne, i dziwią się, że w 2019 roku korzystało z niej 2,7 miliona osób.",
+   "tags": [
+    "telegazeta",
+    "ogłoszenia",
+    "nostalgia",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Kanapka drwala",
+   "summary_1_sentence": "Krótka rozmowa o powrocie kanapki drwala i o tym, dlaczego wzbudza ona tyle emocji.",
+   "tags": [
+    "jedzenie",
+    "kanapka",
+    "drwal"
+   ]
+  },
+  {
+   "start_seconds": 395,
+   "title": "Co mikrofalówka robi jedzeniu",
+   "summary_1_sentence": "Omówienie artykułu BBC o tym, że mikrofalówka sama w sobie nie szkodzi, ale problemem mogą być plastikowe opakowania i zbyt długie podgrzewanie.",
+   "tags": [
+    "mikrofalówka",
+    "zdrowie",
+    "jedzenie",
+    "plastik"
+   ]
+  },
+  {
+   "start_seconds": 631,
+   "title": "Zamknięta knajpa Wypiekane",
+   "summary_1_sentence": "Słuchacz Sławomir informuje o zamknięciu lokalu przy basenie, a prowadzący zastanawiają się, czy ich reklama miała z tym coś wspólnego.",
+   "tags": [
+    "knajpa",
+    "kraków",
+    "mail",
+    "siemacha"
+   ]
+  },
+  {
+   "start_seconds": 790,
+   "title": "Tesla spod Sydnejowa",
+   "summary_1_sentence": "Urszula przysłała zdjęcie Tesli, o której prowadzący żartują, że należy do Donalda Tuska, a potem komentują 5G i rozwój wschodniej Polski.",
+   "tags": [
+    "tusk",
+    "tesla",
+    "mail",
+    "sydnejów",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 868,
+   "title": "Tomek Samołyk na uczelni",
+   "summary_1_sentence": "Słuchacz donosi, że Tomek Samołyk wspomniał o programie podczas spotkania na uczelni, co prowadzi do żartów o twórczości Włodka i apostazji.",
+   "tags": [
+    "samołyk",
+    "mail",
+    "religia",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Nina",
+  "Karolina",
+  "Sławomir",
+  "Urszula",
+  "Donald Tusk",
+  "Tomek Samołyk"
+ ],
+ "running_jokes": [
+  "Zdrobnienie \"Włódeczek\" i zwracanie się do siebie per \"stary\"",
+  "Donald Tusk jako pirat drogowy",
+  "Sydnejowo jako zagraniczna metropolia",
+  "Włodek ma monitor, a nie telewizor"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 711,
+   "text": "Nie ma zbiegów okoliczności, są tylko znaki, nie?"
+  },
+  {
+   "start_seconds": 895,
+   "text": "Moja twórczość wpływa na ludzi, Karol."
+  }
+ ]
+}

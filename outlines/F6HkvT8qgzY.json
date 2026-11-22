@@ -1,0 +1,102 @@
+{
+ "id": "F6HkvT8qgzY",
+ "title": "Teraz to nas zaskoczyliście",
+ "date": "2024-11-21",
+ "duration": 868,
+ "summary": "Prowadzący zaczynają od legendarnego wywiadu z operatorem filmu Gdzie są flagi, a potem komentują historie o siostrach z Gorzowa, fałszywych policjantach ze Strzelec Opolskich i nieudanym napadzie na kantor. Większą część odcinka zajmuje otwieranie paczek od widzów z haftem diamentowym, witrażem, naklejkami z Bochni i rysunkami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wywiad z autorem filmu Gdzie są flagi",
+   "summary_1_sentence": "Prowadzący oglądają wypowiedź operatora, który nagrał głos ludu z 11 listopada.",
+   "tags": [
+    "gdzie są flagi",
+    "wywiad",
+    "11 listopada",
+    "operator"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Siostry z Gorzowa i Mercedes",
+   "summary_1_sentence": "Dwie kobiety upozorowały kradzież Mercedesa, nie wiedząc, że auto nie miało autocasco.",
+   "tags": [
+    "gorzów",
+    "mercedes",
+    "ubezpieczenie",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Fałszywi policjanci ze Strzelec Opolskich",
+   "summary_1_sentence": "Dwóch mężczyzn przebranych za policjantów, jeden w klapkach, okradło 20-latka i szybko wpadło.",
+   "tags": [
+    "strzelce opolskie",
+    "policja",
+    "przestępcy",
+    "klapki"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Napad młotkami na kantor",
+   "summary_1_sentence": "Dwóch sprawców uderzało młotkami w pancerną szybę kantoru, aż włączył się alarm.",
+   "tags": [
+    "kantor",
+    "napad",
+    "młotki",
+    "szyba"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Paczki od widzów",
+   "summary_1_sentence": "Karol i Włodek otwierają paczki z haftem diamentowym, witrażem z Kuro, naklejkami z Bochni, myszką z filcu i ilustracjami.",
+   "tags": [
+    "paczki",
+    "widzowie",
+    "unboxing",
+    "prezenty",
+    "witraż"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Podziękowania i konkurencja o miejsce na półce",
+   "summary_1_sentence": "Prowadzący dziękują za wszystkie prezenty i żartują o rywalizacji o miejsce na półce.",
+   "tags": [
+    "podziękowania",
+    "półka",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krystal",
+  "Kamila",
+  "Kazimierz Wielki"
+ ],
+ "running_jokes": [
+  "Gdzie są flagi",
+  "Pioneer Kuro w tle paczek",
+  "odcinek o Strzelcach Opolskich, którego nikt nie zobaczył",
+  "kawka dla gości"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Czym byłoby nasze życie w ogóle? No byłoby puste."
+  },
+  {
+   "start_seconds": 130,
+   "text": "Mówi się słabsza płeć, mówi się, że kobiety nie sikają, kobiety nie bekają."
+  },
+  {
+   "start_seconds": 806,
+   "text": "Dziękujemy wam bardzo za wszystkie paczki, za wszystkie gifty."
+  }
+ ]
+}

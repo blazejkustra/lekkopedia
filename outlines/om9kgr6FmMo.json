@@ -1,0 +1,118 @@
+{
+ "id": "om9kgr6FmMo",
+ "title": "DEEPFAKE: Poznałbyś, czy nagranie jest prawdziwe? - Lekko Stronniczy 1545",
+ "date": "2021-09-03",
+ "duration": 922,
+ "summary": "Prowadzący zaczynają od żartów o reasumpcji głosowania i historii pastora z Zambii, który kazał się pogrzebać żywcem, żeby zmartwychwstać. Główny temat to deepfake, czyli technologia podmieniania twarzy w nagraniach, na przykładzie rosyjskiej reklamy operatora Megafon z cyfrowym Brucem Willisem. W dalszej części rozmawiają o hulajnodze jadącej 100 km/h, Arrinerze Husarii, Bitcoinie i cyfrowym juanie z terminem ważności.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Reasumpcja głosowania i żarty na start",
+   "summary_1_sentence": "Prowadzący żartują z reasumpcji głosowania, ustalają, kiedy przenieść obrady, i opowiadają dowcip o mandacie.",
+   "tags": [
+    "reasumpcja",
+    "żarty",
+    "intro",
+    "mandat"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Pastor pogrzebany żywcem",
+   "summary_1_sentence": "22-letni pastor James Sakara chciał udowodnić, że potrafi zmartwychwstać, i kazał kolegom pogrzebać się żywcem, co skończyło się jego śmiercią.",
+   "tags": [
+    "pastor",
+    "Zambia",
+    "religia",
+    "zmartwychwstanie",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Deepfake i Bruce Willis w reklamie",
+   "summary_1_sentence": "Włodek tłumaczy, czym jest deepfake, a prowadzący oglądają reklamę rosyjskiego operatora Megafon z cyfrowo odtworzonym Brucem Willisem.",
+   "tags": [
+    "deepfake",
+    "Bruce Willis",
+    "reklama",
+    "technologia",
+    "Megafon"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Jak odróżnić prawdę od fałszu",
+   "summary_1_sentence": "Rozmawiają o tym, że człowiek nie ma czasu ani zdolności, by za każdym razem sprawdzać, czy oglądane nagranie jest prawdziwe.",
+   "tags": [
+    "dezinformacja",
+    "media",
+    "technologia",
+    "zaufanie"
+   ]
+  },
+  {
+   "start_seconds": 613,
+   "title": "Hulajnoga elektryczna 100 km/h",
+   "summary_1_sentence": "Omawiają nagranie z hulajnogą jadącą około 100 km/h i mandat dla kierowcy, rozdzielając ryzyko dla siebie od ryzyka dla innych uczestników ruchu.",
+   "tags": [
+    "hulajnoga",
+    "mandat",
+    "prędkość",
+    "ruch drogowy"
+   ]
+  },
+  {
+   "start_seconds": 718,
+   "title": "Arrinera Husaria",
+   "summary_1_sentence": "Wracają do polskiego supersamochodu Arrinera Husaria: silnik od General Motors, podobieństwo do Lamborghini i dziwne pomysły spółki, w tym kryptowaluta.",
+   "tags": [
+    "Arrinera",
+    "motoryzacja",
+    "supersamochód",
+    "akcje",
+    "kryptowaluta"
+   ]
+  },
+  {
+   "start_seconds": 797,
+   "title": "Bitcoin i cyfrowy juan",
+   "summary_1_sentence": "Dyskutują o wyśmiewaniu Bitcoina i o chińskim cyfrowym juanie, który ma mieć termin ważności, by zmuszać do wydawania pieniędzy.",
+   "tags": [
+    "bitcoin",
+    "kryptowaluty",
+    "Chiny",
+    "juan",
+    "gospodarka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "James Sakara",
+  "Jezus Chrystus",
+  "Bruce Willis",
+  "Aleksander Kwaśniewski",
+  "Adam"
+ ],
+ "running_jokes": [
+  "Reasumpcja głosowania jako śmieszne słowo",
+  "Suwalszczyzna jako miejsce pobytu Karola",
+  "Pozdrowienie na koniec: pozostańcie lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 132,
+   "text": "Bycie pastorem to praca podwyższonego ryzyka, bo w każdej chwili może się okazać, że Boga nie ma."
+  },
+  {
+   "start_seconds": 187,
+   "text": "Szanuję, że jak powiedział, tak zrobił, i szanuję, że odkopali go po trzech dniach."
+  },
+  {
+   "start_seconds": 587,
+   "text": "To jest jedno z największych zagadnień technologicznych najbliższych lat."
+  }
+ ]
+}

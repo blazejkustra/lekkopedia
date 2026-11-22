@@ -1,0 +1,101 @@
+{
+ "id": "7keW9nuW9RU",
+ "title": "Dom na środku drogi - LS #455",
+ "date": "2012-11-23",
+ "duration": 332,
+ "summary": "Piątkowy odcinek zaczyna się od losowego faktu o pierwszej pizzy zamówionej przez internet, potem prowadzący omawiają chińskie randkowanie, poranny program telewizyjny i dom stojący na środku drogi w Chinach. Na koniec wspominają o Black Friday i obiecują wywiad z Janem Nowickim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Losowy fakt o pizzy online",
+   "summary_1_sentence": "Początek odcinka od ciekawostki, że jednym z pierwszych zakupów w sieci była pizza.",
+   "tags": [
+    "losowy fakt",
+    "pizza",
+    "internet",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Randkowanie w Chinach",
+   "summary_1_sentence": "Statystyki o chińskich serwisach randkowych, nadwyżce mężczyzn i programie o samotnych trzydziestolatkach.",
+   "tags": [
+    "chiny",
+    "randki",
+    "statystyki",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Telewizja śniadaniowa",
+   "summary_1_sentence": "Parodia porannego programu, z reportażem o okoceniu się kotki.",
+   "tags": [
+    "pytanie na śniadanie",
+    "parodia",
+    "telewizja",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 162,
+   "title": "Dom na środku drogi",
+   "summary_1_sentence": "Historia chińskiego domu, który ostał się na środku budowanej drogi, i polskie analogie.",
+   "tags": [
+    "chiny",
+    "dom",
+    "droga",
+    "odszkodowanie"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Black Friday",
+   "summary_1_sentence": "Karol opowiada o zniżkach na sprzęt elektroniczny i radzi sprawdzać promocje.",
+   "tags": [
+    "black friday",
+    "zniżki",
+    "laptopy",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Zakończenie i gość",
+   "summary_1_sentence": "Przypomnienie, że odcinków jest już 455, i parodia zapowiedzi gościa Jana Nowickiego.",
+   "tags": [
+    "jan nowicki",
+    "455 odcinek",
+    "zakończenie",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Muniek Staszczyk",
+  "Władysław",
+  "Jan Nowicki"
+ ],
+ "running_jokes": [
+  "Telewizja Polska i jej suchary",
+  "Parodia reporterskich wejść na żywo",
+  "Zmyślone zapowiedzi gości"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 82,
+   "text": "Wolałabym płakać w BMW niż uśmiechać się na twoim rowerze."
+  },
+  {
+   "start_seconds": 134,
+   "text": "Będziemy cicho teraz mówić, bo pani kotce urodziła się duża część rodziny."
+  },
+  {
+   "start_seconds": 295,
+   "text": "Trudne jest też robić 455 odcinków z tą samą osobą."
+  }
+ ]
+}

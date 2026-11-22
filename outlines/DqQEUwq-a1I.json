@@ -1,0 +1,105 @@
+{
+ "id": "DqQEUwq-a1I",
+ "title": "Karol morsuje, Włodek w bitcoin nie inwestuje - Lekko Stronniczy #1381",
+ "date": "2021-01-18",
+ "duration": 901,
+ "summary": "Odcinek zaczyna się od tarcz finansowych i reklamy laptopów z platformą Intel Evo. Główny wątek to Bitcoin, w tym historia programisty, który zapomniał hasła do portfela, i spór o to, czym jest pieniądz. Dalej pojawiają się morsowanie i żartobliwy komunikat z Matrixa.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Tarcza finansowa i firma",
+   "summary_1_sentence": "Włodek opowiada o tarczach finansowych dla firm i o tym, dlaczego ich firma nie może skorzystać z jednej z nich.",
+   "tags": [
+    "tarcza finansowa",
+    "firma",
+    "pandemia",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Laptopy z platformą Intel",
+   "summary_1_sentence": "Przedstawiają wymagania laptopów na platformie Intel Evo, od procesora 11 generacji po szybkie ładowanie.",
+   "tags": [
+    "laptopy",
+    "Intel",
+    "reklama",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Czym jest Bitcoin",
+   "summary_1_sentence": "Tłumaczą Bitcoin i blockchain, a Karol przyznaje, że nie nadaje się do inwestowania z powodu stresu.",
+   "tags": [
+    "Bitcoin",
+    "kryptowaluty",
+    "inwestowanie",
+    "stres"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Zapomniane hasło Stefana Thomasa",
+   "summary_1_sentence": "Omawiają historię programisty, który zapomniał hasła do dysku z bitcoinami wartymi ok. 230 milionów dolarów i ma już tylko dwie próby.",
+   "tags": [
+    "Stefan Thomas",
+    "Bitcoin",
+    "hasło",
+    "programista"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Spór o prawdziwość pieniądza",
+   "summary_1_sentence": "Dyskutują o tym, czy pieniądz musi mieć pokrycie, i wspominają o pieniądzu fiducjarnym oraz kontroli państw.",
+   "tags": [
+    "pieniądz",
+    "fiducjarny",
+    "banki",
+    "państwo"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Zablokowane bitcoiny",
+   "summary_1_sentence": "Przytaczają dane, że około 20 procent bitcoinów leży w portfelach, do których utracono dostęp.",
+   "tags": [
+    "Bitcoin",
+    "portfele",
+    "kurs",
+    "utrata dostępu"
+   ]
+  },
+  {
+   "start_seconds": 713,
+   "title": "Morsowanie i komunikat Matrixa",
+   "summary_1_sentence": "Rozmawiają o morsowaniu, a na koniec odczytują żartobliwy komunikat administratora Matrixa o płaskiej Ziemi.",
+   "tags": [
+    "morsowanie",
+    "Matrix",
+    "żarty",
+    "płaska ziemia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Stefan Thomas"
+ ],
+ "running_jokes": [
+  "Karol i brak zaufania do wirtualnych pieniędzy",
+  "Prośba o subskrypcje i powiadomienia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 237,
+   "text": "Ja się nie nadaję do tego typu przedsięwzięć, bo bym się stresował codziennie."
+  },
+  {
+   "start_seconds": 805,
+   "text": "Niech siła Matrixa będzie z wami."
+  }
+ ]
+}

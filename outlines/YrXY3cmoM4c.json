@@ -1,0 +1,81 @@
+{
+ "id": "YrXY3cmoM4c",
+ "title": "Zostań Milionerem - LS #223",
+ "date": "2012-01-04",
+ "duration": 306,
+ "summary": "Odcinek zaczyna się żartami o Prouście i grupie na Facebooku o wyglądzie. Prowadzący komentują karę dla PTC (Ery) za smsowe nadużycia, ostrzegają przed kupowaniem psów na Krupówkach i opowiadają o kartonowej kaczce z radiem.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Sylwester i Proust",
+   "summary_1_sentence": "Rozmowa o sylwestrze i pani, która lubi czytać Prousta.",
+   "tags": [
+    "intro",
+    "sylwester",
+    "proust",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Grupa i polecanie filmów",
+   "summary_1_sentence": "Grupa o wyglądzie oraz polecanie filmu Konstantin i Ludzkiej stonogi.",
+   "tags": [
+    "facebook",
+    "filmy",
+    "konstantin",
+    "ludzka stonoga"
+   ]
+  },
+  {
+   "start_seconds": 97,
+   "title": "Kara dla PTC i gówniane SMS-y",
+   "summary_1_sentence": "UOKiK ukarał operatora Era (PTC) na 21 milionów złotych za płatne SMS-y, a prowadzący doradzają blokadę reklam.",
+   "tags": [
+    "era",
+    "t-mobile",
+    "sms",
+    "uokik"
+   ]
+  },
+  {
+   "start_seconds": 178,
+   "title": "Psy na Krupówkach",
+   "summary_1_sentence": "Prowadzący ostrzegają przed kupowaniem chorych psów od nielegalnych sprzedawców na Krupówkach.",
+   "tags": [
+    "krupówki",
+    "psy",
+    "zakopane",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 231,
+   "title": "Kartonowa kaczka na żyłce",
+   "summary_1_sentence": "Opowieść o kartonowej kaczce z radiem, którą się steruje żyłką, i żarty o randce z Moniczką.",
+   "tags": [
+    "krupówki",
+    "kaczka",
+    "radio",
+    "moniczka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcel Proust",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "Lekarz hipopotamów i słoni",
+  "Ludzka stonoga jako polecany film",
+  "Żyłka w kaczce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 257,
+   "text": "Nie kupujcie absolutnie piesków na Krupówkach."
+  }
+ ]
+}

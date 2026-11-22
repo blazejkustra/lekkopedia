@@ -1,0 +1,137 @@
+{
+ "id": "gH4LU74_XTA",
+ "title": "Kto wygra wybory 2023?",
+ "date": "2023-10-13",
+ "duration": 792,
+ "summary": "Odcinek przed wyborami zaczyna się apelem o udział w głosowaniu i rozmową o ważności tych wyborów. Potem prowadzący przechodzą do kosmicznych śmieci i kary dla Dish Network, niedokończonej galerii handlowej, zarobków na X i rekordów w liczeniu w głowie. Na koniec składają życzenia Karolowi na urodziny.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Apel o udział w wyborach",
+   "summary_1_sentence": "Prowadzący zachęcają do głosowania, w tym do kilku sekund ciszy na początku, i nie zdradzają, na kogo sami zagłosują.",
+   "tags": [
+    "wybory",
+    "apel",
+    "głosowanie",
+    "cisza"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Dlaczego te wybory są ważne",
+   "summary_1_sentence": "Rozmowa o wojnie za wschodnią granicą, inflacji i możliwej niestabilności po wyborach.",
+   "tags": [
+    "wybory",
+    "inflacja",
+    "glapiński",
+    "koalicja"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Pierwsza kara za kosmiczne śmieci",
+   "summary_1_sentence": "Amerykańska FCC ukarała Dish Network za nieusunięcie z orbity satelity EchoStar 7.",
+   "tags": [
+    "kosmos",
+    "fcc",
+    "dish network",
+    "satelity"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Orbita cmentarna",
+   "summary_1_sentence": "Wyjaśnienie, czym jest orbita cmentarna i jakie zasady dotyczą zużytych satelitów.",
+   "tags": [
+    "orbita",
+    "kosmos",
+    "regulacje",
+    "śmieci"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Niedokończona galeria w Nowym Targu",
+   "summary_1_sentence": "Historia galerii Color Park, której budowa stoi od dwóch lat po decyzji banku.",
+   "tags": [
+    "galeria",
+    "nowy targ",
+    "budowa",
+    "bank"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "Filmik \"F1 diesel\"",
+   "summary_1_sentence": "Prowadzący oglądają przeróbkę dźwiękową, która bardzo ich bawi.",
+   "tags": [
+    "filmik",
+    "dźwięk",
+    "diesel",
+    "memy"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Niebieski znaczek i zarobki na X",
+   "summary_1_sentence": "Omówienie modelu biznesowego płatnej weryfikacji na X i wypłat za zasięgi, w tym u Krzysztofa Stanowskiego.",
+   "tags": [
+    "twitter",
+    "x",
+    "zasięgi",
+    "stanowski"
+   ]
+  },
+  {
+   "start_seconds": 638,
+   "title": "Liczenie w głowie i skakanka",
+   "summary_1_sentence": "Rozmowa o dzieciach liczących w pamięci według metody mentalnej arytmetyki oraz o mistrzostwach w skakance.",
+   "tags": [
+    "liczenie",
+    "arytmetyka",
+    "skakanka",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 732,
+   "title": "Urodzinowe życzenia i zakończenie",
+   "summary_1_sentence": "Włodek życzy Karolowi wszystkiego najlepszego i zapowiada wspólne śpiewanie w poniedziałkowym odcinku.",
+   "tags": [
+    "urodziny",
+    "życzenia",
+    "zakończenie",
+    "karol"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mirosław Różański",
+  "Adam Glapiński",
+  "Elon Musk",
+  "Krzysztof Stanowski",
+  "Wojtek Kardyś"
+ ],
+ "running_jokes": [
+  "Dziesięć sekund ciszy na początku odcinka",
+  "Żart o płaskiej Ziemi",
+  "Standup Glapińskiego",
+  "Zasięgi robione \"gówno burzami\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Ja nie będę wam mówił nic. Powiem coś na początku, przez 10 sekund będę milczał."
+  },
+  {
+   "start_seconds": 612,
+   "text": "Zasięgi na Twitterze robi się gówno burzami."
+  },
+  {
+   "start_seconds": 758,
+   "text": "To jest przyjemność spędzać z tobą kolejny rok mojego życia."
+  }
+ ]
+}

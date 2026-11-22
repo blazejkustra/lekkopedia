@@ -1,0 +1,166 @@
+{
+ "id": "3MY0AR4dKEI",
+ "title": "Muzyka AI zalała Spotify",
+ "date": "2025-12-03",
+ "duration": 911,
+ "summary": "Odcinek poświęcony muzyce generowanej przez AI: piosenka Walk My Walk zespołu Breaking Rust zajęła pierwsze miejsce na liście Billboard Country Digital Song Sales. Prowadzący spierają się o prawa autorskie i o to, czy słuchaczom robi różnicę, że autorem jest AI, po czym omawiają sprawę lektora Jarosława Łukomskiego, którego głos AI wykorzystała firma szambowa. Druga część to maile od widzów o naklejkach na nos i teorii o klonach Włodka.",
+ "topics": [
+  {
+   "start_seconds": 38,
+   "title": "AI na szczycie listy country",
+   "summary_1_sentence": "Piosenka Walk My Walk wykonywana przez wokalistę stworzonego przez AI zdobyła pierwsze miejsce na liście Billboard Country Digital Song Sales.",
+   "tags": [
+    "ai",
+    "spotify",
+    "billboard",
+    "muzyka",
+    "country"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Prawa autorskie do muzyki z promptu",
+   "summary_1_sentence": "Prowadzący zastanawiają się, kto ma prawa do utworu stworzonego przez AI z promptu.",
+   "tags": [
+    "prawa autorskie",
+    "ai",
+    "prompt",
+    "utwór"
+   ]
+  },
+  {
+   "start_seconds": 143,
+   "title": "Nostalgia za muzyką z młodości",
+   "summary_1_sentence": "Rozmowa schodzi na dawne zespoły takie jak Anathema i na to, czego słuchało się w liceum.",
+   "tags": [
+    "nostalgia",
+    "anathema",
+    "młodość",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 196,
+   "title": "Kto stoi za Breaking Rust",
+   "summary_1_sentence": "Za projektem ma stać twórca podpisujący się Aubierre Rivaldo Taylor, a słuchacze prawdopodobnie nie wiedzą, że zespół jest fikcyjny.",
+   "tags": [
+    "breaking rust",
+    "ai",
+    "fikcyjny zespół",
+    "słuchacze"
+   ]
+  },
+  {
+   "start_seconds": 221,
+   "title": "Baciata Malika Montany do biegania",
+   "summary_1_sentence": "Włodek puszcza Baciatę Malika Montany i zachwala ją jako muzykę do biegania.",
+   "tags": [
+    "malik montana",
+    "baciata",
+    "bieganie",
+    "playlista"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Głos lektora skradziony przez AI",
+   "summary_1_sentence": "Firma produkująca szamba wygenerowała głos Jarosława Łukomskiego w AI i użyła go w reklamach bez jego wiedzy, a aktor mówi o szoku i złości.",
+   "tags": [
+    "łukomski",
+    "lektor",
+    "ai",
+    "reklama",
+    "głos"
+   ]
+  },
+  {
+   "start_seconds": 299,
+   "title": "Dygresja o Podejrzanych i Primal Fear",
+   "summary_1_sentence": "Przy okazji cytatu z filmu prowadzący wspominają Usual Suspects i Primal Fear oraz ich zwroty akcji.",
+   "tags": [
+    "filmy",
+    "plot twist",
+    "kevin spacey",
+    "edward norton"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Czy odróżnimy AI od ludzi i czy ma to znaczenie",
+   "summary_1_sentence": "Spierają się, czy słuchaczom zależy na autentyczności twórcy, i przypominają, że autorzy piszą piosenki dla innych wykonawców.",
+   "tags": [
+    "autentyczność",
+    "ghostwriter",
+    "ai",
+    "słuchacze",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 562,
+   "title": "Mail: naklejki na nos i chrapanie",
+   "summary_1_sentence": "Widzka prosi o recenzję naklejek na nos jako ratunek dla związku z chrapiącym chłopakiem, a Włodek opowiada o własnych doświadczeniach.",
+   "tags": [
+    "mail",
+    "chrapanie",
+    "naklejki na nos",
+    "sen",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 720,
+   "title": "Teoria spiskowa o klonach Włodka",
+   "summary_1_sentence": "Widzowie opisują swoich partnerów jako klony Włodka: kampery, kartony po telewizorach i instrukcje do mebli.",
+   "tags": [
+    "kampery",
+    "mail",
+    "klony",
+    "włodek",
+    "zbieractwo"
+   ]
+  },
+  {
+   "start_seconds": 850,
+   "title": "Nagrania mówienia przez sen",
+   "summary_1_sentence": "Prowadzący odsłuchują nagrania z aplikacji do monitorowania snu i opowiadają, co sami nagrali.",
+   "tags": [
+    "sen",
+    "aplikacje",
+    "nagrania",
+    "horror"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Aubierre Rivaldo Taylor",
+  "Jarosław Łukomski",
+  "Malik Montana",
+  "Kevin Spacey",
+  "Edward Norton",
+  "Richard Gere",
+  "Bruce Willis",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Puszczanie niby-przypadkowych utworów i żarty ze starych zespołów z młodości",
+  "Włodek jako archetyp kamperowca i zbieracza kartonów",
+  "Kopanie pod stołem w trakcie nagrania"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 421,
+   "text": "To nie jest tak, że nadal będziemy w stanie odróżnić oryginalny od skopiowanego, za jakiś czas już nie będziemy."
+  },
+  {
+   "start_seconds": 648,
+   "text": "Chcemy mieć pierwszy proces o kradzież głosu w Polsce."
+  },
+  {
+   "start_seconds": 862,
+   "text": "Słuchasz mnie czy nie? Nie, mamo."
+  }
+ ]
+}

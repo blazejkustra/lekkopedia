@@ -1,0 +1,145 @@
+{
+ "id": "GivoWt_kK14",
+ "title": "Top miejscówki w Europie",
+ "date": "2025-06-12",
+ "duration": 946,
+ "summary": "Prowadzący zaczynają od pytania zadanego chatowi o tłumy w sierpniu, a potem rozmawiają o kamperze Mariah Carey i hymnie Górnika Łęczna. Planują też trasę po Europie kamperem i komentują lot Sławosza Uznańskiego-Wiśniewskiego w kosmos z polskimi pierogami. Odcinek kończy się rozmową o wynikach wyborów prezydenckich i o tym, dlaczego dobrzy ludzie unikają polityki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Disneyland jako kameralna atrakcja",
+   "summary_1_sentence": "Odpowiedź modelu językowego na pytanie o tłumy w Disneylandzie wywołuje żarty o złośliwych LLM-ach.",
+   "tags": [
+    "disneyland",
+    "llm",
+    "żart",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Kamper Mariah Carey",
+   "summary_1_sentence": "Oglądają luksusowy kamper Mariah Carey i dyskutują, dlaczego gwiazda woli go od prywatnego samolotu.",
+   "tags": [
+    "mariah carey",
+    "kamper",
+    "luksus",
+    "samolot"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Hymn Górnika Łęczna",
+   "summary_1_sentence": "Słuchają hymnu Górnika Łęczna w wykonaniu Krzysztofa Cugowskiego i komentują ligowe zmiany.",
+   "tags": [
+    "górnik łęczna",
+    "cugowski",
+    "hymn",
+    "piłka nożna"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Mapa podróży po Europie",
+   "summary_1_sentence": "Włodek planuje dwutygodniową podróż Californią po Europie i szuka dobrej mapy atrakcji.",
+   "tags": [
+    "europa",
+    "california",
+    "trasa",
+    "mapa"
+   ]
+  },
+  {
+   "start_seconds": 471,
+   "title": "Ikony Europy i Amsterdam",
+   "summary_1_sentence": "Spierają się, jakie miejsca wpisać na trasę, i wspominają rejs po kanałach Amsterdamu.",
+   "tags": [
+    "amsterdam",
+    "praga",
+    "atomium",
+    "zwiedzanie"
+   ]
+  },
+  {
+   "start_seconds": 575,
+   "title": "Sierpniowe tłumy",
+   "summary_1_sentence": "Włodek martwi się, że w sierpniu wszędzie będzie tłoczno, a model odpowiada mu z sarkazmem.",
+   "tags": [
+    "sierpień",
+    "tłumy",
+    "wakacje",
+    "czat gpt"
+   ]
+  },
+  {
+   "start_seconds": 655,
+   "title": "Polak w kosmosie i pierogi",
+   "summary_1_sentence": "Sławosz Uznański-Wiśniewski poleciał w kosmos, a w menu ma polskie dania przygotowane przez Mateusza Gesslera.",
+   "tags": [
+    "kosmos",
+    "uznański",
+    "pierogi",
+    "gessler"
+   ]
+  },
+  {
+   "start_seconds": 759,
+   "title": "Liczenie głosów po wyborach",
+   "summary_1_sentence": "Komentują materiał o rzekomych nieprawidłowościach w liczeniu głosów po wyborach prezydenckich.",
+   "tags": [
+    "wybory",
+    "głosy",
+    "nawrocki",
+    "trzaskowski"
+   ]
+  },
+  {
+   "start_seconds": 888,
+   "title": "Dlaczego dobrzy ludzie nie idą do polityki",
+   "summary_1_sentence": "Na koniec zastanawiają się, że w politykę wchodzą ci, którzy bardzo chcą, a nie ci najlepsi.",
+   "tags": [
+    "polityka",
+    "wałęsa",
+    "media publiczne",
+    "kandydaci"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mariah Carey",
+  "Krzysztof Cugowski",
+  "Robert Lewandowski",
+  "Sławosz Uznański-Wiśniewski",
+  "Mirosław Hermaszewski",
+  "Aleksandra Wiśniewska",
+  "Mateusz Gessler",
+  "Elon Musk",
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Tomasz Sekielski",
+  "Lech Wałęsa",
+  "Jan Błaszczykowski",
+  "Alessandro Del Piero",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Ha ha, no niestety. Ty przegrywie.",
+  "Dziś sam jestem dziadkiem",
+  "Jest jak jest",
+  "Kampery przy każdej okazji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 628,
+   "text": "Ha ha, no niestety. Ty przegrywie. LLM się z ciebie śmieje w twarz."
+  },
+  {
+   "start_seconds": 155,
+   "text": "Nie cierpię się pakować i rozpakowywać. Wolę mieć wszystko ze sobą i się nie martwić."
+  },
+  {
+   "start_seconds": 914,
+   "text": "I wtedy jest jak jest. Jest jak jest."
+  }
+ ]
+}

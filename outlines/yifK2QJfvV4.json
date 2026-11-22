@@ -1,0 +1,122 @@
+{
+ "id": "yifK2QJfvV4",
+ "title": "Nie dostaliśmy nominacji",
+ "date": "2026-04-20",
+ "duration": 930,
+ "summary": "Odcinek kręci się wokół Rady ds. nowych mediów przy prezydencie Nawrockim oraz nazwiska Pawła Swinarskiego i jego przeszłości. Prowadzący komentują też live Stanowskiego i Mazurka ze snusem podanym prezydentowi i zadania rady. Na końcu krótko mówią o meczu Arsenalu z Manchesterem City.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "Rada ds. nowych mediów i błędne nazwisko",
+   "summary_1_sentence": "Prowadzący żartują, że nie dostali nominacji do rady, i zwracają uwagę na błąd w zapisie nazwiska Pawła Swinarskiego na dyplomie.",
+   "tags": [
+    "rada nowych mediów",
+    "swinarski",
+    "nominacje",
+    "nawrocki"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Live Stanowskiego i Mazurka ze snusem",
+   "summary_1_sentence": "Rozmowa o fragmencie transmisji, w którym Robert Mazurek podaje snusa prezydentowi, i o komentarzach widzów.",
+   "tags": [
+    "snus",
+    "stanowski",
+    "mazurek",
+    "live",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Kontrowersje wokół Pawła Swinarskiego",
+   "summary_1_sentence": "Omówienie wypowiedzi o Ukrainie, zarzutów o prorosyjskość, ostrzeżeń NASK oraz wzmianki o dawnym zatrzymaniu związanym z marihuaną.",
+   "tags": [
+    "swinarski",
+    "youtuber",
+    "nask",
+    "rosja",
+    "przeszłość"
+   ]
+  },
+  {
+   "start_seconds": 452,
+   "title": "Snus i kreski w sporcie",
+   "summary_1_sentence": "Żartobliwe porównania do Szczęsnego na ławce Barcelony i rzekomej celebracji Maradony.",
+   "tags": [
+    "sport",
+    "szczęsny",
+    "maradona",
+    "snus",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 505,
+   "title": "Zadania Rady ds. nowych mediów",
+   "summary_1_sentence": "Prowadzący czytają opis zadań rady i komentują korporacyjny język oraz pomysł 'ostatecznych rozwiązań'.",
+   "tags": [
+    "rada",
+    "zadania",
+    "korpomowa",
+    "edukacja medialna"
+   ]
+  },
+  {
+   "start_seconds": 584,
+   "title": "Podanie snusa na wizji i top komentarz",
+   "summary_1_sentence": "Analiza reakcji Mazurka, śmiechu w studiu i zachwyconego komentarza widza o rozmowie z prezydentem.",
+   "tags": [
+    "mazurek",
+    "snus",
+    "komentarze",
+    "dziennikarstwo",
+    "nawrocki"
+   ]
+  },
+  {
+   "start_seconds": 868,
+   "title": "Premier League: Arsenal i Manchester City",
+   "summary_1_sentence": "Karol zarysowuje stawkę meczu Arsenalu z Manchesterem City w walce o tytuł, a Włodek żartuje o Newcastle.",
+   "tags": [
+    "piłka nożna",
+    "premier league",
+    "arsenal",
+    "manchester city"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Paweł Swinarski",
+  "Urszula Gortyńska",
+  "Rafał Ziemkiewicz",
+  "Karol Nawrocki",
+  "Krzysztof Stanowski",
+  "Robert Mazurek",
+  "Filip",
+  "Diego Maradona",
+  "Wojciech Szczęsny"
+ ],
+ "running_jokes": [
+  "Paweł Swinarski przez V",
+  "Snus w roli głównej",
+  "Szachy 5D",
+  "Panie Pawle, proszę nas nie wtrącać do lochu",
+  "Ukłucie dogłębne z powodu braku nominacji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 86,
+   "text": "To mnie zraniłeś, Rek. Zraniłeś wręcz na wskroś."
+  },
+  {
+   "start_seconds": 191,
+   "text": "Przecież dziennikarz nigdy by nie przynosił snusów prezydentowi na wizji. To jest żart."
+  },
+  {
+   "start_seconds": 505,
+   "text": "Panie Pawle, proszę nas nie wtrącać do lochu."
+  }
+ ]
+}

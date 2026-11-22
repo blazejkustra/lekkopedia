@@ -1,0 +1,71 @@
+{
+ "id": "GFwetuos2kI",
+ "title": "Royal Baby w Drodze - LS #626",
+ "date": "2013-07-22",
+ "duration": 237,
+ "summary": "Prowadzący kpią z medialnej gorączki wokół porodu księżnej Kate, parodiując relację na żywo z Londynu. Ogłaszają zmianę formuły (jeden temat na odcinek) oraz zapraszają na akcję charytatywną w House of Beer w Krakowie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia relacji z narodzin Royal Baby",
+   "summary_1_sentence": "Karol i Włodek wyśmiewają stacje informacyjne, które z porodu Kate Middleton robią wielogodzinny materiał na żywo.",
+   "tags": [
+    "royal baby",
+    "media",
+    "parodia",
+    "kate middleton"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Nowa formuła odcinków",
+   "summary_1_sentence": "Prowadzący zapowiadają krótsze odcinki z jednym tematem i dwiema ważnymi informacjami.",
+   "tags": [
+    "format",
+    "zapowiedź",
+    "odcinki"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Eskalacja dobroci w House of Beer",
+   "summary_1_sentence": "Zaproszenie na piątkowe wydarzenie charytatywne w krakowskim klubie, który świętuje trzecie urodziny, z udziałem gości takich jak Radosław Kotarski.",
+   "tags": [
+    "akcja charytatywna",
+    "kraków",
+    "house of beer",
+    "zaproszenie"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Pożegnanie i życzenia dla potomka",
+   "summary_1_sentence": "Na koniec prowadzący życzą nowo narodzonemu dziecku królewskiemu wszystkiego najlepszego i żartują o kolejnym widzu.",
+   "tags": [
+    "royal baby",
+    "zakończenie",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kate Middleton",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "20-godzinny materiał na żywo o zaparciach Karola",
+  "Instagram przy królewskim dekrecie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Czaszka mi pęka, kiedy czytam informacje o tym, że pani Kate rodzi dziecko."
+  },
+  {
+   "start_seconds": 52,
+   "text": "Najlepsza stacja informacyjna, która potrafiłaby zrobić z tego, że mam zaparcia, 20-godzinny materiał."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "2TUyG7v80oA",
+ "title": "Baby Hug Me - LS #484",
+ "date": "2013-01-03",
+ "duration": 354,
+ "summary": "Prowadzący zaczynają od rozważań o dniu jednego tematu, a potem komentują sprawę Poczty Polskiej, która nie dostarczyła sobie zawiadomienia do sądu. Następnie tłumaczą widzom, że parodia unboxingu myszki to żart, po czym omawiają testy na inteligencję i wyłudzające SMS-y z 'wynikiem IQ'.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Dzień jednego tematu",
+   "summary_1_sentence": "Prowadzący wybierają dzień tygodnia na dzień jednego tematu.",
+   "tags": [
+    "format programu",
+    "dzień tematu",
+    "poniedziałek",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Poczta Polska i sąd w Krakowie",
+   "summary_1_sentence": "Poczta Polska nie dostarczyła sobie zawiadomienia o rozprawie, więc sąd musiał ją odroczyć.",
+   "tags": [
+    "poczta polska",
+    "sąd",
+    "przetarg",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Unboxing myszki to żart",
+   "summary_1_sentence": "Karol tłumaczy widzom, że wczorajszy unboxing Modecomu był parodią, a nie poważną recenzją.",
+   "tags": [
+    "unboxing",
+    "modecom",
+    "parodia",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Kuba i inteligencja",
+   "summary_1_sentence": "Rozmowa zaczyna się od żartu o Kubie, a przechodzi w rozważania o tym, do czego służy inteligencja i IQ.",
+   "tags": [
+    "kuba",
+    "iq",
+    "inteligencja",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Testy IQ wyłudzające SMS-y",
+   "summary_1_sentence": "Wspomnienie stron z testami IQ, które za wynik kazały wysyłać płatny SMS.",
+   "tags": [
+    "test iq",
+    "sms",
+    "wyłudzenie",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Co mierzą testy na inteligencję",
+   "summary_1_sentence": "Konkluzja, że testy IQ pokazują tylko, jak dobrze rozwiązuje się testy IQ.",
+   "tags": [
+    "iq",
+    "testy",
+    "inteligencja",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Modecom i unboxing myszki za kilkanaście złotych",
+  "Wszędzie widziany paradoks i spisek",
+  "Strzałki na NOK z czasów telefonów komórkowych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Nie jesteśmy poważnym programem, jesteśmy niepoważnym programem."
+  },
+  {
+   "start_seconds": 315,
+   "text": "Testy na inteligencję mogą ci udowodnić tylko to, jak jesteś dobry w rozwiązywaniu testów na inteligencję."
+  },
+  {
+   "start_seconds": 52,
+   "text": "Poczta Polska sama sobie nie dostarczyła zwrotki."
+  }
+ ]
+}

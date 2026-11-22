@@ -1,0 +1,109 @@
+{
+ "id": "OlX2w25uKk4",
+ "title": "Niebieskie E - LS #143",
+ "date": "2011-09-14",
+ "duration": 399,
+ "summary": "Prowadzący omawiają statystyki użytkowania internetu w Polsce i uczenie rodziców korzystania z komputerów oraz tabletów. Druga część to wątek o motocyklistach: wypadki, brak prawa jazdy i kultura jazdy w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź tematów",
+   "summary_1_sentence": "Prowadzący wprowadzają dwa tematy dnia, internet i motocyklistów, oraz grupę na Facebooku.",
+   "tags": [
+    "zapowiedź",
+    "facebook",
+    "dygresje"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Polacy w internecie",
+   "summary_1_sentence": "Dyskusja o artykule podającym odsetek Polaków regularnie korzystających z sieci, w tym osób z wyższym wykształceniem.",
+   "tags": [
+    "internet",
+    "statystyki",
+    "polacy",
+    "wykształcenie"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Rodzice i niebieskie e",
+   "summary_1_sentence": "Scenka o uczeniu starszych klikania w ikonkę przeglądarki oraz o telefonach od rodziców z prośbą o pomoc.",
+   "tags": [
+    "rodzice",
+    "internet",
+    "przeglądarka",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Tablety dla starszych ludzi",
+   "summary_1_sentence": "Prowadzący uważają, że tablety ułatwiają seniorom wejście do internetu i komunikację przez Skype.",
+   "tags": [
+    "tablety",
+    "ipad",
+    "skype",
+    "seniorzy"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Wybór laptopa",
+   "summary_1_sentence": "Karol opowiada o sprzedawcy i kliencie, który wybrał laptopa po kolorze obudowy.",
+   "tags": [
+    "laptop",
+    "sklep",
+    "klient",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Motocykliści na drogach",
+   "summary_1_sentence": "Rozmowa o motocyklistach, wypadkach, jeździe bez prawa jazdy, tanich szybkich motorach i kulturze jazdy w Polsce.",
+   "tags": [
+    "motocykle",
+    "drogi",
+    "wypadki",
+    "prawo jazdy"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Skuter i zakończenie",
+   "summary_1_sentence": "Włodek marzy o oldschoolowym skuterze, a odcinek kończy się żartem o formatowaniu dysku.",
+   "tags": [
+    "skuter",
+    "żarty",
+    "format c",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Benjamin Button"
+ ],
+ "running_jokes": [
+  "Niebieskie e jako symbol internetu",
+  "Grupa na Facebooku",
+  "Pani Kasia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Popatrz mamo, jak najedziesz na niebieską ikonkę, to masz internet."
+  },
+  {
+   "start_seconds": 259,
+   "text": "Motocyklistom się wydaje, że im się wszystko należy."
+  },
+  {
+   "start_seconds": 25,
+   "text": "Oni regularnie używają internetu, bo codziennie o 18:00 oglądają nas."
+  }
+ ]
+}

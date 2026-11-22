@@ -1,0 +1,142 @@
+{
+ "id": "koVCrffMBfw",
+ "title": "Wiemy, jak oszukać obostrzenia. Tylko sprawdzone sposoby - Lekko Stronniczy 1436",
+ "date": "2021-04-05",
+ "duration": 881,
+ "summary": "Włodek jest marudny, a prowadzący zaczynają od proporcji obrazu i żartów o artystycznym czarno-białym kadrze. Dalej komentują post o duszy i fotonach, puste ławki w kościele, żarty z założenia własnego podcastu oraz zamieszanie z rejestracją na szczepienia w prima aprilis. Kończą radami, jak zacząć uczyć się gry na gitarze.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Marudny Włodek",
+   "summary_1_sentence": "Odcinek otwiera Włodek, który zapowiada ciężki tydzień i narzeka na brak zmian w życiu.",
+   "tags": [
+    "włodek",
+    "narzekanie",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Proporcje obrazu i czarno-biały kadr",
+   "summary_1_sentence": "Wyjaśniają żart z proporcjami 4:3 i czarno-białym obrazem, oraz pytają, czy to artyzm czy grafomania.",
+   "tags": [
+    "obraz",
+    "proporcje",
+    "artyzm",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Post o duszy i fotonach",
+   "summary_1_sentence": "Komentują post Marcina Najmana o duszy, czasie i fotonach bez masy oraz drwią z powołania się na nienazwanego profesora fizyki.",
+   "tags": [
+    "marcin najman",
+    "fizyka",
+    "dusza",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Prima aprilis i głośnik w telefonie",
+   "summary_1_sentence": "Wracają do swojego primaaprilisowego żartu i do sporu o tryb oszczędzania energii oraz głośnik w telefonie.",
+   "tags": [
+    "prima aprilis",
+    "telefon",
+    "żarty",
+    "energia"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Montaż z zniknięciem Karola",
+   "summary_1_sentence": "Włodek demonstruje, że Karol znika z kadru, i nazywa to profesjonalnym montażem wideo.",
+   "tags": [
+    "montaż",
+    "żarty",
+    "kadr",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Puste ławki w kościele",
+   "summary_1_sentence": "Omawiają zdjęcia pustych ławek i folii na ołtarzu w bazylice oraz wypowiedź proboszcza Jerzego Jurkiewicza dla Gazety Wyborczej.",
+   "tags": [
+    "kościół",
+    "bazylika",
+    "proboszcz",
+    "pandemia"
+   ]
+  },
+  {
+   "start_seconds": 523,
+   "title": "Podcast PMP i Maciej Gądek",
+   "summary_1_sentence": "Żartują o założeniu Paciorek Markowicz Podcast, który miałby być lepszy od PKP, oraz o Macieju Gądku jako oportuniście.",
+   "tags": [
+    "podcast",
+    "pmp",
+    "maciej gądek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Szczepienia i błąd w rejestracji",
+   "summary_1_sentence": "Rozmowa o prima aprilis, gdy część osób po czterdziestce dostała SMS o możliwości rejestracji na szczepienie i nagle wycofano ten komunikat.",
+   "tags": [
+    "szczepienia",
+    "rejestracja",
+    "astrazeneca",
+    "rząd",
+    "pandemia"
+   ]
+  },
+  {
+   "start_seconds": 703,
+   "title": "Jak nauczyć się grać na gitarze",
+   "summary_1_sentence": "Odpowiadają na pytanie widza o naukę gitary, polecając zacząć od ulubionych piosenek, tabulatur i materiałów w internecie.",
+   "tags": [
+    "gitara",
+    "nauka",
+    "widzowie",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin Najman",
+  "Tomasz Terlikowski",
+  "Jerzy Jurkiewicz",
+  "Maciej Gądek",
+  "Jarosław Kaczyński",
+  "Antoni Macierewicz",
+  "Nikodem Dyzma",
+  "Dworczyk",
+  "Niedzielski",
+  "Morawiecki",
+  "Przemek"
+ ],
+ "running_jokes": [
+  "profesjonalny montaż wideo",
+  "Maciej Gądek jako Nikodem Dyzma",
+  "podcast PMP kontra PKP",
+  "marudny Włodek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 340,
+   "text": "To się nazywa profesjonalny montaż wideo."
+  },
+  {
+   "start_seconds": 549,
+   "text": "Powinniśmy założyć swój podcast, który będzie się nazywał Paciorek Markowicz Podcast."
+  },
+  {
+   "start_seconds": 755,
+   "text": "Nic nie zastąpi, moim zdaniem, chęci nauczenia się gry."
+  }
+ ]
+}

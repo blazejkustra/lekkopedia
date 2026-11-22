@@ -1,0 +1,103 @@
+{
+ "id": "8Dy7qK6mojY",
+ "title": "Przeglądamy Wasze przeróbki filmowe (Karola też) - Lekko Stronniczy #1384",
+ "date": "2021-01-21",
+ "duration": 856,
+ "summary": "Prowadzący zaczynają od reklamy lodów wysyłanych kurierem w 24 godziny. Komentują wiadomość o bezdomnym, który urządził sobie działkę ze skradzionych rzeczy, a potem oglądają przeróbki filmowe i plakaty nawiązujące do ich uniwersum. Po drodze degustują lody i przypominają o kodzie rabatowym.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Lody z dostawą w 24 godziny",
+   "summary_1_sentence": "Prowadzący zapowiadają lody z wysyłką z suchym lodem i radzą odczekać piętnaście minut przed jedzeniem.",
+   "tags": [
+    "lody",
+    "reklama",
+    "wysyłka",
+    "degustacja"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Bezdomny na działce",
+   "summary_1_sentence": "Komentują newsa o bezdomnym z Gorzowa Wielkopolskiego, który zamieszkał w altance, uprawiał ogródek i miał skradzione narzędzia sąsiadów.",
+   "tags": [
+    "newsy",
+    "działka",
+    "kradzież",
+    "Gorzów Wielkopolski"
+   ]
+  },
+  {
+   "start_seconds": 197,
+   "title": "Styl newsa i Robin Hood",
+   "summary_1_sentence": "Dyskutują o literackim języku artykułu, w którym działka świeciła \"odbitym pięknem skradzionych przedmiotów\", i o porównaniu do Robin Hooda.",
+   "tags": [
+    "język",
+    "dziennikarstwo",
+    "Robin Hood",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 347,
+   "title": "Przeróbki filmowe od widzów",
+   "summary_1_sentence": "Przeglądają przeróbki zdjęć i plakatów filmowych z uniwersum Lekko Stronniczych, w tym także te zrobione przez Karola.",
+   "tags": [
+    "przeróbki",
+    "filmy",
+    "widzowie",
+    "grafika"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Degustacja lodów",
+   "summary_1_sentence": "Próbują lodów (m.in. ciasto bananowe z makiem, słony karmel wegański) i chwalą ich gramaturę oraz skład.",
+   "tags": [
+    "lody",
+    "degustacja",
+    "słony karmel",
+    "cukier"
+   ]
+  },
+  {
+   "start_seconds": 750,
+   "title": "Kod rabatowy i zwrot styropianu",
+   "summary_1_sentence": "Omawiają kod rabatowy, a także zwrot kartonu i styropianowego pudełka, który daje rabat przy kolejnym zamówieniu.",
+   "tags": [
+    "kod rabatowy",
+    "reklama",
+    "eko",
+    "zwrot"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Wojciech Smarzowski",
+  "Gaspar Noé",
+  "Grzegorz Braun",
+  "Jordan Belfort",
+  "Robin Hood",
+  "Janosik"
+ ],
+ "running_jokes": [
+  "Lody jako stały element odcinków",
+  "Przeróbki filmowe z uniwersum Lekko Stronniczych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 102,
+   "text": "Zobacz, jaki dobry złodziej."
+  },
+  {
+   "start_seconds": 257,
+   "text": "Robin Hood lub Janosik."
+  },
+  {
+   "start_seconds": 829,
+   "text": "Słony karmel zawsze sztos."
+  }
+ ]
+}

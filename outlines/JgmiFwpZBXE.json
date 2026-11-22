@@ -1,0 +1,65 @@
+{
+ "id": "JgmiFwpZBXE",
+ "title": "Maroko! - LS #689",
+ "date": "2013-10-17",
+ "duration": 253,
+ "summary": "Pierwszy odcinek prosto z Maroka: taksówka z Mercedesem, ranek na hotelowym dachu i historia o skradzionym telefonie z synchronizacją Dropboxa, który ujawnia życie złodzieja. Prowadzący tłumaczą też, kim są kody rabatowe.pl.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przylot do Maroka i taksówka",
+   "summary_1_sentence": "Pierwsze wrażenia z Maroka i nocna jazda taksówką.",
+   "tags": [
+    "maroko",
+    "taksowka",
+    "podroz"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Dropbox i skradziony telefon",
+   "summary_1_sentence": "Opowieść o turyście, którego zdjęcia z iPhone'a trafiały do złodzieja dzięki włączonej synchronizacji.",
+   "tags": [
+    "dropbox",
+    "telefon",
+    "kradziez",
+    "tumblr"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Drugi przypadek w Rumunii i plan dnia",
+   "summary_1_sentence": "Podobna historia z HTC, a potem plan wyjazdu do Rabatu z internetem 5 Mbit.",
+   "tags": [
+    "rumunia",
+    "wifi",
+    "plan"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Kody rabatowe.pl i wspinaczka na palmę",
+   "summary_1_sentence": "Prowadzący wyjaśniają, kim są sponsorzy wyjazdu, i zapowiadają konkurs z Xboxem.",
+   "tags": [
+    "kody rabatowe",
+    "palma",
+    "xbox",
+    "konkurs"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Palma, na którą Karol się wespnie",
+  "Uśmiechnięty Włodek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 156,
+   "text": "Jestem gwiazdą Truman Show."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "1atwL_YfJd4",
+ "title": "Kulawy kot - LS #374",
+ "date": "2012-08-02",
+ "duration": 390,
+ "summary": "Prowadzący zaczynają od remontu u Włodka i rozmów z sąsiadami, a potem przechodzą do tego, że Kraków chce zaprosić Woody'ego Allena do nakręcenia filmu. Dalej komentują zwycięstwo Polaków nad Amerykanami w siatkówce plażowej i skandal z meczem badmintona na igrzyskach.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Remont i sąsiedzi",
+   "summary_1_sentence": "Prowadzący opowiadają o remoncie, dziurze w ścianie i o tym, że dopiero teraz poznali sąsiadów.",
+   "tags": [
+    "remont",
+    "sąsiedzi",
+    "dziura",
+    "życie codzienne"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Kraków nocą",
+   "summary_1_sentence": "Karol i Monika byli na nocnym spacerze, a prowadzący twierdzą, że mieszkańcy nie zauważają piękna własnego miasta.",
+   "tags": [
+    "kraków",
+    "spacer",
+    "noc",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Woody Allen w Krakowie",
+   "summary_1_sentence": "Urzędnicy chcą zaprosić Woody'ego Allena do nakręcenia filmu w Krakowie, ale brakuje pieniędzy i trzeba szukać sponsorów.",
+   "tags": [
+    "woody allen",
+    "kraków",
+    "film",
+    "sponsorzy",
+    "budżet"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Polacy wygrywają w siatkówkę plażową",
+   "summary_1_sentence": "Amerykanie na Twitterze dziwili się, że Polacy bez plaż pokonali ich w siatce plażowej.",
+   "tags": [
+    "siatkówka plażowa",
+    "igrzyska",
+    "usa",
+    "twitter"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Przekręty na igrzyskach",
+   "summary_1_sentence": "Omawiają mecz badmintona, w którym dwie drużyny celowo próbowały przegrać, i ich zdyskwalifikowanie.",
+   "tags": [
+    "badminton",
+    "igrzyska",
+    "dyskwalifikacja",
+    "olimpiada"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Woody Allen",
+  "Penelope Cruz",
+  "Jesse Eisenberg",
+  "Alec Baldwin",
+  "Mel Gibson",
+  "Wisława Szymborska",
+  "Monika",
+  "Piotr"
+ ],
+ "running_jokes": [
+  "remont i dziury w ścianach",
+  "kotek w gipsie",
+  "austriacki akcent robotników"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 114,
+   "text": "Kraków jest na tyle pięknym miastem i my tego nie zauważamy, bo my tu mieszkamy."
+  },
+  {
+   "start_seconds": 270,
+   "text": "Ja bym się bardziej cieszył, gdyby nawet Polska nie miała plaż i byśmy z nimi wygrali."
+  }
+ ]
+}

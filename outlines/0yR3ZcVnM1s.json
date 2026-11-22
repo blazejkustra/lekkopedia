@@ -1,0 +1,136 @@
+{
+ "id": "0yR3ZcVnM1s",
+ "title": "Tomasz Stawiszyński | KWTW wywiady odc. 8",
+ "date": "2017-04-15",
+ "duration": 1768,
+ "summary": "Karol Paciorek rozmawia z filozofem i dziennikarzem Tomaszem Stawiszyńskim o roli filozofii w mediach i w życiu codziennym. Później rozmowa przechodzi na psychoterapię, pop psychologię, efekt placebo, fizykę kwantową używaną jako argument i na to, jak szukać dobrego terapeuty.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kim jest gość",
+   "summary_1_sentence": "Karol przedstawia Stawiszyńskiego i jego audycje w TOK FM i Przekroju, Kwadrans Filozofa i Godzinę Filozofów.",
+   "tags": [
+    "wstęp",
+    "tok fm",
+    "filozofia",
+    "audycje"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Filozofia w mediach",
+   "summary_1_sentence": "Stawiszyński tłumaczy, że media wbrew dogmatowi uproszczenia mogą mieć publiczność dla wymagających treści.",
+   "tags": [
+    "media",
+    "filozofia",
+    "publiczność",
+    "tomasz lis"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Filozofia wokół nas",
+   "summary_1_sentence": "Rozmawiają o tym, że filozofia pozwala zobaczyć założenia ukryte za oczywistościami w polityce, filmach i sporach o aborcję czy uchodźców.",
+   "tags": [
+    "filozofia",
+    "polityka",
+    "przedsądy",
+    "gadamer"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Filozofia mnoży pytania",
+   "summary_1_sentence": "Stawiszyński mówi, że filozofia nie daje odpowiedzi, a demaskuje tych, którzy twierdzą, że je mają, i opisuje jej wewnętrzną różnorodność, w tym tomistów.",
+   "tags": [
+    "pytania",
+    "dogmaty",
+    "tomiści",
+    "różnorodność"
+   ]
+  },
+  {
+   "start_seconds": 583,
+   "title": "Filozofia a decyzje polityka",
+   "summary_1_sentence": "Gość tłumaczy, że filozofia daje politykowi mapę stanowisk i pozwala zrozumieć własne motywacje, ale nie jedną odpowiedź.",
+   "tags": [
+    "polityka",
+    "aborcja",
+    "eutanazja",
+    "motywacje"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Psychoterapia i pop psychologia",
+   "summary_1_sentence": "Stawiszyński odróżnia profesjonalną psychologię kliniczną od kultury terapeutycznej, poradników i kołczów.",
+   "tags": [
+    "psychoterapia",
+    "rozwój osobisty",
+    "pop psychologia",
+    "kołcze"
+   ]
+  },
+  {
+   "start_seconds": 870,
+   "title": "Placebo, homeopatia i błędy rozumowania",
+   "summary_1_sentence": "Wyjaśnia, dlaczego sam argument 'na mnie działa' nie wystarcza, przywołując efekt placebo, homeopatię i błąd post hoc ergo propter hoc.",
+   "tags": [
+    "placebo",
+    "homeopatia",
+    "nauka",
+    "rozumowanie"
+   ]
+  },
+  {
+   "start_seconds": 1333,
+   "title": "Jak szukać terapeuty",
+   "summary_1_sentence": "Gość radzi unikać ofert odwołujących się do fizyki kwantowej i egzotycznych kultur, a szukać certyfikatów oraz uznanych nurtów terapii.",
+   "tags": [
+    "terapeuta",
+    "fizyka kwantowa",
+    "certyfikaty",
+    "mindfulness"
+   ]
+  },
+  {
+   "start_seconds": 1723,
+   "title": "Astrologia na koniec",
+   "summary_1_sentence": "Karol opowiada anegdotę o terapeucie dokładającym astrologię do terapii, a Stawiszyński nazywa astrologię systemem przekonań.",
+   "tags": [
+    "astrologia",
+    "anegdota",
+    "zakończenie",
+    "terapia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Stawiszyński",
+  "Karol Paciorek",
+  "Tomasz Lis",
+  "Hans-Georg Gadamer",
+  "Immanuel Kant",
+  "Tomasz z Akwinu",
+  "Zofia Milska-Wrzosińska"
+ ],
+ "running_jokes": [
+  "Gadamer jako 'gada, gada, gadamer'",
+  "Żarty o siedmiu godzinach nagrania i montażu",
+  "Czarno-białe czasopisma lepsze od kolorowych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 212,
+   "text": "Przecież wszystko, co robisz, w tym wszystkim jest filozofia."
+  },
+  {
+   "start_seconds": 555,
+   "text": "Filozofia raczej mnoży pytania, niż udziela odpowiedzi."
+  },
+  {
+   "start_seconds": 1409,
+   "text": "Jeśli gdzieś jest napisane, że ktoś się opiera na fizyce kwantowej, to to jest na sto procent bujda."
+  }
+ ]
+}

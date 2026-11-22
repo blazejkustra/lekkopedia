@@ -1,0 +1,131 @@
+{
+ "id": "Wx4AG8fEiqw",
+ "title": "Dramatyczny stan polskiej nauki",
+ "date": "2024-12-11",
+ "duration": 914,
+ "summary": "Odcinek zaczyna się od żartów o czarnej bluzie i planach Piotrka na maraton, a główny temat to brak Polski wśród najczęściej cytowanych naukowców świata. Potem prowadzący rozmawiają o oglądaniu gier zamiast grania, o serialach i filmach oraz o tym, kto zasługuje na miano krytyka. Na koniec Karol uczy Włodka trzech zdań krytyka filmowego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czarna bluza i dobór ubrań",
+   "summary_1_sentence": "Prowadzący żartują o czarnej bluzie, siwych włosach i strojach, które mają poprawić humor.",
+   "tags": [
+    "bluza",
+    "wygląd",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Piotrek i maraton w Barcelonie",
+   "summary_1_sentence": "Karol radzi Piotrkowi, jak przygotować się do maratonu, i przypomina własne doświadczenia z warszawskiego biegu.",
+   "tags": [
+    "maraton",
+    "bieganie",
+    "piotrek",
+    "barcelona",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Polska bez naukowców w rankingu cytowań",
+   "summary_1_sentence": "Omawiają wiadomość, że po raz pierwszy od 10 lat żaden Polak nie trafił na listę najczęściej cytowanych naukowców, i wskazują niskie finansowanie nauki.",
+   "tags": [
+    "nauka",
+    "polska",
+    "cytowania",
+    "finansowanie",
+    "uczelnie"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Oglądanie gier zamiast grania",
+   "summary_1_sentence": "Przeglądają raport o tym, że gracze spędzają więcej czasu na oglądaniu treści o grach niż na graniu, i opowiadają o własnych nawykach.",
+   "tags": [
+    "gry",
+    "youtube",
+    "diablo 4",
+    "red dead redemption",
+    "raport"
+   ]
+  },
+  {
+   "start_seconds": 633,
+   "title": "Wukong i gry soulslike",
+   "summary_1_sentence": "Włodek opowiada o tym, że Karolina gra w Wukonga, i żartuje o trudności gier soulslike.",
+   "tags": [
+    "wukong",
+    "soulslike",
+    "gry",
+    "karolina"
+   ]
+  },
+  {
+   "start_seconds": 685,
+   "title": "Kolory i imiona jak w „Wściekłych psach”",
+   "summary_1_sentence": "Spierają się o pseudonimy w stylu Mr Pink i o to, kto jaki kolor dostaje.",
+   "tags": [
+    "wściekłe psy",
+    "mr pink",
+    "żarty",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Polski serial akcji i oglądane seriale",
+   "summary_1_sentence": "Rozmawiają o nowej polskiej produkcji akcji, porównują ją do filmu Heat i wymieniają seriale, które aktualnie oglądają.",
+   "tags": [
+    "seriale",
+    "polska produkcja",
+    "heat",
+    "yellowstone",
+    "polecajki"
+   ]
+  },
+  {
+   "start_seconds": 815,
+   "title": "Jak zostać krytykiem filmowym",
+   "summary_1_sentence": "Karol uczy Włodka trzech zdań, które mają go uczynić krytykiem, w tym o Kubricku i filmie „Holy Motors”.",
+   "tags": [
+    "krytyk filmowy",
+    "kubrick",
+    "holy motors",
+    "żarty",
+    "kino"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dariusz Jemielniak",
+  "Andrzej Dragan",
+  "Piotrek",
+  "Ola",
+  "Karolina",
+  "Christopher Nolan",
+  "Stanley Kubrick"
+ ],
+ "running_jokes": [
+  "„Ja też nie wiem” powtarzane kilka razy z rzędu",
+  "Włodek i jego pomysły na tematy dla kobiet",
+  "Kolory i pseudonimy jak w „Wściekłych psach”",
+  "Instrukcja, jak zostać krytykiem filmowym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 238,
+   "text": "Więcej hajsu to nie jedyny środek na polepszenie stanu polskiej nauki, ale bez niego nie ma mowy o poprawie."
+  },
+  {
+   "start_seconds": 788,
+   "text": "Nie ma lepszego filmu niż Heat, jeżeli chodzi o akcję."
+  },
+  {
+   "start_seconds": 840,
+   "text": "Powiedzmy sobie szczerze, od czasów Odysei kosmicznej Kubricka nie powstało wielkie kino."
+  }
+ ]
+}

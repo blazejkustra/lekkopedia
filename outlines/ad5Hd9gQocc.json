@@ -1,0 +1,118 @@
+{
+ "id": "ad5Hd9gQocc",
+ "title": "ZAROBKI W TVP",
+ "date": "2024-04-18",
+ "duration": 956,
+ "summary": "Odcinek zaczyna się od paczki jeżyków i wywiadu o niejawnych zarobkach w TVP, a potem przechodzi do Daniela Obajtka i obietnicy Donalda Tuska o cenie paliwa 5,19 zł. Dalej komentują śmiech prezenterki TVN24 przy relacji o kości z zupy, przeróbki piosenek robione przez AI i zapowiedź startu Karola w Maratonie Warszawskim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Paczka jeżyków",
+   "summary_1_sentence": "Prowadzący dostają od nadawcy paczkę jeżyków i żartują z prezentów zamiast pieniędzy.",
+   "tags": [
+    "jeżyki",
+    "paczka",
+    "żarty",
+    "prezenty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Zarobki w TVP",
+   "summary_1_sentence": "Komentują odpowiedź prezentera, który nie ujawnia pensji, bo pracuje przez spółkę, oraz publikację dawnych zarobków pracowników TVP.",
+   "tags": [
+    "tvp",
+    "zarobki",
+    "telewizja",
+    "spółka",
+    "transparentność"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Obajtek i Lexus",
+   "summary_1_sentence": "Rozmawiają o Danielu Obajtku, jego zdjęciu z tankowania Lexusa i potrzebie rozliczenia jego pracy w Orlenie.",
+   "tags": [
+    "obajtek",
+    "orlen",
+    "paliwo",
+    "lexus"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Tusk i paliwo po 5,19",
+   "summary_1_sentence": "Analizują stare wypowiedzi Donalda Tuska o cenie benzyny oraz porównują ceny ropy i paliwa.",
+   "tags": [
+    "tusk",
+    "benzyna",
+    "ropa",
+    "ceny",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 396,
+   "title": "Śmiech w TVN24 przy kości z zupy",
+   "summary_1_sentence": "Dyskutują, czy prezenterka powinna przeprosić za śmiech przy relacji o przemocy domowej wobec mężczyzny.",
+   "tags": [
+    "tvn24",
+    "przemoc domowa",
+    "przeprosiny",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 677,
+   "title": "Przeróbki piosenek generowane przez AI",
+   "summary_1_sentence": "Pokazują serwis do tworzenia piosenek i przeróbki w stylu disco polo, które zalewają internet.",
+   "tags": [
+    "ai",
+    "muzyka",
+    "disco polo",
+    "memy",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 841,
+   "title": "Bieganie i Maraton Warszawski",
+   "summary_1_sentence": "Karol odpowiada na mail Pawła i zapowiada, że w tym roku biegnie Maraton Warszawski i zachęca widzów do wspólnego treningu.",
+   "tags": [
+    "bieganie",
+    "maraton",
+    "motywacja",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Daniel Obajtek",
+  "Donald Tusk",
+  "Sienkiewicz",
+  "Paweł",
+  "Michał",
+  "Radek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Jeżyki od Departamentu marketingu",
+  "Rączki jak z bursztynu",
+  "Płachta na byka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Ja nie jestem pracownikiem Telewizji Polskiej, ja jestem wspólnikiem w spółce, która pracuje dla Telewizji Polskiej."
+  },
+  {
+   "start_seconds": 51,
+   "text": "Wolelibyśmy pieniądze, ale niech będą batony."
+  },
+  {
+   "start_seconds": 945,
+   "text": "Zrobiliśmy wam darmową reklamę jeżyków na samym początku odcinka."
+  }
+ ]
+}

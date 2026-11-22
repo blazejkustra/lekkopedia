@@ -1,0 +1,94 @@
+{
+ "id": "X3MLCUg7k_o",
+ "title": "SubEdit vs BestPlayer - LS #844",
+ "date": "2014-05-22",
+ "duration": 295,
+ "summary": "Prowadzący zaczynają od informacji, że FBI szuka hakerów niepalących marihuany, i wyśmiewają stereotypy z filmów o hakowaniu. Potem wspominają własne doświadczenia z płytami CD, piratowaniem i niezbędnikami z programami. Odcinek kończy pojedynek odtwarzaczy SubEdit Player i BestPlayer, o którym mają zdecydować widzowie.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "FBI szuka hakerów",
+   "summary_1_sentence": "FBI chce zatrudniać hakerów, którzy nie palą marihuany, więc prowadzący zastanawiają się, kto się nadaje.",
+   "tags": [
+    "fbi",
+    "hakerzy",
+    "marihuana",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Filmy o hakerach",
+   "summary_1_sentence": "Rozmowa o tym, jak kino pokazuje hakowanie, z latającymi cyferkami i szybkim pisaniem.",
+   "tags": [
+    "filmy",
+    "hakowanie",
+    "cyferki",
+    "matrix"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Co to znaczy być hakerem",
+   "summary_1_sentence": "Prowadzący rozróżniają prawdziwe hakowanie od instalowania programów do ataków DDoS jako nastolatek.",
+   "tags": [
+    "ddos",
+    "haker",
+    "nastolatek",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Piractwo i emulatory",
+   "summary_1_sentence": "Wspomnienia o ściąganiu z torrentów, Kazaa i emule oraz nagrywaniu płyt z oprogramowaniem.",
+   "tags": [
+    "torrent",
+    "kazaa",
+    "emule",
+    "piractwo"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Płyty z niezbędnikiem",
+   "summary_1_sentence": "Pamiętają płyty CD Action, Nero, kodeki i zestawy programów, które instalowało się po reinstalacji Windowsa.",
+   "tags": [
+    "cd action",
+    "niezbędnik",
+    "windows",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "SubEdit vs BestPlayer",
+   "summary_1_sentence": "Prowadzący proszą widzów, by zagłosowali, który odtwarzacz był lepszy.",
+   "tags": [
+    "subedit",
+    "bestplayer",
+    "odtwarzacz",
+    "głosowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Angelina Jolie"
+ ],
+ "running_jokes": [
+  "Mem \"spróbuj przez SSH\" jako uniwersalna rada w filmach o hakerach",
+  "Pozdrowienia dla roczników 80"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 240,
+   "text": "Wy zadecydujcie, głosujcie na Facebooku, głosujcie na YouTubie."
+  },
+  {
+   "start_seconds": 265,
+   "text": "Prawdziwy haker miał zawsze niezbędnik na końcu."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "b0jR3OL-U30",
+ "title": "Czy TVP kłamie? *Tropimy FAKE NEWSY* - Lekko Stronniczy #1012",
+ "date": "2019-08-20",
+ "duration": 522,
+ "summary": "Prowadzący parodiują \"Sprawę dla reportera\" i rozmawiają o fake newsach w TVP, wymieniając przykłady przekłamań. Omawiają też, dlaczego ludzie łapią się na fałszywe informacje i czy da się znaleźć obiektywne media. Na końcu odpowiadają na mail Tomasza o piwie.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Dziennikarze TVP i przekłamania",
+   "summary_1_sentence": "Wstęp o rzetelności dziennikarzy telewizji publicznej i przekazie dla obywateli.",
+   "tags": [
+    "tvp",
+    "dziennikarze",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Parodia Sprawy dla reportera",
+   "summary_1_sentence": "Prowadzący wcielają się w prowadzącego programu reporterskiego.",
+   "tags": [
+    "parodia",
+    "jaworowicz",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Przykłady fake newsów w TVP",
+   "summary_1_sentence": "Lista wpadek: napaść na Beatę Kempę, wycinka drzew i uścisk dłoni Trumpa z Tuskiem.",
+   "tags": [
+    "fake news",
+    "tvp",
+    "kempa",
+    "tusk"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Starsi ludzie i internet",
+   "summary_1_sentence": "Rozmowa o tym, że dezinformacja łapie również wykształconych ludzi.",
+   "tags": [
+    "internet",
+    "dezinformacja",
+    "janda",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Brak czasu i obiektywne media",
+   "summary_1_sentence": "Prowadzący zastanawiają się, gdzie znaleźć wiarygodne i w miarę obiektywne źródła informacji.",
+   "tags": [
+    "media",
+    "obiektywizm",
+    "informacja"
+   ]
+  },
+  {
+   "start_seconds": 348,
+   "title": "Francuski minister na Mont Blanc i Reddit",
+   "summary_1_sentence": "Przykład przerobionego zdjęcia i wykrywanie manipulacji przez internautów.",
+   "tags": [
+    "photoshop",
+    "reddit",
+    "manipulacja",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 427,
+   "title": "Mail Tomasza o piwku",
+   "summary_1_sentence": "Pytanie, czy jedno piwo dziennie od poniedziałku do piątku to już alkoholizm.",
+   "tags": [
+    "mail",
+    "alkohol",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 485,
+   "title": "Mikrofon na skarpetce",
+   "summary_1_sentence": "Żartobliwy finał z mikrofonem przymocowanym do skarpetki.",
+   "tags": [
+    "mikrofon",
+    "outro",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodzimierz Jaworowicz",
+  "Beata Kempa",
+  "Donald Trump",
+  "Donald Tusk",
+  "Krystyna Janda",
+  "Tomasz"
+ ],
+ "running_jokes": [
+  "Parodia prowadzącego Sprawę dla reportera",
+  "Mikrofon w skarpetce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Fake newsy przytrafiają się nawet w telewizji polskiej."
+  }
+ ]
+}

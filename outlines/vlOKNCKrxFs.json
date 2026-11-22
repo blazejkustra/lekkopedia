@@ -1,0 +1,101 @@
+{
+ "id": "vlOKNCKrxFs",
+ "title": "Bear Grylls - LS #241",
+ "date": "2012-01-30",
+ "duration": 447,
+ "summary": "Poniedziałkowy odcinek zaczyna się od żartów o loterii i ciśnieniu, potem prowadzący zapraszają na piwo w Katowicach. Główny wątek to Bear Grylls i historia człowieka, który naśladował go w dziczy, a następnie rozmowa o ewolucji i paliwach alternatywnych.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Loteria, ciśnienie i pani Kasia",
+   "summary_1_sentence": "Rozgrzewka z żartami o szansach Włodka na dzień dobry, wysokim ciśnieniu i opowieść o pani Kasi.",
+   "tags": [
+    "wstęp",
+    "ciśnienie",
+    "pani kasia",
+    "totolotek"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Zaproszenie na piwo do Katowic",
+   "summary_1_sentence": "Prowadzący zapraszają widzów na spotkanie 10 lutego w Katowicach.",
+   "tags": [
+    "katowice",
+    "piwo",
+    "spotkanie",
+    "10 lutego"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Bear Grylls i Into the Wild",
+   "summary_1_sentence": "Opowiadają o Bearze Gryllsie, jego reżyserowanych wyprawach i o człowieku w Szkocji, który zbyt dosłownie go naśladował.",
+   "tags": [
+    "bear grylls",
+    "survival",
+    "into the wild",
+    "szkocja"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Ewolucja i rewolucja agrarna",
+   "summary_1_sentence": "Włodek tłumaczy, że człowiek się zmienił i nie wróci do życia jak dawniej, po czym przechodzą do początków rolnictwa w dorzeczu Eufratu i Tygrysu.",
+   "tags": [
+    "ewolucja",
+    "rolnictwo",
+    "historia",
+    "nomadzi"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Tankowanie za złotówkę",
+   "summary_1_sentence": "Karol opowiada o Polakach jeżdżących na oleju rzepakowym i o pomyśle dolewania wody do paliwa.",
+   "tags": [
+    "paliwo",
+    "rzepak",
+    "polacy",
+    "wynalazki"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Chemia Włodka i silniki elektryczne",
+   "summary_1_sentence": "Włodek myli symbole pierwiastków, a potem rozmowa dotyczy samochodów elektrycznych, ich zasięgu i Priusa.",
+   "tags": [
+    "chemia",
+    "elektryki",
+    "prius",
+    "wodór"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bear Grylls",
+  "Martyna Wojciechowska",
+  "Wojciech Cejrowski",
+  "Eddie Vedder",
+  "Robin Hood",
+  "pani Kasia",
+  "Jurek"
+ ],
+ "running_jokes": [
+  "Włodek i niepewne dzień dobry jak loteria",
+  "Włodek słaby z chemii",
+  "pani Kasia odwiedzająca Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 210,
+   "text": "My ewoluowaliśmy. Jesteśmy teraz cywilizowanymi ludźmi."
+  },
+  {
+   "start_seconds": 387,
+   "text": "Jak mu nie wyjdzie, to się będę z niego śmiał, ale będę doceniał, że próbował."
+  }
+ ]
+}

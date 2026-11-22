@@ -1,0 +1,74 @@
+{
+ "id": "e6EwIzXGoUU",
+ "title": "Szkoła Demokratyczna - LS #554",
+ "date": "2013-04-11",
+ "duration": 370,
+ "summary": "Odcinek zaczyna się od sponsora, płatków Nestle Cornflakes, i propozycji PSL, by w polskiej telewizji zamiast lektora były napisy. Główny wątek to szkoła demokratyczna powstająca w Poznaniu, gdzie uczniowie sami wybierają zajęcia, oraz rozważania, dla jakich dzieci taki system byłby dobry.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Sponsor Nestle Cornflakes",
+   "summary_1_sentence": "Karol opowiada o cornflakesach z ciepłym mlekiem na śniadanie w Indiach, reklamując sponsora.",
+   "tags": [
+    "nestle",
+    "sponsor",
+    "indie",
+    "śniadanie"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "PSL chce napisów zamiast lektora",
+   "summary_1_sentence": "Posłowie PSL proponują dodawanie napisów w filmach, a prowadzący dyskutują, czy obejrzeliby film z napisami.",
+   "tags": [
+    "psl",
+    "lektor",
+    "napisy",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Szkoła demokratyczna w Poznaniu",
+   "summary_1_sentence": "W Poznaniu powstaje szkoła, w której uczniowie wybierają kursy i nauczycieli, bez ocen, ale z egzaminem na koniec semestru.",
+   "tags": [
+    "szkoła",
+    "poznań",
+    "demokratyczna",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Czy posłaliby tam swoje dziecko",
+   "summary_1_sentence": "Prowadzący żartują o Poznaniu i dyskutują, czy taka szkoła zadziała dla każdego dziecka, czy tylko dla ciekawych świata.",
+   "tags": [
+    "poznań",
+    "dzieci",
+    "szkoła",
+    "indywidualizm"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Abraham Lincoln",
+  "Mikołaj"
+ ],
+ "running_jokes": [
+  "Gała i nic nierobienie",
+  "Koziołki z Poznania",
+  "Abraham Lincoln jako patron demokracji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 66,
+   "text": "Żeby było widać dokładnie, jak się orze pole, to będzie wtedy widać napisy na telewizorach."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Jak jest szkoła demokratyczna, to musi być Abraham Lincoln."
+  }
+ ]
+}

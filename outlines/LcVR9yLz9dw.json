@@ -1,0 +1,110 @@
+{
+ "id": "LcVR9yLz9dw",
+ "title": "Sprawdzamy czy internet jest już martwy",
+ "date": "2025-12-09",
+ "duration": 884,
+ "summary": "Tytułowy temat to martwy internet: prowadzący zaczynają od zamknięcia aplikacji z tapetami MKBHD, potem omawiają wpis Aleksandry Przegalińskiej o generowanych przez AI artykułach i farmach treści. Dyskutują, jak to regulować, wspominają o australijskim zakazie social mediów dla osób poniżej 16 lat, a na koniec żartują o Alfach i nowym pociągu RegioJet.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "MKBHD zamyka aplikację Panels",
+   "summary_1_sentence": "Prowadzący komentują koniec płatnej aplikacji z tapetami wypuszczonej przez MKBHD rok wcześniej.",
+   "tags": [
+    "mkbhd",
+    "aplikacje",
+    "tapety",
+    "technologia",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Przegalińska i martwy internet",
+   "summary_1_sentence": "Karol pokazuje wpis Aleksandry Przegalińskiej o artykułach o jej życiu prywatnym generowanych przez AI na dziesiątkach stron.",
+   "tags": [
+    "przegalińska",
+    "ai",
+    "martwy internet",
+    "prywatność",
+    "seo"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Czy da się to regulować",
+   "summary_1_sentence": "Rozmawiają o farmach stron i fałszywych reklamach z celebrytami oraz o tym, czy odpowiedzialność można przerzucić na platformy i Google.",
+   "tags": [
+    "regulacje",
+    "reklamy",
+    "google",
+    "facebook",
+    "oszustwa"
+   ]
+  },
+  {
+   "start_seconds": 581,
+   "title": "Zakaz social mediów dla młodych w Australii",
+   "summary_1_sentence": "Karol opisuje australijski zakaz korzystania z mediów społecznościowych przez osoby poniżej 16 lat oraz pytania o jego egzekwowanie.",
+   "tags": [
+    "australia",
+    "social media",
+    "dzieci",
+    "regulacje",
+    "zakaz"
+   ]
+  },
+  {
+   "start_seconds": 658,
+   "title": "Alfa Romeo, Kaczyński i chaotyczna końcówka",
+   "summary_1_sentence": "Rozmowa schodzi na Alfy Romeo, brata Włodka i filmik z Jarosławem Kaczyńskim, a potem na dziwne nagranie z paczkomatem na uczelni.",
+   "tags": [
+    "alfa romeo",
+    "kaczyński",
+    "memy",
+    "żarty",
+    "paczkomat"
+   ]
+  },
+  {
+   "start_seconds": 787,
+   "title": "Pociąg RegioJet z Warszawy do Krakowa",
+   "summary_1_sentence": "Przed zakończeniem Karol i Włodek porównują ceny biletów w nowym pociągu RegioJet i planują jego przetestowanie.",
+   "tags": [
+    "regiojet",
+    "pociągi",
+    "podróże",
+    "ceny",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "MKBHD",
+  "Aleksandra Przegalińska",
+  "Wojtek Kardyś",
+  "Szymon Hołownia",
+  "Rafał Brzoska",
+  "Jarosław Kaczyński",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "Zmiana nazwy portalu: dawniej Twitter, teraz X",
+  "No tak, no tak, no tak: powtarzane potakiwania",
+  "Włodek i Alfa Romeo",
+  "Łapy, łapy przy Kaczyńskim"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 115,
+   "text": "Stary, stary, za apkę z tapetami w 2025 roku."
+  },
+  {
+   "start_seconds": 262,
+   "text": "Czy naprawdę tego chcemy?"
+  },
+  {
+   "start_seconds": 734,
+   "text": "Dobra realizacja livea. Wszyscy mamy magisterkę."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "kGiJLBFo3Xg",
+ "title": "Karol vs. Grecja - LS #224",
+ "date": "2012-01-05",
+ "duration": 361,
+ "summary": "Czwartkowy odcinek zaczyna się od zaproszenia na Facebooka i żartów z pani Kasi. Prowadzący komentują podwyżkę VAT-u na Węgrzech i pomysł dwóch Amerykanów na nowy, uproszczony kalendarz. Na koniec Włodek prezentuje sweter od mamy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i Facebook",
+   "summary_1_sentence": "Prowadzący zapraszają na Facebooka i żartują z pani Kasi oraz z szybkiego czytania Włodka.",
+   "tags": [
+    "intro",
+    "facebook",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Węgry i najwyższy VAT w Europie",
+   "summary_1_sentence": "Żartobliwa rozmowa o węgierskim VAT-ie na poziomie 27 procent i wyimaginowany telefon z Węgier do Brukseli.",
+   "tags": [
+    "węgry",
+    "vat",
+    "unia europejska",
+    "podatki"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Kryzys w Grecji i pakiet pomocowy",
+   "summary_1_sentence": "Karol narzeka, że Polska musi pomagać Grecji, która według niego żyje sjestą.",
+   "tags": [
+    "grecja",
+    "kryzys",
+    "unia europejska"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Pomysł nowego kalendarza",
+   "summary_1_sentence": "Omawiają propozycję Richarda Henry'ego i Steve'a Hanke'a, by zmienić kalendarz tak, aby ta sama data zawsze wypadała w ten sam dzień tygodnia.",
+   "tags": [
+    "kalendarz",
+    "reforma",
+    "święta",
+    "długie weekendy"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Sweterek Włodka i pożegnanie",
+   "summary_1_sentence": "Włodek pokazuje sweter od mamy, a prowadzący zapowiadają spotkanie na piwie w Katowicach.",
+   "tags": [
+    "sweter",
+    "katowice",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Jureczek",
+  "Richard Henry",
+  "Steve Hanke"
+ ],
+ "running_jokes": [
+  "pani Kasia i jej rola w odcinkach",
+  "Włodek jako najszybciej czytający lektor w Polsce",
+  "wyimaginowane rozmowy telefoniczne z Węgrami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Polska jest lepsza od Węgier."
+  },
+  {
+   "start_seconds": 310,
+   "text": "Sweterek Włodbeczek."
+  }
+ ]
+}

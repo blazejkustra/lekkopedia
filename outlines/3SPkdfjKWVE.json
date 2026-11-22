@@ -1,0 +1,82 @@
+{
+ "id": "3SPkdfjKWVE",
+ "title": "Telezakupy Mango - LS #502",
+ "date": "2013-01-29",
+ "duration": 397,
+ "summary": "Odcinek zaczyna się od Hunzów, ludu z Himalajów słynącego z długowieczności, i żartów o tym, jak ich przekonać do przyjęcia obcego. Potem prowadzący przechodzą do uzdrowicielskiego wydarzenia ks. Johna Bashobory na Stadionie Narodowym. Cenę biletów komentują parodią telezakupów Mango.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Hunzowie i długowieczność",
+   "summary_1_sentence": "Opis ludu z Himalajów, który podobno dożywa stu lat, pije wino i nie zna pieniędzy.",
+   "tags": [
+    "hunzowie",
+    "długowieczność",
+    "himalaje",
+    "pakistan"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Jak dostać się do plemienia",
+   "summary_1_sentence": "Żartobliwy scenariusz z bateryjkami, latarką i telewizorem, który kończy się włóczniami.",
+   "tags": [
+    "żart",
+    "skecz",
+    "technologia",
+    "plemię"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Ksiądz uzdrawiający na Stadionie Narodowym",
+   "summary_1_sentence": "Prowadzący omawiają uzdrawianie na stadionie i płatne wejściówki na spotkanie.",
+   "tags": [
+    "stadion narodowy",
+    "uzdrawianie",
+    "bilety",
+    "ksiądz"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Telezakupy Mango",
+   "summary_1_sentence": "Parodia telezakupowa, w której cena biletu na uzdrawianie spada coraz niżej.",
+   "tags": [
+    "telezakupy",
+    "parodia",
+    "ceny",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "9000 sprzedanych wejściówek",
+   "summary_1_sentence": "Puenta o tym, że 9000 osób liczy na to, że zapłacą i ozdrowieją.",
+   "tags": [
+    "wejściówki",
+    "puenta",
+    "uzdrowienie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "John Bashobora"
+ ],
+ "running_jokes": [
+  "Parodia telezakupów z ceną, która w kolejnych zdaniach spada",
+  "Zadzwoń teraz i dostaniesz gratis"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 287,
+   "text": "Ten niesamowity ssący odkurzacz, który obciąga, odkurza i dociąga, kosztuje tylko 40 zł. Zadzwoń teraz!"
+  },
+  {
+   "start_seconds": 366,
+   "text": "Jest 9000 ludzi, którzy myślą, że jak zapłacą, to nagle ozdrowieją."
+  }
+ ]
+}

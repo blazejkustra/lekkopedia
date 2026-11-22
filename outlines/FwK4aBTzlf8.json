@@ -1,0 +1,76 @@
+{
+ "id": "FwK4aBTzlf8",
+ "title": "Zhackowane Samochody - LS #637",
+ "date": "2013-08-06",
+ "duration": 285,
+ "summary": "Prowadzący opowiadają o konferencji Defcon, gdzie hakerom udało się zdalnie ingerować w hamulce Toyoty Prius i Forda. Wątek schodzi na żarty o drogich autach, PayPassie, golfie i ich zamiłowaniu do starych samochodów bez elektroniki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i żarty o wywiadach",
+   "summary_1_sentence": "Prowadzący żartobliwie wspominają, kto z nich robi dobre wywiady.",
+   "tags": [
+    "wywiady",
+    "żart",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Defcon i zhakowane auta",
+   "summary_1_sentence": "Hakerom udało się włączyć lub wyłączyć hamulce w Toyocie Prius i Fordzie.",
+   "tags": [
+    "defcon",
+    "hakerzy",
+    "samochody",
+    "hamulce"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Mercedes CL65 i ceny aut",
+   "summary_1_sentence": "Rozmowa o nabrzmiałym jak jądra Mercedesie i jego milionowej cenie katalogowej.",
+   "tags": [
+    "mercedes",
+    "cena",
+    "samochody",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Artykuły o PayPassie",
+   "summary_1_sentence": "Drwiny z sponsorowanych tekstów o zabezpieczaniu kart zbliżeniowych przed skanowaniem.",
+   "tags": [
+    "paypass",
+    "karty",
+    "artykuły sponsorowane"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Golf i elektronika w autach",
+   "summary_1_sentence": "Prowadzący żartują o kontuzjogennym golfie i dyskutują o elektronice w nowych samochodach.",
+   "tags": [
+    "golf",
+    "elektronika",
+    "peugeot",
+    "stare auta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "niemieckie samochody mają zryte silniki",
+  "jak nabrzmiałe jądra, jak przerośnięta prostata"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 120,
+   "text": "Mam radio, nie działa, jest na kasety, mam schowek podświetlany."
+  }
+ ]
+}

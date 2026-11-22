@@ -1,0 +1,83 @@
+{
+ "id": "UCo-CDX4FUE",
+ "title": "Zapłacili w pustym sklepie - LS #655",
+ "date": "2013-08-30",
+ "duration": 256,
+ "summary": "Odcinek zaczyna się parodią podcastu \"Lekko Technologiczny\" i opisem myszki A4Tech, po czym prowadzący rozmawiają o nowym PS4 i Xboksie. Główny wątek dotyczy afroamerykanów, którzy zostawili pieniądze w zamkniętym sklepie, oraz rozmowy o nierównościach społecznych i uczciwości w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Lekko Technologiczny: myszka A4Tech",
+   "summary_1_sentence": "Parodia podcastu technologicznego z długim opisem myszki laserowej A4Tech Evolution Game Laser Oscar X750 Extra Fire.",
+   "tags": [
+    "parodia",
+    "myszka",
+    "a4tech",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "PS4 i Xbox",
+   "summary_1_sentence": "Prowadzący komentują nowy design konsol PS4 i Xboksa, który jest kanciasty.",
+   "tags": [
+    "ps4",
+    "xbox",
+    "konsole",
+    "design"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Zapłacili w pustym sklepie",
+   "summary_1_sentence": "Grupa afroamerykanów weszła do zamkniętego sklepu, wzięła towar i zostawiła pieniądze na ladzie, a właściciel nagrodził ich kartą stałego klienta.",
+   "tags": [
+    "sklep",
+    "afroamerykanie",
+    "uczciwość",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Stereotypy i przestępczość w USA",
+   "summary_1_sentence": "Rozmowa o filmie Crash, ubóstwie, gorszym systemie edukacji i reputacji czarnych dzielnic w Stanach.",
+   "tags": [
+    "usa",
+    "przestępczość",
+    "edukacja",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Płacenie w polskich knajpach",
+   "summary_1_sentence": "Prowadzący porównują sytuację do Polski, gdzie nie płaci się w restauracji, gdy kelner nie przynosi rachunku, i zastanawiają się, jakim państwem chcemy żyć.",
+   "tags": [
+    "polska",
+    "restauracje",
+    "państwo",
+    "uczciwość"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kronenberg"
+ ],
+ "running_jokes": [
+  "Parodia podcastu Lekko Technologiczny",
+  "Nowe PS4 wyglądające jak pączek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Witamy w naszym pierwszym odcinku podcastu Lekko Technologiczny."
+  },
+  {
+   "start_seconds": 120,
+   "text": "Dostali kartę stałego klienta, bo właściciel uznał, że tak uczciwych ludzi jeszcze w życiu nie widział."
+  }
+ ]
+}

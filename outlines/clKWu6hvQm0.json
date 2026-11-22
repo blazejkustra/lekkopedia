@@ -1,0 +1,82 @@
+{
+ "id": "clKWu6hvQm0",
+ "title": "Paznokcie z czynnikiem - LS #916",
+ "date": "2014-09-01",
+ "duration": 326,
+ "summary": "Prowadzący omawiają lakier do paznokci wykrywający tabletkę gwałtu i zastanawiają się, jak działa ten sposób. Rozmowa przechodzi na narkotyki, legalizację marihuany, aplikacje randkowe takie jak Tinder i kalkulatory. Włodek jest gościem w Warszawie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Włodek przyjechał do Karola do Warszawy i zaczyna się poniedziałkowy odcinek.",
+   "tags": [
+    "wstęp",
+    "poniedziałek",
+    "warszawa",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Lakier wykrywający tabletkę gwałtu",
+   "summary_1_sentence": "Omówienie wynalazku z Uniwersytetu Północnej Karoliny i zalet oraz niedogodności testowania drinka palcem.",
+   "tags": [
+    "lakier",
+    "ghb",
+    "bezpieczeństwo",
+    "drink"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Narkotyki i marihuana",
+   "summary_1_sentence": "Rozmowa o dealerach, szkodliwości narkotyków i legalizacji marihuany za 20 lat.",
+   "tags": [
+    "narkotyki",
+    "marihuana",
+    "legalizacja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Po co tabletka gwałtu",
+   "summary_1_sentence": "Poważniejsza refleksja o motywach stosowania tabletek i definicji gwałtu.",
+   "tags": [
+    "gwałt",
+    "refleksja",
+    "prawo",
+    "relacje"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Tinder i kalkulatory",
+   "summary_1_sentence": "Krytyka aplikacji randkowych jako infantylizacji relacji i porównanie do kalkulatorów.",
+   "tags": [
+    "tinder",
+    "relacje",
+    "technologia",
+    "kalkulatory"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Karol jako dziewczyna w przykładzie",
+  "Pomyłki z wzywaniem marihuany dożylnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Wsadzisz palec do drinka i on zmienia kolor."
+  },
+  {
+   "start_seconds": 285,
+   "text": "Jak ktoś w Korei Północnej może używać kalkulatora?"
+  }
+ ]
+}

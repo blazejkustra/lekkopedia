@@ -1,0 +1,89 @@
+{
+ "id": "Ghde0ET-iJ4",
+ "title": "Tv Trwam - LS #957",
+ "date": "2014-10-28",
+ "duration": 411,
+ "summary": "Prowadzący łamią swoją zasadę i podejmują temat ojca Rydzyka, który twierdzi, że TV Trwam nie musi płacić kar nałożonych przez KRRiT. Z wątku wynika dyskusja o prawie i Kościele, ateizmie w polityce oraz satyryczna scenka debaty z ateistą w roli kandydata.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ojciec Rydzyk i tematy kościelne",
+   "summary_1_sentence": "Tłumaczą, że Rydzyk to biznes, więc mogą podjąć temat mimo własnej zasady unikania religii.",
+   "tags": [
+    "rydzyk",
+    "religia",
+    "biznes",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Prawo mnie nie obowiązuje",
+   "summary_1_sentence": "Komentują wypowiedź Rydzyka o karach KRRiT i dyskutują, czy Kościół może stać poza prawem.",
+   "tags": [
+    "krrit",
+    "tv trwam",
+    "prawo",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Finansowanie i mydlenie oczu",
+   "summary_1_sentence": "Żartują z druczków na darowizny dla TV Trwam i Radia Maryja oraz z telewizji, która rzekomo mydli oczy.",
+   "tags": [
+    "finansowanie",
+    "darowizny",
+    "media",
+    "tvn"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Ateista jako kandydat",
+   "summary_1_sentence": "Wspominają, że w USA ateista nie ma szans na prezydenturę, a w Polsce wyborcy chcą wiedzieć, w co wierzy polityk.",
+   "tags": [
+    "ateizm",
+    "wybory",
+    "usa",
+    "tusk"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Scenka debaty z ateistą",
+   "summary_1_sentence": "Parodiują debatę wyborczą, w której ateista przegrywa, bo pytają go o wiarę.",
+   "tags": [
+    "scenka",
+    "debata",
+    "ateista",
+    "satyra"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tadeusz Rydzyk",
+  "Donald Tusk",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Mydlenie oczu: media komercyjne kontra TV Trwam",
+  "Pytanie do polityka, jak się żegna",
+  "Odcinki kończą się reklamą książki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Mnie jako katolika prawo nie obowiązuje."
+  },
+  {
+   "start_seconds": 232,
+   "text": "W Stanach nie ma szans, żeby ateista został prezydentem."
+  },
+  {
+   "start_seconds": 282,
+   "text": "Jeżeli w Boga nie wierzę, to ja na niego nie zagłosuję, koniec."
+  }
+ ]
+}

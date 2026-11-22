@@ -1,0 +1,87 @@
+{
+ "id": "1WdN0WGN_CE",
+ "title": "Kobiety nie chcą płacić - LS #204",
+ "date": "2011-12-08",
+ "duration": 355,
+ "summary": "Odcinek zaczyna się od żartów o koszulkach i czekoladzie, a potem prowadzący omawiają zarobki w PZPN i dlaczego polskie kobiety nie chcą rodzić. Na końcu odpowiadają na mail o skrócie LS.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Koszulki i powitanie",
+   "summary_1_sentence": "Prowadzący żartują o swoich koszulkach z przeróbkami płyt i pozdrawiają widzów.",
+   "tags": [
+    "intro",
+    "koszulki",
+    "joy division",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Czekolada i grupa na Facebooku",
+   "summary_1_sentence": "Grupa na Facebooku o jedzeniu czekolady z braku kogoś, dla kogo trzeba być szczupłą, przechodzi w parodię produkcji wyrobów czekoladopodobnych.",
+   "tags": [
+    "facebook",
+    "czekolada",
+    "parodia",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Zarobki w PZPN",
+   "summary_1_sentence": "Omawiają wysokie zarobki Grzegorza Lato, Zdzisława Kręciny i sprzątaczki w PZPN.",
+   "tags": [
+    "pzpn",
+    "zarobki",
+    "lato",
+    "kręcina"
+   ]
+  },
+  {
+   "start_seconds": 199,
+   "title": "Dlaczego kobiety nie chcą rodzić",
+   "summary_1_sentence": "Rozmawiają o tym, dlaczego Polki odkładają macierzyństwo, i o roli antykoncepcji.",
+   "tags": [
+    "dzietność",
+    "kobiety",
+    "macierzyństwo",
+    "antykoncepcja"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Mail o skrócie LS",
+   "summary_1_sentence": "Mariusz pisze, że LS kojarzy mu się z odcinkiem lędźwiowo-krzyżowym, a prowadzący zapowiadają kolejne odcinki.",
+   "tags": [
+    "maile",
+    "ls",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Grzegorz Lato",
+  "Zdzisław Kręcina",
+  "Mariusz"
+ ],
+ "running_jokes": [
+  "wyrób czekoladopodobny",
+  "ręka rękę myje",
+  "Proszę pana",
+  "pani Kasia pomocnica Mikołaja"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "Nie wsadzam ręki w portfel PZPN."
+  },
+  {
+   "start_seconds": 134,
+   "text": "Ile z tego zjada ZUS?"
+  }
+ ]
+}

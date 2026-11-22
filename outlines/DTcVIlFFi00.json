@@ -1,0 +1,127 @@
+{
+ "id": "DTcVIlFFi00",
+ "title": "Dostaliśmy pracę na magazynie",
+ "date": "2024-07-15",
+ "duration": 794,
+ "summary": "Poniedziałkowy odcinek zaczynający tydzień w magazynie Morele. Prowadzący komentują finał Euro 2024, rozmawiają o opasce Whoop, wspominają zniszczone miejsce w Nowej Hucie i znak „strefa ruchu” na Muranowie. Pojawiają się też ceny u fryzjera i zapowiedź kolejnych odcinków.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Start tygodnia w magazynie Morele",
+   "summary_1_sentence": "Prowadzący witają widzów, opisują magazyn i pokazują system automatycznego składowania.",
+   "tags": [
+    "morele",
+    "magazyn",
+    "asrs",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Finał Euro 2024",
+   "summary_1_sentence": "Żartobliwa i emocjonalna dyskusja o grze Anglii, Southgate'cie i kiszonych ogórkach.",
+   "tags": [
+    "euro 2024",
+    "anglia",
+    "hiszpania",
+    "piłka nożna"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Inspiracja starszymi twórcami",
+   "summary_1_sentence": "Rozmowa o dwóch starszych przedsiębiorcach i twórcach, którzy są dla prowadzących inspiracją.",
+   "tags": [
+    "inspiracja",
+    "przedsiębiorcy",
+    "youtube",
+    "wiek"
+   ]
+  },
+  {
+   "start_seconds": 337,
+   "title": "Opaska Whoop",
+   "summary_1_sentence": "Włodek tłumaczy zalety opaski Whoop i abonamentu, a Karol kwestionuje jej sens i wspomina Ronaldo.",
+   "tags": [
+    "whoop",
+    "opaska",
+    "sport",
+    "abonament"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Ceny u fryzjera",
+   "summary_1_sentence": "Rozmowa o cenie strzyżenia i golenia brody w Krakowie.",
+   "tags": [
+    "fryzjer",
+    "ceny",
+    "kraków",
+    "broda"
+   ]
+  },
+  {
+   "start_seconds": 530,
+   "title": "Maile i zniszczone miejsce w Nowej Hucie",
+   "summary_1_sentence": "Widz informuje, że popularne miejsce w Nowej Hucie zostało zniszczone, a prowadzący żałują utraty atrakcji.",
+   "tags": [
+    "nowa huta",
+    "maile",
+    "zniszczenia",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Znak „strefa ruchu” na Muranowie",
+   "summary_1_sentence": "Historia znaku z okładki, który po petycji przywrócono na Muranowie.",
+   "tags": [
+    "warszawa",
+    "muranów",
+    "petycja",
+    "hip-hop"
+   ]
+  },
+  {
+   "start_seconds": 712,
+   "title": "Zakończenie i zapowiedź tygodnia",
+   "summary_1_sentence": "Karol żartobliwie typuje wynik finału Euro, a prowadzący zapowiadają dalsze odcinki z magazynu Morele.",
+   "tags": [
+    "euro 2024",
+    "zakończenie",
+    "morele",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Gareth Southgate",
+  "Jude Bellingham",
+  "Szymon Marciniak",
+  "Cristiano Ronaldo",
+  "Raheem Sterling",
+  "Belmondo",
+  "Bałagane",
+  "Rafał Trzaskowski",
+  "Aleksander Miszalski",
+  "Bartek (widz)"
+ ],
+ "running_jokes": [
+  "Woda z kiszonych ogórków jako sekret Anglii",
+  "Karol jako adwokat Whoopa",
+  "Zniszczyli!",
+  "Kibicowanie sezonowe"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 180,
+   "text": "Ponoć to jest sekret Anglii: woda z kiszonych ogórków."
+  },
+  {
+   "start_seconds": 686,
+   "text": "Ponad 2000 podpisów to niedużo, ale przywrócono i ten znak stoi."
+  }
+ ]
+}

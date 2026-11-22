@@ -1,0 +1,141 @@
+{
+ "id": "m6SKrldimT8",
+ "title": "Kolejna akcja łatwogang",
+ "date": "2026-06-03",
+ "duration": 863,
+ "summary": "Karol i Włodek rozmawiają o drugiej akcji Łatwogang, czyli rowerowej wyprawie na rzecz dzieci z DMD, wyrażając podziw, ale też wątpliwości dotyczące leku, systemu ochrony zdrowia i zbiórek. W dalszej części są tematy lżejsze: phishing na Bookingu, stary odcinek 1196 o wieku 37 lat i strona internetowa żony Karola zrobiona z pomocą AI.",
+ "topics": [
+  {
+   "start_seconds": 34,
+   "title": "Podziw dla Łatwogang",
+   "summary_1_sentence": "Włodek wyraża podziw dla autentyczności Łatwogang i jego zaangażowania w wyprawę rowerem oraz kontakt z Maksiem.",
+   "tags": [
+    "łatwogang",
+    "rower",
+    "autentyczność",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Kontrowersje wokół leku na DMD",
+   "summary_1_sentence": "Karol referuje zarzuty, że lek, którego refundacji chce Łatwogang, nie jest dopuszczony w Europie i ma ograniczone dowody skuteczności.",
+   "tags": [
+    "dmd",
+    "lek",
+    "refundacja",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Zbiórki a system ochrony zdrowia",
+   "summary_1_sentence": "Rozmawiają o tym, że zbiórki internetowe nie zastąpią systemowych rozwiązań, i o potrzebie racjonalnego podejścia do pomagania.",
+   "tags": [
+    "zbiórka",
+    "system zdrowia",
+    "racjonalizm",
+    "charytatywność"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Jednoczenie ludzi i polaryzacja",
+   "summary_1_sentence": "Spierają się o to, czy takie akcje jednoczą, czy polaryzują, i o stosunek do Polski w świetle słów Taco z koncertu.",
+   "tags": [
+    "polska",
+    "polaryzacja",
+    "taco",
+    "patriotyzm"
+   ]
+  },
+  {
+   "start_seconds": 448,
+   "title": "Kurier i nadmierny racjonalizm",
+   "summary_1_sentence": "Włodek diagnozuje u Karola nadmierny racjonalizm jako mechanizm obronny, a rozmowa wraca do doceniania akcji i zwracania uwagi na choroby rzadkie.",
+   "tags": [
+    "racjonalizm",
+    "psychologia",
+    "kurier",
+    "dmd"
+   ]
+  },
+  {
+   "start_seconds": 603,
+   "title": "Rower, siodełko i pij wodę",
+   "summary_1_sentence": "Żartują o bólu tyłka po długiej trasie rowerowej i o apelach \"pij wodę\" na koncertach.",
+   "tags": [
+    "rower",
+    "koncert",
+    "woda",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 679,
+   "title": "Phishing na Bookingu",
+   "summary_1_sentence": "Czytają maile widzów o oszustwach po rezerwacji na Bookingu, w tym historię hotelu w Paryżu.",
+   "tags": [
+    "booking",
+    "phishing",
+    "oszustwo",
+    "maile widzów"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Odcinek 1196 i wiek 37 lat",
+   "summary_1_sentence": "Widz przypomina stary odcinek, w którym Karol prosił o notowanie obietnic Włodka o tym, ile jeszcze osiągnie w życiu.",
+   "tags": [
+    "archiwum",
+    "odcinek 1196",
+    "wiek",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 809,
+   "title": "Strona żony Karola i AI",
+   "summary_1_sentence": "Karol chwali żonę Karolinę, która sama zakodowała fragment swojej strony w Shopify z pomocą modelu językowego.",
+   "tags": [
+    "karolina",
+    "ai",
+    "shopify",
+    "biżuteria"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Łatwogang",
+  "Maksiu",
+  "Karol Nawrocki",
+  "Taco Hemingway",
+  "Maja Ostaszewska",
+  "Wojtek Sawicki",
+  "Przemek",
+  "Andrzej",
+  "Karolina",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Kurierzy, którzy zawsze przychodzą do Karola w trakcie nagrania",
+  "Włodek jako przykład niewykorzystanych możliwości w wieku 37 lat",
+  "Bądźcie lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 552,
+   "text": "Lepiej jest zrobić coś niż nic."
+  },
+  {
+   "start_seconds": 476,
+   "text": "Jak kocham mój dom, nie uważam, że mój dom był najlepszym domem na świecie, ale kocham mój dom, bo jest mój."
+  },
+  {
+   "start_seconds": 502,
+   "text": "Z psychologicznego punktu widzenia nadmierny racjonalizm nie jest jednostką chorobową, ale może być poważnym problemem."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "YFekwKbB2x0",
+ "title": "Co można kupić na Vinted?",
+ "date": "2026-02-19",
+ "duration": 917,
+ "summary": "Prowadzący zbierają pomysły na serię niepopularnych opinii od widzów i rozmawiają o zagrożeniach związanych z OpenClaw. W reklamie polecają aplikację BookBit, a potem dyskutują o pączkach za 5 groszy jako najtańszym źródle kalorii. Na koniec omawiają wzrost popularności rzeczy z drugiej ręki, w tym zakupów na Vinted, i żartują o kamperach.",
+ "topics": [
+  {
+   "start_seconds": 42,
+   "title": "Pomysł widza: niepopularne opinie",
+   "summary_1_sentence": "Czytają mail Jacka z pomysłem na odcinek o niepopularnych opiniach i zachęcają widzów do przesyłania własnych.",
+   "tags": [
+    "maile",
+    "niepopularne opinie",
+    "pomysł na odcinek",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "OpenClaw i bezpieczeństwo",
+   "summary_1_sentence": "Włodek ostrzega przed instalowaniem agenta AI OpenClaw, który dostaje dostęp do komputera i kluczy zapisanych jawnym tekstem.",
+   "tags": [
+    "openclaw",
+    "ai",
+    "bezpieczeństwo",
+    "agent"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Reklama BookBit",
+   "summary_1_sentence": "Polecają aplikację z audiobookami i podają swoje propozycje, między innymi książkę Simony Kossak.",
+   "tags": [
+    "bookbit",
+    "audiobooki",
+    "reklama",
+    "simona kossak"
+   ]
+  },
+  {
+   "start_seconds": 401,
+   "title": "Pączek za 5 groszy",
+   "summary_1_sentence": "Rozmawiają o promocji na pączki w Lidlu i Biedronce oraz o tym, czy to najtańsze źródło energii.",
+   "tags": [
+    "pączki",
+    "lidl",
+    "biedronka",
+    "kalorie",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 589,
+   "title": "Boom na rzeczy z drugiej ręki",
+   "summary_1_sentence": "Omawiają doniesienia o rosnącej popularności używanych rzeczy i zakupów online, w tym na Vinted.",
+   "tags": [
+    "second hand",
+    "vinted",
+    "używane",
+    "trendy"
+   ]
+  },
+  {
+   "start_seconds": 720,
+   "title": "Espresso z Vinted i kampery",
+   "summary_1_sentence": "Włodek opowiada o szklanej kawiarce kupionej przez Karolinę na Vinted i wraca do żartów o kamperach.",
+   "tags": [
+    "vinted",
+    "design",
+    "kamper",
+    "espresso"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jacek",
+  "Radek",
+  "Remigiusz Mróz",
+  "Simona Kossak",
+  "Jerzy Kossak",
+  "Wojciech Kossak",
+  "Juliusz Kossak",
+  "Mateusz Morawiecki",
+  "Donald Tusk",
+  "Tytus Hołdys",
+  "Karolina",
+  "Britney Spears"
+ ],
+ "running_jokes": [
+  "Chłopa już nie ma, szukać chłopa",
+  "Spór o kampera Włodka",
+  "Mati i alfa",
+  "Żart Czytaj między wierszami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 101,
+   "text": "Zróbmy z tego rolling serię niepopularnych opinii."
+  },
+  {
+   "start_seconds": 531,
+   "text": "Pączek robi coś paradoksalnego. Zamiast cię nasycić, po zjedzeniu pączka mam ochotę na kolejnego."
+  },
+  {
+   "start_seconds": 780,
+   "text": "My po prostu lubimy ładne rzeczy, a ładne rzeczy designerskie kosztują dużo, a na Vinted można je wyrwać taniej."
+  }
+ ]
+}

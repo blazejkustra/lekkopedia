@@ -1,0 +1,87 @@
+{
+ "id": "qOe99CxMxKo",
+ "title": "Legalne narkotyki w Polsce - LS #815",
+ "date": "2014-04-11",
+ "duration": 268,
+ "summary": "Prowadzący omawiają artykuł z Newsweeka o i-dosingu, czyli legalnych \"narkotykach\" dźwiękowych słuchanych przez słuchawki. Dyskutują o ich działaniu, wspominają Windowsowe klucze i parodiują rozmowę o polecaniu takich stron.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp o narkotykach",
+   "summary_1_sentence": "Zapowiadają temat legalnych narkotyków w Polsce i droczą się na początku.",
+   "tags": [
+    "wstęp",
+    "narkotyki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "I-dosing z Newsweeka",
+   "summary_1_sentence": "Opisują artykuł o słuchaniu dźwięków, które mają wywoływać stany podobne do działania narkotyków.",
+   "tags": [
+    "i-dosing",
+    "newsweek",
+    "dźwięki",
+    "medytacja"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Czy to działa",
+   "summary_1_sentence": "Porównują dźwięki do homeopatii i mówią, że stymulacja przez uszy jest bardziej prawdopodobna niż wyciąg z jaszczurki.",
+   "tags": [
+    "mózg",
+    "stymulacja",
+    "homeopatia",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Windowsowe klucze",
+   "summary_1_sentence": "Wspominają klucz FCKGW i sprzeczają się, kto pamięta Windowsa 98 i XP.",
+   "tags": [
+    "windows",
+    "klucze",
+    "gimby",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Skecz o tej stronie",
+   "summary_1_sentence": "Parodiują rozmowę, w której Karol poleca Włodkowi stronę z dźwiękami i opowiada o ptakach w lesie.",
+   "tags": [
+    "skecz",
+    "słuchawki",
+    "nauka",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Proszą widzów o opinie o takich używkach i polecają odcinek Dwa w Jednym o rodzajach muzyki.",
+   "tags": [
+    "zakończenie",
+    "dwa w jednym",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Gimby i Windows 98",
+  "Klucz FCKGW"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 132,
+   "text": "Jaka gimba miała Windowsa 98?"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "6oJjdB8JyF0",
+ "title": "Stary wrócił z mlekiem",
+ "date": "2026-11-13",
+ "duration": 1142,
+ "summary": "Prowadzący zaczynają od żartów o tym, kto właściwie ogląda program, i przechodzą do Aarona Sorkina, scenarzysty, któremu jako reżyserowi nie wyszło. Potem komentują doniesienia o egzaminatorach prawa jazdy, którzy mieli wymyślać własne kryteria oblewania, oraz historię Karla Bushby'ego, który po 28 latach doszedł pieszo do Wielkiej Brytanii. Na koniec omawiają podwyżkę abonamentu Cookidoo do Thermomixa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kto ogląda LS",
+   "summary_1_sentence": "Żarty o tym, że program oglądają tylko dzieci i mama Karola, oraz o tym, że prowadzący nikomu nie chcą imponować.",
+   "tags": [
+    "widownia",
+    "żarty",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Aaron Sorkin jako reżyser",
+   "summary_1_sentence": "Rozmowa o Sorkinie, który chciał zaimponować Fincherowi, o jego Masterclassie i o tym, czy reżyserii można się nauczyć tak jak pisania scenariuszy.",
+   "tags": [
+    "film",
+    "sorkin",
+    "scenariusz",
+    "masterclass",
+    "reżyseria"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Egzaminatorzy prawa jazdy oskarżeni o zmyślanie błędów",
+   "summary_1_sentence": "Doniesienia o egzaminatorach, którzy oblewali kursantów za poślizg kół i brak dodania gazu na łuku, mimo że przepisy takich kryteriów nie znają.",
+   "tags": [
+    "prawo jazdy",
+    "egzaminatorzy",
+    "news",
+    "WORD"
+   ]
+  },
+  {
+   "start_seconds": 474,
+   "title": "Karl Bushby i 28 lat marszu do domu",
+   "summary_1_sentence": "Historia Brytyjczyka, który pieszo szedł z Chile do Wielkiej Brytanii, pokonał kanał La Manche wpław, a o jego wyprawie powstaje dokument Wernera Herzoga.",
+   "tags": [
+    "podróże",
+    "bushby",
+    "herzog",
+    "wyprawa",
+    "dokument"
+   ]
+  },
+  {
+   "start_seconds": 927,
+   "title": "Podwyżka abonamentu Cookidoo",
+   "summary_1_sentence": "Od 10 grudnia abonament platformy Cookidoo do Thermomixa kosztuje 259 zł, a prowadzący zastanawiają się, jak bardzo jest potrzebny.",
+   "tags": [
+    "thermomix",
+    "cookidoo",
+    "abonament",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 1008,
+   "title": "Świąteczne żarty i rosół z kur wielu",
+   "summary_1_sentence": "Luźna wstawka z przedświąteczną muzyką, skeczami i rosołem z kur wielu na kaca.",
+   "tags": [
+    "święta",
+    "żarty",
+    "kabaret",
+    "rosół"
+   ]
+  },
+  {
+   "start_seconds": 1087,
+   "title": "Pożegnanie i gag z hasłem programu",
+   "summary_1_sentence": "Zakończenie odcinka z nieudanym dokończeniem hasła „lekko stronniczy” i wpadką z wymyślonym końcem.",
+   "tags": [
+    "zakończenie",
+    "gag",
+    "lekko stronniczy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Aaron Sorkin",
+  "David Fincher",
+  "David Mamet",
+  "Karl Bushby",
+  "Werner Herzog"
+ ],
+ "running_jokes": [
+  "Program oglądają tylko dzieci i mama Karola",
+  "Pirackie ściąganie filmu w wersji TS",
+  "Końcowe hasło programu, które prowadzący kończą wulgarnym żartem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Ja mam wrażenie, że ten LS jest zrobiony dla dzieci i dla twojej mamy i nikt inny tego nie ogląda."
+  },
+  {
+   "start_seconds": 424,
+   "text": "To jest Rocket Science czy po prostu jazda Cinquecento? Naprawdę."
+  },
+  {
+   "start_seconds": 553,
+   "text": "Stary, 98 rok jest 2026, chłop w zeszłym tygodniu wrócił do domu."
+  }
+ ]
+}

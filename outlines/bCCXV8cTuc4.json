@@ -1,0 +1,70 @@
+{
+ "id": "bCCXV8cTuc4",
+ "title": "Kevin Spacey w reklamie banku - LS #682",
+ "date": "2013-10-08",
+ "duration": 263,
+ "summary": "Prowadzący opowiadają o rozmowie z Radkiem Kotarskim na temat Polimaty i o planach Netfliksa w Holandii. Główny wątek to Kevin Spacey występujący w reklamie polskiego banku. Na koniec zapowiadają recenzję filmu Grawitacja.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Radek Kotarski prosi o temat",
+   "summary_1_sentence": "Radek namawia prowadzących, by zrobili temat z artykułów Polimaty, co kończy się żartami.",
+   "tags": [
+    "polimaty",
+    "radek kotarski",
+    "temat",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Netflix w Holandii",
+   "summary_1_sentence": "Netflix wchodzi do Holandii, a jego włodarz Kelly Merryman opiera się na tym, co użytkownicy ściągają nielegalnie.",
+   "tags": [
+    "netflix",
+    "piractwo",
+    "seriale",
+    "holandia"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Kevin Spacey w reklamie banku",
+   "summary_1_sentence": "Kevin Spacey wystąpił w reklamie BZ WBK, a prowadzący żartują o tym, ile Amerykanie wiedzą o Polsce.",
+   "tags": [
+    "kevin spacey",
+    "reklama",
+    "bank",
+    "bzwbk"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Grawitacja i zakończenie",
+   "summary_1_sentence": "Zapowiedź kontrowersyjnej recenzji filmu Grawitacja w odcinku do kina.",
+   "tags": [
+    "grawitacja",
+    "recenzja",
+    "zakonczenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radek Kotarski",
+  "Kelly Merryman",
+  "Kevin Spacey",
+  "Lech Wałęsa",
+  "Chuck Norris",
+  "Artur Żmijewski"
+ ],
+ "running_jokes": [
+  "Radek Kotarski i polimaty.pl",
+  "Wałęsa z wąsem w Ameryce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 150,
+   "text": "Kevin Spacey w reklamie banku, to powinniśmy zrobić temat."
+  }
+ ]
+}

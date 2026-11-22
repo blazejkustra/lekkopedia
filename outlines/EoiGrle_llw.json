@@ -1,0 +1,105 @@
+{
+ "id": "EoiGrle_llw",
+ "title": "Karol Ekspert - LS #517",
+ "date": "2013-02-19",
+ "duration": 384,
+ "summary": "Włodek prowadzi odcinek razem z Karolem, który właśnie dostał wizę do Indii. Rozmawiają o planach TVP dotyczących kanału dziecięcego i stracie telewizji, o vlogerkach makijażowych oraz o Karolu jako ekspercie od technologii i światłowodzie w małej miejscowości.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i czołówka",
+   "summary_1_sentence": "Włodek wita widzów i tłumaczy, na czym polega program.",
+   "tags": [
+    "intro",
+    "czołówka",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Vlog Włodka i spór youtuberów",
+   "summary_1_sentence": "Włodek żartuje o własnym vlogu oraz o sporze youtuberów, który obchodzi tylko środowisko YouTube.",
+   "tags": [
+    "vlog",
+    "youtube",
+    "żarty",
+    "majewski"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Karol dostał wizę",
+   "summary_1_sentence": "Okazuje się, że Karol na pewno jedzie do Indii, bo dostał wizę.",
+   "tags": [
+    "karol",
+    "indie",
+    "wiza",
+    "wyjazd"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "TVP ABC i dobranocki",
+   "summary_1_sentence": "TVP chce uruchomić kanał dziecięcy z Uszatkiem i Kubusiem Puchatkiem, co prowadzi do żartów o M jak miłość i Na Wspólnej.",
+   "tags": [
+    "tvp",
+    "dobranocka",
+    "seriale",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Makijażystki na YouTubie",
+   "summary_1_sentence": "Prowadzący naśladują vlogerki makijażowe i ich aksamitne głosy.",
+   "tags": [
+    "makijaż",
+    "vlog",
+    "parodia",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Strata TVP",
+   "summary_1_sentence": "Strata TVP za 2012 rok wyniosła 230 milionów złotych, a posadę ma stracić prezes.",
+   "tags": [
+    "tvp",
+    "finanse",
+    "telewizja",
+    "prezes"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Karol ekspertem od technologii",
+   "summary_1_sentence": "Skecz o Karolu jako ekspercie od internetu oraz historia małej miejscowości, która sama zbudowała sobie światłowód.",
+   "tags": [
+    "internet",
+    "światłowód",
+    "skecz",
+    "technologia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Majewski",
+  "Juliusz Braun"
+ ],
+ "running_jokes": [
+  "Karol jako ekspert od wszystkiego",
+  "Włodek prowadzący program sam"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Okazało się, że na pewno dostał wizę."
+  },
+  {
+   "start_seconds": 238,
+   "text": "Dzisiaj jest z nami ekspert do spraw technologii i nowych technologii, Karol Paciorek."
+  }
+ ]
+}

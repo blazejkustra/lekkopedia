@@ -1,0 +1,90 @@
+{
+ "id": "2IRKgA8GGx8",
+ "title": "Pomnik Sashy Grey - LS #382",
+ "date": "2012-08-14",
+ "duration": 451,
+ "summary": "W nowej formule każdy z prowadzących przygotowuje temat, którego drugi nie zna. Karol opowiada o internetowej akcji budowy pomnika Sashy Grey w Radomiu, a Włodek o holenderskich planach wysłania ludzi na Marsa bez powrotu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Rymy i powitanie",
+   "summary_1_sentence": "Odcinek zaczyna się od rapowanych wstawek o słabych MC i powitania Włodka.",
+   "tags": [
+    "rap",
+    "mc",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Gruzińskie haczapuri i gyros",
+   "summary_1_sentence": "Żartują o gruzińskiej sieciówce z kurczakiem w panierce, która wygląda jak każdy gyros.",
+   "tags": [
+    "jedzenie",
+    "gruzja",
+    "gyros",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Nowa formuła tematów",
+   "summary_1_sentence": "Od teraz każdy z nich ma własny temat, którego drugi nie zna przed nagraniem.",
+   "tags": [
+    "format",
+    "tematy",
+    "zmiana",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Pomnik Sashy Grey w Radomiu",
+   "summary_1_sentence": "Internauci zbierają pomysł postawienia pomnika artystce Sashy Grey w Radomiu, a prowadzący dyskutują, komu stawia się pomniki.",
+   "tags": [
+    "sasha grey",
+    "radom",
+    "pomnik",
+    "internauci"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Holendrzy na Marsa",
+   "summary_1_sentence": "Holendrzy planują w 2023 roku wysłać kogoś na Marsa bez powrotu, a Włodek żartuje, że poleciałby, ale bez Karola.",
+   "tags": [
+    "mars",
+    "holandia",
+    "kosmos",
+    "podróż"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Sasha Grey",
+  "Wisława Szymborska",
+  "Czesław Miłosz",
+  "Zbigniew Herbert",
+  "Tadeusz Różewicz",
+  "Robin van Persie",
+  "Mojsze"
+ ],
+ "running_jokes": [
+  "Wrocław nie jest częścią Polski",
+  "Radom jako część Polski",
+  "pomyłki z oboje i obojgu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Wrocław nie jest częścią Polski."
+  },
+  {
+   "start_seconds": 395,
+   "text": "Ekonomia nie wiedziałaby, że ktoś dodrukowuje pieniądze bokiem."
+  }
+ ]
+}

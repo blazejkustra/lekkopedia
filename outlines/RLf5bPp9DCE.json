@@ -1,0 +1,124 @@
+{
+ "id": "RLf5bPp9DCE",
+ "title": "Znani ludzie z Ropczyc",
+ "date": "2025-12-10",
+ "duration": 871,
+ "summary": "Odcinek zaczyna się od pytania o najsłynniejszego Ropczycanina i wątku Jacka White'a z korzeniami na Podkarpaciu. Potem prowadzący komentują namibijskiego polityka o nazwisku Adolf Hitler, telewizor na ścianę, turystów na zamarzniętym Morskim Oku i zakaz hodowli zwierząt na futra podpisany przez prezydenta Nawrockiego. Kończą rozmową o starości.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Najsłynniejsi ludzie z Ropczyc i Jack White",
+   "summary_1_sentence": "Na podstawie maila widza i podpowiedzi z modelu językowego prowadzący sprawdzają, czy Jack White ma związki z okolicami Ropczyc.",
+   "tags": [
+    "ropczyce",
+    "jack white",
+    "podkarpacie",
+    "llm",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Adolf Hitler wygrywa wybory w Namibii",
+   "summary_1_sentence": "Prowadzący komentują namibijskiego polityka o nazwisku Adolf Hitler, który po raz piąty zachował mandat lokalny.",
+   "tags": [
+    "namibia",
+    "wybory",
+    "nazwisko",
+    "polityka",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Film Nuremberg",
+   "summary_1_sentence": "Włodek pyta Karola o film Nuremberg z Russellem Crowe, którego Karol jeszcze nie widział.",
+   "tags": [
+    "film",
+    "nuremberg",
+    "kino",
+    "russell crowe"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "Telewizor ukryty za lustrem i projektory",
+   "summary_1_sentence": "Karol próbuje wymusić na Włodku obietnicę powieszenia telewizora, który udaje lustro, a Włodek mówi, że sam przeszedł na projektor.",
+   "tags": [
+    "telewizor",
+    "projektor",
+    "dom",
+    "żarty",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 407,
+   "title": "Turyści na zamarzniętym Morskim Oku",
+   "summary_1_sentence": "Prowadzący są oburzeni nagraniem ludzi, także z dziećmi, spacerujących po kruchym lodzie na Morskim Oku, i omawiają zasady Tatrzańskiego Parku Narodowego.",
+   "tags": [
+    "morskie oko",
+    "tatry",
+    "lód",
+    "głupota",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 586,
+   "title": "Zakaz hodowli zwierząt na futra",
+   "summary_1_sentence": "Prezydent Karol Nawrocki podpisał ustawę zakazującą hodowli zwierząt futerkowych, a prowadzący omawiają okres przejściowy, odszkodowania i liczbę miejsc pracy.",
+   "tags": [
+    "nawrocki",
+    "futra",
+    "ustawa",
+    "hodowla",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 741,
+   "title": "Nowy sweter i rozmowa o starzeniu się",
+   "summary_1_sentence": "Przy oglądaniu nowej koszulki i swetra prowadzący żartują o zwracaniu na siebie uwagi i zastanawiają się, jacy będą jako starsi panowie.",
+   "tags": [
+    "starość",
+    "ubrania",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin Daniec",
+  "Jack White",
+  "Teresa Gillis",
+  "Mati Borek",
+  "Adolf Hitler",
+  "Russell Crowe",
+  "Michael Shannon",
+  "Grzegorz Bryniarski",
+  "Karol Nawrocki",
+  "Ola (montażystka)",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "Przekręcanie nazwy miasta: Robczyce zamiast Ropczyce",
+  "Żenujące: powtarzane przy wynikach wyborów w Namibii",
+  "Wielki czarny prostokąt telewizora na ścianie",
+  "Moniczka by nie chciała"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 62,
+   "text": "Jack White napisał Seven Nation Army myśląc o pięknym Podkarpaciu."
+  },
+  {
+   "start_seconds": 139,
+   "text": "Stary, Podkarpacie by implodowało."
+  },
+  {
+   "start_seconds": 794,
+   "text": "Ja będę robił wszystko, żeby nie zdziadzieć."
+  }
+ ]
+}

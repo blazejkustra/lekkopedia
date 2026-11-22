@@ -1,0 +1,144 @@
+{
+ "id": "Yk9im5gsNcA",
+ "title": "Kuba Klawiter żyje w przyszłości - Lekko Stronniczy 1909",
+ "date": "2023-01-26",
+ "duration": 1056,
+ "summary": "Prowadzący omawiają generowanie grafik przez sztuczną inteligencję, pozwy artystów wobec serwisów i obawy Darka Zabrockiego. Później porównują to do piractwa, opisują autonomicznego Ubera z odcinka Kuby Klawitera i wspominają stare maile z 2011 roku.",
+ "topics": [
+  {
+   "start_seconds": 36,
+   "title": "Wstęp i przejście do tematu grafiki",
+   "summary_1_sentence": "Luźne wprowadzenie, po którym Włodek przechodzi do tematu rozmowy z grafikiem.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 92,
+   "title": "Darek Zabrocki i grafika koncepcyjna",
+   "summary_1_sentence": "Włodek prezentuje ilustratora Darka Zabrockiego, który pracuje przy dużych markach filmowych i growych.",
+   "tags": [
+    "darek zabrocki",
+    "grafika",
+    "concept art",
+    "ilustracja"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Generatory obrazów AI",
+   "summary_1_sentence": "Wyjaśniają, jak działają narzędzia typu Stable Diffusion, które tworzą obrazy z opisu tekstowego.",
+   "tags": [
+    "stable diffusion",
+    "ai",
+    "grafika",
+    "generatory"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Prawa autorskie i pozwy artystów",
+   "summary_1_sentence": "Omawiają pozwy wobec twórców generatorów i Getty Images oraz decyzję Adobe o niewykluczaniu grafik z AI.",
+   "tags": [
+    "prawa autorskie",
+    "pozew",
+    "getty images",
+    "adobe",
+    "artstation"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Kradzież prac i przyszłość twórców",
+   "summary_1_sentence": "Puzzle z grafiką Darka i porównanie z Napsterem prowadzą do obaw, że artystom przestanie się chcieć tworzyć.",
+   "tags": [
+    "twórcy",
+    "napster",
+    "piractwo",
+    "puzzle"
+   ]
+  },
+  {
+   "start_seconds": 552,
+   "title": "VOD, torrenty i piractwo",
+   "summary_1_sentence": "Czytają o tym, że 65 procent widzów płaci za VOD, a torrenty zostały domeną starszego pokolenia.",
+   "tags": [
+    "vod",
+    "torrenty",
+    "netflix",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 659,
+   "title": "Autonomiczny Uber Kuby Klawitera",
+   "summary_1_sentence": "Włodek relacjonuje odcinek, w którym Kuba Klawiter jedzie Uberem bez kierowcy w Phoenix.",
+   "tags": [
+    "uber",
+    "autonomiczne auta",
+    "phoenix",
+    "klawiter"
+   ]
+  },
+  {
+   "start_seconds": 824,
+   "title": "Czy to możliwe w Polsce",
+   "summary_1_sentence": "Zastanawiają się, jak takie auto poradziłoby sobie na wąskich polskich ulicach i czy kiedykolwiek dostanie zgody.",
+   "tags": [
+    "polska",
+    "autonomiczne auta",
+    "regulacje",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 905,
+   "title": "Maile z 2011 roku i Damian",
+   "summary_1_sentence": "Włodek wysyła Karolowi screenshoty ich dawnych maili, a oni zastanawiają się, co dziś robi Damian.",
+   "tags": [
+    "2011",
+    "maile",
+    "wspomnienia",
+    "damian"
+   ]
+  },
+  {
+   "start_seconds": 960,
+   "title": "Karol chce być lepszym człowiekiem",
+   "summary_1_sentence": "Półżartem Karol deklaruje, że się zmienił, i dopytuje, czy to widać, a potem chwali się termoforem.",
+   "tags": [
+    "żarty",
+    "termofor",
+    "mateusz",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Darek Zabrocki",
+  "Tomek Bagiński",
+  "Kuba Klawiter",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz",
+  "Damian"
+ ],
+ "running_jokes": [
+  "Włodek i fetysz screenshotów z 2011 roku",
+  "Karol próbuje być lepszym człowiekiem",
+  "Mateusz i montaż",
+  "termofor"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 905,
+   "text": "Włodek ma fetysz robienia screenshotów z 2011 roku i wysyłania ich w losowym momencie dnia i nocy."
+  },
+  {
+   "start_seconds": 960,
+   "text": "Ja teraz chcę być tylko dobrym człowiekiem."
+  }
+ ]
+}

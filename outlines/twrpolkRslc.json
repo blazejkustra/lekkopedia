@@ -1,0 +1,105 @@
+{
+ "id": "twrpolkRslc",
+ "title": "Ile to jest 20 cm?",
+ "date": "2024-03-14",
+ "duration": 814,
+ "summary": "Odcinek zaczyna się od Ariany Grande i historii więźnia, który łyżeczką przekopał ścianę celi w Niemczech, co prowadzi do żartów o 30 centymetrach. Potem prowadzący omawiają nowe przepisy o jeździe po alkoholu, aplikację BeReal i coraz trudniejsze wynajmowanie mieszkań w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ariana Grande",
+   "summary_1_sentence": "Prowadzący polecają nową płytę Ariany Grande i przyznają się do bycia jej fanami.",
+   "tags": [
+    "muzyka",
+    "ariana grande",
+    "płyta"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Ucieczka z więzienia łyżeczką",
+   "summary_1_sentence": "Niemiecki więzień kilka miesięcy drążył ścianę, uciekł na prześcieradłach, a prowadzący dziwią się, że w Niemczech sama ucieczka nie jest przestępstwem.",
+   "tags": [
+    "ucieczka",
+    "więzienie",
+    "niemcy",
+    "prawo",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Nowe przepisy o jeździe po alkoholu",
+   "summary_1_sentence": "Od 14 marca kierowcom grozi utrata auta i wysokie kary, a prowadzący omawiają progi promili i grzywny.",
+   "tags": [
+    "przepisy",
+    "alkohol",
+    "motoryzacja",
+    "kary",
+    "civic"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Janek Śpiewak i instagramowe oznaczenia",
+   "summary_1_sentence": "Włodek opowiada o oznaczeniu przez Janka Śpiewaka i o tym, jak działają relacje na Instagramie.",
+   "tags": [
+    "janek śpiewak",
+    "instagram",
+    "story",
+    "alkohol"
+   ]
+  },
+  {
+   "start_seconds": 443,
+   "title": "BeReal i studenci z Łodzi",
+   "summary_1_sentence": "Spotkanie ze studentami Akademii Muzycznej w Łodzi pokazało, że wielu z nich używa BeReal, co prowadzi do dyskusji o autentyczności w mediach społecznościowych.",
+   "tags": [
+    "bereal",
+    "social media",
+    "studenci",
+    "autentyczność"
+   ]
+  },
+  {
+   "start_seconds": 658,
+   "title": "Wynajem mieszkań i referencje",
+   "summary_1_sentence": "Prowadzący komentują wymagane referencje, umowy najmu okazjonalnego i 'ocenianie lokatorów' jako zjawisko rodem z Black Mirror.",
+   "tags": [
+    "wynajem",
+    "mieszkania",
+    "referencje",
+    "najem okazjonalny",
+    "black mirror"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ariana Grande",
+  "Janek Śpiewak",
+  "Dominik Boss",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Donald Tusk",
+  "Jarosław Kaczyński"
+ ],
+ "running_jokes": [
+  "30 centymetrów jako miara i pokazywanie rękami",
+  "Włodek jest inny po angielsku",
+  "Social score w stylu Black Mirror"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 209,
+   "text": "My cię pakujemy do więzienia, ale jak uciekniesz, to jest okej."
+  },
+  {
+   "start_seconds": 468,
+   "text": "Oni mówią, że insta story to już jest element kreacji."
+  },
+  {
+   "start_seconds": 574,
+   "text": "Po co ja mam oglądać kogoś, kiedy on siedzi w dresie na kanapie, tak samo jak ja."
+  }
+ ]
+}

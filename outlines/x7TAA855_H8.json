@@ -1,0 +1,83 @@
+{
+ "id": "x7TAA855_H8",
+ "title": "Drzewostan - LS #513",
+ "date": "2013-02-13",
+ "duration": 371,
+ "summary": "Włodek i Karol rozmawiają o planie zliczenia wszystkich drzew w Amazonii w Brazylii i o tym, po co to robić. Potem mówią o drożejącej benzynie i o stoczu kolejkowym Tadeuszu Żaku, który zarabia na staniu w kolejkach. Odcinek kończy parodia rozmowy z autorem programu Polimaty.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Blondyn w marynarce",
+   "summary_1_sentence": "Włodek prosi widzów o pomysły, co zrobić w niezręcznej sytuacji z blondynem w okularach.",
+   "tags": [
+    "konkurs",
+    "intro",
+    "żart",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Liczenie drzew w Amazonii",
+   "summary_1_sentence": "Brazylia zamierza przez cztery lata policzyć i zmierzyć drzewa puszczy amazońskiej.",
+   "tags": [
+    "amazonia",
+    "brazylia",
+    "drzewa",
+    "ekologia"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Benzyna po 6 zł",
+   "summary_1_sentence": "Rozmowa o spodziewanym wzroście cen benzyny i wspomnienia z czasów taniego prądu i gazu.",
+   "tags": [
+    "benzyna",
+    "ceny",
+    "paliwo",
+    "energia"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Stacz kolejkowy Tadeusz Żak",
+   "summary_1_sentence": "Pan Tadeusz Żak zarabia na staniu w kolejkach za innych, a stawki sięgają setek złotych.",
+   "tags": [
+    "kolejki",
+    "praca",
+    "tadeusz żak",
+    "zawód"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Parodia programu Polimaty",
+   "summary_1_sentence": "Na koniec Włodek rozmawia z Karolem jak z gościem, który przekazuje ważną wiedzę w swoim programie.",
+   "tags": [
+    "polimaty",
+    "parodia",
+    "wiedza",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tadeusz Żak"
+ ],
+ "running_jokes": [
+  "Brazylijski karnawał i pióropusze",
+  "Parodia programu Polimaty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 157,
+   "text": "Zalesianie. To brzmi jak nazwa jakiegoś plemienia."
+  },
+  {
+   "start_seconds": 311,
+   "text": "Ten zawód pojawił się ewidentnie z potrzeby."
+  }
+ ]
+}

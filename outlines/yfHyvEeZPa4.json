@@ -1,0 +1,90 @@
+{
+ "id": "yfHyvEeZPa4",
+ "title": "Coca-Cola i wielkie ilości marihuany - LS #623",
+ "date": "2013-07-17",
+ "duration": 407,
+ "summary": "Napisy tego odcinka są bardzo słabej jakości, więc część treści jest niepewna. Prowadzący komentują gorsze wyniki Coca-Coli, plany podatkowe ministra Rostowskiego i zapowiadają koniec akcji z paczkomatami. Potem żartują ze sprawy dwóch mężczyzn zatrzymanych w Suwałkach za marihuanę oraz przypominają o konkursie na Orange.pl.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i jony ujemne",
+   "summary_1_sentence": "Krótki początek z żartami o opasce jonizującej i święcie Krzysztofie.",
+   "tags": [
+    "intro",
+    "żarty",
+    "opaska",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Słabsze wyniki Coca-Coli",
+   "summary_1_sentence": "Koncern ma niższe wyniki w drugim kwartale 2013 roku, co prowadzący wiążą z modą na napoje hipsterskie.",
+   "tags": [
+    "coca-cola",
+    "wyniki",
+    "napoje",
+    "fritz-kola"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Rostowski i próg podatkowy",
+   "summary_1_sentence": "Komentarz do wypowiedzi ministra finansów o nowym progu podatkowym.",
+   "tags": [
+    "rostowski",
+    "podatki",
+    "polityka",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Akcja z paczkomatami",
+   "summary_1_sentence": "Przypomnienie, jak wysyłać paczki w ramach akcji, i zapowiedź jej zakończenia.",
+   "tags": [
+    "paczkomaty",
+    "akcja",
+    "łapa",
+    "aukcja"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Marihuana w Suwałkach",
+   "summary_1_sentence": "Prowadzący parodiują policyjny komunikat o zatrzymaniu dwóch mężczyzn z niewielką ilością marihuany.",
+   "tags": [
+    "suwałki",
+    "marihuana",
+    "policja",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Konkurs Orange i pożegnanie",
+   "summary_1_sentence": "Zaproszenie na Orange.pl, gdzie można wygrać iPhone'a lub tablet, i życzenia bez ogromnych ilości marihuany.",
+   "tags": [
+    "orange",
+    "konkurs",
+    "iphone",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jan Vincent-Rostowski"
+ ],
+ "running_jokes": [
+  "Przesadne traktowanie półtora grama marihuany jak kartelu narkotykowego",
+  "Kot zatrzymany do wyjaśnienia sprawy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 368,
+   "text": "Życzymy wam, żebyście nie posiadali ogromnych ilości marihuany."
+  }
+ ]
+}

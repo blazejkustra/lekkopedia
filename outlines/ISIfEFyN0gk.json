@@ -1,0 +1,110 @@
+{
+ "id": "ISIfEFyN0gk",
+ "title": "Czy jeden prosty trick zmieni rynek mieszkań?",
+ "date": "2026-02-23",
+ "duration": 1035,
+ "summary": "Karol i Włodek omawiają stronę Deweloperuch.pl, która agreguje publiczne dane o cenach ofertowych i transakcyjnych mieszkań. Spierają się, czy jawność cen transakcji, także z rynku wtórnego, wyrównuje szanse kupujących i ogranicza flipy, czy narusza prywatność. Rozmowa dotyczy też spekulacji na nieruchomościach i tego, czy kiedyś było łatwiej kupić mieszkanie.",
+ "topics": [
+  {
+   "start_seconds": 36,
+   "title": "Czym jest Deweloperuch.pl",
+   "summary_1_sentence": "Karol przedstawia oddolną stronę o cenach mieszkań, opartą na rządowych danych, której celem jest wyrównanie szans kupujących i sprzedających.",
+   "tags": [
+    "mieszkania",
+    "deweloperuch",
+    "ceny",
+    "dane publiczne"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Skąd pochodzą dane: ceny ofertowe i RCN",
+   "summary_1_sentence": "Omawiają źródła danych, czyli obowiązek deweloperów od lipca 2025 oraz rejestr cen nieruchomości prowadzony przez starostwa.",
+   "tags": [
+    "rcn",
+    "dane.gov.pl",
+    "deweloperzy",
+    "notariusze"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Pokaz strony na mapie",
+   "summary_1_sentence": "Sprawdzają na mapie ceny transakcyjne w Krakowie, w tym własne mieszkania i bloki, w których mieszkają lub mają biuro.",
+   "tags": [
+    "mapa",
+    "kraków",
+    "ceny transakcyjne",
+    "demo"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Rynek pierwotny i wtórny, prywatność",
+   "summary_1_sentence": "Włodek ma wątpliwości, czy publiczne ceny sprzedaży prywatnych osób to dobry pomysł, a Karol broni jawności jako narzędzia negocjacji.",
+   "tags": [
+    "prywatność",
+    "rynek wtórny",
+    "negocjacje",
+    "jawność"
+   ]
+  },
+  {
+   "start_seconds": 386,
+   "title": "Flipy i spekulacja mieszkaniowa",
+   "summary_1_sentence": "Spierają się, gdzie kończy się inwestowanie, a zaczyna spekulacja, i czy flipy wyrywają ceny z rynku.",
+   "tags": [
+    "flipy",
+    "spekulacja",
+    "inwestycje",
+    "ceny mieszkań"
+   ]
+  },
+  {
+   "start_seconds": 752,
+   "title": "Plusy i minusy ruchu antydeweloperskiego",
+   "summary_1_sentence": "Karol podkreśla, że dane są publiczne z mocy prawa, a Włodek zastanawia się, czy nie przekroczono pewnej granicy.",
+   "tags": [
+    "ruch antydeweloperski",
+    "prawo",
+    "rzeczpospolita",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 866,
+   "title": "Czy kiedyś było łatwiej",
+   "summary_1_sentence": "Kończą rozmowę wątkiem o tym, że kiedyś ceny mieszkań i wynajmu były niższe w stosunku do zarobków.",
+   "tags": [
+    "wynajem",
+    "zarobki",
+    "ceny",
+    "dyskusja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kuba Midel",
+  "Radek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Zaczynanie odcinka od oburzania ludzi (Kuba Midel)",
+  "Radek jako autor sprawdzanego adresu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Od 11 lipca 2025 roku deweloperzy mają prawny obowiązek przesyłania tam swoich cenników."
+  },
+  {
+   "start_seconds": 762,
+   "text": "Ta strona daje argumenty ludziom, żeby trochę znegocjować czasem wywindowane ceny mieszkań. Kropka."
+  },
+  {
+   "start_seconds": 967,
+   "text": "Mieliśmy szczęście jeszcze jak mieszkaliśmy w wynajmowanych mieszkaniach, to ceny nie były popierdolone."
+  }
+ ]
+}

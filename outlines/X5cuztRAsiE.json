@@ -1,0 +1,126 @@
+{
+ "id": "X5cuztRAsiE",
+ "title": "Stary i jego bojowe zadanie - Lekko Stronniczy 1748",
+ "date": "2022-06-15",
+ "duration": 920,
+ "summary": "Odcinek nagrywany nadal bez prądu w Ropczycach. Prowadzący zgadują, jakiej muzyki słucha Ola, omawiają przepisy kodeksu rodzinnego o obowiązkach dzieci wobec rodziców i dyskutują o dokładaniu się do rachunków przez dorosłe dzieci mieszkające w domu. Pojawiają się też anegdota o wiadrze z wodą, pasta „Było nas 11” i pokaz talentów w przedszkolu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Brak prądu w Ropczycach",
+   "summary_1_sentence": "Prowadzący nagrywają bez prądu i żartują o przygotowaniu na sytuację kryzysową, powerbanku i latarce.",
+   "tags": [
+    "brak prądu",
+    "ropczyce",
+    "powerbank",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 113,
+   "title": "Jakiej muzyki słucha Ola",
+   "summary_1_sentence": "Zgadywanie gustu muzycznego Oli na podstawie wzmianki o liceum, z propozycjami od Radiohead po cięższe brzmienia.",
+   "tags": [
+    "muzyka",
+    "ola",
+    "radiohead",
+    "zgadywanie"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Kodeks rodzinny i opiekuńczy",
+   "summary_1_sentence": "Omawiają artykuły o wzajemnym szacunku rodziców i dzieci oraz o przyczynianiu się dziecka z własnymi dochodami do kosztów utrzymania rodziny.",
+   "tags": [
+    "prawo",
+    "kodeks rodzinny",
+    "rodzice",
+    "dzieci"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Pomaganie rodzicom i historia o wiadrze z wodą",
+   "summary_1_sentence": "Rozmowa o tym, jak ważne dla dziecka jest poczucie pomagania, zilustrowana historią chłopca niosącego z mamą wiadro z wodą.",
+   "tags": [
+    "wychowanie",
+    "pomoc",
+    "anegdota",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 508,
+   "title": "Dorosłe dzieci w domu i dokładanie do czynszu",
+   "summary_1_sentence": "Dyskusja o dorosłych mieszkających z rodzicami na podstawie danych Eurostatu oraz o tym, czy i jak rozmawiać o wkładzie w rachunki.",
+   "tags": [
+    "dorosłość",
+    "czynsz",
+    "eurostat",
+    "wyprowadzka"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Pasta „Było nas 11”",
+   "summary_1_sentence": "Włodek wspomina nagranie pasty do podcastu, a prowadzący czytają jej absurdalny tekst o mieszkaniu w jeziorze.",
+   "tags": [
+    "pasta",
+    "podcast",
+    "absurd",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 765,
+   "title": "Pokaz talentów w przedszkolu",
+   "summary_1_sentence": "Żartobliwe pomysły, co rodzic z dzieckiem mógłby pokazać na przedszkolnym pokazie talentów, w tym gra na gitarze i piosenka z Krainy Lodu.",
+   "tags": [
+    "przedszkole",
+    "talenty",
+    "rodzice",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 847,
+   "title": "Muzyka w komentarzach i zakończenie",
+   "summary_1_sentence": "Prośba o podpowiedzi w komentarzach, jakiej muzyki słucha Ola, kolejne typy i pożegnanie.",
+   "tags": [
+    "komentarze",
+    "muzyka",
+    "zakończenie",
+    "ola"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Ryszard Kalisz",
+  "Michael Scott",
+  "Gierek",
+  "Nick Cave",
+  "Eugeniusz"
+ ],
+ "running_jokes": [
+  "Brak prądu w Ropczycach i nagrywanie przy użyciu powerbanku",
+  "Zgadywanie, jakiej muzyki słucha Ola",
+  "Pasta o mieszkaniu w jeziorze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 194,
+   "text": "Rodzice i dzieci są obowiązani do wzajemnego szacunku i wspierania się."
+  },
+  {
+   "start_seconds": 351,
+   "text": "Co ja bym bez ciebie zrobiła."
+  },
+  {
+   "start_seconds": 714,
+   "text": "Było nas 11, mieszkaliśmy w jeziorze."
+  }
+ ]
+}

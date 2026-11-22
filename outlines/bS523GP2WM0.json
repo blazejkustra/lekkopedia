@@ -1,0 +1,98 @@
+{
+ "id": "bS523GP2WM0",
+ "title": "Półmetrowy hot dog z leszczyńską. Najlepsza miejscówka w Krakowie",
+ "date": "2024-11-13",
+ "duration": 872,
+ "summary": "Odcinek zaczyna się od skradzionego w Niemczech Porsche przewożonego lawetą pod Słupskiem. Potem prowadzący zachwycają się krakowskimi półmetrowymi hot dogami i kiełbaskami z niebieskiej Nyski, a na końcu testują ChatGPT search pytaniami o memy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Skradzione Porsche na lawecie",
+   "summary_1_sentence": "Policja pod Słupskiem zatrzymała lawetę z Porsche 911 Turbo S skradzionym w Niemczech.",
+   "tags": [
+    "porsche",
+    "słupsk",
+    "policja",
+    "kradzież"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Półmetrowe hot dogi w Krakowie",
+   "summary_1_sentence": "Oglądają materiał o budce z hot dogami w bagietce i kiełbasą leszczyńską, działającej od prawie 30 lat.",
+   "tags": [
+    "kraków",
+    "hot dog",
+    "bagietka",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Niebieska Nyska",
+   "summary_1_sentence": "Wspominają legendarne kiełbaski z niebieskiej Nyski, czynne w nocy, i dyskutują, skąd bierze się ich klimat.",
+   "tags": [
+    "nyska",
+    "kiełbaski",
+    "kraków",
+    "noc"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Ceny i uczniowie przy budce",
+   "summary_1_sentence": "Ekipa pyta o ceny hot dogów i rozmawia z uczniami z pobliskiej szkoły.",
+   "tags": [
+    "ceny",
+    "uczniowie",
+    "knysza",
+    "budka"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "ChatGPT search i memy",
+   "summary_1_sentence": "Karol sprawdza, czy ChatGPT zna memy takie jak \"A kto kierowcą jest\" i \"Hej Mercedes\", i wyszukiwarka zaskakuje trafnością.",
+   "tags": [
+    "chatgpt",
+    "memy",
+    "ai",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 825,
+   "title": "Najnowszy odcinek Lekko Stronniczych",
+   "summary_1_sentence": "Pytają model o najnowszy odcinek programu, a ten podaje numer i tytuł, co kończy odcinek.",
+   "tags": [
+    "lekko stronniczy",
+    "chatgpt",
+    "odcinek",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dawid Podsiadło",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "\"A kto kierowcą jest\" jako test na znajomość memów",
+  "\"Andrzeju, nie denerwuj się\"",
+  "Czy ktoś jeszcze płaci gotówką"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 317,
+   "text": "To tak jak być w Rzymie i nie zobaczyć papieża."
+  },
+  {
+   "start_seconds": 636,
+   "text": "Ja wpisałem tylko \"A kto kierowcą jest\" i on wiedział, o co chodzi."
+  },
+  {
+   "start_seconds": 797,
+   "text": "Pamiętam, jak pierwszy raz gadaliśmy do czatu GPT."
+  }
+ ]
+}

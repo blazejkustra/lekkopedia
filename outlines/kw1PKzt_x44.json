@@ -1,0 +1,84 @@
+{
+ "id": "kw1PKzt_x44",
+ "title": "Napiwki - LS #567",
+ "date": "2013-04-30",
+ "duration": 403,
+ "summary": "Odcinek zaczyna się od akcji Live Below the Line, do której przyłączył się Ben Affleck, i rozmowy o tym, czy takie akcje mają sens. Potem prowadzący przechodzą do napiwków i do tego, że kelnerzy nie lubią płatności kartą, a na koniec opowiadają o karaluchu w pierogach w krakowskiej knajpie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ben Affleck i Live Below the Line",
+   "summary_1_sentence": "Omawiają akcję życia za 5 zł dziennie, do której dołączył Ben Affleck.",
+   "tags": [
+    "ben affleck",
+    "live below the line",
+    "akcja",
+    "bieda"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Pomoc dla Afryki bez sensu",
+   "summary_1_sentence": "Twierdzą, że wysyłane pieniądze często trafiają do lokalnych grup zbrojnych, a nie do potrzebujących.",
+   "tags": [
+    "afryka",
+    "pomoc",
+    "pieniądze",
+    "mafia"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Napiwki i płatności kartą",
+   "summary_1_sentence": "Omawiają artykuł z natemat.pl o tym, że kelnerzy nie lubią kart, bo klienci rzadziej zostawiają napiwek.",
+   "tags": [
+    "napiwki",
+    "karty",
+    "kelnerzy",
+    "natemat.pl"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Karaluch w pierogach",
+   "summary_1_sentence": "Włodek opowiada o krakowskiej knajpie, w której klienci znaleźli w pierogach karalucha i grzecznie poprosili o następną porcję.",
+   "tags": [
+    "kraków",
+    "knajpa",
+    "karaluch",
+    "pierogi"
+   ]
+  },
+  {
+   "start_seconds": 337,
+   "title": "Napiwek na terminalu",
+   "summary_1_sentence": "Wspominają, że za granicą terminal pyta o kwotę napiwku, i dyskutują o zarobkach kelnerów w Polsce.",
+   "tags": [
+    "napiwki",
+    "terminal",
+    "kelnerzy",
+    "zarobki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ben Affleck",
+  "Matt Damon",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Akcje robione po to, żeby zwrócić uwagę",
+  "Nikt w Polsce nie bierze narkotyków"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Najgorsze określenie jakie jest, że te akcje są robione po to, żeby zwrócić uwagę."
+  },
+  {
+   "start_seconds": 202,
+   "text": "Kelnerzy nienawidzą, jak ktoś płaci kartą."
+  }
+ ]
+}

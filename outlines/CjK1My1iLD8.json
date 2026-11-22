@@ -1,0 +1,121 @@
+{
+ "id": "CjK1My1iLD8",
+ "title": "Przyszły Prezydent",
+ "date": "2024-09-13",
+ "duration": 822,
+ "summary": "Prowadzący zaczynają od zgadywania, w której stacji telewizyjnej Karol poprowadzi program, a potem komentują kampanię Sławomira Mentzena i plakaty z napisem Mentzen 2025. Dalej jest o tosterze Mitsubishi i frytkownicach beztłuszczowych, o zeszytach do religii z błyskawicą z Biedronki oraz o nowych fotelach w studiu. Na koniec żartobliwie ogłaszają własną kampanię prezydencką na 2029 rok.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Gdzie Karol poprowadzi program",
+   "summary_1_sentence": "Włodek zgaduje, w której stacji telewizyjnej Karol ma prowadzić program.",
+   "tags": [
+    "telewizja",
+    "zgadywanka",
+    "program",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Kampania prezydencka Mentzena",
+   "summary_1_sentence": "Omawiają plakaty Mentzena, szarą strefę przed oficjalnym startem kampanii i jego wywiad w RMF.",
+   "tags": [
+    "mentzen",
+    "kampania",
+    "konfederacja",
+    "plakaty",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Liderzy partii i prezydentura",
+   "summary_1_sentence": "Rozmawiają o tym, kiedy lider partii wygrał ostatnio wybory prezydenckie, i o marionetkowych prezydentach.",
+   "tags": [
+    "prezydent",
+    "kwaśniewski",
+    "pis",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Toster Mitsubishi i frytki z air fryera",
+   "summary_1_sentence": "Oglądają toster z silnika diesla i dyskutują, czy da się zrobić frytki bez tłuszczu.",
+   "tags": [
+    "toster",
+    "mitsubishi",
+    "air fryer",
+    "frytki",
+    "chatgpt"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Zeszyty do religii z błyskawicą",
+   "summary_1_sentence": "Komentują kontrowersję wokół okładek zeszytów do religii sprzedawanych w Biedronce.",
+   "tags": [
+    "zeszyty",
+    "religia",
+    "herlitz",
+    "biedronka",
+    "kontrowersja"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Nowe fotele w studiu",
+   "summary_1_sentence": "Oceniają nowe fotele z ekoskóry i ich cenę.",
+   "tags": [
+    "studio",
+    "fotele",
+    "ekoskóra",
+    "wyposażenie"
+   ]
+  },
+  {
+   "start_seconds": 711,
+   "title": "Kampania Karol i Włodek 2029",
+   "summary_1_sentence": "Żartobliwie ogłaszają własną kampanię prezydencką i żegnają się z widzami.",
+   "tags": [
+    "kampania",
+    "żart",
+    "2029",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sławomir Mentzen",
+  "Krzysztof Bosak",
+  "Donald Tusk",
+  "Robert Mazurek",
+  "Aleksander Kwaśniewski",
+  "Lech Kaczyński",
+  "Andrzej Grabowski",
+  "Karol Marks"
+ ],
+ "running_jokes": [
+  "Włodek zgaduje stację telewizyjną",
+  "Nazwijmy skórą coś, co nie jest skórą (ekoskóra)",
+  "Kampania prezydencka Karol i Włodek 2029",
+  "Zeszyt do religii z błyskawicą jako polityczny symbol"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 264,
+   "text": "Nie róbmy z logiki kurtyzany."
+  },
+  {
+   "start_seconds": 686,
+   "text": "Eko skóra? Nazwijmy coś, co nie jest skórą, skórą."
+  },
+  {
+   "start_seconds": 711,
+   "text": "Ruszamy z naszą kampanią prezydencką: Karol i Włodek 2029."
+  }
+ ]
+}

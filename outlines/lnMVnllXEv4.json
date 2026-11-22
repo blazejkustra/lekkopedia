@@ -1,0 +1,103 @@
+{
+ "id": "lnMVnllXEv4",
+ "title": "Jak Cię widzą inni ludzie?",
+ "date": "2024-07-09",
+ "duration": 973,
+ "summary": "Prowadzący omawiają model tego, jak inni nas postrzegają, a potem sprawę Newagu, który pozwał informatyków z Dragon Sector, i posiedzenie zespołu sejmowego z udziałem Pauliny Matysiak. Pojawiają się też Lexus Karola z TikToka, głosowanie nad podatkiem od flipperów oraz rozmowa z chatbotem, który zmienia zdanie.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Kawa i wiadomość od Karola",
+   "summary_1_sentence": "Żartobliwy początek o kawie i o linku do TikToka, który Karol wysłał Włodkowi.",
+   "tags": [
+    "kawa",
+    "tiktok",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Jak myślimy, że widzą nas inni",
+   "summary_1_sentence": "Omawiają model, według którego mamy w głowie błędne wyobrażenia o tym, co inni o nas myślą, i odwrotnie, na przykład po pomyleniu osób.",
+   "tags": [
+    "psychologia",
+    "wyobrażenia",
+    "stereotypy",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Newag pozywa Dragon Sector",
+   "summary_1_sentence": "Wracają do pociągów Impuls, które psuły się w konkretnych serwisach, i do pozwu producenta przeciwko informatykom z Dragon Sector.",
+   "tags": [
+    "newag",
+    "dragon sector",
+    "pociągi",
+    "sejm",
+    "pozew"
+   ]
+  },
+  {
+   "start_seconds": 589,
+   "title": "Lexus ES300",
+   "summary_1_sentence": "TikTok o zaletach starych aut przypomina Karolowi jego dawnego Lexusa, pamięć lusterek i wentylowane fotele.",
+   "tags": [
+    "lexus",
+    "samochody",
+    "tiktok",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 747,
+   "title": "Paulina Matysiak i podatek od flipperów",
+   "summary_1_sentence": "Komentują wygląd posłanki na komisji i omawiają, jak głosowano nad podatkiem od szybkiej sprzedaży nieruchomości.",
+   "tags": [
+    "polityka",
+    "matysiak",
+    "flipperzy",
+    "podatek",
+    "sejm"
+   ]
+  },
+  {
+   "start_seconds": 857,
+   "title": "Chatbot się wycofuje",
+   "summary_1_sentence": "Włodek rozmawia z botem, który zmienia stanowisko po naciskach, a Karol komentuje, że robot się zreflektował.",
+   "tags": [
+    "ai",
+    "chatbot",
+    "rozmowa",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paulina Matysiak",
+  "Szymon Hołownia",
+  "Władysław Kosiniak-Kamysz"
+ ],
+ "running_jokes": [
+  "Lexus ES300 Karola i jego funkcje",
+  "Wątki o pociągach Newagu",
+  "Rozmowa z botem, który się wycofuje"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 434,
+   "text": "Panie prezesie, nie wytrzymam 15 minut, ponieważ nie mówi pan na temat."
+  },
+  {
+   "start_seconds": 511,
+   "text": "Coś nie działa, idziesz z tym do sądu."
+  },
+  {
+   "start_seconds": 935,
+   "text": "Robot się zastanowił nad swoim zachowaniem."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "I_xtVs6kOdA",
+ "title": "Najpiękniejsze miasto w Polsce",
+ "date": "2024-10-25",
+ "duration": 887,
+ "summary": "Odcinek zaczyna się od uwolnienia Buddy i dyskusji o Jokerze 2, którego porażkę Warner Bros zwala na męskich widzów. Potem Karol opowiada o warszawskich wieżowcach (Varso Tower, Lilium Tower) i o toasterze Mitsubishi, a prowadzący rozmawiają o CPK, Macieju Wilku i posłance Matysiak. Na koniec oglądają motywacyjne tiktoki z siłowni.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Uwolnijcie Buddę",
+   "summary_1_sentence": "Na początek prowadzący żartują o areszcie Buddy i śpiewają jego hasło.",
+   "tags": [
+    "budda",
+    "areszt",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Joker 2 i męscy widzowie",
+   "summary_1_sentence": "Warner Bros twierdzi, że kiepskie oceny Jokera 2 to wina mężczyzn, a Karol nie zgadza się z tym tłumaczeniem.",
+   "tags": [
+    "joker 2",
+    "musical",
+    "warner bros",
+    "kino",
+    "oceny"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Warszawa rośnie w górę",
+   "summary_1_sentence": "Rozmowa o Varso Tower, nowym wieżowcu Lilium Tower przy Dworcu Centralnym i o rozwoju stolicy.",
+   "tags": [
+    "warszawa",
+    "varso tower",
+    "lilium tower",
+    "wieżowce",
+    "architektura"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "Najbardziej zaawansowany toster świata",
+   "summary_1_sentence": "Karol pokazuje japoński toster Mitsubishi od Karoliny, który robi jeden tost naraz i wymaga przetwornicy.",
+   "tags": [
+    "toster",
+    "mitsubishi",
+    "japonia",
+    "sprzęt",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "Posłanka Matysiak i partia Razem",
+   "summary_1_sentence": "Prowadzący komentują petycję i pytanie, dlaczego Razem nie odwołuje posłanki Matysiak.",
+   "tags": [
+    "polityka",
+    "matysiak",
+    "razem",
+    "petycja",
+    "komisja dyscyplinarna"
+   ]
+  },
+  {
+   "start_seconds": 508,
+   "title": "CPK i Maciej Wilk",
+   "summary_1_sentence": "Dyskusja o tym, dlaczego Maciej Wilk jest autorytetem w sprawie CPK i czy projekt różni się od koncepcji PiS.",
+   "tags": [
+    "cpk",
+    "maciej wilk",
+    "lotnisko",
+    "pis",
+    "projekt"
+   ]
+  },
+  {
+   "start_seconds": 614,
+   "title": "Motywacyjne tiktoki z siłowni",
+   "summary_1_sentence": "Oglądają śmieszne filmiki o sukcesie, Red Bullu, pracy zdalnej i zachowaniu na siłowni.",
+   "tags": [
+    "tiktok",
+    "siłownia",
+    "motywacja",
+    "internet",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Budda",
+  "Maciej Wilk",
+  "Joanna Matysiak",
+  "Adrian Zandberg",
+  "Magdalena Biejat",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Włodek i Karol ciągle w Warszawie",
+  "Antenka na Varso Tower",
+  "Sprawa jednego tosta w toasterze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 85,
+   "text": "Mam absolutnie gdzieś, że to był musical."
+  },
+  {
+   "start_seconds": 349,
+   "text": "Jest to najbardziej zaawansowany toster na świecie, w którym można zrobić jeden tost."
+  },
+  {
+   "start_seconds": 693,
+   "text": "Nie bądź jak większość."
+  }
+ ]
+}

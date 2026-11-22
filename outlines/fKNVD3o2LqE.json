@@ -1,0 +1,127 @@
+{
+ "id": "fKNVD3o2LqE",
+ "title": "Dzwony kościelne - LS #949",
+ "date": "2014-10-16",
+ "duration": 403,
+ "summary": "Odcinek opowiada o proboszczu ze wsi Słotowa, którego dzwony grały melodie co 15 minut od szóstej rano, co dawało 262 uderzenia dziennie. Prowadzący żartują z pomysłów na organistę i z reklamowania się kościoła, a przy okazji tłumaczą tradycję bicia dzwonów i modlitwę Anioł Pański.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kiedy ranne wstają zorze",
+   "summary_1_sentence": "Odcinek zaczyna się od pieśni religijnej, po czym prowadzący wyjaśniają, skąd ten wstęp.",
+   "tags": [
+    "wstęp",
+    "pieśń",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Słotowa i melodie dzwonów",
+   "summary_1_sentence": "Proboszcz zainstalował system, który co 15 minut od szóstej rano odgrywał melodie i wybijał łącznie 262 uderzenia dziennie.",
+   "tags": [
+    "słotowa",
+    "proboszcz",
+    "dzwony",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 70,
+   "title": "Serial o nowym organiście",
+   "summary_1_sentence": "Prowadzący wymyślają serial o organiście grającym heavy metal i o babciach skarżących się proboszczowi.",
+   "tags": [
+    "humor",
+    "organista",
+    "babcie",
+    "heavy metal"
+   ]
+  },
+  {
+   "start_seconds": 101,
+   "title": "Nagranie sąsiada i skargi mieszkańców",
+   "summary_1_sentence": "Mieszkaniec mieszkający tuż przy kościele nagrał bicie dzwonów z okna, a prowadzący rozumieją, że ludziom to przeszkadza.",
+   "tags": [
+    "nagranie",
+    "sąsiad",
+    "hałas",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Kara dla proboszcza i dzwony jako reklama",
+   "summary_1_sentence": "Proboszcz został już skazany na prace społeczne za zbyt częste bicie, a prowadzący porównują to do głośnika z reklamą Biedronki pod oknem.",
+   "tags": [
+    "kara",
+    "reklama",
+    "biedronka",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Po co dzwony biją co godzinę",
+   "summary_1_sentence": "Wyjaśniają, że dzwony dawniej pełniły funkcję zegara wsi i wyznaczały rytm dnia.",
+   "tags": [
+    "tradycja",
+    "dzwony",
+    "zegar",
+    "wieś"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Anioł Pański",
+   "summary_1_sentence": "Rozmawiają o południowej modlitwie, obrazie z biednymi chłopami w polu i podobieństwie do tradycji w islamie.",
+   "tags": [
+    "anioł pański",
+    "modlitwa",
+    "religia",
+    "tradycja"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Bieszczadzkie anioły zamiast dzwonów",
+   "summary_1_sentence": "Żartują, że dzwony mogłyby grać piosenki, i wspominają festiwal Bieszczadzkie Anioły.",
+   "tags": [
+    "humor",
+    "piosenki",
+    "bieszczady",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Aplikacja i konto na Twitterze z dzwonami",
+   "summary_1_sentence": "Pomysł aplikacji bijącej dzwony co godzinę oraz konta na Twitterze piszącego \"bong\" prowadzi do pożegnania odcinka.",
+   "tags": [
+    "twitter",
+    "aplikacja",
+    "humor",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rdzak",
+  "Jean-François Millet"
+ ],
+ "running_jokes": [
+  "Pomysł nowego organisty grającego niestandardową muzykę",
+  "Porównanie dzwonów do głośnika krzyczącego \"Biedronka, kup kup\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 150,
+   "text": "To tak jakbyś miał w domu zaraz obok domu głośnik, który by ci co 15 minut krzyczał Biedronka."
+  },
+  {
+   "start_seconds": 341,
+   "text": "Pół miliona ludzi obserwuje to konto na Twitterze."
+  }
+ ]
+}

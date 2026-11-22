@@ -1,0 +1,137 @@
+{
+ "id": "iADHFDkjAGk",
+ "title": "TO SIĘ DZIEJE",
+ "date": "2024-07-02",
+ "duration": 833,
+ "summary": "Prowadzący zaczynają od anegdoty o kontrolerach biletów, a potem omawiają przesyt uniwersami Gwiezdnych Wojen i Marvela oraz zapowiedziany serial o Harrym Potterze od HBO. Główną częścią odcinka jest zwiastun polskiego filmu animowanego „Kadis: Miecz miłości”, którego jakość animacji komentują bardzo krytycznie, porównując ją do cutscenek z gier. Całość kończy wspomnienie z 2011 roku o niewysłanym mailu do osoby, która dziś produkuje ten film, oraz zastrzeżenie, że to dozwolona krytyka bez złej woli.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Bilety online i kontrolerzy",
+   "summary_1_sentence": "Włodek wspomina, jak po raz pierwszy kupił bilety PKP online, a kontroler nie miał czytnika.",
+   "tags": [
+    "anegdota",
+    "pkp",
+    "bilety",
+    "kontroler"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Drogi i słabo oceniany serial z uniwersum Gwiezdnych Wojen",
+   "summary_1_sentence": "Rozmowa o serialu za 180 milionów dolarów, który został zjechany, i o tym, czy dorośli mogą być fanami takich franczyz.",
+   "tags": [
+    "gwiezdne wojny",
+    "serial",
+    "budżet",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Serial Harry Potter od HBO",
+   "summary_1_sentence": "Karol i Włodek komentują zapowiedź serialu robionego przez twórców Sukcesji i swoje oczekiwania wobec niego.",
+   "tags": [
+    "harry potter",
+    "hbo",
+    "sukcesja",
+    "serial"
+   ]
+  },
+  {
+   "start_seconds": 169,
+   "title": "Przesyt uniwersów Star Wars i Marvela",
+   "summary_1_sentence": "Dyskusja o tym, czy ogrom uniwersów odbiera sentyment, który widzowie mają do pojedynczych bohaterów, jak Spiderman.",
+   "tags": [
+    "marvel",
+    "gwiezdne wojny",
+    "spiderman",
+    "franczyza"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "Zwiastun filmu „Kadis: Miecz miłości”",
+   "summary_1_sentence": "Prowadzący oglądają zwiastun polskiej animacji i oceniają, że wygląda jak scenka z przeciętnej gry z 2010 roku.",
+   "tags": [
+    "kadis",
+    "animacja",
+    "zwiastun",
+    "krytyka",
+    "polskie kino"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Fundacja Kossakowskiego",
+   "summary_1_sentence": "Włodek czyta opis fundacji, której patronem jest Józef Korwin-Kossakowski, i pyta, kto stoi za produkcją.",
+   "tags": [
+    "fundacja",
+    "kossakowski",
+    "produkcja",
+    "kadis"
+   ]
+  },
+  {
+   "start_seconds": 561,
+   "title": "Reżyserka i niewysłany mail z 2011 roku",
+   "summary_1_sentence": "Okazuje się, że producentka filmu zapraszała ich kiedyś do współpracy, a oni nie odpisali na maila.",
+   "tags": [
+    "wspomnienie",
+    "2011",
+    "kuba wojewódzki",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 665,
+   "title": "Porównanie z Gears of War",
+   "summary_1_sentence": "Żartobliwe porównanie jakości animacji kolejnych części Gears of War z Kadisem i podejrzenia o brak dokupionych wtyczek.",
+   "tags": [
+    "gears of war",
+    "gry",
+    "grafika",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Zastrzeżenie o dozwolonej krytyce",
+   "summary_1_sentence": "Na koniec prowadzący podkreślają, że to satyra nagrywana na żywo i bez złej woli.",
+   "tags": [
+    "satyra",
+    "zakończenie",
+    "krytyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz",
+  "George Lucas",
+  "Kuba Wojewódzki",
+  "Zofia Korwin-Kossakowska",
+  "Józef Korwin-Kossakowski",
+  "Małgorzata Kożuchowska"
+ ],
+ "running_jokes": [
+  "Rozumiecie to?",
+  "Animacja wygląda jak cutscenka z gry z 2010 roku",
+  "Co by było, gdybyśmy odpisali na maila w 2011 roku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 274,
+   "text": "To wygląda jak reboot bajka z 95 roku."
+  },
+  {
+   "start_seconds": 690,
+   "text": "No to Gears of War to lepiej wygląda niż Kadis."
+  },
+  {
+   "start_seconds": 806,
+   "text": "Nie ma złej woli w tym co mówimy."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "70D0Lr0uivQ",
+ "title": "Zlot Raeliański. Kraków, 7 października pod Barbakanem - Lekko Stronniczy 1565",
+ "date": "2021-10-01",
+ "duration": 1034,
+ "summary": "Odcinek miesza żarty o mailach widzów, krytykę internetowego biznesu i kryptowalut oraz wzmiankę o wywiadzie ze Stanisławem Lemem. Na końcu prowadzący zapowiadają zlot raeliański w Krakowie pod Barbakanem i proszą widzów o relację.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Luźne żarty na początek odcinka.",
+   "tags": [
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Mem i a propos",
+   "summary_1_sentence": "Czytanie maila o reklamacji i żarty o tym, jak pisać wyrażenie a propos.",
+   "tags": [
+    "mail",
+    "język",
+    "mem",
+    "reklamacja"
+   ]
+  },
+  {
+   "start_seconds": 255,
+   "title": "Kryptowaluty i youtuber",
+   "summary_1_sentence": "Omówienie wywiadu z youtuberem o kryptowalutach i jego twierdzeń o rewolucji.",
+   "tags": [
+    "kryptowaluty",
+    "youtube",
+    "wywiad",
+    "bitcoin"
+   ]
+  },
+  {
+   "start_seconds": 532,
+   "title": "Krytyka internetowego biznesu",
+   "summary_1_sentence": "Prowadzący opisują nowy model biznesu z kanapy jako przerzucanie powietrza z miejsca na miejsce.",
+   "tags": [
+    "biznes",
+    "internet",
+    "krytyka",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 668,
+   "title": "Skanowanie ludzi",
+   "summary_1_sentence": "Wątek o skanowaniu ludzi i przedmiotów do świata cyfrowego.",
+   "tags": [
+    "technologia",
+    "skanowanie",
+    "cyfrowy świat"
+   ]
+  },
+  {
+   "start_seconds": 723,
+   "title": "Stanisław Lem",
+   "summary_1_sentence": "Wzmianka o wywiadzie ze Stanisławem Lemem i trudności z nadążaniem za światem.",
+   "tags": [
+    "lem",
+    "wywiad",
+    "literatura"
+   ]
+  },
+  {
+   "start_seconds": 775,
+   "title": "Zlot raeliański w Krakowie",
+   "summary_1_sentence": "Zapowiedź zlotu raeliańskiego 7 października pod Barbakanem i prośba o zrobienie relacji.",
+   "tags": [
+    "raelianie",
+    "kraków",
+    "barbakan",
+    "zlot"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stanisław Lem",
+  "Elon Musk",
+  "Raël",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Prośba do widzów o pójście na zlot i zrobienie relacji",
+  "Żarty o Włodku jako ojcu wielu dzieci"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 532,
+   "text": "To jest przerzucanie powietrza z miejsca na miejsce."
+  },
+  {
+   "start_seconds": 966,
+   "text": "Proszę, zróbcie to dla mnie, będę dozgonnie wdzięczny."
+  }
+ ]
+}

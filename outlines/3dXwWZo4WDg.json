@@ -1,0 +1,67 @@
+{
+ "id": "3dXwWZo4WDg",
+ "title": "Pixel Painter - LS #633",
+ "date": "2013-07-31",
+ "duration": 239,
+ "summary": "Prowadzący rozmawiają o bromansie, cosplayu i konwentach, po czym opowiadają o 97-letnim malarzu rysującym w Paincie. Odcinek kończy się dyskusją o ich wizerunku i granicach żartów w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bromance i Comic Con",
+   "summary_1_sentence": "Wstęp o męskiej przyjaźni i filmiku Grega Bensona z Comic Conu, przechodzący w żarty o cosplayu.",
+   "tags": [
+    "bromance",
+    "comic con",
+    "cosplay"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "97-latek rysujący w Paincie",
+   "summary_1_sentence": "Polecenie dokumentu o starszym panu, który maluje piksel po pikselu w Paincie z Windowsa 95.",
+   "tags": [
+    "paint",
+    "dokument",
+    "sztuka",
+    "typografia"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Ckliwa historia i wizerunek prowadzących",
+   "summary_1_sentence": "Żarty o tym, że prowadzący są postrzegani jako ludzie bez uczuć, mimo kotków i szydełkowania.",
+   "tags": [
+    "wizerunek",
+    "żart",
+    "kotki",
+    "szydełko"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Żarty, których nie wolno w Polsce",
+   "summary_1_sentence": "Rozmowa o tym, że w Polsce wiele żartów kończy się obrażonymi odbiorcami.",
+   "tags": [
+    "cenzura",
+    "żarty",
+    "polska",
+    "internet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Greg Benson",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Koło Gospodyń Wiejskich i szydełkowanie",
+  "dokarmianie kotków"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Pyrkon brzmi, jakby to był konwent producentów pierogów."
+  }
+ ]
+}

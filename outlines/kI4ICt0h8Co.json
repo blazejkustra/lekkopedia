@@ -1,0 +1,115 @@
+{
+ "id": "kI4ICt0h8Co",
+ "title": "Aforyzmy o lewicy",
+ "date": "2025-01-28",
+ "duration": 920,
+ "summary": "Włodek i Karol (występujący jako lewicowiec Marcin Giełzak) urządzają parodię debaty o lewicy, cytując aforyzmy i spierając się o poglądy, Boga i chrześcijaństwo. Potem rozmawiają o Breaking Bad i telewizorach Pioneer Kuro, o odejściu aktorki z serialu Klan i czytają list widzki Julii o wentylacji.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Aforyzmy o lewicy",
+   "summary_1_sentence": "Czytają krótkie aforyzmy o socjaldemokracji i prawie opozycji z książki.",
+   "tags": [
+    "aforyzmy",
+    "lewica",
+    "książka",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Debata prawicowca z lewicowcem",
+   "summary_1_sentence": "Włodek wypytuje Karola o lewicowe poglądy, a ten podaje trzy przykłady, które Włodek uznaje za mało lewicowe.",
+   "tags": [
+    "debata",
+    "lewica",
+    "prawica",
+    "gospodarka"
+   ]
+  },
+  {
+   "start_seconds": 171,
+   "title": "Książka, Marks i Bóg w pdf",
+   "summary_1_sentence": "Szukają w pdfie słów kluczowych, porównują liczbę wzmianek o Marksie i Bogu oraz spierają się o wielką literę.",
+   "tags": [
+    "marks",
+    "religia",
+    "książka",
+    "wyszukiwanie"
+   ]
+  },
+  {
+   "start_seconds": 276,
+   "title": "Wojujący ateizm i ręka świerzbi",
+   "summary_1_sentence": "Spór o chrześcijańską postawę, nadstawianie policzka i frazę o świerzbiącej ręce.",
+   "tags": [
+    "ateizm",
+    "chrześcijaństwo",
+    "kłótnia",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 407,
+   "title": "Breaking Bad i telewizory Kuro",
+   "summary_1_sentence": "Karol zachwyca się serialem Breaking Bad, a rozmowa schodzi na telewizory Pioneer Kuro, Sharp i plazmy.",
+   "tags": [
+    "breaking bad",
+    "telewizory",
+    "pioneer",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 628,
+   "title": "Klan i odejście aktorki",
+   "summary_1_sentence": "Komentują odejście aktorki po 27 latach w serialu Klan i jej tłumaczenie o rutynie i znużeniu.",
+   "tags": [
+    "klan",
+    "seriale",
+    "aktorka",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "List Julii o wentylacji",
+   "summary_1_sentence": "Czytają list widzki, która przez wentylację usłyszała, jak panowie z dachu nazywają ją babsztylem, i skutecznie załatwiła naprawę.",
+   "tags": [
+    "widzowie",
+    "list",
+    "dach",
+    "wentylacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcin Giełzak",
+  "Karol Marks",
+  "Friedrich Engels",
+  "Janusz Korwin-Mikke",
+  "Julia"
+ ],
+ "running_jokes": [
+  "Ręka mnie świerzbi",
+  "Karol jako lewicowiec Marcin Giełzak",
+  "Regulacje i bolszewizm rynkowy",
+  "Wojujący ateista"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 3,
+   "text": "Socjaldemokracja to rzemiosło czeladnika, poznamy po tym, że mówi o wyzwoleniu pracy i nowym ładzie światowym."
+  },
+  {
+   "start_seconds": 91,
+   "text": "Opowiedz mi o swoich lewicowych poglądach z któregokolwiek koszyka."
+  },
+  {
+   "start_seconds": 223,
+   "text": "Gdzie ból, tam i Bóg."
+  }
+ ]
+}

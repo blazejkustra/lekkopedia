@@ -1,0 +1,78 @@
+{
+ "id": "MccGm4hNQs4",
+ "title": "Za muzykę trzeba płacić - LS #810",
+ "date": "2014-04-04",
+ "duration": 286,
+ "summary": "Po żartach o clickbaitowych nagłówkach prowadzący opisują fryzjera z Wałbrzycha, który walczy z opłatą dla ZAiKS za muzykę w zakładzie. Dyskutują o sensie takich opłat, o nośnikach i o transporcie publicznym, a na koniec pokazują Goat Simulator.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Clickbaitowe nagłówki",
+   "summary_1_sentence": "Żartują, jak pisać nagłówki w stylu Wirtualnej Polski, żeby \"się żarły\".",
+   "tags": [
+    "clickbait",
+    "nagłówki",
+    "wp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Fryzjer kontra ZAiKS",
+   "summary_1_sentence": "Opisują fryzjera, który po kontroli ZAiKS-u zebrał podpisy klientów i poszedł do sądu.",
+   "tags": [
+    "zaiks",
+    "fryzjer",
+    "abonament",
+    "sąd"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Kto powinien płacić",
+   "summary_1_sentence": "Porównują fryzjera z kawiarnią i klubem, gdzie muzyka wpływa na przychód.",
+   "tags": [
+    "muzyka",
+    "przychód",
+    "usługi",
+    "kawiarnie"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Opłaty od nośników i busów",
+   "summary_1_sentence": "Wskazują opłaty od czystych płyt, miejsc pracy i radia w autobusach.",
+   "tags": [
+    "nośniki",
+    "opłaty",
+    "autobusy",
+    "zaiks"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Goat Simulator i zakończenie",
+   "summary_1_sentence": "Polecają programy na Orange i pokazują symulator bycia kozą.",
+   "tags": [
+    "goat simulator",
+    "gry",
+    "orange",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin Węgrzynowski",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Clickbaitowe \"nie uwierzysz jak zobaczysz\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 209,
+   "text": "Dobrze byłoby tak, gdyby ZAiKS odprowadzało się tylko wtedy, jeżeli muzyka ci się podobała."
+  }
+ ]
+}

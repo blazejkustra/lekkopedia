@@ -1,0 +1,74 @@
+{
+ "id": "3wQ8g4Uv96o",
+ "title": "Recenzujemy Magazyn Bezbek - Lekko Stronniczy #1265",
+ "date": "2020-08-07",
+ "duration": 703,
+ "summary": "Prowadzący recenzują magazyn Bezbek, a potem przechodzą do bieżących newsów: kradzieży samochodu na Alasce i rowerzystów w parku. Pod koniec rozmawiają o zestawach kanapek i zachęcają do oglądania kolejnych odcinków. Napisy są bardzo zniekształcone.",
+ "topics": [
+  {
+   "start_seconds": 31,
+   "title": "Recenzja magazynu Bezbek",
+   "summary_1_sentence": "Zapowiadają i zaczynają recenzję nowego wydawnictwa, nawiązując do nalewania piwa.",
+   "tags": [
+    "magazyn",
+    "recenzja",
+    "piwo",
+    "weekend"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Kradzież samochodu na Alasce",
+   "summary_1_sentence": "Opowiadają o mężczyźnie z Alaski, który ukradł samochód po złym potraktowaniu przez obsługę lokalu.",
+   "tags": [
+    "Alaska",
+    "kradzież",
+    "policja",
+    "samochód"
+   ]
+  },
+  {
+   "start_seconds": 435,
+   "title": "Rowerzyści w parku",
+   "summary_1_sentence": "Komentują doniesienie o grupie nieletnich rowerzystów, którzy opanowali park Jordanowski.",
+   "tags": [
+    "park",
+    "rowerzyści",
+    "dzieci",
+    "monitoring"
+   ]
+  },
+  {
+   "start_seconds": 553,
+   "title": "Wewnętrzne dziecko i zaniedbania",
+   "summary_1_sentence": "Rozmawiają o zachowaniu dzieci i o tym, jak reagować na ich wybryki.",
+   "tags": [
+    "dzieci",
+    "wychowanie",
+    "błędy",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 613,
+   "title": "Zestawy kanapek i kupony",
+   "summary_1_sentence": "Wspominają o zestawach za 12 złotych i kuponach rabatowych, żartobliwie oceniając posiłki.",
+   "tags": [
+    "jedzenie",
+    "kanapki",
+    "kupon",
+    "zestaw"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Bartłomiej"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 297,
+   "text": "policja z Alaski zatrzymała mężczyznę, który ukradł samochód po tym, jak został potraktowany przez obsługę"
+  }
+ ]
+}

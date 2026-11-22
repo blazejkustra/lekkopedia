@@ -1,0 +1,103 @@
+{
+ "id": "JigVWsWLgIk",
+ "title": "Tajemnice półświatka FRYZJERSKIEGO - Lekko Stronniczy #1192",
+ "date": "2020-04-28",
+ "duration": 778,
+ "summary": "Odcinek o fryzurach: prowadzący komentują włoską historię mężczyzny zatrzymanego przez straż miejską, bo był zbyt dobrze ostrzyżony w czasie zamknięcia zakładów fryzjerskich. Rozmawiają też o polskim podziemiu fryzjerskim, policjantach z Tarnowskich Gór rozdających maseczki zamiast mandatów i parodiują rekrutację na wróżbitów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Fryzura Karola",
+   "summary_1_sentence": "Wstęp, w którym prowadzący żartują z włosów Karola i zapowiadają temat fryzur.",
+   "tags": [
+    "fryzury",
+    "karol",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Zbyt dobrze ostrzyżony we Włoszech",
+   "summary_1_sentence": "Straż miejska zatrzymała mężczyznę, bo jego fryzura zdradzała wizytę u nielegalnie działającego fryzjera.",
+   "tags": [
+    "włochy",
+    "fryzjer",
+    "straż miejska",
+    "epidemia"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Trudny zawód policjanta",
+   "summary_1_sentence": "Żartobliwa rozmowa o opanowaniu i testach odporności na stres.",
+   "tags": [
+    "policja",
+    "stres",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Podziemie fryzjerskie w Polsce",
+   "summary_1_sentence": "Prowadzący zastanawiają się nad polskimi fryzjerami działającymi nielegalnie i krytykują lekceważenie epidemii.",
+   "tags": [
+    "fryzjer",
+    "podziemie",
+    "korwin-mikke",
+    "epidemia"
+   ]
+  },
+  {
+   "start_seconds": 429,
+   "title": "Maseczki zamiast mandatów",
+   "summary_1_sentence": "Policjanci z Tarnowskich Gór rozdawali maseczki zamiast karać mandatami, co prowadzący uznają za świetny pomysł.",
+   "tags": [
+    "policja",
+    "maseczki",
+    "tarnowskie góry",
+    "mandaty"
+   ]
+  },
+  {
+   "start_seconds": 532,
+   "title": "Phishing i strona Włodka",
+   "summary_1_sentence": "Żart o stronie internetowej i linkach, przez które można paść ofiarą phishingu.",
+   "tags": [
+    "phishing",
+    "strona",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Rekrutacja na wróżbitów",
+   "summary_1_sentence": "Parodia formularza rekrutacyjnego dla wróżek z pytaniami o pseudonim, metodę wróżenia i doświadczenie.",
+   "tags": [
+    "wróżka",
+    "rekrutacja",
+    "parodia",
+    "ankieta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Janusz Korwin-Mikke"
+ ],
+ "running_jokes": [
+  "Żarty z fryzury Karola",
+  "Stereotypowe podejście do ludzi z krótkimi włosami",
+  "Karol w roli dobrego kumpla Włodka na zakończenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "Mundurowi mają nosa."
+  },
+  {
+   "start_seconds": 441,
+   "text": "Zamiast mandatów rozdawali maseczki, to fantastyczny pomysł."
+  }
+ ]
+}

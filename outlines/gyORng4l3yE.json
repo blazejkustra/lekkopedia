@@ -1,0 +1,108 @@
+{
+ "id": "gyORng4l3yE",
+ "title": "Dzień bez samochodu - LS #931",
+ "date": "2014-09-22",
+ "duration": 462,
+ "summary": "Odcinek zaczyna się od komentarza do siatkarskich mistrzostw świata, po czym prowadzący rozmawiają o Dniu bez samochodu, korzystaniu z auta i komunikacji miejskiej. Żartują z tego, że Włodek jeździ samochodem do sklepu oddalonego o 500 m. W zakończeniu pojawia się parodia zapowiedzi telewizyjnej TVN.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Siatkówka i kibicowanie",
+   "summary_1_sentence": "Prowadzący komentują triumf Polaków w mistrzostwach świata w siatkówce i rozmawiają o kibicowaniu w czasie zwycięstw.",
+   "tags": [
+    "siatkówka",
+    "mistrzostwa",
+    "kibice",
+    "Małysz"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Dzień bez samochodu",
+   "summary_1_sentence": "Prowadzący zaczynają temat akcji Dnia bez samochodu i żartują z Włodka i jego zależności od auta.",
+   "tags": [
+    "dzień bez samochodu",
+    "samochód",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Zakupy autem i online",
+   "summary_1_sentence": "Włodek tłumaczy, że robi zakupy online, a Karol z kolei ma auto, ale rzadko z niego korzysta.",
+   "tags": [
+    "zakupy",
+    "Lidl",
+    "samochód",
+    "Monika"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Darmowa komunikacja dla kierowców",
+   "summary_1_sentence": "Prowadzący tłumaczą zasady akcji i dyskutują o korzyściach z komunikacji miejskiej.",
+   "tags": [
+    "komunikacja miejska",
+    "darmowy przejazd",
+    "tramwaje"
+   ]
+  },
+  {
+   "start_seconds": 344,
+   "title": "Rowery publiczne",
+   "summary_1_sentence": "Prowadzący chwalą rowery publiczne w miastach i mówią o potrzebie ruchu.",
+   "tags": [
+    "rowery",
+    "ruch",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Jezus na dwóch batonach",
+   "summary_1_sentence": "Włodek pokazuje prezent od Radka i Nataszy z Cypru, czyli baton z Jezusem.",
+   "tags": [
+    "prezent",
+    "Radek",
+    "Cypr",
+    "baton"
+   ]
+  },
+  {
+   "start_seconds": 424,
+   "title": "Parodia reklamy TVN",
+   "summary_1_sentence": "Zakończenie imituje zapowiedź telewizyjną meczu gwiazd TVN w siatkówkę plażową.",
+   "tags": [
+    "TVN",
+    "parodia",
+    "Kinga Rusin",
+    "siatkówka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Adam Małysz",
+  "Donald Tusk",
+  "Monika",
+  "Radek",
+  "Natasza",
+  "Kinga Rusin"
+ ],
+ "running_jokes": [
+  "Włodek jeździ samochodem na 500 metrów",
+  "Reklamy TVN jako obiekt żartów",
+  "Jezus na dwóch batonach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 56,
+   "text": "Trzeba być kibicem, kiedy twój ukochany nie wygrywa."
+  },
+  {
+   "start_seconds": 371,
+   "text": "To jest Jezus na dwóch batonach."
+  }
+ ]
+}

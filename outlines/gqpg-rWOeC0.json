@@ -1,0 +1,115 @@
+{
+ "id": "gqpg-rWOeC0",
+ "title": "Ile mentalnie mamy lat? Wielki test",
+ "date": "2025-11-07",
+ "duration": 975,
+ "summary": "Prowadzący rozwiązują w odcinku test na wiek mentalny przysłany przez widzów i porównują wyniki. W drugiej części czytają fragment książki o męskości w stylu gigachada i komentują go, a Włodek poleca książkę Andrzeja Gryżewskiego. Odcinek kończy się ostrzeżeniem przed podejmowaniem decyzji pod wpływem emocji na Otomoto.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Mail od Agaty i test wieku mentalnego",
+   "summary_1_sentence": "Wstęp i mail widzki z propozycją testu na wiek mentalny.",
+   "tags": [
+    "wstęp",
+    "maile",
+    "test",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 63,
+   "title": "Rozwiązywanie testu",
+   "summary_1_sentence": "Prowadzący odpowiadają na pytania o wakacje, finanse, relaks i stres, porównując swoje wybory.",
+   "tags": [
+    "test",
+    "wiek mentalny",
+    "wakacje",
+    "finanse"
+   ]
+  },
+  {
+   "start_seconds": 502,
+   "title": "Wyniki testu",
+   "summary_1_sentence": "Porównanie wyników i dyskusja o tym, czy takie badania mają sens.",
+   "tags": [
+    "wyniki",
+    "test",
+    "wiek",
+    "podsumowanie"
+   ]
+  },
+  {
+   "start_seconds": 553,
+   "title": "Książka o męskości od Magdaleny",
+   "summary_1_sentence": "Odczyt fragmentów książki o odzyskiwaniu męskości i komentarze do porad o testosteronie.",
+   "tags": [
+    "książka",
+    "męskość",
+    "testosteron",
+    "gigachad"
+   ]
+  },
+  {
+   "start_seconds": 658,
+   "title": "Antyterroryści i gigachad",
+   "summary_1_sentence": "Parodiowanie i krytyka motywacyjnego monologu o byciu prawdziwym mężczyzną.",
+   "tags": [
+    "motywacja",
+    "gigachad",
+    "męskość",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 735,
+   "title": "Książka Andrzeja Gryżewskiego",
+   "summary_1_sentence": "Włodek poleca książkę seksuologa o męskiej seksualności i żartuje z zabezpieczenia pliku znakiem wodnym.",
+   "tags": [
+    "gryżewski",
+    "książka",
+    "seksuologia",
+    "watermark"
+   ]
+  },
+  {
+   "start_seconds": 916,
+   "title": "Weekendowe ostrzeżenie o Otomoto",
+   "summary_1_sentence": "Pożegnanie z przestrogą przed impulsywnymi decyzjami i szukaniem Alfy Romeo Julia na Otomoto.",
+   "tags": [
+    "otomoto",
+    "alfa romeo",
+    "pożegnanie",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Agata",
+  "Magdalena",
+  "Gracjan",
+  "Andrzej Gryżewski",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Ból brzucha po jedzeniu z Japonii",
+  "Alfa Romeo i Otomoto",
+  "Plik zabezpieczony watermarkiem Karol Paciorek",
+  "Hampton by Hilton jako luksus"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 527,
+   "text": "Nie wiem czy to jest dobry czy zły wynik, to jest po prostu taki wynik."
+  },
+  {
+   "start_seconds": 812,
+   "text": "Plik jest zabezpieczony watermarkiem Karol Paciorek."
+  },
+  {
+   "start_seconds": 916,
+   "text": "Nie wchodźcie na przykład na Otomoto wpisując kategorię Alfa Romeo."
+  }
+ ]
+}

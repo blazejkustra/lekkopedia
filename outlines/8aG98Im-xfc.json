@@ -1,0 +1,106 @@
+{
+ "id": "8aG98Im-xfc",
+ "title": "Tv Wodzisław powraca! - LS #865",
+ "date": "2014-06-20",
+ "duration": 561,
+ "summary": "Specjalny odcinek parodiujący lokalną telewizję TV Wodzisław z absurdalnymi wiadomościami o odkomarzaniu Bochni, sporcie gimnazjalnym, politycznych komentarzach i kurze, która pomogła złapać złodzieja. Prowadzący grają kilka postaci, a na końcu zapraszają na koncert 29 czerwca.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odkomarzanie Bochni",
+   "summary_1_sentence": "Początek dziennika z komunikatem o odkomarzaniu kilku miejscowości.",
+   "tags": [
+    "parodia",
+    "Bochnia",
+    "komunikat",
+    "TV Wodzisław"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Sport gimnazjalny",
+   "summary_1_sentence": "Relacja z zawodów gminnych, w których gimnazjum zajęło szóste miejsce.",
+   "tags": [
+    "sport",
+    "gimnazjum",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Apel do premiera o rozbiór gminy",
+   "summary_1_sentence": "Pismo wójta do Donalda Tuska o rozbiór gminy Bochnia i lokalna debata.",
+   "tags": [
+    "polityka lokalna",
+    "Tusk",
+    "wójt"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Komentarz radnego i pani Górak",
+   "summary_1_sentence": "Radny skarży się na chodnik i nawierzchnię, zbiera się podpisy pod kościołem, a pani Górak komentuje przez telefon.",
+   "tags": [
+    "radny",
+    "podpisy",
+    "wywiad",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Kryminalne: włamanie do kurnika",
+   "summary_1_sentence": "Komendant opisuje brawurową akcję złapania złodzieja kur dzięki jajku wypadającemu z worka.",
+   "tags": [
+    "kryminalne",
+    "policja",
+    "kury",
+    "komendant"
+   ]
+  },
+  {
+   "start_seconds": 444,
+   "title": "Drogowy absurd w Kielcach",
+   "summary_1_sentence": "Krótka wzmianka o domu stojącym na końcu drogi bez znaków ostrzegawczych.",
+   "tags": [
+    "Kielce",
+    "droga",
+    "sołtys"
+   ]
+  },
+  {
+   "start_seconds": 495,
+   "title": "Zakończenie i koncert",
+   "summary_1_sentence": "Zapewnienie, że informacje są prawdziwe, i przypomnienie o koncercie charytatywnym 29 czerwca.",
+   "tags": [
+    "koncert",
+    "zakończenie",
+    "akcja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Donald Tusk",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Radek Kotarski",
+  "Tytus",
+  "Jerzy Burczyński"
+ ],
+ "running_jokes": [
+  "Szczęść Boże w telewizji",
+  "Kura, która niosła jajka jako trop",
+  "Kto płaci za tę rozmowę",
+  "Finansowanie z funduszy UE na nieistniejący program"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 266,
+   "text": "Szczęść Boże. Dlaczego Szczęść Boże w telewizji? Bo Boga trzeba chwalić każdego dnia."
+  },
+  {
+   "start_seconds": 489,
+   "text": "Wszystkie informacje zaprezentowane przez nas w tym odcinku były prawdziwe."
+  }
+ ]
+}

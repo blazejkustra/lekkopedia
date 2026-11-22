@@ -1,0 +1,138 @@
+{
+ "id": "jVl0eegSolw",
+ "title": "Jak Zduńska Wola walczy z upałami?",
+ "date": "2025-09-12",
+ "duration": 1225,
+ "summary": "Prowadzący oglądają przysłany przez widza Artura materiał z lat 90. o upałach w Zduńskiej Woli i komentują go jak reportaż w stylu Borata. Potem dzwonią do Artura, który okazuje się sprzedawcą materiałów akustycznych spod Częstochowy. Druga część odcinka to długa, poważna rozmowa o sensie życia: czy się go nadaje, czy odkrywa, i co jest sensem życia Włodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Mail od Artura i film ze Zduńskiej Woli",
+   "summary_1_sentence": "Prowadzący zaczynają od maila z nagraniem reportażu o upałach z lat 90. i oglądają je ze śmiechem.",
+   "tags": [
+    "mail",
+    "widz",
+    "zduńska wola",
+    "lata 90",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Borat na lokacji i kierownik piwa",
+   "summary_1_sentence": "Komentują styl reportera w koszulce z krótkim rękawem oraz rozmowę z kierownikiem o popycie na piwo w lecie.",
+   "tags": [
+    "reporter",
+    "piwo",
+    "telewizja regionalna",
+    "borat"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Mieszkańcy o upałach",
+   "summary_1_sentence": "Żartują, że wszyscy rozmówcy w sondzie są strasznie zabiegani i lecą dalej.",
+   "tags": [
+    "sonda",
+    "upał",
+    "mieszkańcy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Telefon do Artura",
+   "summary_1_sentence": "Włodek dzwoni do Artura, który handluje materiałami akustycznymi spod Częstochowy i dziękuje za materiał.",
+   "tags": [
+    "telefon",
+    "widz",
+    "akustyka",
+    "częstochowa"
+   ]
+  },
+  {
+   "start_seconds": 444,
+   "title": "Badanie o sensie życia i pasji",
+   "summary_1_sentence": "Czytają o badaniu norweskich naukowców dotyczącym sensu życia i pasji i spierają się, czy różnice między płciami wynikają z kultury.",
+   "tags": [
+    "badanie",
+    "sens życia",
+    "pasja",
+    "płeć"
+   ]
+  },
+  {
+   "start_seconds": 549,
+   "title": "Czy sens życia się nadaje, czy odkrywa",
+   "summary_1_sentence": "Spierają się, czy życie ma obiektywny sens, czy każdy go nadaje albo odkrywa, i jak zmienia się ten sens z wiekiem.",
+   "tags": [
+    "sens życia",
+    "filozofia",
+    "spór",
+    "wiek"
+   ]
+  },
+  {
+   "start_seconds": 677,
+   "title": "Sens LSA i decyzje życiowe",
+   "summary_1_sentence": "Karol opowiada, jak zmieniało się jego widzenie sensu w pracy nad programem, i rozmawiają o decyzjach z perspektywy lat.",
+   "tags": [
+    "lsa",
+    "praca",
+    "związek",
+    "decyzje"
+   ]
+  },
+  {
+   "start_seconds": 911,
+   "title": "Sens życia Włodka",
+   "summary_1_sentence": "Włodek mówi, że jego sensem jest relacja z Bogiem, która objawia się w rodzinie, pracy i w programie.",
+   "tags": [
+    "bóg",
+    "rodzina",
+    "wiara",
+    "sens życia"
+   ]
+  },
+  {
+   "start_seconds": 1146,
+   "title": "Domena i pożegnanie",
+   "summary_1_sentence": "Żartują o wykupieniu domeny mocnostronniczy, dziękują Matiemu za tydzień pracy i kończą odcinek.",
+   "tags": [
+    "domena",
+    "żarty",
+    "zakończenie",
+    "mati"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Artur",
+  "Adam Szustak",
+  "Borat",
+  "Mati",
+  "Monika",
+  "Karolina",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Reporter jak Borat in the wild",
+  "Wszyscy w sondzie są zabiegani",
+  "Domena mocnostronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Moje imię Borat. Lubię was. Lubię seksy."
+  },
+  {
+   "start_seconds": 575,
+   "text": "Ja uważam, że wszystko w życiu ma sens."
+  },
+  {
+   "start_seconds": 859,
+   "text": "Ja mam 35 lat, dalej nie wiem, co robię i dlaczego to robię."
+  }
+ ]
+}

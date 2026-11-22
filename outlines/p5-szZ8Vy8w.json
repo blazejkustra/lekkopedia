@@ -1,0 +1,97 @@
+{
+ "id": "p5-szZ8Vy8w",
+ "title": "Minister Zdrowia Ostrzega - LS #179",
+ "date": "2011-11-03",
+ "duration": 342,
+ "summary": "Odcinek o Włodku jako Tarzanie, o tym, czemu mężczyźni skaczą w bok, i o związkach w czasach kryzysu. Dalej prowadzący komentują artykuł o tym, że facet po 25. roku życia bez mieszkania to nieudacznik, a kończą skeczem o objawach choroby lekko stronniczej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Włodek jako Tarzan",
+   "summary_1_sentence": "Żarty o roli Tarzana i polskiej produkcji w reżyserii Jerzego Hoffmana.",
+   "tags": [
+    "Tarzan",
+    "Hoffman",
+    "kino",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Pani Kasia i skakanie w bok",
+   "summary_1_sentence": "Grupa na Facebooku o lenistwie, a potem o skłonnościach mężczyzn do zdrad i złamanej nodze jako zabezpieczeniu.",
+   "tags": [
+    "pani kasia",
+    "zdrada",
+    "Misery",
+    "związki"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Związki w czasach kryzysu",
+   "summary_1_sentence": "Rozważania o seksie w rodzinach bez pieniędzy i zabezpieczeniu.",
+   "tags": [
+    "kryzys",
+    "seks",
+    "rodziny",
+    "zabezpieczenie"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Facet bez mieszkania",
+   "summary_1_sentence": "Artykuł o tym, że mężczyzna po 25. roku życia bez mieszkania to nieudacznik.",
+   "tags": [
+    "mieszkanie",
+    "kredyt",
+    "artykuł",
+    "mężczyźni"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Objawy lekko stronniczego",
+   "summary_1_sentence": "Skecz o lekarzu, który leczy pacjentów ze śmiechu i toczenia śliny.",
+   "tags": [
+    "skecz",
+    "lekarz",
+    "śmiech",
+    "objawy"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Minister zdrowia ostrzega",
+   "summary_1_sentence": "Zakończenie z parodią ostrzeżenia, że lekko stronniczy jest groźniejszy niż fajki.",
+   "tags": [
+    "ostrzeżenie",
+    "zakończenie",
+    "parodia",
+    "zdrowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "Jerzy Hoffman",
+  "Zosia"
+ ],
+ "running_jokes": [
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Skecze z lekarzem i objawami lekko stronniczego",
+  "Trololo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Jeśli nie chcecie, żeby wasz mężczyzna skakał w bok, proszę mu złamać nogę."
+  },
+  {
+   "start_seconds": 310,
+   "text": "Minister zdrowia ostrzega: fajki są zdrowsze niż lekko stronniczy."
+  }
+ ]
+}

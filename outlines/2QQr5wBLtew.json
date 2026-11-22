@@ -1,0 +1,94 @@
+{
+ "id": "2QQr5wBLtew",
+ "title": "Nienawiść w sieci - LS #904",
+ "date": "2014-08-14",
+ "duration": 284,
+ "summary": "Prowadzący opowiadają o czternastoletniej Trishy Prabhu, która wymyśliła system ostrzegający przed wysłaniem obraźliwego komentarza, co znacząco zmniejszyło liczbę wysyłanych hejtów. Wątek przeplatają żartami o dziecku w bagażniku i rozmową o cyberbullyingu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Co robiłeś w wieku 14 lat",
+   "summary_1_sentence": "Wstęp z pytaniem do widzów, co zrobili w wieku 14 lat w porównaniu z młodą wynalazczynią.",
+   "tags": [
+    "wstęp",
+    "młodzież",
+    "innowacje"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Dziecko w bagażniku",
+   "summary_1_sentence": "Prowadzący obserwują z okna człowieka wkładającego dziecko do bagażnika i żartują o tym.",
+   "tags": [
+    "żarty",
+    "bagażnik",
+    "obserwacja"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Trisha Prabhu i system przeciw hejtowi",
+   "summary_1_sentence": "Czternastolatka stworzyła mechanizm, który przed wysłaniem komentarza pyta, czy na pewno chcemy go wysłać.",
+   "tags": [
+    "trisha prabhu",
+    "hejt",
+    "system",
+    "innowacje"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Jak działał eksperyment",
+   "summary_1_sentence": "Jedna grupa dostawała ostrzeżenie, druga nie, a przy ostrzeżeniu tylko 5 proc. osób wysłało obraźliwy komentarz.",
+   "tags": [
+    "eksperyment",
+    "komentarze",
+    "wyniki"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Cyberbullying",
+   "summary_1_sentence": "Prowadzący mówią o zastraszaniu w internecie i o tym, jak komentarze potrafią boleć.",
+   "tags": [
+    "cyberbullying",
+    "internet",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Komentarze w sieci a rzeczywistość",
+   "summary_1_sentence": "Karol radzi nie brać internetowych obelg do siebie, a Włodek żartuje o słowie Kotarski jako wyzwiskach.",
+   "tags": [
+    "internet",
+    "obelgi",
+    "porady"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Trisha Prabhu",
+  "Radek Kotarski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Dziecko w bagażniku samochodu pod blokiem",
+  "Kotarski jako słowo wywołujące alert obraźliwego komentarza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Czy na pewno chcesz wysłać ten komentarz?"
+  },
+  {
+   "start_seconds": 25,
+   "text": "Są ludzie na tym świecie, którzy w wieku 14 lat wychodzą sami z inicjatywą."
+  },
+  {
+   "start_seconds": 181,
+   "text": "Tylko 5 procent ludzi, którzy napisali obraźliwy komentarz, go wysłało."
+  }
+ ]
+}

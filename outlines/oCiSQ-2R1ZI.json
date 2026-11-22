@@ -1,0 +1,103 @@
+{
+ "id": "oCiSQ-2R1ZI",
+ "title": "Wiedźmin 3 Remaster, ale to Folkstar",
+ "date": "2026-10-06",
+ "duration": 921,
+ "summary": "Prowadzący polecają sklep ze stekami i zachęcają widzów do wysyłania historii weselnych. Następnie komentują projekt ustawy ograniczającej pośredników nieruchomości, historię pana Pawła z butelkomatem oraz film o Egonie Cholakianie i martwym internecie, a na koniec rozmawiają o remasterze Wiedźmina 3.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "Koszulka i polskie steki",
+   "summary_1_sentence": "Karol dostał koszulkę od Marcina z Jaja w kuchni i poleca sklep internetowy ze stekami.",
+   "tags": [
+    "steki",
+    "jedzenie",
+    "polecajka"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Prośba o maile o weselach",
+   "summary_1_sentence": "Włodek prosi widzów o historie związane z przygotowaniami do wesel i absurdalnymi cenami.",
+   "tags": [
+    "wesela",
+    "maile",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Deweloperzy i pośrednicy nieruchomości",
+   "summary_1_sentence": "Ironiczna obrona pośredników po projekcie ustawy zakazującym pobierania prowizji od obu stron transakcji.",
+   "tags": [
+    "nieruchomości",
+    "pośrednicy",
+    "ustawa",
+    "deweloperzy"
+   ]
+  },
+  {
+   "start_seconds": 373,
+   "title": "Butelkomaty i bosy biegacz",
+   "summary_1_sentence": "Pan Paweł oddał ponad 11 tysięcy opakowań, zarobił ponad 5600 zł i część pieniędzy przekazał na cele lokalne.",
+   "tags": [
+    "butelkomat",
+    "kaucja",
+    "pan paweł",
+    "dobroczynność"
+   ]
+  },
+  {
+   "start_seconds": 527,
+   "title": "Egon Cholakian i martwy internet",
+   "summary_1_sentence": "Włodek streszcza film o internetowej króliczej norze, AI-streamach i możliwej proputinowskiej organizacji za nimi.",
+   "tags": [
+    "ai",
+    "martwy internet",
+    "dezinformacja",
+    "egon"
+   ]
+  },
+  {
+   "start_seconds": 762,
+   "title": "Remaster Wiedźmina 3",
+   "summary_1_sentence": "Rozmowa o remasterze Wiedźmina 3 i zawiedzionych oczekiwaniach co do graficznego boostu.",
+   "tags": [
+    "wiedźmin",
+    "cd projekt",
+    "remaster",
+    "gry"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcin (Jaja w kuchni)",
+  "Tadeusz Drozda",
+  "Egon Cholakian",
+  "Destiny",
+  "Pan Paweł (bosy biegacz)",
+  "Monika",
+  "Lambert"
+ ],
+ "running_jokes": [
+  "Włodek spodziewał się większego boostu graficznego",
+  "Ironiczna obrona deweloperów i pośredników",
+  "Wiedźmin 3 w kooperacji z Folkstarem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Wysyłajcie nam maile z waszymi perypetiami związanymi z przygotowaniem do wesela."
+  },
+  {
+   "start_seconds": 501,
+   "text": "Pan Paweł. No, jedziemy. Bardzo pięknie, panie Pawle."
+  },
+  {
+   "start_seconds": 840,
+   "text": "Większego boostu graficznego się spodziewałem, bo to jest remaster."
+  }
+ ]
+}

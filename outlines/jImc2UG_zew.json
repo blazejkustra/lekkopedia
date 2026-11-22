@@ -1,0 +1,124 @@
+{
+ "id": "jImc2UG_zew",
+ "title": "Chory Włodek - LS #152",
+ "date": "2011-09-27",
+ "duration": 413,
+ "summary": "Chory Włodek nagrywa odcinek z Karolem, który przyjechał go odwiedzić. Prowadzący omawiają kumulację w Lotto i problemy zwycięzców, książkę Sekret, doniesienia z CERN o neutrinach przeczących równaniu Einsteina oraz wehikuł czasu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Chory Włodek",
+   "summary_1_sentence": "Włodek ma gorączkę, a Karol przyjeżdża, by nie opuszczać odcinka.",
+   "tags": [
+    "choroba",
+    "włodek",
+    "karol",
+    "odcinek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Facet nie choruje, facet walczy o życie",
+   "summary_1_sentence": "Grupa na Facebooku o chorowaniu mężczyzn i pani Kasia na wyzdrowienie.",
+   "tags": [
+    "facebook",
+    "choroba",
+    "faceci",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Kumulacja 50 milionów",
+   "summary_1_sentence": "Apel do widzów o wygraną w Lotto i żarty o dzieleniu się nagrodą.",
+   "tags": [
+    "lotto",
+    "kumulacja",
+    "pieniądze",
+    "loteria"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Problemy zwycięzców loterii",
+   "summary_1_sentence": "Rozmowa o rodzinie, mafii i krewnych, którzy zgłaszają się po wygranej.",
+   "tags": [
+    "loteria",
+    "rodzina",
+    "mafia",
+    "spadek"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Książka Sekret",
+   "summary_1_sentence": "Prowadzący z przekąsem komentują poradniki typu jak zostać milionerem.",
+   "tags": [
+    "sekret",
+    "bogactwo",
+    "poradniki",
+    "przedsiębiorczość"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "CERN i e = mc kwadrat",
+   "summary_1_sentence": "Neutrina rzekomo lecące szybciej od światła podważają równanie Einsteina, a prowadzący omawiają reakcje mediów.",
+   "tags": [
+    "cern",
+    "einstein",
+    "fizyka",
+    "neutrina"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Wehikuł czasu",
+   "summary_1_sentence": "Żart o podróżach w czasie i spostrzeżenie Karoliny, że ktoś z przyszłości już by przyleciał.",
+   "tags": [
+    "wehikuł czasu",
+    "teleportacja",
+    "karolina",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Parodia lekarska",
+   "summary_1_sentence": "Scenka z chorym Włodkiem, który wylicza leki i zapewnia, że jutro będzie zdrowy.",
+   "tags": [
+    "parodia",
+    "choroba",
+    "leki",
+    "strepsils"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Albert Einstein",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "Włodek jako chorowitek",
+  "Pani Kasia na wyzdrowienie",
+  "Deal pół na pół na wygraną w Lotto",
+  "Wodzu Włodku, zdrowiej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Facet nie choruje, facet walczy o życie."
+  },
+  {
+   "start_seconds": 316,
+   "text": "Gdyby był wehikuł czasu, to ktoś z przyszłości już by do nas przyleciał."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Lepszy chory odcinek niż brak odcinka."
+  }
+ ]
+}

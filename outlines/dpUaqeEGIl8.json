@@ -1,0 +1,102 @@
+{
+ "id": "dpUaqeEGIl8",
+ "title": "CBA kupiło PEGASUSa - Lekko Stronniczy #1026",
+ "date": "2019-09-09",
+ "duration": 713,
+ "summary": "Odcinek o doniesieniach, że CBA kupiło system Pegasus, który może inwigilować telefony obywateli. Prowadzący żartują z możliwości bycia na liście obserwowanych, a w tle pojawiają się asteroida, historia szantażu i pytanie widza o wstydliwe piosenki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Żartobliwy początek i powitanie.",
+   "tags": [
+    "wstęp",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Asteroida",
+   "summary_1_sentence": "Alarmujący nagłówek o asteroidzie zbliżającej się do Ziemi.",
+   "tags": [
+    "asteroida",
+    "clickbait",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Youtuber i okup",
+   "summary_1_sentence": "Historia filmiku, w którym ktoś żąda okupu za ujawnienie czegoś.",
+   "tags": [
+    "youtuber",
+    "okup",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "CBA kupuje Pegasusa",
+   "summary_1_sentence": "Wyjaśnienie, czym jest Pegasus i ile ma kosztować.",
+   "tags": [
+    "cba",
+    "pegasus",
+    "inwigilacja"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Jak działa Pegasus",
+   "summary_1_sentence": "Rozmowa o instalowaniu się na smartfonach i o tym, kogo mogą obserwować.",
+   "tags": [
+    "smartfony",
+    "prywatność",
+    "służby"
+   ]
+  },
+  {
+   "start_seconds": 408,
+   "title": "Obawy o własny telefon",
+   "summary_1_sentence": "Żartobliwe obawy, że prowadzący trafią na listę obserwowanych.",
+   "tags": [
+    "obawy",
+    "lista",
+    "rodo"
+   ]
+  },
+  {
+   "start_seconds": 486,
+   "title": "Pytanie o wstydliwe piosenki",
+   "summary_1_sentence": "Widz pyta o utwory, do których trudno się przyznać publicznie.",
+   "tags": [
+    "muzyka",
+    "pytanie widza",
+    "wstyd"
+   ]
+  },
+  {
+   "start_seconds": 563,
+   "title": "Piosenka weselna",
+   "summary_1_sentence": "Zakończenie parodią weselnej piosenki o przeglądaniu telefonu.",
+   "tags": [
+    "piosenka",
+    "wesele",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "\"Nie bój się\"",
+  "Prowadzący jako ewentualni obserwowani przez Pegasusa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 217,
+   "text": "Według mediów Pegasus to system inwigilacji nas obywateli."
+  }
+ ]
+}

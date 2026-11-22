@@ -1,0 +1,135 @@
+{
+ "id": "C9iVwquVyK8",
+ "title": "Jak politycy mówią po angielsku? [Bosak, Korwin, Sikorski, Trzaskowski, Duda]",
+ "date": "2024-04-02",
+ "duration": 849,
+ "summary": "Odcinek zaczyna się od komentarzy pod wywiadem Krzysztofa Bosaka i pytania, który polityk mówi najlepiej po angielsku. Dalej pojawia się deepfake z imperatorem i Atrydami, rozmowa o oznaczaniu materiałów AI na YouTubie i o żartach z podcastu Martina Stankiewicza. Na koniec Karol i Włodek oglądają stare zdjęcia i zapowiadają wątek wrocławski.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bosak u Wojewódzkiego i Kędzierskiego",
+   "summary_1_sentence": "Prowadzący czytają komentarze pod wywiadem Krzysztofa Bosaka i wspominają, że Martin Stankiewicz ich oczernia w podcaście.",
+   "tags": [
+    "bosak",
+    "komentarze",
+    "wywiad",
+    "stankiewicz"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Kto mówi najlepiej po angielsku",
+   "summary_1_sentence": "Typowanie, który polityk ma najlepszy angielski: Sikorski, Trzaskowski, Duda czy Korwin.",
+   "tags": [
+    "politycy",
+    "angielski",
+    "sikorski",
+    "trzaskowski",
+    "duda"
+   ]
+  },
+  {
+   "start_seconds": 173,
+   "title": "Imperator nie wiedział o Atrydach",
+   "summary_1_sentence": "Oglądanie przeróbki, w której imperator tłumaczy, że nie wiedział o Atrydach, i rozmowa o tym, czy takie wideo trzeba oznaczać jako AI.",
+   "tags": [
+    "deepfake",
+    "imperator",
+    "youtube",
+    "oznaczanie ai",
+    "dune"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Przyszłość LSA z AI",
+   "summary_1_sentence": "Żarty o tym, że za parę lat odcinki będą generowane przez AI, a prowadzący zostaną zeskanowani.",
+   "tags": [
+    "ai",
+    "przyszłość",
+    "avatar",
+    "lsa"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Podcast Martina Stankiewicza",
+   "summary_1_sentence": "Prowadzący żartują z podcastu Martina, wspominają początki internetu i udają groźby wobec niego.",
+   "tags": [
+    "stankiewicz",
+    "podcast",
+    "youtuber",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 520,
+   "title": "Debata z Destiny",
+   "summary_1_sentence": "Karol opowiada o streamerze Destiny, czyli Stevenie Bonnellu, który całe dnie debatuje polityczne.",
+   "tags": [
+    "destiny",
+    "debata",
+    "streamer",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 628,
+   "title": "Stare zdjęcia i koszula z kamizelką",
+   "summary_1_sentence": "Oglądanie archiwalnego nagrania z początków znajomości prowadzących, wspominanie ubrań, laptopa i telefonu Nokia E51.",
+   "tags": [
+    "wspomnienia",
+    "moda",
+    "nokia",
+    "archiwum"
+   ]
+  },
+  {
+   "start_seconds": 762,
+   "title": "Maile i zapowiedź Wrocławia",
+   "summary_1_sentence": "Przegląd maili o zdjęciu do LSA i zapowiedź jutrzejszego wątku o Wrocławiu i taksówkarzu panu Stanisławie.",
+   "tags": [
+    "maile",
+    "wrocław",
+    "pan stanisław",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krzysztof Bosak",
+  "Kuba Wojewódzki",
+  "Piotr Kędzierski",
+  "Radosław Sikorski",
+  "Rafał Trzaskowski",
+  "Andrzej Duda",
+  "Janusz Korwin-Mikke",
+  "Martin Stankiewicz",
+  "Destiny (Steven Bonnell)",
+  "Pan Stanisław z Wrocławia",
+  "Artur",
+  "Wiktoria"
+ ],
+ "running_jokes": [
+  "Nagroda 5 ton melanżu za dowód, że imperator wiedział",
+  "Wiedział albo nie wiedział",
+  "Imię Karola pozostanie nieskalane",
+  "Żarty z Martina Stankiewicza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 173,
+   "text": "Jest nagroda 5 ton melanżu dla człowieka, który wskaże cień dowodu, że imperator wiedział o Atrydach."
+  },
+  {
+   "start_seconds": 789,
+   "text": "Pamiętaj, że mówimy o Wrocławiu, bo Wrocław jest częścią Polski."
+  },
+  {
+   "start_seconds": 814,
+   "text": "Zrobiłem coś strasznego, ale imię Karola pozostanie nieskalane."
+  }
+ ]
+}

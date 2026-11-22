@@ -1,0 +1,102 @@
+{
+ "id": "T89O-BDAsaU",
+ "title": "Jakie jemy śniadania?",
+ "date": "2026-02-05",
+ "duration": 893,
+ "summary": "Prowadzący zaczynają od wspólnych żartów o mikrofonach i swoich śniadaniach, po czym rozmawiają o wadze mierzącej tłuszcz, chodzeniu na siłownię i zainteresowaniu jedzeniem. Druga część dotyczy cenzury na TikToku i w Mecie związanej z aktami Epsteina oraz relacji wielkiego biznesu z polityką.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Mikrofony i śniadania",
+   "summary_1_sentence": "Żartują z nowych mikrofonów i opowiadają, co jedzą na śniadanie, w tym o piekarni Aromat.",
+   "tags": [
+    "śniadanie",
+    "aromat",
+    "jajka",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 201,
+   "title": "Air fryer i jajka",
+   "summary_1_sentence": "Rozmawiają o air fryerze oraz o sposobach przyrządzania jajek.",
+   "tags": [
+    "air fryer",
+    "jajka",
+    "kuchnia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 226,
+   "title": "Waga i siłownia",
+   "summary_1_sentence": "Włodek opowiada o wadze mierzącej tłuszcz, o powrocie na siłownię po chorobie i o nowym zainteresowaniu jedzeniem.",
+   "tags": [
+    "siłownia",
+    "waga",
+    "zdrowie",
+    "odżywianie"
+   ]
+  },
+  {
+   "start_seconds": 460,
+   "title": "Cenzura Epsteina na TikToku",
+   "summary_1_sentence": "Karol opisuje blokowanie słowa Epstein na TikToku i linków do ICE na platformach Mety.",
+   "tags": [
+    "tiktok",
+    "cenzura",
+    "epstein",
+    "meta"
+   ]
+  },
+  {
+   "start_seconds": 618,
+   "title": "Wielki biznes i polityka",
+   "summary_1_sentence": "Dyskutują o sojuszach właścicieli technologicznych koncernów z władzą i o tym, jak dawniej mogły działać podobne mechanizmy.",
+   "tags": [
+    "trump",
+    "big tech",
+    "władza",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 748,
+   "title": "Maile z akt Epsteina",
+   "summary_1_sentence": "Komentują doniesienia o mailach Billa Gatesa i Elona Muska oraz poczucie bezkarności elit.",
+   "tags": [
+    "gates",
+    "musk",
+    "maile",
+    "bezkarność"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jeffrey Epstein",
+  "Rafał Zaorski",
+  "Larry Ellison",
+  "Steve Jobs",
+  "Mark Zuckerberg",
+  "Donald Trump",
+  "Bill Gates",
+  "Elon Musk",
+  "Bill Clinton",
+  "Kacper",
+  "Karolina",
+  "Radek Kotarski",
+  "Michał Podsiadło"
+ ],
+ "running_jokes": [
+  "Aromat jako piekarnia i Karol jako influencer, którego rozpoznają pod nią",
+  "Pytania o to, co kto zje na śniadanie, obiad i kolację"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2433,
+   "text": "Jakim wyzwalającym uczuciem byłoby zapisanie w testamencie, żeby po mojej śmierci wszystko usunięto."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "mjhI8Hebneg",
+ "title": "Nowa karta kredytowa Coin - LS #715",
+ "date": "2013-11-22",
+ "duration": 261,
+ "summary": "Odcinek o Coin, karcie kredytowej mieszczącej do ośmiu kart, która pokazuje je jedna po drugiej i przypomina, gdy zostawisz ją w domu. Prowadzący wymyślają sceny reklamowe, wyceniają produkt i dyskutują o jego trwałości oraz braku NFC.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i komentarze widzów",
+   "summary_1_sentence": "Dziękują za miłe opinie i zapowiadają temat, który ma zmienić świat.",
+   "tags": [
+    "intro",
+    "komentarze",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Karta Coin",
+   "summary_1_sentence": "Opisują startup z kartą zastępującą kilka kart, z przyciskiem do przełączania i zdjęciem karty zrobionym przy dodawaniu.",
+   "tags": [
+    "coin",
+    "karta kredytowa",
+    "startup",
+    "gadżet"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Przypomnienie o karcie i cena",
+   "summary_1_sentence": "Żartują o funkcji alarmującej o zostawieniu karty, a Włodek zgaduje, ile warto za to zapłacić.",
+   "tags": [
+    "cena",
+    "alarm",
+    "american express",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Wątpliwości: trwałość i bezpieczeństwo",
+   "summary_1_sentence": "Zastanawiają się, czy karta wytrzyma życie w portfelu i czy ktoś mógłby uzyskać dostęp do wszystkich kart naraz.",
+   "tags": [
+    "trwałość",
+    "bezpieczeństwo",
+    "bateria",
+    "karta"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Brak NFC i zakończenie",
+   "summary_1_sentence": "Wytykają, że Coin nie obsługuje płatności zbliżeniowych, i kończą scenką aktorską oraz prośbą o obejrzenie Dwa w jednym.",
+   "tags": [
+    "nfc",
+    "płatności",
+    "scenka",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "dźwięk plum plum przy płatności zbliżeniowej",
+  "scenka aktorska jak w serialu M jak miłość"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 190,
+   "text": "Henek chleba jeszcze nikomu krzywdy nie zrobił, nikt ci nie każe tego kupować."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "8M8nHbLEwKM",
+ "title": "Śniadania - LS #491",
+ "date": "2013-01-14",
+ "duration": 310,
+ "summary": "Pierwszy odcinek tygodnia po starcie audycji Co Tak Wcześnie. Prowadzący rozmawiają o zawałach rano, Złotych Globach i śniadaniach, o McDonaldzie spryskującym rabusiów syntetycznym DNA oraz o porannych zapisach na studia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i odliczanie do 500 odcinka",
+   "summary_1_sentence": "Włodek wita widzów w odcinku numer 491 i liczy, ile zostało do jubileuszu.",
+   "tags": [
+    "intro",
+    "491",
+    "jubileusz"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Pierwsza audycja Co Tak Wcześnie",
+   "summary_1_sentence": "Prowadzący opowiadają o pierwszej porannej audycji, którą nadają codziennie od 8 do 9.",
+   "tags": [
+    "radio",
+    "co tak wcześnie",
+    "audycja"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Ryzyko zawału rano",
+   "summary_1_sentence": "Z badań wynika, że ryzyko zawału jest największe rano, więc nie warto pić kawy i energetyków.",
+   "tags": [
+    "zawał",
+    "zdrowie",
+    "rano",
+    "kawa"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Złote Globy i Twitter",
+   "summary_1_sentence": "Rozmowa o Argo na Złotych Globach i o tym, kto ma więcej followersów na Twitterze.",
+   "tags": [
+    "złote globy",
+    "argo",
+    "twitter",
+    "followersi"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Śniadania i McDonald w Australii",
+   "summary_1_sentence": "Przejście od śniadań do pomysłu McDonalda na syntetyczne DNA do znakowania rabusiów.",
+   "tags": [
+    "śniadanie",
+    "mcdonald",
+    "dna",
+    "australia"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Wczesne wstawanie i zapisy na studia",
+   "summary_1_sentence": "Wspomnienia o wstawaniu o szóstej i kolejkach do dziekanatu oraz o znienawidzonym systemie USOS.",
+   "tags": [
+    "studia",
+    "usos",
+    "dziekanat",
+    "rano"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Raczek",
+  "Edyta Górniak",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Spory o to, kto ma więcej followersów na Twitterze",
+  "Włodek i Karol różnie podchodzą do śniadań"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 55,
+   "text": "Jesteśmy bardzo podjarani."
+  }
+ ]
+}

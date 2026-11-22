@@ -1,0 +1,151 @@
+{
+ "id": "2oLjw7Z5kT8",
+ "title": "Który z nas jest najgłupszy?",
+ "date": "2024-02-16",
+ "duration": 898,
+ "summary": "Karol i Włodek grają w opisywanie przedmiotów bez podawania ich nazw, co szybko zamienia się w rymowanki i chaotyczne podpowiedzi. W drugiej części odpowiadają na maile słuchaczy: czytają historie hotelowe, prostują wcześniejsze wypowiedzi o czyszczeniu kamienic i o doktoracie Jacka Bartosiaka.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Piątkowy wstęp",
+   "summary_1_sentence": "Odcinek zaczyna się od żartów o ojcu Szustaku, wodzie z PKP i kranówce.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "szustak",
+    "piątek"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Zasady gry w opisywanie",
+   "summary_1_sentence": "Prowadzący czytają zasady zgadywania fizycznych przedmiotów bez używania ich nazw.",
+   "tags": [
+    "gra",
+    "zasady",
+    "zgadywanie",
+    "przedmioty"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Linijka, ekierka i karburator",
+   "summary_1_sentence": "Pierwsze rundy, w których Włodek zgaduje szkolne przedmioty oraz części samochodu na podstawie rymów.",
+   "tags": [
+    "linijka",
+    "karburator",
+    "rymy",
+    "gra"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Drogówka i tabu",
+   "summary_1_sentence": "Rozmowa o tym, czym różni się ta gra od tabu i kalamburów, oraz kolejne trudne hasła.",
+   "tags": [
+    "drogówka",
+    "tabu",
+    "kalambury",
+    "gra"
+   ]
+  },
+  {
+   "start_seconds": 330,
+   "title": "Diagram i zakonnicy",
+   "summary_1_sentence": "Opisują hasła takie jak diagram, wentylator i zakonnik, w tym przez skojarzenia z ojcem Szustakiem.",
+   "tags": [
+    "diagram",
+    "zakonnik",
+    "szustak",
+    "podpowiedzi"
+   ]
+  },
+  {
+   "start_seconds": 383,
+   "title": "Reumatyzm, perła i garbus",
+   "summary_1_sentence": "Kolejne rundy zgadywania przez rymy i skojarzenia, w tym z obrazem Vermeera i samochodem Volkswagena.",
+   "tags": [
+    "reumatyzm",
+    "perła",
+    "garbus",
+    "vermeer"
+   ]
+  },
+  {
+   "start_seconds": 568,
+   "title": "Łazanki i Adwent",
+   "summary_1_sentence": "Ostatnie hasła rundy prowadzą do łazanek, Felis Navidad i adwentu.",
+   "tags": [
+    "łazanki",
+    "adwent",
+    "święta",
+    "gra"
+   ]
+  },
+  {
+   "start_seconds": 647,
+   "title": "Historie hotelowe od słuchaczy",
+   "summary_1_sentence": "Karol zachwala maile z historiami z hoteli i zapowiada odcinek złożony z najlepszych z nich.",
+   "tags": [
+    "hotele",
+    "maile",
+    "słuchacze",
+    "anonimowość"
+   ]
+  },
+  {
+   "start_seconds": 726,
+   "title": "Sprostowania: kamienice i doktorat Bartosiaka",
+   "summary_1_sentence": "Prowadzący prostują wcześniejsze słowa o czyszczeniu kamienic i wycofują się z twierdzenia o plagiacie.",
+   "tags": [
+    "sprostowania",
+    "kamienice",
+    "bartosiak",
+    "doktorat"
+   ]
+  },
+  {
+   "start_seconds": 829,
+   "title": "Zakończenie i odcinek jubileuszowy",
+   "summary_1_sentence": "Zapowiedź następnego odcinka i żarty o żółtych twarzach w montażu.",
+   "tags": [
+    "zakończenie",
+    "zapowiedź",
+    "montaż",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Adam Szustak",
+  "Jacek Bartosiak",
+  "Vermeer",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mati",
+  "Ola",
+  "Maciej",
+  "Bartłomiej",
+  "Michał"
+ ],
+ "running_jokes": [
+  "Jeden rabin powie tak, a inny powie nie",
+  "Sweterek Włodka z H&M",
+  "Żółte twarze w montażu",
+  "Rymowanki zamiast podpowiedzi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 222,
+   "text": "Jeden rabin powie tak, a inny powie nie."
+  },
+  {
+   "start_seconds": 806,
+   "text": "Ja się zatrzymałem na tym, że to jest plagiat, ale jeżeli sprawa się toczy, to cofam to, co powiedziałem."
+  },
+  {
+   "start_seconds": 837,
+   "text": "To ja cofam to, co cofnąłem przed chwilą."
+  }
+ ]
+}

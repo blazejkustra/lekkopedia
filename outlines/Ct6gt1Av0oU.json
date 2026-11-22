@@ -1,0 +1,142 @@
+{
+ "id": "Ct6gt1Av0oU",
+ "title": "Poprawnie przewidzieliśmy: Karol Nawrocki został prezydentem",
+ "date": "2025-06-02",
+ "duration": 830,
+ "summary": "Odcinek nagrany w piątek, a opublikowany w poniedziałek po wyborach, więc prowadzący żartobliwie witają „nową Polskę” z prezydentem Nawrockim. Komentują wypowiedzi Sikorskiego i Komorowskiego, platformę Polymarket, walki humanoidów i chińskie samochody. Na koniec Włodek wspomina swoją grę w lidze PLCA w Quake 3.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Witamy w nowej Polsce",
+   "summary_1_sentence": "Prowadzący z góry ogłaszają zwycięstwo Karola Nawrockiego i żartują, co zrobią ze swoim życiem po wyborach.",
+   "tags": [
+    "wybory",
+    "nawrocki",
+    "trzaskowski",
+    "nowa polska",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Tusk, Sikorski i Komorowski",
+   "summary_1_sentence": "Komentarz do głośnych wypowiedzi polityków z ostatniego tygodnia kampanii, między innymi o największym Polaku w historii i o dwóch kaczkach jednym strzałem.",
+   "tags": [
+    "polityka",
+    "sikorski",
+    "tusk",
+    "komorowski",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Sikorski i World Press Photo",
+   "summary_1_sentence": "Rozmowa o nagrodzonym zdjęciu zastygłych w śmierci ludzi z Afganistanu i o skojarzeniu z odlewami z Pompejów.",
+   "tags": [
+    "world press photo",
+    "sikorski",
+    "zdjęcie",
+    "pompeje"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Polymarket zamiast sondaży",
+   "summary_1_sentence": "Prowadzący sprawdzają, czym jest Polymarket, i zastanawiają się, czy platforma oparta na blockchainie lepiej przewiduje wyniki niż sondaże.",
+   "tags": [
+    "polymarket",
+    "blockchain",
+    "sondaże",
+    "prognozy",
+    "trump"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Po wyborach i sezon ogórkowy",
+   "summary_1_sentence": "Co zrobić z wolnym czasem po kampanii i czy wakacje przyniosą sezon ogórkowy w mediach.",
+   "tags": [
+    "sezon ogórkowy",
+    "media",
+    "wakacje",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 390,
+   "title": "Walki humanoidów i chińskie auta",
+   "summary_1_sentence": "Rozmowa o pierwszych walkach i biegach robotów humanoidalnych w Chinach oraz o obawie, że chińskie samochody da się zdalnie przejąć.",
+   "tags": [
+    "roboty",
+    "chiny",
+    "humanoidy",
+    "byd",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 574,
+   "title": "Włodek i liga PLCA w Quake 3",
+   "summary_1_sentence": "Po mailu od Jędrzeja Włodek wspomina swój klan, stres w meczach ligowych i rekrutację do Umbra Vis Morbus.",
+   "tags": [
+    "quake 3",
+    "plca",
+    "klany",
+    "gry",
+    "mail od widza"
+   ]
+  },
+  {
+   "start_seconds": 704,
+   "title": "Streamerzy, wiek i wieczór wyborczy",
+   "summary_1_sentence": "Prowadzący narzekają, że się starzeją, oglądając streamy, wspominają Michała Sadowskiego i planują wieczór wyborczy.",
+   "tags": [
+    "streamy",
+    "pubg",
+    "wiek",
+    "wieczór wyborczy",
+    "nawrocki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Donald Tusk",
+  "Radosław Sikorski",
+  "Bronisław Komorowski",
+  "Andrzej Duda",
+  "Marcin Rola",
+  "Jan Paweł II",
+  "Donald Trump",
+  "Joe Biden",
+  "Hugh Jackman",
+  "Jędrzej (autor maila)",
+  "Pasha",
+  "Michał Sadowski",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "„Pora umierać” jako puenta po kampanii",
+  "„Jestem dziadkiem”",
+  "„Jaka zajebista fura” przy BYD",
+  "nowa Polska po wygranej Nawrockiego",
+  "roboty z Chin każą zostać w domach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 154,
+   "text": "Ja się wolę spektakularnie pomylić niż udawać i mieć dwie wersje."
+  },
+  {
+   "start_seconds": 390,
+   "text": "Chiny nas stary robotami zaatakują. Niedługo będą roboty chodzić po ulicach."
+  },
+  {
+   "start_seconds": 757,
+   "text": "Śmiesznie jest publikować odcinek w poniedziałek, który nagrywamy w piątek i nie wiadomo kto wygrał."
+  }
+ ]
+}

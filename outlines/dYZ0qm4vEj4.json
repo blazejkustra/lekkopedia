@@ -1,0 +1,90 @@
+{
+ "id": "dYZ0qm4vEj4",
+ "title": "Australijskie robaki - LS #222",
+ "date": "2012-01-03",
+ "duration": 348,
+ "summary": "Odcinek zaczyna się grupą o technie, a następnie prowadzący komentują nową modę w Australii na jedzenie robaków w czekoladzie. Dalej rozmawiają o żyrafach słuchających popu w zoo i o pracy w zoo, a na koniec zapraszają do konkursu na tablet.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie po sylwestrze",
+   "summary_1_sentence": "Prowadzący witają widzów po sylwestrze i żartują z marketingu.",
+   "tags": [
+    "intro",
+    "sylwester",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Grupa o technie",
+   "summary_1_sentence": "Grupa na Facebooku skupiająca fanów techno i rozmowa o rytmie.",
+   "tags": [
+    "facebook",
+    "techno",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Robaki w czekoladzie z Australii",
+   "summary_1_sentence": "W Australii popularne jest jedzenie robaków w czekoladzie, a prowadzący wysłali reportera podobnego do Beara Gryllsa.",
+   "tags": [
+    "robaki",
+    "australia",
+    "czekolada",
+    "reporter"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Żyrafy słuchają popu w zoo",
+   "summary_1_sentence": "W jednym z zoo puszczano żyrafom muzykę w sylwestra, żeby fajerwerki ich nie straszyły.",
+   "tags": [
+    "żyrafy",
+    "zoo",
+    "sylwester",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 230,
+   "title": "Praca w zoo i ginekolog słoni",
+   "summary_1_sentence": "Prowadzący zastanawiają się, jak bardzo trzeba lubić zwierzęta, żeby pracować jako ginekolog słoni.",
+   "tags": [
+    "zoo",
+    "słonie",
+    "praca",
+    "zwierzęta"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Konkurs na tablet",
+   "summary_1_sentence": "Zaproszenie do konkursu na tablet z systemem Android i żart o glinianej tabliczce z Mezopotamii.",
+   "tags": [
+    "konkurs",
+    "tablet",
+    "android",
+    "mezopotamia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Bear Grylls"
+ ],
+ "running_jokes": [
+  "Betoniarka Tompolu",
+  "Tablet jak gliniana tabliczka z Mezopotamii",
+  "Ginekolog słoni"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 152,
+   "text": "Skoro jest sama czekolada i same robaki, to można wybrać samą czekoladę."
+  }
+ ]
+}

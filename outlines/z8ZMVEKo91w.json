@@ -1,0 +1,99 @@
+{
+ "id": "z8ZMVEKo91w",
+ "title": "Wakacyjna Przerwa - LS #610",
+ "date": "2013-06-28",
+ "duration": 360,
+ "summary": "Ostatni odcinek przed wakacyjną przerwą. Prowadzący komentują występ Joanny Moro na festiwalu w Opolu i wyniki badania o tym, czego boją się Polacy, a na koniec ogłaszają, że przez wakacje nie będzie nowych odcinków.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Wygłupy czy improwizacja artystyczna",
+   "summary_1_sentence": "Żartobliwie rozważają, czy ich wstępy są wygłupami, czy improwizacją artystyczną.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "improwizacja"
+   ]
+  },
+  {
+   "start_seconds": 37,
+   "title": "Joanna Moro w Opolu",
+   "summary_1_sentence": "Komentują nieudany występ aktorki grającej Annę German na festiwalu w Opolu i jej przeprosiny po piosence.",
+   "tags": [
+    "opole",
+    "joanna moro",
+    "anna german",
+    "festiwal"
+   ]
+  },
+  {
+   "start_seconds": 116,
+   "title": "Dwa w jednym o muzyce",
+   "summary_1_sentence": "Zapraszają na karolwodek.pl i na Orange.pl na nowy odcinek Dwa w jednym o muzyce.",
+   "tags": [
+    "dwa w jednym",
+    "orange",
+    "reklama",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 141,
+   "title": "Czego boją się Polacy",
+   "summary_1_sentence": "Przeglądają statystyki lęków, w których zabójstwo i pożar budzą duży strach, a wypadki samochodowe zostały pominięte.",
+   "tags": [
+    "lęki",
+    "statystyki",
+    "polacy",
+    "wypadki"
+   ]
+  },
+  {
+   "start_seconds": 246,
+   "title": "Śmierć czy paraliż",
+   "summary_1_sentence": "Zadają sobie trudne pytanie, czy woleliby umrzeć, czy być sparaliżowani od pasa w dół.",
+   "tags": [
+    "pytanie",
+    "życie",
+    "śmierć",
+    "poważny temat"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Wakacyjna przerwa",
+   "summary_1_sentence": "Ogłaszają, że to ostatni odcinek przed wakacjami, i żartują o wypoczynku widzów i swoich wyjazdach.",
+   "tags": [
+    "wakacje",
+    "przerwa",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Joanna Moro",
+  "Anna German"
+ ],
+ "running_jokes": [
+  "Nie będzie lekko niczego przez całe wakacje",
+  "Prism i prison",
+  "Karol w okularach Karoliny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 70,
+   "text": "To incepcja: aktorka grająca Annę German śpiewa piosenkę Anny German na festiwalu w Opolu."
+  },
+  {
+   "start_seconds": 299,
+   "text": "W poniedziałek, we wtorek, w środę i przez całe wakacje nie będzie lekko niczego."
+  },
+  {
+   "start_seconds": 330,
+   "text": "Zamiast siedzieć przed komputerem, gnić, to idźcie i zróbcie coś dla siebie."
+  }
+ ]
+}

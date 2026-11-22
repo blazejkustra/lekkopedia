@@ -1,0 +1,107 @@
+{
+ "id": "PcMXHQvTGho",
+ "title": "Węgla nie ma. Ocieplijcie swoje domy - Lekko Stronniczy 1774",
+ "date": "2022-07-21",
+ "duration": 807,
+ "summary": "Czwartkowy odcinek zaczyna się od długiego wątku o skrzyni biegów we Władymircu T25, a potem przechodzi do apelu o ocieplanie domów i braku węgla. Dalej prowadzący komentują słowa ministra Czarnka o oszczędzaniu na jedzeniu i mówią o tym, jak łatwo manipulować cytatami.",
+ "topics": [
+  {
+   "start_seconds": 31,
+   "title": "Skrzynia biegów Władymirca T25",
+   "summary_1_sentence": "Próbują zrozumieć radzieckie rozmieszczenie biegów, w tym wsteczny i skomplikowany układ.",
+   "tags": [
+    "traktor",
+    "skrzynia biegów",
+    "władymirec",
+    "czwartek"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Jest źle, będzie jeszcze gorzej",
+   "summary_1_sentence": "Żartują z komunikacji rządu i rad dla obywateli w kryzysie.",
+   "tags": [
+    "kryzys",
+    "komunikacja",
+    "rząd"
+   ]
+  },
+  {
+   "start_seconds": 281,
+   "title": "Ocieplcie swoje domy",
+   "summary_1_sentence": "Komentują wpis rządu o ociepleniu domów przed sezonem grzewczym.",
+   "tags": [
+    "węgiel",
+    "ocieplenie",
+    "morawiecki"
+   ]
+  },
+  {
+   "start_seconds": 409,
+   "title": "Embargo na węgiel",
+   "summary_1_sentence": "Czytają wpis Konrada Piaseckiego o uspokajaniu, które okazało się chybione.",
+   "tags": [
+    "embargo",
+    "węgiel",
+    "piasecki"
+   ]
+  },
+  {
+   "start_seconds": 540,
+   "title": "Rzeszów i Słocina",
+   "summary_1_sentence": "Opowiadają o pobycie w Rzeszowie i dzielnicy Słocina.",
+   "tags": [
+    "rzeszów",
+    "słocina",
+    "podkarpacie"
+   ]
+  },
+  {
+   "start_seconds": 590,
+   "title": "Czarnek i Super Express",
+   "summary_1_sentence": "Omawiają sprostowanie ministra Czarnka po słowach o jedzeniu mniej i taniej.",
+   "tags": [
+    "czarnek",
+    "super express",
+    "drożyzna",
+    "sprostowanie"
+   ]
+  },
+  {
+   "start_seconds": 699,
+   "title": "Wyrywanie z kontekstu i manipulacje",
+   "summary_1_sentence": "Zastanawiają się, jak czytać nagłówki i sprawdzać pełen kontekst cytatów.",
+   "tags": [
+    "media",
+    "manipulacja",
+    "kontekst"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz Morawiecki",
+  "Konrad Piasecki",
+  "Przemysław Czarnek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Władymirec T25",
+  "Jest źle, a będzie jeszcze gorzej",
+  "Czwartek jako dzień czytania Mroza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 296,
+   "text": "Postarajcie się ocieplić swoje domy jeszcze przed tym sezonem grzewczym."
+  },
+  {
+   "start_seconds": 63,
+   "text": "Zrozumieć, jak działa skrzynia biegów w T25 Władymirec."
+  },
+  {
+   "start_seconds": 752,
+   "text": "Czasami bywamy najlepsi, ale bywamy też najgorsi."
+  }
+ ]
+}

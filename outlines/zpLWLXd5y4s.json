@@ -1,0 +1,77 @@
+{
+ "id": "zpLWLXd5y4s",
+ "title": "Proliver - LS #443",
+ "date": "2012-11-07",
+ "duration": 417,
+ "summary": "Prowadzący żartują z wygranej Obamy i wyłączenia analogowej telewizji w Polsce. Prezentują też tłumaczenie angielskich nagrań z krakowskiego projektu o transporcie i omawiają reklamę leku Proliver.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Obama wygrał wybory",
+   "summary_1_sentence": "Włodek gra psychopatę i prowadzący komentują zwycięstwo Obamy w żartobliwym tonie.",
+   "tags": [
+    "obama",
+    "wybory",
+    "usa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 172,
+   "title": "Wyłączenie telewizji analogowej",
+   "summary_1_sentence": "Rozmawiają o pierwszych wyłączeniach nadajników analogowych w Polsce i konsekwencjach dla widzów bez dekodera.",
+   "tags": [
+    "telewizja",
+    "analog",
+    "dekoder",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Angielski w filmie promocyjnym z Krakowa",
+   "summary_1_sentence": "Z dobrym humorem komentują nagranie z projektu o transporcie w Krakowie z angielskojęzycznymi wypowiedziami pani Katarzyny Nosal.",
+   "tags": [
+    "angielski",
+    "kraków",
+    "mpk",
+    "projekt unijny"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Reklama Proliver",
+   "summary_1_sentence": "Krytykują reklamę tabletek na wątrobę, które mają pozwalać na jedzenie karkówki bez konsekwencji, i porównują ją do tabletek dietetycznych.",
+   "tags": [
+    "reklama",
+    "proliver",
+    "leki",
+    "dieta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Barack Obama",
+  "Katarzyna Nosal",
+  "David Attenborough",
+  "Superman",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Stany Zjednoczone Ameryki Północnej, które są federacją",
+  "Włodek w roli psychopaty",
+  "tłumacz symultaniczny Włodek",
+  "tabletki Proliver na wszystko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 33,
+   "text": "Stany Zjednoczone Ameryki Północnej, które są federacją."
+  },
+  {
+   "start_seconds": 328,
+   "text": "Mogę wpierdalać karkówkę cały dzień, bo będę to zapijał tabletkami."
+  }
+ ]
+}

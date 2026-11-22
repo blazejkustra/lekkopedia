@@ -1,0 +1,93 @@
+{
+ "id": "He2Ue0iv4sE",
+ "title": "Łoś pod mostem - LS #451",
+ "date": "2012-11-19",
+ "duration": 367,
+ "summary": "Prowadzący zaczynają od żartów o poniedziałku i omawiają przeniesienie produkcji Jaguara do Chin oraz kopiowanie samochodów przez Chińczyków. Potem rozmawiają o polskich jabłkach, tablicach z korkami w Szczecinie i o moście na Narwi, pod którym nie mogą przejść łosie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Poniedziałek i powitanie",
+   "summary_1_sentence": "Żartują o poniedziałkowym ospałym nastroju i o tym, że mówią widzom, jak żyć.",
+   "tags": [
+    "intro",
+    "poniedziałek",
+    "żarty",
+    "donald tusk"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Jaguar przenosi fabryki do Chin",
+   "summary_1_sentence": "Omawiają decyzję Jaguara o produkcji samochodów w Chinach na tamtejszy rynek.",
+   "tags": [
+    "jaguar",
+    "chiny",
+    "samochody",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Chiny kopiują samochody",
+   "summary_1_sentence": "Rozmawiają o chińskich kopiach samochodów, o odcinku Top Gear i o stadionie Dziesięciolecia.",
+   "tags": [
+    "chiny",
+    "kopie",
+    "top gear",
+    "patenty"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Polskie jabłka",
+   "summary_1_sentence": "Włodek przedstawia temat o tym, że Polska jest potęgą w produkcji jabłek przemysłowych w przeliczeniu na mieszkańca.",
+   "tags": [
+    "jabłka",
+    "polska",
+    "eksport",
+    "rolnictwo"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Tablice z korkami w Szczecinie",
+   "summary_1_sentence": "Omawiają pierwszy w Europie system tablic pokazujących korki w Szczecinie.",
+   "tags": [
+    "szczecin",
+    "korki",
+    "tablice",
+    "transport"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Łoś pod mostem",
+   "summary_1_sentence": "Ekolodzy chcą podnieść wart miliony złotych most na Narwi, pod którym nie mogą przejść łosie, a prowadzący dochodzą do wniosku, że wszystko się ze sobą wiąże.",
+   "tags": [
+    "łoś",
+    "most",
+    "narew",
+    "ekologia",
+    "efekt motyla"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Donald Tusk",
+  "Waldemar Pawlak",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "efekt motyla: łoś, jabłka, eksport, Pawlak odchodzi z rządu",
+  "Włodek w roli rzecznika prasowego Dreamlinera i innych tematów",
+  "pytanie złotej rybki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 313,
+   "text": "Myślisz, że łosie są aż tak głupie, że wejdą i się zaklinują pod tym mostem?"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "rq66w6ZwnlY",
+ "title": "Są dwa rodzaje grzybiarzy - Lekko Stronniczy 1801",
+ "date": "2022-08-29",
+ "duration": 886,
+ "summary": "Prowadzący wspominają stare reklamy dla Nokii i koszulki lekko stronniczy, a potem grają w zabawę palec pod budkę. Główną częścią jest temat Świętego Graala grzybiarzy, czyli gąski sosnowej, która wróciła do polskich lasów, oraz spór o to, czy grzybobranie to dobry sport. Na koniec śpiewa z nimi widz o imieniu Rafał.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Reklamy dla Nokii i stare koszulki",
+   "summary_1_sentence": "Wspominają filmiki promujące aplikacje na Windows Phone i koszulki z logo programu.",
+   "tags": [
+    "nokia",
+    "windows phone",
+    "koszulki",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Palec pod budkę",
+   "summary_1_sentence": "Kto pierwszy nie włoży palca pod budkę, ten przegrywa: prowadzący wygłupiają się w tej zabawie ruchowej.",
+   "tags": [
+    "zabawa",
+    "palec pod budkę",
+    "żarty",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 446,
+   "title": "Gąska sosnowa, Święty Graal grzybiarzy",
+   "summary_1_sentence": "Omawiają odkrycie gąski sosnowej w powiecie suskim, grzyba wartego w Japonii tysiące euro za kilogram.",
+   "tags": [
+    "grzyby",
+    "gąska sosnowa",
+    "japonia",
+    "małopolska"
+   ]
+  },
+  {
+   "start_seconds": 551,
+   "title": "Ranking grzybów i jak je zbierać",
+   "summary_1_sentence": "Układają ranking grzybów, a Karol przyznaje, że nienawidzi chodzić na grzyby.",
+   "tags": [
+    "grzyby",
+    "ranking",
+    "grzybobranie",
+    "kurki"
+   ]
+  },
+  {
+   "start_seconds": 684,
+   "title": "Grzybobranie jak piłka nożna",
+   "summary_1_sentence": "Porównują zbieranie grzybów do piłki nożnej i detektorów metali, gdzie przez dłuższy czas nic się nie dzieje.",
+   "tags": [
+    "sport",
+    "piłka nożna",
+    "grzyby",
+    "premier league"
+   ]
+  },
+  {
+   "start_seconds": 736,
+   "title": "Rafał śpiewa z Jackiem Kawalcem",
+   "summary_1_sentence": "Pokazują filmik, w którym pan Rafał śpiewa z Jackiem Kawalcem, i dołączają do niego z pozdrowieniami.",
+   "tags": [
+    "muzyka",
+    "widz",
+    "kawalec",
+    "śpiewanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał (widz)",
+  "Jacek Kawalec"
+ ],
+ "running_jokes": [
+  "Palec pod budkę",
+  "Żarty o grubasie z reklamy Nokii",
+  "Grzybobranie jako sport, w którym nic się nie dzieje"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 446,
+   "text": "Do polskich lasów wrócił Święty Graal grzybiarzy."
+  },
+  {
+   "start_seconds": 629,
+   "text": "Nienawidzę chodzić na grzyby."
+  },
+  {
+   "start_seconds": 847,
+   "text": "Mnie dupa boli, jak się jedzie rowerem więcej niż 50 kilometrów."
+  }
+ ]
+}

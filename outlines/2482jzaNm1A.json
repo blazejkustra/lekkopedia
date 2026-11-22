@@ -1,0 +1,162 @@
+{
+ "id": "2482jzaNm1A",
+ "title": "Galaxus - LS #700",
+ "date": "2013-11-01",
+ "duration": 2085,
+ "summary": "Jubileuszowy 700. odcinek nagrany jako żartobliwy program technologiczny Galaxus, bez Maków i z ostrzeżeniem, że to jednorazowy eksperyment. Prowadzący komentują modułowy telefon Motorola Ara, sprzedaż Lumii i iPhonów, podejrzenia o celowe zwalnianie starych iPhonów, Ashtona Kutchera w Lenovo oraz smartwatche (Galaxy Gear, Pebble).",
+ "topics": [
+  {
+   "start_seconds": 17,
+   "title": "Powitanie i 700. odcinek",
+   "summary_1_sentence": "Prowadzący tłumaczą, dlaczego okrągły odcinek jest programem technologicznym i zapewniają, że to na serio.",
+   "tags": [
+    "jubileusz",
+    "galaxus",
+    "wstęp",
+    "lekko stronniczy"
+   ]
+  },
+  {
+   "start_seconds": 119,
+   "title": "Motorola Ara",
+   "summary_1_sentence": "Omawiają koncept modułowego telefonu z wymiennymi blokami i spierają się, czy ma on szansę na rynku.",
+   "tags": [
+    "motorola",
+    "ara",
+    "modułowy telefon",
+    "koncept"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Integracja podzespołów i wymienna bateria",
+   "summary_1_sentence": "Dyskutują o trendzie wlutowywania części, o Galaxy S4 kontra HTC One i o tym, czy wymienna bateria naprawdę komuś służy.",
+   "tags": [
+    "apple",
+    "samsung",
+    "htc",
+    "bateria",
+    "hardware"
+   ]
+  },
+  {
+   "start_seconds": 535,
+   "title": "Sprzedaż Nokii Lumia",
+   "summary_1_sentence": "Nokia sprzedała 8,8 mln Lumii w kwartale, głównie dzięki tanim modelom jak Lumia 520, a Microsoft przejął markę.",
+   "tags": [
+    "nokia",
+    "lumia",
+    "windows phone",
+    "sprzedaż"
+   ]
+  },
+  {
+   "start_seconds": 722,
+   "title": "iPhone 5c i 5s",
+   "summary_1_sentence": "Rozmawiają o pozycjonowaniu iPhone'a 5c, jego słabszej sprzedaży względem 5s i o strategii Apple.",
+   "tags": [
+    "iphone",
+    "apple",
+    "5c",
+    "5s"
+   ]
+  },
+  {
+   "start_seconds": 778,
+   "title": "Telefony w Maroku",
+   "summary_1_sentence": "Wspominają ostatnią podróż do Maroka i budki z topowymi telefonami, które mogły być podróbkami.",
+   "tags": [
+    "maroko",
+    "podróbki",
+    "podróż",
+    "smartfony"
+   ]
+  },
+  {
+   "start_seconds": 854,
+   "title": "Czy iPhone zwalnia specjalnie?",
+   "summary_1_sentence": "Komentują artykuł z New York Times Magazine o rzekomym celowym spowalnianiu starych iPhonów po premierze nowych.",
+   "tags": [
+    "iphone",
+    "apple",
+    "spisek",
+    "żywotność sprzętu"
+   ]
+  },
+  {
+   "start_seconds": 1010,
+   "title": "Firmy technologiczne jak banki",
+   "summary_1_sentence": "Włodek porównuje producentów elektroniki do banków, które ocieplają swój wizerunek, choć chcą po prostu zarabiać.",
+   "tags": [
+    "apple",
+    "marketing",
+    "banki",
+    "wizerunek"
+   ]
+  },
+  {
+   "start_seconds": 1165,
+   "title": "Ashton Kutcher w Lenovo",
+   "summary_1_sentence": "Zastanawiają się, jaką realną rolę będzie miał aktor jako inżynier produktowy Lenovo i czy to tylko zabieg wizerunkowy.",
+   "tags": [
+    "lenovo",
+    "ashton kutcher",
+    "blackberry",
+    "wizerunek"
+   ]
+  },
+  {
+   "start_seconds": 1588,
+   "title": "Smartwatche: Galaxy Gear i Pebble",
+   "summary_1_sentence": "Rozmawiają o Google'owym zegarku, nieudanym Galaxy Gear i Pebble, który działa, ale ich zdaniem źle wygląda.",
+   "tags": [
+    "smartwatch",
+    "galaxy gear",
+    "pebble",
+    "google",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 2007,
+   "title": "Pożegnanie",
+   "summary_1_sentence": "Prowadzący proszą o opinie widzów i żegnają się, nie wiedząc, kiedy wróci Galaxus.",
+   "tags": [
+    "pożegnanie",
+    "galaxus",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tim Cook",
+  "Steve Jobs",
+  "Ashton Kutcher",
+  "Lady Gaga",
+  "Alicia Keys",
+  "Neil Gaiman",
+  "Natalia Hatalska"
+ ],
+ "running_jokes": [
+  "Włodek zachwycony Apple, Karol kpi z jego fanostwa",
+  "żartobliwe sponsorowanie programu przez Apple i Samsunga",
+  "brak Maków i zapomniany laptop Lenovo",
+  "program na serio, który brzmi jak żart"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 43,
+   "text": "Ten program jest na serio i on jest na serio z dwóch powodów. Bo tak i w ogóle."
+  },
+  {
+   "start_seconds": 68,
+   "text": "Każdy okrągły odcinek należy do nas i możemy zrobić z nim to, co chcemy."
+  },
+  {
+   "start_seconds": 749,
+   "text": "Albo jesteś za Apple, albo przeciw. W Apple nie możesz być trochę za."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "UVkIhouDQwY",
+ "title": "Athlete's foot - LS #319",
+ "date": "2012-05-17",
+ "duration": 352,
+ "summary": "Odcinek składa się z parodii horoskopu i telezakupów z okularami do nauki języków, a potem z listy dziwnych nazw firm technologicznych (Bluetooth, Asus, Sony). Później prowadzący omawiają artykuł o tym, że urlop obniża IQ, a na koniec żartują o grzybicy stóp i sklepie Athlete's Foot.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Parodia horoskopu i jogi",
+   "summary_1_sentence": "Pseudoezoteryczny wstęp o energiach, czarnych kamieniach i medytacji w wykonaniu Włodka.",
+   "tags": [
+    "horoskop",
+    "parodia",
+    "joga",
+    "energia"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Okulary do nauki języków",
+   "summary_1_sentence": "Prowadzący pytają widzów o nietrafione prezenty w rodzaju okularów do nauki języków i podrzucają kolejne grupy na Facebooku.",
+   "tags": [
+    "okulary",
+    "języki",
+    "prezenty",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 100,
+   "title": "Dziwne nazwy firm technologicznych",
+   "summary_1_sentence": "Zestawienie pochodzenia nazw takich jak Asus, Atari, Bluetooth i Sony, z żartami o królu Haraldzie i Czesławie Śpiewaku.",
+   "tags": [
+    "technologia",
+    "nazwy firm",
+    "bluetooth",
+    "sony",
+    "onet.pl"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Urlop obniża IQ",
+   "summary_1_sentence": "Według artykułu planowanie i spędzanie urlopu obniża IQ, ale punkty wracają po kilku dniach, co prowadzi do żartów o Polakach w skarpetkach na wakacjach.",
+   "tags": [
+    "urlop",
+    "iq",
+    "wakacje",
+    "polacy",
+    "chorwacja"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Grzybica stóp i Athlete's Foot",
+   "summary_1_sentence": "Prowadzący zauważają, że nazwa sklepu Athlete's Foot oznacza po angielsku grzybicę stóp.",
+   "tags": [
+    "grzybica",
+    "sklep",
+    "athlete's foot",
+    "buty",
+    "angielski"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Czesław Śpiewa",
+  "Harald Sinozęby"
+ ],
+ "running_jokes": [
+  "niskie IQ Włodka",
+  "żarty z Polaków w skarpetkach",
+  "Włodek jako ekspert od buta"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 160,
+   "text": "Pierwszym królem, który zjednoczył Danię, był Czesław Śpiewa."
+  },
+  {
+   "start_seconds": 273,
+   "text": "Polaków w skarpetkach, zupełnie inny gatunek człowieka."
+  },
+  {
+   "start_seconds": 323,
+   "text": "At to znaczy grzybica stóp. Więc trochę słabo."
+  }
+ ]
+}

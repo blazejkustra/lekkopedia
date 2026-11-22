@@ -1,0 +1,132 @@
+{
+ "id": "w3zS33w7rr8",
+ "title": "Włodek oddał krew",
+ "date": "2026-02-24",
+ "duration": 976,
+ "summary": "Karol i Włodek omawiają dramę wokół wyłączenia modelu GPT-4o i ludzi, którzy zbudowali z nim emocjonalną więź. Potem przechodzą do pozdrowień dla Matiego (Alfa Romeo, Puro Kraków), tańczących Simona Cowella i zwierząt bez mózgu, a Włodek opowiada o oddaniu krwi i czynniku ósmym. Na koniec oglądają Teresę Dobrzyńską z Instagrama i Karol poleca Womai, wystawę w ciemności z niewidomym przewodnikiem.",
+ "topics": [
+  {
+   "start_seconds": 44,
+   "title": "Wyłączenie GPT-4o",
+   "summary_1_sentence": "Prowadzący komentują reakcje ludzi, którzy przywiązali się do modelu GPT-4o, i czytają przykłady ich wpisów.",
+   "tags": [
+    "ai",
+    "gpt-4o",
+    "samotność",
+    "chatbot",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Mail z iPhona Wojciecha Fibaka",
+   "summary_1_sentence": "Żartują o stopkach w mailach od widzów, w tym o fikcyjnym wysłaniu z iPhona Wojciecha Fibaka.",
+   "tags": [
+    "maile",
+    "fibak",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Pozdrowienia dla Matiego, Alfa i Puro",
+   "summary_1_sentence": "Karol dokucza montażyście Matiemu z powodu Alf Romeo i dziękuje hotelowi Puro Kraków Kazimierz za liściki i czekoladki.",
+   "tags": [
+    "mati",
+    "alfa romeo",
+    "puro",
+    "kraków",
+    "rolling joke"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Materiały od Olka na piątkowy odcinek",
+   "summary_1_sentence": "Oglądają filmiki przesłane przez Olka, między innymi z tańczącym Simonem Cowellem, i rozmawiają o programach talent show.",
+   "tags": [
+    "olek",
+    "piątek",
+    "talent show",
+    "taniec"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Ludzie i zwierzęta bez mózgu",
+   "summary_1_sentence": "Wspominają człowieka i psa, którzy według badań prawie nie mieli mózgu, a żyli szczęśliwie.",
+   "tags": [
+    "mózg",
+    "pies",
+    "tiktok",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 455,
+   "title": "Teresa Dobrzyńska z Instagrama",
+   "summary_1_sentence": "Pokazują perełkę z Instagrama, czyli pania Teresę Dobrzyńską, i komentują jej konto oraz imprezę z grzańcem i meblościanką.",
+   "tags": [
+    "instagram",
+    "teresa dobrzyńska",
+    "meblościanka",
+    "minimalizm"
+   ]
+  },
+  {
+   "start_seconds": 490,
+   "title": "Włodek oddał krew",
+   "summary_1_sentence": "Włodek opowiada o oddaniu krwi, czekoladach po donacji i zgodach na wykorzystanie krwi, a Karol tłumaczy rolę czynnika ósmego dla hemofilików.",
+   "tags": [
+    "krew",
+    "donacja",
+    "czynnik ósmy",
+    "hemofilia",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 818,
+   "title": "Womai, wystawa w ciemności",
+   "summary_1_sentence": "Karol poleca krakowskie centrum Womai i godzinną wystawę w całkowitej ciemności z niewidomym przewodnikiem Krzysztofem.",
+   "tags": [
+    "womai",
+    "kraków",
+    "wystawa",
+    "ciemność",
+    "polecajka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz Pietrasiak",
+  "Wojciech Fibak",
+  "Simon Cowell",
+  "Teresa Dobrzyńska",
+  "Radek Kotarski",
+  "Karol Strasburger",
+  "Jerzy Owsiak",
+  "Janek Świtała",
+  "Krzysztof",
+  "Wołodymir"
+ ],
+ "running_jokes": [
+  "Dokuczanie Matiemu z powodu Alfy Romeo",
+  "Puro Kraków Kazimierz i liściki dla Karola jako rolling joke",
+  "Mail wysłany z iPhona Wojciecha Fibaka",
+  "Czekoladopodobne gówno"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 96,
+   "text": "Tak, napicie się wody to bardzo dobry pomysł. To jeden z tych ruchów, które są proste, a robią ogromną różnicę."
+  },
+  {
+   "start_seconds": 778,
+   "text": "Ten milenialski minimalizm nas wykończył."
+  },
+  {
+   "start_seconds": 845,
+   "text": "Wchodzisz do pokoju, pani gasi światło, masz fucking peach black, zero."
+  }
+ ]
+}

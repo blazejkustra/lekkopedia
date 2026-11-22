@@ -1,0 +1,107 @@
+{
+ "id": "9fzhjEOBH8c",
+ "title": "Nowe logo PZU - LS #752",
+ "date": "2014-01-14",
+ "duration": 247,
+ "summary": "Odcinek o rosyjskim projektancie, który miał skopiować logo PZU i wystawić je jako własne. Prowadzący żartują o plagiatach, fotografach i możliwych karach. Pod koniec zapowiadają recenzję filmu Nimfomanka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i Rosja",
+   "summary_1_sentence": "Żartobliwe powitanie z uwagami o chorobie jednego z prowadzących i zapowiedź tematu rosyjskiego.",
+   "tags": [
+    "wstęp",
+    "rosja",
+    "żarty",
+    "choroba"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Podrobione logo PZU",
+   "summary_1_sentence": "Aleksiej Curtis przygotował logo dla firmy Tech Input, które wygląda niemal identycznie jak nowe logo PZU.",
+   "tags": [
+    "pzu",
+    "logo",
+    "plagiat",
+    "projekt"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Procesory i stare podkręcanie",
+   "summary_1_sentence": "Dygresja o nowych procesorach AMD i dawnym podkręcaniu duronów ołówkiem.",
+   "tags": [
+    "amd",
+    "procesory",
+    "duron",
+    "podkręcanie"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Mało znana firma Tech Input",
+   "summary_1_sentence": "Żarty o tym, kto zna firmę Tech Input, i o portalu dla projektantów.",
+   "tags": [
+    "tech input",
+    "portal",
+    "designerzy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Fotograf Adrian Błachut",
+   "summary_1_sentence": "Dygresja o znanym fotografie i anegdota o zastępstwie za zwichniętego fotografa.",
+   "tags": [
+    "fotograf",
+    "błachut",
+    "nikon",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Plagiat i kary",
+   "summary_1_sentence": "Rozważania, czy PZU pozwie projektanta i jaką karę mógłby dostać plagiator.",
+   "tags": [
+    "pozew",
+    "kara",
+    "plagiat",
+    "pzu"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Nimfomanka i pożegnanie",
+   "summary_1_sentence": "Zapowiedź recenzji Nimfomanki i pożegnanie.",
+   "tags": [
+    "nimfomanka",
+    "do kina",
+    "recenzja",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Alex Curtis",
+  "Adrian Błachut",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Rosyjskie nazwiska i wódka",
+  "Prezes zdradzający żonę z sekretarką",
+  "Kara od Stalina"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Rosjanin okradł PZU z nowego logo."
+  },
+  {
+   "start_seconds": 188,
+   "text": "Puścić na niego Stalina, niech kara."
+  }
+ ]
+}

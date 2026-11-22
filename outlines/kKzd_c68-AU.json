@@ -1,0 +1,110 @@
+{
+ "id": "kKzd_c68-AU",
+ "title": "O co chodzi z Bogdanem Rymanowskim?",
+ "date": "2025-11-12",
+ "duration": 910,
+ "summary": "Prowadzący zaczynają od sushi i zdjęć z Japonii, potem omawiają sprawę ucznia z Sandomierza, który zdał egzamin komisyjny z matematyki na 89%, ale nie mógł podejść do matury. Główna część odcinka dotyczy Bogdana Rymanowskiego i rozmowy z prof. Cichosz oraz sporu o to, czy dziennikarz powinien kontrować nieprawdziwe tezy gościa. Po drodze pojawia się wątek doktoratu Jacka Bartosiaka.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Sushi i zdjęcia z Japonii",
+   "summary_1_sentence": "Rozmowa o ulubionej knajpie sushi, barze z sushi w Japonii i niepokazanych zdjęciach z wyjazdu.",
+   "tags": [
+    "sushi",
+    "japonia",
+    "wstęp",
+    "kamil"
+   ]
+  },
+  {
+   "start_seconds": 116,
+   "title": "Matura w Sandomierzu",
+   "summary_1_sentence": "Omówienie historii ucznia z oceną niedostateczną z matematyki, który zdał egzamin komisyjny na 89%, ale stracił termin matury.",
+   "tags": [
+    "matura",
+    "szkoła",
+    "sandomierz",
+    "kuratorium",
+    "matematyka"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Własne doświadczenia z ocenami",
+   "summary_1_sentence": "Prowadzący wspominają niesprawiedliwe oceny, dopę z geografii i układy z nauczycielami w klasie maturalnej.",
+   "tags": [
+    "szkoła",
+    "oceny",
+    "geografia",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Doktorat Jacka Bartosiaka",
+   "summary_1_sentence": "Spór o to, czy sprawa doktoratu Bartosiaka została rozstrzygnięta merytorycznie, czy tylko z powodów formalnych.",
+   "tags": [
+    "bartosiak",
+    "doktorat",
+    "rymanowski",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 527,
+   "title": "Rymanowski, prof. Cichosz i mleko Smilk",
+   "summary_1_sentence": "Dyskusja o rozmowie Rymanowskiego z prof. Cichosz, materiale Demagoga o mleku Smilk i o tym, czy dziennikarz powinien był zareagować.",
+   "tags": [
+    "rymanowski",
+    "cichosz",
+    "demagog",
+    "smilk",
+    "dziennikarstwo"
+   ]
+  },
+  {
+   "start_seconds": 736,
+   "title": "Wolność słowa i brak kontry",
+   "summary_1_sentence": "Prowadzący spierają się, dlaczego ludzie bronią Rymanowskiego, czym jest wolność słowa i czy dało się tę rozmowę skontrować lub zautoryzować.",
+   "tags": [
+    "wolność słowa",
+    "rymanowski",
+    "kontra",
+    "spiski",
+    "media"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kamil",
+  "Jiro",
+  "Artur Żmijewski",
+  "Jacek Bartosiak",
+  "Bogdan Rymanowski",
+  "Cichosz",
+  "Konrad Piasecki",
+  "George Orwell",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Kamil, który z wiekiem tylko młodnieje",
+  "Włodek jako obrońca Rymanowskiego i po stronie policjantów myśli",
+  "Echo Dnia, które każdy myli z Echodnią"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 218,
+   "text": "Całe liceum przyszedłeś i nie masz matury."
+  },
+  {
+   "start_seconds": 684,
+   "text": "Wolność słowa ma polegać na tym, że każdy może ogłosić się autorytetem, a dziennikarz ma wysłuchać."
+  },
+  {
+   "start_seconds": 839,
+   "text": "Powiedz mi, czy kiedykolwiek ci powiedziałem, że ktoś powinien mieć zakaz wypowiadania się?"
+  }
+ ]
+}

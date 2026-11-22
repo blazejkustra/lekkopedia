@@ -1,0 +1,88 @@
+{
+ "id": "FUT9buCm5Sc",
+ "title": "Krrrrrrit! - LS #201",
+ "date": "2011-12-05",
+ "duration": 348,
+ "summary": "Pierwszy odcinek z numerem 201. Prowadzący żartują o kolejce na poczcie i o filatelistach, omawiają abonament RTV nakładany także na komputery i odpowiadają na mail o streszczeniach lektur, w czym pomaga im parodia prof. Jana Miodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek 2001",
+   "summary_1_sentence": "Powitanie i żarty o tym, że to odcinek numer 2001, a nie 201.",
+   "tags": [
+    "intro",
+    "numeracja",
+    "żarty",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Kolejka na poczcie",
+   "summary_1_sentence": "Grupa na Facebooku o staniu w kolejce na poczcie przechodzi w skecz o filateliście.",
+   "tags": [
+    "poczta",
+    "kolejki",
+    "filatelista",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Abonament RTV za komputer",
+   "summary_1_sentence": "Rozmawiają o tym, że KRRiT może żądać abonamentu także za komputer, i żartują o chowaniu sprzętu przed kontrolerami.",
+   "tags": [
+    "krrit",
+    "abonament",
+    "komputer",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Parodia Krzysztofa Ibisza",
+   "summary_1_sentence": "Muzyczna parodia o fitnessie i młodości z żartami o operacjach plastycznych i wakacjach w Mielnie.",
+   "tags": [
+    "ibisz",
+    "parodia",
+    "fitness",
+    "mielno"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Streszczenie zamiast lektury",
+   "summary_1_sentence": "Odpowiadają na mail o tym, czy streszczenie może zastąpić lekturę, zaprosiwszy do studia parodię profesora Jana Miodka.",
+   "tags": [
+    "lektury",
+    "streszczenia",
+    "miodek",
+    "szkoła"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Krzysztof Ibisz",
+  "Jan Miodek",
+  "Henryk Sienkiewicz"
+ ],
+ "running_jokes": [
+  "Proszę pana",
+  "pani Kasia",
+  "żarty o Mielnie",
+  "kubek z herbatą",
+  "krit krit"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 119,
+   "text": "Od telewizora można ściągać, bo przez telewizor można tylko oglądać telewizję."
+  },
+  {
+   "start_seconds": 159,
+   "text": "Jestem buddystą, ja nie używam telewizji."
+  }
+ ]
+}

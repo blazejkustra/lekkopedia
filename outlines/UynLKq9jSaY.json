@@ -1,0 +1,116 @@
+{
+ "id": "UynLKq9jSaY",
+ "title": "Jest coś gorszego niż 5G! Czy wiesz co to? - Lekko Stronniczy 1863",
+ "date": "2022-11-23",
+ "duration": 860,
+ "summary": "W odcinku gości Ola, a prowadzący zaczynają od muzyki do biegania Maksa Richtera i konkursu wpłat na radę rodziców. Rozmawiają o ocenianiu w szkole, nordic walkingu i protestach przeciw masztowi 5G w Rycerce. Potem przytaczają wypowiedź eksperta o 5G, żartują z Ludwiczka i jaszczura oraz z zaufania do naukowców.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Muzyka do biegania",
+   "summary_1_sentence": "Karol puszcza ulubiony utwór do biegania Maksa Richtera i żartuje z Włodkiem o bieganiu.",
+   "tags": [
+    "Max Richter",
+    "bieganie",
+    "muzyka",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Konkurs wpłat na radę rodziców",
+   "summary_1_sentence": "Komentują szkolny konkurs, w którym klasa z najwyższymi wpłatami na fundusz rady rodziców dostanie pizzę.",
+   "tags": [
+    "szkoła",
+    "rada rodziców",
+    "konkurs",
+    "pizza"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Rozmowa z panią Natalią i nordic walking",
+   "summary_1_sentence": "Dzwonią do pani z Rzeszowa pytać o radę rodziców, a potem żartują z nordic walkingu.",
+   "tags": [
+    "Rzeszów",
+    "nordic walking",
+    "telefon",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Oceny w szkole i na studiach",
+   "summary_1_sentence": "Rozmawiają o tym, że atrakcyjne studentki dostają gorsze oceny, i o trudności obiektywnego oceniania.",
+   "tags": [
+    "oceny",
+    "szkoła",
+    "studia",
+    "ocenianie"
+   ]
+  },
+  {
+   "start_seconds": 401,
+   "title": "Rycerka blokuje maszt 5G",
+   "summary_1_sentence": "Mieszkańcy Rycerki zablokowali dowóz betonu do budowy masztu 5G, a prowadzący komentują sprawę.",
+   "tags": [
+    "5G",
+    "Rycerka",
+    "protest",
+    "maszt"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Ekspert o 5G i promieniowaniu",
+   "summary_1_sentence": "Przytaczają wypowiedź o refarmingu, mocy nadajników i tym, że 5G to tylko kolejna generacja sieci.",
+   "tags": [
+    "5G",
+    "promieniowanie",
+    "nadajniki",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 774,
+   "title": "Zaufanie do naukowców i cykl życia jaszczura",
+   "summary_1_sentence": "Włodek tłumaczy, że wierzy ekspertom, a potem żartują z cyklu życia jaszczura i Ludwiczka.",
+   "tags": [
+    "naukowcy",
+    "jaszczur",
+    "Ludwiczek",
+    "zaufanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Max Richter",
+  "Natalia",
+  "Ludwiczek",
+  "Dawid Myśliwiec",
+  "pan Sadowski"
+ ],
+ "running_jokes": [
+  "Jaszczur i Ludwiczek",
+  "Lodzik we fladze 5G",
+  "Dziel i rządź jako łacińska sentencja kontrrewolucji",
+  "Cykl życia jaszczura"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 208,
+   "text": "Ja też chcę mieć taką emeryturę."
+  },
+  {
+   "start_seconds": 401,
+   "text": "Mieszkańcy Rycerki dokonali aktu nieposłuszeństwa obywatelskiego."
+  },
+  {
+   "start_seconds": 825,
+   "text": "Jaszczur wychodzi z więzienia, streamuje ze słodyczkiem, spotyka Ludwiczka, streamują razem, jaszczur trafia do więzienia."
+  }
+ ]
+}

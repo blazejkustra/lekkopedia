@@ -1,0 +1,129 @@
+{
+ "id": "aQmpoMDiYAM",
+ "title": "Andrzej Duda ma największe zaufanie wśród polityków",
+ "date": "2025-01-03",
+ "duration": 912,
+ "summary": "W odcinku z 3 stycznia prowadzący zaczynają od noworocznych postanowień i sondażu zaufania, w którym wygrywa Andrzej Duda. Potem rozmawiają o astrologii i aresztowaniu w Zambii za rzucanie uroku, niedźwiedziu spadającym na myśliwego, oszustwach metodą policjanta i złodziejce stroików z GPS.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Postanowienia noworoczne i karnety",
+   "summary_1_sentence": "Żartują o tym, jak długo trwają noworoczne postanowienia i kto kupuje karnety na siłownię.",
+   "tags": [
+    "nowy rok",
+    "postanowienia",
+    "siłownia"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Sondaż zaufania: wygrywa Andrzej Duda",
+   "summary_1_sentence": "Komentują ranking zaufania do polityków, w którym pierwszy jest Andrzej Duda, a najmniej ufamy Kaczyńskiemu.",
+   "tags": [
+    "sondaż",
+    "duda",
+    "kaczyński",
+    "zaufanie"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Astrologia i wiara w horoskopy",
+   "summary_1_sentence": "Wracają do odcinka Dawida Myśliwca i badania mówiącego, że wierzący w horoskopy są bardziej skłonni do narcyzmu.",
+   "tags": [
+    "astrologia",
+    "horoskopy",
+    "dawid myśliwiec",
+    "badanie"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Czary w Zambii",
+   "summary_1_sentence": "Omawiają aresztowanie dwóch mężczyzn oskarżonych o rzucanie uroku na prezydenta i rozmawiają o tym z asystentem AI.",
+   "tags": [
+    "zambia",
+    "czary",
+    "prezydent",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 456,
+   "title": "Niedźwiedź spadł na myśliwego",
+   "summary_1_sentence": "Opisują wypadek w Wirginii, w którym postrzelony niedźwiedź spadł z drzewa na jednego z myśliwych.",
+   "tags": [
+    "niedźwiedź",
+    "polowanie",
+    "wirginia",
+    "karma"
+   ]
+  },
+  {
+   "start_seconds": 586,
+   "title": "Oszustwa metodą policjanta wobec polityków",
+   "summary_1_sentence": "Czytają o śledztwie w Brodnicy w sprawie oszustwa na policjanta, w którym ofiarą miał być senator PSL.",
+   "tags": [
+    "oszustwo",
+    "metoda na policjanta",
+    "politycy",
+    "prokuratura"
+   ]
+  },
+  {
+   "start_seconds": 664,
+   "title": "Komentarz widza o parodiowaniu głosu",
+   "summary_1_sentence": "Czytają komentarz widza radzącego, jak z folii i papierosa zrobić metaliczny efekt głosu.",
+   "tags": [
+    "komentarz widza",
+    "parodia",
+    "folia",
+    "głos"
+   ]
+  },
+  {
+   "start_seconds": 744,
+   "title": "Stroiki z GPS na cmentarzu",
+   "summary_1_sentence": "Omawiają zatrzymanie kobiety, która ukradła z grobów ozdoby z lokalizatorami GPS, i paragraf o okradaniu grobów.",
+   "tags": [
+    "cmentarz",
+    "gps",
+    "turek",
+    "kradzież"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Andrzej Duda",
+  "Jarosław Kaczyński",
+  "Karol Nawrocki",
+  "Izabela Leszczyna",
+  "Szymon Hołownia",
+  "Tomasz Siemoniak",
+  "Donald Tusk",
+  "Dawid Myśliwiec",
+  "Aleister Crowley",
+  "Mati",
+  "Michael Scott",
+  "Włodek"
+ ],
+ "running_jokes": [
+  "No i cyk, szok, rozpacz, niedowierzanie",
+  "Rozmowa z głosowym asystentem AI i jego powtarzalne odpowiedzi",
+  "Mati zgubiony w temacie odcinka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 88,
+   "text": "Andrzej Duda wygrywa w rankingu zaufania, największą nieufność Polaków budzi Jarosław Kaczyński."
+  },
+  {
+   "start_seconds": 167,
+   "text": "No i cyk, już więcej nie będzie prezydentem. Szok, rozpacz, niedowierzanie."
+  },
+  {
+   "start_seconds": 482,
+   "text": "Postrzelony niedźwiedź spadł na myśliwego."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "Jk7IDMsu5mw",
+ "title": "Jak nie marnować jedzenia?",
+ "date": "2024-11-12",
+ "duration": 865,
+ "summary": "Prowadzący zaczynają od polecanego filmu o postarzaniu i odmładzaniu, a potem sporu, czy film powinien czegoś uczyć. Dalej komentują warszawskie przejście przy kładce, plakat hotelu Ibis o marnowaniu jedzenia i opowiadają o trzech piwach w Hard Rock Cafe.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Film o odmładzaniu",
+   "summary_1_sentence": "Włodek poleca film, w którym bohaterka chce być wiecznie młoda, i zachwyca się jego obrzydliwymi efektami.",
+   "tags": [
+    "film",
+    "substancja",
+    "demi moore",
+    "body horror"
+   ]
+  },
+  {
+   "start_seconds": 127,
+   "title": "Czy film musi czegoś uczyć",
+   "summary_1_sentence": "Spierają się, czy film powinien przekazywać nową wiedzę, czy tylko emocje, na przykładach Zielonej Mili i Na Zachodzie bez zmian.",
+   "tags": [
+    "kino",
+    "emocje",
+    "zielona mila",
+    "dyskusja"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Przejście przy kładce",
+   "summary_1_sentence": "Komentują zdjęcia nowego przejścia dla pieszych przy kładce w Warszawie, chwalone przez polityka, i spierają się o korki.",
+   "tags": [
+    "warszawa",
+    "przejście",
+    "kładka",
+    "trzaskowski"
+   ]
+  },
+  {
+   "start_seconds": 373,
+   "title": "Plakat Ibisa o marnowaniu jedzenia",
+   "summary_1_sentence": "Wojtek Kardyś zachwala akcję hotelu Ibis, który apeluje o nakładanie tylko tyle, ile się zje.",
+   "tags": [
+    "ibis",
+    "marnowanie jedzenia",
+    "bufet",
+    "kardyś"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Trzy piwa w Hard Rock Cafe",
+   "summary_1_sentence": "Włodek opowiada, jak dzień przed pracą wypił trzy piwa w Hard Rock Cafe, choć planował dwa.",
+   "tags": [
+    "piwo",
+    "hard rock cafe",
+    "anegdota",
+    "kac"
+   ]
+  },
+  {
+   "start_seconds": 725,
+   "title": "Spacer według Google Maps",
+   "summary_1_sentence": "Włodek tłumaczy, jak przez złą trasę nadłożył kilometr, a Karol sprawdza to na mapie.",
+   "tags": [
+    "google maps",
+    "warszawa",
+    "spacer",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Demi Moore",
+  "Margaret Qualley",
+  "Dominik Tarczyński",
+  "Rafał Trzaskowski",
+  "Wojtek Kardyś"
+ ],
+ "running_jokes": [
+  "Włodek i trzy piwa",
+  "Spór o chodzenie w linii prostej według Google Maps",
+  "Żarty o diesla w centrum Warszawy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 425,
+   "text": "Nałóż wszystko, na co masz ochotę, ale zjedz wszystko, co nałożyłeś."
+  },
+  {
+   "start_seconds": 530,
+   "text": "Piłeś trzy piwa w Hard Rock Cafe?"
+  },
+  {
+   "start_seconds": 804,
+   "text": "Włodek Markowicz niech będzie wam przykładem człowieka, który nie wyrzucił żywności."
+  }
+ ]
+}

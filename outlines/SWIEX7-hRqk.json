@@ -1,0 +1,96 @@
+{
+ "id": "SWIEX7-hRqk",
+ "title": "Katowice! - LS #251",
+ "date": "2012-02-13",
+ "duration": 327,
+ "summary": "Odcinek nagrany na żywo w Katowicach przed garstką osób (ok. 15). Prowadzący żartują z psychologii tłumu, z krakowskich sklepów monopolowych (jeden na 300 mieszkańców) i z katowickiego ronda z lokalem w środku. W drugim temacie omawiają kobietę, której silikonowe implanty uratowały życie w wypadku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Katowice i mała widownia",
+   "summary_1_sentence": "Włodek wita widzów z Katowic, na miejscu jest około 15 osób.",
+   "tags": [
+    "katowice",
+    "intro",
+    "widownia"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Psychologia tłumu",
+   "summary_1_sentence": "Karol żartuje, że katowicki tłum mógłby zedrzeć z Włodka ubrania, bo tak działa psychologia tłumu.",
+   "tags": [
+    "tłum",
+    "psychologia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Kraków i sklepy monopolowe",
+   "summary_1_sentence": "W Krakowie przypada jeden sklep monopolowy na 300 mieszkańców, co jest rekordem w Polsce.",
+   "tags": [
+    "kraków",
+    "alkohol",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Katowickie rondo",
+   "summary_1_sentence": "Lokal, w którym nagrywają, stoi na rondzie i można parkować po jego wewnętrznej stronie.",
+   "tags": [
+    "katowice",
+    "rondo",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Silikonowe implanty jako poduszki powietrzne",
+   "summary_1_sentence": "Kobieta bez zapiętych pasów przeżyła wypadek dzięki wielkim implantom, które zadziałały jak poduszki powietrzne.",
+   "tags": [
+    "implanty",
+    "wypadek",
+    "humor",
+    "lekarze"
+   ]
+  },
+  {
+   "start_seconds": 219,
+   "title": "Piwo i skandujący tłum",
+   "summary_1_sentence": "Prowadzący czekają na lekko stronnicze piwo, pokazują iPhone'a i próbują improwizować rap przed tłumem.",
+   "tags": [
+    "piwo",
+    "rap",
+    "katowice",
+    "publiczność"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia na dziś",
+  "Grupa na Facebooku",
+  "Karol szepczący „lekko stronniczy”",
+  "Kraków kontra Katowice"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 83,
+   "text": "Kraków co by się nie stało, to zawsze będzie częścią Polski, w przeciwieństwie do Katowic."
+  },
+  {
+   "start_seconds": 139,
+   "text": "Katowice to jedyne miasto prawdopodobnie we wszechświecie, gdzie można zaparkować po wewnętrznej stronie ronda."
+  },
+  {
+   "start_seconds": 193,
+   "text": "Cycki zadziałały jak poduszki powietrzne."
+  }
+ ]
+}

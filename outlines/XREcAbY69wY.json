@@ -1,0 +1,120 @@
+{
+ "id": "XREcAbY69wY",
+ "title": "Idą wielkie zmiany w PKP",
+ "date": "2026-10-15",
+ "duration": 1026,
+ "summary": "Włodek i Karol zaczynają od wizerunku dzieci w internecie, potem komentują pilotaż zmiany numeracji peronów i torów na dworcu w Mysłowicach. Dalej są przeładowany Iveco, rekord w „Jeden z dziesięciu”, nowy program Bogdana Rymanowskiego i film na podstawie Cyberpunka 2077. Na koniec rozmawiają o grach, które przeszli, i zapowiadają jutrzejszy odcinek z mailami o weselach.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Dzieci prowadzących i wizerunek dzieci w sieci",
+   "summary_1_sentence": "Żart o dzieciach nagrywających własny program przechodzi w rozmowę o publikowaniu wizerunków dzieci w internecie.",
+   "tags": [
+    "dzieci",
+    "internet",
+    "prywatność",
+    "rodzice"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "PKP: perony i tory w Mysłowicach",
+   "summary_1_sentence": "Prowadzący dziwią się podwójnemu numerowaniu peronów i torów i komentują pilotaż uproszczenia go na dworcu w Mysłowicach.",
+   "tags": [
+    "pkp",
+    "perony",
+    "tory",
+    "mysłowice",
+    "koleje"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Przeładowany Iveco na S19",
+   "summary_1_sentence": "Kierowca z ponad sześcioma tonami w aucie o ładowności 3,5 t zostaje zatrzymany, a Karol dorabia do tego rymowankę o Iveco.",
+   "tags": [
+    "iveco",
+    "przeładowanie",
+    "s19",
+    "kierowca"
+   ]
+  },
+  {
+   "start_seconds": 471,
+   "title": "Rekord w „Jeden z dziesięciu”",
+   "summary_1_sentence": "Sebastian Witkowski jako pierwszy w historii programu przekracza 1000 punktów, a prowadzący kpią z pytań i z treści generowanych przez AI.",
+   "tags": [
+    "jeden z dziesięciu",
+    "teleturniej",
+    "rekord",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 680,
+   "title": "Wieczór Rymanowskiego",
+   "summary_1_sentence": "Oglądają zapowiedź nowego formatu Bogdana Rymanowskiego z Krzysztofem Bosakiem i komentują oprawę dźwiękową oraz styl rozmowy.",
+   "tags": [
+    "rymanowski",
+    "bosak",
+    "publicystyka",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 788,
+   "title": "Film Cyberpunk 2077 w Paramount",
+   "summary_1_sentence": "Paramount pracuje nad filmem na podstawie gry, a prowadzący omawiają wymienione nazwiska i swoje doświadczenia z grą.",
+   "tags": [
+    "cyberpunk 2077",
+    "paramount",
+    "film",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 918,
+   "title": "Gry: Cyberpunk na Stadii i Mafia",
+   "summary_1_sentence": "Karol opowiada, jak przeszedł Cyberpunka na Google Stadia, a Włodek wspomina remaster pierwszej Mafii.",
+   "tags": [
+    "gry",
+    "stadia",
+    "mafia",
+    "cyberpunk"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Nina",
+  "Sebastian Witkowski",
+  "Bogdan Rymanowski",
+  "Krzysztof Bosak",
+  "Grzegorz Braun",
+  "Tomasz Lis",
+  "Rafał Blechacz",
+  "Peter Berg",
+  "Taylor Sheridan",
+  "Lorenzo di Bonaventura"
+ ],
+ "running_jokes": [
+  "Czego stoisz na torach?",
+  "Masz Iveco, nie wybieraj się daleko",
+  "Żyjesz czy nie żyjesz? (powtórzony fragment na początku i w środku odcinka)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 186,
+   "text": "Czego stoisz na torach? Czego stoisz na torach?"
+  },
+  {
+   "start_seconds": 421,
+   "text": "Masz Iveco, nie wybieraj się daleko."
+  },
+  {
+   "start_seconds": 918,
+   "text": "Przeszedłem fabułę do ostatniego bossa."
+  }
+ ]
+}

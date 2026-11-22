@@ -1,0 +1,41 @@
+{
+ "id": "4vxzCc1lnq0",
+ "title": "Barista Of The Year - Kraków",
+ "date": "2012-09-06",
+ "duration": 66,
+ "summary": "Krótki materiał zza kulis eventu Barista Of The Year w Krakowie. Włodek rozmawia z uczestnikami i pyta o latte art oraz o to, jak najmłodszy uczestnik bawi się na wydarzeniu.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Latte art na evencie",
+   "summary_1_sentence": "Rozmowa o rysowaniu na kawie i o tym, jak długo trzeba ćwiczyć.",
+   "tags": [
+    "latte art",
+    "kawa",
+    "barista",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Pytanie do najmłodszego uczestnika",
+   "summary_1_sentence": "Włodek pyta najmłodszego uczestnika, jak mu się podoba na evencie.",
+   "tags": [
+    "event",
+    "dzieci",
+    "wywiad",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Proszę pana, trzy krowy mi zdechły po drodze."
+  }
+ ]
+}

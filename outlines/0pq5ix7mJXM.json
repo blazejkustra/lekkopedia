@@ -1,0 +1,152 @@
+{
+ "id": "0pq5ix7mJXM",
+ "title": "Rura musi biegać",
+ "date": "2026-04-22",
+ "duration": 845,
+ "summary": "Odcinek zaczyna się wiadomością, że Jasin poprowadzi galę Fryderyków, a potem prowadzący rozmawiają o bieganiu, siłowni i muzyce na trening. Dalej oglądają drogie domy i mieszkania, mówią o Herbiem Hancocku oraz o tym, że artyści wolą grać stare utwory. Na końcu komentują reklamę z AI, historię Pete'a Hegsetha ze sztangą i żartują o sądzie montażystów.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Jasin prowadzi Fryderyki",
+   "summary_1_sentence": "Znajomy Jasin zostanie prowadzącym gali Fryderyków we Wrocławiu, a Karol i Włodek gratulują mu żartobliwie.",
+   "tags": [
+    "fryderyki",
+    "jasin",
+    "gala",
+    "wrocław",
+    "gratulacje"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Wycięty fragment kanału",
+   "summary_1_sentence": "Karol narzeka na rolki z jego rozmowy z gośćmi, wycięte i podłożone smutną muzyką przez kogoś innego.",
+   "tags": [
+    "rolki",
+    "youtube",
+    "muzyka",
+    "kanał"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Siłownia, bieganie i playlista",
+   "summary_1_sentence": "Włodek chodzi o 5:30 na bieżni, a Karol biega półmaratony i dzieli się playlistą z utworami Avicii.",
+   "tags": [
+    "bieganie",
+    "siłownia",
+    "playlista",
+    "avicii",
+    "półmaraton"
+   ]
+  },
+  {
+   "start_seconds": 353,
+   "title": "Fryzura, mail Fibaka i dom w Alpach",
+   "summary_1_sentence": "Po żartach o fryzurze czytają mail od Wojciecha Fibaka i oglądają jego dom w Alpach za 13 milionów złotych.",
+   "tags": [
+    "fibak",
+    "dom",
+    "alpy",
+    "nieruchomości",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 460,
+   "title": "Mieszkanie za 3 miliony w Alejach Jerozolimskich",
+   "summary_1_sentence": "Karol pokazuje mieszkanie do remontu z wysokością 6 metrów i zastanawiają się, jak można je zamienić w loft.",
+   "tags": [
+    "mieszkanie",
+    "loft",
+    "warszawa",
+    "remont",
+    "nieruchomości"
+   ]
+  },
+  {
+   "start_seconds": 511,
+   "title": "Herbie Hancock i stare kawałki",
+   "summary_1_sentence": "Rozmowa o tym, że Herbie Hancock od 15 lat nie wydał albumu, a artyści i tak grają to, na co czekają fani.",
+   "tags": [
+    "herbie hancock",
+    "muzyka",
+    "albumy",
+    "koncerty",
+    "waglewski"
+   ]
+  },
+  {
+   "start_seconds": 590,
+   "title": "Doceńmy ten moment",
+   "summary_1_sentence": "Prowadzący żartują, że są na szczycie, ale zastrzegają, że chcą produkować nowe odcinki, a nie żyć starymi.",
+   "tags": [
+    "samoocena",
+    "odcinki",
+    "żart",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 669,
+   "title": "AI w reklamie i Pete Hegseth ze sztangą",
+   "summary_1_sentence": "Oglądają reklamę Trivago z AI imitującym Jürgena Kloppa i komentują sprawę Pete'a Hegsetha ze sztangą.",
+   "tags": [
+    "trivago",
+    "ai",
+    "klopp",
+    "hegseth",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 798,
+   "title": "Sąd montażystów i zakończenie",
+   "summary_1_sentence": "Karol uznaje, że jedynymi sędziami mogliby być ich montażyści, bo widzieli ich bez filtra, po czym dziękują widzom.",
+   "tags": [
+    "montażyści",
+    "zakończenie",
+    "patroni",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jasin",
+  "Wojciech Fibak",
+  "Herbie Hancock",
+  "Wojciech Waglewski",
+  "Avicii",
+  "Pete Hegseth",
+  "Jürgen Klopp",
+  "Ola",
+  "Radek",
+  "Mati",
+  "Maciek",
+  "Kacper",
+  "Adam",
+  "Mikołaj",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Rura musi biegać",
+  "No tak średnio bym powiedział",
+  "Maile podpisane jako wysłane z telefonu Wojciecha Fibaka",
+  "Żarty z fryzury Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Tylko ja mam prawa wycinać z nich rolki z rżewną muzyką, czego raczej staram się nie robić."
+  },
+  {
+   "start_seconds": 590,
+   "text": "Mnie się podobają melodie, które już raz słyszałem."
+  },
+  {
+   "start_seconds": 798,
+   "text": "Nikt zewnętrzny nie widział tyle nas bez filtra co oni."
+  }
+ ]
+}

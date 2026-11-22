@@ -1,0 +1,99 @@
+{
+ "id": "QlxA8kD6zE8",
+ "title": "Matrix - LS #487",
+ "date": "2013-01-08",
+ "duration": 381,
+ "summary": "Wtorkowy odcinek o tym, czy żyjemy w Matrixie, oraz o wpadce TVP, która do relacji o zdjęciu z akcji na Osamę bin Ladena wstawiła fotografię Obamy grającego na padzie. Prowadzący odnoszą się też do studiowania bez czytania książek i do lajkowania odcinków przed obejrzeniem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Jak robić program w internecie",
+   "summary_1_sentence": "Parodia poradników o dynamicznym prowadzeniu programu, z przesadnie uwodzicielskim powitaniem.",
+   "tags": [
+    "intro",
+    "parodia",
+    "poradniki"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Zbliża się 500 odcinek i tampony na wojnie",
+   "summary_1_sentence": "Zapowiedź jubileuszu oraz ciekawostka o tamponach używanych na wojnach w XIX wieku.",
+   "tags": [
+    "500 odcinek",
+    "tampony",
+    "ciekawostka"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Żyjemy w Matrixie?",
+   "summary_1_sentence": "Prowadzący żartobliwie rozważają teorię, że świat jest programem komputerowym, wspominając Prometeusza i Painta.",
+   "tags": [
+    "matrix",
+    "symulacja",
+    "prometeusz",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "TVP i zdjęcie Obamy z padem",
+   "summary_1_sentence": "Przy okazji filmu Zero Dark Thirty prowadzący kpią z TVP, która pokazała Obamę grającego w grę zamiast historycznego zdjęcia z akcji.",
+   "tags": [
+    "tvp",
+    "obama",
+    "bin laden",
+    "gafa"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Studia bez książek",
+   "summary_1_sentence": "Rozmowa o artykule twierdzącym, że można przemknąć przez studia na notatkach i brykach.",
+   "tags": [
+    "studia",
+    "książki",
+    "bryki"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Lajkowanie przed obejrzeniem",
+   "summary_1_sentence": "Prowadzący apelują do widzów, żeby nie lajkowali i nie dislajkowali odcinków w ciemno.",
+   "tags": [
+    "youtube",
+    "lajki",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Przygotowania do odcinka i pytanie o gejów",
+   "summary_1_sentence": "Pod koniec padają żarty o wielkim wysiłku włożonym w odcinek i o komentarzu pytającym, czy prowadzący są gejami.",
+   "tags": [
+    "komentarze",
+    "geje",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Barack Obama",
+  "Hillary Clinton",
+  "Osama bin Laden",
+  "Ridley Scott",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Pytanie, czy prowadzący są gejami",
+  "Gafy TVP",
+  "Lajkowanie i dislajkowanie w ciemno"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 315,
+   "text": "Zastanówcie się, Bóg na was patrzy, lajkujecie odcinek przed obejrzeniem."
+  }
+ ]
+}

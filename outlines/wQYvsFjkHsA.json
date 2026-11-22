@@ -1,0 +1,138 @@
+{
+ "id": "wQYvsFjkHsA",
+ "title": "ALE JESTEM PO... ZWARIOWANY",
+ "date": "2024-11-27",
+ "duration": 936,
+ "summary": "Odcinek zaczyna dowcip o orle kradnącym kanapki z masłem, który prowadzi do tematu drogiego masła, ceny paszy i choroby niebieskiego języka. Potem są wspomnienia z dzieciństwa na wsi, historia pieniacza z Tczewa, sklep TV Republika z obuwiem i żarty o Xboxie od widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dowcip o orle i kanapkach",
+   "summary_1_sentence": "Włodek opowiada długi dowcip o wędkarzu, któremu orzeł kradnie kanapki z masłem.",
+   "tags": [
+    "dowcip",
+    "orzeł",
+    "kanapki",
+    "masło"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Drogie masło",
+   "summary_1_sentence": "Rekordowe ceny masła na giełdzie EEX i zabezpieczanie kostek masła w sklepach na Słowacji.",
+   "tags": [
+    "masło",
+    "ceny",
+    "słowacja",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Susza, pasze i Cargill",
+   "summary_1_sentence": "Susza ograniczyła dostępność paszy, a prowadzący ironizują o losie wielkiej firmy Cargill.",
+   "tags": [
+    "susza",
+    "pasza",
+    "cargill",
+    "rolnictwo",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Choroba niebieskiego języka",
+   "summary_1_sentence": "Pierwsze ognisko choroby w Polsce wykryto w Rajczynie koło Wińska, co skłania do żartów o Pokemonach.",
+   "tags": [
+    "bydło",
+    "choroba",
+    "pokemony",
+    "wieś"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Dzieciństwo na wsi",
+   "summary_1_sentence": "Włodek wspomina rzucanie kamieniami w auta, procę i zabawy ze skrawkami skóry z pobliskiej fabryki.",
+   "tags": [
+    "dzieciństwo",
+    "wieś",
+    "wspomnienia",
+    "skóra"
+   ]
+  },
+  {
+   "start_seconds": 530,
+   "title": "Pieniacz z Tczewa",
+   "summary_1_sentence": "Rada miejska w Tczewie poradziła sobie z mieszkańcem, który składał setki skarg, uznając jego działalność za pieniactwo.",
+   "tags": [
+    "tczew",
+    "skargi",
+    "pieniactwo",
+    "urząd",
+    "samorząd"
+   ]
+  },
+  {
+   "start_seconds": 685,
+   "title": "Obuwie TV Republika",
+   "summary_1_sentence": "Karol znajduje w sklepie TV Republika klapki i chodaki, a Włodek odmawia ich przyjęcia w prezencie.",
+   "tags": [
+    "tv republika",
+    "buty",
+    "sklep",
+    "prezenty"
+   ]
+  },
+  {
+   "start_seconds": 788,
+   "title": "Promki na Pepperze",
+   "summary_1_sentence": "Przegląd okazji, w tym zestawu piw bezalkoholowych, i spór o to, czy za jedno piwo 5 zł to drogo.",
+   "tags": [
+    "pepper",
+    "promocje",
+    "piwo",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 839,
+   "title": "Xbox od widzów i McDonald's z kosmosu",
+   "summary_1_sentence": "Prowadzący odmawiają zrzutek na Xboxa, a w finale komentują świecącą instalację McDonald's.",
+   "tags": [
+    "xbox",
+    "widzowie",
+    "mcdonald's",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Irena",
+  "Adam",
+  "Maciek",
+  "Michał"
+ ],
+ "running_jokes": [
+  "ale jestem zwariowany jako puenta dowcipu",
+  "Karol i Włodek wzajemnie podważający swoje wypowiedzi",
+  "dialog wewnętrzny w głowie Włodka",
+  "nie potrzebujemy kolejnego Xboxa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "Ale jestem zwariowany."
+  },
+  {
+   "start_seconds": 158,
+   "text": "Masło jest tak drogie, że na Słowacji przypinają do kostek zabezpieczenia jak do elektroniki."
+  },
+  {
+   "start_seconds": 762,
+   "text": "Czemu mam rację? To był dialog wewnętrzny, dialog w głowie."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "VAHPtrl-Zh8",
+ "title": "Dziś mamy 11 listopad, tak?",
+ "date": "2024-11-11",
+ "duration": 809,
+ "summary": "Odcinek nagrany 11 listopada: prowadzący komentują Marsz Niepodległości, zakaz noszenia broni w Warszawie i żartują o komendancie z głośnikiem. Potem przechodzą do polityków prawicy, Cejrowskiego, Brauna i krótkiego żartu o pogrzebie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "11 listopada i Marsz Niepodległości",
+   "summary_1_sentence": "Rozmawiają o fladze, o Marszu Niepodległości organizowanym przez Roberta Bąkiewicza oraz o starciach z policją.",
+   "tags": [
+    "11 listopada",
+    "marsz",
+    "bąkiewicz",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Granatnik udający głośnik i zakaz broni",
+   "summary_1_sentence": "Żartują o historii komendanta z granatnikiem i o tymczasowym zakazie noszenia broni w Warszawie.",
+   "tags": [
+    "granatnik",
+    "zakaz broni",
+    "szymczyk",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Tarczyński i kandydaci PiS",
+   "summary_1_sentence": "Komentują wystąpienie Dominika Tarczyńskiego i spekulują o kandydatach prawicy na prezydenta.",
+   "tags": [
+    "tarczyński",
+    "rachoń",
+    "kandydat",
+    "pis"
+   ]
+  },
+  {
+   "start_seconds": 405,
+   "title": "Jakim katolikiem jest Cejrowski",
+   "summary_1_sentence": "Zastanawiają się, jakim katolikiem jest Wojciech Cejrowski, który ma kłopot z ewangeliami.",
+   "tags": [
+    "katolicyzm",
+    "cejrowski",
+    "stawiszyński",
+    "ewangelie"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "Braun u Cejrowskiego i podanie ręki",
+   "summary_1_sentence": "Oglądają odwiedziny Grzegorza Brauna u Cejrowskiego i dyskutują o podawaniu ręki osobom o skrajnych poglądach.",
+   "tags": [
+    "braun",
+    "cejrowski",
+    "uścisk dłoni",
+    "poglądy"
+   ]
+  },
+  {
+   "start_seconds": 727,
+   "title": "Zakończenie i żart o Tusku",
+   "summary_1_sentence": "Kończą ostrzeżeniem przed granatnikami i żartem, że lepiej mieszkać w pół Tusku niż w całym Tusku.",
+   "tags": [
+    "żart",
+    "tusk",
+    "zakończenie",
+    "giertych"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Bąkiewicz",
+  "Jarosław Szymczyk",
+  "Dominik Tarczyński",
+  "Donald Trump",
+  "Michał Rachoń",
+  "Jarosław Kaczyński",
+  "Przemysław Czarnek",
+  "Miłosz Kłeczek",
+  "Tomasz Stawiszyński",
+  "Tomasz Terlikowski",
+  "Wojciech Cejrowski",
+  "Grzegorz Braun",
+  "Donald Tusk",
+  "Roman Giertych"
+ ],
+ "running_jokes": [
+  "Granatnik, który miał być głośnikiem",
+  "Lepiej mieszkać w pół Tusku niż w całym Tusku",
+  "\"Polak z Polski\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 154,
+   "text": "To jest komendant, który wziął granatnik normalnie w swoim gabinecie."
+  },
+  {
+   "start_seconds": 481,
+   "text": "Pierwszy raz się spotkałem z czymś takim, że ktoś jest katolikiem i ma problem z ewangeliami."
+  },
+  {
+   "start_seconds": 727,
+   "text": "Lepiej mieszkać w pół Tusku niż w całym Tusku."
+  }
+ ]
+}

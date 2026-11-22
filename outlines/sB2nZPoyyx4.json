@@ -1,0 +1,130 @@
+{
+ "id": "sB2nZPoyyx4",
+ "title": "Dlaczego nie czytamy książek?",
+ "date": "2026-10-21",
+ "duration": 960,
+ "summary": "Prowadzący rozmawiają o czytaniu książek: Karol odkrył, że wystarczy sięgać po tematy, które naprawdę go interesują. W odcinku wraca też afera wokół odrzuconych pytań do Olgi Tokarczuk, które przygotował dziennikarz Rzeczpospolitej. Na koniec padają uwagi o twardych oprawach, cenach książki „Lekko Stronniczy” na Allegro i o newsletterze Prawa i Sprawiedliwości.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Koszulka, Igor Herbut i trik na czytanie",
+   "summary_1_sentence": "Luźna rozmowa o koszulkach i nowej płycie Igora Herbuta, a potem Karol opowiada o swoim sposobie na czytanie książek.",
+   "tags": [
+    "igor herbut",
+    "czytanie",
+    "steve jobs",
+    "książki"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Zaproszenia od Igora i zasady mam",
+   "summary_1_sentence": "Żartują o tym, że Igor przestał ich zapraszać na koncerty, i o różnych zasadach wyniesionych od mam.",
+   "tags": [
+    "koncert",
+    "mamy",
+    "zupy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Tokarczuk i wywiad w Rzeczpospolitej",
+   "summary_1_sentence": "Karol opisuje, jak dziennikarz Adam Pantak nie dostał wywiadu mailowego z Olgą Tokarczuk, bo wydawnictwo uznało jego pytania za zbyt konfrontacyjne.",
+   "tags": [
+    "olga tokarczuk",
+    "rzeczpospolita",
+    "wywiad",
+    "wydawnictwo",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Urodziny 15 października",
+   "summary_1_sentence": "Włodek odkrywa, że dzieli urodziny z Nietzschem i Foucaultem.",
+   "tags": [
+    "urodziny",
+    "nietzsche",
+    "foucault",
+    "filozofia"
+   ]
+  },
+  {
+   "start_seconds": 319,
+   "title": "Ocena pytań i zachowania wydawnictwa",
+   "summary_1_sentence": "Omawiają same pytania, ograniczenia wywiadu mailowego i to, czy większą aferą jest tekst dziennikarza, czy reakcja wydawnictwa.",
+   "tags": [
+    "tokarczuk",
+    "dziennikarstwo",
+    "nobel",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 502,
+   "title": "Jak wrócić do czytania",
+   "summary_1_sentence": "Na podstawie danych Biblioteki Narodowej radzą, by szukać książek po temacie, odkładać te, które nie wciągają, i zaczynać od krótkich.",
+   "tags": [
+    "czytelnictwo",
+    "biblioteka narodowa",
+    "porady",
+    "kindle",
+    "twarda oprawa"
+   ]
+  },
+  {
+   "start_seconds": 764,
+   "title": "Twarde oprawy i książka Lekko Stronniczy na Allegro",
+   "summary_1_sentence": "Narzekają na twarde oprawy i sprawdzają, za ile używane egzemplarze ich książki są wystawione w sieci.",
+   "tags": [
+    "książka",
+    "allegro",
+    "empik",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 894,
+   "title": "Newsletter Prawa i Sprawiedliwości",
+   "summary_1_sentence": "Prowadzący czytają mail z newslettera PiS, do którego ktoś ich zapisał, i żartują o ustaleniu sprawcy po IP.",
+   "tags": [
+    "pis",
+    "newsletter",
+    "żarty",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Igor Herbut",
+  "Olga Tokarczuk",
+  "Adam Pantak",
+  "Steve Jobs",
+  "Mark Twain",
+  "Friedrich Nietzsche",
+  "Michel Foucault",
+  "Michel Houellebecq",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Najlepsza zupa to zawsze zupa własnej mamy",
+  "Koszulka z napisem „Znam moje owce”",
+  "Karol prosi, żeby nie przerywać, a Włodek przerywa",
+  "Sprawdzanie sprawcy newslettera po IP"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 581,
+   "text": "Karol uważa, że ludzie mało inteligentni nie powinni czytać książek."
+  },
+  {
+   "start_seconds": 685,
+   "text": "Po prostu odkładasz i czytasz kolejną. I naprawdę tej książce nie będzie przykro."
+  },
+  {
+   "start_seconds": 738,
+   "text": "Nie potrzebujesz kolejnego urządzenia, żeby czytać książki."
+  }
+ ]
+}

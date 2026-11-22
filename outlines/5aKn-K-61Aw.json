@@ -1,0 +1,103 @@
+{
+ "id": "5aKn-K-61Aw",
+ "title": "W krzywym zwierciadle! - LS #355",
+ "date": "2012-07-06",
+ "duration": 446,
+ "summary": "Włodek żartuje z nieobecności Karola, a potem prowadzący dyskutują o tym, że program mógłby nazywać się \"W krzywym zwierciadle\". Rozmawiają o udziale Androida i iPhone'a w rynku, o nowym szefie McDonald's i o burgerach w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie",
+   "summary_1_sentence": "Żarty o tym, jak wygląda program z Włodkiem w roli Karola, i próby powitania widzów.",
+   "tags": [
+    "powitanie",
+    "żarty",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "W krzywym zwierciadle",
+   "summary_1_sentence": "Prowadzący zastanawiają się nad alternatywną nazwą programu i żartują z majsterkowania.",
+   "tags": [
+    "nazwa programu",
+    "majsterkowanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Spanie i wysypianie",
+   "summary_1_sentence": "Dowcipy o tym, że lepiej mówić \"śpię\" niż \"źle sypiam\", zwłaszcza w kontekście partnerki.",
+   "tags": [
+    "sen",
+    "język",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Android kontra iPhone",
+   "summary_1_sentence": "Rozmowa o raporcie o udziale systemów w rynku i o tym, że Android liczy się zbiorczo.",
+   "tags": [
+    "android",
+    "iphone",
+    "apple",
+    "rynek"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Nowy szef McDonald's",
+   "summary_1_sentence": "Don Thompson chce zmieniać menu, a prowadzący obawiają się o sos w Big Macu.",
+   "tags": [
+    "mcdonalds",
+    "big mac",
+    "zmiany",
+    "fast food"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Burgery w Polsce",
+   "summary_1_sentence": "Prowadzący polecają Burger Kinga, TGI Fridays i krakowską knajpę Lowe Krowe.",
+   "tags": [
+    "burgery",
+    "knajpy",
+    "kraków",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Krytyka restauracji",
+   "summary_1_sentence": "Rozmowa o tym, co wolno powiedzieć o restauracji, żeby nie zostać pozwanym.",
+   "tags": [
+    "restauracje",
+    "recenzje",
+    "pozew",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Don Thompson",
+  "Steve Jobs"
+ ],
+ "running_jokes": [
+  "Obrona firmy Apple przez Włodka",
+  "Gitara spadająca na głowę po wierceniu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Nasz program, gdyby nie nazywał się lekko stronniczy, powinien się nazywać W krzywym zwierciadle."
+  },
+  {
+   "start_seconds": 205,
+   "text": "Będę bronił firmy Apple, aż umrę."
+  }
+ ]
+}

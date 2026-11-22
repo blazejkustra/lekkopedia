@@ -1,0 +1,101 @@
+{
+ "id": "NGlgYRHIHUA",
+ "title": "Górale idą na wojnę z Uberem",
+ "date": "2025-02-11",
+ "duration": 930,
+ "summary": "Prowadzący opisują konflikt zakopiańskich taksówkarzy z kierowcami Ubera oraz dyskutują o monopolach i aplikacjach. Dalej komentują ceny w luksusowej kawiarni w Zakopanem, czytają maile o pizzy i opowiadają o prezentacji odkurzacza f600. Odcinek kończy się zapowiedzią tekstu o Adamie Szustaku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Górale kontra Uber w Zakopanem",
+   "summary_1_sentence": "W Zakopanem taksówkarze i kierowcy Ubera toczą spór, w którym dochodzi do kradzieży tablic i przebijania opon.",
+   "tags": [
+    "zakopane",
+    "uber",
+    "taksówkarze",
+    "konflikt"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Monopol taksówek a aplikacje",
+   "summary_1_sentence": "Prowadzący argumentują, że w mieście turystycznym aplikacje obniżają ceny, a taksówkarze powinni też zacząć z nich korzystać.",
+   "tags": [
+    "monopol",
+    "aplikacje",
+    "bolt",
+    "ceny",
+    "turystyka"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Drogie kawiarnie w Zakopanem",
+   "summary_1_sentence": "Tiktokerka Aga testuje zapłaciła 35 zł za kawę i kilkadziesiąt złotych za desery, a prowadzący komentują cenę i obsługę.",
+   "tags": [
+    "zakopane",
+    "kawiarnia",
+    "ceny",
+    "tiktok",
+    "obsługa"
+   ]
+  },
+  {
+   "start_seconds": 656,
+   "title": "Mail o pizzy i dopłatach",
+   "summary_1_sentence": "Widz Grzegorz pisze o wrocławskiej pizzerii, w której trzeba dopłacać za sos, nawiązując do wcześniejszego tematu pizzy hawajskiej.",
+   "tags": [
+    "pizza",
+    "maile",
+    "wrocław",
+    "dopłaty"
+   ]
+  },
+  {
+   "start_seconds": 714,
+   "title": "Odkurzacz f600 i prezentacje",
+   "summary_1_sentence": "Włodek ogłasza premierę f600, a prowadzący żartują o pokazach odkurzaczy w domach i o tym, czy to odkurzacz czy mop.",
+   "tags": [
+    "f600",
+    "odkurzacz",
+    "prezentacja",
+    "żarty",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 873,
+   "title": "Zapowiedź odcinka o Szustaku",
+   "summary_1_sentence": "Prowadzący zapowiadają jutrzejszy odcinek o ojcu Adamie Szustaku i tekście w Tygodniku Powszechnym.",
+   "tags": [
+    "zapowiedź",
+    "szustak",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Aga testuje",
+  "Grzegorz",
+  "Adam Szustak"
+ ],
+ "running_jokes": [
+  "Górale z ciupagą idą na wojnę",
+  "f600 już jest w sprzedaży",
+  "Kawa za 35 zł i 10 kg karpia za 300 zł"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Zanim wsiądę do auta, sprawdzam, czy odpali i czy ktoś mi nie ukradł rejestracji."
+  },
+  {
+   "start_seconds": 420,
+   "text": "Za samą kawę musiała zapłacić 35 zł."
+  },
+  {
+   "start_seconds": 714,
+   "text": "F600 już jest w sprzedaży, wielka niespodzianka."
+  }
+ ]
+}

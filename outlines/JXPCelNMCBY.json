@@ -1,0 +1,93 @@
+{
+ "id": "JXPCelNMCBY",
+ "title": "Uważajcie, co kupujecie w necie - Lekko Stronniczy 1509",
+ "date": "2021-07-15",
+ "duration": 1052,
+ "summary": "Odcinek 1509 zaczyna się od reklam lokalizowanych na banerach podczas meczów i od zabawki z Tajwanu. Dalej prowadzący komentują pomysł sprawdzania, jak często politycy zerkają w smartfony na sali sejmowej, a potem wspominają o badaniu ścieków pod kątem narkotyków w europejskich miastach. Całość kończy mail od widzki ze snem o pogrzebie Karola.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Lokalizowane reklamy na banerach",
+   "summary_1_sentence": "Prowadzący zastanawiają się, jak to możliwe, że na bandach przy boisku widzowie w różnych krajach widzą różne reklamy.",
+   "tags": [
+    "reklama",
+    "piłka nożna",
+    "technologia",
+    "banery"
+   ]
+  },
+  {
+   "start_seconds": 173,
+   "title": "Tańcząca zabawka z Tajwanu",
+   "summary_1_sentence": "Rozmowa o niecodziennej zabawce z Tajwanu, która wzbudza zdziwienie prowadzących.",
+   "tags": [
+    "zabawki",
+    "tajwan",
+    "ciekawostki"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Politycy i smartfony na sali sejmowej",
+   "summary_1_sentence": "Omawiają pomysł systemu sprawdzającego, ile czasu posłowie spędzają z telefonem podczas posiedzeń, i dyskutują, czy telefon w czasie pracy to zawsze brak pracy.",
+   "tags": [
+    "politycy",
+    "sejm",
+    "smartfony",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 556,
+   "title": "Lokalna zabawa poszukiwawcza w małych miastach",
+   "summary_1_sentence": "Omawiają lokalną zabawę z poszukiwaniem miejsc, o której pisze prasa regionalna, i żartują o inicjatywach w małych miastach.",
+   "tags": [
+    "zabawa",
+    "małe miasta",
+    "internet",
+    "lokalne"
+   ]
+  },
+  {
+   "start_seconds": 703,
+   "title": "Narkotyki w ściekach europejskich miast",
+   "summary_1_sentence": "Rozmowa o badaniu ścieków w europejskich miastach, w tym w Krakowie i Warszawie, oraz o zmianach w spożyciu narkotyków.",
+   "tags": [
+    "narkotyki",
+    "ścieki",
+    "badania",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 812,
+   "title": "Mail od widzki o śnie z pogrzebem",
+   "summary_1_sentence": "Prowadzący czytają mail od widzki, której przyśnił się pogrzeb Karola z karawanem marki BMW, i żartują z jej opisu.",
+   "tags": [
+    "mail od widza",
+    "sen",
+    "pogrzeb",
+    "bmw"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jan Paweł II"
+ ],
+ "running_jokes": [
+  "Żarty z mailów od widzów, tym razem o śnie z pogrzebem Karola",
+  "Zapowiedź adresu mailowego z hasłem \"zapytaj lekko stronniczych\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 784,
+   "text": "Narkotyki są złe, pamiętajcie o tym."
+  },
+  {
+   "start_seconds": 994,
+   "text": "Pamiętajcie, że jeżeli umierać, to najlepiej po weekendzie albo przed weekendem."
+  }
+ ]
+}

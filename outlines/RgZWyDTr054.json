@@ -1,0 +1,75 @@
+{
+ "id": "RgZWyDTr054",
+ "title": "Trucizna! - LS #194",
+ "date": "2011-11-24",
+ "duration": 355,
+ "summary": "Czwartkowy odcinek zaczyna się od dwóch pań Kasi pod rząd. Prowadzący rozprawiają o rzekomo szkodliwej herbacie z cytryną, o błędnie naliczanych odsłonach w Naszej Klasie i na koniec o mailu o linkach do ich strony.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dwie panie Kasie",
+   "summary_1_sentence": "Program otwierają dwie panie Kasie, a grupa na Facebooku brzmi pozytywnie, bo życie jest piękne przy dobrze dobranych środkach antydepresyjnych.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "facebook",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Herbata z cytryną i Alzheimer",
+   "summary_1_sentence": "Włodek przekonuje, że herbata z cytryną tworzy cytrynian glinu, a Karol żartuje, że latanie samolotem może powodować ciążę.",
+   "tags": [
+    "herbata",
+    "cytryna",
+    "alzheimer",
+    "teorie spiskowe"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Błąd w statystykach Naszej Klasy",
+   "summary_1_sentence": "Nasza Klasa liczy samo zobaczenie miniaturki jako odsłonę zdjęcia, a prowadzący parodiują rzecznika serwisu.",
+   "tags": [
+    "nasza klasa",
+    "statystyki",
+    "odsłony",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Linki do własnej strony",
+   "summary_1_sentence": "Odpowiadają na mail pytający, czy podawanie linków do własnej strony to sztuczne nabijanie odsłon, i żartują o niewidzialnych reklamach.",
+   "tags": [
+    "maile",
+    "reklamy",
+    "odsłony",
+    "google"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "pan Makowicz"
+ ],
+ "running_jokes": [
+  "pani Kasia numer jeden i dwa",
+  "Proszę pana",
+  "żarty o teoriach spiskowych",
+  "reklamy Google Invisible Ads"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 158,
+   "text": "Latanie samolotem powoduje ciążę."
+  },
+  {
+   "start_seconds": 262,
+   "text": "Oczywiście, że nie usunęliśmy tego błędu, ponieważ nie wiedzielibyśmy, że taki błąd istnieje."
+  }
+ ]
+}

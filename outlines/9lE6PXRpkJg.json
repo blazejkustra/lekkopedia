@@ -1,0 +1,96 @@
+{
+ "id": "9lE6PXRpkJg",
+ "title": "Buble z internetu - LS #535",
+ "date": "2013-03-15",
+ "duration": 446,
+ "summary": "Piątkowy odcinek o bublach kupowanych w internecie, w którym prowadzą dyskusję o prawach konsumenta, PayPalu i tanich tabletach. Na koniec wspominają, że restauracja Amaro w Warszawie dostała pierwszą w Polsce gwiazdkę Michelin, i żartują o restauracji Borysa Szyca.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i puchar suchar",
+   "summary_1_sentence": "Prowadzący witają się, a Włodek żartuje z bubli, nawiązując do Michaela Bublé.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "michael bublé",
+    "buble"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Bubel z internetu",
+   "summary_1_sentence": "Parlament Europejski chce ułatwić dochodzenie roszczeń za zakupy online, a prowadzący zastanawiają się, co liczy się jako bubel.",
+   "tags": [
+    "buble",
+    "internet",
+    "prawo",
+    "parlament europejski"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "PayPal i porysowany laptop",
+   "summary_1_sentence": "Włodek opowiada, jak PayPal zwrócił mu pieniądze za porysowanego laptopa z zagranicy.",
+   "tags": [
+    "paypal",
+    "laptop",
+    "zakupy",
+    "zwrot"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Tablet za 170 zł",
+   "summary_1_sentence": "Karol i Włodek odgrywają scenkę w sklepie i porównują tanie tablety z gazetki Carrefoura.",
+   "tags": [
+    "tablet",
+    "android",
+    "carrefour",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Gwiazdka Michelin dla Amaro",
+   "summary_1_sentence": "Restauracja Amaro w Warszawie dostała pierwszą w Polsce gwiazdkę Michelin.",
+   "tags": [
+    "amaro",
+    "michelin",
+    "restauracje",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Restauracja Borysa Szyca",
+   "summary_1_sentence": "Włodek informuje o restauracji Borysa Szyca i żartują o ewentualnej roli w Kazie 2.",
+   "tags": [
+    "borys szyc",
+    "restauracja",
+    "kaz",
+    "aktorzy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michael Bublé",
+  "Borys Szyc",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Bubel kontra Bublé",
+  "Puchar suchar",
+  "Cegła zamiast iPhone'a"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Dzisiaj o bublach, ale to był do pewnego dnia. Oddam ci mój puchar suchar."
+  },
+  {
+   "start_seconds": 77,
+   "text": "Chciałem kupić iPada, a przychodzi mi podróbka. Czy kupiłem iPhone'a, a przychodzi cegła?"
+  }
+ ]
+}

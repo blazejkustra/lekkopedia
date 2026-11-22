@@ -1,0 +1,81 @@
+{
+ "id": "pHdoPvDMkeQ",
+ "title": "Ładni studenci mają łatwiej - LS #786",
+ "date": "2014-03-03",
+ "duration": 270,
+ "summary": "Po rozdaniu Oscarów prowadzący żartują z Leonardo DiCaprio i teleturnieju z Tomaszem Kammelem. Główny temat to Uniwersytet Techniczno-Humanistyczny w Radomiu, który chciał przyznawać indeksy za urodę, oraz pytanie, czy ładniejsi mają łatwiej w życiu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Oscary i Leonardo DiCaprio",
+   "summary_1_sentence": "Żartobliwe gratulacje dla zwycięzców i współczucie dla Leonarda DiCaprio.",
+   "tags": [
+    "oscary",
+    "dicaprio",
+    "film",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Teleturniej Kammela",
+   "summary_1_sentence": "Pochwały teleturnieju prowadzonego przez Tomasza Kammela i Radosława Kotarskiego.",
+   "tags": [
+    "teleturniej",
+    "kammel",
+    "kotarski"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Indeksy za urodę w Radomiu",
+   "summary_1_sentence": "Licealiści z Radomia oburzeni pomysłem nagradzania indeksem za wygląd.",
+   "tags": [
+    "radom",
+    "indeks",
+    "uczelnia",
+    "uroda"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Radom i jego atrakcje",
+   "summary_1_sentence": "Żarty o skrócie UTH, Zbyszku i planowanym pomniku Saszy Grey.",
+   "tags": [
+    "radom",
+    "zbyszko",
+    "sasha grey",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Czy ładni mają łatwiej",
+   "summary_1_sentence": "Rozmowa o badaniach pokazujących, że atrakcyjni łatwiej zdobywają pracę i zarabiają więcej.",
+   "tags": [
+    "uroda",
+    "praca",
+    "badania",
+    "technikum"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Leonardo DiCaprio",
+  "Tomasz Kammel",
+  "Radosław Kotarski",
+  "Sasha Grey"
+ ],
+ "running_jokes": [
+  "Wędliny od Solidarności jako nagroda pocieszenia dla Leo",
+  "Kammel i ten drugi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 233,
+   "text": "Ja chcę kupić bułki, mam drożej."
+  }
+ ]
+}

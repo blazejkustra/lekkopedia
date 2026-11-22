@@ -1,0 +1,75 @@
+{
+ "id": "0Auv9T7iXCo",
+ "title": "Tatuaże - LS #641",
+ "date": "2013-08-12",
+ "duration": 260,
+ "summary": "Odcinek o krakowskim pracowniku muzeum, któremu współpracownicy wysłali anonimowy list z zarzutami o tatuaże. Prowadzący kpią z uprzedzeń wobec tatuaży, ironizują na temat satanistycznego tuszu i zastanawiają się, w jakich zawodach tatuaże są akceptowane.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź kontrowersji",
+   "summary_1_sentence": "Prowadzący z ironią zapowiadają krakowski skandal tygodnia.",
+   "tags": [
+    "intro",
+    "ironia",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "List przeciw pracownikowi muzeum",
+   "summary_1_sentence": "Siedemnastu pracowników anonimowo napisało list kwestionujący kompetencje kolegi z tatuażami.",
+   "tags": [
+    "muzeum",
+    "list",
+    "tatuaże",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Tatuaż ważniejszy od kompetencji",
+   "summary_1_sentence": "Ironiczne porównanie do mechanika i fryzjera, od których liczy się brak tatuażu.",
+   "tags": [
+    "praca",
+    "kompetencje",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Satanistyczny tusz",
+   "summary_1_sentence": "Parodia fragmentu listu twierdzącego, że tusz jest poświęcany szatanowi i przechodzi do krwi.",
+   "tags": [
+    "szatan",
+    "parodia",
+    "list"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Zawody bez tatuaży",
+   "summary_1_sentence": "Rozmowa o lekarzach i adwokatach oraz o tatuażach w mniej widocznych miejscach.",
+   "tags": [
+    "zawody",
+    "adwokat",
+    "lekarz",
+    "zwyczaj"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "tusz poświęcany szatanowi",
+  "sprawa spadkowa u adwokata z tatuażem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 129,
+   "text": "Ten tusz jest wcześniej poświęcany ku czci szatana, wsiąka w krew i przechodzi do mózgu."
+  }
+ ]
+}

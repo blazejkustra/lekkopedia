@@ -1,0 +1,96 @@
+{
+ "id": "F1adAP-9tzQ",
+ "title": "Kuternoga - LS #172",
+ "date": "2011-10-25",
+ "duration": 384,
+ "summary": "Karol oficjalnie oświadcza, że ma złamaną nogę, a odcinek w dużej części poświęcony jest wizycie w szpitalu i polskim kolejkom. Prowadzący rozmawiają też o nadmiarze stomatologów w Polsce i strachu przed dentystą. Pojawia się informacja o problemach z fanpage'em na Facebooku i o przesunięciu piwa w Częstochowie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Oświadczenie Kuternogi",
+   "summary_1_sentence": "Karol dementuje plotki o kolanie, a Włodek żartuje, że zespół nazywa się teraz Kuternoga.",
+   "tags": [
+    "noga",
+    "gips",
+    "oświadczenie",
+    "kuternoga"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Stomatolodzy w Polsce",
+   "summary_1_sentence": "Prowadzący komentują, że w Polsce jest najwięcej stomatologów w Europie na tysiąc mieszkańców.",
+   "tags": [
+    "stomatologia",
+    "dentysta",
+    "statystyki",
+    "służba zdrowia"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Strach przed dentystą",
+   "summary_1_sentence": "Wspominają gorsze doświadczenia z dentystami i spekulują, że na stomatologię łatwiej się dostać niż na medycynę.",
+   "tags": [
+    "dentysta",
+    "strach",
+    "studia",
+    "medycyna"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Fanpage na Facebooku nie działa",
+   "summary_1_sentence": "Widzowie proszeni są o wypełnienie formularza kontaktowego, bo fanpage jest niewidoczny dla części użytkowników.",
+   "tags": [
+    "facebook",
+    "fanpage",
+    "awaria",
+    "apel"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Karol w szpitalu",
+   "summary_1_sentence": "Karol opowiada o rentgenie na płytce, kolejkach i wizycie w szpitalu na wózku.",
+   "tags": [
+    "szpital",
+    "kolejki",
+    "rentgen",
+    "noga"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Piwo w Częstochowie i piłkarskie żarty",
+   "summary_1_sentence": "Piwo lekko stronnicze przesunięte na listopad, a odcinek kończy skecz o piłkarzu z kontuzją.",
+   "tags": [
+    "Częstochowa",
+    "piwo",
+    "piłka nożna",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Aleksandra",
+  "Przemek"
+ ],
+ "running_jokes": [
+  "Kuternoga",
+  "Pozdrowienia dla pań ze szpitala",
+  "Skecze piłkarskie o kontuzji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Moja noga ma się dobrze i zawsze była taka w gipsie."
+  },
+  {
+   "start_seconds": 313,
+   "text": "Jak na służbę zdrowia, to w życiu się tak nie uśmiałem."
+  }
+ ]
+}

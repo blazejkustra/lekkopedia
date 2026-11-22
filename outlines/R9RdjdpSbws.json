@@ -1,0 +1,122 @@
+{
+ "id": "R9RdjdpSbws",
+ "title": "Był Taniec z Gwiazdami, pora na teatr",
+ "date": "2025-11-10",
+ "duration": 1084,
+ "summary": "Prowadzący komentarzem do zwycięstwa Zohrana Mamdaniego w Nowym Jorku i tweetów Tomasza Lisa, a potem przechodzą do darmowej energii w Australii i ujemnych cen prądu w Holandii. Przez cały odcinek towarzyszy im wiercenie sąsiadów. Druga połowa to sprostowanie w sprawie Rogacewicza i Kaczorowskiej, ich spektakl oraz opinia o filmie Dom dobry Wojciecha Smarzowskiego.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Update, remont i sąsiedzi",
+   "summary_1_sentence": "Wstęp z aktualizacją kamery, remontem i pierwszym wierceniem sąsiadów.",
+   "tags": [
+    "wstęp",
+    "remont",
+    "sąsiedzi",
+    "kamera"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Mamdani burmistrzem Nowego Jorku",
+   "summary_1_sentence": "Żarty o komunizmie w Nowym Jorku, tweety Tomasza Lisa i pytania do AI, czy mieszkańcom coś grozi.",
+   "tags": [
+    "mamdani",
+    "nowy jork",
+    "tomasz lis",
+    "komunizm",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Darmowa energia w Australii i Holandii",
+   "summary_1_sentence": "Omówienie darmowego prądu w Australii w dzień i ujemnych cen dla prosumentów w Holandii.",
+   "tags": [
+    "energia",
+    "australia",
+    "holandia",
+    "fotowoltaika"
+   ]
+  },
+  {
+   "start_seconds": 414,
+   "title": "Wyjazd do Gdańska i festiwal",
+   "summary_1_sentence": "Rozmowa o sobotnim wyjeździe na festiwal Inside Seaside i o dawnych panelach o YouTubie.",
+   "tags": [
+    "gdańsk",
+    "festiwal",
+    "youtube",
+    "prywatnie"
+   ]
+  },
+  {
+   "start_seconds": 467,
+   "title": "Sprostowanie o Rogacewiczu i Kaczorowskiej",
+   "summary_1_sentence": "Prowadzący czytają sprostowanie widza i komentarze o związku Rogacewicza i Kaczorowskiej.",
+   "tags": [
+    "rogacewicz",
+    "kaczorowska",
+    "sprostowanie",
+    "plotki"
+   ]
+  },
+  {
+   "start_seconds": 545,
+   "title": "Spektakl 7 i ceny biletów",
+   "summary_1_sentence": "Dyskusja o spektaklu o wolności w Garnizonie Sztuki, cenach biletów i Radku Kotarskim.",
+   "tags": [
+    "teatr",
+    "spektakl",
+    "bilety",
+    "kotarski"
+   ]
+  },
+  {
+   "start_seconds": 778,
+   "title": "Dom dobry Smarzowskiego",
+   "summary_1_sentence": "Włodek poleca nowy film Wojciecha Smarzowskiego o przemocy domowej i rozmawia z Karolem o jego odbiorze.",
+   "tags": [
+    "film",
+    "smarzowski",
+    "przemoc domowa",
+    "kino"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zohran Mamdani",
+  "Donald Trump",
+  "Tomasz Lis",
+  "Osama bin Laden",
+  "Agnieszka Kaczorowska",
+  "Marcin Rogacewicz",
+  "Kuba Wojewódzki",
+  "Radek Kotarski",
+  "Wojciech Smarzowski",
+  "Agata Turkot",
+  "David Fincher"
+ ],
+ "running_jokes": [
+  "Czy panowie muszą tak napierdalać? (wiercenie sąsiadów)",
+  "Pytanie AI o skalę komunizmu",
+  "Tomasz Lis i jego tweety",
+  "Bo musi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 35,
+   "text": "Czy panowie muszą tak napierdalać?"
+  },
+  {
+   "start_seconds": 218,
+   "text": "Gdyby nie internet, nigdy bym nie wiedział, że na świecie jest tylu kretynów."
+  },
+  {
+   "start_seconds": 1040,
+   "text": "Bo musi. Czasami człowiek musi, inaczej się udusi."
+  }
+ ]
+}

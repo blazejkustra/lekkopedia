@@ -1,0 +1,135 @@
+{
+ "id": "iI22J8HAv6Y",
+ "title": "Reddit i akcje Gamestop. Kto tu jest Robin Hoodem? - Lekko Stronniczy 1391",
+ "date": "2021-02-01",
+ "duration": 1043,
+ "summary": "Prowadzący tłumaczą historię akcji GameStop, windowanych przez użytkowników Reddita wbrew funduszom hedgingowym grającym na spadek. Omawiają pozycję funduszy, decyzję aplikacji Robinhood o zablokowaniu kupowania akcji i pytanie, czy wolny rynek faktycznie istnieje. Pod koniec Włodek opowiada o własnych doświadczeniach z kupowaniem akcji i dźwignią.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i problemy z mikrofonem",
+   "summary_1_sentence": "Początek odcinka jest chaotyczny i dotyczy sprzętu oraz mikrofonu użytego w poprzednim tygodniu.",
+   "tags": [
+    "wstęp",
+    "mikrofon",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 94,
+   "title": "GameStop i społeczność z Reddita",
+   "summary_1_sentence": "Wyjaśniają, że grupa inwestorów z Reddita zaczęła masowo kupować akcje GameStop, firmy kojarzonej ze sklepami z grami.",
+   "tags": [
+    "gamestop",
+    "reddit",
+    "akcje",
+    "inwestowanie"
+   ]
+  },
+  {
+   "start_seconds": 151,
+   "title": "Fundusze grają na spadek",
+   "summary_1_sentence": "Opisują, jak duże fundusze obstawiały przeciwko GameStop i na czym polega krótka sprzedaż.",
+   "tags": [
+    "fundusze",
+    "krótka sprzedaż",
+    "rynek",
+    "ryzyko"
+   ]
+  },
+  {
+   "start_seconds": 202,
+   "title": "Michael Burry i wzrost kursu",
+   "summary_1_sentence": "Wspominają inwestora znanego z zakładu przeciw rynkowi nieruchomości w USA, który miał akcje GameStop i zyskał na wzroście kursu.",
+   "tags": [
+    "burry",
+    "akcje",
+    "wzrost",
+    "fundusz"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Dawid kontra Goliat",
+   "summary_1_sentence": "Przedstawiają walkę inwestorów detalicznych z funduszami hedgingowymi jako starcie Dawida z Goliatem.",
+   "tags": [
+    "fundusze hedgingowe",
+    "dawid i goliat",
+    "spekulacja",
+    "inwestorzy"
+   ]
+  },
+  {
+   "start_seconds": 387,
+   "title": "Robinhood blokuje kupowanie",
+   "summary_1_sentence": "Omawiają decyzję aplikacji Robinhood o zablokowaniu zakupów akcji GameStop i oskarżenia o uleganie presji funduszy.",
+   "tags": [
+    "robinhood",
+    "blokada",
+    "aplikacja",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 440,
+   "title": "Wolny rynek i regulacje",
+   "summary_1_sentence": "Dyskutują, czy to, co się stało, pokazuje, że wolny rynek nie działa tak, jak się deklaruje, i jaką rolę grają lobby i regulacje.",
+   "tags": [
+    "wolny rynek",
+    "regulacje",
+    "lobby",
+    "liberalizm"
+   ]
+  },
+  {
+   "start_seconds": 747,
+   "title": "Wątek reprywatyzacji w Warszawie",
+   "summary_1_sentence": "Wątek skacze do reprywatyzacji kamienic w Warszawie i nieuregulowanych roszczeń właścicieli.",
+   "tags": [
+    "reprywatyzacja",
+    "warszawa",
+    "kamienice",
+    "teorie spiskowe"
+   ]
+  },
+  {
+   "start_seconds": 827,
+   "title": "Własne doświadczenia z akcjami",
+   "summary_1_sentence": "Włodek opowiada o swoich doświadczeniach z kupowaniem akcji i porównuje inwestowanie z hazardem.",
+   "tags": [
+    "inwestowanie",
+    "hazard",
+    "doświadczenie",
+    "akcje"
+   ]
+  },
+  {
+   "start_seconds": 919,
+   "title": "Dźwignia finansowa i stop loss",
+   "summary_1_sentence": "Tłumaczą działanie dźwigni i mechanizmu stop loss oraz to, jak drobne wahania kursu mogą wyrzucić małego gracza z rynku.",
+   "tags": [
+    "dźwignia",
+    "stop loss",
+    "kurs",
+    "ryzyko"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michael Burry",
+  "Maciej Bochniak",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 336,
+   "text": "Zrobiła się taka walka Goliata z Dawidem."
+  },
+  {
+   "start_seconds": 414,
+   "text": "Robin Hood zablokował możliwość kupowania akcji."
+  }
+ ]
+}

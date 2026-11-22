@@ -1,0 +1,92 @@
+{
+ "id": "GUxXDZ-SHxA",
+ "title": "Gracze - LS #813",
+ "date": "2014-04-09",
+ "duration": 276,
+ "summary": "Włodek zaczyna od kooperatyw spożywczych, a główny temat to granie w gry i e-sport, który ogląda miliony widzów. Prowadzący wspominają własne granie, mówią o zarabianiu na grach i parodiują Teleexpress.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kooperatywa spożywcza",
+   "summary_1_sentence": "Włodek zachwala kooperatywy spożywcze, w których ludzie kupują bezpośrednio od dostawców.",
+   "tags": [
+    "kooperatywa",
+    "jedzenie",
+    "buraki",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "E-sport i oglądalność gier",
+   "summary_1_sentence": "Porównują oglądalność League of Legends z baseballem i rozważają, czy e-sport to sport.",
+   "tags": [
+    "e-sport",
+    "league of legends",
+    "twitch",
+    "oglądalność"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Polscy gracze na YouTubie",
+   "summary_1_sentence": "Wymieniają polskich twórców grających na YouTubie i Twitchu oraz graczki.",
+   "tags": [
+    "youtube",
+    "twitch",
+    "gracze",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Młodość przed komputerem",
+   "summary_1_sentence": "Włodek wspomina granie w Quake'a i konfigurację klawiszy.",
+   "tags": [
+    "quake",
+    "konfig",
+    "gry",
+    "młodość"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Zarabianie na graniu",
+   "summary_1_sentence": "Mówią o ludziach, którzy żyją ze sprzedaży przedmiotów z gier, i o graczu w rajdach po symulatorach.",
+   "tags": [
+    "zarobki",
+    "gry",
+    "symulatory",
+    "rajdy"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Parodia Teleexpressu",
+   "summary_1_sentence": "Karol w roli Macieja Orłosia prezentuje temat e-sportu jak w wiadomościach dla młodzieży.",
+   "tags": [
+    "teleexpress",
+    "parodia",
+    "e-sport",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Gonciarz",
+  "Rezi",
+  "Maciej Orłoś",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Włodek jako Pro Gamer i jego konfig do Quake'a",
+  "Włodek jako burak"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Mówi się, że jesteś tym, co jesz, więc jestem burakiem."
+  }
+ ]
+}

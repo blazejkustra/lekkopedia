@@ -1,0 +1,79 @@
+{
+ "id": "9MmPA6KCRZA",
+ "title": "Erekcja promująca Warszawę - LS #203",
+ "date": "2011-12-07",
+ "duration": 331,
+ "summary": "Odcinek zaczyna się żartami o SMS-ach od facetów, a głównym tematem jest drogi spot promujący Warszawę przed Euro 2012. Dalej prowadzący rozmawiają o Davidzie Fincherze i „Millennium”, a kończą mailem widza o kabaretach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie",
+   "summary_1_sentence": "Karol i Włodek witają widzów, a Włodek żartuje o swoim sposobie pisania SMS-ów.",
+   "tags": [
+    "intro",
+    "sms",
+    "grupa na facebooku"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Spot promujący Warszawę",
+   "summary_1_sentence": "Krytyka filmu za pół miliona złotych z mężczyzną z poranną erekcją biegnącym za blondynką.",
+   "tags": [
+    "warszawa",
+    "euro 2012",
+    "promocja",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "David Fincher i „Millennium”",
+   "summary_1_sentence": "Prowadzący rozmawiają o „Social Network”, „Siedem” i nowej adaptacji Stiega Larssona.",
+   "tags": [
+    "fincher",
+    "film",
+    "millennium",
+    "social network"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Kabarety",
+   "summary_1_sentence": "Mail Tomka o kabaretach i ocena, które prowadzący lubią, a których nie.",
+   "tags": [
+    "kabaret",
+    "humor",
+    "koń polski",
+    "bałtroczyk"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Pożegnanie",
+   "summary_1_sentence": "Krótkie zakończenie z życzeniami świątecznymi.",
+   "tags": [
+    "outro",
+    "święta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Pani Kasia",
+  "David Fincher",
+  "Stieg Larsson",
+  "Piotr Bałtroczyk"
+ ],
+ "running_jokes": [
+  "Włodek zawsze pisze SMS-y z kropką",
+  "Social Network"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 55,
+   "text": "Włodek zawsze pisze z kropką, choćby był najbardziej szczęśliwym człowiekiem na świecie."
+  }
+ ]
+}

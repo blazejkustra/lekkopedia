@@ -1,0 +1,92 @@
+{
+ "id": "Gp0syczEOJc",
+ "title": "Alfą Romeo po świecie",
+ "date": "2026-02-03",
+ "duration": 967,
+ "summary": "Włodek jest nadal chory, więc prowadzący zaczynają od nowego wirusa Nipah i rozważają, czy choroba trwa cały tydzień. Potem czytają zmyślony mail o Alfie Romeo, wracają do historii o knajpie w hotelu Puro w Krakowie, omawiają telewizory na abonament LG i słownik PWN.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Włodek wciąż chory",
+   "summary_1_sentence": "Prowadzący żartują, że z powodu sposobu produkcji programu Włodek będzie chory przez cały tydzień.",
+   "tags": [
+    "choroba",
+    "wstęp",
+    "żarty",
+    "l4"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Wirus Nipah",
+   "summary_1_sentence": "Omawiają wirusa Nipah z Indii, jego przenoszenie przez nietoperze i brak szczepionki.",
+   "tags": [
+    "nipah",
+    "wirus",
+    "indie",
+    "pandemia"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Zmyślony mail o Alfie Romeo",
+   "summary_1_sentence": "Czytają mail Matiego pod pseudonimem Piotr o rzekomo bezawaryjnej Alfie Romeo i żartują z awaryjności marki.",
+   "tags": [
+    "alfa romeo",
+    "mati",
+    "mail",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 479,
+   "title": "Hotel Puro i historia z knajpy",
+   "summary_1_sentence": "Próbują ustalić, kto opowiadał historię o winie w krakowskiej knajpie, po tym jak hotel Puro zostawił Karolowi karteczkę z pozdrowieniami.",
+   "tags": [
+    "puro",
+    "kraków",
+    "hotel",
+    "wino"
+   ]
+  },
+  {
+   "start_seconds": 741,
+   "title": "Telewizory LG na abonament",
+   "summary_1_sentence": "Omawiają wynajem telewizorów LG w Wielkiej Brytanii i opłacalność abonamentu.",
+   "tags": [
+    "lg",
+    "telewizory",
+    "abonament",
+    "rent"
+   ]
+  },
+  {
+   "start_seconds": 889,
+   "title": "Słownik PWN i zakończenie",
+   "summary_1_sentence": "Żartują z najczęściej wyszukiwanych słów w słowniku PWN i żegnają widzów.",
+   "tags": [
+    "pwn",
+    "słownik",
+    "ortografia",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Robert Makłowicz"
+ ],
+ "running_jokes": [
+  "Mati wysyłający zmyślone maile pod pseudonimem",
+  "Alfa Romeo jako piękna, ale awaryjna Weronika",
+  "Włodek twierdzący, że będzie chory przez cały tydzień nagrań"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 322,
+   "text": "Alfy są jak taka ładna Weronika, a potem okazuje się, że zrobi ci z życia piekło."
+  }
+ ]
+}

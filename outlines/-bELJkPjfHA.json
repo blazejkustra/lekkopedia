@@ -1,0 +1,101 @@
+{
+ "id": "-bELJkPjfHA",
+ "title": "I co teraz?",
+ "date": "2015-02-04",
+ "duration": 282,
+ "summary": "Włodek i Karol wyjaśniają, co dzieje się po zakończeniu Lekko Stronniczych: dzielą kanały, konta w mediach społecznościowych i zapowiadają osobne programy. Włodek chce robić pranki, a Karol planuje większy projekt na połowę roku.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Czy LS wraca",
+   "summary_1_sentence": "Prowadzący żartują o tym, czy widzowie uwierzyli w koniec programu.",
+   "tags": [
+    "ls",
+    "koniec programu",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Drugą stronę śmierci",
+   "summary_1_sentence": "Zapowiedź filmiku o tym, co czeka po drugiej stronie, i wspomnienie wizyty u Łukasza Jakubiaka.",
+   "tags": [
+    "jakubiak",
+    "zapowiedź",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Podział kanałów",
+   "summary_1_sentence": "Ustalają, kto dostaje YouTube, a kto Twittera, Facebooka i Instagrama.",
+   "tags": [
+    "kanały",
+    "podział",
+    "media społecznościowe"
+   ]
+  },
+  {
+   "start_seconds": 113,
+   "title": "Radek chce reklamować Polimaty",
+   "summary_1_sentence": "Radek proponuje wrzucanie Polimatów na ich kanał, a prowadzący odmawiają.",
+   "tags": [
+    "radek",
+    "polimaty",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Nowy program na YouTubie",
+   "summary_1_sentence": "Zapowiedź nowego programu i komentarzy o tym, że bez Włodka to nie to samo.",
+   "tags": [
+    "program",
+    "youtube",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Plany na przyszłość",
+   "summary_1_sentence": "Włodek chce robić pranki, a Karol przygotowuje większy projekt na połowę roku.",
+   "tags": [
+    "pranki",
+    "plany",
+    "zmiana nazwy kanałów"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Film z Londynu",
+   "summary_1_sentence": "Zanim pojawi się nowy program, wyjdzie film z wyjazdu do Londynu z Clean Bandit.",
+   "tags": [
+    "clean bandit",
+    "londyn",
+    "montaż"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski",
+  "Łukasz Jakubiak",
+  "Clean Bandit"
+ ],
+ "running_jokes": [
+  "Gdzie jest Włodek?",
+  "Ratuj się kto może",
+  "Tylko rozmawiamy (Radek)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 164,
+   "text": "Bez Włodka to nie to samo."
+  },
+  {
+   "start_seconds": 134,
+   "text": "Ratuj się kto może."
+  }
+ ]
+}

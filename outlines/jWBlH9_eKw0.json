@@ -1,0 +1,157 @@
+{
+ "id": "jWBlH9_eKw0",
+ "title": "Jest afera wodowa",
+ "date": "2026-06-01",
+ "duration": 911,
+ "summary": "Muzyczny odcinek, w którym Karol i Włodek zaczynają od tekstów Sentino i nowej płyty Maty, a potem rozbierają koncert Taco Hemingwaya na Narodowym razem z aferą wodową. Później rozmawiają o fanach czekających całe dni na koncert Maty, o gali Fryderyków i o tym, że muzycy rzadko sobie kibicują. Na koniec chwalą Jimka i zapowiadają jego koncert 12 września.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Quiz z tekstem Sentino",
+   "summary_1_sentence": "Włodek recytuje fragment piosenki i sprawdza, czy Karol rozpozna artystę.",
+   "tags": [
+    "sentino",
+    "muzyka",
+    "quiz",
+    "frisbee"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Mata, Sentino i Ola",
+   "summary_1_sentence": "Rozmowa o wątku na X dotyczącym nowej płyty Maty i o znajomej Oli, z którą Włodek od 2023 roku wysyła sobie Sentino.",
+   "tags": [
+    "mata",
+    "sentino",
+    "internet",
+    "ola"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Koncert Taco i afera wodowa",
+   "summary_1_sentence": "Karol opowiada, jak przygotował się do koncertu Taco na Narodowym, żeby nie kupować drogiej wody.",
+   "tags": [
+    "taco",
+    "koncert",
+    "woda",
+    "narodowy"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Wrażenia i akustyka Narodowego",
+   "summary_1_sentence": "Karol chwali oprawę i choreografię Taco, a obaj narzekają na akustykę stadionu.",
+   "tags": [
+    "taco",
+    "akustyka",
+    "stadion",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 344,
+   "title": "Woda na Narodowym i na koncercie Maty",
+   "summary_1_sentence": "Porównanie zasad wnoszenia wody na obiekt i lifehacków z pustą butelką.",
+   "tags": [
+    "woda",
+    "mata",
+    "lifehack",
+    "narodowy"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Fani czekający na Matę",
+   "summary_1_sentence": "Włodek pokazuje rolkę z fanami, którzy biwakowali od środy pod stadionem, a Karol porównuje to z czasami bez social mediów.",
+   "tags": [
+    "mata",
+    "fani",
+    "namioty",
+    "koncert"
+   ]
+  },
+  {
+   "start_seconds": 522,
+   "title": "Fryderyki i Arek Jakubik",
+   "summary_1_sentence": "Żarty o gali Fryderyków i stylizacji Arkadiusza Jakubika.",
+   "tags": [
+    "fryderyki",
+    "jakubik",
+    "gala",
+    "stylówka"
+   ]
+  },
+  {
+   "start_seconds": 602,
+   "title": "Muzycy się nie kibicują",
+   "summary_1_sentence": "Karol opisuje wrażenie, że na galach artyści sobie nie kibicują, i porównuje to z ramówką TVN.",
+   "tags": [
+    "gale",
+    "muzycy",
+    "tvn",
+    "kibicowanie"
+   ]
+  },
+  {
+   "start_seconds": 789,
+   "title": "Jimek",
+   "summary_1_sentence": "Włodek zachwyca się ciepłem Jimka po wywiadzie, a Karol podsumowuje, że nie było go na Fryderykach.",
+   "tags": [
+    "jimek",
+    "wywiad",
+    "muzyka",
+    "fryderyki"
+   ]
+  },
+  {
+   "start_seconds": 866,
+   "title": "Zakończenie i zapowiedź",
+   "summary_1_sentence": "Prowadzący zachęcają do dzielenia się wrażeniami z koncertów, wspominają o koncercie Jimka 12 września i zapowiadają odcinek o higienie.",
+   "tags": [
+    "zakończenie",
+    "jimek",
+    "patroni",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sentino",
+  "Mata",
+  "Taco Hemingway",
+  "Filip Hajzer",
+  "Ola",
+  "Arek Jakubik",
+  "Jarosław Kaczyński",
+  "Zbigniew Ziobro",
+  "Ostry",
+  "Bedoes",
+  "Łona",
+  "Marek Kondrat",
+  "Norbi",
+  "Jimek"
+ ],
+ "running_jokes": [
+  "Karol o sobie: jestem śmieciem i nikogo nie znam (ramówka TVN)",
+  "Sentino jako lek na bezsenność",
+  "Zdrobnienia na początku odcinka (opaseczka, marynareczka)",
+  "Cena wody 14 zł za pół litra i butelka z pustej butelki z kranu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 138,
+   "text": "Sentino jest lek na bezsenność."
+  },
+  {
+   "start_seconds": 164,
+   "text": "Ja z nowościami jestem na bakier troszkę."
+  },
+  {
+   "start_seconds": 241,
+   "text": "Ja byłem tam na 20:00, więc co zrobiłem w domu? Wypiłem dużo wody."
+  }
+ ]
+}

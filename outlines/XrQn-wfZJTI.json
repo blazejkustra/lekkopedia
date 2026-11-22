@@ -1,0 +1,132 @@
+{
+ "id": "XrQn-wfZJTI",
+ "title": "Długość życia jest zapisana w zmarszczkach! Czego o nas nie wiecie? - Lekko Stronniczy 1967",
+ "date": "2023-04-18",
+ "duration": 1057,
+ "summary": "Karol i Włodek rozmawiają o grach (Counter-Strike, FIFA), o tym, że Włodek nie poszedł do fryzjera przez deszcz, oraz o artykule łączącym zmarszczki z długością życia. Są też żarty o Donaldzie Tusku i podróbkach, a następnie maile widzów, w tym historia spotkania Włodka w Gdyni w 2017 roku, której Włodek nie pamięta.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź odcinka",
+   "summary_1_sentence": "Karol zapowiada sekrety Włodka z 2017 roku i temat zmarszczek.",
+   "tags": [
+    "intro",
+    "zapowiedź",
+    "sekrety"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Counter-Strike: czy gracze się widzą",
+   "summary_1_sentence": "Włodek pyta, dlaczego w CS-ie widać przeciwników przez ściany, a Karol cierpliwie tłumaczy, że to podgląd dla widzów.",
+   "tags": [
+    "counter-strike",
+    "gry",
+    "e-sport",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Strzelanki, stres i FIFA",
+   "summary_1_sentence": "Karol tłumaczy, że strzelanki go stresują, a Włodek wytyka mu, że nie umie grać w żadną grę.",
+   "tags": [
+    "gry",
+    "stres",
+    "fifa",
+    "strzelanki"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Fryzjer, deszcz i cukier",
+   "summary_1_sentence": "Włodek tłumaczy, że nie poszedł do fryzjera przez ulewę, bo jest z cukru.",
+   "tags": [
+    "fryzjer",
+    "pogoda",
+    "żarty",
+    "cukier"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Zmarszczki a długość życia",
+   "summary_1_sentence": "Karol omawia artykuł New Scientist o tym, że starzejące się komórki skóry wydzielają szkodliwe substancje i zmarszczki mogą wskazywać długość życia.",
+   "tags": [
+    "zmarszczki",
+    "zdrowie",
+    "badania",
+    "new scientist"
+   ]
+  },
+  {
+   "start_seconds": 575,
+   "title": "Tusk, Czarna Pomarańcza i podróbki",
+   "summary_1_sentence": "Żartują, że ostrzeżenie Donalda Tuska przed podróbkami mogło dotyczyć Czarnej Pomarańczy, i fantazjują o rozmowie z handlarzem podróbek.",
+   "tags": [
+    "tusk",
+    "podróbki",
+    "czarna pomarańcza",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 677,
+   "title": "Mail o Pol'and'Rocku",
+   "summary_1_sentence": "Czytają mail Mateusza, który czekał na Karola dwie godziny w strefie Lecha na Pol'and'Rocku, a Karol nie umie wyjaśnić swojej nieobecności.",
+   "tags": [
+    "maile",
+    "pol'and'rock",
+    "festiwal",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 782,
+   "title": "Mail o spotkaniu Włodka w Gdyni",
+   "summary_1_sentence": "Czytają mail widzki, która próbowała zagadać do Włodka na evencie w Gdyni w 2017 roku, a Włodek nie pamięta tej sytuacji.",
+   "tags": [
+    "maile",
+    "gdynia",
+    "2017",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 1040,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Karol zachęca widzów do przysyłania własnych historii i żegna się z nimi.",
+   "tags": [
+    "zakończenie",
+    "maile",
+    "historie widzów"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Donald Tusk",
+  "Mateusz (autor maila)"
+ ],
+ "running_jokes": [
+  "Włodek jest z cukru i boi się deszczu",
+  "Włodek nie pamięta wydarzeń z 2017 roku (sierpień, wrzesień, Gdynia)",
+  "Karol pyta o gry, których nie rozumie",
+  "Ty się nie śmiej, nie masz z czego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 312,
+   "text": "Nie no, jestem z cukru, to się roztopię."
+  },
+  {
+   "start_seconds": 755,
+   "text": "Nie wiem, dlaczego się nie pojawiłem w namiocie."
+  },
+  {
+   "start_seconds": 988,
+   "text": "Włodku, mam panel dyskusyjny. Zaciekawi nas twoja opinia w tej sprawie."
+  }
+ ]
+}

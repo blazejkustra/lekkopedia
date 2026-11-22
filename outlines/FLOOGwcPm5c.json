@@ -1,0 +1,105 @@
+{
+ "id": "FLOOGwcPm5c",
+ "title": "Włodek Mechanik - LS #537",
+ "date": "2013-03-19",
+ "duration": 398,
+ "summary": "Odcinek zaczyna się od kryzysu na Cyprze i podatku od oszczędności, który wywołał panikę przy bankomatach. Potem Włodek przejmuje inicjatywę z kącikiem technologicznym, w którym omawiają aplikację Mailbox i urządzenie Automatic do diagnostyki samochodu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol ssie holsa",
+   "summary_1_sentence": "Krótka scenka z holsem i zapowiedź tematu Cypru.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "hols",
+    "cypr"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Kryzys na Cyprze",
+   "summary_1_sentence": "Cypr wprowadził podatek od oszczędności w ramach pakietu ratunkowego, a ludzie nie mogli wypłacić pieniędzy w weekend.",
+   "tags": [
+    "cypr",
+    "podatek",
+    "kryzys",
+    "bankomaty"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Podatek Belki",
+   "summary_1_sentence": "Prowadzący wyjaśniają podatek od zysków z lokat jako polski odpowiednik opodatkowania oszczędności.",
+   "tags": [
+    "podatek belki",
+    "oszczędności",
+    "lokaty",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Kącik technologiczny i Mailbox",
+   "summary_1_sentence": "Włodek zaczyna kącik technologiczny, mówiąc o aplikacji Mailbox na iPada i o marzeniu o własnym programie technologicznym.",
+   "tags": [
+    "technologia",
+    "mailbox",
+    "ipad",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Automatic i złącze OBD",
+   "summary_1_sentence": "Omawiają przystawkę wpinaną w złącze diagnostyczne, która łączy się z telefonem i pokazuje spalanie oraz błędy auta.",
+   "tags": [
+    "automatic",
+    "obd",
+    "samochody",
+    "aplikacje"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Błędy i usterki aut",
+   "summary_1_sentence": "Żartują o typowych usterkach, jak pasek napinacza, sonda czy czujnik położenia wału.",
+   "tags": [
+    "usterki",
+    "samochody",
+    "passat",
+    "diagnostyka"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Zakończenie, Lekko Technologiczni",
+   "summary_1_sentence": "Włodek żartobliwie przedstawia odcinek jako Lekko Technologiczni i zaprasza na audycję poranną.",
+   "tags": [
+    "zakończenie",
+    "żarty",
+    "technologia",
+    "radio"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Włodek jako prowadzący programu technologicznego",
+  "Lekko Technologiczni, dużo RAMu i szybkie dyski",
+  "Aplikacja idealna dla posiadaczy starych passatów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 134,
+   "text": "Ja bym bardzo chciał prowadzić program technologiczny. Samsung to, Apple to, Nokia tamto."
+  },
+  {
+   "start_seconds": 343,
+   "text": "Lekko Technologiczni. Bardzo dużo Ramu i szybkie dyski."
+  }
+ ]
+}

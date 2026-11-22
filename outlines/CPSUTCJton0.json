@@ -1,0 +1,118 @@
+{
+ "id": "CPSUTCJton0",
+ "title": "Władca Pierścieni - LS #115",
+ "date": "2011-08-04",
+ "duration": 410,
+ "summary": "Piątkowy odcinek zaczyna się od komentarza do odejścia Szymona Majewskiego z TVN i reklamy PKO BP, po czym prowadzący kłócą się o Władcę Pierścieni. W dalszej części opowiadają o pracowniku, który po zwolnieniu skrytykował swoją firmę, i kończą skeczem o upadłym biurze podróży.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "Szymon Majewski znika z TVN",
+   "summary_1_sentence": "Komentarz do końca programu Szymona Majewskiego i jego pozycji obok Kuby Wojewódzkiego.",
+   "tags": [
+    "majewski",
+    "tvn",
+    "telewizja",
+    "wojewódzki"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Reklama PKO BP",
+   "summary_1_sentence": "Żarty z reklamy banku PKO BP, w której wystąpił Majewski.",
+   "tags": [
+    "pko",
+    "bank",
+    "reklama",
+    "majewski"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Chupa chups i Golum",
+   "summary_1_sentence": "Dygresja o trudnym do otwarcia opakowaniu lizaka i o różnicy między Golumem a Smigolem.",
+   "tags": [
+    "chupa chups",
+    "golum",
+    "smigol",
+    "opakowania"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Spór o Władcę Pierścieni",
+   "summary_1_sentence": "Włodek i Karol kłócą się, czy trylogia jest nudna, a Moniczka broni drugiej części.",
+   "tags": [
+    "władca pierścieni",
+    "film",
+    "spór",
+    "moniczka"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Pożegnalny list pracownika",
+   "summary_1_sentence": "Historia pracownika, który po zwolnieniu odpowiedział na punkty statutu firmy i wytknął jej błędy.",
+   "tags": [
+    "praca",
+    "zwolnienie",
+    "firma",
+    "statut"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Weekendowy monolog",
+   "summary_1_sentence": "Podniosłe pożegnanie przed weekendem z rozważaniem o zagonionym świecie i miłości.",
+   "tags": [
+    "weekend",
+    "muzyka",
+    "miłość",
+    "pożegnanie"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Skecz o biurze podróży",
+   "summary_1_sentence": "Sketch o kliencie żądającym zwrotu za wycieczkę od firmy, która zmieniła nazwę.",
+   "tags": [
+    "skecz",
+    "wycieczka",
+    "zwrot",
+    "firma"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kamil Durczok",
+  "Szymon Majewski",
+  "Kuba Wojewódzki",
+  "Kaczyński",
+  "Golum",
+  "Smigol",
+  "Moniczka",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Hejt na Władcę Pierścieni",
+  "Pani Kasia",
+  "Dwa duety są najlepsze",
+  "Odcinek piątkowy krótki, bo idziemy do wódki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 166,
+   "text": "Nie lubię Władcy Pierścieni. Nigdy nie lubiłem."
+  },
+  {
+   "start_seconds": 269,
+   "text": "Część pierwsza: pierścień. Część druga: mam pierścień. Część trzecia: pierścień."
+  },
+  {
+   "start_seconds": 372,
+   "text": "Pani ma umowę podpisaną na firmę, która nie istnieje."
+  }
+ ]
+}

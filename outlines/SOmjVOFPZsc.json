@@ -1,0 +1,118 @@
+{
+ "id": "SOmjVOFPZsc",
+ "title": "Kupiliśmy sobie nowe zabawki",
+ "date": "2024-06-06",
+ "duration": 854,
+ "summary": "Prowadzący testują nowe zabawki: drukarkę etykiet do podpisywania telefonów, a potem oglądają Motorolę DynaTAC i wspominają Skype'a. Grają w GeoGuessr, pytają widzów o Bingo z ich tekstami, liczą koszt espresso tonic i dziwią się ochroniarzom mówiącym dzień dobry.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Drukarka etykiet i podpisane telefony",
+   "summary_1_sentence": "Podpisują telefony etykietami, żeby znalazca wiedział, czyj to sprzęt.",
+   "tags": [
+    "etykiety",
+    "telefon",
+    "gadżety",
+    "podpis"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Pierwsze telefony komórkowe",
+   "summary_1_sentence": "Oglądają film o Motoroli DynaTAC 8000X i jej historię od prototypu do sprzedaży.",
+   "tags": [
+    "motorola",
+    "dynatac",
+    "telefony",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 228,
+   "title": "Skype i tanie połączenia",
+   "summary_1_sentence": "Wspominają czasy, gdy Skype był tańszym sposobem dzwonienia do Ameryki i na Ukrainę.",
+   "tags": [
+    "skype",
+    "połączenia",
+    "wspomnienia",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 281,
+   "title": "GeoGuessr",
+   "summary_1_sentence": "Zgadują miejsca na mapie i mylą Dubaj, Rio i Moskwę.",
+   "tags": [
+    "geoguessr",
+    "gra",
+    "zgadywanie",
+    "geografia"
+   ]
+  },
+  {
+   "start_seconds": 440,
+   "title": "Bingo z tekstami prowadzących",
+   "summary_1_sentence": "Proszą widzów o stworzenie Bingo z ich powtarzanych tekstów, na wzór Bingo Maćka Dąbrowskiego.",
+   "tags": [
+    "bingo",
+    "widzowie",
+    "dąbrowski",
+    "teksty"
+   ]
+  },
+  {
+   "start_seconds": 520,
+   "title": "Ile kosztuje espresso tonic",
+   "summary_1_sentence": "Omawiają tiktoka z wyliczeniem kosztów kawy w kawiarni i wzór na food cost.",
+   "tags": [
+    "kawa",
+    "espresso tonic",
+    "ceny",
+    "food cost"
+   ]
+  },
+  {
+   "start_seconds": 732,
+   "title": "Ochroniarze mówią dzień dobry",
+   "summary_1_sentence": "Czy powitanie przy wejściu zmniejsza ryzyko kradzieży i czy działałoby podobnie na widzach.",
+   "tags": [
+    "ochroniarze",
+    "psychologia",
+    "sklep",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 812,
+   "title": "Winda w Pałacu Kultury",
+   "summary_1_sentence": "Zakończenie z anegdotą o błyskawicznie zamykającej się windzie w Pałacu Kultury i Nauki.",
+   "tags": [
+    "pałac kultury",
+    "warszawa",
+    "winda",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciek Dąbrowski",
+  "Igor"
+ ],
+ "running_jokes": [
+  "podpisane telefony na wypadek znalezienia",
+  "uciekamy stąd szybko jak winda w Pałacu Kultury",
+  "nigdy byśmy nie prosili o subskrypcję"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 87,
+   "text": "Gdyby Włodek był niepodpisany, to nie wiedziałbym czyj, i bym sobie wziął."
+  },
+  {
+   "start_seconds": 812,
+   "text": "Uciekamy stąd tak szybko jak winda, która jeździ na 30 piętro w Pałacu Kultury i Nauki."
+  }
+ ]
+}

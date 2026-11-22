@@ -1,0 +1,126 @@
+{
+ "id": "GGjzfGO17e4",
+ "title": "Polak zjada 125g cukru DZIENNIE",
+ "date": "2025-02-07",
+ "duration": 812,
+ "summary": "Odcinek zaczyna się od rozmowy o ilości cukru, jaką zjada przeciętny Polak, i o coli, z której wychodzi hasło reklamowe „Dodaj colę do chaosu”. Potem prowadzący komentują policjanta ze Szczecina, który zostawił broń w McDonaldzie, ulicę Czarnucha w Poznaniu i apel o zakaz sprzedaży antykun, a na końcu czytają maile od widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przeciętny Polak i niedokończony żart",
+   "summary_1_sentence": "Karol urywa żart o „fajnopolaku” w połowie zdania, a Włodek próbuje go z tego rozliczyć.",
+   "tags": [
+    "żart",
+    "polacy",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "125 gramów cukru dziennie",
+   "summary_1_sentence": "Prowadzący sprawdzają z ChatGPT, ile cukru je przeciętny Polak, i porównują to z zawartością cukiernicy.",
+   "tags": [
+    "cukier",
+    "chatgpt",
+    "statystyki",
+    "cukiernica"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Cola i hasło „Dodaj colę do chaosu”",
+   "summary_1_sentence": "Rozmowa o coli, której puszka zawiera 35 g cukru, i o śnie Włodka, z którego powstaje agencyjna scenka reklamowa.",
+   "tags": [
+    "cola",
+    "reklama",
+    "sen",
+    "chaos",
+    "cukier"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Cukry proste i ukryty cukier",
+   "summary_1_sentence": "Omówienie danych o rosnącym spożyciu cukrów prostych oraz o cukrze w keczupie i wodach smakowych.",
+   "tags": [
+    "cukry proste",
+    "keczup",
+    "żywność",
+    "dane"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Policjant zostawił broń w McDonaldzie",
+   "summary_1_sentence": "Komentarz do wiadomości o szczecińskim policjancie, który zostawił pistolet i magazynek w toalecie McDonalda.",
+   "tags": [
+    "policja",
+    "mcdonald",
+    "szczecin",
+    "broń"
+   ]
+  },
+  {
+   "start_seconds": 446,
+   "title": "Ulica Czarnucha w Poznaniu",
+   "summary_1_sentence": "Mieszkańcy chcą zmienić nazwę ulicy, a prowadzący przy okazji omawiają jej etymologię od czarnoziemu i proponują własne nazwy.",
+   "tags": [
+    "poznań",
+    "ulica",
+    "nazwa",
+    "etymologia",
+    "poprawność"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Apel o zakaz sprzedaży antykun",
+   "summary_1_sentence": "Karol domaga się prawa zakazującego odstraszaczy na kuny, a Włodek twierdzi, że nikt poza nim ich nie słyszy.",
+   "tags": [
+    "antykuny",
+    "odstraszacze",
+    "prawo",
+    "kłótnia"
+   ]
+  },
+  {
+   "start_seconds": 662,
+   "title": "Maile od widzów i samolot do Rzymu",
+   "summary_1_sentence": "Prowadzący zachęcają do pisania maili i czytają zgłoszenie Szymona ze zdjęciem współpasażerki oglądającej ich program w samolocie.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "samolot",
+    "rzym"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jarosław Kaczyński",
+  "Karol Wojtyła",
+  "Jan Paweł II",
+  "Krzysztof Kaczyński",
+  "Szymon"
+ ],
+ "running_jokes": [
+  "Dodaj colę do chaosu",
+  "ChatGPT jako źródło odpowiedzi na wszystko",
+  "walka Karola z antykunami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 236,
+   "text": "Dodaj colę do chaosu, czujecie to?"
+  },
+  {
+   "start_seconds": 558,
+   "text": "Ta ulica nie musi się nazywać ulica Czarnucha, może się nazywać ulica czarnoziemu."
+  },
+  {
+   "start_seconds": 635,
+   "text": "Nie znam drugiej osoby, która by to słyszała."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "xQZGTcGVqAM",
+ "title": "Na Sygnale - LS #675",
+ "date": "2013-09-27",
+ "duration": 256,
+ "summary": "Prowadzący parodiują policyjny program Na sygnale i opowiadają o weselu pod Kępnem, na którym kamerzysta próbował ukraść alkohol, sztućce i odświeżacz do toalety. Karol wspomina własną pracę fotografa weselnego i kończy zapowiedzią koncertu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia programu Na sygnale",
+   "summary_1_sentence": "Prowadzący witają się jako policjanci z programu o kryminałach i akcjach.",
+   "tags": [
+    "parodia",
+    "na sygnale",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Wesele pod Kępnem",
+   "summary_1_sentence": "Szczegółowy opis zwyczajnego wesela, które skończyło się nietypowo.",
+   "tags": [
+    "wesele",
+    "kępno",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Kamerzysta kradnie",
+   "summary_1_sentence": "Kamerzysta został przyłapany na próbie kradzieży wódki, sztućców i odświeżacza do toalety.",
+   "tags": [
+    "kamerzysta",
+    "kradzież",
+    "wódka",
+    "wesele"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Źródło historii",
+   "summary_1_sentence": "Prowadzący sprawdzają, że materiał pochodzi ze strony nasygnale.pl.",
+   "tags": [
+    "źródło",
+    "nasygnale.pl"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Karol jako fotograf weselny",
+   "summary_1_sentence": "Karol wspomina, że sam kiedyś był fotografem weselnym i pracował w tandemie z kamerzystą.",
+   "tags": [
+    "fotograf",
+    "wesela",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Pytania bez odpowiedzi",
+   "summary_1_sentence": "Zastanawiają się, po co kamerzyście odświeżacz do toalety.",
+   "tags": [
+    "odświeżacz",
+    "żarty",
+    "pytania"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Pies przy drzewie i zakończenie",
+   "summary_1_sentence": "Parodia reportażu o psie przywiązanym do drzewa i zapowiedź koncertu 2 listopada.",
+   "tags": [
+    "pies",
+    "koncert",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Odświeżacz do toalety jako łup",
+  "Parodia policyjnego reportażu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 107,
+   "text": "26 butelek wódki, 63 sztućce oraz odświeżacz do powietrza do toalety."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Nasza ekipa siedziała z tym psem trzy dni, aż ktoś wpadł na to, że wystarczy go odwiązać."
+  }
+ ]
+}

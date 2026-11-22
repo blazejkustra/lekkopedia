@@ -1,0 +1,129 @@
+{
+ "id": "-tFbgoyUIBE",
+ "title": "NOWY ROK i postanowienia noworoczne.",
+ "date": "2024-01-01",
+ "duration": 775,
+ "summary": "Noworoczny odcinek, w którym prowadzący wracają do świąt, prezentów i TikToków, a potem omawiają rosyjską imprezę polskich gwiazd i sprawę loterii SMS-owej Polsatu z sylwestra. Kończy go opowieść o sześciolatku, który wsiadł do złego samolotu, oraz zapowiedź tajemniczego pozwu związanego z programem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Radek i TikTok o świętach",
+   "summary_1_sentence": "Prowadzący oglądają filmik o poświątecznym nastroju i żartują z pizzy dowiezionej przez Radka.",
+   "tags": [
+    "tiktok",
+    "święta",
+    "radek",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 149,
+   "title": "Święta i szal od teściowej",
+   "summary_1_sentence": "Włodek chwali się ręcznie robionym szalem od teściowej, a Karol komentuje chodzenie w czapkach w pomieszczeniach.",
+   "tags": [
+    "prezent",
+    "szal",
+    "święta",
+    "teściowa"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Rosyjska impreza polskich gwiazd",
+   "summary_1_sentence": "Rozmowa o imprezie w Moskwie, z której gwiazdy tłumaczyły się po wycieku zdjęć, i o Macie w skarpetce.",
+   "tags": [
+    "rosja",
+    "impreza",
+    "gwiazdy",
+    "mata",
+    "tłumaczenie"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Sylwester w Polsacie i loteria SMS",
+   "summary_1_sentence": "Włodek przywołuje sprawę loterii SMS-owej z sylwestra, w której trzeba było wysyłać kolejne płatne wiadomości, i kary nałożone na Polsat oraz Teleaudio.",
+   "tags": [
+    "sylwester",
+    "polsat",
+    "loteria",
+    "sms",
+    "kara"
+   ]
+  },
+  {
+   "start_seconds": 404,
+   "title": "Postanowienia noworoczne",
+   "summary_1_sentence": "Prowadzący opowiadają o planach na rok, siłowni i żartach o piekarni, w której chleb jest tylko z zeszłego roku.",
+   "tags": [
+    "postanowienia",
+    "siłownia",
+    "nowy rok",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 485,
+   "title": "Sześciolatek w złym samolocie",
+   "summary_1_sentence": "Karol opowiada o chłopcu, który podróżował samotnie liniami Spirit Airlines i wylądował w innym mieście niż planowano.",
+   "tags": [
+    "samolot",
+    "spirit airlines",
+    "kevin",
+    "dziecko",
+    "floryda"
+   ]
+  },
+  {
+   "start_seconds": 642,
+   "title": "Maile i zagadka pozwu",
+   "summary_1_sentence": "Włodek zapowiada, że cztery osoby zgadły, z jakiego powodu program mógłby trafić na salę sądową, a historię opowiedzą później.",
+   "tags": [
+    "maile",
+    "pozew",
+    "widzowie",
+    "tajemnica"
+   ]
+  },
+  {
+   "start_seconds": 719,
+   "title": "Zakończenie i polecenie rozmowy o roku 2023",
+   "summary_1_sentence": "Życzenia noworoczne i polecenie rozmowy z Maćkiem Okraszewskim o podsumowaniu roku 2023 na świecie.",
+   "tags": [
+    "życzenia",
+    "zakończenie",
+    "okraszewski",
+    "nowy rok"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek",
+  "Norman Reedus",
+  "Mata",
+  "Kevin",
+  "Casper",
+  "Maciek Okraszewski"
+ ],
+ "running_jokes": [
+  "Radek, który siedzi obok prowadzących",
+  "Żart o piekarni i chlebie z zeszłego roku",
+  "Włodek jako ten, który kłamie o energetykach i o planach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 195,
+   "text": "Jako że Rosja tak broni tradycyjnych wartości, to gdy wypłynęły fotki, gwiazdy zaczęły się tłumaczyć."
+  },
+  {
+   "start_seconds": 459,
+   "text": "Przychodzi koleś do piekarni 1 stycznia i mówi: proszę chleb. A piekarz: jest, ale tylko z zeszłego roku."
+  },
+  {
+   "start_seconds": 719,
+   "text": "Pamiętajcie, żeby przez cały 2024 być lekko stronniczy."
+  }
+ ]
+}

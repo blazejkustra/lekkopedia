@@ -1,0 +1,95 @@
+{
+ "id": "i-6Nguj6m8s",
+ "title": "Badanie męskości - LS #541",
+ "date": "2013-03-25",
+ "duration": 457,
+ "summary": "Poniedziałkowy odcinek zaczyna się od obietnic PKP dotyczących internetu w pociągach, które prowadzący komentują z sarkazmem. Potem rozmowa płynie przez WKU i Mielec do polskiego samochodu elektrycznego, którego porównują z maluchem i Smartem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek w kapturach",
+   "summary_1_sentence": "Prowadzący witają się w kapturach i niezgrabnie przybijają piątkę.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "kaptury",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Internet w pociągach PKP",
+   "summary_1_sentence": "PKP po raz trzeci obiecuje internet w pociągach, a prowadzący przytaczają wcześniejsze zapowiedzi z 2011 i 2012.",
+   "tags": [
+    "pkp",
+    "internet",
+    "pociągi",
+    "obietnice"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Po co multimedia zamiast infrastruktury",
+   "summary_1_sentence": "Zastanawiają się, czy pieniądze z centrum multimedialnego nie lepiej przeznaczyć na restrukturyzację kolei.",
+   "tags": [
+    "pkp",
+    "infrastruktura",
+    "pieniądze",
+    "pociągi"
+   ]
+  },
+  {
+   "start_seconds": 231,
+   "title": "WKU i Mielec",
+   "summary_1_sentence": "Rozmowa o Wojskowej Komisji Uzupełnień i o tym, jak wygląda badanie na komisji.",
+   "tags": [
+    "wku",
+    "mielec",
+    "komisja",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Polski samochód elektryczny z Mielca",
+   "summary_1_sentence": "Omawiają auto na prąd, które przejedzie 150 km na jednym ładowaniu, kosztuje 4 zł za 100 km i ma 41 koni.",
+   "tags": [
+    "samochód elektryczny",
+    "mielec",
+    "motoryzacja",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Smart jako żart",
+   "summary_1_sentence": "Karol wolałby Smarta, a Włodek uważa, że auto wygląda jak jeżdżący żart i nie ma odtwarzacza płyt.",
+   "tags": [
+    "smart",
+    "samochody",
+    "żarty",
+    "parkowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Justin Timberlake"
+ ],
+ "running_jokes": [
+  "PKP obiecuje WiFi od 2011 roku",
+  "Smart wygląda jak jeżdżący żart",
+  "Maluch jadący tyłem na filmikach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 389,
+   "text": "Wyglądasz jak jeżdżący żart."
+  },
+  {
+   "start_seconds": 83,
+   "text": "Ja ufam PKP. Gdzie mam pewność, że dojadę na czas?"
+  }
+ ]
+}

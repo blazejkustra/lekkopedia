@@ -1,0 +1,134 @@
+{
+ "id": "wup4QC3pnYE",
+ "title": "To koniec",
+ "date": "2026-05-12",
+ "duration": 1132,
+ "summary": "Prowadzący komentują wypowiedź Grzegorza Jankowskiego o infantylizacji przekazu i rolkach, a potem szerzej rozmawiają o formacie agresywnych programów publicystycznych i o statystykach L4 związanych ze zdrowiem psychicznym Polaków. Dalej omawiają odwrót Wojciecha Cejrowskiego od Donalda Trumpa i kończą krytyką materiału „Kwiatki polskie” z TVP o Konstytucji 3 Maja.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Intro i żarty z „Ała”",
+   "summary_1_sentence": "Chaotyczne wejście do odcinka z okrzykami i żartami o stylu rozmowy Grzegorza Jankowskiego.",
+   "tags": [
+    "intro",
+    "żarty",
+    "Jankowski",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 42,
+   "title": "Jankowski o infantylizacji widza",
+   "summary_1_sentence": "Omówienie nagrania, w którym Grzegorz Jankowski twierdzi, że do widzów trzeba trafiać rolkami, choć sam publikuje własne rolki.",
+   "tags": [
+    "Grzegorz Jankowski",
+    "rolki",
+    "infantylizacja",
+    "media",
+    "hipokryzja"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Czy Jankowski skończył studia?",
+   "summary_1_sentence": "Sprawdzenie wykształcenia Jankowskiego i uwaga, że brak dyplomu nie przeszkadza mu zauważać problemu.",
+   "tags": [
+    "wykształcenie",
+    "studia",
+    "Jankowski",
+    "dziennikarz"
+   ]
+  },
+  {
+   "start_seconds": 198,
+   "title": "Format agresywnej publicystyki",
+   "summary_1_sentence": "Krytyka programu wzorowanego na amerykańskiej telewizji, w którym prowadzący głośno komentuje temat bez recept i rozwiązań.",
+   "tags": [
+    "publicystyka",
+    "Fox",
+    "Piers Morgan",
+    "Tucker Carlson",
+    "psychologizowanie"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "L4 i zdrowie psychiczne Polaków",
+   "summary_1_sentence": "Statystyki ZUS za 2025 rok pokazują miliony zwolnień, a zdrowie psychiczne jest drugą najczęstszą przyczyną po chorobach układu mięśniowo-kostnego.",
+   "tags": [
+    "ZUS",
+    "L4",
+    "zdrowie psychiczne",
+    "statystyki",
+    "depresja"
+   ]
+  },
+  {
+   "start_seconds": 434,
+   "title": "Przyczyny problemów i uproszczenia",
+   "summary_1_sentence": "Rozmowa o wpływie technologii, rynku pracy i przepracowania oraz o tym, że proste odpowiedzi dobrze się sprzedają, a rzeczywistość jest złożona.",
+   "tags": [
+    "technologia",
+    "rynek pracy",
+    "demagogia",
+    "uproszczenia",
+    "grupa docelowa"
+   ]
+  },
+  {
+   "start_seconds": 718,
+   "title": "Cejrowski odwraca się od Trumpa",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy Wojciech Cejrowski szczerze przyznał się do błędu, czy po prostu wyliczył, że to mu się opłaca.",
+   "tags": [
+    "Cejrowski",
+    "Donald Trump",
+    "Elon Musk",
+    "przyznanie się do błędu",
+    "opinie"
+   ]
+  },
+  {
+   "start_seconds": 902,
+   "title": "„Kwiatki polskie” o Konstytucji 3 Maja",
+   "summary_1_sentence": "Krytyka materiału TVP, w którym komediowo pokazano polskość i grilla, ze względu na słabą realizację i niewyraźny pomysł.",
+   "tags": [
+    "TVP",
+    "Kwiatki polskie",
+    "Konstytucja 3 Maja",
+    "komedia",
+    "patriotyzm"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Grzegorz Jankowski",
+  "Wojciech Cejrowski",
+  "Donald Trump",
+  "Elon Musk",
+  "Piers Morgan",
+  "Tucker Carlson",
+  "Tomek Rożek"
+ ],
+ "running_jokes": [
+  "„Nie mogę uwierzyć, to naprawdę”",
+  "Naśladowanie tonu Grzegorza Jankowskiego",
+  "„Szok”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 539,
+   "text": "Ziarenko prawdy rozdmuchane jak popcorn do ogromnej prawdy."
+  },
+  {
+   "start_seconds": 669,
+   "text": "Nagle myślimy, że to jest informacja. Nie jest."
+  },
+  {
+   "start_seconds": 849,
+   "text": "Odpowiedź na to pytanie jest why not both."
+  }
+ ]
+}

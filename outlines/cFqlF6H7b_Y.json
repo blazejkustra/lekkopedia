@@ -1,0 +1,141 @@
+{
+ "id": "cFqlF6H7b_Y",
+ "title": "Bez tego nie polecisz na wakacje. Wprowadzają PASZPORTY szczepionkowe - Lekko Stronniczy 1456",
+ "date": "2021-05-03",
+ "duration": 1025,
+ "summary": "Prowadzący żartują o własnym powrocie do dziennikarstwa i wracają do historii z ekshibicjonistą, potem słuchają piosenki Ivana Komarenki z programu Elżbiety Jaworowicz. Omawiają rejestrację na szczepienia i unijne paszporty szczepionkowe w formie scenki z reżimową telewizją, a na koniec czytają maile i żartują o burmistrzu Ropczyc.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powrót do poważnego dziennikarstwa",
+   "summary_1_sentence": "Włodek i Karol żartują z komentarzy, w których widzowie domagają się poważnych wiadomości.",
+   "tags": [
+    "intro",
+    "dziennikarstwo",
+    "żarty",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Szafka i wypadki w domu",
+   "summary_1_sentence": "Karol opowiada, jak uderzył się w szafkę, i rozmawiają o domowych wypadkach.",
+   "tags": [
+    "wypadek",
+    "dom",
+    "żarty",
+    "statystyka"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Ekshibicjonista i maile widzów",
+   "summary_1_sentence": "Wracają do historii mężczyzny w kominiarce i czytają, jakie przygody opisali widzowie.",
+   "tags": [
+    "maile",
+    "ekshibicjonista",
+    "widzowie",
+    "historie"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Piosenka Ivana Komarenki w programie Jaworowicz",
+   "summary_1_sentence": "Słuchają piosenki Ivana Komarenki i komentują program Elżbiety Jaworowicz, w którym ludzkie dramaty ilustruje muzyka.",
+   "tags": [
+    "jaworowicz",
+    "komarenko",
+    "tvp",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 451,
+   "title": "Rejestracja na szczepienia",
+   "summary_1_sentence": "Rozmawiają o zapisach na szczepienia 30-latków, terminach i działaniu systemu.",
+   "tags": [
+    "szczepienia",
+    "covid",
+    "rejestracja",
+    "system"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Unijne paszporty szczepionkowe",
+   "summary_1_sentence": "Omawiają decyzję Parlamentu Europejskiego o certyfikacie covidowym i wątpliwości wokół niego.",
+   "tags": [
+    "paszport",
+    "ue",
+    "szczepienia",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 632,
+   "title": "Scenka w telewizji Republika",
+   "summary_1_sentence": "Parodiują rządową telewizję, w której ekspert krytykuje wszystko, co dotyczy Unii.",
+   "tags": [
+    "scenka",
+    "republika",
+    "parodia",
+    "ue"
+   ]
+  },
+  {
+   "start_seconds": 791,
+   "title": "Mail Kuby i burmistrz Ropczyc",
+   "summary_1_sentence": "Czytają mail z Ostrowa i żartują o Włodku jako burmistrzu Ropczyc.",
+   "tags": [
+    "maile",
+    "ropczyce",
+    "burmistrz",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 948,
+   "title": "Różowe wstawki i zakończenie",
+   "summary_1_sentence": "Zastanawiają się, skąd pochodzą różowe wstawki montażowe Oli, i proszą widzów o wsparcie.",
+   "tags": [
+    "ola",
+    "montaż",
+    "wsparcie",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ivan Komarenko",
+  "Elżbieta Jaworowicz",
+  "Krzysztof Rutkowski",
+  "Krystyna Pawłowicz",
+  "Daniel Obajtek",
+  "Tadeusz Ferenc",
+  "Grzegorz Braun",
+  "Ola",
+  "Kuba"
+ ],
+ "running_jokes": [
+  "Włodek jako przyszły burmistrz Ropczyc",
+  "Lekko Stronniczy jako ostatni bastion niezależności",
+  "Różowe wstawki Oli",
+  "Prośby o wpłaty na numer konta"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 344,
+   "text": "Pani Jaworowicz, która robiła kiedyś dość poważny program, teraz ludzkie dramaty leczy piosenką."
+  },
+  {
+   "start_seconds": 974,
+   "text": "Lekko Stronniczy jako ostatni bastion niezależności w polskich mediach działa tylko dzięki państwa wpłatom."
+  },
+  {
+   "start_seconds": 1001,
+   "text": "Za 12 lat Włodymyr Markowicz, nowy gospodarz i włodarz."
+  }
+ ]
+}

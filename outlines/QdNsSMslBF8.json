@@ -1,0 +1,100 @@
+{
+ "id": "QdNsSMslBF8",
+ "title": "Ile trwał najkrótszy lot samolotem",
+ "date": "2026-02-06",
+ "duration": 896,
+ "summary": "Prowadzący zaczynają od koszulki Radiohead i wpadki posła w Polsacie, po czym omawiają rekord najkrótszego lotu. Dalej rozmawiają o zakazie social mediów dla dzieci we Francji, sporze Olgi Malinkiewicz z Columbus Energy oraz polecają filmy Sorrentino i Park Chan-wooka.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Intro i koszulka Radiohead",
+   "summary_1_sentence": "Karol pokazuje koszulkę Radiohead i wspomina dawny awatar z forów.",
+   "tags": [
+    "radiohead",
+    "koszulka",
+    "awatar",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Poseł w Polsacie",
+   "summary_1_sentence": "Komentują wpadkę posła, który w studiu Polsatu skomplementował prowadzącą słowami o jej mądrości.",
+   "tags": [
+    "polsat",
+    "poseł",
+    "wpadka",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 219,
+   "title": "Najkrótszy lot",
+   "summary_1_sentence": "Zgadują, ile trwał rekordowo krótki lot Taylor Swift, i dowiadują się, że 45 sekund.",
+   "tags": [
+    "taylor swift",
+    "lot",
+    "rekord",
+    "zgadywanka"
+   ]
+  },
+  {
+   "start_seconds": 348,
+   "title": "Zakaz social mediów we Francji",
+   "summary_1_sentence": "Omawiają francuski zakaz social mediów dla dzieci do 15 lat, wypowiedź Macrona i wzrost zakupów VPN w Australii.",
+   "tags": [
+    "francja",
+    "social media",
+    "dzieci",
+    "vpn"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Olga Malinkiewicz i Columbus Energy",
+   "summary_1_sentence": "Polecają materiał Tomka Roszka o sporze Olgi Malinkiewicz z firmą Columbus Energy i o perowskitach.",
+   "tags": [
+    "malinkiewicz",
+    "perowskity",
+    "startupy",
+    "columbus"
+   ]
+  },
+  {
+   "start_seconds": 686,
+   "title": "Polecane filmy",
+   "summary_1_sentence": "Polecają film La Grazia Paolo Sorrentino oraz nowy koreański film Park Chan-wooka.",
+   "tags": [
+    "film",
+    "sorrentino",
+    "park chan-wook",
+    "kino"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Adrian Zandberg",
+  "Emmanuel Macron",
+  "Taylor Swift",
+  "Wojciech Kardyś",
+  "Olga Malinkiewicz",
+  "Tomek Rozek",
+  "Paolo Sorrentino",
+  "Toni Servillo",
+  "Park Chan-wook",
+  "Bong Joon-ho",
+  "Robert Makłowicz"
+ ],
+ "running_jokes": [
+  "Żarty o płaczącym awatarze z Radiohead i muzyce dla inteligentnych ludzi",
+  "Dopisywanie przez Karola, że ktoś jest mądry, jak poseł w Polsacie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2461,
+   "text": "Mózgi naszych dzieci i nastolatków nie są na sprzedaż."
+  }
+ ]
+}

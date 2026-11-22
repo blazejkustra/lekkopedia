@@ -1,0 +1,145 @@
+{
+ "id": "I_brfx5Ddc0",
+ "title": "Debata o aborcji dotyczy nas wszystkich",
+ "date": "2024-04-15",
+ "duration": 903,
+ "summary": "Poważny odcinek o aborcji, rozpoczęty od piątkowego głosowania w Sejmie nad aborcją do 12. tygodnia ciąży. Prowadzący przedstawiają swoje poglądy, omawiają sondaż, przesłanki medyczne, aspekt ekonomiczny i turystykę aborcyjną. Na koniec wracają do lżejszego tonu, a odcinek zamyka żart o botach komentujących.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Fryzury i wejście w temat",
+   "summary_1_sentence": "Prowadzący żartują o fryzurach i odrostach po przeszczepie, po czym przechodzą do poważnego tematu.",
+   "tags": [
+    "wstęp",
+    "fryzura",
+    "żarty",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Głosowanie w Sejmie nad aborcją do 12. tygodnia",
+   "summary_1_sentence": "Omówienie piątkowego głosowania i zapowiedzi marszałka Hołowni.",
+   "tags": [
+    "sejm",
+    "głosowanie",
+    "aborcja",
+    "hołownia"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Poglądy prowadzących na początek życia",
+   "summary_1_sentence": "Prowadzący różnią się w ocenie momentu, od którego można mówić o człowieku, i dyskutują o szarej strefie.",
+   "tags": [
+    "poglądy",
+    "moment poczęcia",
+    "12 tygodni",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Gwałt, ciężkie wady płodu i odpowiedzialność ojca",
+   "summary_1_sentence": "Rozmowa o sytuacjach, w których aborcja powinna być możliwa, oraz o roli ojca i o odpowiedzialności.",
+   "tags": [
+    "gwałt",
+    "wady płodu",
+    "odpowiedzialność",
+    "ojciec"
+   ]
+  },
+  {
+   "start_seconds": 304,
+   "title": "Aspekt ekonomiczny i prawo wyboru",
+   "summary_1_sentence": "Wątek sytuacji finansowej kobiet oraz tego, że prawo do aborcji nie oznacza obowiązku jej dokonania.",
+   "tags": [
+    "ekonomia",
+    "prawo wyboru",
+    "sytuacja kobiet",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Sondaż i kompromis aborcyjny",
+   "summary_1_sentence": "Prowadzący czytają wyniki sondażu i przypominają trzy przesłanki dawnego kompromisu oraz obecne dwie.",
+   "tags": [
+    "sondaż",
+    "kompromis aborcyjny",
+    "prawo",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Przypadki kobiet zmarłych w szpitalach i lęk młodych ludzi",
+   "summary_1_sentence": "Sprawa Izabeli z Pszczyny i wpływ takich historii na decyzje i poczucie bezpieczeństwa młodych par.",
+   "tags": [
+    "izabela z pszczyny",
+    "szpital",
+    "strach",
+    "służba zdrowia"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Demokracja, politycy i turystyka aborcyjna",
+   "summary_1_sentence": "Prowadzący rozmawiają o odpowiedzialności wybranych przedstawicieli i o nierównościach: zamożni mogą wyjechać za granicę.",
+   "tags": [
+    "demokracja",
+    "tusk",
+    "turystyka aborcyjna",
+    "nierówność"
+   ]
+  },
+  {
+   "start_seconds": 720,
+   "title": "Retoryka ruchów i cytat Billa Hicksa",
+   "summary_1_sentence": "Krytyka haseł typu „aborcja jest okej” i lobbingu z obu stron, na koniec cytat z Billa Hicksa o blokowaniu cmentarzy.",
+   "tags": [
+    "retoryka",
+    "pro-life",
+    "bill hicks",
+    "lobbing"
+   ]
+  },
+  {
+   "start_seconds": 851,
+   "title": "Zakończenie i porn boty",
+   "summary_1_sentence": "Prośba o kulturę w komentarzach i żart, że porn boty są najwierniejszymi widzami.",
+   "tags": [
+    "zakończenie",
+    "komentarze",
+    "porn boty",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Szymon Hołownia",
+  "Donald Tusk",
+  "Izabela z Pszczyny",
+  "Bill Hicks",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Porn boty jako najwierniejsi widzowie, którzy piszą miłe komentarze",
+  "Zakończenie „bądźcie lekko stronniczy”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 370,
+   "text": "Prawo do dokonania aborcji to nie jest obowiązek."
+  },
+  {
+   "start_seconds": 720,
+   "text": "Nie można powiedzieć o aborcji, że to jest po prostu okej."
+  },
+  {
+   "start_seconds": 851,
+   "text": "Porn boty są bardzo miłe dla nas, one są przede wszystkim pierwszymi widzami."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "Sa9PV88ANA8",
+ "title": "Anty Facebook+ - LS #560",
+ "date": "2013-04-19",
+ "duration": 390,
+ "summary": "Odcinek o Facebooku: płatnych wiadomościach do osób spoza znajomych, planowanych reklamach wideo i ograniczonym zasięgu postów na fanpage'ach. Prowadzący udają, że zakładają kampanię Anty Facebook Plus, i narzekają, że sami muszą płacić za dotarcie do własnych fanów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i Tyskie",
+   "summary_1_sentence": "Karol dramatyzuje, że Włodek powiedział mu coś strasznego, i wspomina o reklamowych żartach z Tyskim.",
+   "tags": [
+    "intro",
+    "żarty",
+    "tyskie",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Płatne wiadomości na Facebooku",
+   "summary_1_sentence": "Facebook wprowadza opłatę 5 dolarów za wiadomość do osób spoza listy znajomych, a prowadzący przypominają o zakładce Inne w skrzynce.",
+   "tags": [
+    "facebook",
+    "wiadomości",
+    "opłata",
+    "inbox"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Reklamy wideo na Facebooku",
+   "summary_1_sentence": "Facebook ma wprowadzić 15 i 30 sekundowe reklamy wideo i zarabiać na nich miliony dolarów dziennie, co prowadzący traktują jak sprzedanie użytkowników.",
+   "tags": [
+    "facebook",
+    "reklamy",
+    "wideo",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Karol i mechanik",
+   "summary_1_sentence": "Odcinek na chwilę skręca w rozmowę o samochodzie w warsztacie i klockach hamulcowych.",
+   "tags": [
+    "mechanik",
+    "samochód",
+    "klocki",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "EdgeRank i zasięg fanpage'ów",
+   "summary_1_sentence": "Prowadzący narzekają, że posty trafiają do ułamka fanów, a o dotarcie do reszty Facebook każe płacić.",
+   "tags": [
+    "edgerank",
+    "fanpage",
+    "zasięg",
+    "facebook",
+    "twitter"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Kampania Anty Facebook Plus",
+  "Facebook się sprzedał",
+  "Pytanie, czy przenieść się na Twittera"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 160,
+   "text": "Facebook się sprzedał, a my z naszej krwawicy nic z tego nie mamy."
+  },
+  {
+   "start_seconds": 294,
+   "text": "Edge rank to taka magia pomieszana z alchemią."
+  }
+ ]
+}

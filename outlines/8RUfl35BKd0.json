@@ -1,0 +1,118 @@
+{
+ "id": "8RUfl35BKd0",
+ "title": "Jak to jest z Czechami?",
+ "date": "2026-03-06",
+ "duration": 861,
+ "summary": "Odcinek zaczyna się od żartów o wybaczaniu, a potem prowadzący komentują włoskiego złodzieja serów, komentatora zakochanego w Modriciu i sondaż o sympatii Czechów do Polaków. Dalej rozmawiają o słowach Sama Altmana o energii i człowieku, o Grzegorzu Jankowskim oraz o mailu o piekarni Aromat.",
+ "topics": [
+  {
+   "start_seconds": 14,
+   "title": "Wybaczanie i żarty na rozgrzewkę",
+   "summary_1_sentence": "Wstępna wymiana żartów o wybaczaniu i naklejce na telegra.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "wybaczanie"
+   ]
+  },
+  {
+   "start_seconds": 71,
+   "title": "Seryjny degustator serów",
+   "summary_1_sentence": "Komentują historię 70-latka z Padwy, który odgryzał czubki parmezanu i grana padano w supermarkecie.",
+   "tags": [
+    "włochy",
+    "sery",
+    "wiadomości",
+    "true detective"
+   ]
+  },
+  {
+   "start_seconds": 253,
+   "title": "Włoski komentator i Modrić",
+   "summary_1_sentence": "Włodek puszcza wideo z włoskim komentatorem zachwyconym grą Luki Modricia.",
+   "tags": [
+    "modrić",
+    "piłka nożna",
+    "włoski",
+    "komentator"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Czesi kochają Polaków",
+   "summary_1_sentence": "Sondaż mówi, że 81% Czechów uważa Polskę za głównego sojusznika, więc prowadzący fantazjują o unii polsko-czeskiej i Słowacji.",
+   "tags": [
+    "czechy",
+    "sondaż",
+    "unia",
+    "słowacja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 412,
+   "title": "Altman, woda i wychowanie człowieka",
+   "summary_1_sentence": "Omawiają wypowiedź Sama Altmana porównującą energię AI do energii potrzebnej na wychowanie człowieka.",
+   "tags": [
+    "altman",
+    "ai",
+    "energia",
+    "chatgpt"
+   ]
+  },
+  {
+   "start_seconds": 548,
+   "title": "Miliarderzy, empatia i Jankowski",
+   "summary_1_sentence": "Rozmawiają o twórcach technologii, którzy wpływają na świat i dziwnie wypadają w wywiadach, po czym żartują o Altmanie u Grzegorza Jankowskiego.",
+   "tags": [
+    "miliarderzy",
+    "empatia",
+    "jankowski",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 700,
+   "title": "Mail o snobach z Aromatu",
+   "summary_1_sentence": "Czytają mail Jagny o cenach w piekarni Aromat i banknocie 100 zł w miseczce na napiwki.",
+   "tags": [
+    "aromat",
+    "piekarnia",
+    "mail",
+    "warszawa",
+    "ceny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Luka Modrić",
+  "Sam Altman",
+  "Alex Karp",
+  "Grzegorz Jankowski",
+  "Łukasz Zboralski",
+  "Jagna",
+  "Zuza",
+  "Michał"
+ ],
+ "running_jokes": [
+  "Parodia programu Grzegorza Jankowskiego (proszę pana, niech pan się wytłumaczy)",
+  "Chłopa nie ma",
+  "Karol jako chlebowy influencer Aromatu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 71,
+   "text": "Odgryzał czubki serów i zjadał je na miejscu. Seryjny degustator."
+  },
+  {
+   "start_seconds": 345,
+   "text": "Ja z Czechami totalnie, stary, taka mocna unia polskoczeska."
+  },
+  {
+   "start_seconds": 722,
+   "text": "Idę do Aromatu, kupuję chleb za 400."
+  }
+ ]
+}

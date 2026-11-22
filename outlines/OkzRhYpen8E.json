@@ -1,0 +1,110 @@
+{
+ "id": "OkzRhYpen8E",
+ "title": "Czas pokochać Legię Warszawa - Lekko Stronniczy 1936",
+ "date": "2023-03-06",
+ "duration": 961,
+ "summary": "Odcinek zaczyna się od parodii kanału technologicznego z testem myszki i klawiatury, a potem wraca do wspomnień o starych dyskach i Guitar Hero. Głównym tematem jest Legia Warszawa: skąd bierze się niechęć do klubu. Na końcu pojawia się poruszający mail o DJ Walkerze i dyskusja o granicach żartów.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Parodia kanału o technologii",
+   "summary_1_sentence": "Prowadzący odgrywają recenzję myszki i klawiatury mechanicznej, żartując z recenzenckiego żargonu.",
+   "tags": [
+    "technologia",
+    "parodia",
+    "klawiatura",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 200,
+   "title": "Guitar Hero i stare kontrolery",
+   "summary_1_sentence": "Wspominają gry muzyczne, konsole i padzie, krótko wracając do filmów sprzed lat.",
+   "tags": [
+    "gry",
+    "guitar hero",
+    "xbox",
+    "retro"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Stare dyski twarde",
+   "summary_1_sentence": "Karol opowiada o odpalaniu starych dysków z archiwalnymi materiałami po przeprowadzce.",
+   "tags": [
+    "dyski",
+    "archiwum",
+    "przeprowadzka",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Eurowizja w Liverpoolu i kibicowanie",
+   "summary_1_sentence": "Zapowiadają Eurowizję 2023 w Liverpoolu i przechodzą do tematu kibicowania oraz przyśpiewek.",
+   "tags": [
+    "eurowizja",
+    "liverpool",
+    "kibice",
+    "przyśpiewki"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Dlaczego nie lubi się Legii",
+   "summary_1_sentence": "Rozmawiają o Żylecie i o historii klubu z czasów PRL jako źródle niechęci do Legii.",
+   "tags": [
+    "legia",
+    "piłka nożna",
+    "prl",
+    "kibice",
+    "żyleta"
+   ]
+  },
+  {
+   "start_seconds": 775,
+   "title": "Mail o DJ Walkerze",
+   "summary_1_sentence": "Czytają mail wolontariusza, który widział, jak żart z DJ Walkera zranił osobę z niepełnosprawnością, i zastanawiają się nad granicą żartu.",
+   "tags": [
+    "dj walker",
+    "żarty",
+    "etyka",
+    "maile",
+    "niepełnosprawność"
+   ]
+  },
+  {
+   "start_seconds": 906,
+   "title": "Wisła, Cracovia i pożegnanie",
+   "summary_1_sentence": "Na koniec żartują o kibicowaniu w Krakowie i słabej pozycji Wisły w pierwszej lidze.",
+   "tags": [
+    "wisła kraków",
+    "cracovia",
+    "liga",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tomasz Smokowski",
+  "DJ Walker",
+  "John Travolta",
+  "Blanka"
+ ],
+ "running_jokes": [
+  "parodia kanału technologicznego",
+  "Karol i jego pamięć do dawnych odcinków"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 852,
+   "text": "10 lat dla Karola to jest jak Millenium."
+  },
+  {
+   "start_seconds": 932,
+   "text": "Wisła jest siódma w pierwszej lidze."
+  }
+ ]
+}

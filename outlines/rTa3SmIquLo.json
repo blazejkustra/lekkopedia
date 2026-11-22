@@ -1,0 +1,74 @@
+{
+ "id": "rTa3SmIquLo",
+ "title": "Na podwójnym gazie - LS #697",
+ "date": "2013-10-29",
+ "duration": 255,
+ "summary": "Prowadzący omawiają artykuł o wypadkach drogowych i jeździe na podwójnym gazie, wskazując, że za większość odpowiada brawura. Dyskutują o statystykach wiekowych i zapowiadają konkurs.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bluza i żarty o jerbie",
+   "summary_1_sentence": "Wstęp z żartami o bluzie i palonej jerbie.",
+   "tags": [
+    "wstep",
+    "humor",
+    "bluza"
+   ]
+  },
+  {
+   "start_seconds": 29,
+   "title": "Co zabija na drogach",
+   "summary_1_sentence": "Artykuł twierdzi, że zabijają nieodpowiedzialni kierowcy, a nie sam alkohol.",
+   "tags": [
+    "alkohol",
+    "wypadki",
+    "kierowcy",
+    "brawura"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Statystyki wiekowe",
+   "summary_1_sentence": "Najwięcej wypadków powodują kierowcy w wieku 25-39, a największa śmiertelność dotyczy grupy 18-24.",
+   "tags": [
+    "statystyki",
+    "wiek",
+    "wypadki"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Namawianie do picia",
+   "summary_1_sentence": "Rozmowa o osobach, które piją i jeżdżą, oraz parodia wiadomości.",
+   "tags": [
+    "alkohol",
+    "picie",
+    "kraśko"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Rady dla młodych kierowców",
+   "summary_1_sentence": "Zalecenia dotyczące prędkości i zapowiedź kolejnych odcinków.",
+   "tags": [
+    "predkosc",
+    "rady",
+    "zapowiedzi"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Piotr Kraśko",
+  "Tusk"
+ ],
+ "running_jokes": [
+  "Na podwójnym gazie",
+  "Ludzie myślą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 29,
+   "text": "Nie alkohol zabija na drogach, lecz nieodpowiedzialni kierowcy."
+  }
+ ]
+}

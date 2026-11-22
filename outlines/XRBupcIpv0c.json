@@ -1,0 +1,104 @@
+{
+ "id": "XRBupcIpv0c",
+ "title": "Nie będziesz miał nic i będziesz szczęśliwy - Lekko Stronniczy 1775",
+ "date": "2022-07-22",
+ "duration": 923,
+ "summary": "Prowadzący zaczynają od parodii wypowiedzi premiera o ociepleniu domów, po czym oglądają nowy dworzec PKS w Ropczycach i rozmawiają o trasie Via Carpatia. W drugiej części analizują ceny maksymalne, inflację i radzą, by cieszyć się latem.",
+ "topics": [
+  {
+   "start_seconds": 40,
+   "title": "Piosenkowa parodia Morawieckiego",
+   "summary_1_sentence": "Żartują z odpowiedzi premiera na kryzys węglowy i z jego rad o ociepleniu domu.",
+   "tags": [
+    "morawiecki",
+    "węgiel",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 122,
+   "title": "Nowy dworzec PKS w Ropczycach",
+   "summary_1_sentence": "Oglądają nowy neonowy dworzec i komentują jego koszt i wygląd.",
+   "tags": [
+    "ropczyce",
+    "dworzec",
+    "architektura"
+   ]
+  },
+  {
+   "start_seconds": 306,
+   "title": "Via Carpatia i Warszawa",
+   "summary_1_sentence": "Karol opowiada o podróży z Ropczyc do Warszawy i o nowej trasie.",
+   "tags": [
+    "via carpatia",
+    "trasa",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 384,
+   "title": "Hotel w Warszawie",
+   "summary_1_sentence": "Włodek ocenia tani hotel na Mokotowie i czyta niezbyt dobre opinie.",
+   "tags": [
+    "hotel",
+    "warszawa",
+    "opinie"
+   ]
+  },
+  {
+   "start_seconds": 518,
+   "title": "Ceny maksymalne",
+   "summary_1_sentence": "Omawiają sondaż o cenach maksymalnych i opinię profesora Konrada Raczkowskiego.",
+   "tags": [
+    "ceny maksymalne",
+    "sondaż",
+    "ekonomia"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Inflacja",
+   "summary_1_sentence": "Porównują inflację z czerwca z latami 90. i dyskutują, co czeka gospodarkę.",
+   "tags": [
+    "inflacja",
+    "gospodarka",
+    "prognozy"
+   ]
+  },
+  {
+   "start_seconds": 778,
+   "title": "Jak przetrwać złe czasy",
+   "summary_1_sentence": "Zachęcają do zachowania spokoju i korzystania z lata, a widzów do przesyłania prognoz.",
+   "tags": [
+    "spokój",
+    "lato",
+    "widzowie",
+    "kryzys"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz Morawiecki",
+  "Konrad Raczkowski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Neonowy napis Ropczyce dworzec autobusowy",
+  "Włodek w warszawskim hotelu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 36,
+   "text": "Siedzę sobie, wrzucam węgla i otwieram okna i drzwi."
+  },
+  {
+   "start_seconds": 831,
+   "text": "Jak będzie źle, to będziemy nagrywać."
+  },
+  {
+   "start_seconds": 899,
+   "text": "Trzymajcie się dobrze i widzimy się w poniedziałek."
+  }
+ ]
+}

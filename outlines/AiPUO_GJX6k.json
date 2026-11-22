@@ -1,0 +1,127 @@
+{
+ "id": "AiPUO_GJX6k",
+ "title": "35 urodziny Karola - Lekko Stronniczy 1576",
+ "date": "2021-10-18",
+ "duration": 1015,
+ "summary": "Odcinek z okazji 35. urodzin Karola, pełen żartów o prezentach, piosenkach i zakupach. Prowadzący rozmawiają o lotach w kosmos z Williamem Shatnerem, telefonach od robotów, włamaniach do aut, zamawianiu elektroniki z Niemiec, Nintendo Switch oraz o tym, jak jeździ się BMW.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "35. urodziny Karola",
+   "summary_1_sentence": "Karol kończy 35 lat i opowiada o prezentach oraz o zakupie whisky.",
+   "tags": [
+    "urodziny",
+    "prezenty",
+    "karol",
+    "whisky"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Piosenka na urodziny",
+   "summary_1_sentence": "Włodek przygotował piosenkę i żartuje z flecika, organków i uzdolnień muzycznych Karola.",
+   "tags": [
+    "piosenka",
+    "flet",
+    "organki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 280,
+   "title": "Loty w kosmos i William Shatner",
+   "summary_1_sentence": "Omawiają komercyjne loty w kosmos, reakcję Williama Shatnera po powrocie i uwagi Tomasza Rożka o nieważkości.",
+   "tags": [
+    "kosmos",
+    "shatner",
+    "bezos",
+    "nieważkość"
+   ]
+  },
+  {
+   "start_seconds": 411,
+   "title": "Roboty dzwoniące i premier Morawiecki",
+   "summary_1_sentence": "Żarty o rozmowach z automatami, które nie chcą się przedstawić, i o tym, jak bardzo Mateusz Morawiecki zajmował się robotami.",
+   "tags": [
+    "roboty",
+    "sztuczna inteligencja",
+    "telefon",
+    "morawiecki"
+   ]
+  },
+  {
+   "start_seconds": 496,
+   "title": "Włamania do aut i kartki na szybach",
+   "summary_1_sentence": "Opowieść o kradzieży sprzętu Aleksego i o kartkach zostawianych na szybach w San Francisco.",
+   "tags": [
+    "włamania",
+    "samochody",
+    "san francisco",
+    "aleksy"
+   ]
+  },
+  {
+   "start_seconds": 579,
+   "title": "Elektronika z Niemiec i Google TV",
+   "summary_1_sentence": "Włodek tłumaczy, jak zamawiać paczki z Niemiec przez adres przekierowujący, i opisuje swoje zakupy.",
+   "tags": [
+    "niemcy",
+    "google tv",
+    "chromecast",
+    "paczki"
+   ]
+  },
+  {
+   "start_seconds": 769,
+   "title": "Nintendo Switch i gry mobilne",
+   "summary_1_sentence": "Dyskutują o zakupie Switcha i o graniu na telefonie.",
+   "tags": [
+    "nintendo switch",
+    "gry",
+    "mobile",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 828,
+   "title": "iPhone jako miara i jazda BMW",
+   "summary_1_sentence": "Pompka rowerowa porównana z iPhonem, a potem Karol skarży się, że w BMW rzadziej go ktoś puszcza.",
+   "tags": [
+    "iphone",
+    "bezos",
+    "bmw",
+    "kraków"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Grzegorz",
+  "Jeff Bezos",
+  "William Shatner",
+  "Tomasz Rożek",
+  "Mateusz Morawiecki",
+  "Aleksy",
+  "Maciek"
+ ],
+ "running_jokes": [
+  "Na tym polega odpowiedzialność",
+  "Zamawianie wszystkiego z Niemiec",
+  "Karol i jego BMW bez działających kierunkowskazów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Dzisiaj ważny dzień w życiu: Karol kończy 35 lat."
+  },
+  {
+   "start_seconds": 306,
+   "text": "To jest zajebiste, Jezus!"
+  },
+  {
+   "start_seconds": 906,
+   "text": "Odkąd jeżdżę BMW, wydaje mi się, że jestem dużo mniej chętnie puszczany w Krakowie."
+  }
+ ]
+}

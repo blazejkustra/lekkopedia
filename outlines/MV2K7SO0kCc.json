@@ -1,0 +1,80 @@
+{
+ "id": "MV2K7SO0kCc",
+ "title": "Wyjazd do Warszawy / Akademia CHI Polska",
+ "date": "2013-07-18",
+ "duration": 363,
+ "summary": "Prowadzący jadą do Warszawy na szkolenie w Akademii CHI Polska, spotykają Radka Kotarskiego i uczą się robić kawę. Odcinek kończy się konkursem, w którym widzowie mają narysować ich podobizny na mleku w kawie, by wygrać wejściówki na warsztaty baristyczne.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dojazd do Warszawy",
+   "summary_1_sentence": "Krótkie ujęcia z podróży i wchodzenia po ruchomych schodach.",
+   "tags": [
+    "podróż",
+    "warszawa",
+    "vlog",
+    "dojazd"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Spotkanie z Radkiem Kotarskim",
+   "summary_1_sentence": "Prowadzący spotykają Radka Kotarskiego i idą do budynku przy Chłodnej 52.",
+   "tags": [
+    "radek kotarski",
+    "warszawa",
+    "chłodna",
+    "spotkanie"
+   ]
+  },
+  {
+   "start_seconds": 90,
+   "title": "Akademia CHI i pierwsze kawy",
+   "summary_1_sentence": "Prowadzący w fartuchach uczą się robić americano pod okiem instruktorów.",
+   "tags": [
+    "akademia chi",
+    "kawa",
+    "americano",
+    "szkolenie"
+   ]
+  },
+  {
+   "start_seconds": 204,
+   "title": "Latte art i ćwiczenia",
+   "summary_1_sentence": "Próby spieniania mleka i rysowania wzorów, w których Karol i Włodek porównują swoje efekty.",
+   "tags": [
+    "latte art",
+    "mleko",
+    "trening",
+    "barista"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Konkurs na kurs baristy",
+   "summary_1_sentence": "Widzowie mogą wygrać 12 wejściówek, wysyłając zdjęcia kaw z podobiznami prowadzących.",
+   "tags": [
+    "konkurs",
+    "wejściówki",
+    "costa",
+    "coffee heaven"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski",
+  "Piotrek"
+ ],
+ "running_jokes": [
+  "Karol jako najlepszy barista bez doświadczenia",
+  "Mleko, które nie chce się spienić"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 259,
+   "text": "Trening czyni mistrza."
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "dn_iNoUCXz0",
+ "title": "O nie, tutaj idziemy znowu",
+ "date": "2025-05-29",
+ "duration": 944,
+ "summary": "Odcinek zaczyna się od krótkich tematów: Finlandia zmienia rozstaw szyn, a policja w Chinach przyjmuje psa rasy korgi. Potem prowadzący pokazują wiralowy film z Civikiem („szczur się nie przeciśnie”) i oglądają prezentację luksusowego polskiego kampera z wysuwanym ekspresem do kawy. Dyskutują o jego cenie, awaryjności i o tym, dlaczego Karol i tak nie kupi kampera.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i prośba o temat od Maćka",
+   "summary_1_sentence": "Prowadzący żartują, że Maciek powinien zaproponować temat, i otwierają odcinek.",
+   "tags": [
+    "wstęp",
+    "maciek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Finlandia zmienia rozstaw szyn",
+   "summary_1_sentence": "Rozmowa o planie Finlandii przejścia na europejski rozstaw torów po zerwaniu z Rosją i o tym, czy planuje podbój Estonii.",
+   "tags": [
+    "finlandia",
+    "koleje",
+    "rosja",
+    "estonia"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Pierwszy korgi w policji",
+   "summary_1_sentence": "Prowadzący komentują chińskiego policyjnego korgi, który skradł kiełbaski i serca internautów, i żartują o psie undercover.",
+   "tags": [
+    "korgi",
+    "policja",
+    "chiny",
+    "psy",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Civic: „Szczur się nie przeciśnie”",
+   "summary_1_sentence": "Oglądają znany filmik z przerobionym Civikiem i cytują jego legendarne zdanie.",
+   "tags": [
+    "civic",
+    "wiral",
+    "samochody",
+    "tuning",
+    "cytaty"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Luksusowy polski kamper",
+   "summary_1_sentence": "Prezentacja kampera z elektrycznymi drzwiami, wysuwanym ekspresem do kawy, brodzikiem z drewna i rozkładanym łóżkiem.",
+   "tags": [
+    "kampery",
+    "polska firma",
+    "elektronika",
+    "ekspres do kawy",
+    "design"
+   ]
+  },
+  {
+   "start_seconds": 596,
+   "title": "Cena i awaryjność",
+   "summary_1_sentence": "Prowadzący pytają o cenę i obawiają się, że elektronika w kamperze będzie się psuć, a naprawa będzie trudna.",
+   "tags": [
+    "cena",
+    "awaryjność",
+    "elektronika",
+    "naprawa",
+    "kampery"
+   ]
+  },
+  {
+   "start_seconds": 701,
+   "title": "ID Buzz i składanie łóżka",
+   "summary_1_sentence": "Rozmowa o marzeniu Włodka o elektrycznym ID Buzz i o tym, jak trudno składa się łóżko w zwykłych kamperach.",
+   "tags": [
+    "id buzz",
+    "łóżko",
+    "kampery",
+    "elektryk",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 857,
+   "title": "Karol i Włodek o doświadczeniach z kamperem",
+   "summary_1_sentence": "Prowadzący wspominają własny wyjazd kamperem i spór o to, czy Karol w ogóle kiedykolwiek się na niego zdecyduje.",
+   "tags": [
+    "wspomnienia",
+    "kamper",
+    "karol",
+    "włodek",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciek",
+  "Mikołaj (twórca kampera)",
+  "Karol Nawrocki"
+ ],
+ "running_jokes": [
+  "„Szczur się nie przeciśnie. Jego mać, od razu sprząta wszystko”",
+  "„Komu się chciało” przy absurdalnych rozwiązaniach",
+  "Karol nie kupi kampera",
+  "„Sezamie, otwórz się” przy elektronice kampera"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 232,
+   "text": "Szczur się nie przeciśnie. Jego mać. Od razu sprząta wszystko."
+  },
+  {
+   "start_seconds": 258,
+   "text": "Komu się chciało Civica robić?"
+  },
+  {
+   "start_seconds": 571,
+   "text": "Nieważne co zrobicie, i tak Karol nie kupi, bo to kamper."
+  }
+ ]
+}

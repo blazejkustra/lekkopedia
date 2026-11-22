@@ -1,0 +1,154 @@
+{
+ "id": "1wrNdn6kyGg",
+ "title": "Co wiedzą o nas reklamodawcy? | KWTW",
+ "date": "2015-04-29",
+ "duration": 1024,
+ "summary": "Karol Paciorek na przykładzie jednego dnia pokazuje, ile danych o nas zbierają reklamodawcy: ze smartfona, zakupów, YouTube i serwisów społecznościowych. Opowiada historię sieci Target, która przewidziała ciążę nastolatki, i radzi, jak ograniczyć śledzenie, wspominając Glenna Greenwalda.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Wstęp o prywatności w sieci",
+   "summary_1_sentence": "Paciorek zapowiada odcinek o tym, co reklamodawcy wiedzą o użytkownikach, i porównuje prywatność do wymarłych pranków.",
+   "tags": [
+    "prywatność",
+    "reklama",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Dzień z życia śledzonego użytkownika",
+   "summary_1_sentence": "Od porannego smartfona i ciasteczek po smartwatch, zakupy online i beacony w komunikacji miejskiej każdy krok zostawia dane.",
+   "tags": [
+    "smartfon",
+    "ciasteczka",
+    "smartwatch",
+    "beacony",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Reklamy na YouTubie i głos w telefonie",
+   "summary_1_sentence": "Reklamy dopasowują się do tagów w opisie filmu, a komendy głosowe trafiają na serwery Google.",
+   "tags": [
+    "youtube",
+    "tagi",
+    "google",
+    "reklamy"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Lalka i przyzwyczajanie do marek",
+   "summary_1_sentence": "Wpajanie dzieciom marek wpływa na decyzje zakupowe po latach, a nowa lalka może łączyć się z internetem.",
+   "tags": [
+    "dzieci",
+    "marki",
+    "lalka",
+    "frugo"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Dlaczego reklamy bywają nietrafione",
+   "summary_1_sentence": "Firmy nie chwalą się, ile wiedzą, a całe zespoły pracują nad tym, żeby reklama wyglądała jak przypadek.",
+   "tags": [
+    "targetowanie",
+    "reklama",
+    "przypadek"
+   ]
+  },
+  {
+   "start_seconds": 402,
+   "title": "Target i przewidziana ciąża",
+   "summary_1_sentence": "Sieć Target po analizie zakupów wysłała nastolatce ulotki z artykułami dla niemowląt, zanim ojciec dowiedział się o ciąży.",
+   "tags": [
+    "target",
+    "ciąża",
+    "analiza danych",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Reklamy na stronach porno",
+   "summary_1_sentence": "Profil użytkownika stron dla dorosłych podpowiada reklamodawcom, żeby proponować mu pizzę.",
+   "tags": [
+    "porno",
+    "profilowanie",
+    "pizza",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 613,
+   "title": "Wnioski: dane, profile i prywatność jako luksus",
+   "summary_1_sentence": "Śledzenie będzie narastać, nasze dane są tanie, a cenne są profile wynikowe, więc prywatność może stać się towarem luksusowym.",
+   "tags": [
+    "dane",
+    "profil",
+    "regulamin",
+    "luksus",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 792,
+   "title": "Jak się chronić: Firefox i DuckDuckGo",
+   "summary_1_sentence": "Paciorek radzi zamienić Chrome na Firefoksa i Google na DuckDuckGo, wspominając o firmie Ghostery sprzedającej dane.",
+   "tags": [
+    "firefox",
+    "duckduckgo",
+    "ghostery",
+    "zamienniki"
+   ]
+  },
+  {
+   "start_seconds": 819,
+   "title": "Glenn Greenwald i monitorowanie przez rządy",
+   "summary_1_sentence": "Argument \"nie mam nic do ukrycia\" podważa Greenwald, który prosi o hasła do wszystkich maili każdego, komu to nie przeszkadza.",
+   "tags": [
+    "greenwald",
+    "nsa",
+    "monitoring",
+    "11 września"
+   ]
+  },
+  {
+   "start_seconds": 952,
+   "title": "Zapowiedzi: Torwar i media społecznościowe",
+   "summary_1_sentence": "Paciorek zaprasza na imprezę 16 maja na Torwarze i wskazuje, gdzie można się z nim skontaktować.",
+   "tags": [
+    "torwar",
+    "instagram",
+    "snapchat",
+    "kontakt"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Radosław Kotarski",
+  "Glenn Greenwald"
+ ],
+ "running_jokes": [
+  "Pizza jako reklama dla mężczyzny na stronach porno i finałowy gag z zamówieniem pizzy",
+  "\"Cóż za przypadek\" jako komentarz do trafionych reklam",
+  "Żarty z Chrome i lenistwa użytkowników"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 454,
+   "text": "Przypadki nie istnieją, tak samo jak nie ma dobrych decyzji podejmowanych po drugiej w nocy."
+  },
+  {
+   "start_seconds": 532,
+   "text": "Cóż za przypadek, a mój mąż jeszcze nie wie."
+  },
+  {
+   "start_seconds": 792,
+   "text": "Wiem, że na pewno większość z was nie zmieni swoich przyzwyczajeń po tym odcinku, bo lenistwo zawsze wygrywa."
+  }
+ ]
+}

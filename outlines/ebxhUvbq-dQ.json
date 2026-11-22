@@ -1,0 +1,163 @@
+{
+ "id": "ebxhUvbq-dQ",
+ "title": "Oglądamy Kanał Zero: Stanowski, Duda, Mazurek",
+ "date": "2024-02-05",
+ "duration": 989,
+ "summary": "Prowadzący komentują start Kanału Zero Krzysztofa Stanowskiego, zanim zobaczyli pierwsze odcinki. Chwalą wielość nowych mediów i bronią Przemka Rudzkiego przed hejtem. Przy okazji opowiadają o kosztach własnego programu, szukaniu wydawcy i różnicy między telewizją a YouTubem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żartobliwy wywiad na otwarcie",
+   "summary_1_sentence": "Włodek i Karol zaczynają od parodii wywiadu i od hasła o byciu kamieniem w bucie polskich mediów.",
+   "tags": [
+    "wstęp",
+    "żart",
+    "wywiad",
+    "stanowski"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Hejt na Przemka Rudzkiego",
+   "summary_1_sentence": "Prowadzący uważają, że krytyka Rudzkiego po pierwszym materiale Kanału Zero jest przesadzona.",
+   "tags": [
+    "kanał zero",
+    "rudzki",
+    "hejt",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Cieszą się z nowego podmiotu",
+   "summary_1_sentence": "Więcej mediów w internecie to według nich lepsza konkurencja, ale ocenić ramówkę będzie można dopiero za kilka miesięcy.",
+   "tags": [
+    "kanał zero",
+    "konkurencja",
+    "ramówka",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Koszty LSA i poszukiwanie producenta",
+   "summary_1_sentence": "Karol i Włodek opowiadają o miesięcznych kosztach programu i zapraszają chętnych na wydawcę.",
+   "tags": [
+    "lsa",
+    "koszty",
+    "rekrutacja",
+    "producent"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Kanał Sportowy i Borek w Tajlandii",
+   "summary_1_sentence": "Rozmowa o martwieniu się kanału sportowego i o relacji między Kanałem Sportowym a Kanałem Zero.",
+   "tags": [
+    "kanał sportowy",
+    "borek",
+    "tajlandia",
+    "stanowski"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Telewizja w internecie i Buddy",
+   "summary_1_sentence": "Dyskusja o tym, czy przenoszenie formatów telewizyjnych na YouTube ma sens, i o starszej publiczności YouTube'a.",
+   "tags": [
+    "telewizja",
+    "youtube",
+    "buddy",
+    "formaty"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Debata o CPK i autorytet Bartosiaka",
+   "summary_1_sentence": "Prowadzący zastanawiają się nad długimi debatami w Kanale Zero i nad doborem ekspertów, w tym Jacka Bartosiaka.",
+   "tags": [
+    "cpk",
+    "debata",
+    "bartosiak",
+    "eksperci"
+   ]
+  },
+  {
+   "start_seconds": 521,
+   "title": "Wywiad z prezydentem Dudą",
+   "summary_1_sentence": "Włodek wspomina własny wywiad z prezydentem i wyraża ciekawość, jak wypadnie Robert Mazurek.",
+   "tags": [
+    "duda",
+    "mazurek",
+    "wywiad",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Podejrzenia polityczne i nowe media",
+   "summary_1_sentence": "Komentarze o domniemanych powiązaniach politycznych Kanału Zero i o tym, że nowe media zmuszają stare do zmian.",
+   "tags": [
+    "polityka",
+    "nowe media",
+    "kanał zero",
+    "konkurencja"
+   ]
+  },
+  {
+   "start_seconds": 705,
+   "title": "Metafora zupy i prowadzący Kanału Zero",
+   "summary_1_sentence": "Zanim spróbują zupy, nie chcą oceniać, a potem komentują listę 22 prowadzących i planowane poranki.",
+   "tags": [
+    "zupa",
+    "prowadzący",
+    "poranki",
+    "kanał zero"
+   ]
+  },
+  {
+   "start_seconds": 890,
+   "title": "Podsumowanie i problemy z mikrofonem",
+   "summary_1_sentence": "Odcinek kończy się podziękowaniami oraz sprzeczką o kabel mikrofonu.",
+   "tags": [
+    "podsumowanie",
+    "mikrofon",
+    "zakończenie",
+    "kanał zero"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Stanowski",
+  "Andrzej Duda",
+  "Robert Mazurek",
+  "Przemek Rudzki",
+  "Mateusz Borek",
+  "Jacek Bartosiak",
+  "Maciej Dąbrowski",
+  "Marcin Matczak",
+  "Andrzej Gwiazdowski",
+  "Marcin Mastalerek",
+  "Buddy"
+ ],
+ "running_jokes": [
+  "Kamień w bucie polskich mediów",
+  "Permanentne ogłupianie widza",
+  "Metafora zupy, której jeszcze nie spróbowali",
+  "Spór o kabel mikrofonu na końcu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Ja chcę być kamieniem w bucie polskich mediów."
+  },
+  {
+   "start_seconds": 705,
+   "text": "Patrzę na zupę, ale jej nie spróbowałem."
+  },
+  {
+   "start_seconds": 865,
+   "text": "Można wszystko mówić o Krzysztofie Stanowskim, ale na pewno jemu się chce."
+  }
+ ]
+}

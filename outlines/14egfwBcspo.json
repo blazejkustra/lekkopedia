@@ -1,0 +1,92 @@
+{
+ "id": "14egfwBcspo",
+ "title": "Niebezpieczny człowiek na wolności",
+ "date": "2025-03-25",
+ "duration": 789,
+ "summary": "Karol opowiada o próbie wyłudzenia BLIK-a przez przejęte konto na Messengerze i ostrzega przed nowymi metodami oszustów. Dalej rozmawiają o serialu Adolescence, o gwieździe Gal Gadot w Alei Gwiazd w Hollywood oraz o kosztach takiej gwiazdy.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Oszustwo na BLIK przez Messengera",
+   "summary_1_sentence": "Karol dostał prośbę o zapłacenie za zamówienie od znajomej, której konto zostało przejęte, i ostrzega przed takimi metodami.",
+   "tags": [
+    "oszustwo",
+    "blik",
+    "messenger",
+    "cyberbezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 386,
+   "title": "Serial Adolescence",
+   "summary_1_sentence": "Rozmowa o hicie Netflixa, wrażeniu z seriala i obawach rodziców o dzisiejszą młodzież.",
+   "tags": [
+    "adolescence",
+    "netflix",
+    "serial",
+    "młodzież"
+   ]
+  },
+  {
+   "start_seconds": 490,
+   "title": "Żarty o psychopatach i Biedronce",
+   "summary_1_sentence": "Luźna scenka o rozpoznawaniu psychopatów i niezręczna sytuacja w kolejce w Biedronce.",
+   "tags": [
+    "żarty",
+    "biedronka",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Gal Gadot i Aleja Gwiazd",
+   "summary_1_sentence": "Dyskusja o gwieździe Gal Gadot i o tym, że gwiazdę w Hollywood można opłacić.",
+   "tags": [
+    "gal gadot",
+    "hollywood",
+    "aleja gwiazd",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Nasza gwiazda i krzywe palce",
+   "summary_1_sentence": "Prowadzący żartują o własnej gwieździe i polskich aktorach, a kończą porównaniem krzywych palców.",
+   "tags": [
+    "żarty",
+    "aleja gwiazd",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodzimierz Markowicz",
+  "Karolina",
+  "Gal Gadot",
+  "Al Pacino",
+  "Denzel Washington",
+  "Leonardo DiCaprio",
+  "Brad Pitt",
+  "Andrzej Hyra",
+  "Tomasz Karolak",
+  "Cristiano Ronaldo",
+  "Piotr Rubik",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Prośba o powtórzenie konfiguracji (\"jeszcze raz wytłumacz mi tę konfigurację\")",
+  "Zmyślone przypisywanie Mateuszowi czekania na złe zdarzenia",
+  "Krzywe palce prowadzących"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 30,
+   "text": "Lekko stronniczy ostrzega, alert LS."
+  },
+  {
+   "start_seconds": 690,
+   "text": "Wchodzisz na stronę, wypełniasz formularz, wpłacasz 75000 dolarów i masz gwiazdę."
+  }
+ ]
+}

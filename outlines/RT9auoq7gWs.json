@@ -1,0 +1,110 @@
+{
+ "id": "RT9auoq7gWs",
+ "title": "Co to jest TTIP? | KWTW",
+ "date": "2015-10-13",
+ "duration": 862,
+ "summary": "Karol Paciorek tłumaczy, czym jest umowa TTIP między Unią Europejską a USA i dlaczego budzi kontrowersje, głównie z powodu tajności negocjacji. Omawia ujednolicanie standardów, protesty, mechanizm ISDS oraz lobbing w Brukseli. Nie zajmuje stanowiska w sprawie samej umowy, tylko zwraca uwagę na sposób stanowienia prawa ponad głowami obywateli.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czym jest TTIP",
+   "summary_1_sentence": "TTIP to umowa o partnerstwie gospodarczym między USA a UE, obniżająca cła i ułatwiająca wymianę towarów oraz usług.",
+   "tags": [
+    "ttip",
+    "umowa",
+    "usa",
+    "unia europejska"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Tajne negocjacje i zaczernione dokumenty",
+   "summary_1_sentence": "Negocjacje toczą się za zamkniętymi drzwiami, a dokumenty ujawnione przez WikiLeaks są zaczernione.",
+   "tags": [
+    "tajność",
+    "wikileaks",
+    "negocjacje",
+    "korporacje"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Ujednolicanie standardów",
+   "summary_1_sentence": "Różne standardy dla kosmetyków i substancji mogą zostać ujednolicone w nieznaną stronę.",
+   "tags": [
+    "standardy",
+    "kosmetyki",
+    "komisja europejska",
+    "ratyfikacja"
+   ]
+  },
+  {
+   "start_seconds": 374,
+   "title": "Protesty i obawy o zatrudnienie",
+   "summary_1_sentence": "W Berlinie protestowało 250 tysięcy osób, a związkowcy obawiają się przenoszenia fabryk do USA.",
+   "tags": [
+    "protesty",
+    "berlin",
+    "związki zawodowe",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "ISDS i arbitraż inwestycyjny",
+   "summary_1_sentence": "Trybunały arbitrażowe chronią inwestorów, a pozwy korporacji, jak Veolii przeciw Egiptowi, bywają patologiczne.",
+   "tags": [
+    "isds",
+    "arbitraż",
+    "korporacje",
+    "veolia"
+   ]
+  },
+  {
+   "start_seconds": 581,
+   "title": "Lobbing i lobbyści",
+   "summary_1_sentence": "Lobbing jest legalny i powszechny w Brukseli, choć w Polsce kojarzy się z łapówkarstwem.",
+   "tags": [
+    "lobbing",
+    "bruksela",
+    "dochnal",
+    "korporacje"
+   ]
+  },
+  {
+   "start_seconds": 686,
+   "title": "Podsumowanie i apel o zainteresowanie",
+   "summary_1_sentence": "Paciorek nie ocenia treści TTIP, ale apeluje o czujność wobec sposobu tworzenia prawa i przypomina rolę protestów przeciw ACTA.",
+   "tags": [
+    "podsumowanie",
+    "acta",
+    "obywatele",
+    "linki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Piotr Waglowski",
+  "Marek Dochnal",
+  "Edward Snowden"
+ ],
+ "running_jokes": [
+  "TTIP jako temat, przy którym należy zmienić kanał, bo jest cholernie nudny i cholernie ważny",
+  "Odniesienie do Małego Księcia (oswoiliśmy, więc odpowiadamy)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "To będzie pierwszy powód, żeby zmienić kanał, bo jest to cholernie nudny, ale równocześnie cholernie ważny temat."
+  },
+  {
+   "start_seconds": 722,
+   "text": "Nie mam stanowiska na temat TTIP, bo nie mam zielonego pojęcia, co tam jest."
+  },
+  {
+   "start_seconds": 765,
+   "text": "Prawa nie można tworzyć ponad głowami obywateli."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "AiTvq9N68MI",
+ "title": "Magic Piano - LS #327",
+ "date": "2012-05-29",
+ "duration": 416,
+ "summary": "Prowadzący żartują z kubka zmieniającego kolor i marketingu, a potem rozmawiają o pracy: o lęku przed utratą etatu i o tym, że dzisiejsi młodzi nie powinni liczyć na jedno miejsce pracy na całe życie. Na koniec pojawiają się Steve Jobs, iPad i fortepian.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zegarek, krzyk i kubek zmieniający kolor",
+   "summary_1_sentence": "Dygresja o nakręcanych zegarkach i kubku, który zmienia kolor w zależności od ilości płynu.",
+   "tags": [
+    "zegarek",
+    "kubek",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Subskrypcje i marketing",
+   "summary_1_sentence": "Włodek parodiuje przejście do działu marketingu i zachęca widzów do subskrypcji.",
+   "tags": [
+    "subskrybuj",
+    "marketing",
+    "youtube",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Blokowisko i pozwolenie na kręcenie",
+   "summary_1_sentence": "Opowieść o pani w oknie, która pyta, czy prowadzący mają pozwolenie na filmowanie pod blokiem.",
+   "tags": [
+    "blokowisko",
+    "pozwolenie",
+    "anegdota",
+    "kręcenie"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Praca na etacie i strach przed zwolnieniem",
+   "summary_1_sentence": "Prowadzący rozmawiają o tym, że etat i kredyt sprawiają, że ludzie boją się zmian, a niezależna praca daje swobodę.",
+   "tags": [
+    "praca",
+    "etat",
+    "kredyt",
+    "zwolnienie",
+    "kariera"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Zmienność rynku pracy i przekwalifikowanie",
+   "summary_1_sentence": "Dyskusja o tym, że obecnie nie warto pracować 30 lat w jednym miejscu, i o konieczności szkoleń na przykładzie obsługi maszyny do blachy.",
+   "tags": [
+    "rynek pracy",
+    "przekwalifikowanie",
+    "maszyna",
+    "blacha"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Zmiana pracy i cytaty o przyszłości",
+   "summary_1_sentence": "Rozmowa o pracy kobiet po ślubie i cytaty z „The Social Network” oraz Steve'a Jobsa o tworzeniu własnej przyszłości.",
+   "tags": [
+    "praca",
+    "steve jobs",
+    "social network",
+    "karolina",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 377,
+   "title": "iPad i Magic Piano",
+   "summary_1_sentence": "Na koniec Włodek w koszulce New York pyta o iPada, a Karol zapowiada grę na aplikacji pianina.",
+   "tags": [
+    "ipad",
+    "magic piano",
+    "apple",
+    "aplikacje"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Steve Jobs",
+  "Miecio",
+  "Buczek"
+ ],
+ "running_jokes": [
+  "krzyk Włodka przy „Dzień dobry”",
+  "Subskrybuj w stylu youtuberów",
+  "Włodek jako marketingowiec",
+  "pan Miecio i maszyna do blachy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 303,
+   "text": "Lepiej jest stworzyć sobie pracę niż znaleźć pracę."
+  },
+  {
+   "start_seconds": 323,
+   "text": "Jeżeli boisz się przyszłości, lepiej sam ją twórz."
+  },
+  {
+   "start_seconds": 106,
+   "text": "Im bardziej będą się bali ją stracić, tym trudniej będzie im szukać nowej pracy."
+  }
+ ]
+}

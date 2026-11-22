@@ -1,0 +1,87 @@
+{
+ "id": "LR66ZODO-Ok",
+ "title": "Woda z Kranu - LS #485",
+ "date": "2013-01-04",
+ "duration": 388,
+ "summary": "Piątkowy odcinek ze zbiorem krótkich newsów: rosyjski paszport Gérarda Depardieu, polska wódka na amerykańskim rynku i zwycięzca loterii, który utopił Bentleya w kałuży. Prowadzący komentują też zakaz sprzedaży wody butelkowanej w Concord w Massachusetts i żartują z amerykańskiej ekologii.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Quiz filmowy i powitanie",
+   "summary_1_sentence": "Odcinek zaczyna się szybkim quizem filmowym z Jokerem i Batmanem oraz zapowiedzią tematów.",
+   "tags": [
+    "intro",
+    "quiz",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 39,
+   "title": "Depardieu dostaje rosyjski paszport",
+   "summary_1_sentence": "Prowadzący żartują z rosyjskiego obywatelstwa nadanego Gérardowi Depardieu przez Putina.",
+   "tags": [
+    "depardieu",
+    "putin",
+    "rosja",
+    "paszport"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Polska wódka w USA",
+   "summary_1_sentence": "Polska wyprzedza Rosję w eksporcie wódki do Stanów Zjednoczonych i zajmuje czwarte miejsce.",
+   "tags": [
+    "wódka",
+    "eksport",
+    "usa",
+    "rosja"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Bentley utopiony w kałuży",
+   "summary_1_sentence": "Zwycięzca loterii z 2008 roku zostawił swojego Bentleya Continental w wodzie, bo nie dało się go wyciągnąć.",
+   "tags": [
+    "bentley",
+    "loteria",
+    "samochody",
+    "anglia"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Zakaz wody butelkowanej w Concord",
+   "summary_1_sentence": "W miasteczku Concord w Massachusetts zakazano sprzedaży wody w butelkach, a prowadzący dyskutują o ekologii i amerykańskich konwencjach.",
+   "tags": [
+    "woda",
+    "concord",
+    "ekologia",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 295,
+   "title": "Pożegnanie i króliczek Playboya",
+   "summary_1_sentence": "Prowadzący zapraszają na fanpage i żartują, jak byliby mleczarzem u króliczka Playboya.",
+   "tags": [
+    "zakończenie",
+    "playboy",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Gérard Depardieu",
+  "Władimir Putin",
+  "Mario Balotelli"
+ ],
+ "running_jokes": [
+  "Żarty o dziwacznych pomysłach na bojkot USA"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 140,
+   "text": "Myślę, że na polskim Allegro będzie niebawem Bentley Continental, okazja, Anglik do przeróbki."
+  }
+ ]
+}

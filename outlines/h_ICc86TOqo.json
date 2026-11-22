@@ -1,0 +1,93 @@
+{
+ "id": "h_ICc86TOqo",
+ "title": "Papyrosy - LS #891",
+ "date": "2014-07-28",
+ "duration": 289,
+ "summary": "Prowadzący opisują nowojorski budynek z osobnymi wejściami dla bogatych i biednych lokatorów, które mają umożliwić ulgę podatkową. W tle przewija się żart o przemycie papierosów (papyrosów) i rozmowa o różnicach między Warszawą a Krakowem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Trójkąty, iluminaci i Nowy Jork",
+   "summary_1_sentence": "Wstępne żarty zmierzają w stronę historii z Nowego Jorku.",
+   "tags": [
+    "wstęp",
+    "nowy jork",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Budynek dla bogatych i biednych",
+   "summary_1_sentence": "Firma deweloperska stawia budynek z osobnymi wejściami dla właścicieli drogich i tańszych mieszkań.",
+   "tags": [
+    "nowy jork",
+    "deweloper",
+    "nierówności"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Przemyt i papyrosy",
+   "summary_1_sentence": "Rozmowa o sposobach przemytu pieniędzy i narkotyków przeradza się w żart o papyrosach.",
+   "tags": [
+    "przemyt",
+    "papyrosy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Uzasadnienie dewelopera i ulga budowlana",
+   "summary_1_sentence": "Prowadzący wyjaśniają, że dwa wejścia pozwalają skorzystać z ulgi, a deweloper uważa to za naturalne.",
+   "tags": [
+    "ulga podatkowa",
+    "deweloper",
+    "bogaci i biedni"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Warszawa kontra Kraków",
+   "summary_1_sentence": "Karol po trzech tygodniach w Warszawie chwali miasto, a Włodek opowiada, że w Warszawie nikt nie narzeka.",
+   "tags": [
+    "warszawa",
+    "kraków",
+    "mentalność"
+   ]
+  },
+  {
+   "start_seconds": 275,
+   "title": "Papierosy z Ukrainy",
+   "summary_1_sentence": "Zamykający gag z tanimi papierosami z Ukrainy i Paper Rosy.",
+   "tags": [
+    "papierosy",
+    "ukraina",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Papyrosy i Paper Rosy",
+  "Spór Warszawa kontra Kraków",
+  "Radosław Kotarski wchodzący drugim wejściem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Papyrosy, ma tak melodyjny papyros."
+  },
+  {
+   "start_seconds": 212,
+   "text": "Warszawa jest fajna, bo w Warszawie nikt nie narzeka."
+  },
+  {
+   "start_seconds": 120,
+   "text": "Dla niego to jest naturalne, że ludzie, którzy mają fajniejsze mieszkanie, nie chcieliby przebywać z biedniejszymi."
+  }
+ ]
+}

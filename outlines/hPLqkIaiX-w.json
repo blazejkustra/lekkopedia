@@ -1,0 +1,132 @@
+{
+ "id": "hPLqkIaiX-w",
+ "title": "Wiedźmin 4 nadchodzi",
+ "date": "2025-06-09",
+ "duration": 768,
+ "summary": "Odcinek z 9 czerwca 2025 zaczyna się od żartów o polarze z logo TVN24 i polskojęzycznych mediach, a potem przechodzi do wyborów prezydenckich i korelacji poparcia z religijnością. Dalej pojawiają się mecz Polska-Mołdawia i pożegnanie Grosickiego, polski biznes, zwiastun Wiedźmina 4, spór Muska z Trumpem oraz dyskusja o wymowie słowa standardowy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Polar z logo TVN24",
+   "summary_1_sentence": "Włodek ma na sobie polar z logo TVN24, co prowadzi do żartów o ewentualnym liście prawnym i zaproszeniu na mecz Cracovii.",
+   "tags": [
+    "tvn24",
+    "polar",
+    "logo",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "TVN24 i polskojęzyczne media",
+   "summary_1_sentence": "Rozmawiają o płatnym dostępie do TVN24 i o tym, co oznacza określenie polskojęzyczne media.",
+   "tags": [
+    "media",
+    "tvn24",
+    "polskojęzyczne",
+    "kapitał"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Nawrocki i katolicy w wynikach wyborów",
+   "summary_1_sentence": "Komentują kazanie na górze w wersji Nawrockiego i analizę wskazującą, że najsilniej z poparciem dla niego koreluje odsetek katolików.",
+   "tags": [
+    "nawrocki",
+    "wybory",
+    "katolicy",
+    "korelacja"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Mołdawia, Grosicki i Lewandowski",
+   "summary_1_sentence": "Żartują z meczu Polska-Mołdawia, pożegnania Grosickiego i zmęczenia Lewandowskiego oraz wakacji koalicjantów.",
+   "tags": [
+    "reprezentacja",
+    "grosicki",
+    "lewandowski",
+    "koalicja"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Polski biznes i ziemie rzadkie",
+   "summary_1_sentence": "Włodek uważa, że kraj do przodu pcha prywatny biznes, a potem pytają, dlaczego Ukraina i USA mówią o ziemiach rzadkich.",
+   "tags": [
+    "biznes",
+    "ziemie rzadkie",
+    "ukraina",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Wiedźmin 4: demo czy gameplay",
+   "summary_1_sentence": "Oglądają zapowiedź Wiedźmina 4 i spierają się, czym różni się technical demo od gameplayu.",
+   "tags": [
+    "wiedźmin",
+    "cd projekt",
+    "demo",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 568,
+   "title": "Musk kontra Trump",
+   "summary_1_sentence": "Rozmawiają o publicznym konflikcie Elona Muska z Donaldem Trumpem i o kondycji Muska.",
+   "tags": [
+    "musk",
+    "trump",
+    "konflikt",
+    "dodge"
+   ]
+  },
+  {
+   "start_seconds": 647,
+   "title": "Standardowo czy standartowo",
+   "summary_1_sentence": "Czytają mail purysty językowego o wymowie słowa standardowy i podważają jego tezy.",
+   "tags": [
+    "język polski",
+    "wymowa",
+    "standardowo",
+    "bralczyk"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karol Nawrocki",
+  "Rafał Trzaskowski",
+  "Kamil Grosicki",
+  "Robert Lewandowski",
+  "Max Verstappen",
+  "Elon Musk",
+  "Donald Trump",
+  "Szymon Hołownia",
+  "Włodzimierz Czarzasty",
+  "Władysław Kosiniak-Kamysz",
+  "Jerzy Bralczyk"
+ ],
+ "running_jokes": [
+  "Włodek reklamuje TVN24 polarem bez zgody",
+  "żarty o tym, że po wakacjach koalicji nie ma",
+  "Mamy CD Projekt jako polski surowiec naturalny",
+  "ręka w nocniku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 400,
+   "text": "A my nie mamy jakichś ziem rzadkich w Polsce. Mamy CD Projekt. To też jest taki surowiec naturalny."
+  },
+  {
+   "start_seconds": 240,
+   "text": "Napisał: jestem zmęczony. Czas na regenerację."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Kto wie, z czym obudzimy się jutro? Z ręką w nocniku prawdopodobnie."
+  }
+ ]
+}

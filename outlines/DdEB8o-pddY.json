@@ -1,0 +1,99 @@
+{
+ "id": "DdEB8o-pddY",
+ "title": "Bliski Kontakt Oralny - LS #478",
+ "date": "2012-12-26",
+ "duration": 317,
+ "summary": "Drugi dzień świąt otwiera parodia reportażu TVP z domu rodziny Markowiczów, a potem prowadzący podsumowują dwadzieścia lat zmian w Polsce dla Polonii. Rozmowa dotyczy wizyty u dentysty, chmielu w piwie i zabiegów medycyny estetycznej, w tym historii o komórkach macierzystych.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Reportaż TVP z domu Markowiczów",
+   "summary_1_sentence": "Parodia świątecznego materiału telewizji publicznej.",
+   "tags": [
+    "tvp",
+    "parodia",
+    "święta",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Podsumowanie dla Polonii",
+   "summary_1_sentence": "Prowadzący obiecują opowiedzieć Polonii z pierwszej ręki, co zmieniło się w Polsce.",
+   "tags": [
+    "polonia",
+    "polska",
+    "podsumowanie",
+    "życie"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Bliski kontakt oralny u dentysty",
+   "summary_1_sentence": "Włodek opowiada o żartach ze stomatolożką i o czarnych plombach w państwowej opiece.",
+   "tags": [
+    "dentysta",
+    "plomby",
+    "służba zdrowia",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Chmiel w piwie",
+   "summary_1_sentence": "Ciekawostka, że chmiel pomaga na przeziębienie, ale potrzebne są dziesiątki litrów piwa.",
+   "tags": [
+    "piwo",
+    "chmiel",
+    "przeziębienie",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Życie na obczyźnie",
+   "summary_1_sentence": "Pytania do widzów mieszkających za granicą o to, czy tam naprawdę jest lepiej.",
+   "tags": [
+    "obczyzna",
+    "niemcy",
+    "komentarze",
+    "polonia"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Medycyna estetyczna",
+   "summary_1_sentence": "Historia kobiety, której po zastrzyku z komórek macierzystych w powieki wyrosła kość.",
+   "tags": [
+    "medycyna estetyczna",
+    "komórki macierzyste",
+    "botoks",
+    "zmarszczki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Tomasz Kammel"
+ ],
+ "running_jokes": [
+  "Parodia reporterskich wejść telewizji publicznej",
+  "Czarne plomby w państwowych gabinetach",
+  "Gwiazdy wyglądające dobrze bez operacji plastycznej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Dziękuję bardzo za usługę, ale mam nadzieję, że nie spotkamy się zbyt szybko."
+  },
+  {
+   "start_seconds": 79,
+   "text": "Mieliśmy ten bliski kontakt oralny."
+  },
+  {
+   "start_seconds": 286,
+   "text": "Towarzyszy jej ogromny ból, przypominający stuknięcie miniaturowego kasztana."
+  }
+ ]
+}

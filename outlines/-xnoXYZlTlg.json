@@ -1,0 +1,121 @@
+{
+ "id": "-xnoXYZlTlg",
+ "title": "Tygodnik Powszechny się pomylił",
+ "date": "2025-02-17",
+ "duration": 840,
+ "summary": "Odcinek zaczyna się luźną rozmową o koncercie Dawida Podsiadły, Eurowizji i ekscytacji przed wydarzeniem Apple. Główna część dotyczy tekstu w Tygodniku Powszechnym o ojcu Adamie Szustaku i reakcji na niego. Na końcu prowadzący czytają maile widzów, między innymi o drogiej knajpie w Zakopanem.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Statyw i żarty o koncercie",
+   "summary_1_sentence": "Wstępne żarty o statywie i o tym, czego widz oczekuje od artysty na koncercie Dawida Podsiadły.",
+   "tags": [
+    "wstęp",
+    "koncert",
+    "podsiadło",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Eliminacje do Eurowizji",
+   "summary_1_sentence": "Krótka wstawka o koncercie eliminacyjnym Eurowizji i występujących wykonawcach.",
+   "tags": [
+    "eurowizja",
+    "muzyka",
+    "konkurs",
+    "eliminacje"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Apple event i oczekiwanie na nowy produkt",
+   "summary_1_sentence": "Karol domaga się od Włodka ekscytacji tweetem Tima Cooka i spekulują, co Apple pokaże, na przykład smart home hub.",
+   "tags": [
+    "apple",
+    "tim cook",
+    "event",
+    "ekscytacja",
+    "smart home"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Choinka Włodka i vlogmas",
+   "summary_1_sentence": "Widzowie przypominają Włodkowi o choince w lutym, a prowadzący żartują o spowiedzi i o vlogmasie influencerki.",
+   "tags": [
+    "choinka",
+    "włodek",
+    "vlogmas",
+    "influencerka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 374,
+   "title": "Tygodnik Powszechny o Adamie Szustaku",
+   "summary_1_sentence": "Prowadzący komentują artykuł o portrecie odbiorcy Szustaka, okładce z 2016 roku i dlaczego jego kanał jest popularny.",
+   "tags": [
+    "szustak",
+    "tygodnik powszechny",
+    "kościół",
+    "youtube",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Prasa katolicka i plucie w Polsce 24",
+   "summary_1_sentence": "Po uwagach o Polonii Christianie rozmowa schodzi na incydent z operatorem, który opluł współpracownika Trzaskowskiego.",
+   "tags": [
+    "media",
+    "polonia christiana",
+    "trzaskowski",
+    "agresja",
+    "psychologia"
+   ]
+  },
+  {
+   "start_seconds": 665,
+   "title": "Mail o Księstwie Góralskim w Zakopanem",
+   "summary_1_sentence": "Widz Grzegorz skarży się na ceny i obsługę w zakopiańskiej knajpie, a prowadzący komentują opinie i turystykę arabską.",
+   "tags": [
+    "zakopane",
+    "maile",
+    "restauracja",
+    "turystyka",
+    "ceny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dawid Podsiadło",
+  "Tim Cook",
+  "Adam Szustak",
+  "Andziaks",
+  "Rafał Trzaskowski",
+  "Grzegorz",
+  "Karolina",
+  "Jonasz"
+ ],
+ "running_jokes": [
+  "Choinka w lutym i spowiedź Włodka",
+  "Brak ekscytacji Karola przed Apple eventem",
+  "Habibi i nadawanie po arabsku",
+  "Kawa za 3500 zł"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 136,
+   "text": "Nie ma przypadków, są tylko znaki."
+  },
+  {
+   "start_seconds": 266,
+   "text": "Zauważyliście, że Włodek już nie jest bezbożnik i usunął choinkę ze swojego mieszkania?"
+  },
+  {
+   "start_seconds": 639,
+   "text": "Rozumiem agresję czystą, skanalizowaną, ale plucie jest obleśne."
+  }
+ ]
+}

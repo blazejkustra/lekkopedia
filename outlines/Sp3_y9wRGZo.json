@@ -1,0 +1,100 @@
+{
+ "id": "Sp3_y9wRGZo",
+ "title": "BREXIT, czyli Wielka Brytania opuszcza Unię Europejską - Lekko Stronniczy #1131",
+ "date": "2020-02-03",
+ "duration": 640,
+ "summary": "Odcinek o Brexicie: Wielka Brytania formalnie opuściła Unię Europejską, ale obowiązuje okres przejściowy. Prowadzący żartują z przemówień polityków, z napływu i odpływu Polaków z Wysp oraz z parodii motywacyjnych wezwań do powrotu do kraju. Pojawia się też porównanie do amerykańskich wyborów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Żartobliwe otwarcie odcinka.",
+   "tags": [
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Wielka Brytania opuszcza Unię",
+   "summary_1_sentence": "Omawiają faktyczne wyjście Wielkiej Brytanii z Unii i 18-miesięczny okres przejściowy.",
+   "tags": [
+    "brexit",
+    "unia europejska",
+    "okres przejściowy"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Piaskownica jako metafora",
+   "summary_1_sentence": "Tłumaczą Brexit obrazowo jako zabranie zabawek z piaskownicy.",
+   "tags": [
+    "metafora",
+    "brexit",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Przemówienia i parodia prezydenckiego orędzia",
+   "summary_1_sentence": "Komentują wystąpienie Nigela Farage'a i parodiują politykę mówiącą o portfelach pękających w szwach.",
+   "tags": [
+    "farage",
+    "parodia",
+    "przemówienie",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 301,
+   "title": "Polacy w Wielkiej Brytanii",
+   "summary_1_sentence": "Rozmawiają o pieniądzach wysyłanych do Polski i o powrotach z Wysp.",
+   "tags": [
+    "polacy",
+    "emigracja",
+    "pieniądze",
+    "wielka brytania"
+   ]
+  },
+  {
+   "start_seconds": 388,
+   "title": "Parodia wezwania do powrotu",
+   "summary_1_sentence": "Żartobliwie przemawiają jak mówcy motywacyjni z apelem do Polaków z Wysp o powrót do ojczyzny.",
+   "tags": [
+    "parodia",
+    "powrót",
+    "motywacja",
+    "ojczyzna"
+   ]
+  },
+  {
+   "start_seconds": 521,
+   "title": "Wybory w USA i podziały",
+   "summary_1_sentence": "Przywołują wątek wyborów w Stanach i narrację o pogardzie elit wobec zwykłych ludzi.",
+   "tags": [
+    "usa",
+    "wybory",
+    "podziały",
+    "polityka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Nigel Farage",
+  "Robert Gryn"
+ ],
+ "running_jokes": [
+  "Nasze portfele pękają w szwach",
+  "Wracajcie do ojczyzny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 141,
+   "text": "Nasze portfele pękają w szwach."
+  },
+  {
+   "start_seconds": 606,
+   "text": "Wracajcie tu, wracajcie tu, wracajcie."
+  }
+ ]
+}

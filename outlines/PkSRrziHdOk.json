@@ -1,0 +1,135 @@
+{
+ "id": "PkSRrziHdOk",
+ "title": "Oto, co znaleziono w rosyjskich czołgach. Raczej tego nie zjesz - Lekko Stronniczy 1677",
+ "date": "2022-03-08",
+ "duration": 943,
+ "summary": "Odcinek zaczyna się od rozmowy o filmach i kinach, a potem przechodzi do wojny: firmy wycofujące się z Rosji, racje żywnościowe znalezione w rosyjskich wozach i los jeńców. Na koniec są pochwała polskiego ambasadora w Kijowie, rozmowa o filmie producenta Kamila Janika i mail widza o sprzątaniu polskich cmentarzy na Ukrainie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pogaduszki przed nagraniem",
+   "summary_1_sentence": "Luźna rozmowa o platformie streamingowej i o tym, jak mało się w niej dzieje.",
+   "tags": [
+    "wstęp",
+    "streaming",
+    "seriale",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Filmy i kina",
+   "summary_1_sentence": "Rozmawiają o filmach (m.in. o psie wyciskającym łzy) i porównują jakość obrazu w Heliosie i Cinema City.",
+   "tags": [
+    "filmy",
+    "kino",
+    "helios",
+    "cinema city"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "McDonald's, KFC i jedzenie dla ukraińskich żołnierzy",
+   "summary_1_sentence": "Wymieniają sieci, które zostały w Rosji lub ją opuściły, i chwalą te, które rozdają żywność ukraińskim żołnierzom.",
+   "tags": [
+    "mcdonald's",
+    "kfc",
+    "rosja",
+    "pomoc",
+    "żywność"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Przeterminowane racje rosyjskich żołnierzy",
+   "summary_1_sentence": "Omawiają film z racjami żywnościowymi przejętymi z rosyjskiego wozu bojowego, przeterminowanymi o kilka lat.",
+   "tags": [
+    "racje żywnościowe",
+    "rosyjska armia",
+    "przeterminowane",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 481,
+   "title": "Jeńcy i matki rosyjskich żołnierzy",
+   "summary_1_sentence": "Komentują ukraińską akcję oddawania jeńców matkom i zastanawiają się, co ich czeka po powrocie do Rosji.",
+   "tags": [
+    "jeńcy",
+    "matki",
+    "rosja",
+    "dezerter"
+   ]
+  },
+  {
+   "start_seconds": 590,
+   "title": "Firmy pomagają Ukraińcom",
+   "summary_1_sentence": "Doceniają partnera programu, który udostępnia biura i mieszkania uchodźcom i daje pracownikom płatny urlop na pomaganie.",
+   "tags": [
+    "firmy",
+    "pomoc",
+    "uchodźcy",
+    "partnerzy"
+   ]
+  },
+  {
+   "start_seconds": 644,
+   "title": "Polski ambasador w Kijowie",
+   "summary_1_sentence": "Chwalą ambasadora Polski, który został w Kijowie, i życzą mu bezpiecznego powrotu.",
+   "tags": [
+    "ambasador",
+    "kijów",
+    "polska",
+    "podziękowanie"
+   ]
+  },
+  {
+   "start_seconds": 696,
+   "title": "Kamil Janik i film Sonata",
+   "summary_1_sentence": "Wspominają znajomego youtubera Kamila Janika, który wyprodukował film o niesłyszącym chłopcu uczącym się grać na fortepianie.",
+   "tags": [
+    "kamil janik",
+    "sonata",
+    "film",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 830,
+   "title": "Mail Michała o Przemyślanach",
+   "summary_1_sentence": "Michał opowiada o sprzątaniu polskich cmentarzy na Ukrainie i wspomina wycieczki z parafii w Przemyślanach.",
+   "tags": [
+    "maile",
+    "cmentarze",
+    "przemyślany",
+    "ukraina"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Putin",
+  "Bartosz Cichocki",
+  "Kamil Janik",
+  "Małgorzata Foremniak",
+  "Stuhr",
+  "Michał",
+  "ksiądz Piotr"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 345,
+   "text": "Racje żywnościowe rosyjskich żołnierzy przeterminowane o siedem lat."
+  },
+  {
+   "start_seconds": 481,
+   "text": "Matki, zabierajcie swoich synów do siebie."
+  },
+  {
+   "start_seconds": 644,
+   "text": "Kiedy ktoś coś takiego robi, to ja to po prostu doceniam."
+  }
+ ]
+}

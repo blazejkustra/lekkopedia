@@ -1,0 +1,83 @@
+{
+ "id": "3cXpc2jjLr8",
+ "title": "Tłusty Pączek - LS #784",
+ "date": "2014-02-27",
+ "duration": 296,
+ "summary": "Odcinek na Tłusty Czwartek z pączkami i żartami o obżarstwie. Główny wątek to opowieść o badaniach nad małpkami kapucynkami i pieniędzmi, rozmowa o podobieństwie ludzi do małp oraz wspomnienie szkolnego wykładu o marihuanie.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Tłusty Czwartek i pączki",
+   "summary_1_sentence": "Prowadzący mówią o pączkach, kaloriach i internetowych żartach o tłustym czwartku.",
+   "tags": [
+    "pączki",
+    "tłusty czwartek",
+    "kalorie",
+    "tesco"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Małpki kapucynki i altruizm",
+   "summary_1_sentence": "Eksperyment z altruistyczną i egoistyczną małpką pokazuje podstawy norm społecznych.",
+   "tags": [
+    "małpy",
+    "eksperyment",
+    "altruizm",
+    "społeczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Małpy uczą się pieniędzy",
+   "summary_1_sentence": "Małpy nauczone używania monet zaczęły płacić za seks i jedzenie.",
+   "tags": [
+    "pieniądze",
+    "małpy",
+    "prostytucja",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Czym różnimy się od małp",
+   "summary_1_sentence": "Dyskusja o podobieństwie mózgów, długiej nauce małp i modyfikacjach genów.",
+   "tags": [
+    "ewolucja",
+    "mózg",
+    "geny",
+    "małpy"
+   ]
+  },
+  {
+   "start_seconds": 231,
+   "title": "Marihuana wypala mózg",
+   "summary_1_sentence": "Wspomnienie szkolnego wykładu antynarkotykowego i żarty o dziurze w mózgu.",
+   "tags": [
+    "marihuana",
+    "szkoła",
+    "wykład",
+    "mózg"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Przydział pączków na Tłusty Czwartek",
+  "Przeciwstawianie pączków marihuanie jako zdrowszego wyboru"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Ludzie to są po prostu nieogłoszone małpy."
+  },
+  {
+   "start_seconds": 258,
+   "text": "Lepiej jedzcie pączki niż palcie marihuanę."
+  }
+ ]
+}

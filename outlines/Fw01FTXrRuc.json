@@ -1,0 +1,131 @@
+{
+ "id": "Fw01FTXrRuc",
+ "title": "Co to jest Uber? (i dlaczego przestałem go używać) | KWTW",
+ "date": "2015-07-29",
+ "duration": 750,
+ "summary": "Karol Paciorek krytycznie omawia Ubera: pokazuje, że nie pasuje on do idei sharing economy, i opisuje dumping cenowy, podatki oraz zmienne stawki. Rozmawiał z kierowcami, w tym Michałem, który pojawia się w odcinku. Kończy apelem o odpowiedzialność konsumentów za to, komu dają pieniądze.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Czym jest Uber",
+   "summary_1_sentence": "Uber to aplikacja łącząca kierowców bez licencji taksówkarskiej z pasażerami, w Polsce dostępna w Warszawie, Krakowie i Trójmieście.",
+   "tags": [
+    "uber",
+    "aplikacja",
+    "taksówka",
+    "uberpop"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Sharing economy",
+   "summary_1_sentence": "Airbnb i BlaBlaCar jako przykłady dzielenia się zasobami, które i tak się posiada.",
+   "tags": [
+    "sharing economy",
+    "airbnb",
+    "blablacar",
+    "michał"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Dlaczego Uber nie jest sharing economy",
+   "summary_1_sentence": "Po odjęciu elementów pobocznych Uber to zwykła taksówka z aplikacją, która agresywnie wchodzi na nowe rynki.",
+   "tags": [
+    "uber",
+    "taksówka",
+    "kontrowersje",
+    "berlin"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Dumping cenowy i dopłaty dla kierowców",
+   "summary_1_sentence": "Uber przez pierwsze miesiące działa po cenach dumpingowych i dopłaca kierowcom, na przykład w nowym oddziale w Krakowie.",
+   "tags": [
+    "dumping",
+    "ceny",
+    "kierowcy",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Flota wynajmowanych aut",
+   "summary_1_sentence": "W Warszawie część kierowców jeździ samochodami wynajmowanymi od firmy, co kłóci się z ideą dzielenia się.",
+   "tags": [
+    "flota",
+    "warszawa",
+    "samochody",
+    "wynajem"
+   ]
+  },
+  {
+   "start_seconds": 323,
+   "title": "Podatki Ubera i kierowców",
+   "summary_1_sentence": "Kierowcy mogą jeździć na czarno, a sama firma odprowadza podatki w kraju z niższymi stawkami.",
+   "tags": [
+    "podatki",
+    "kierowcy",
+    "firma",
+    "odpowiedzialność"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Zmienne stawki",
+   "summary_1_sentence": "Ceny rosną, gdy system uzna, że brakuje aut, jak podczas koncertu ACDC, i grożą monopolem po wyparciu taksówek.",
+   "tags": [
+    "stawki",
+    "monopol",
+    "koncert",
+    "taksówki"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Jazda po GPS i inwigilacja kierowców",
+   "summary_1_sentence": "Kierowca jedzie, jak pokaże aplikacja, a firma ma dostęp do jego lokalizacji; wspomniano pomysł szukania haków na dziennikarzy w USA.",
+   "tags": [
+    "gps",
+    "inwigilacja",
+    "dziennikarze",
+    "kutcher"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Taksówki kontra Uber i odpowiedzialność konsumenta",
+   "summary_1_sentence": "Paciorek apeluje, by konsumenci pamiętali, że wybierając firmę, decydują o tym, gdzie trafiają podatki i miejsca pracy.",
+   "tags": [
+    "konsument",
+    "podatki",
+    "taksówki",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Michał",
+  "Ashton Kutcher"
+ ],
+ "running_jokes": [
+  "Uber jako ostatnia instancja, która widziała, jak wracałeś po pijaku",
+  "Wstawki z marketingiem Ubera (pączki, lody)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 11,
+   "text": "Uber, czyli ostatnia instancja, która widziała, jaką trasą wczoraj po pijaku wracałeś do domu."
+  },
+  {
+   "start_seconds": 140,
+   "text": "Jeżeli wyrzucić elementy poboczne, to jest regularna taksówka z aplikacją."
+  },
+  {
+   "start_seconds": 637,
+   "text": "Chodzi mi o odpowiedzialność nas jako konsumentów za to, na co wydajemy pieniądze."
+  }
+ ]
+}

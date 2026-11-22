@@ -1,0 +1,115 @@
+{
+ "id": "bM4qVq9MBkY",
+ "title": "PILNE! CPK jednak w Niemczech",
+ "date": "2025-01-08",
+ "duration": 919,
+ "summary": "Odcinek zaczyna się od najpopularniejszego wideo TikToka roku i komentarza Artura Kurasińskiego, który Karol krytykuje jako boomerski. Potem prowadzący polecają aplikację Opal do ograniczania telefonu, rozmawiają o byciu boomerem i wreszcie o CPK, które według artykułu miałoby powstać koło Berlina.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wideo roku na TikToku",
+   "summary_1_sentence": "Odcinek zaczyna się od żartu o sponsorze i dyskusji o najpopularniejszym filmie TikToka i trendach.",
+   "tags": [
+    "tiktok",
+    "trendy",
+    "wideo roku"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Post Artura Kurasińskiego o TikToku",
+   "summary_1_sentence": "Czytają krytyczny wpis Kurasińskiego z LinkedIna o TikToku, a Karol uznaje go za boomerski.",
+   "tags": [
+    "kurasiński",
+    "linkedin",
+    "tiktok",
+    "boomerzy"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Nazwa nagrody TikToka",
+   "summary_1_sentence": "Karol uważa nazwę Video of the Year za mylącą, bo nagroda trafia do filmu z największą liczbą wyświetleń.",
+   "tags": [
+    "nagrody",
+    "tiktok",
+    "wyświetlenia"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Aplikacja Opal przeciw uzależnieniu od telefonu",
+   "summary_1_sentence": "Opisują aplikację Opal polecaną przez Radka Kotarskiego, która blokuje media społecznościowe i zmusza do przerwy na oddech.",
+   "tags": [
+    "opal",
+    "smartfon",
+    "social media",
+    "radek kotarski"
+   ]
+  },
+  {
+   "start_seconds": 548,
+   "title": "Czas w telefonie i boomerzy",
+   "summary_1_sentence": "Rozmawiają o tym, ile czasu spędzają w telefonach, i czytają mail od Christiana o programach dla boomerów.",
+   "tags": [
+    "boomerzy",
+    "telefon",
+    "mail od widza",
+    "młodzieżowe słowo roku"
+   ]
+  },
+  {
+   "start_seconds": 676,
+   "title": "CPK i lotnisko pod Berlinem",
+   "summary_1_sentence": "Komentują zmiany w programie CPK i artykuł, który błędnie umieszcza port między Poczdamem a Frankfurtem nad Odrą, po czym robią ankietę.",
+   "tags": [
+    "cpk",
+    "berlin",
+    "tusk",
+    "lotnisko",
+    "ankieta"
+   ]
+  },
+  {
+   "start_seconds": 860,
+   "title": "Niemiecki sponsor i wynik ankiety",
+   "summary_1_sentence": "Kończą odcinek reklamą Niemiec jako kierunku wakacyjnego i sprawdzają głosy w ankiecie, w której prowadzi Berlin.",
+   "tags": [
+    "niemcy",
+    "reklama",
+    "ankieta",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol",
+  "Włodek",
+  "Artur Kurasiński",
+  "Radek Kotarski",
+  "Christian",
+  "Filip Czernicki",
+  "Donald Tusk",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Odcinek sponsorowany przez Republikę Federalną Niemiec",
+  "Boomer jako spektrum",
+  "Gwiazdy tańczą na dupie",
+  "Żart z nazwy Poczdam jako lokalizacji CPK"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Dzisiejszy odcinek programu Lekko Stronniczy był sponsorowany przez Republikę Federalną Niemiec."
+  },
+  {
+   "start_seconds": 157,
+   "text": "Nie możesz mi dać lizaka rozpakowanego, postawić go 5 cm przed nosem i powiedzieć: nie liż."
+  },
+  {
+   "start_seconds": 651,
+   "text": "Wszyscy jesteśmy na spektrum boomera."
+  }
+ ]
+}

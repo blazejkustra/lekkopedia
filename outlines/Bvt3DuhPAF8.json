@@ -1,0 +1,123 @@
+{
+ "id": "Bvt3DuhPAF8",
+ "title": "Bozon Higgsa - LS #539",
+ "date": "2013-03-21",
+ "duration": 510,
+ "summary": "Prowadzący zaczynają od bozonu Higgsa i wspominają własne lekcje fizyki w liceum. Potem komentują spadek liczby kandydatów na prawo jazdy po nowych przepisach, żartują z Elek, nowej matury i jeża w klatce, a Włodek na końcu próbuje stworzyć własny program o cyckach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Włodek opowiada, jak wstawili mu kamerę przed twarz, i wspomina Karola jako współprowadzącego.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "karol",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Bozon Higgsa",
+   "summary_1_sentence": "Fizycy z CERN odkryli tak zwaną boską cząstkę, a prowadzący żartują o jej roli w powstaniu świata.",
+   "tags": [
+    "bozon higgsa",
+    "cern",
+    "fizyka",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Fizyka w liceum",
+   "summary_1_sentence": "Karol opowiada anegdotę o młodej nauczycielce fizyki i referacie o Einsteinie i Newtonie.",
+   "tags": [
+    "liceum",
+    "fizyka",
+    "anegdota",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Nowe prawo jazdy",
+   "summary_1_sentence": "Po zmianie przepisów trzy razy mniej osób zapisuje się na egzaminy, a prowadzący komentują koszty i trudność.",
+   "tags": [
+    "prawo jazdy",
+    "egzamin",
+    "przepisy",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Elki na drodze",
+   "summary_1_sentence": "Żartują o wyborze pasa na skrzyżowaniu, gdy z przodu stoi samochód z literą L.",
+   "tags": [
+    "elka",
+    "kierowcy",
+    "skrzyżowanie",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Nowa matura",
+   "summary_1_sentence": "Wspominają pierwszy rocznik nowej matury i żartują o wypowiedzi jedynego, któremu się udało.",
+   "tags": [
+    "matura",
+    "szkoła",
+    "nauka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 363,
+   "title": "Jeż w klatce",
+   "summary_1_sentence": "Karol i Włodek opowiadają, jak jeż hałasował i drapał ścianę, gdy Włodek się nim opiekował.",
+   "tags": [
+    "jeż",
+    "zwierzęta",
+    "anegdota",
+    "noc"
+   ]
+  },
+  {
+   "start_seconds": 442,
+   "title": "Nowy program Włodka o cyckach",
+   "summary_1_sentence": "Gdy Karol jest w drugim pokoju, Włodek próbuje stworzyć program o cyckach, dzieląc je na kategorie.",
+   "tags": [
+    "cycki",
+    "program",
+    "żarty",
+    "włodek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Albert Einstein",
+  "Thomas Edison",
+  "Isaac Newton",
+  "Nikola Tesla",
+  "Galileusz",
+  "Mikołaj Kopernik",
+  "Władymir Małkowski"
+ ],
+ "running_jokes": [
+  "Jeż w klatce pod biurkiem",
+  "Przekonanie, że nauka, nauka jeszcze raz nauka, bogaci",
+  "Włodek chce prowadzić własny program"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 337,
+   "text": "Nauka, nauka jeszcze raz nauka. Ciężką pracą się ludzie bogacą."
+  },
+  {
+   "start_seconds": 420,
+   "text": "Wam się wydaje, że jeże są słodkie, to nie mieliście jeża w domu."
+  }
+ ]
+}

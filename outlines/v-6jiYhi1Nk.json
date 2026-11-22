@@ -1,0 +1,112 @@
+{
+ "id": "v-6jiYhi1Nk",
+ "title": "Anomalie pogodowe w Chinach",
+ "date": "2024-03-21",
+ "duration": 812,
+ "summary": "Prowadzący omawiają wideo o stuprocentowej wilgotności w Chinach, a potem dane o oponach i klockach hamulcowych jako źródle mikroplastiku. Dalej dyskutują o przyszłości samochodów elektrycznych, deklaracji Mercedesa o 2030 roku i pomysłach na zasłonięcie słońca. Odcinek kończy się mailem o pracy w inFakcie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wybór tematu odcinka",
+   "summary_1_sentence": "Prowadzący wybierają między rekordem Guinnessa, Chinami i oponami, po czym decydują się zacząć od chińskich nagrań.",
+   "tags": [
+    "wybór tematu",
+    "chiny",
+    "rozmowa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Stuprocentowa wilgotność w Chinach",
+   "summary_1_sentence": "Ludzie pokazują wodę na ścianach mieszkań, a prowadzący sprawdzają, czy nagrania są prawdziwe, w tym przez chińskie źródła.",
+   "tags": [
+    "chiny",
+    "wilgotność",
+    "pogoda",
+    "weryfikacja"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Opony i mikroplastik w oceanach",
+   "summary_1_sentence": "Opony mają stanowić dużą część mikroplastiku trafiającego do oceanów, więc prowadzący liczą kauczuk syntetyczny i naturalny.",
+   "tags": [
+    "opony",
+    "mikroplastik",
+    "oceany",
+    "ekologia"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Klocki hamulcowe a samochody elektryczne",
+   "summary_1_sentence": "Pyły z klocków hamulcowych zwiększają pm2,5 i pm1, a samochody elektryczne hamują częściej silnikiem.",
+   "tags": [
+    "klocki hamulcowe",
+    "pm2.5",
+    "samochody elektryczne",
+    "smog"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Mercedes po 2030 roku i wodór",
+   "summary_1_sentence": "Szef Mercedesa mówi, że Europa nie będzie gotowa na sprzedaż wyłącznie aut elektrycznych w 2030 roku, więc prowadzący rozważają wodór i hybrydy.",
+   "tags": [
+    "mercedes",
+    "2030",
+    "wodór",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 556,
+   "title": "Zasłonięcie słońca",
+   "summary_1_sentence": "Rozmowa o pomyśle zmniejszania nasłonecznienia na wzór erupcji Pinatubo i o krytyce prof. Bogdana Chojnickiego, który woli zajmować się przyczynami.",
+   "tags": [
+    "geoinżynieria",
+    "pinatubo",
+    "klimat",
+    "słońce"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Mail o infakcie i oferta pracy",
+   "summary_1_sentence": "Jan opisuje porządek na slackowym kanale general w inFakcie, a prowadzący czytają ogłoszenie o pracy i żartują z benefitów.",
+   "tags": [
+    "infakt",
+    "praca",
+    "slack",
+    "reklama"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ola Källenius",
+  "Bogdan Chojnicki",
+  "Elon Musk",
+  "Jan"
+ ],
+ "running_jokes": [
+  "„A teraz prawdziwa bomba w Lekko Stronniczym”",
+  "spisek o dobrych skarpetkach i żarówkach",
+  "pytanie, czy ziomek z suszarką suszy sufit",
+  "parking rowerowy tylko dla zarządu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 293,
+   "text": "A teraz prawdziwa bomba w Lekko Stronniczym, super ciekawy temat."
+  },
+  {
+   "start_seconds": 425,
+   "text": "Wyszło szydło z worka, dawaj, daliśmy się zmanipulować lobby elektrycznej mobilności."
+  },
+  {
+   "start_seconds": 794,
+   "text": "Mielibyśmy konflikt interesów."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "OM6gSdgiuKw",
+ "title": "Oglądamy nasze stare filmy",
+ "date": "2024-10-24",
+ "duration": 985,
+ "summary": "Prowadzący oglądają swoje stare filmy i komentują ich poziom, a po drodze omawiają nowinki: pochodzenie laureatów Nobla, roboty Tesli sterowane przez ludzi i chiński pociąg magnetyczny. Potem rozmawiają o policyjnym Cybertrucku, życiu w Kalifornii, wyborach w USA i ocenie prezydentury Andrzeja Dudy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bogaci rodzice a Nagrody Nobla",
+   "summary_1_sentence": "Omawiają badanie pokazujące, że wielu laureatów Nobla miało zamożnych rodziców, i dyskutują o wyrównywaniu szans.",
+   "tags": [
+    "nobel",
+    "edukacja",
+    "nierówności",
+    "nauka",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Roboty Tesli i obietnice Muska",
+   "summary_1_sentence": "Roboty z prezentacji Tesli były sterowane przez ludzi, a Musk od lat obiecuje rzeczy, które się nie pojawiają.",
+   "tags": [
+    "elon musk",
+    "tesla",
+    "roboty",
+    "chatgpt",
+    "obietnice"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Oglądamy stare filmy",
+   "summary_1_sentence": "Karol i Włodek oglądają swoje dawne nagrania i śmieją się z ich jakości oraz scenopisarstwa.",
+   "tags": [
+    "stare filmy",
+    "retrospekcja",
+    "humor",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 570,
+   "title": "Hyperloop i chiński pociąg magnetyczny",
+   "summary_1_sentence": "Rozmowa o zamkniętym projekcie Hyperloop i testach chińskiego pociągu o ogromnej prędkości.",
+   "tags": [
+    "hyperloop",
+    "chiny",
+    "pociąg",
+    "technologia",
+    "transport"
+   ]
+  },
+  {
+   "start_seconds": 648,
+   "title": "Policyjny Cybertruck",
+   "summary_1_sentence": "Żartują o Cybertrucku jako radiowozie i o tym, jakimi byliby policjantami w parze.",
+   "tags": [
+    "cybertruck",
+    "policja",
+    "tesla",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Mieszkanie w Kalifornii",
+   "summary_1_sentence": "Fantazjują, jak wyglądałoby życie w Kalifornii, i uznają, że w Polsce mieszka się lepiej.",
+   "tags": [
+    "kalifornia",
+    "życie",
+    "polska",
+    "surfing"
+   ]
+  },
+  {
+   "start_seconds": 763,
+   "title": "Harris, Trump i Twitter",
+   "summary_1_sentence": "Komentują sondaże w USA, możliwość rozmowy Trumpa z Roganem i liczbę obserwujących na Twitterze.",
+   "tags": [
+    "wybory usa",
+    "trump",
+    "harris",
+    "twitter",
+    "joe rogan"
+   ]
+  },
+  {
+   "start_seconds": 817,
+   "title": "Orędzie Dudy i sondaż o jego prezydenturze",
+   "summary_1_sentence": "Omawiają sondaż oceniający kończącą się prezydenturę Andrzeja Dudy oraz główne zarzuty wobec niego.",
+   "tags": [
+    "andrzej duda",
+    "sondaż",
+    "polityka",
+    "prezydent",
+    "ułaskawienie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Elon Musk",
+  "Donald Trump",
+  "Kamala Harris",
+  "Joe Rogan",
+  "Andrzej Duda",
+  "Mariusz Kamiński",
+  "Maciej Wąsik",
+  "John Wick"
+ ],
+ "running_jokes": [
+  "Zapytajmy ChatGPT o proste obliczenia",
+  "Śmiech z własnych starych scen i dubli"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Chcesz osiągnąć sukces? Zacznij od bogatych rodziców, to pomaga."
+  },
+  {
+   "start_seconds": 515,
+   "text": "To był nasz poziom scenopisarstwa."
+  },
+  {
+   "start_seconds": 622,
+   "text": "Dawniej trzeba było uczyć się liczenia w pamięci, potem liczydło, teraz mamy ChatGPT."
+  }
+ ]
+}

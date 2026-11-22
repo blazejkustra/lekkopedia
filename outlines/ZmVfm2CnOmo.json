@@ -1,0 +1,120 @@
+{
+ "id": "ZmVfm2CnOmo",
+ "title": "FILMWEB: krytycy filmowi vs. widzowie",
+ "date": "2024-03-27",
+ "duration": 941,
+ "summary": "Odcinek zaczyna się od doniesień o nowym nośniku optycznym, który mógłby mieścić petabajty danych, i od żartów o długu za miejsce na dysku. Dalej prowadzący oglądają stary klip zespołu z playbackiem i dyskutują o krytykach filmowych kontra widzowie, w tym o Holy Motors i Na Zachodzie bez zmian. Kończy go sprostowanie maila pana Stanisława, taksówkarza z Wrocławia.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powrót płyt CD",
+   "summary_1_sentence": "Prowadzący zapowiadają, że CD-romy powrócą dzięki badaniu opublikowanemu w Nature.",
+   "tags": [
+    "cd",
+    "nośniki",
+    "nature",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Problem z przechowywaniem danych",
+   "summary_1_sentence": "Rozmowa o dyskach, chmurze, kosztach subskrypcji i długu 1200 zł do rozliczenia, a potem o nowym zapisie na płytach o pojemności petabajtów.",
+   "tags": [
+    "dyski",
+    "chmura",
+    "petabajty",
+    "dane",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Milli Vanilli i playback",
+   "summary_1_sentence": "Oglądanie klipu z członkiem zespołu oszustów i dyskusja o playbacku w show-biznesie, w tym u Justina Timberlake'a.",
+   "tags": [
+    "milli vanilli",
+    "playback",
+    "timberlake",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 424,
+   "title": "Krytycy kontra widzowie: Na Zachodzie bez zmian",
+   "summary_1_sentence": "Dyskusja o recenzji filmu Na Zachodzie bez zmian i o tym, czy film musi poruszać fabułą, czy wystarczy muzyka.",
+   "tags": [
+    "krytycy",
+    "filmweb",
+    "na zachodzie bez zmian",
+    "oscary"
+   ]
+  },
+  {
+   "start_seconds": 553,
+   "title": "Holy Motors i odczuwanie filmu",
+   "summary_1_sentence": "Karol broni Holy Motors i porównuje odbiór filmu do oglądania abstrakcyjnego obrazu Marka Rothko.",
+   "tags": [
+    "holy motors",
+    "rothko",
+    "odbiór sztuki",
+    "filmweb"
+   ]
+  },
+  {
+   "start_seconds": 657,
+   "title": "Austin Butler i aktorska uroda",
+   "summary_1_sentence": "Żartobliwa rozmowa o urodzie Austina Butlera i o tym, czy aktorom wystarczy dobry wygląd.",
+   "tags": [
+    "austin butler",
+    "aktorzy",
+    "uroda",
+    "hoffman"
+   ]
+  },
+  {
+   "start_seconds": 734,
+   "title": "Sprostowanie pana Stanisława",
+   "summary_1_sentence": "Prowadzący czytają maila pana Stanisława o taksówkach, ubezpieczeniach i cenach umownych, a potem komentują jego klaryfikację.",
+   "tags": [
+    "taksówkarze",
+    "pan stanisław",
+    "sprostowanie",
+    "maile",
+    "wrocław"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Justin Timberlake",
+  "Austin Butler",
+  "Philip Seymour Hoffman",
+  "Steven Spielberg",
+  "Mark Rothko",
+  "Jan Matejko",
+  "Pan Stanisław z Wrocławia",
+  "Tomek Czukiewski"
+ ],
+ "running_jokes": [
+  "Dług za miejsce w chmurze do rozliczenia",
+  "Pan Stanisław z Wrocławia i taksówki",
+  "Nie ma przypadków, świat chciał, żebyś tu trafił",
+  "Wzajemne przerywanie sobie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 1,
+   "text": "A kto powiedział, że to był przypadek? Nie jesteś tutaj przypadkowo."
+  },
+  {
+   "start_seconds": 254,
+   "text": "Każdy zasługuje na drugą szansę."
+  },
+  {
+   "start_seconds": 760,
+   "text": "Panie Stanisławie, mam nadzieję, że nie ma między nami złej krwi."
+  }
+ ]
+}

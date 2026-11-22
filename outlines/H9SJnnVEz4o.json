@@ -1,0 +1,93 @@
+{
+ "id": "H9SJnnVEz4o",
+ "title": "Odcinek wigilijny - Lekko Stronniczy #1102",
+ "date": "2019-12-24",
+ "duration": 669,
+ "summary": "Wigilijny odcinek, w którym prowadzący składają sobie świąteczne życzenia i odbierają prezent od producenta instalacji gazowych BRC. Omawiają emisję „Kevina samego w domu” i reklamę Google z Macaulayem Culkinem. Następnie komentują decyzję Komisji Etyki Reklamy w sprawie spotu Travisto i kończą apelem o rozsądek przy świątecznym stole.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Świąteczne życzenia",
+   "summary_1_sentence": "Karol i Włodek życzą sobie nawzajem wesołych świąt, powodzenia w biznesie i podsumowania roku.",
+   "tags": [
+    "życzenia",
+    "święta",
+    "wigilia",
+    "rok"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Prezent od BRC",
+   "summary_1_sentence": "Producent instalacji gazowych BRC przysłał prowadzącym prezent (kubek, gaśnicę i trójkąt ostrzegawczy) w podzięce za pochwałę w poprzednim odcinku.",
+   "tags": [
+    "prezent",
+    "brc",
+    "barter",
+    "lpg",
+    "samochód"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Kevin sam w domu i reklama Google",
+   "summary_1_sentence": "Prowadzący zapowiadają świąteczną emisję filmu w Polsacie i omawiają reklamę Google z Macaulayem Culkinem oraz jej krytykę.",
+   "tags": [
+    "kevin sam w domu",
+    "culkin",
+    "google",
+    "reklama",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 434,
+   "title": "Travisto i Komisja Etyki Reklamy",
+   "summary_1_sentence": "Komisja oddaliła skargę na reklamę preparatu Travisto z hasłem o golonce i wołowinie jako miłym początku, a prowadzący opowiadają, jak preparat funkcjonuje w życiu codziennym.",
+   "tags": [
+    "travisto",
+    "reklama",
+    "komisja etyki",
+    "jedzenie",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Pożegnanie i apel o rozsądek",
+   "summary_1_sentence": "Na koniec prowadzący przypominają o bezpieczeństwie na drodze i o tym, żeby nie przejadać się w święta.",
+   "tags": [
+    "pożegnanie",
+    "bezpieczeństwo",
+    "święta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Macaulay Culkin",
+  "Jimmy Fallon",
+  "Michał Oleszczyk",
+  "Grzegorz Ryś"
+ ],
+ "running_jokes": [
+  "Trójkąt ostrzegawczy, gaśnica i bezpieczeństwo na drodze jako element życzeń",
+  "Hasło z reklamy Travisto: golonka i wołowina to miły początek",
+  "Barter z producentem instalacji gazowych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Żeby rodzice nie zapomnieli o mnie wyjeżdżając z domu na wakacje."
+  },
+  {
+   "start_seconds": 537,
+   "text": "Golonka i wołowina to miły początek."
+  },
+  {
+   "start_seconds": 616,
+   "text": "Nie przejedzcie się w te święta."
+  }
+ ]
+}

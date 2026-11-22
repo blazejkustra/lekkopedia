@@ -1,0 +1,105 @@
+{
+ "id": "p1e76aX--0s",
+ "title": "Włodek jedzie na wakacje - Lekko Stronniczy #1182",
+ "date": "2020-04-14",
+ "duration": 627,
+ "summary": "Odcinek zaczyna się od żartów i dowcipów z internetu, a główny temat to wypowiedź Billa Gatesa o cyfrowym certyfikacie odporności. Prowadzący rozważają, jak taki system wpłynąłby na prywatność i podróże. Dalej rozmawiają o maseczkach w Polsce i w Czechach oraz o tym, że maseczka chroni przede wszystkim innych.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Wstęp i program rozrywkowy",
+   "summary_1_sentence": "Prowadzący witają widzów i żartują, że program rusza o 18:00 nawet gdy nie są gotowi.",
+   "tags": [
+    "wstęp",
+    "program",
+    "żart",
+    "18:00"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Dowcipy z internetu",
+   "summary_1_sentence": "Czytają żarty z dowcipy.pl, w tym o jedynych mediach, które nie kłamią.",
+   "tags": [
+    "dowcipy",
+    "humor",
+    "wybory",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Cyfrowy certyfikat odporności",
+   "summary_1_sentence": "Bill Gates mówi o konieczności wprowadzenia cyfrowego certyfikatu odporności, co prowadzi do dyskusji o prywatności.",
+   "tags": [
+    "bill gates",
+    "certyfikat",
+    "prywatność",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Śledzenie, lotniska i wolność",
+   "summary_1_sentence": "Porównują ograniczenia wolności po zamachach i na lotniskach z możliwym certyfikatem do podróży.",
+   "tags": [
+    "lotniska",
+    "terroryzm",
+    "wolność",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 380,
+   "title": "Czechy i noszenie masek",
+   "summary_1_sentence": "Rozmawiają o tym, jak Czesi solidarnie noszą maseczki, w przeciwieństwie do komunikatów w Polsce.",
+   "tags": [
+    "czechy",
+    "maseczki",
+    "solidarność",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 432,
+   "title": "Maseczka chroni innych",
+   "summary_1_sentence": "Tłumaczą, że maseczka chroni otoczenie przed osobą zakażoną bez objawów, i zachęcają do szycia własnych.",
+   "tags": [
+    "maseczki",
+    "zakażenia",
+    "bezobjawowi",
+    "szycie"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Prośba o suba i zakończenie",
+   "summary_1_sentence": "Parodia próśb youtuberów o suby i dzwoneczek oraz pożegnanie widzów.",
+   "tags": [
+    "parodia",
+    "subskrypcja",
+    "youtube",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bill Gates"
+ ],
+ "running_jokes": [
+  "Parodia próśb o suba i dzwoneczek",
+  "Gaz gaz gaz (zapętlone napisy)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 61,
+   "text": "Jedyne media, które nie kłamią: woda, prąd i gaz."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Rzeczy skrojone na trudne czasy mają tendencję do pozostawania z nami na dłużej."
+  }
+ ]
+}

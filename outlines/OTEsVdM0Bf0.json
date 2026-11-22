@@ -1,0 +1,87 @@
+{
+ "id": "OTEsVdM0Bf0",
+ "title": "Wiecie co z nim zrobić - LS #314",
+ "date": "2012-05-10",
+ "duration": 391,
+ "summary": "Prowadzący sprzeczają się o Androida i iPada, a potem omawiają teorię planowanej nieprzydatności sprzętu, od żarówek po drukarki. Kończą rozmową o leworęcznych jako indywidualistach, a Karol oskarża Włodka o bycie fanboyem Apple'a.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Niezwykłe powitanie",
+   "summary_1_sentence": "Żartują, jak powitać widzów inaczej niż zwykle, i że prawdziwy powód pojawi się na końcu.",
+   "tags": [
+    "wstęp",
+    "humor",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Docenisz jak stracisz",
+   "summary_1_sentence": "Dyskutują o przysłowiu docenisz jak stracisz i grożą rozwaleniem iPada.",
+   "tags": [
+    "ipad",
+    "humor",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Pogoda i komentarze",
+   "summary_1_sentence": "Pytają widzów w komentarzach, czy przeszkadza im pogoda, i żartują z partii winnej.",
+   "tags": [
+    "pogoda",
+    "komentarze",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Zaprojektowane, by umrzeć młodo",
+   "summary_1_sentence": "Opisują, jak producenci żarówek, drukarek i samochodów celowo skracają życie sprzętu.",
+   "tags": [
+    "planned obsolescence",
+    "żarówki",
+    "drukarki",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Android kontra Apple",
+   "summary_1_sentence": "Karol oskarża Włodka o branie pieniędzy od Apple'a, a Włodek broni iPada.",
+   "tags": [
+    "android",
+    "apple",
+    "fanboy",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Leworęczni i praworęczni",
+   "summary_1_sentence": "Rozważają, że praworęczni to konformiści, a leworęczni indywidualiści.",
+   "tags": [
+    "leworęczni",
+    "psychologia",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tytus"
+ ],
+ "running_jokes": [
+  "Android kontra iPad",
+  "Włodek jako fanboy Apple'a",
+  "wiecie co z nim zrobić"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 316,
+   "text": "Praworęczni to konformiści, a leworęczni to indywidualiści."
+  }
+ ]
+}

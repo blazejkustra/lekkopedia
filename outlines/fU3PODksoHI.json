@@ -1,0 +1,73 @@
+{
+ "id": "fU3PODksoHI",
+ "title": "Ognisko kwietniowe - LS #566",
+ "date": "2013-04-29",
+ "duration": 379,
+ "summary": "Prowadzący omawiają badania o tym, że drugie małżeństwo ma większe szanse na trwałość, i żartują z kredytów oraz wspólnych wakacji w Egipcie. W drugiej części komentują kwietniowe ognisko studentów na Zakrzówku w Krakowie, interwencję policji i mandaty.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Jak stworzyć szczęśliwe małżeństwo",
+   "summary_1_sentence": "Zaczynają od wniosku z badań, że udany związek zwykle wymaga najpierw rozwodu.",
+   "tags": [
+    "małżeństwo",
+    "rozwód",
+    "badania",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Drugi związek i wspólne wakacje",
+   "summary_1_sentence": "Żartują, że drugi związek trwa dłużej dzięki doświadczeniu, a pierwszy przetrwa wakacje wykupione w styczniu.",
+   "tags": [
+    "małżeństwo",
+    "wakacje",
+    "egipt",
+    "kredyt"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Kwietniowe ognisko na Zakrzówku",
+   "summary_1_sentence": "Opisują studencką imprezę z kilkoma tysiącami osób, trzema policjantami na dole łąki i jednym rannym.",
+   "tags": [
+    "zakrzówek",
+    "kraków",
+    "studenci",
+    "ognisko",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Mandaty dla studentów",
+   "summary_1_sentence": "Komentują mandaty na ponad 10 000 zł i sarkastycznie pytają, gdzie byli rodzice.",
+   "tags": [
+    "mandaty",
+    "policja",
+    "studenci",
+    "pieniądze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Kryśka jako była żona",
+  "Wakacje w Szarm el-Szejk jako spoiwo małżeństwa",
+  "Wszyscy wiedzą, że studenci nie mają pieniędzy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 60,
+   "text": "Drugie małżeństwo będzie dużo lepsze."
+  },
+  {
+   "start_seconds": 244,
+   "text": "Ludzie w Krakowie bardzo potrafią się bawić."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "iod8grwnGEM",
+ "title": "Audycja Radiowa - LS #301",
+ "date": "2012-04-23",
+ "duration": 420,
+ "summary": "Odcinek stylizowany na audycję radiową. Prowadzący opowiadają o Radzimirze, który wygrał konkurs Beyoncé, a potem odgrywają radio Foxy z konkursami SMS, korkami i telefonami słuchaczy. Pojawia się też wątek tymczasowego McDonalda w Warszawie na Euro 2012.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Podziękowania za warsztaty w Szczecinie",
+   "summary_1_sentence": "Włodek dziękuje za warsztaty w Szczecinie i żartuje o przeżyciach z nimi związanych.",
+   "tags": [
+    "szczecin",
+    "warsztaty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Radzimir wygrywa konkurs Beyoncé",
+   "summary_1_sentence": "Wymyślają historię o Radzimirze, zwycięzcy konkursu na najlepszy kawałek, do którego dzwoni przez Skype'a Beyoncé.",
+   "tags": [
+    "beyonce",
+    "radzimir",
+    "konkurs",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Lekcje robienia kanapek",
+   "summary_1_sentence": "Wspominają szkolne zajęcia, na których uczono robić kanapki, i kłócą się o poprawną polszczyznę.",
+   "tags": [
+    "szkoła",
+    "kanapki",
+    "język polski"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Radio Foxy, serwis i konkurs SMS",
+   "summary_1_sentence": "Odgrywają radiowców zapowiadających serwis informacyjny, korki i konkurs SMS z nagrodą w postaci singla Beyoncé.",
+   "tags": [
+    "radio",
+    "skecz",
+    "konkurs",
+    "korki"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Pan Artur i McDonald zamiast muzeum",
+   "summary_1_sentence": "Żartują z maila do radia i z tymczasowego McDonalda w Warszawie, który ma stanąć na Euro zamiast Muzeum Sztuki Nowoczesnej.",
+   "tags": [
+    "euro 2012",
+    "mcdonald",
+    "warszawa",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 351,
+   "title": "Słuchacz Tomek i kącik muzyczny",
+   "summary_1_sentence": "Odbierają telefon od Tomka, który chciał tylko być na antenie, i zapowiadają płytę Stinga.",
+   "tags": [
+    "radio",
+    "sting",
+    "słuchacz",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radzimir Dęski",
+  "Beyoncé",
+  "Linkin Park",
+  "Magdalena Masny",
+  "Artur",
+  "Tomek",
+  "Sting"
+ ],
+ "running_jokes": [
+  "Radzimir Dęski i jego imię",
+  "parodia radiowców z radia Foxy",
+  "Włodek jako ignorant w kwestii języka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 3038,
+   "text": "Radio Foxy, najlepsza muzyka każdego dnia, nawet na kiblu."
+  }
+ ]
+}

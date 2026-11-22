@@ -1,0 +1,76 @@
+{
+ "id": "uJzbNUNilZs",
+ "title": "Oryginalne podróbki - LS #704",
+ "date": "2013-11-07",
+ "duration": 277,
+ "summary": "Odcinek o Włochach, którzy kupują podróbki bez żadnych oporów, ujęty w formę parodii programu ekonomicznego z ministrem. Prowadzący żartują z podróbek luksusowych marek, z Rolexa za 20 zł i z tego, że idealna podróbka musiałaby mieć tę samą nazwę i logo.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i pomyłki w tle",
+   "summary_1_sentence": "Krótka scenka za kulisami z taśmą i przekomarzaniem, po której padają powitanie i zapowiedź tematu.",
+   "tags": [
+    "intro",
+    "kulisy",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Skecz Puls Interesów",
+   "summary_1_sentence": "Parodia programu ekonomicznego z ministrem rozmawiającym o Włochach kupujących podróbki Louis Vuitton, Gucci czy Nike.",
+   "tags": [
+    "skecz",
+    "parodia",
+    "podróbki",
+    "minister"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Podróbki, których nie widać",
+   "summary_1_sentence": "Rozmawiają o statystyce, że część Włochów nie dostrzega, iż kupuje podróbki, i o modzie, która może dotrzeć do Polski.",
+   "tags": [
+    "włochy",
+    "statystyka",
+    "moda",
+    "podróbki"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Rolex za 20 złotych",
+   "summary_1_sentence": "Żartują, jak powinna wyglądać prawdziwa podróbka, i opowiadają o zegarku Włodka od taty z Chin.",
+   "tags": [
+    "rolex",
+    "chiny",
+    "zegarek",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Żegnają się, polecając odcinek Do kina o filmie Wyścig i zapowiadając Dwa w jednym.",
+   "tags": [
+    "do kina",
+    "pożegnanie",
+    "wyścig"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "parodia programu ekonomicznego z teką ministra",
+  "zegarek Rolex za 20 zł od taty z Chin"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 215,
+   "text": "Ten Rolex kosztował 20 zł i tata mi go przywiózł z Chin."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "9VVi245mSKc",
+ "title": "Jest drama. Czekolada Gate",
+ "date": "2025-12-22",
+ "duration": 922,
+ "summary": "Odcinek z początku tygodnia przedświątecznego. Prowadzący spierają się o to, czy czekolada Schogetten sprzedawana jako gdańska na jarmarku to oszustwo, a potem komentują wpis dr. Michała Wrzoska o zakazie polecania produktów przez dietetyków. Na koniec żartują z ISO i zapraszają na kolejny odcinek.",
+ "topics": [
+  {
+   "start_seconds": 21,
+   "title": "Przedświąteczny początek",
+   "summary_1_sentence": "Zaczynają od świątecznych skarpetek i zapowiedzi tematów na cały tydzień.",
+   "tags": [
+    "święta",
+    "początek",
+    "skarpetki",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 48,
+   "title": "Czekolada gdańska z jarmarku",
+   "summary_1_sentence": "Dyskutują o czekoladzie sprzedawanej na gdańskim jarmarku za 25 zł, która okazała się przepakowaną Schogetten, i o tym, czy jest wyrobem czekoladopodobnym.",
+   "tags": [
+    "czekolada",
+    "jarmark",
+    "gdańsk",
+    "schogetten",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 468,
+   "title": "Dr Wrzosek i zakaz reklamowania przez dietetyków",
+   "summary_1_sentence": "Omawiają wpis Michała Wrzoska, który stracił umowę reklamową, bo prawo zabrania specjalistom polecać produkty.",
+   "tags": [
+    "wrzosek",
+    "dietetyk",
+    "prawo",
+    "reklama",
+    "linkedin"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Żart o partnerstwie i wyrównaniu",
+   "summary_1_sentence": "Proponują przejęcie niedoszłego deala Wrzoska i zamykają odcinek żartami o ISO w kamerze.",
+   "tags": [
+    "wyrównanie",
+    "żarty",
+    "iso",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał Wrzosek",
+  "Bogdan Rymanowski",
+  "Craftman 24"
+ ],
+ "running_jokes": [
+  "Dostałeś wyrównanie",
+  "Schogetten jako partner odcinka",
+  "Żart o LinkedInie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 545,
+   "text": "Cynizm, chciwość, niewiedza. Nie mam pojęcia."
+  },
+  {
+   "start_seconds": 648,
+   "text": "Siedzenie na LinkedInie jest w tym top 5."
+  },
+  {
+   "start_seconds": 806,
+   "text": "Partnerem dzisiejszego odcinka jest czekolada Schogetten."
+  }
+ ]
+}

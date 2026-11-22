@@ -1,0 +1,94 @@
+{
+ "id": "iOXIfCsQO0Y",
+ "title": "Samochody nas zabiją - LS #839",
+ "date": "2014-05-15",
+ "duration": 378,
+ "summary": "Prowadzący rozmawiają o samochodach sterowanych przez komputer i dylemacie, kogo auto powinno ratować w sytuacji bez dobrego wyjścia. W drugiej części czytają maila Wiktorii z Anglii, która szuka towarzystwa na miesięczny wyjazd wakacyjny. Całość jest utrzymana w żartobliwym tonie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie",
+   "summary_1_sentence": "Prowadzący witają się, żartując z głośności i planu filmowego.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Samochody bez kierowcy",
+   "summary_1_sentence": "Google testuje w Kalifornii auta jeżdżące samodzielnie, a prowadzący zastanawiają się nad ich wejściem do codziennego życia.",
+   "tags": [
+    "google",
+    "samochody",
+    "technologia",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Dylemat: kogo ratować",
+   "summary_1_sentence": "Auto w sytuacji awaryjnej będzie musiało wybierać między pasażerem a grupą ludzi na poboczu.",
+   "tags": [
+    "etyka",
+    "dylemat",
+    "wypadek",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Spór o wartościowanie życia",
+   "summary_1_sentence": "Prowadzący spierają się, czy lepiej poświęcić dwie osoby zamiast ośmiu i czy człowiek w ogóle potrafi tu racjonalnie zdecydować.",
+   "tags": [
+    "etyka",
+    "życie",
+    "pragmatyzm",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Kto napisze algorytmy",
+   "summary_1_sentence": "Rozmowa o tym, że producenci mogą reklamować systemy chroniące przede wszystkim kierowcę, oraz o jakości oprogramowania takich aut.",
+   "tags": [
+    "algorytmy",
+    "android",
+    "reklama",
+    "hakowanie"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Wiktoria szuka towarzystwa na wakacje",
+   "summary_1_sentence": "Prowadzący czytają maila widzki mieszkającej w Anglii, która szuka kogoś na miesięczny wyjazd, zwłaszcza na Bałkany lub do Hiszpanii.",
+   "tags": [
+    "widzowie",
+    "wakacje",
+    "wyjazd",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Wiktoria",
+  "Jacek Rakowski"
+ ],
+ "running_jokes": [
+  "Dopowiadane przez Włodka \"wow\" przy wyliczaniu cech Wiktorii",
+  "Nagłe groźby w stylu \"wbiję ci to w oko i cię podpalę\" na powitanie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 55,
+   "text": "Przyjdzie taki dzień że my do tych aut wsiądziemy, ja wam gwarantuję."
+  },
+  {
+   "start_seconds": 162,
+   "text": "Najlepiej w samochodzie ma osoba, która siedzi za wami, jeśli wy kierujecie."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "NfSOnVT5QLc",
+ "title": "Czy to Omega?",
+ "date": "2026-01-30",
+ "duration": 913,
+ "summary": "Piątkowy odcinek zaczyna się od przepychanek o Matiego i tytułu „pan redaktor”, bo Włodek napisał tekst do nowego magazynu o Nintendo wydawanego przez CD-Action. Potem prowadzący zgadują budynki w Google Maps, wracają do afery zegarkowej posła Szejny („czy to Omega?”), omawiają zakaz reklam junk foodu w Wielkiej Brytanii i historię o krewnym dewelopera, który mógł przedpremierowo zagrać w GTA 6.",
+ "topics": [
+  {
+   "start_seconds": 14,
+   "title": "Przeprosiny za kolegę i „pan redaktor”",
+   "summary_1_sentence": "Prowadzący przepraszają Matiego, a Włodek domaga się tytułu „pan redaktor Włodek Markowicz”.",
+   "tags": [
+    "żarty",
+    "mati",
+    "wstęp",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Tekst Włodka do magazynu o Nintendo",
+   "summary_1_sentence": "Włodek został poproszony o tekst na 800 znaków do nowego polskiego pisma o Nintendo wydawanego przez CD-Action i ledwo się w limicie zmieścił.",
+   "tags": [
+    "cd-action",
+    "nintendo",
+    "prasa",
+    "pisanie"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Stary filmik Matiego z CD-Action",
+   "summary_1_sentence": "Prowadzący oglądają i komentują wstęp Matiego do filmiku na kanale CD-Action oraz jego grzywkę i wąsy.",
+   "tags": [
+    "mati",
+    "cd-action",
+    "youtube",
+    "wpadki"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Google Maps i zgadywanie budynków",
+   "summary_1_sentence": "Zgadywanie, co widać na zdjęciu z góry, kończy się żartami o Wadowicach i pytaniem, czy w Google Maps można mieć objawienia.",
+   "tags": [
+    "google maps",
+    "papież",
+    "zgadywanka",
+    "wadowice"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Zegarek posła Szejny: czy to Omega?",
+   "summary_1_sentence": "Omawiają wywiad, w którym poseł Szejna unika odpowiedzi o zegarku, oraz wersję, że to kwarcowa podróbka Speedmastera.",
+   "tags": [
+    "polityka",
+    "zegarek",
+    "omega",
+    "szejna",
+    "oświadczenie majątkowe"
+   ]
+  },
+  {
+   "start_seconds": 626,
+   "title": "Zakaz reklam niezdrowej żywności w UK",
+   "summary_1_sentence": "Czytają o zakazie reklam junk foodu przed 21:00 i oglądają reklamę Cadbury z gorylem grającym na perkusji.",
+   "tags": [
+    "reklama",
+    "junk food",
+    "wielka brytania",
+    "cadbury"
+   ]
+  },
+  {
+   "start_seconds": 756,
+   "title": "GTA 6 i krewny dewelopera",
+   "summary_1_sentence": "Prowadzący komentują historię o chorym krewnym dewelopera Ubisoftu, któremu miano pozwolić zagrać w GTA 6, i zastanawiają się, czy to nie fake.",
+   "tags": [
+    "gta 6",
+    "rockstar",
+    "gry",
+    "ubisoft",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 860,
+   "title": "Książki na weekend i pożegnanie",
+   "summary_1_sentence": "Rozmowa o czytaniu książek (o kreatywności) i życzenia udanego weekendu.",
+   "tags": [
+    "książki",
+    "kreatywność",
+    "zakończenie",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mati (Mateusz)",
+  "Szejna",
+  "Anthony Armstrong",
+  "Strauss Zelnick",
+  "Phil Collins",
+  "Michał Wrzosek"
+ ],
+ "running_jokes": [
+  "„Idziesz do piekła”",
+  "Mati i Alfa Romeo (tylko właściciele Alfy kupują czasopismo)",
+  "„No tak średnio bym powiedział”",
+  "„Tego nie wiesz”",
+  "Quiz „Księżna Angelika” z odpowiedziami A, B, C"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Jakbyś mógł mi mówić od teraz pan redaktor Włodek Markowicz."
+  },
+  {
+   "start_seconds": 473,
+   "text": "Muszę sobie przypomnieć. On teraz analizuje różne drzewka."
+  },
+  {
+   "start_seconds": 550,
+   "text": "To nie jest Omega. Oczywiście jest Omega."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "eavc4SSz9Ks",
+ "title": "Oglądamy najdroższe mieszkania na świecie",
+ "date": "2025-02-06",
+ "duration": 906,
+ "summary": "Odcinek zaczyna się od choroby prowadzących i rozmowy o dzieciach oraz wnukach, a potem przechodzi do opłat za wjazd na Manhattan i przeglądania najdroższych mieszkań. Dalej pojawiają się historia pijanego pieszego z gminy Ulhów, maile widzów o słuchu muzycznym i wyborze ubrań, zmiany w Zalando i rozmowa o tym, że technologia już prawie nic nie cieszy Włodka.",
+ "topics": [
+  {
+   "start_seconds": 24,
+   "title": "Choroba i temperatura",
+   "summary_1_sentence": "Prowadzący rozmawiają o swoim samopoczuciu, gorączce i tym, kto już przechodził chorobę.",
+   "tags": [
+    "choroba",
+    "temperatura",
+    "samopoczucie"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Dzieci, wnuki i perspektywa życia",
+   "summary_1_sentence": "Rozmowa o tym, jak rodzicielstwo zmienia patrzenie na życie i na własne starzenie się.",
+   "tags": [
+    "dzieci",
+    "wnuki",
+    "rodzina",
+    "refleksje"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Opłata za wjazd na Manhattan i drogie mieszkania",
+   "summary_1_sentence": "Omawiają 9-dolarową opłatę za wjazd do centrum Manhattanu i oglądają oferty mieszkań, od 1,5 mln do 12 mln dolarów.",
+   "tags": [
+    "manhattan",
+    "nowy jork",
+    "mieszkania",
+    "opłaty",
+    "kredyt"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Wódka i wypadek w gminie Ulhówek",
+   "summary_1_sentence": "Po rozmowie o piciu wódki Karol czyta historię pieszego, który wpadł przez szybę do auta i obudził się w garażu kolegi.",
+   "tags": [
+    "wódka",
+    "wypadek",
+    "policja",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 524,
+   "title": "Czy pijany lepiej znosi wypadek",
+   "summary_1_sentence": "Prowadzący sprawdzają z ChatGPT popularną tezę o pijanych i dochodzą do wniosku, że alkohol zwiększa ryzyko.",
+   "tags": [
+    "alkohol",
+    "chatgpt",
+    "zdrowie",
+    "mit"
+   ]
+  },
+  {
+   "start_seconds": 576,
+   "title": "Słuch muzyczny i amuzja",
+   "summary_1_sentence": "Mail Kuby o amuzji wywołuje żarty o tym, kto czego nie słyszy i nie widzi.",
+   "tags": [
+    "maile",
+    "muzyka",
+    "amuzja",
+    "psychologia"
+   ]
+  },
+  {
+   "start_seconds": 628,
+   "title": "Jak wybierać ubrania, by nie rozpadły się po praniu",
+   "summary_1_sentence": "Czytają mail Ani z poradami o materiale, szwach i kupowaniu z drugiej ręki.",
+   "tags": [
+    "ubrania",
+    "porady",
+    "second hand",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 679,
+   "title": "Zalando skraca czas zwrotu",
+   "summary_1_sentence": "Prowadzący komentują zmianę z 100 dni na 30 dni na zwrot i wspominają zapominane paczki.",
+   "tags": [
+    "zalando",
+    "zwroty",
+    "zakupy",
+    "retail"
+   ]
+  },
+  {
+   "start_seconds": 729,
+   "title": "Xbox Game Pass w przeglądarce",
+   "summary_1_sentence": "Włodek tłumaczy, dlaczego kupił subskrypcję Xbox Game Pass Ultimate, i opowiada o graniu w Call of Duty przez przeglądarkę.",
+   "tags": [
+    "xbox",
+    "gry",
+    "call of duty",
+    "subskrypcja"
+   ]
+  },
+  {
+   "start_seconds": 785,
+   "title": "Technologia już nie jara i zapowiedź live'a",
+   "summary_1_sentence": "Włodek przyznaje, że nowe gadżety już go nie ekscytują, a na końcu prowadzący zapowiadają czwartkowy live z Just Join IT.",
+   "tags": [
+    "technologia",
+    "gadżety",
+    "just join it",
+    "live",
+    "praca"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba",
+  "Ania",
+  "Aneta (młodsza aspirant)"
+ ],
+ "running_jokes": [
+  "prośba „troszeczkę wolniej, jeszcze raz wytłumacz mi tę konfigurację”",
+  "ChatGPT jako rozjemca sporów",
+  "żarty o kredycie, który kosztuje drugie tyle"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 157,
+   "text": "Jak masz dzieci, to zaczynasz rozumieć, jak Pan Bóg na ciebie patrzy."
+  },
+  {
+   "start_seconds": 628,
+   "text": "Ja bym chciał, żeby ludzie nie mieli nóg, bo wtedy nie mogliby odejść."
+  },
+  {
+   "start_seconds": 785,
+   "text": "Prawdziwą tragedią jest to, że już nic mnie nie jara."
+  }
+ ]
+}

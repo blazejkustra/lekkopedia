@@ -1,0 +1,117 @@
+{
+ "id": "Wvb8KzwE2Dk",
+ "title": "Co ten Glapiński wygaduje? - Lekko Stronniczy 1831",
+ "date": "2022-10-10",
+ "duration": 908,
+ "summary": "Włodek tłumaczy zakup amplitunera Pioneer, a prowadzący czytają maile widzów o sprzęcie audio i dyskutują o starych i nowych urządzeniach. W dalszej części jest przepis na czekoladki, komentarz do konferencji prezesa NBP Adama Glapińskiego, zapowiedź reklamy infaktu oraz uwagi o Sejmie i Konfederacji.",
+ "topics": [
+  {
+   "start_seconds": 31,
+   "title": "Amplituner Pioneer i kolumny",
+   "summary_1_sentence": "Włodek przyznaje się do zakupu amplitunera Pioneer i kolumn, a Karol żartuje, że z pożyczonych sprzętów robi się cała szafa.",
+   "tags": [
+    "audio",
+    "pioneer",
+    "amplituner",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Maile o starym i nowym sprzęcie audio",
+   "summary_1_sentence": "Czytają głosy widzów i dyskutują, czy stare wzmacniacze brzmią lepiej, czy nowe konstrukcje są bardziej opłacalne.",
+   "tags": [
+    "audio",
+    "maile",
+    "winyle",
+    "wzmacniacze"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Igor, Monika i czekoladki",
+   "summary_1_sentence": "Włodek poczęstował Karola własnoręcznie zrobioną czekoladką i podaje przepis z mleka skondensowanego, masła i czekolady.",
+   "tags": [
+    "czekoladki",
+    "przepis",
+    "jedzenie",
+    "dom"
+   ]
+  },
+  {
+   "start_seconds": 531,
+   "title": "Glapiński i konferencje NBP",
+   "summary_1_sentence": "Komentują kolejną konferencję prezesa NBP Adama Glapińskiego, spadek zaufania do niego i jego wypowiedź o wydatkach socjalnych.",
+   "tags": [
+    "glapiński",
+    "inflacja",
+    "nbp",
+    "konferencja"
+   ]
+  },
+  {
+   "start_seconds": 663,
+   "title": "Reklama infaktu i komputer Włodka",
+   "summary_1_sentence": "Włodek zapowiada listopadową reklamę telewizyjną, w której pojawi się komputer podarowany mu przez Karola.",
+   "tags": [
+    "reklama",
+    "infakt",
+    "komputer",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Sejm, Witek i głosowanie",
+   "summary_1_sentence": "Wracają do głosowania z Elżbietą Witek w Sejmie, krytykują uchwalanie ustaw w pośpiechu i wspominają ujęcia Ziobry.",
+   "tags": [
+    "sejm",
+    "witek",
+    "ziobro",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 846,
+   "title": "Cisza wokół Konfederacji",
+   "summary_1_sentence": "Karol zauważa, że po aferach w Konfederacji niemal nie widać Bosaka, a Włodek żegna odcinek zwracaniem uwagi na klikalność konferencji.",
+   "tags": [
+    "konfederacja",
+    "bosak",
+    "polityka",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor",
+  "Monika",
+  "Rafał",
+  "Radek",
+  "Adam Glapiński",
+  "Remigiusz Mróz",
+  "Dawid Myśliwiec",
+  "Elżbieta Witek",
+  "Paweł Kukiz",
+  "Zbigniew Ziobro",
+  "Mateusz Morawiecki",
+  "Krzysztof Bosak"
+ ],
+ "running_jokes": [
+  "Wszystko to amplituner",
+  "Włodek maltretuje montażystów rozmowami o sprzęcie",
+  "Ktoś z uniwersum RRSa w reklamie infaktu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 264,
+   "text": "Ja używam określenia amplituner na wszystko, co wygląda tak."
+  },
+  {
+   "start_seconds": 637,
+   "text": "On się czuje taki po prostu luźny w gaciach."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "T1LmjXKoWuc",
+ "title": "Precz z komuną! - LS #393",
+ "date": "2012-08-29",
+ "duration": 300,
+ "summary": "Odcinek o kontrowersyjnych sprawach zaczyna się nową rubryką Random Fact i żartami o wiadrze ze studni. Prowadzący omawiają przegraną Samsunga z Apple, instrukcję TVN dotyczącą mediów społecznościowych i akcję Piotra Dudy, który szlifierką odciął Lenina z nazwy stoczni. Na końcu pojawia się kuriozalny przepis z Grecji.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i zapowiedź tematów",
+   "summary_1_sentence": "Karol wymienia tematy, których nie poruszą, jak Amber Gold, i zapowiada nową rubrykę Włodka.",
+   "tags": [
+    "wstęp",
+    "amber gold",
+    "rubryka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 32,
+   "title": "Grupa na dziś i wall",
+   "summary_1_sentence": "Prosi o podsyłanie tematów na Facebooka i pokazuje ciekawostkę o szczecińskim dworcu bez kas.",
+   "tags": [
+    "facebook",
+    "widzowie",
+    "tematy",
+    "szczecin"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Random Fact na dziś",
+   "summary_1_sentence": "Włodek prezentuje nową rubrykę z faktem o filmie American Psycho i spłukiwaniu toalety.",
+   "tags": [
+    "random fact",
+    "american psycho",
+    "film",
+    "rubryka"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Wiadro i studnia",
+   "summary_1_sentence": "Wspominają dzieciństwo na wsi i żartują o scenariuszu filmu o wiaderku.",
+   "tags": [
+    "dzieciństwo",
+    "wieś",
+    "studnia",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Samsung vs Apple i zasady TVN",
+   "summary_1_sentence": "Omawiają zapłatę miliarda dolarów przez Samsunga i list TVN z wytycznymi dla pracowników w social mediach.",
+   "tags": [
+    "samsung",
+    "apple",
+    "tvn",
+    "social media"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Piotr Duda odcina Lenina",
+   "summary_1_sentence": "Żartują z szefa Solidarności, który szlifierką odciął Lenina z nazwy stoczni, skandując precz z komuną.",
+   "tags": [
+    "piotr duda",
+    "lenin",
+    "solidarność",
+    "komuna"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Grecja i poranny seks",
+   "summary_1_sentence": "Czytają o greckim przepisie, według którego spóźnienie do pracy jest dopuszczalne z powodu porannego seksu.",
+   "tags": [
+    "grecja",
+    "ciekawostka",
+    "praca",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Piotr Duda",
+  "Jarosław Kuźniar",
+  "Lech Wałęsa",
+  "Kopernik"
+ ],
+ "running_jokes": [
+  "Precz z komuną",
+  "Meksyk bez jaj",
+  "Random Fact na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 218,
+   "text": "Precz z komuną!"
+  },
+  {
+   "start_seconds": 272,
+   "text": "W Grecji mężczyzna ma prawo spóźnić się do pracy, jeśli zatrzymał go poranny seks."
+  }
+ ]
+}

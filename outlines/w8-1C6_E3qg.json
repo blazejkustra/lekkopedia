@@ -1,0 +1,86 @@
+{
+ "id": "w8-1C6_E3qg",
+ "title": "Bossa Czy Bessa? - LS #512",
+ "date": "2013-02-12",
+ "duration": 375,
+ "summary": "Włodek opowiada o filmoznawcach z House of Beer, a potem prowadzący rozmawiają o samochodach Google bez kierowcy w Kalifornii. W środku odcinka pojawia się wątek wandalizmu wobec banków i salonu Macieja Zienia oraz pytanie Hossa czy bessa. Całość kończy się żartami o tradycji i polskiej kuchni.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Filmoznawcy w House of Beer",
+   "summary_1_sentence": "Włodek opowiada o chłopaku, który przed dziewczynami imponuje wiedzą filmową i prężył się jak kogut.",
+   "tags": [
+    "filmoznawcy",
+    "pub",
+    "erudyta",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Samochody Google bez kierowcy",
+   "summary_1_sentence": "Kalifornia zezwoliła na auta bez kierowców, a Google rozwija technologię głównie dla osób, które nie mogą prowadzić.",
+   "tags": [
+    "google",
+    "samochody",
+    "technologia",
+    "kalifornia"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Przyszłość aut autonomicznych",
+   "summary_1_sentence": "Prowadzący spekulują, że za kilkadziesiąt lat auta kierowane przez ludzi zostaną zastąpione, co odbierze część frajdy.",
+   "tags": [
+    "przyszłość",
+    "motoryzacja",
+    "regulacje",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Wandalizm wobec banków",
+   "summary_1_sentence": "Grupa wandali oblała farbą placówkę Deutsche Banku i salon Macieja Zienia, a prowadzący komentują to jako socjologowie.",
+   "tags": [
+    "wandalizm",
+    "banki",
+    "protest",
+    "socjologia"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Powrót do tradycji i kuchni",
+   "summary_1_sentence": "Żartobliwa debata o odrzucaniu zachodnich wpływów na rzecz polskich potraw.",
+   "tags": [
+    "tradycja",
+    "kuchnia",
+    "bigos",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jerry Brown",
+  "Maciej Zień",
+  "Łukasz Jurczyszyn"
+ ],
+ "running_jokes": [
+  "Hossa czy bessa i pomyłka w artykule",
+  "Samochód mówiący Mr. Jones, where are we going?",
+  "Karol jako ekspert od wszystkiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Pręży się jak taki kogut, wiesz?"
+  },
+  {
+   "start_seconds": 227,
+   "text": "Hossa czy bessa? Na to pytanie postaramy się dzisiaj odpowiedzieć w naszym programie."
+  }
+ ]
+}

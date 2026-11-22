@@ -1,0 +1,85 @@
+{
+ "id": "UaWuAhG7Dgw",
+ "title": "Pani Kasia - LS #195",
+ "date": "2011-11-25",
+ "duration": 344,
+ "summary": "Piątkowy odcinek poświęcony Kasiom z okazji imienin. Prowadzący żartują o hipsterach i stereotypach, omawiają fotografkę zatrzymaną po wydrukowaniu zdjęć w fotolabie, mówią o Black Friday i na koniec czytają mail o tym, czy szkoła jest dla głupich, a praca dla biednych.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Imieniny Kasi",
+   "summary_1_sentence": "Życzenia dla wszystkich Kasiek, które trzymają program na nogach.",
+   "tags": [
+    "imieniny",
+    "kasia",
+    "życzenia",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Hipsterzy i stereotypy",
+   "summary_1_sentence": "Grupa na Facebooku o hipsterach prowadzi do żartów o szalikach, konwersach i o tym, jak stereotypy upraszczają życie.",
+   "tags": [
+    "hipsterzy",
+    "stereotypy",
+    "moda",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Fotografka w fotolabie",
+   "summary_1_sentence": "Artystka została zatrzymana, gdy fotolab uznał jej zdjęcia za pornograficzne, mimo że biegły potem je oczyścił.",
+   "tags": [
+    "fotografia",
+    "fotolab",
+    "policja",
+    "sztuka"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Black Friday",
+   "summary_1_sentence": "Rozmawiają o czarnym piątku, wyprzedażach i o tym, że w Polsce takie obniżki to często wcześniej podniesione ceny.",
+   "tags": [
+    "black friday",
+    "zakupy",
+    "wyprzedaże",
+    "apple"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Szkoła dla głupich, praca dla biednych",
+   "summary_1_sentence": "Odpowiadają na mail pytający, czy szkoła jest dla głupich, a praca dla biednych.",
+   "tags": [
+    "maile",
+    "szkoła",
+    "praca",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Rebecca Black"
+ ],
+ "running_jokes": [
+  "pani Kasia",
+  "Proszę pana",
+  "szalik Włodka",
+  "reklama Allegro"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 128,
+   "text": "Trzeba by najpierw kogoś poznać, żeby coś o nim wiedzieć, a tak nie trzeba nikogo poznawać."
+  },
+  {
+   "start_seconds": 292,
+   "text": "Jeżeli pracujesz, znaczy że jesteś biedny, a jeżeli uczysz się, znaczy że jesteś głupi."
+  }
+ ]
+}

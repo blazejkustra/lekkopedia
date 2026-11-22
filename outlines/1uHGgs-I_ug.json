@@ -1,0 +1,134 @@
+{
+ "id": "1uHGgs-I_ug",
+ "title": "JAK WYGRAĆ ŻYCIE?",
+ "date": "2024-04-16",
+ "duration": 890,
+ "summary": "Prowadzący omawiają film kanału Veritasium o teorii gier i strategii „wet za wet”, która w turniejach algorytmów okazała się najskuteczniejsza. Przekładają jej wnioski na życie: dobry początek, odpowiedź na krzywdę, przebaczanie i proste zasady. Rozmowa schodzi na asertywność, bycie „people pleaserem”, granice oraz trudność mówienia „nie” przełożonemu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź poważnego odcinka i film Veritasium",
+   "summary_1_sentence": "Włodek chce porozmawiać o filmie Veritasium, który w komentarzach uchodzi za najlepszy w historii kanału.",
+   "tags": [
+    "wstęp",
+    "veritasium",
+    "youtube",
+    "poważny odcinek"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Czym jest teoria gier",
+   "summary_1_sentence": "Prowadzący tłumaczą, że teoria gier bada, jaka strategia (zgoda albo brak zgody) najbardziej opłaca się dwóm stronom.",
+   "tags": [
+    "teoria gier",
+    "nauki społeczne",
+    "strategia",
+    "współpraca"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Algorytmy naśladujące ludzi",
+   "summary_1_sentence": "Programiści układali algorytmy zachowań, a prowadzący porównują je do własnych postaw wobec bliskich.",
+   "tags": [
+    "algorytmy",
+    "zachowanie",
+    "programiści",
+    "relacje"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Zimna wojna i strategia „wet za wet”",
+   "summary_1_sentence": "Z setek modeli najlepiej sprawdził się najprostszy: zacząć życzliwie, potem powtarzać ruch przeciwnika i łatwo przebaczać.",
+   "tags": [
+    "zimna wojna",
+    "wet za wet",
+    "model",
+    "punkty"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Wnioski życiowe z modelu",
+   "summary_1_sentence": "Z punktacji wynikają zasady: nie być niemiłym bez powodu, nie chować urazy na zawsze i trzymać się prostoty.",
+   "tags": [
+    "wnioski",
+    "przebaczanie",
+    "prostota",
+    "punktacja"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Granice stosowalności: kara śmierci i mafia",
+   "summary_1_sentence": "Pada obawa, że ząb za ząb prowadzi do skrajności, a prowadzący szukają równowagi między przebaczaniem a granicami.",
+   "tags": [
+    "kara śmierci",
+    "oko za oko",
+    "granice",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 499,
+   "title": "People pleaser i uczenie się strategii z dzieciństwa",
+   "summary_1_sentence": "Rozmowa o ludziach, którzy chcą zadowolić wszystkich, i o strategiach z dzieciństwa, które przestają działać u dorosłych.",
+   "tags": [
+    "people pleaser",
+    "psychologia",
+    "dzieciństwo",
+    "asertywność"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Trudność z konfliktem i negatywnym feedbackiem",
+   "summary_1_sentence": "Prowadzący przyznają, że konflikt i dawanie negatywnej informacji zwrotnej są niekomfortowe, ale da się to robić z szacunkiem.",
+   "tags": [
+    "konflikt",
+    "feedback",
+    "komunikacja",
+    "odrzucenie"
+   ]
+  },
+  {
+   "start_seconds": 733,
+   "title": "Mówienie „nie” przełożonemu w korporacji",
+   "summary_1_sentence": "Włodek wskazuje graniczne sytuacje z szefem, a Karol odpowiada, że model dotyczy zasad dla wszystkich i firma też na nim korzysta.",
+   "tags": [
+    "korporacja",
+    "szef",
+    "praca",
+    "hierarchia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "John Nash",
+  "Hammurabi",
+  "Igor"
+ ],
+ "running_jokes": [
+  "Ręka mnie swędzi, żeby panu przypierdolić",
+  "Zakończenie, w którym widzowie zostają nazwani „lekko stronniczymi”",
+  "Zapowiedź żartobliwego odcinka o czarnych dziurach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 586,
+   "text": "Każdy się boi odrzucenia."
+  },
+  {
+   "start_seconds": 784,
+   "text": "Jak połowa gra w kosza, a połowa gra w karty, to nie ma meczu."
+  },
+  {
+   "start_seconds": 790,
+   "text": "Jak jedna drużyna przychodzi z cukierkami, a druga z pistoletami, to nie muszę ci podpowiadać, kto wygra."
+  }
+ ]
+}

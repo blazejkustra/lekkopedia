@@ -1,0 +1,103 @@
+{
+ "id": "WQ2f_1PS6P0",
+ "title": "A.I. zalewa internet",
+ "date": "2024-09-18",
+ "duration": 819,
+ "summary": "Prowadzący opowiadają o streamerze Destiny, który zorientował się, że na Twitterze odpowiadają mu i sobie nawzajem boty z wygenerowanymi zdjęciami. Wracają do teorii martwego internetu, wspominają dawne czasy Public TV i ściereczkę Apple, a potem przechodzą do dyskusji o Eurowizji. Na koniec zapewniają, że LSA nie zostanie przejęty przez AI.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Destiny i boty na Twitterze",
+   "summary_1_sentence": "Streamer Destiny odkrywa podczas nocnego streamu, że konta na Twitterze odpowiadają same sobie i używają wygenerowanych zdjęć oraz dokumentów.",
+   "tags": [
+    "destiny",
+    "boty",
+    "twitter",
+    "ai",
+    "dezinformacja"
+   ]
+  },
+  {
+   "start_seconds": 251,
+   "title": "Internet zalany fejkami",
+   "summary_1_sentence": "Rozmowa o tym, jak trudno rozpoznać prawdziwe treści i czy za rok będziemy wiedzieli, co oglądamy.",
+   "tags": [
+    "dead internet",
+    "ai",
+    "deepfake",
+    "zdjęcia",
+    "propaganda"
+   ]
+  },
+  {
+   "start_seconds": 465,
+   "title": "Public TV i ściereczka Apple",
+   "summary_1_sentence": "Włodek wspomina początki Public TV i pytanie o kompatybilność ściereczki Apple z nowymi urządzeniami.",
+   "tags": [
+    "apple",
+    "public tv",
+    "ściereczka",
+    "tiktok",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 618,
+   "title": "Azbest i Eurowizja",
+   "summary_1_sentence": "Rozmowa o mailu widzki, a potem o tym, czy Eurowizja jest trampoliną dla debiutantów i kogo Polska powinna wysyłać.",
+   "tags": [
+    "eurowizja",
+    "muzyka",
+    "debiutanci",
+    "mail od widza"
+   ]
+  },
+  {
+   "start_seconds": 748,
+   "title": "Artykuł o fałszywym raporcie i zakończenie",
+   "summary_1_sentence": "Omawiają wzmiankę o dezinformacji agencji ČTK i zapewniają, że LSA nie przejmie AI.",
+   "tags": [
+    "dezinformacja",
+    "ctk",
+    "zakończenie",
+    "ai"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Destiny",
+  "Igon Chakan",
+  "Paweł Nowak",
+  "Justyna Steczkowska",
+  "Doda",
+  "Edyta Górniak",
+  "Celine Dion",
+  "Olivia Newton-John",
+  "Julio Iglesias",
+  "Luna",
+  "Blanca",
+  "Joe Biden",
+  "Xi Jinping",
+  "Władimir Putin",
+  "Julia"
+ ],
+ "running_jokes": [
+  "Karol i Włodek jako awatary AI",
+  "Ściereczka Apple kompatybilna ze wszystkim",
+  "Włodek zna wszystkie modele Apple"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 440,
+   "text": "Za rok realnie nie będziemy wiedzieli, co oglądamy."
+  },
+  {
+   "start_seconds": 695,
+   "text": "Ściereczka do czyszczenia Apple jest kompatybilna z nowymi iPhone'ami, ze starymi też."
+  },
+  {
+   "start_seconds": 776,
+   "text": "Lekko Stronniczy nigdy nie będzie przejęty przez sztuczną inteligencję."
+  }
+ ]
+}

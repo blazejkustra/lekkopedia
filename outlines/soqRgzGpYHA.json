@@ -1,0 +1,81 @@
+{
+ "id": "soqRgzGpYHA",
+ "title": "Sąsiad Troluje - LS #237",
+ "date": "2012-01-24",
+ "duration": 381,
+ "summary": "Wtorkowy odcinek zaczyna się od żartów o sąsiedzie za ścianą, a potem Karol i Włodek rozmawiają o przejazdach technicznych tramwajów i prawach Murphy'ego. W środku ogłaszają konkurs na wejściówki na warsztaty social media w Katowicach, a na koniec żartują o Sudoku i kostce Rubika.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Sąsiad za ścianą",
+   "summary_1_sentence": "Prowadzący żartują z sąsiada, który gra za ścianą, i śpiewają własną piosenkę.",
+   "tags": [
+    "sąsiad",
+    "muzyka",
+    "intro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Tramwaje i prawo Murphy'ego",
+   "summary_1_sentence": "Rozmowa o tym, jak tramwaje jeżdżą grupami, i o prawach Murphy'ego w komunikacji miejskiej.",
+   "tags": [
+    "tramwaje",
+    "mpk",
+    "prawo murphy'ego",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Psychologia spóźnień",
+   "summary_1_sentence": "Według psychologów lepiej spóźnić się bardziej niż mniej, bo wtedy nie widzimy odjeżdżającego pojazdu.",
+   "tags": [
+    "psychologia",
+    "spóźnienia",
+    "autobus",
+    "komunikacja"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Konkurs na warsztaty w Katowicach",
+   "summary_1_sentence": "Pięć wejściówek na warsztaty social media 10 lutego w Katowicach dla pierwszych osób, które odpowiedzą na trzy pytania.",
+   "tags": [
+    "konkurs",
+    "warsztaty",
+    "katowice",
+    "social media"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Sudoku i kostka Rubika",
+   "summary_1_sentence": "Żartują, że Sudoku się rozwiązuje, a Karol opowiada o nieudanych próbach ułożenia kostki Rubika.",
+   "tags": [
+    "sudoku",
+    "kostka rubika",
+    "gry",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Murphy"
+ ],
+ "running_jokes": [
+  "sąsiad za ścianą",
+  "prawa Murphy'ego",
+  "Karol wchodzący, gdy jest fajnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 289,
+   "text": "W Sudoku się nie gra, Sudoku się rozwiązuje."
+  }
+ ]
+}

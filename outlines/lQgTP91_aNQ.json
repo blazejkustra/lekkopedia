@@ -1,0 +1,90 @@
+{
+ "id": "lQgTP91_aNQ",
+ "title": "Karol Paciorek jest głupi - LS #213",
+ "date": "2011-12-21",
+ "duration": 323,
+ "summary": "Odcinek przedświąteczny zaczyna się żartami o choince, po czym prowadzący komentują inwestycję 300 milionów dolarów w Twittera i człowieka, który zmienił imię na Mark Zuckerberg. Potem opisują najdroższy telefon świata, czyli iPhone'a 4S za 7 milionów euro, i rozmawiają o Vertu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro z choinką i przesłuchaniami",
+   "summary_1_sentence": "Żartobliwe rozpoczęcie z przesłuchaniami i pytaniem, kogo bardziej woli się Włodka czy Karola.",
+   "tags": [
+    "intro",
+    "humor",
+    "kolęda"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Grupa na Facebooku i choinka",
+   "summary_1_sentence": "Rozmowa o choinkach, świerkach i tujach oraz o grupie na dziś.",
+   "tags": [
+    "facebook",
+    "choinka",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "300 milionów dolarów w Twittera",
+   "summary_1_sentence": "Inwestor wpłacił 300 milionów dolarów w Twittera, a prowadzący żartują, że mógł zainwestować w nich.",
+   "tags": [
+    "twitter",
+    "inwestycje",
+    "internet",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Człowiek o imieniu Mark Zuckerberg",
+   "summary_1_sentence": "Gość zmienił imię i nazwisko na Mark Zuckerberg i sprzedawał lajki, za co Facebook wytoczył mu proces.",
+   "tags": [
+    "zuckerberg",
+    "facebook",
+    "lajki",
+    "proces"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Najdroższy telefon świata",
+   "summary_1_sentence": "iPhone 4S za 7 milionów euro z diamentami i złotem oraz rozmowa o telefonach Vertu z usługą concierge.",
+   "tags": [
+    "iphone",
+    "vertu",
+    "luksus",
+    "telefony"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Mikołaj w Wigilię",
+   "summary_1_sentence": "Mail Jadzi o tym, czy denerwuje, że Mikołaj przychodzi w Wigilię, i życzenia świąteczne.",
+   "tags": [
+    "mikołaj",
+    "wigilia",
+    "mail",
+    "życzenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mark Zuckerberg",
+  "Justin Timberlake",
+  "Jadzia"
+ ],
+ "running_jokes": [
+  "Twitter jako bańka",
+  "Telefony Vertu na Allegro"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 210,
+   "text": "Czy ten iPhone 4S ma lepszą kamerę?"
+  }
+ ]
+}

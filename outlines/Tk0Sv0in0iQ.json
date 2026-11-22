@@ -1,0 +1,131 @@
+{
+ "id": "Tk0Sv0in0iQ",
+ "title": "Obrady Sejmu Na Żywo - Hołownia w sejmie to najlepszy serial",
+ "date": "2023-12-04",
+ "duration": 770,
+ "summary": "Prowadzący rozmawiają o oglądaniu obrad Sejmu na żywo i o roli marszałka Hołowni, komentując ciekawostki ujawnione przez posła Mentzena. Żartują też z banerów NBP i prezentują fantazyjnego maila od przedstawiciela brytyjskiej rodziny królewskiej.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Poranek u Włodka",
+   "summary_1_sentence": "Karol przyjeżdża do Włodka rano, komentują kuchnię, wodę w filtrze Brita i monsterę.",
+   "tags": [
+    "poranek",
+    "kuchnia",
+    "monstera",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Znachor i Wilczur",
+   "summary_1_sentence": "Rozmowa o filmie z profesorem Wilczurem i o emocjach towarzyszących oglądaniu.",
+   "tags": [
+    "film",
+    "Wilczur",
+    "Znachor",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Sejm jako sport narodowy",
+   "summary_1_sentence": "Włodek ocenia, jak Hołownia radzi sobie z funkcją marszałka, i dyskutuje o jego prezydenckich ambicjach.",
+   "tags": [
+    "Sejm",
+    "Hołownia",
+    "marszałek",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Riposty i Mentzen",
+   "summary_1_sentence": "Prowadzący chwalą riposty marszałka i komentują nowe ciekawostki o życiu sejmowym ujawniane przez Mentzena.",
+   "tags": [
+    "Hołownia",
+    "Mentzen",
+    "riposty",
+    "Matecki"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Darmowe przejazdy i puste sale",
+   "summary_1_sentence": "Omawiają darmowe bilety PKP i loty dla posłów oraz zasady listy obecności i głosowań.",
+   "tags": [
+    "posłowie",
+    "przywileje",
+    "lista obecności",
+    "Sejm"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Mail od księcia wspólnoty brytyjskiej",
+   "summary_1_sentence": "Karol czyta dziwny mail z propozycją wywiadu od przedstawiciela brytyjskiej i greckiej rodziny królewskiej.",
+   "tags": [
+    "maile",
+    "wywiad",
+    "rodzina królewska",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 554,
+   "title": "Baner NBP i TVP",
+   "summary_1_sentence": "Prowadzący żartują z banerów NBP naprzeciw okien TVP i pokazują parodię w stylu Lekko Stronniczego.",
+   "tags": [
+    "NBP",
+    "baner",
+    "TVP",
+    "Danuta Holecka"
+   ]
+  },
+  {
+   "start_seconds": 712,
+   "title": "Koncert Basinskiego i subskrypcje",
+   "summary_1_sentence": "Karol opowiada o koncercie Williama Basinskiego, a prowadzący proszą o subskrypcje.",
+   "tags": [
+    "koncert",
+    "William Basinski",
+    "subskrypcje",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Szymon Hołownia",
+  "Marcin Prokop",
+  "Mateusz Morawiecki",
+  "Sławomir Mentzen",
+  "Marcin Makowski",
+  "Dariusz Matecki",
+  "Michał Kołodziejczak",
+  "Maciej Płażyński",
+  "Danuta Holecka",
+  "William Basinski",
+  "Piotr Fronczewski"
+ ],
+ "running_jokes": [
+  "baner NBP chwalący Lekko Stronniczy i TVP",
+  "złoty guzik za milion subskrypcji",
+  "Mentzen jako ulubione dziecko lewicy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 265,
+   "text": "Panie pośle Matecki, rozumiem, że występuje pan na sali w charakterze billboardu."
+  },
+  {
+   "start_seconds": 292,
+   "text": "Obaj jesteśmy na określony czas na swoich funkcjach i znamy nazwiska swoich następców."
+  },
+  {
+   "start_seconds": 607,
+   "text": "Lekko Stronniczy w sposób wzorcowy nadaje odcinki swojego programu zawsze punktualnie."
+  }
+ ]
+}

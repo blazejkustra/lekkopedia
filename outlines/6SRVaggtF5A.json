@@ -1,0 +1,100 @@
+{
+ "id": "6SRVaggtF5A",
+ "title": "Na kogo zagłosować? | KWTW",
+ "date": "2015-04-15",
+ "duration": 506,
+ "summary": "Karol Paciorek na tydzień przed wyborami prezydenckimi 2015 przedstawia z przymrużeniem oka sylwetki jedenastu kandydatów. Wytyka brak debaty między najwyżej notowanymi, kończy apelem o pójście na wybory i przypomina niską frekwencję.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Wstęp: wybory prezydenckie",
+   "summary_1_sentence": "Paciorek porównuje wyobrażenie o kampanii z jej rzeczywistym wyglądem.",
+   "tags": [
+    "wybory",
+    "prezydent",
+    "wstęp",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Niezdecydowani na ulicy",
+   "summary_1_sentence": "Ankieta uliczna pokazuje, że wielu ludzi nie wie, na kogo zagłosować, a niektórzy nie zamierzają głosować wcale.",
+   "tags": [
+    "ankieta",
+    "niezdecydowani",
+    "kampania",
+    "frekwencja"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Sylwetki jedenastu kandydatów",
+   "summary_1_sentence": "Paciorek w kilka minut komentuje kolejno Brauna, Dudę, Jarubasa, Komorowskiego, Kowalskiego, Korwin-Mikkego, Ogórek, Palikota, Tanajnę i Wilka.",
+   "tags": [
+    "kandydaci",
+    "duda",
+    "komorowski",
+    "korwin-mikke",
+    "ogórek"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Brak debaty prezydenckiej",
+   "summary_1_sentence": "Bez debaty między Komorowskim i Dudą trudno dostrzec różnice, a w USA odbywają się trzy porządne debaty.",
+   "tags": [
+    "debata",
+    "komorowski",
+    "duda",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 424,
+   "title": "Frekwencja i apel o głosowanie",
+   "summary_1_sentence": "Paciorek cytuje Kukiza o aucie z zepsutym silnikiem, wskazuje, że różnica w drugiej turze wyniosła milion głosów, i prosi o pójście na wybory 10 maja.",
+   "tags": [
+    "frekwencja",
+    "kukiz",
+    "wybory",
+    "apel"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Lech Wałęsa",
+  "Grzegorz Braun",
+  "Juliusz Braun",
+  "Mariusz Max Kolonko",
+  "Andrzej Duda",
+  "Frank Underwood",
+  "Adam Jarubas",
+  "Waldemar Pawlak",
+  "Bronisław Komorowski",
+  "Marian Kowalski",
+  "Janusz Korwin-Mikke",
+  "Magdalena Ogórek",
+  "Janusz Palikot",
+  "Paweł Tanajno",
+  "Jacek Wilk",
+  "Paweł Kukiz",
+  "Kuba Wojewódzki"
+ ],
+ "running_jokes": [
+  "Każde Bizancjum bez inwestycji w elity niestety upada (cytat Ogórek)",
+  "Filmy Arche czyste zło jako kompromitujący element życiorysu Brauna",
+  "Żarty o Korwin-Mikkem i rozłamie kongresu nowej prawicy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 266,
+   "text": "Każde Bizancjum bez inwestycji w elity niestety upada."
+  },
+  {
+   "start_seconds": 478,
+   "text": "10 maja wyłącz YouTube i idź na wybory."
+  }
+ ]
+}

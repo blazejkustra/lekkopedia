@@ -1,0 +1,46 @@
+{
+ "id": "s53Ojaa7EPI",
+ "title": "Warsztaty z Social Media w Szczecinie :)",
+ "date": "2012-03-12",
+ "duration": 98,
+ "summary": "Krótki spot zapraszający na warsztaty z social mediów w Szczecinie 21 kwietnia, prowadzone przez Karola, Włodka i Roberta. Prowadzący żartobliwie zapowiadają program, w którym pojawiają się fiskus, faktury i raje podatkowe.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zaproszenie na warsztaty w Szczecinie",
+   "summary_1_sentence": "Prowadzący zapraszają na szkolenie 21 kwietnia i odsyłają do flip.pl/szczecin.",
+   "tags": [
+    "szczecin",
+    "warsztaty",
+    "social media",
+    "flip.pl"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Żartobliwy program warsztatów",
+   "summary_1_sentence": "Żartują o fakturach, fiskusie, rajach podatkowych i spółkach na Cyprze i Malediwach.",
+   "tags": [
+    "fiskus",
+    "faktury",
+    "podatki",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Robert (współprowadzący warsztaty)"
+ ],
+ "running_jokes": [
+  "Spółki na Cyprze i Malediwach",
+  "Duck tape dla fiskusa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Jak się odrywa duck tape, to trzeba odrywać na raz. To najmniej boli."
+  }
+ ]
+}

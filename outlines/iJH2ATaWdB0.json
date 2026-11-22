@@ -1,0 +1,138 @@
+{
+ "id": "iJH2ATaWdB0",
+ "title": "Będę grał w grę",
+ "date": "2025-03-26",
+ "duration": 1090,
+ "summary": "Prowadzący zaczynają od badania o graniu w gry i dobrostanie psychicznym, a potem przechodzą przez polityczne dygresje, w tym o Leszku Millerze i teorii o zabójstwie JFK. W dalszej części Włodek reklamuje swój udział w wyścigu sim racingowym, a następnie rozmawiają o konserwatyzacji z wiekiem, dubajskiej czekoladzie i Zakopanem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Badanie o graniu i dobrostanie",
+   "summary_1_sentence": "Badanie wśród graczy Nintendo Switch nie wykazało związku między czasem grania a dobrostanem psychicznym.",
+   "tags": [
+    "gry",
+    "badanie",
+    "nintendo switch",
+    "dobrostan"
+   ]
+  },
+  {
+   "start_seconds": 122,
+   "title": "Granie a większe dobro",
+   "summary_1_sentence": "Włodek tłumaczy z perspektywy teologicznej, że granie nie jest złe, ale bywa mniejszym dobrem niż inne zajęcia.",
+   "tags": [
+    "gry",
+    "religia",
+    "wybory",
+    "dobro"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Janek Śpiewak, Miller i lewica",
+   "summary_1_sentence": "Dygresje o Janku Śpiewaku, Zandbergu i Leszku Millerze oraz podziałach na lewicy.",
+   "tags": [
+    "polityka",
+    "lewica",
+    "miller",
+    "śpiewak"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "JFK i establishment",
+   "summary_1_sentence": "Luźna rozmowa o zabójstwie JFK, Trumpie i niezadowoleniu z establishmentu, zakończona cytatem Pawła Kukiza.",
+   "tags": [
+    "jfk",
+    "trump",
+    "kukiz",
+    "teorie spiskowe"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Wyścig sim racingowy Karola",
+   "summary_1_sentence": "Karol zapowiada udział w wyścigu społeczności Porsche 911 GT Cup na symulatorze i zaprasza na transmisję.",
+   "tags": [
+    "sim racing",
+    "porsche",
+    "wyścig",
+    "stream"
+   ]
+  },
+  {
+   "start_seconds": 522,
+   "title": "Kiedy staniemy się konserwatystami",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy z wiekiem konserwatyzują się, i omawiają łączenie tradycji z interpretacją.",
+   "tags": [
+    "konserwatyzm",
+    "wiek",
+    "poglądy",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 704,
+   "title": "Dubajska czekolada",
+   "summary_1_sentence": "Rozmowa o dubajskiej czekoladzie Zenka Martyniuka, jej cenie i oryginalnej wersji z Dubaju.",
+   "tags": [
+    "czekolada",
+    "dubaj",
+    "zenek martyniuk",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 863,
+   "title": "Zakopane i walka taksówkarzy",
+   "summary_1_sentence": "Maile o Zakopanem, wysokich cenach, taksówkach i rodzinach kontrolujących nieruchomości.",
+   "tags": [
+    "zakopane",
+    "taksówki",
+    "ceny",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 968,
+   "title": "Pożegnanie i piosenka Turbo Dużych",
+   "summary_1_sentence": "Odcinek kończy mail z unikatową płytą CD z hitem wyborczym i muzyczne pożegnanie.",
+   "tags": [
+    "muzyka",
+    "maile",
+    "wybory",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodzimierz Markowicz",
+  "Janek Śpiewak",
+  "Adrian Zandberg",
+  "Leszek Miller",
+  "Czarzasty",
+  "Jerzy Zięba",
+  "Paweł Kukiz",
+  "Donald Trump",
+  "John F. Kennedy",
+  "Zenek Martyniuk",
+  "Czarek",
+  "Patrycja"
+ ],
+ "running_jokes": [
+  "Prośba o powtórzenie konfiguracji (\"jeszcze raz wytłumacz mi tę konfigurację\")",
+  "Żarty z Janka Śpiewaka i jego książki",
+  "Dubajska czekolada w różnych wersjach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Czy macie wyrzuty sumienia po tym, jak pogracie chwilkę w gry?"
+  },
+  {
+   "start_seconds": 1058,
+   "text": "Pamiętajcie, żeby być lekko stronniczy."
+  }
+ ]
+}

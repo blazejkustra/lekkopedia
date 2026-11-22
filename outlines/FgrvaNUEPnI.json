@@ -1,0 +1,137 @@
+{
+ "id": "FgrvaNUEPnI",
+ "title": "Facebook sprzedaje Twoje DM'y (i co mu zrobisz)",
+ "date": "2024-04-10",
+ "duration": 828,
+ "summary": "Odcinek zaczyna się od przeprosin polityka Rafała, potem prowadzący omawiają doniesienia o sprzedaży przez Facebooka wiadomości z Messengera Netflixowi. Dalej rozmawiają o zakazie social mediów dla nastolatków na Florydzie, rankingu najlepszych miast do życia, confirmation bias i wolnej woli. Całość utrzymana jest w tonie telenoweli.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Przeprosiny Rafała Trzaskowskiego",
+   "summary_1_sentence": "Włodek wraca do wątku z poniedziałkowego odcinka i chwali polityka, który potrafi przeprosić.",
+   "tags": [
+    "przeprosiny",
+    "trzaskowski",
+    "politycy",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Facebook sprzedaje wiadomości Netflixowi",
+   "summary_1_sentence": "Prywatne wiadomości z Messengera miały trafiać do Netflixa w ramach wymiany danych, a prowadzący oceniają to jako graniczne moralnie.",
+   "tags": [
+    "facebook",
+    "netflix",
+    "prywatność",
+    "dane"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Lina Khan i zmowy cenowe algorytmów",
+   "summary_1_sentence": "Karol streszcza wywiad z szefową FTC, która opisuje algorytmy dogadujące ceny nieruchomości.",
+   "tags": [
+    "ftc",
+    "algorytmy",
+    "zmowy cenowe",
+    "lina khan"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Zakaz social mediów dla poniżej 16 lat",
+   "summary_1_sentence": "Stan Floryda ogranicza dzieciom dostęp do social mediów, a prowadzący zastanawiają się nad telefonami dla dzieci.",
+   "tags": [
+    "floryda",
+    "social media",
+    "dzieci",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 352,
+   "title": "Pornografia a dzieciństwo",
+   "summary_1_sentence": "Wspominają wywiad Billie Eilish i podkreślają, że dzieci potrzebują granic wyznaczanych przez rodziców.",
+   "tags": [
+    "billie eilish",
+    "pornografia",
+    "rodzice",
+    "wychowanie"
+   ]
+  },
+  {
+   "start_seconds": 404,
+   "title": "Gdzie w Polsce żyje się najlepiej",
+   "summary_1_sentence": "Ranking Business Insider wskazuje Olsztyn, a prowadzący komentują miejsca Krakowa, Warszawy i Ropczyc.",
+   "tags": [
+    "ranking",
+    "olsztyn",
+    "kraków",
+    "jakość życia"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Bliscy i długowieczność, confirmation bias",
+   "summary_1_sentence": "Rozmowa o tym, co wpływa na długie życie, i o efekcie potwierdzenia, który dotyczy także prowadzących.",
+   "tags": [
+    "długowieczność",
+    "relacje",
+    "confirmation bias",
+    "psychologia"
+   ]
+  },
+  {
+   "start_seconds": 611,
+   "title": "Wiara w Boga i doświadczenie",
+   "summary_1_sentence": "Włodek pyta Karola o confirmation bias wobec wiary, a Karol odpowiada, że wierzy w miłość, ale nie w byt zwany Bogiem.",
+   "tags": [
+    "wiara",
+    "bóg",
+    "miłość",
+    "dowody"
+   ]
+  },
+  {
+   "start_seconds": 743,
+   "title": "Wolna wola i Centrum Kopernika",
+   "summary_1_sentence": "Karol zapowiada badania mówiące, że wolna wola nie istnieje, a Włodek opowiada o wizycie w Centrum Kopernika założonym przez prof. Hellera.",
+   "tags": [
+    "wolna wola",
+    "nauka",
+    "michał heller",
+    "centrum kopernika"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Rafał Trzaskowski",
+  "Lina Khan",
+  "Jon Stewart",
+  "Billie Eilish",
+  "Michał Heller",
+  "Nina",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Telenowela jako określenie programu „Lekko Stronniczy”",
+  "Żarty o Ropczycach",
+  "„Dobrze czy niedobrze”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 380,
+   "text": "Dziecko nie wie, gdzie są granice, po to są rodzice."
+  },
+  {
+   "start_seconds": 585,
+   "text": "Ja już tkwię w tym poglądzie, że ludzie się nie zmieniają."
+  },
+  {
+   "start_seconds": 360,
+   "text": "Ale z pozytywnych informacji: sprawdźmy, gdzie w Polsce żyje się najlepiej."
+  }
+ ]
+}

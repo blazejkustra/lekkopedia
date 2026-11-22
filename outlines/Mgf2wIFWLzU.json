@@ -1,0 +1,89 @@
+{
+ "id": "Mgf2wIFWLzU",
+ "title": "Chwila Da Piwo - LS #376",
+ "date": "2012-08-06",
+ "duration": 446,
+ "summary": "Odcinek nagrany na żywo przed publicznością w klubie. Prowadzący omawiają badanie o zachowaniu ludzi w pociągach i tramwajach oraz polską manię porównywania nowości do czegoś, co już było, a potem przeprowadzają wywiad z widzką Oliwią.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Live przed publicznością",
+   "summary_1_sentence": "Karol i Włodek witają widzów w klubie i zastanawiają się, do kogo mówić: do sali czy do kamery.",
+   "tags": [
+    "live",
+    "publiczność",
+    "kamera",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 36,
+   "title": "Badanie o miejscach w pociągu",
+   "summary_1_sentence": "Artykuł opisuje badaczkę ze Stanforda, która obserwowała, jak ludzie wybierają miejsca w pociągach, a prowadzący przyznają, że sami rozkładają bagaże na wolnych fotelach.",
+   "tags": [
+    "pociąg",
+    "badanie",
+    "stanford",
+    "zachowania",
+    "tramwaj"
+   ]
+  },
+  {
+   "start_seconds": 219,
+   "title": "Polskie porównania do znanych rzeczy",
+   "summary_1_sentence": "Każda polska nowość musi być przedstawiona jako odpowiednik czegoś zagranicznego, jak Kat Vegas czy polski Huffington Post.",
+   "tags": [
+    "porównania",
+    "kat vegas",
+    "media",
+    "polskość"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Magia montażu i Good morning Wietnam",
+   "summary_1_sentence": "Włodek zapomniał nagrać dzień dobry, więc zastanawiają się, jak je dograć przy montażu.",
+   "tags": [
+    "dzień dobry",
+    "montaż",
+    "żarty",
+    "kabaret"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Wywiad z widzką Oliwią",
+   "summary_1_sentence": "Prowadzący wybierają osobę z publiczności, która pozdrawia rodziców i mówi, że przyjechała z Pragi.",
+   "tags": [
+    "wywiad",
+    "widzowie",
+    "oliwia",
+    "live"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tomasz Lis",
+  "Kuba Wojewódzki",
+  "Krystyna Czubówna",
+  "Piotr",
+  "Oliwia"
+ ],
+ "running_jokes": [
+  "Włodkowe dzień dobry",
+  "pierwszy komentarz na YouTube",
+  "kabareciarz na scenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 9,
+   "text": "Nie można zapominać na odcinkach live o was, którzy jesteście w swoich domach na YouTubie."
+  },
+  {
+   "start_seconds": 299,
+   "text": "Czuję się jak kabareciarz, bo wy się śmiejecie, ale kabarety wychodzą przygotowane."
+  }
+ ]
+}

@@ -7,3 +7,7 @@ dist/
 usage.jsonl
 meta/usage_*.json
 .DS_Store
+transcripts/
+meta/rest/
+meta/whisper2/
+meta/*.bak

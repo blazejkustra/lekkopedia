@@ -1,0 +1,112 @@
+{
+ "id": "GtK2yItwcfc",
+ "title": "nie dasz rady, to najtrudniejszy quiz",
+ "date": "2024-05-09",
+ "duration": 753,
+ "summary": "Karol i Włodek zgadują celebrytów po samych oczach, a potem piosenki z lat 90. Odcinek zawiera wspomnienia z gimnazjum, nawiązania do muzyki Korn, The Offspring i Aerosmith oraz żarty o czarnych oczach.",
+ "topics": [
+  {
+   "start_seconds": 15,
+   "title": "Zwolnienie i praca montażysty",
+   "summary_1_sentence": "Rozmowa o zwolnieniu lekarskim i warunkach pracy przy montażu odcinków.",
+   "tags": [
+    "montaż",
+    "l4",
+    "praca",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 42,
+   "title": "Zapowiedź quizu o oczach",
+   "summary_1_sentence": "Prowadzący zapowiadają kolejny quiz i patrzą sobie w oczy, śpiewając o czarnych oczach.",
+   "tags": [
+    "quiz",
+    "oczy",
+    "kołysanka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Zgadywanie celebrytów po oczach",
+   "summary_1_sentence": "Prowadzący próbują rozpoznać znane osoby na podstawie samych oczu, wśród nich Katy Perry, Justina Biebera i Jennifer Lawrence.",
+   "tags": [
+    "quiz",
+    "celebryci",
+    "oczy",
+    "katy perry"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Piosenki lat 90.",
+   "summary_1_sentence": "Quiz przechodzi do piosenek, a prowadzący rozpoznają między innymi Makarenę i utwory Britney Spears.",
+   "tags": [
+    "quiz",
+    "lata 90",
+    "piosenki",
+    "makarena"
+   ]
+  },
+  {
+   "start_seconds": 517,
+   "title": "Offspring, Korn i wspomnienia z gimnazjum",
+   "summary_1_sentence": "Wspominają nauczycielkę angielskiego, która pozwoliła przegrać kasetę, i ucieszeni słuchają The Offspring.",
+   "tags": [
+    "offspring",
+    "korn",
+    "gimnazjum",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 598,
+   "title": "Kolejne hity 90s",
+   "summary_1_sentence": "Zgadują Aerosmith, No Doubt i inne przeboje, nawet jeśli nie zawsze wiedzą, z jakiego filmu pochodzą.",
+   "tags": [
+    "aerosmith",
+    "no doubt",
+    "hity",
+    "quiz"
+   ]
+  },
+  {
+   "start_seconds": 724,
+   "title": "Zakończenie quizu",
+   "summary_1_sentence": "Prowadzący proszą widzów o szczere wyniki w komentarzach i żegnają się do jutra.",
+   "tags": [
+    "podsumowanie",
+    "komentarze",
+    "pożegnanie",
+    "quiz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Katy Perry",
+  "Justin Bieber",
+  "Jennifer Lawrence",
+  "Britney Spears",
+  "Michael Jackson",
+  "Korn",
+  "The Offspring",
+  "Aerosmith",
+  "No Doubt"
+ ],
+ "running_jokes": [
+  "Oczy jako zwierciadło duszy",
+  "Czorni oczka",
+  "Prowadzący odpowiadają jednocześnie i kłócą się, kto pierwszy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 50,
+   "text": "Oczy są zwierciadłem duszy, ty to powtarzasz co chwilę."
+  },
+  {
+   "start_seconds": 491,
+   "text": "Mieliśmy 10 lat, była lepsza muzyka w latach 90."
+  }
+ ]
+}

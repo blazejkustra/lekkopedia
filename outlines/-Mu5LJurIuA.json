@@ -1,0 +1,80 @@
+{
+ "id": "-Mu5LJurIuA",
+ "title": "Linux - LS #442",
+ "date": "2012-11-06",
+ "duration": 361,
+ "summary": "Prowadzący zapowiadają konkurs ze 100 000 zł do wygrania, a potem wspominają o wyborach prezydenckich w USA. Głównym tematem jest projekt komputera z równoległym przetwarzaniem zbierający pieniądze na Kickstarterze oraz spór o Linuksa.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "100 000 zł do wzięcia",
+   "summary_1_sentence": "Zapowiadają konkurs i żartują, jak zmieniłoby się życie po wygraniu 100 000 zł.",
+   "tags": [
+    "konkurs",
+    "100000",
+    "reklama",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Mózg i wybory w Stanach",
+   "summary_1_sentence": "Losowy fakt o poborze mocy przez mózg i rozmowa o dniu wyborów w USA, gdzie Włodek kibicuje Obamie.",
+   "tags": [
+    "random fact",
+    "wybory",
+    "obama",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Komputery stoją w miejscu",
+   "summary_1_sentence": "Narzekają na marketing komputerów z procesorami sprzed lat i na barierę częstotliwości procesorów.",
+   "tags": [
+    "komputery",
+    "procesory",
+    "marketing",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Projekt z Kickstartera: komputer paralelny",
+   "summary_1_sentence": "Omawiają firmę Adapteva, która zebrała 900 000 dolarów na komputer wielkości karty kredytowej, i sceptycznie podchodzą do dostępności oprogramowania.",
+   "tags": [
+    "kickstarter",
+    "adapteva",
+    "komputer",
+    "prototyp"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Linux i deweloperzy",
+   "summary_1_sentence": "Karol krytykuje Linuksa, Włodek zachęca do dania projektowi czasu, porównując go z początkami Androida.",
+   "tags": [
+    "linux",
+    "ubuntu",
+    "android",
+    "deweloperzy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Barack Obama"
+ ],
+ "running_jokes": [
+  "Karol jest bardzo sceptycznym człowiekiem",
+  "wezwanie linuksowców do komentowania odcinka",
+  "co by się zmieniło, gdyby nagle było 100 000 zł"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 260,
+   "text": "Widziałem Linuxa, nawet Ubuntu, i nie da się tego używać."
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "aLmu2_W0Dws",
+ "title": "Trybunał Konstytucyjny | KWTW",
+ "date": "2016-02-01",
+ "duration": 1419,
+ "summary": "Karol Paciorek rozmawia z Rzecznikiem Praw Obywatelskich Adamem Bodnarem o tym, czym jest Trybunał Konstytucyjny i do czego służy zwykłym obywatelom. Odcinek celowo omija bieżący spór polityczny i skupia się na roli Trybunału jako bezpiecznika systemu, interpretacji konstytucji i skargach konstytucyjnych. Rozmowa dotyka też planowanej ustawy o dostępie służb do danych internetowych oraz problemu z wizerunkiem Trybunału.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Wstęp i cel odcinka",
+   "summary_1_sentence": "Paciorek zapowiada rozmowę z Adamem Bodnarem i tłumaczy, że chce mówić o samym Trybunale, a nie o emocjach wokół niego.",
+   "tags": [
+    "wstęp",
+    "trybunał",
+    "bodnar",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Czym jest Trybunał Konstytucyjny",
+   "summary_1_sentence": "Bodnar opisuje Trybunał jako najważniejszy organ chroniący prawa i wolności jednostek oraz narzeka na szkolną edukację o instytucjach.",
+   "tags": [
+    "trybunał",
+    "konstytucja",
+    "edukacja",
+    "wos"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Trybunał jako bezpiecznik",
+   "summary_1_sentence": "Rozmówcy wyjaśniają, że Trybunał sprawdza zgodność nowych ustaw z konstytucją, gdy większość parlamentarna ignoruje opinie ekspertów.",
+   "tags": [
+    "bezpiecznik",
+    "ustawy",
+    "konstytucja",
+    "sejm"
+   ]
+  },
+  {
+   "start_seconds": 351,
+   "title": "Historie zwykłych ludzi przed Trybunałem",
+   "summary_1_sentence": "Paciorek poleca tekst o osobach, które zaskarżyły przepisy do Trybunału, na przykład geodecie, aptekach i komisach samochodowych.",
+   "tags": [
+    "skargi",
+    "przedsiębiorcy",
+    "polecajka",
+    "obywatele"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "Interpretowanie konstytucji",
+   "summary_1_sentence": "Bodnar tłumaczy, że Trybunał od lat 80. nadaje treść ogólnym zasadom, jak demokratyczne państwo prawne, vacatio legis i zaufanie obywatela do państwa.",
+   "tags": [
+    "konstytucja",
+    "państwo prawa",
+    "vacatio legis",
+    "orzeczenia"
+   ]
+  },
+  {
+   "start_seconds": 584,
+   "title": "Skarga konstytucyjna w Polsce i w Niemczech",
+   "summary_1_sentence": "Porównanie wąskiej polskiej skargi konstytucyjnej z niemiecką, gdzie tysiące obywateli zaskarżyło gromadzenie bilingów.",
+   "tags": [
+    "skarga konstytucyjna",
+    "niemcy",
+    "bilingi",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Ustawa o danych internetowych i Snapchat",
+   "summary_1_sentence": "Rozmowa o projekcie ustawy dającym policji i służbom dostęp do logów internetowych oraz o kontroli ograniczonej do półrocznych sprawozdań.",
+   "tags": [
+    "inwigilacja",
+    "dane",
+    "snapchat",
+    "służby",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 923,
+   "title": "Wizerunek Trybunału i Sąd Najwyższy USA",
+   "summary_1_sentence": "Rozmówcy zastanawiają się, dlaczego Trybunał jest mało popularny, i porównują go z amerykańskim Sądem Najwyższym oraz filmem o Larrym Flyncie.",
+   "tags": [
+    "popularność",
+    "usa",
+    "wolność słowa",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 1109,
+   "title": "Sędziowie, światopogląd i in vitro",
+   "summary_1_sentence": "Bodnar na przykładzie in vitro pokazuje, że sędziowie mierzą się z interpretacją konstytucji i własnym wychowaniem.",
+   "tags": [
+    "sędziowie",
+    "in vitro",
+    "światopogląd",
+    "konstytucja"
+   ]
+  },
+  {
+   "start_seconds": 1267,
+   "title": "Podsumowanie i słowo Bodnara",
+   "summary_1_sentence": "Paciorek tłumaczy, dlaczego postawił na rozmowę, a Bodnar zachęca do dbania o Trybunał jako gwaranta naszych praw.",
+   "tags": [
+    "podsumowanie",
+    "obywatele",
+    "bodnar",
+    "trybunał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Adam Bodnar",
+  "Larry Flynt"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 351,
+   "text": "Trybunał jest takim bezpiecznikiem, elementem systemu, który mówi: sorry, tutaj nie możecie tak."
+  },
+  {
+   "start_seconds": 1109,
+   "text": "Prawo niestety to jest ciągłe ścieranie się różnych interesów."
+  },
+  {
+   "start_seconds": 1342,
+   "text": "Trybunał Konstytucyjny to nie jest jakaś abstrakcja, to nie jest jakiś kawałek w podręczniku wiedzy o społeczeństwie."
+  }
+ ]
+}

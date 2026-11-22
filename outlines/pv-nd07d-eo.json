@@ -1,0 +1,107 @@
+{
+ "id": "pv-nd07d-eo",
+ "title": "KAROL WRÓCIŁ",
+ "date": "2025-11-03",
+ "duration": 894,
+ "summary": "Karol wraca z Japonii i dziękuje Tomkowi za zastępstwo w poprzednim tygodniu, po czym wracają do sporu o telewizory Kuro. Większość odcinka zajmują wrażenia z Japonii (toalety, pociągi, ceny owoców) oraz wielki test KitKatów o egzotycznych smakach.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Powrót Karola i zastępstwo Tomka",
+   "summary_1_sentence": "Żarty o obawie przed wysiudaniem z programu, ostrzeniu noży i podziękowania dla Tomka za zastępstwo.",
+   "tags": [
+    "powrót",
+    "tomek",
+    "zastępstwo",
+    "noże",
+    "podziękowania"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Telewizory Kuro",
+   "summary_1_sentence": "Włodek i Karol kłócą się o sens inwestowania w Kuro i tunery, a Karol wspomina rozmowę z inżynierami o telewizorach.",
+   "tags": [
+    "kuro",
+    "telewizor",
+    "tuner",
+    "pioneer",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Wrażenia z Japonii",
+   "summary_1_sentence": "Karol opowiada o trzecim wyjeździe do Japonii, toaletach z panelami, shinkansenie i tęsknocie za Polską.",
+   "tags": [
+    "japonia",
+    "toalety",
+    "shinkansen",
+    "polska",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "Jedzenie i ceny w Japonii",
+   "summary_1_sentence": "Tęsknota za chlebem i warzywami oraz szok cenowy: pomidorki za 150 zł i jabłko za kilkanaście złotych.",
+   "tags": [
+    "jedzenie",
+    "ceny",
+    "warzywa",
+    "jabłko",
+    "japonia"
+   ]
+  },
+  {
+   "start_seconds": 531,
+   "title": "Wielki test KitKatów",
+   "summary_1_sentence": "Próbują japońskich KitKatów o smakach sakury, wasabi, sake i sernika, a potem wybierają zwycięzcę.",
+   "tags": [
+    "kitkat",
+    "test",
+    "słodycze",
+    "wasabi",
+    "sake"
+   ]
+  },
+  {
+   "start_seconds": 769,
+   "title": "Kroki, plany i niewysłane nagrania",
+   "summary_1_sentence": "Karol chwali się 200 kilometrami przejścia i przeprasza, że nie wysłał obiecanych filmików z wyjazdu.",
+   "tags": [
+    "kroki",
+    "wyjazd",
+    "nagrania",
+    "przeprosiny",
+    "instagram"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomek",
+  "Russell Crowe",
+  "Krzysztof Gonciarz",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Ostrzenie noży i obawa, że Tomek wysiuda Karola",
+  "Obsesja na punkcie telewizorów Kuro",
+  "Polska kochana mimo braku czerwonych flag",
+  "Niewysłane obiecane filmiki z wyjazdu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Wjeżdż jak wrócisz z urlopu, to już swoje miejsce jest dawno zasiedlone przez kolejnych głodnych wilków."
+  },
+  {
+   "start_seconds": 300,
+   "text": "Ja kocham ten kraj Polskę."
+  },
+  {
+   "start_seconds": 497,
+   "text": "Pomidorki, które są spakowane jak bonbonierka."
+  }
+ ]
+}

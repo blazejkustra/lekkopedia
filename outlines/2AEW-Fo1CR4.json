@@ -1,0 +1,91 @@
+{
+ "id": "2AEW-Fo1CR4",
+ "title": "Anonimowość w sieci - LS #734",
+ "date": "2013-12-19",
+ "duration": 252,
+ "summary": "Odcinek o studencie Harvardu przezywanym „Eldo”, który wysłał fałszywy alarm bombowy, by uniknąć egzaminu, mimo użycia sieci Tor. Prowadzący omawiają też polski przypadek opisany przez Niebezpiecznik i zapowiadają odcinek wigilijny.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Temat hiphopowy: Eldo",
+   "summary_1_sentence": "Zaczynają od żartu z hiphopowego tematu i bohatera o ksywie Eldo.",
+   "tags": [
+    "eldo",
+    "hip-hop",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Student Harvardu i alarm bombowy",
+   "summary_1_sentence": "20-letni student wysłał maila o bombie przez Tor, by uniknąć egzaminu, ale szybko został złapany.",
+   "tags": [
+    "harvard",
+    "tor",
+    "alarm bombowy",
+    "student"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Polski przypadek z Niebezpiecznika",
+   "summary_1_sentence": "Polska policja złapała osobę wysyłającą kilkadziesiąt alarmów, a prowadzący wymyślają, jak zrobić to lepiej.",
+   "tags": [
+    "niebezpiecznik",
+    "policja",
+    "anonimowość"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Błędy anonimowości",
+   "summary_1_sentence": "Omawiają porady, by nie podawać informacji o sobie, i wskazują czas wysyłki jako ślad.",
+   "tags": [
+    "research",
+    "ip",
+    "noc",
+    "ślady"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Piotr Konieczny i koszulki",
+   "summary_1_sentence": "Żartują, że Piotr Konieczny zrobiłby to bezbłędnie, i planują koszulkę z marynarką.",
+   "tags": [
+    "piotr konieczny",
+    "koszulki",
+    "marynarka"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Zakończenie i zapowiedzi",
+   "summary_1_sentence": "Student grozi do 5 lat więzienia, a wkrótce odcinek wigilijny i podsumowanie roku.",
+   "tags": [
+    "więzienie",
+    "wigilia",
+    "podsumowanie 2013"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Piotr Konieczny",
+  "Eldo"
+ ],
+ "running_jokes": [
+  "Eldo, o kim, o czym",
+  "Marynarka dla wiarygodności"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 183,
+   "text": "Grozi mu 5 lat więzienia, ale przynajmniej nie będzie żadnych egzaminów."
+  },
+  {
+   "start_seconds": 156,
+   "text": "Ja się założę, że jakby Piotr Konieczny chciał wysłać maila, że jest bomba, to zrobiłby to dobrze."
+  }
+ ]
+}

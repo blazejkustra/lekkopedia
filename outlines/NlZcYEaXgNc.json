@@ -1,0 +1,93 @@
+{
+ "id": "NlZcYEaXgNc",
+ "title": "1 na 5 Polaków chce wyjechać z kraju - Lekko Stronniczy 1789",
+ "date": "2022-08-11",
+ "duration": 991,
+ "summary": "Prowadzący zaczynają od żartu operowego i opowieści o papudze ara spotkanej na ulicy, a potem komentują dodatek węglowy, który nagle zaczął przysługiwać wielu gospodarstwom na Podhalu. Dalej omawiają sondaże partyjne i badanie, według którego coraz więcej Polaków rozważa emigrację zarobkową. Na koniec Włodek czyta kolejną część książki Remigiusza Mroza.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i żart operowy",
+   "summary_1_sentence": "Odcinek zaczyna się od żartu o reżyserze opery i zespole wykonawców.",
+   "tags": [
+    "wstęp",
+    "żart",
+    "opera"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Papuga ara na ulicy",
+   "summary_1_sentence": "Prowadzący opowiadają o papudze noszonej na rękach przez parę z Iraku i spierają się o to, ile lat żyją papugi ary.",
+   "tags": [
+    "papuga",
+    "zwierzęta",
+    "ciekawostki",
+    "ulica"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Dodatek węglowy na Podhalu",
+   "summary_1_sentence": "Komentarz do fali korekt deklaracji emisyjności na Podhalu i zasad przyznawania dodatku węglowego w wysokości 3000 zł.",
+   "tags": [
+    "dodatek węglowy",
+    "Podhale",
+    "polityka",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 402,
+   "title": "Sondaże i propaganda",
+   "summary_1_sentence": "Rozmowa o sprzecznych sondażach pokazywanych w różnych stacjach i o tym, że każda partia zamawia własne badania.",
+   "tags": [
+    "sondaże",
+    "polityka",
+    "media",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 516,
+   "title": "Polacy chcą emigrować",
+   "summary_1_sentence": "Omówienie badania Dziennika Gazety Prawnej o rosnącym odsetku Polaków rozważających wyjazd za granicę oraz dyskusja, czy tam naprawdę jest lepiej.",
+   "tags": [
+    "emigracja",
+    "badanie",
+    "praca",
+    "Polska"
+   ]
+  },
+  {
+   "start_seconds": 829,
+   "title": "Czytanie książki Mroza",
+   "summary_1_sentence": "Włodek czyta fragment drugiej części książki Remigiusza Mroza o tajemniczym podziemnym kompleksie z czasów wojny.",
+   "tags": [
+    "Mróz",
+    "książka",
+    "czytanie",
+    "tradycja czwartkowa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Remigiusz Mróz"
+ ],
+ "running_jokes": [
+  "Czwartkowe czytanie książek Remigiusza Mroza",
+  "Zachęcanie widzów do udostępniania programu w opisie i za granicą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 750,
+   "text": "Czyż nie jest w naszej naturze mocno zakorzenione, że trawa jest bardziej zielona po drugiej stronie?"
+  },
+  {
+   "start_seconds": 829,
+   "text": "Dzisiaj jest czwartek i w czwartek będziemy czytać książkę Mroza."
+  }
+ ]
+}

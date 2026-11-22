@@ -1,0 +1,97 @@
+{
+ "id": "E4AZCCktf6o",
+ "title": "TVP - Pytanie na Śniadanie DRAMA ALERT",
+ "date": "2024-07-10",
+ "duration": 795,
+ "summary": "Odcinek zaczyna się od sporu wokół Pytania na śniadanie: szefowa programu Kinga Dobrzyńska i wezwanie do przeprosin od Tomasza Kammela. Potem prowadzący chwalą cenę napoju Arizona Ice Tea i długo testują chatboty AI pytaniami o życie po śmierci i o najlepszy album. Na koniec żartują z kandydata, który podczas rozmowy o pracę czytał odpowiedzi z ChatGPT.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Kinga Dobrzyńska kontra dawna ekipa",
+   "summary_1_sentence": "Omawiają komentarz szefowej Pytania na śniadanie o durnych tancerkach i nadętych chłopczykach oraz sądowe wezwanie do przeprosin od Tomasza Kammela.",
+   "tags": [
+    "tvp",
+    "pytanie na śniadanie",
+    "kammel",
+    "przeprosiny",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Arizona Ice Tea za 99 centów",
+   "summary_1_sentence": "Chwalą producenta napoju, który od 1992 roku nie podniósł ceny puszki, i sprawdzają, ile Arizona kosztuje w Polsce.",
+   "tags": [
+    "arizona",
+    "cena",
+    "marketing",
+    "ceo"
+   ]
+  },
+  {
+   "start_seconds": 384,
+   "title": "Testowanie sztucznej inteligencji",
+   "summary_1_sentence": "Pytają modele AI o najlepszy model, życie po śmierci i odpowiedź tylko tak lub nie, a potem rozmawiają z ChatGPT o prawdzie.",
+   "tags": [
+    "ai",
+    "chatgpt",
+    "claude",
+    "testy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 683,
+   "title": "Najlepszy album według AI",
+   "summary_1_sentence": "Sprawdzają, jaki najlepszy album w historii wskażą różne modele: Claude wybiera Kind of Blue, inny model Beatlesów.",
+   "tags": [
+    "album",
+    "kind of blue",
+    "beatlesi",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 735,
+   "title": "Rozmowa o pracę z ChatGPT",
+   "summary_1_sentence": "Opowiadają o TikToku, w którym kandydat czyta z ChatGPT odpowiedzi na pytania rekrutera, i zastanawiają się, jaki to ma sens.",
+   "tags": [
+    "rekrutacja",
+    "tiktok",
+    "chatgpt",
+    "praca"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kinga Dobrzyńska",
+  "Tomasz Kammel",
+  "Ida Nowakowska",
+  "Izabella Krzan",
+  "Robert Mazurek",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Oj, trudne się wylosowało",
+  "Ola może zrobić złośliwą animację, więc trzeba się jej bać",
+  "Godzina z prawdą",
+  "Robot jest dla mnie wredny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 384,
+   "text": "Zachowałeś się jak Robert Mazurek."
+  },
+  {
+   "start_seconds": 602,
+   "text": "Tytuł mojego programu, który wymyśliłem: godzina z prawdą."
+  },
+  {
+   "start_seconds": 709,
+   "text": "Nadal jesteśmy ludźmi, ale jak się okazuje, jest blisko."
+  }
+ ]
+}

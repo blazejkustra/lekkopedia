@@ -1,0 +1,90 @@
+{
+ "id": "g4ATG-AwmoU",
+ "title": "Heavy metal - LS #855",
+ "date": "2014-06-06",
+ "duration": 352,
+ "summary": "Odcinek o artykule z serwisu Metal Hammer, według którego im więcej metalu w kraju, tym większe bogactwo. Prowadzący kpią z korelacji bez przyczynowości, z tezy o informatykach słuchających metalu i ze stereotypów o metalowcach. Pod koniec oglądają filmik z growlem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Koszulki Radka w sklepie",
+   "summary_1_sentence": "Wstęp o piątkowym odcinku i koszulkach wystawionych przez Radka w sklepie internetowym.",
+   "tags": [
+    "koszulki",
+    "abstrachuje",
+    "akcja"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Metal a bogactwo kraju",
+   "summary_1_sentence": "Artykuł Metal Hammer twierdzi, że popularność metalu idzie w parze z zamożnością kraju.",
+   "tags": [
+    "metal",
+    "bogactwo",
+    "Skandynawia",
+    "korelacja"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Stronniczość źródeł i brak badań",
+   "summary_1_sentence": "Rozmowa o tym, że strony fanowskie są stronnicze, i o braku badań nad wpływem metalu na mózg.",
+   "tags": [
+    "badania",
+    "stronniczość",
+    "mózg",
+    "Korwin-Mikke"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Informatycy słuchają metalu",
+   "summary_1_sentence": "Hipoteza, że metal wprawia informatyków w dobry nastrój i zwiększa produktywność, a stąd bogactwo.",
+   "tags": [
+    "informatycy",
+    "produktywność",
+    "stereotyp"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Doom metal i stereotypy wyglądu",
+   "summary_1_sentence": "Spór o to, czy słuchacz metalu musi mieć długie włosy i glany, oraz żarty o nazwie doom metal.",
+   "tags": [
+    "doom metal",
+    "stereotypy",
+    "Slayer"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Growl i filmik z YouTube",
+   "summary_1_sentence": "Prowadzący komentują filmik z wokalistą growlującym i ludźmi, którzy się z niego śmieją.",
+   "tags": [
+    "growl",
+    "youtube",
+    "śmiech"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski",
+  "Janusz Korwin-Mikke"
+ ],
+ "running_jokes": [
+  "Correlation does not imply causation",
+  "Jestem trollem internetowym",
+  "Prowadzący twierdzący, że urodził się w 1800 roku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "Moje ulubione hasło w języku angielskim: correlation does not imply causation."
+  },
+  {
+   "start_seconds": 326,
+   "text": "Jestem trollem internetowym."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "Wf0kYmmk174",
+ "title": "Widzieliśmy nowy film Patryka Vegi",
+ "date": "2025-01-16",
+ "duration": 877,
+ "summary": "Prowadzący opowiadają o obejrzeniu nowego międzynarodowego filmu Patryka Vegi o Putinie, a potem komentują zdjęcia Andrzeja Dudy na nartach i spór o zaproszenie na galę prezydencji. W dalszej części pojawiają się fanpage ze zwierzątkami z mozzarelli, mail od widza z analizą osobowości prowadzących przez AI, Breaking Bad oraz licytacja sprzątania z Maciejem Musiałem.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Nowy film Patryka Vegi o Putinie",
+   "summary_1_sentence": "Karol ocenia film po obejrzeniu screenera, krytykując zdejmowanie odpowiedzialności z Putina, i wspomina rozmowę z Vegą.",
+   "tags": [
+    "vega",
+    "putin",
+    "film",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Duda na nartach i gala prezydencji",
+   "summary_1_sentence": "Spór o to, czy prezydent dostał zaproszenie na galę polskiej prezydencji w UE, i żarty o jego urlopie na stoku.",
+   "tags": [
+    "duda",
+    "narty",
+    "tusk",
+    "prezydencja"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Zwierzątka z mozzarelli",
+   "summary_1_sentence": "Kinga pokazuje fanpage ze zwierzątkami z mozzarelli, a prowadzący komentują zdjęcia.",
+   "tags": [
+    "mozzarella",
+    "facebook",
+    "fanpage",
+    "zwierzątka"
+   ]
+  },
+  {
+   "start_seconds": 565,
+   "title": "AI analizuje prowadzących",
+   "summary_1_sentence": "Widz Szymon przepuścił odcinki przez transkrypcję i AI, które opisało osobowości Włodka i Karola oraz napisało maila.",
+   "tags": [
+    "ai",
+    "mail",
+    "widz",
+    "analiza"
+   ]
+  },
+  {
+   "start_seconds": 698,
+   "title": "Breaking Bad i seriale",
+   "summary_1_sentence": "Włodek zaczął oglądać Breaking Bad od początku i jest zachwycony, a Karol opowiada o nowym serialu o zabójstwie.",
+   "tags": [
+    "breaking bad",
+    "seriale",
+    "maraton",
+    "netflix"
+   ]
+  },
+  {
+   "start_seconds": 777,
+   "title": "Licytacja sprzątania z Maciejem Musiałem",
+   "summary_1_sentence": "Żartobliwa rozmowa o licytacji na rzecz Owsiaka, w której można wylicytować sprzątanie domu przez aktora.",
+   "tags": [
+    "musiał",
+    "owsiak",
+    "licytacja",
+    "sprzątanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Patryk Vega",
+  "Władimir Putin",
+  "Andrzej Duda",
+  "Donald Tusk",
+  "Kinga",
+  "Szymon",
+  "Maciej Musiał",
+  "Jerzy Owsiak",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "„Nie o to chodzi, właśnie w tym wszystkim chodzi” i „nie przerywaj mi teraz”",
+  "Zwierzątka z mozzarelli",
+  "Odliczanie dni do końca kadencji prezydenta"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 101,
+   "text": "Ja wierzę, że człowiek nie jest zły, ja uważam, że człowiek złu ulega."
+  },
+  {
+   "start_seconds": 476,
+   "text": "Kupię kilo mozzarelli i niech się bawi."
+  },
+  {
+   "start_seconds": 592,
+   "text": "Zawsze pytasz o źródło danych i metodologię."
+  }
+ ]
+}

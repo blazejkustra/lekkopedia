@@ -1,0 +1,99 @@
+{
+ "id": "cxng530wCe0",
+ "title": "Nie znam się, to się wypowiem - LS #278",
+ "date": "2012-03-21",
+ "duration": 400,
+ "summary": "Odcinek zaczyna się parodią rozmowy graczy w Warhammera i żartami o pani Kasi. Prowadzący omawiają zakończenie papierowej Encyklopedii Britannica, grupę o wypowiadaniu się bez znajomości tematu oraz badanie o dżinsach i nastroju kobiet.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia gry w Warhammera",
+   "summary_1_sentence": "Odgrywają rozmowę graczy pełną fachowych słów o runach, inventory i smokach.",
+   "tags": [
+    "warhammer",
+    "gry",
+    "parodia",
+    "inventory"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Pani Kasia i granie w FIFĘ",
+   "summary_1_sentence": "Kłócą się, po czyjej stronie jest pani Kasia, i żartują z dawania wygrać dziewczynie.",
+   "tags": [
+    "pani Kasia",
+    "fifa",
+    "granie",
+    "dziewczyny"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Koniec papierowej Britannici",
+   "summary_1_sentence": "Rozmawiają o zakończeniu wydawania papierowej encyklopedii po 244 latach.",
+   "tags": [
+    "encyklopedia britannica",
+    "papier",
+    "online",
+    "wikipedia"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Grupa Nie znam się, to się wypowiem",
+   "summary_1_sentence": "Komentują grupę na Facebooku, do której zapraszają ludzi chętnych do wypowiadania się bez wiedzy.",
+   "tags": [
+    "facebook",
+    "grupa",
+    "wypowiedzi",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Dżinsy a nastrój kobiet",
+   "summary_1_sentence": "Omawiają badanie, według którego kobiety w gorszym nastroju częściej zakładają dżinsy.",
+   "tags": [
+    "dżinsy",
+    "badania",
+    "kobiety",
+    "pranie"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Konwencja i finałowa parodia",
+   "summary_1_sentence": "Kończą parodią pani Białowąs, mieszając Hegla, Jamesa Joyce'a i strumień świadomości.",
+   "tags": [
+    "białowąs",
+    "joyce",
+    "hegel",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Kasia (pani Kasia)",
+  "pani Białowąs",
+  "James Joyce",
+  "Hegel",
+  "pani Bloom"
+ ],
+ "running_jokes": [
+  "Słowa słowa słowa",
+  "Pani Białowąs jako straszak",
+  "Dżinsy noszone trzy miesiące"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 102,
+   "text": "Dla tych, którzy się dopiero urodzili: witam niemowlaczki."
+  },
+  {
+   "start_seconds": 311,
+   "text": "Może pan być takim milczącym, żeby na pana wołali Milczarek."
+  }
+ ]
+}

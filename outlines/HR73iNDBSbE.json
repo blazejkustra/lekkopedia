@@ -1,0 +1,110 @@
+{
+ "id": "HR73iNDBSbE",
+ "title": "Chamski kierowca autobusu?",
+ "date": "2024-11-14",
+ "duration": 822,
+ "summary": "Odcinek zaczyna się od wrocławskiego kierowcy autobusu linii 114, który obraził się na pasażera i odmówił jazdy. Reakcja mieszkańców dzielnic Wrocławia prowadzi do zabawy w mapy, a potem do żartu z asystenta AI, listu o Grahamie Hancocku i końca abonamentu RTV.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Obrażony kierowca autobusu 114 we Wrocławiu",
+   "summary_1_sentence": "Kierowca odmówił jazdy po tym, jak pasażer za wcześnie wcisnął przycisk stop, i zapowiedział zbiorową karę.",
+   "tags": [
+    "wrocław",
+    "autobus",
+    "kierowca",
+    "pasażerowie"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Czy Sołtysowice to Wrocław",
+   "summary_1_sentence": "Prowadzący twierdzą, że część dzielnic to praktycznie wieś pod Wrocławiem, co zdążyło obrazić mieszkańców.",
+   "tags": [
+    "wrocław",
+    "sołtysowice",
+    "dzielnice",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Leszczyna na mapie",
+   "summary_1_sentence": "Przeglądają Google Maps i zachwycają się wsią Leszczyna z kwiaciarniami, sadami i plebanią.",
+   "tags": [
+    "leszczyna",
+    "wieś",
+    "mapa",
+    "sady"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Asystent AI odmawia psikusa",
+   "summary_1_sentence": "Karol prosi asystenta o pomysł na żart z Włodka, a ten w pewnym momencie odmawia rozmowy na ten temat.",
+   "tags": [
+    "ai",
+    "psikus",
+    "asystent",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 500,
+   "title": "Sąsiedzi z remontem",
+   "summary_1_sentence": "Oglądają scenkę o sąsiadach, którzy wiecznie kują ścianę, i żartują o wykańczaniu mieszkania.",
+   "tags": [
+    "remont",
+    "sąsiedzi",
+    "scenka",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Mail o Grahamie Hancocku",
+   "summary_1_sentence": "Widzka krytykuje metody Hancocka i poleca kanał archeologa Milo Rossiego.",
+   "tags": [
+    "hancock",
+    "archeologia",
+    "pseudonauka",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Koniec abonamentu RTV",
+   "summary_1_sentence": "Omawiają zapowiedzi likwidacji abonamentu i wspominają, że płacili go głównie rodzice.",
+   "tags": [
+    "abonament",
+    "rtv",
+    "listonosz",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Graham Hancock",
+  "Milo Rossi",
+  "Weronika"
+ ],
+ "running_jokes": [
+  "Wrocław i jego dzielnice jako prowincja",
+  "\"Andrzeju, nie denerwuj się\"",
+  "Wieczne remonty sąsiadów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 159,
+   "text": "Kierowca po prostu się obraził, przyznał nawet, że często mu się to zdarza."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Wy możecie o nas napisać, co wam tylko ślina na język przyniesie."
+  },
+  {
+   "start_seconds": 840,
+   "text": "Dziękujemy wam bardzo za oglądanie dzisiejszego odcinka."
+  }
+ ]
+}

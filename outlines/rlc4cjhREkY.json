@@ -1,0 +1,76 @@
+{
+ "id": "rlc4cjhREkY",
+ "title": "Pudzian Pudzianowski - LS #198",
+ "date": "2011-11-30",
+ "duration": 362,
+ "summary": "Odcinek o walce Pudzianowskiego z Thompsonem, o tym, że tylko pięć osób zostało ukaranych za złe wydawanie publicznych pieniędzy, oraz o mailu Sylwii o obawach przed dorastaniem. Prowadzący zapowiadają 200. odcinek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i grupa na Facebooku",
+   "summary_1_sentence": "Intro, pani Kasia i grupa o kobietach, które nie wiedzą, czego chcą.",
+   "tags": [
+    "intro",
+    "facebook",
+    "pani kasia",
+    "kobiety"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Walka Pudzianowskiego z Thompsonem",
+   "summary_1_sentence": "Karol jako reporter sportowy komentuje walkę uznaną za nieodbytą i zastanawia się, czy była ustawiona.",
+   "tags": [
+    "pudzianowski",
+    "thompson",
+    "mma",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Pięciu ukaranych urzędników",
+   "summary_1_sentence": "Parodiują wywiad z urzędnikiem i dyskutują o tym, że w ciągu roku tylko pięć osób poniosło karę za marnowanie publicznych pieniędzy.",
+   "tags": [
+    "urzędnicy",
+    "pieniądze publiczne",
+    "przekręty",
+    "gazeta prawna"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Mail Sylwii o dorastaniu",
+   "summary_1_sentence": "Sylwia boi się dorosłości po tym, jak na urodzinach rodzina życzyła jej, że będzie już tylko gorzej, a prowadzący zapowiadają 200. odcinek.",
+   "tags": [
+    "maile",
+    "urodziny",
+    "dorastanie",
+    "200 odcinek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mariusz Pudzianowski",
+  "Thompson",
+  "Sylwia"
+ ],
+ "running_jokes": [
+  "Proszę pana",
+  "pani Kasia",
+  "parodia wywiadu z urzędnikiem",
+  "żarty o Internet Explorerze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 108,
+   "text": "Pudzian tanio skóry nie sprzeda."
+  },
+  {
+   "start_seconds": 330,
+   "text": "Teraz już będzie tylko gorzej."
+  }
+ ]
+}

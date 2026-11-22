@@ -1,0 +1,113 @@
+{
+ "id": "fNPQcvQNpOs",
+ "title": "Sztuczna Inteligencja pisze piosenki",
+ "date": "2023-12-07",
+ "duration": 804,
+ "summary": "Karol i Włodek testują stronę generującą piosenki sztuczną inteligencją i każą jej śpiewać o programie, o pianinie sprzedanym Igorowi Herbutowi oraz w stylu serialu Friends. Rozmawiają też o filmie A.I. Sztuczna inteligencja i o jakości syntezowanego głosu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Strona generująca piosenki AI",
+   "summary_1_sentence": "Prowadzący prezentują stronę, na której po wpisaniu opisu powstaje cała piosenka z tekstem.",
+   "tags": [
+    "AI",
+    "generator piosenek",
+    "internet",
+    "test"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Imponderabilia z Igorem Herbutem i pianino",
+   "summary_1_sentence": "Włodek wspomina wywiad z Igorem Herbutem i anegdotę o sprzedaniu mu pianina po przystępnej cenie.",
+   "tags": [
+    "Igor Herbut",
+    "pianino",
+    "Imponderabilia",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Piosenki o Włodku i pianinie",
+   "summary_1_sentence": "Powstają pierwsze utwory rockowe i polska piosenka o Włodku, który sprzedał pianino.",
+   "tags": [
+    "piosenka",
+    "rock",
+    "pianino",
+    "po polsku"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Piosenka w stylu Friends",
+   "summary_1_sentence": "Prowadzący zamawiają utwór o przyjaciołach prowadzących Lekko Stronniczy w stylu serialu Friends.",
+   "tags": [
+    "Friends",
+    "generator",
+    "przyjaźń",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 478,
+   "title": "Film A.I. Sztuczna inteligencja",
+   "summary_1_sentence": "Karol i Włodek rozmawiają o filmie Spielberga i nie chcą zdradzać zakończenia.",
+   "tags": [
+    "film",
+    "Spielberg",
+    "sztuczna inteligencja",
+    "spoilery"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Kolejne pomysły i podcast",
+   "summary_1_sentence": "Pomysły na nowe piosenki przeplatają się z komentowaniem fragmentu podcastu.",
+   "tags": [
+    "generator",
+    "podcast",
+    "pomysły",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 663,
+   "title": "Jakość głosu i angielska wersja",
+   "summary_1_sentence": "Prowadzący oceniają sztuczny głos, porównują wersje po polsku i angielsku i kończą odcinek.",
+   "tags": [
+    "synteza mowy",
+    "metal",
+    "angielski",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor Herbut",
+  "Michał Marszał",
+  "Steven Spielberg",
+  "Metallica"
+ ],
+ "running_jokes": [
+  "Włodek sprzedał pianino za tanio",
+  "księżniczka na ziarnku grochu z poduszką",
+  "robot, który tak bardzo chce być dzieckiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 311,
+   "text": "Włodek pianino kochane jak nikt, Igorowi je sprzedał tak łatwo."
+  },
+  {
+   "start_seconds": 503,
+   "text": "On tak bardzo chce być dzieckiem."
+  },
+  {
+   "start_seconds": 742,
+   "text": "To nie jest Metallica."
+  }
+ ]
+}

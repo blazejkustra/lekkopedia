@@ -1,0 +1,160 @@
+{
+ "id": "sQXIsZsFuMM",
+ "title": "Zbigniew Stonoga przyjedzie na Twoje wesele za 25 000 zł  - Lekko Stronniczy 1855",
+ "date": "2022-11-11",
+ "duration": 1120,
+ "summary": "Odcinek zaczyna się od danych o rekrutacji na studia i żartów o informatyce, NFT i obrazie Mondriana wiszącym do góry nogami. Dalej prowadzący komentują ofertę Zbigniewa Stonogi na wesela i urodziny, kradzież tramwaju w Katowicach oraz maile o spowiedzi, prohibicji nocnej i PayPal Mafii.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Rekrutacja na studia",
+   "summary_1_sentence": "Omówienie danych Ministerstwa o najpopularniejszych uczelniach i kierunkach, z informatyką, zarządzaniem i koreanistyką na czele.",
+   "tags": [
+    "studia",
+    "rekrutacja",
+    "informatyka",
+    "uczelnie",
+    "statystyki"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Lex Fridman i informatyka z psychologią",
+   "summary_1_sentence": "Włodek przywołuje wywiad z Lexem Fridmanem o łączeniu informatyki i psychologii w budowaniu rozwiązań dla ludzi.",
+   "tags": [
+    "lex fridman",
+    "psychologia",
+    "informatyka",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Obraz Mondriana do góry nogami",
+   "summary_1_sentence": "Prowadzący komentują obraz Mondriana, który przez lata wisiał odwrócony, i rozmawiają o niewiedzy o klasyce sztuki.",
+   "tags": [
+    "sztuka",
+    "mondrian",
+    "muzeum",
+    "klasyka"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "Zbigniew Stonoga na imprezę",
+   "summary_1_sentence": "Omawiają cennik usług Stonogi, od kolacji po wesele za 25 tysięcy złotych.",
+   "tags": [
+    "stonoga",
+    "wesele",
+    "usługi",
+    "memy"
+   ]
+  },
+  {
+   "start_seconds": 510,
+   "title": "Sygnalizator z radarem i gra Every Pub",
+   "summary_1_sentence": "Włodek pokazuje światła zmieniające się na czerwone po przekroczeniu prędkości, a Karol ciekawą grę z pubem.",
+   "tags": [
+    "tiktok",
+    "sygnalizator",
+    "radar",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 615,
+   "title": "Kradzież tramwaju w Katowicach",
+   "summary_1_sentence": "25-latek ukradł tramwaj linii 33 i pojechał nim do Chorzowa, zabierając po drodze pasażerów.",
+   "tags": [
+    "katowice",
+    "tramwaj",
+    "wiadomości",
+    "kradzież"
+   ]
+  },
+  {
+   "start_seconds": 745,
+   "title": "Mail o spowiedzi",
+   "summary_1_sentence": "Widz po teologii tłumaczy, że spowiedź z grzechów lekkich nie jest obowiązkowa, a komunia ma charakter lekarstwa.",
+   "tags": [
+    "spowiedź",
+    "religia",
+    "maile",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 878,
+   "title": "Prohibicja nocna na alkohol",
+   "summary_1_sentence": "Widzowie opisują, że zakaz sprzedaży alkoholu w nocy we Wrocławiu niewiele zmienił, a prowadzący podtrzymują swoje stanowisko.",
+   "tags": [
+    "alkohol",
+    "prohibicja",
+    "wrocław",
+    "maile",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 1010,
+   "title": "PayPal Mafia",
+   "summary_1_sentence": "Mail Seby wyjaśnia, jak byli pracownicy PayPala założyli YouTube, LinkedIn, Yelp i inne firmy.",
+   "tags": [
+    "paypal",
+    "elon musk",
+    "silicon valley",
+    "maile",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 1088,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Podsumowanie i zapowiedź, że prowadzący nadal uważają, iż sprzedaż alkoholu powinna mieć ograniczenia.",
+   "tags": [
+    "zakończenie",
+    "alkohol",
+    "maile"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Zbigniew Stonoga",
+  "Piet Mondrian",
+  "Lex Fridman",
+  "Wojciech Olszański",
+  "Szczepan Twardoch",
+  "Grzegorz Strzelczyk",
+  "Norbert",
+  "Julia",
+  "Seba",
+  "Elon Musk",
+  "Peter Thiel",
+  "Reid Hoffman",
+  "Steve Chen",
+  "Chad Hurley",
+  "Jawed Karim",
+  "Russel Simmons"
+ ],
+ "running_jokes": [
+  "NFT i JPG",
+  "Szyny były złe",
+  "Żarty z Zbigniewa Stonogi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 120,
+   "text": "Pokażcie mi swoją NFT. Ja nie mam, profesorze. Za drzwi. Ja mam tylko JPG. Dalej za drzwi."
+  },
+  {
+   "start_seconds": 695,
+   "text": "Po prostu normalnie po prostu Szyny były złe."
+  },
+  {
+   "start_seconds": 1020,
+   "text": "PayPal wyprodukował chyba z 20 miliarderów, i to nie przez pracę w paypalu."
+  }
+ ]
+}

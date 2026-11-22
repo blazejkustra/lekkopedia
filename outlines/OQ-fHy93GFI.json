@@ -1,0 +1,96 @@
+{
+ "id": "OQ-fHy93GFI",
+ "title": "Lekko Stronniczy - Cypis w NOSPR",
+ "date": "2023-10-30",
+ "duration": 729,
+ "summary": "Pierwszy odcinek z cyklu nagrywanego w NOSPR: prowadzący zwiedzają salę, omawiają jej historię, organy i wyobrażają sobie wynajem na własny benefis. Dalej komentują strefę wypoczynku pod wiaduktem w Katowicach, zmianę czasu i znikający sklep Niemchem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wejście do NOSPR",
+   "summary_1_sentence": "Prowadzący żartują, że wpuszczono ich do narodowej orkiestry, i zapowiadają tydzień nagrań.",
+   "tags": [
+    "NOSPR",
+    "Katowice",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Historia NOSPR i organy",
+   "summary_1_sentence": "Czytają notatki o historii sali, organach z 1008 głosami i porównują je do klawiszy Nord.",
+   "tags": [
+    "NOSPR",
+    "organy",
+    "historia",
+    "instrumenty"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Wynajem sali na benefis",
+   "summary_1_sentence": "Zastanawiają się, ile kosztowałby wynajem NOSPR i czy zaproszenie to ukryta zachęta.",
+   "tags": [
+    "wynajem",
+    "benefis",
+    "NOSPR",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Strefa wypoczynku pod wiaduktem",
+   "summary_1_sentence": "Komentują wysoko ocenianą strefę z ławkami pod wiaduktem na Zawodziu.",
+   "tags": [
+    "Katowice",
+    "wiadukt",
+    "ławki",
+    "rankingi"
+   ]
+  },
+  {
+   "start_seconds": 424,
+   "title": "Zmiana czasu",
+   "summary_1_sentence": "Rozmawiają o wpływie zmiany czasu na sen i kłopotach z ustawieniem godziny rozmowy na Zoomie.",
+   "tags": [
+    "zmiana czasu",
+    "sen",
+    "Zoom",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 583,
+   "title": "Zniknięcie Niemchem",
+   "summary_1_sentence": "Żartują o znikającym sklepie z niemiecką chemią i własnych zakupach.",
+   "tags": [
+    "Niemchem",
+    "Allegro",
+    "chemia",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Szczepan Twardoch",
+  "Julian Gembalski"
+ ],
+ "running_jokes": [
+  "Ja też nie wiem",
+  "mogę powiedzieć, że 500",
+  "pod prysznicem łatwo się śpiewa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 215,
+   "text": "Pod prysznic się łatwo śpiewa."
+  },
+  {
+   "start_seconds": 715,
+   "text": "Myślisz, że dadzą nam zagrać na organach?"
+  }
+ ]
+}

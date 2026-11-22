@@ -1,0 +1,142 @@
+{
+ "id": "1zPjpyWZk1o",
+ "title": "POLSKA GUROM edition: Pudzianowski, Romper i Piwo Tesco",
+ "date": "2024-04-05",
+ "duration": 868,
+ "summary": "Piątkowy odcinek zaczyna się od historii o robotnikach z sąsiedniej budowy, a potem przechodzi do degustacji taniego piwa Romper i wspominania piwa Tesco. Wątek pani, która wypiła dwa Rompery i pojechała z jeżem do szpitala, prowadzi do hasła „Polska górą” i do podziwu dla Mariusza Pudzianowskiego. Na końcu prowadzący czytają maile, m.in. o reklamie Radka Kotarskiego w Miliczu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Piątek, piwo i Romper",
+   "summary_1_sentence": "Odcinek otwiera piosenka o piątku i piwie Romper.",
+   "tags": [
+    "piątek",
+    "piwo",
+    "romper",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Robotnicy pod oknem Karoliny",
+   "summary_1_sentence": "Karol opowiada, co jego żona usłyszała przez okno od robotników odnawiających elewację: kanapki, alkohol i szacunek do salcesonu.",
+   "tags": [
+    "robotnicy",
+    "alkohol",
+    "kanapki",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Degustacja Rompera i browar Głupczyce",
+   "summary_1_sentence": "Prowadzący oglądają etykiety browaru Głupczyce, oceniają Rompera i wspominają kultowe piwo Tesco.",
+   "tags": [
+    "piwo",
+    "romper",
+    "tesco",
+    "browar",
+    "degustacja"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Recenzje Rompera i mity o piwie",
+   "summary_1_sentence": "Rozmowa o recenzjach Rompera w sieci, o wzmacnianiu piwa spirytusem i o tym, że Romper smakuje jak wino typu Cherry.",
+   "tags": [
+    "recenzje",
+    "romper",
+    "alkohol",
+    "kopyra"
+   ]
+  },
+  {
+   "start_seconds": 430,
+   "title": "Pani, jeż i Polska górą",
+   "summary_1_sentence": "Żartobliwa historia o pani, która po dwóch Romperach pojechała z jeżem do szpitala i zawołała „Polska górą”.",
+   "tags": [
+    "jeż",
+    "polska górą",
+    "żart",
+    "szpital"
+   ]
+  },
+  {
+   "start_seconds": 455,
+   "title": "Live action Dragon Balla",
+   "summary_1_sentence": "Krótka dygresja o aktorskim Dragon Ballu Netfliksa i o tym, że Włodek nigdy go nie oglądał.",
+   "tags": [
+    "dragon ball",
+    "netflix",
+    "goku",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 538,
+   "title": "Pudzianowski ciągnie samolot",
+   "summary_1_sentence": "Oglądanie nagrania, na którym Mariusz Pudzianowski ciągnie samolot, i żarty o haśle „Polska górą”.",
+   "tags": [
+    "pudzianowski",
+    "samolot",
+    "polska górą",
+    "siła"
+   ]
+  },
+  {
+   "start_seconds": 675,
+   "title": "Szacunek dla Pudzianowskiego",
+   "summary_1_sentence": "Karol chwali Pudzianowskiego za autentyczność, codzienny trening i promowanie zdrowego stylu życia.",
+   "tags": [
+    "pudzianowski",
+    "instagram",
+    "trening",
+    "autentyczność"
+   ]
+  },
+  {
+   "start_seconds": 728,
+   "title": "Maile i Radek Kotarski z Milicza",
+   "summary_1_sentence": "Przegląd maili: spam reklamowy, mapka McDonalda i zdjęcie reklamy Radka Kotarskiego w Miliczu z jego adresem mailowym i numerem telefonu.",
+   "tags": [
+    "maile",
+    "kotarski",
+    "milicz",
+    "reklama",
+    "mcdonald's"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jan Śpiewak",
+  "Karolina",
+  "Adrian",
+  "Mariusz Pudzianowski",
+  "Tomek Kopyra",
+  "Radek Kotarski",
+  "Katarzyna",
+  "Natalia"
+ ],
+ "running_jokes": [
+  "Karol przedstawia się jako „Janek Śpiewak” („Cześć, tu Janek Śpiewak”)",
+  "Hasło „Polska górą”",
+  "Piosenka o piątku i piwie („Romper pęka nim kur zapieje”)",
+  "Czy to w ogóle piwo?"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 1,
+   "text": "Romper pierwszy, Romper pęka nim kur zapieje."
+  },
+  {
+   "start_seconds": 490,
+   "text": "Wypiła dwa Rompery, weszła do szpitala i powiedziała: Polska górą."
+  },
+  {
+   "start_seconds": 1360,
+   "text": "Klikajcie, klikajcie, aż was rozbolą kukle."
+  }
+ ]
+}

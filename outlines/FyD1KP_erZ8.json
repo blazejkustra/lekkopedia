@@ -1,0 +1,104 @@
+{
+ "id": "FyD1KP_erZ8",
+ "title": "Samochód sterowany głosem - LS #602",
+ "date": "2013-06-18",
+ "duration": 388,
+ "summary": "Karol i Włodek komentują ustawkę kiboli z Krakowa i Chorzowa, a potem rozmawiają o filmie Noc oczyszczenia i jego realizmie. W drugiej połowie omawiają niebezpieczeństwo sterowania samochodem głosem oraz badania o rozproszeniu kierowców.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp o wygłupach w internecie",
+   "summary_1_sentence": "Krótki żartobliwy początek o tym, co się ogląda w internecie, i o tańczącym Karolu.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Ustawka kiboli",
+   "summary_1_sentence": "Komentują zatrzymanie 23 osób po planowanej ustawce 500 na 500 i żartują o maczetach i zwaśnionych chuliganach.",
+   "tags": [
+    "kibole",
+    "ustawka",
+    "policja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Noc oczyszczenia",
+   "summary_1_sentence": "Omawiają film o nocy bez prawa i zastanawiają się, czy taki pomysł mógłby mieć jakiekolwiek przełożenie na rzeczywistość.",
+   "tags": [
+    "film",
+    "noc oczyszczenia",
+    "kino",
+    "społeczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Prezent dla Karola i aparat instant",
+   "summary_1_sentence": "Karol wspomina prezent w postaci aparatu natychmiastowego i żartują z zupek instant.",
+   "tags": [
+    "prezent",
+    "aparat",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Samochody sterowane głosem",
+   "summary_1_sentence": "Rozmawiają o zestawach głośnomówiących, synchronizacji telefonów z autami i badaniu o poziomie niebezpieczeństwa przy komendach głosowych.",
+   "tags": [
+    "samochody",
+    "technologia",
+    "bezpieczeństwo",
+    "smartfony"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Komendy głosowe i hologramy na szybie",
+   "summary_1_sentence": "Parodiują nieudane komendy głosowe w aucie i rozważają, czy pomogłyby hologramy wyświetlane na szybie.",
+   "tags": [
+    "komendy głosowe",
+    "sms",
+    "hologramy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Zakończenie i środa",
+   "summary_1_sentence": "Żegnają się i żartują o środzie jako połowie tygodnia.",
+   "tags": [
+    "zakończenie",
+    "żarty",
+    "środa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tusk"
+ ],
+ "running_jokes": [
+  "Maczeta w każdej krakowskiej bójce",
+  "Karol w roli tańczącego youtubera",
+  "Komendy głosowe, które nigdy nie działają",
+  "Lekko victorious zamiast lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 70,
+   "text": "Dlaczego zawsze jak ktoś komuś coś zrobił w Krakowie, to się dzieje za użyciem maczety?"
+  },
+  {
+   "start_seconds": 284,
+   "text": "Zadzwoń do Karolina. Otwieram bagażnik. Nie, zadzwoń do Karolina."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "AukN7D31UkQ",
+ "title": "Słuchamy nowego albumu Taco ",
+ "date": "2025-12-30",
+ "duration": 757,
+ "summary": "Prowadzący rozmawiają o planach sylwestrowych, bilecie na kolację w Krakowie i zmianie rytmu snu. Polecają serial i film (Pluribus, Sentimental Value), a następnie omawiają nowy album Taco Hemingwaya i komentarz o sobie w mediach internetowych.",
+ "topics": [
+  {
+   "start_seconds": 14,
+   "title": "Fryzury i dokument o Krychowiaku",
+   "summary_1_sentence": "Żarty o długości włosów i dokumencie „Droga na szczyt”.",
+   "tags": [
+    "włosy",
+    "żarty",
+    "dokument",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 40,
+   "title": "Kolacja sylwestrowa w Krakowie",
+   "summary_1_sentence": "Włodek tłumaczy, że idzie z Mon na kolację, a nie na bal, i zastanawia się, czy pić.",
+   "tags": [
+    "sylwester",
+    "kolacja",
+    "bal",
+    "Kraków"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Kto idzie pierwszy spać",
+   "summary_1_sentence": "Rozmawiają o porach snu i o tym, że Włodek budzi się w środku nocy.",
+   "tags": [
+    "sen",
+    "święta",
+    "rytm",
+    "starość"
+   ]
+  },
+  {
+   "start_seconds": 226,
+   "title": "Seriale i Pluribus",
+   "summary_1_sentence": "Dyskutują o Pluribusie i o serialu ze SkyShowtime o porwanym dziecku.",
+   "tags": [
+    "seriale",
+    "Pluribus",
+    "SkyShowtime",
+    "porwanie"
+   ]
+  },
+  {
+   "start_seconds": 354,
+   "title": "Film Sentimental Value",
+   "summary_1_sentence": "Karol streszcza i poleca film o reżyserze i jego córkach, a Włodek przyznaje, że nie lubi takich filmów.",
+   "tags": [
+    "film",
+    "Sentimental Value",
+    "kino",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 459,
+   "title": "Nowy album Taco Hemingwaya",
+   "summary_1_sentence": "Karol ocenia nową płytę Taco jako technicznie świetną, ale już mu obojętną, i pokazuje komentarz o programie z mediów internetowych.",
+   "tags": [
+    "Taco Hemingway",
+    "album",
+    "recenzja",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 667,
+   "title": "Przedostatni dzień roku",
+   "summary_1_sentence": "Żegnają odcinek żartami o sylwestrze, Stingu i imprezie na YouTubie.",
+   "tags": [
+    "sylwester",
+    "Sting",
+    "zakończenie",
+    "YouTube"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mon",
+  "Taco Hemingway",
+  "Filip Szcześniak",
+  "Sting",
+  "Krychowiak",
+  "James Cameron"
+ ],
+ "running_jokes": [
+  "Karol i Włodek jako starzy ludzie na kolacji sylwestrowej",
+  "Pozdrowienia dla Filipa Szcześniaka",
+  "Sting w TVP2"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 140,
+   "text": "Nie muszę pić, żeby się dobrze bawić."
+  },
+  {
+   "start_seconds": 612,
+   "text": "Ten Taco jest mi obojętny. To jest chyba najgorsze."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Trzymajcie się moi drodzy i bądźcie lekko stronniczy."
+  }
+ ]
+}

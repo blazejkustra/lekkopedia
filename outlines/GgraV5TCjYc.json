@@ -1,0 +1,152 @@
+{
+ "id": "GgraV5TCjYc",
+ "title": "Poprosiliśmy Chat GPT-4 Open AI o tematy do odcinka - Lekko Stronniczy 1946",
+ "date": "2023-03-20",
+ "duration": 1018,
+ "summary": "Odcinek zaczyna się od zadania montażowego dla Oli, a potem prowadzący rozmawiają o słowie atencja i o swetrze z suwakiem jako nowym symbolu męskiego sukcesu. Dalej mówią o Beckhamie i Ronaldo jako ambasadorach mundiali oraz o tym, czy pieniądze dają szczęście. Druga połowa to testy GPT-4: kod w Pythonie, pomysły na odcinki i generowanie grafik.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Drapanie po brzuchu w filmach",
+   "summary_1_sentence": "Włodek zleca Oli znalezienie scen z drapaniem po brzuchu we wszystkich filmach z ostatnich 40 lat.",
+   "tags": [
+    "film",
+    "montaż",
+    "ola",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 68,
+   "title": "Wstawka i żarty o programie",
+   "summary_1_sentence": "Prowadzący puszczają wstawkę i żartują, że ich program przyciąga nowych widzów.",
+   "tags": [
+    "wstawka",
+    "widzowie",
+    "program",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Znaczenie słowa atencja",
+   "summary_1_sentence": "Rozmowa o tym, że atencja oznacza dużą uwagę i szacunek, a nie samo skupianie na sobie uwagi, oraz o zmianach w języku.",
+   "tags": [
+    "język",
+    "atencja",
+    "kazik",
+    "mazurek"
+   ]
+  },
+  {
+   "start_seconds": 198,
+   "title": "Sweter z suwakiem",
+   "summary_1_sentence": "Artykuł z portalu Sukces ogłasza sweter zapinany na suwak nowym symbolem męskiej władzy i zamożności, a Włodek prezentuje swój.",
+   "tags": [
+    "moda",
+    "sweter",
+    "styl",
+    "męska garderoba"
+   ]
+  },
+  {
+   "start_seconds": 363,
+   "title": "Ambasadorzy mundiali",
+   "summary_1_sentence": "Prowadzący komentują rolę Beckhama w reklamie mundialu w Katarze i możliwą rolę Ronaldo w Arabii Saudyjskiej.",
+   "tags": [
+    "beckham",
+    "ronaldo",
+    "mundial",
+    "katar",
+    "pr"
+   ]
+  },
+  {
+   "start_seconds": 471,
+   "title": "Pieniądze a szczęście",
+   "summary_1_sentence": "Karol przywołuje badania o progu dochodów, powyżej którego szczęście przestaje rosnąć, i komentuje stylizacje bogatych.",
+   "tags": [
+    "pieniądze",
+    "szczęście",
+    "badania",
+    "zuckerberg"
+   ]
+  },
+  {
+   "start_seconds": 551,
+   "title": "GPT-4 i kod w Pythonie",
+   "summary_1_sentence": "Włodek opowiada o zakupie GPT-4 i prosi je o skrypt pobierający cenę ze strony księgowej.",
+   "tags": [
+    "gpt-4",
+    "python",
+    "programowanie",
+    "kod"
+   ]
+  },
+  {
+   "start_seconds": 708,
+   "title": "Pomysły na odcinki od GPT",
+   "summary_1_sentence": "Włodek prosi model o propozycje tematów odcinków, a prowadzący komentują jakość odpowiedzi i automatyczne generowanie treści w internecie.",
+   "tags": [
+    "gpt",
+    "pomysły",
+    "content",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 866,
+   "title": "GPT o Karolu Paciorku",
+   "summary_1_sentence": "Prowadzący pytają Bing z GPT-4 o Karola Paciorka i oceniają trafność odpowiedzi.",
+   "tags": [
+    "bing",
+    "gpt-4",
+    "wikipedia",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 918,
+   "title": "Przełom technologiczny",
+   "summary_1_sentence": "Rozmowa o tym, czy rozwój AI i generatorów obrazów jest porównywalny z pojawieniem się iPhone'a lub internetu.",
+   "tags": [
+    "ai",
+    "technologia",
+    "grafika",
+    "przyszłość"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ola",
+  "Kazik",
+  "Robert Mazurek",
+  "Izabela Popko",
+  "David Beckham",
+  "Cristiano Ronaldo",
+  "Mark Zuckerberg",
+  "pani Agnieszka",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Sweter Włodka i warstwy ubrań",
+  "Nas nigdy nie wezmą do telewizji",
+  "Ola z zadaniami montażowymi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 146,
+   "text": "Atencja według swojego znaczenia oznacza obdarzanie kogoś dużym szacunkiem."
+  },
+  {
+   "start_seconds": 445,
+   "text": "Ja bym chciał poznać kogoś bardzo bardzo bogatego, żeby zrozumieć, dlaczego on to robi."
+  },
+  {
+   "start_seconds": 246,
+   "text": "Nowy symbol męskiej władzy i zamożności: sweter zapinany na suwak."
+  }
+ ]
+}

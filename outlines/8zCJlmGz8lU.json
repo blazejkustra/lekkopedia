@@ -1,0 +1,83 @@
+{
+ "id": "8zCJlmGz8lU",
+ "title": "Studentom brakuje jaj - LS #227",
+ "date": "2012-01-10",
+ "duration": 407,
+ "summary": "Odcinek o nowych przepisach dotyczących polskiej muzyki w radiu i o studencie, który powiesił własny obraz w Muzeum Narodowym. Prowadzący wspominają też własne egzaminy ustne i ściąganie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Polecane seriale",
+   "summary_1_sentence": "Karol i Włodek polecają swoje ulubione seriale, w tym jeden, który Włodek oglądał siedem razy.",
+   "tags": [
+    "seriale",
+    "polecenia",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Polska muzyka w radiu",
+   "summary_1_sentence": "Rozmowa o ustawie nakazującej stacjom puszczanie polskich piosenek także w godzinach wieczornych.",
+   "tags": [
+    "radio",
+    "muzyka",
+    "ustawa",
+    "artyści"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Badania radiowe i średnie piosenki",
+   "summary_1_sentence": "Żartują, że radio puszcza utwory średnie, bo żadna piosenka nie może się słuchaczowi za bardzo podobać.",
+   "tags": [
+    "radio",
+    "badania",
+    "komercja",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Student w Muzeum Narodowym",
+   "summary_1_sentence": "Student z Wrocławia powiesił swój obraz w Muzeum Narodowym, a prowadzący bijąc mu brawo twierdzą, że studentom brakuje jaj.",
+   "tags": [
+    "sztuka",
+    "student",
+    "wrocław",
+    "muzeum",
+    "banksy"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Egzaminy ustne i ściąganie",
+   "summary_1_sentence": "Wspominają własne egzaminy, w tym ustny z Mezopotamii, oraz to, jak widać ściągających ze strony wykładowcy.",
+   "tags": [
+    "studia",
+    "egzaminy",
+    "ściąganie",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Banksy",
+  "Picasso",
+  "Paulo Coelho",
+  "Dave Matthews"
+ ],
+ "running_jokes": [
+  "studentom brakuje jaj",
+  "Włodek jako autor złotych myśli",
+  "komentowanie ocen z egzaminów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 258,
+   "text": "Ja mam wrażenie właśnie, że studentom brakuje jaj trochę."
+  }
+ ]
+}

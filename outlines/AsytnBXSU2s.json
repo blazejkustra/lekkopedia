@@ -1,0 +1,110 @@
+{
+ "id": "AsytnBXSU2s",
+ "title": "W stronę Ziemi leci planetoida. Elon Musk i NASA mają plan (nie clickbait) - Lekko Stronniczy 1599",
+ "date": "2021-11-18",
+ "duration": 833,
+ "summary": "Prowadzący omawiają misję NASA i SpaceX, która ma zmienić orbitę planetoidy Didymos, i żartują z filmu Armageddon z Brucem Willisem. Potem przechodzą do kolekcjonerskich monet i banknotów oraz maila Katarzyny o promieniowaniu kosmicznym, a w końcu jadą do Wągrowca, żeby opowiedzieć o mieście i zareklamować lody.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i kościelne żarty",
+   "summary_1_sentence": "Luźne gadanie na początku odcinka, w tym żart o kościele i lodach.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "lody"
+   ]
+  },
+  {
+   "start_seconds": 96,
+   "title": "Planetoida Didymos i misja DART",
+   "summary_1_sentence": "Omawiają plan wysłania rakiety Falcon 9 SpaceX w stronę planetoidy Didymos, żeby sprawdzić, czy da się zmienić jej tor, i żartują z Armageddonu z Brucem Willisem.",
+   "tags": [
+    "planetoida",
+    "spacex",
+    "nasa",
+    "armageddon"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Inne misje kosmiczne",
+   "summary_1_sentence": "Krótko o transporcie astronautów na stację kosmiczną, planetoidzie Psyche i misji Europa Clipper.",
+   "tags": [
+    "kosmos",
+    "nasa",
+    "psyche",
+    "europa clipper"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Monety i banknoty kolekcjonerskie",
+   "summary_1_sentence": "Rozmowa o tłumach kupujących nowe monety, o banknocie 500 złotych, który podesłał Kamil, i o monecie 1000 zł z Papieżem.",
+   "tags": [
+    "monety",
+    "banknoty",
+    "kolekcjonerstwo",
+    "papież"
+   ]
+  },
+  {
+   "start_seconds": 478,
+   "title": "Promieniowanie kosmiczne od Katarzyny",
+   "summary_1_sentence": "Katarzyna pisze o rozbłyskach słonecznych, zorzy polarnej i tym, dlaczego pogoda kosmiczna powinna trafiać do wiadomości.",
+   "tags": [
+    "promieniowanie",
+    "słońce",
+    "zorza polarna",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 558,
+   "title": "Wizyta w Wągrowcu",
+   "summary_1_sentence": "Prowadzący opowiadają o Wągrowcu: liczbie mieszkańców, aquaparku, darmowej komunikacji miejskiej, skrzyżowaniu rzek i sklepach.",
+   "tags": [
+    "wągrowiec",
+    "miasto",
+    "ciekawostki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 749,
+   "title": "Wągrowieckie lody",
+   "summary_1_sentence": "Promocja lekko stronniczych lodów z Wągrowca i zapowiedź kolejnego, 1600. odcinka.",
+   "tags": [
+    "lody",
+    "reklama",
+    "wągrowiec",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Elon Musk",
+  "Bruce Willis",
+  "Kamil",
+  "Katarzyna",
+  "ksiądz Jakub Wujek"
+ ],
+ "running_jokes": [
+  "Lody Matcha i słodkie mleczko w tubce",
+  "Wągrowiec jako epicentrum lodowego biznesu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 96,
+   "text": "Brzmi strasznie, ale nic nam nie grozi."
+  },
+  {
+   "start_seconds": 586,
+   "text": "Wągrowiec liczy około 25 tysięcy mieszkańców, mają do Aquaparku."
+  },
+  {
+   "start_seconds": 776,
+   "text": "A my widzimy się jutro na 1600. odcinku."
+  }
+ ]
+}

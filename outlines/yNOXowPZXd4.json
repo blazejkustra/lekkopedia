@@ -1,0 +1,143 @@
+{
+ "id": "yNOXowPZXd4",
+ "title": "Nie zadzieraj z pszczołami",
+ "date": "2026-10-29",
+ "duration": 1033,
+ "summary": "Prowadzący zaczynają od maili widzów, w tym o podcaście Cypriana Majchera i teoriach o Atlantydzie, a potem oglądają zaskakująco podobne wideo z ukraińskim „Pawłem Jumperem”. Dalej mówią o szerszeniu azjatyckim pod Krakowem i pszczołach, które gotują intruza, o serii sfingowanych zamachów na prezydentów Mysłowic oraz o Polymarkecie i wyborach w USA. Odcinek kończy się newsem o Antonio Banderasie i Nicolasie Cage'u w piątym sezonie „True Detective”.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i zdjęcie od Marka",
+   "summary_1_sentence": "Prowadzący witają widzów, wspominają 16 lat programu i czytają mail ze zdjęciem Karola.",
+   "tags": [
+    "intro",
+    "maile",
+    "zdjęcie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Podcasty o Atlantydzie i Cyprian Majcher",
+   "summary_1_sentence": "Mail o podcastach Cypriana Majchera prowadzi do dyskusji o tym, czy zapraszanie gości z dziwnymi teoriami jest bezinteresowne i co wartego jest w książkach Grahama Hancocka.",
+   "tags": [
+    "podcasty",
+    "atlantyda",
+    "teorie spiskowe",
+    "graham hancock",
+    "wyświetlenia"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Ukraiński Paweł Jumper",
+   "summary_1_sentence": "Prowadzący porównują dwa niemal identyczne wideo, polskie i ukraińskie, i zastanawiają się, czy to multiwersum, podróbka czy AI.",
+   "tags": [
+    "paweł jumper",
+    "ukraina",
+    "wideo",
+    "multiwersum",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Szerszeń azjatycki i pszczoły",
+   "summary_1_sentence": "Po informacji o pierwszych szerszeniach azjatyckich pod Krakowem prowadzący oglądają film o pszczołach, które zabijają szerszenia, podnosząc temperaturę w kłębie.",
+   "tags": [
+    "szerszeń",
+    "pszczoły",
+    "kraków",
+    "przyroda",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 599,
+   "title": "Sfingowane zamachy w Mysłowicach",
+   "summary_1_sentence": "Mail Bartka opisuje wyrok na byłego prezydenta Mysłowic za sfingowanie zamachu na siebie i obecną sprawę poluzowanych śrub w aucie prezydenta Dariusza Wójtowicza.",
+   "tags": [
+    "mysłowice",
+    "zamach",
+    "prezydent",
+    "polityka lokalna",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 785,
+   "title": "Polymarket i wybory w USA",
+   "summary_1_sentence": "Prowadzący komentują wybory połówkowe w USA oraz zakłady na Polymarkecie dotyczące kandydatów na prezydenta, w tym Matthew McConaugheya.",
+   "tags": [
+    "usa",
+    "wybory",
+    "polymarket",
+    "mcconaughey",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 863,
+   "title": "Facet z królową pszczół na ręce",
+   "summary_1_sentence": "Dyskusja, czy wiarygodna jest historia człowieka, który trzymał na dłoni setki tysięcy pszczół i żadna go nie użądliła.",
+   "tags": [
+    "pszczoły",
+    "wiarygodność",
+    "historia",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 963,
+   "title": "True Detective: sezon 5",
+   "summary_1_sentence": "News na koniec: w piątym sezonie „True Detective” zagrają Antonio Banderas i Nicolas Cage.",
+   "tags": [
+    "true detective",
+    "seriale",
+    "nicolas cage",
+    "banderas",
+    "news"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marek",
+  "Cyprian Majcher",
+  "Graham Hancock",
+  "Paweł Jumper",
+  "J.R.R. Tolkien",
+  "David Attenborough",
+  "Bartek",
+  "Grzegorz Osyra",
+  "Dariusz Wójtowicz",
+  "Arnold Schwarzenegger",
+  "Ronald Reagan",
+  "Matthew McConaughey",
+  "Antonio Banderas",
+  "Nicolas Cage",
+  "Kacper"
+ ],
+ "running_jokes": [
+  "„Dziękuję bardzo. Zamykam przewód. Proszę się rozejść.”",
+  "„Ała, jak mnie wszystko boli” przy porównywaniu dwóch wideo",
+  "żarty o multiwersum i ukraińskim Pawle Jumperze",
+  "pytanie, czy ktoś zaprasza gości bezinteresownie",
+  "palec grzebalec i „nie róbcie z tego gifów”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 337,
+   "text": "Dziękuję bardzo. Zamykam przewód. Proszę się rozejść."
+  },
+  {
+   "start_seconds": 573,
+   "text": "Rzucają się wszystkie na niego i szybko machają skrzydełkami, tak że on się w środku zagotowuje na śmierć."
+  },
+  {
+   "start_seconds": 913,
+   "text": "Niech prawda nie psuje dobrej historii."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "gQFRO6N5Om0",
+ "title": "Artykuły z tezą - LS #859",
+ "date": "2014-06-12",
+ "duration": 321,
+ "summary": "Prowadzący komentują tendencyjny artykuł z portalu naTemat o niedoborze informatyków i ich rzekomych zarobkach, krytykując pisanie pod tezę i klikalność. Żartują z redaktorów, portalu i rozkapryszonych informatyków. Przypominają też o akcji charytatywnej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Artykuł o IT arystokracji",
+   "summary_1_sentence": "Artykuł twierdzi, że brakuje 275 tysięcy informatyków, którzy przebierają w ofertach i żądają samochodów służbowych.",
+   "tags": [
+    "informatycy",
+    "rynek pracy",
+    "artykuł",
+    "zarobki"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Pisanie pod tezę",
+   "summary_1_sentence": "Prowadzący pokazują, jak autor ustawia tezę i dobiera pod nią dane, a informatyk nie leży w wannie pełnej hajsu.",
+   "tags": [
+    "teza",
+    "dziennikarstwo",
+    "informatyka",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Klikalność i wizerunek portalu",
+   "summary_1_sentence": "Rozmowa o tym, że tendencyjne artykuły dobrze się klikają, ale podkopują wizerunek portalu.",
+   "tags": [
+    "klikalność",
+    "naTemat",
+    "portal",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Konstruktywna krytyka naTemat",
+   "summary_1_sentence": "Żartobliwe porównania tendencyjności portalu do innych mediów i pomysł naprawienia go za 10 tysięcy i samochód.",
+   "tags": [
+    "krytyka",
+    "media",
+    "TVN24",
+    "Pudelek"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Akcja i historia Comarchu",
+   "summary_1_sentence": "Przypomnienie o koszulkach i piosenkach z akcji oraz anegdota o firmie rozdającej pracownikom służbowe auta.",
+   "tags": [
+    "akcja",
+    "koszulki",
+    "samochody służbowe",
+    "Kraków"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Machała"
+ ],
+ "running_jokes": [
+  "Informatyk w wannie pełnej hajsu",
+  "Samochód służbowy jako przekupstwo",
+  "Pisanie tezy i podpieranie jej strzelbą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Mam tezę, to teraz tak pisz: informatycy zarobią bardzo dużo."
+  },
+  {
+   "start_seconds": 161,
+   "text": "Piszesz tendencyjne artykuły, ale one się żrą."
+  }
+ ]
+}

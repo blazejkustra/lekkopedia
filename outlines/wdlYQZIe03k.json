@@ -1,0 +1,105 @@
+{
+ "id": "wdlYQZIe03k",
+ "title": "Obejrzyj z nami dokument o Mariuszu Pudzianowskim w wannie - Lekko Stronniczy 1665",
+ "date": "2022-02-18",
+ "duration": 941,
+ "summary": "Prowadzący zaczynają od wrażeń Włodka trzy miesiące po operacji oczu i od żartów o siłowni. Potem oglądają fragment dokumentu o Mariuszu Pudzianowskim, wtrącają reklamę Zyro i rozmawiają o rebrandingu Hugo Bossa z Maciejem Musiałem. Na koniec czytają mail od Alicji, która obroniła inżynierkę, i dywagują o czasie spędzanym na YouTubie.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Trzy miesiące po operacji oczu",
+   "summary_1_sentence": "Włodek opowiada, jak wygląda życie po operacji wzroku, i poleca zabieg po kontroli, na której widział na 150 procent.",
+   "tags": [
+    "operacja oczu",
+    "zdrowie",
+    "wzrok",
+    "okulary"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Kafar i podciąganie na drążku",
+   "summary_1_sentence": "Żarty o kafarze, który ma przypominać Włodka, przechodzą w rozmowę o treningu i ćwiczeniu podciągania.",
+   "tags": [
+    "kafar",
+    "siłownia",
+    "podciąganie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Dokument o Mariuszu Pudzianowskim",
+   "summary_1_sentence": "Wspólne oglądanie fragmentów dokumentu o Pudzianowskim z komentarzami o jego sylwetce, martwym ciągu i ujęciach pod prysznicem.",
+   "tags": [
+    "pudzianowski",
+    "strongman",
+    "dokument",
+    "martwy ciąg"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Reklama Zyro",
+   "summary_1_sentence": "Prowadzący polecają kreator stron internetowych Zyro i podają kod rabatowy dla widzów.",
+   "tags": [
+    "reklama",
+    "zyro",
+    "strony www",
+    "kod rabatowy"
+   ]
+  },
+  {
+   "start_seconds": 552,
+   "title": "Rebranding Hugo Bossa i Maciej Musiał",
+   "summary_1_sentence": "Rozmowa o nowej kampanii Hugo Bossa z Maciejem Musiałem, historii marki i żartach o reklamówkach Boss.",
+   "tags": [
+    "hugo boss",
+    "maciej musiał",
+    "reklama",
+    "reklamówki"
+   ]
+  },
+  {
+   "start_seconds": 809,
+   "title": "Inżynierka Alicji i czas na YouTubie",
+   "summary_1_sentence": "Mail od Alicji, która uzyskała tytuł inżyniera, rozpoczyna dywagacje o tym, ile czasu widzowie spędzają na YouTubie i o wyższości TikToka.",
+   "tags": [
+    "mail od widza",
+    "youtube",
+    "tiktok",
+    "studia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariusz Pudzianowski",
+  "Maciej Musiał",
+  "Hugo Boss",
+  "Ian Somerhalder",
+  "Alicja",
+  "Daniel Craig"
+ ],
+ "running_jokes": [
+  "Włodek jako Kafar",
+  "Ian Somerhalder kontra Maciej Musiał w pojedynku na przystojność",
+  "reklamówki Boss jako synonim jakości",
+  "żartobliwe sabotowanie nauki widzów przez odcinki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 80,
+   "text": "Pani mi powiedziała, że widzę na 150 proc., stary, jak za komuny."
+  },
+  {
+   "start_seconds": 161,
+   "text": "Ekipa Lekko Stronniczych życzy wam Wesołego jajka."
+  },
+  {
+   "start_seconds": 681,
+   "text": "Czy myślisz, że Premium Brand, jakim jest Boss, zajmował się robieniem reklamówek?"
+  }
+ ]
+}

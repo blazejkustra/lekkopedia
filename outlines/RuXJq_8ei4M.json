@@ -1,0 +1,81 @@
+{
+ "id": "RuXJq_8ei4M",
+ "title": "Clubhouse: co to jest? Jak się używa i czy warto tam być? - Lekko Stronniczy 1409",
+ "date": "2021-02-25",
+ "duration": 817,
+ "summary": "Prowadzący testują aplikację Clubhouse, zakładają pokoje i rozmawiają z przypadkowymi użytkownikami. Później przechodzą do tematu odcinka, czyli darmowej pizzy za szczepienie w Izraelu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie",
+   "summary_1_sentence": "Włodek i Karol witają widzów i zapowiadają demonstrację nowej aplikacji.",
+   "tags": [
+    "wstęp",
+    "powitanie",
+    "Karol",
+    "Włodek"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Clubhouse na żywo",
+   "summary_1_sentence": "Prowadzący wchodzą do pokojów w Clubhouse, rozmawiają z użytkownikami i sprawdzają, jak działa aplikacja.",
+   "tags": [
+    "Clubhouse",
+    "aplikacja",
+    "pokoje",
+    "rozmowy"
+   ]
+  },
+  {
+   "start_seconds": 407,
+   "title": "Moderowanie pokoju",
+   "summary_1_sentence": "Zamieszanie w pokoju kończy się żartem o niesfornej klasie i wnioskiem o wybór moderatora.",
+   "tags": [
+    "moderator",
+    "pokój",
+    "chaos",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 513,
+   "title": "Pizza za szczepienie w Izraelu",
+   "summary_1_sentence": "W Izraelu wprowadzono darmową pizzę za przyjęcie szczepionki, a prowadzący oceniają, czy to przekona sceptyków.",
+   "tags": [
+    "szczepionka",
+    "Izrael",
+    "pizza",
+    "zachęty"
+   ]
+  },
+  {
+   "start_seconds": 802,
+   "title": "Zapowiedź tematu nieruchomości",
+   "summary_1_sentence": "Na koniec prowadzący zapowiadają odcinek o kupnie, flipie i wynajmie nieruchomości.",
+   "tags": [
+    "zapowiedź",
+    "nieruchomości",
+    "flip",
+    "mieszkania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz",
+  "Robert Makłowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 407,
+   "text": "Jesteście jak niesforna klasa czterolatków."
+  },
+  {
+   "start_seconds": 513,
+   "text": "To przekonuje przekonanych, a nie przekonuje nieprzekonanych."
+  }
+ ]
+}

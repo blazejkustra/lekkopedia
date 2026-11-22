@@ -1,0 +1,84 @@
+{
+ "id": "5-tLD9QwWpA",
+ "title": "Dreamliner - LS #982",
+ "date": "2014-12-02",
+ "duration": 270,
+ "summary": "Prowadzący zaczynają od artykułu o odmóżdżaniu przez TVN, a potem omawiają viralowy film LOT-u o pół milionowym pasażerze Dreamlinera. Różnią się w ocenie filmu, żartują o rekompensacie dla pasażera, selfie przed samolotem i podróży z Sikorskim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Artykuł o odmóżdżaniu przez TVN",
+   "summary_1_sentence": "Na ekranie Włodka otwarty wpis z wykopu o tym, jak szybko seriale TVN potrafią odmóżdżyć.",
+   "tags": [
+    "tvn",
+    "wykop",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Film LOT o pasażerze Dreamlinera",
+   "summary_1_sentence": "Opis akcji z pół milionowym pasażerem i wspólne oglądanie filmu.",
+   "tags": [
+    "lot",
+    "dreamliner",
+    "viral"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Różne oceny filmu",
+   "summary_1_sentence": "Prowadzący spierają się, czy film jest naprawdę świetny, i porównują go ironicznie do Interstellara.",
+   "tags": [
+    "interstellar",
+    "opinie",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Co powinien dostać pasażer",
+   "summary_1_sentence": "Rozmowa o nagrodzie dla pasażera i tanich wycieczkach dookoła świata.",
+   "tags": [
+    "nagroda",
+    "podróże",
+    "cena"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Lufthansa i selfie z samolotem",
+   "summary_1_sentence": "Żarty o chwaleniu się lotami linii lotniczej i robieniu zdjęć przed samolotem.",
+   "tags": [
+    "lufthansa",
+    "selfie",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Gwiazdy na pokładzie",
+   "summary_1_sentence": "Wyobrażenie sobie, że w samolocie leci Sikorski, a z przodu ktoś jedzie siarą.",
+   "tags": [
+    "sikorski",
+    "samolot",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Sikorski",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Ironiczne zachwyty nad Interstellarem",
+  "Selfie przed samolotem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 128,
+   "text": "Uważam, że Interstellar jest genialnym filmem, tylko po prostu ja go nie rozumiem."
+  }
+ ]
+}

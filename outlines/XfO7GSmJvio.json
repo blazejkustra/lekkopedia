@@ -1,0 +1,91 @@
+{
+ "id": "XfO7GSmJvio",
+ "title": "Wigilia - LS #476",
+ "date": "2012-12-24",
+ "duration": 302,
+ "summary": "Wigilijny odcinek pełen życzeń i żartów o świątecznych płytach z kolędami, mówiących zwierzętach i sowach jako symbolu mądrości. Prowadzący życzą widzom smacznego karpika i radosnych świąt.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Życzenia świąteczne",
+   "summary_1_sentence": "Kolęda i życzenia dla widzów, także dla tych, którzy świąt nie obchodzą.",
+   "tags": [
+    "wigilia",
+    "życzenia",
+    "kolęda",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Płyty z kolędami",
+   "summary_1_sentence": "Narzekanie na obciachowe płyty z kolędami dodawane do gazet i sklepów, śpiewane przez gwiazdy.",
+   "tags": [
+    "kolędy",
+    "płyty",
+    "natalia kukulska",
+    "edyta górniak"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Mówiące zwierzęta w Wigilię",
+   "summary_1_sentence": "Skecz o psie, który raz w roku mówi właścicielowi, co mu przeszkadza.",
+   "tags": [
+    "zwierzęta",
+    "pies",
+    "wigilia",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Sowy i mądrość",
+   "summary_1_sentence": "Włodek opowiada, że sowy są wbrew powszechnej opinii głupie, a symbolem mądrości zostały przez grecką świątynię.",
+   "tags": [
+    "sowy",
+    "sokolnictwo",
+    "mądrość",
+    "grecja"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Trzy cytryny i karp",
+   "summary_1_sentence": "Prośba o zdjęcia napoju Zbyszko na wigilijnych stołach i rozmowa o karpiu.",
+   "tags": [
+    "zbyszko",
+    "karp",
+    "wigilia",
+    "hot dog"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Natalia Kukulska",
+  "Edyta Górniak",
+  "Mariah Carey",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Trzy Cytryny Zbyszko na wigilijnym stole",
+  "Narzekanie na płyty z kolędami",
+  "Hot dogi ze stacji benzynowej o konsystencji skały"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 219,
+   "text": "Sowy są strasznie głupie i żeby wytresować sowę, trzeba najwięcej przyłożyć się niż do żadnego innego ptaka."
+  },
+  {
+   "start_seconds": 91,
+   "text": "Nie ma nic bardziej obciachowego niż te płyty z kolędami dodawane do gazet."
+  },
+  {
+   "start_seconds": 270,
+   "text": "Karp musi być młody, bo jak jest stary, to jest bardzo niedobry."
+  }
+ ]
+}

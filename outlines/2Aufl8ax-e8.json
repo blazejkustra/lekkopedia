@@ -1,0 +1,97 @@
+{
+ "id": "2Aufl8ax-e8",
+ "title": "Co żonaci faceci robią na Tinderze? - Lekko Stronniczy #1385",
+ "date": "2021-01-22",
+ "duration": 957,
+ "summary": "Odcinek zaczyna się badaniem pokazującym, że odbiór smutnej i wesołej muzyki zależy od kultury, a w tle pojawia się zamiłowanie Włodka do smutnych utworów. Prowadzą też wątek reklamowy o księgowości inFakt z kalkulatorem umów o dzieło oraz żartem o Tinderze. Na koniec komentują artykuł o tym, jak korporacje psują język, żeby pokazać szefom, że coś robią.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Smutne melodie i kwestia pochodzenia",
+   "summary_1_sentence": "Wprowadzają badanie, które pokazuje, że melodie postrzegane na Zachodzie jako smutne, jak Marsz żałobny Chopina, nie muszą tak brzmieć dla ludzi z innych kultur.",
+   "tags": [
+    "muzyka",
+    "emocje",
+    "kultura",
+    "chopin"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Reklama inFakt i żart o Tinderze",
+   "summary_1_sentence": "Pojawia się wątek reklamy inFakt i żart o Tinderze oraz o tym, że Karol od roku korzysta z tego serwisu księgowego.",
+   "tags": [
+    "infakt",
+    "tinder",
+    "reklama",
+    "księgowość"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Kalkulator umów o dzieło",
+   "summary_1_sentence": "Tłumaczą różnice między umową o pracę, zleceniem i działalnością oraz pokazują kalkulator do porównania zarobków.",
+   "tags": [
+    "umowa o dzieło",
+    "kalkulator",
+    "działalność",
+    "podatki"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Badanie o emocjach w muzyce",
+   "summary_1_sentence": "Czytają opis badania z udziałem uczestników z Wielkiej Brytanii i dwóch plemion z Pakistanu, którzy oceniali emocje w utworach.",
+   "tags": [
+    "badanie",
+    "muzyka",
+    "pakistan",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 738,
+   "title": "Włodek i smutna muzyka",
+   "summary_1_sentence": "Żartują z upodobania Włodka do smutnych utworów i rzekomych skojarzeń pogrzebowych, w tym Chopina.",
+   "tags": [
+    "włodek",
+    "chopin",
+    "żart",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 874,
+   "title": "Język korporacji",
+   "summary_1_sentence": "Komentują artykuł o tym, jak korporacje z Doliny Krzemowej tworzą nadmiar słów, żeby pokazywać szefom, że coś robią.",
+   "tags": [
+    "korporacje",
+    "język",
+    "praca",
+    "dolina krzemowa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Fryderyk Chopin",
+  "Zuza (adminka grupy Imponderabilia)",
+  "Monika",
+  "Alice in Chains"
+ ],
+ "running_jokes": [
+  "Włodek i jego smutna muzyka",
+  "Chopin jako ziomek Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 338,
+   "text": "Włodek kocha smutną muzykę, katuje mnie smutną muzyką."
+  },
+  {
+   "start_seconds": 821,
+   "text": "Chopin to mój ziomek."
+  }
+ ]
+}

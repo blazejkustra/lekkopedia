@@ -1,0 +1,75 @@
+{
+ "id": "WwNe3k_35Fo",
+ "title": "Życie Monitorowane - LS #787",
+ "date": "2014-03-04",
+ "duration": 270,
+ "summary": "Prowadzący omawiają niezabezpieczone kamery internetowe dostępne przez Google i wpływ ciągłego monitoringu na prywatność. Wspominają też internetową akcję trollowania ludzi umawiających się na czacie oraz kamery w miejscach pracy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp o prywatności",
+   "summary_1_sentence": "Zapowiedź tematu monitorowania domów i ingerencji w prywatność.",
+   "tags": [
+    "prywatność",
+    "wstęp",
+    "nadzór"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Kamery w domu",
+   "summary_1_sentence": "Żarty o tym, gdzie zamontować kamerę, żeby nie było widać gry w FIFĘ.",
+   "tags": [
+    "kamerki",
+    "dom",
+    "fifa"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Niezabezpieczone kamery w Google",
+   "summary_1_sentence": "Wyszukiwarka znajduje niezabezpieczone kamery, najczęściej uliczne i sklepowe.",
+   "tags": [
+    "google",
+    "kamery",
+    "bezpieczeństwo",
+    "wi-fi"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Pożyteczne kamery i trolling",
+   "summary_1_sentence": "Kamery pokazują pogodę w Zakopanem, a trolle wykorzystywały je do wyśmiewania ludzi.",
+   "tags": [
+    "pogoda",
+    "trolling",
+    "czat",
+    "kamerki"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Kamery w miejscach pracy",
+   "summary_1_sentence": "Kamery w pracy, na zapleczu i w szatniach oraz żarty o tym, co mogłyby nagrać.",
+   "tags": [
+    "praca",
+    "monitoring",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Brawa za poprawne wypowiedzenie \"kamery internetowe, które pozwalają na używanie ich za pośrednictwem internetu\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 115,
+   "text": "Kamery internetowe, które pozwalają na używanie ich za pośrednictwem internetu. Brawa się należą."
+  }
+ ]
+}

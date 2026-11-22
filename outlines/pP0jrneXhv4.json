@@ -1,0 +1,91 @@
+{
+ "id": "pP0jrneXhv4",
+ "title": "Fotki z celebrytami - LS #556",
+ "date": "2013-04-15",
+ "duration": 429,
+ "summary": "Poniedziałkowy odcinek o pomyśle polskiego konstruktora Markiewicza na pojazd łączący śmieciarkę, zamiatarkę i pług oraz o 92-letniej kobiecie, która poprosiła o jointa na zdjęcie. Prowadzący opowiadają też o grze w squasha, a na początku komentują obawy widzów o unsubskrybowanie kanału.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odsubskrybowania i poniedziałek",
+   "summary_1_sentence": "Żarty o widzach, którzy odsubskrybowali kanał, i o tym, że Damian mówi, co robić.",
+   "tags": [
+    "intro",
+    "subskrypcje",
+    "poniedziałek",
+    "damian"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Maszyna pana Markiewicza",
+   "summary_1_sentence": "Polski konstruktor projektuje jeden pojazd łączący śmieciarkę, zamiatarkę i odśnieżarkę.",
+   "tags": [
+    "markiewicz",
+    "śmieciarka",
+    "pojazd",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Zdjęcia ze znanymi ludźmi",
+   "summary_1_sentence": "Prowadzący przyznają, że mają zero zdjęć z celebrytami, w przeciwieństwie do pana z ponad 2300 fotkami.",
+   "tags": [
+    "celebryci",
+    "zdjęcia",
+    "opener",
+    "kuba wojewódzki"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Babcia z jointem",
+   "summary_1_sentence": "92-letnia kobieta zażyczyła sobie jointa na zdjęcie i powiedziała, że jest za legalizacją.",
+   "tags": [
+    "babcia",
+    "joint",
+    "legalizacja",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Squash i bieg na setkę",
+   "summary_1_sentence": "Włodek opowiada o pierwszej grze w squasha i planują rewanż w tej dyscyplinie.",
+   "tags": [
+    "squash",
+    "sport",
+    "rakieta",
+    "przegrana"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Radek Kotarski",
+  "Marcin Dańec",
+  "Kuba Wojewódzki",
+  "Donald Tusk",
+  "Mick Jagger",
+  "Młotkowski",
+  "Damian"
+ ],
+ "running_jokes": [
+  "Co mnie Damian interesuje",
+  "Krótko, krótko, krótko",
+  "Jelcze zimą i latem",
+  "Przegrana na squashu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 50,
+   "text": "A jak ci Damian będzie mówił, żebyś wskoczył w ogień, to skoczysz?"
+  },
+  {
+   "start_seconds": 210,
+   "text": "Polak konstruuje, pamiętaj, to musi działać."
+  }
+ ]
+}

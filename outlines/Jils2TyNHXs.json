@@ -1,0 +1,129 @@
+{
+ "id": "Jils2TyNHXs",
+ "title": "POLSKIE KABARETY - Lekko Stronniczy 1428",
+ "date": "2021-03-24",
+ "duration": 887,
+ "summary": "Odcinek zaczyna się od oglądania kabaretu Koń Polski i wątku o serialu z Michałem Żurawskim, a potem prowadzący omawiają mandat za parkowanie na trawniku w Łomży oraz grywalizację pracy w magazynach Amazona. Dalej są reklama Rankomatu, odejście Leszka Millera z SLD, list o Roaldzie Dahlu i żarty o trytytkach.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Kabaret Koń Polski",
+   "summary_1_sentence": "Prowadzący oglądają kabaret Koń Polski i komentują jego poziom.",
+   "tags": [
+    "kabaret",
+    "Koń Polski",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "Serial z Michałem Żurawskim",
+   "summary_1_sentence": "Karol zachwala serial z Michałem Żurawskim, a Włodek wytyka mu ironiczny entuzjazm.",
+   "tags": [
+    "serial",
+    "Żurawski",
+    "polska produkcja"
+   ]
+  },
+  {
+   "start_seconds": 226,
+   "title": "Mandat za trawnik w Łomży",
+   "summary_1_sentence": "Czytają o straży miejskiej, która uznała, że auto zaparkowane na zniszczonym trawniku nie łamie prawa, bo trawnika już tam nie ma.",
+   "tags": [
+    "Łomża",
+    "straż miejska",
+    "parkowanie",
+    "mandat"
+   ]
+  },
+  {
+   "start_seconds": 385,
+   "title": "Gry w magazynach Amazona",
+   "summary_1_sentence": "Omawiają wprowadzenie minigier do pracy magazynowej i to, czy zachęta do wydajności jest dobrym pomysłem.",
+   "tags": [
+    "Amazon",
+    "praca",
+    "gry",
+    "wydajność"
+   ]
+  },
+  {
+   "start_seconds": 490,
+   "title": "Rankomat i kod rabatowy",
+   "summary_1_sentence": "Włodek tłumaczy, jak przez specjalny link i kod można zyskać zwrot przy ubezpieczeniu.",
+   "tags": [
+    "reklama",
+    "Rankomat",
+    "ubezpieczenie"
+   ]
+  },
+  {
+   "start_seconds": 597,
+   "title": "Leszek Miller odchodzi z SLD",
+   "summary_1_sentence": "Komentują decyzję Leszka Millera o odejściu z partii po połączeniu SLD z Wiosną.",
+   "tags": [
+    "polityka",
+    "Leszek Miller",
+    "SLD"
+   ]
+  },
+  {
+   "start_seconds": 676,
+   "title": "Listy od widzów i nóż po Roaldzie Dahlu",
+   "summary_1_sentence": "Czytają wiadomości od widzów, w tym historię o nożu do listów z kości renifera od Roalda Dahla.",
+   "tags": [
+    "widzowie",
+    "Roald Dahl",
+    "listy",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 752,
+   "title": "Trytytki i końcowe żarty",
+   "summary_1_sentence": "Żartują, że nie można jechać życiem na trytytkach, i polecają Rankomat po raz kolejny.",
+   "tags": [
+    "trytytki",
+    "żarty",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 805,
+   "title": "Telefon Karola i zakończenie",
+   "summary_1_sentence": "Karol zmaga się z telefonem i alarmem, po czym kończą odcinek.",
+   "tags": [
+    "telefon",
+    "outro",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał Żurawski",
+  "Leszek Miller",
+  "Roald Dahl",
+  "Monika"
+ ],
+ "running_jokes": [
+  "trytytki jako sposób na życie",
+  "stary 13-letni telewizor",
+  "ironiczne zachwyty nad polskimi produkcjami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 305,
+   "text": "Kierowca jednak nie popełnił wykroczenia, gdyż aktualnie w tym miejscu nie ma trawnika."
+  },
+  {
+   "start_seconds": 651,
+   "text": "Leszka Millera nie ma już."
+  },
+  {
+   "start_seconds": 752,
+   "text": "Nie można całe życie jechać na trytytkach."
+  }
+ ]
+}

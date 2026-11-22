@@ -1,0 +1,115 @@
+{
+ "id": "RduJiVQKZxE",
+ "title": "Plac zabaw jak z więzienia",
+ "date": "2025-01-10",
+ "duration": 839,
+ "summary": "Prowadzący zaczynają od kolekcji Loro Piana i rozmowy o modzie, cenach koszulek z sieciówek oraz jakości ubrań. Potem żartują z krakowskiego bloku z podziemnymi balkonami i łódzkiego placu zabaw porównanego do więziennego, czytają mail od taksówkarza z Warszawy i wspominają taksówki na Maderze w Sylwestra.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Loro Piana i lamy za 855 funtów",
+   "summary_1_sentence": "Prowadzący wspominają markę Loro Piana, jej świąteczne lamy i obowiązek oddawania zużytych tekstyliów do punktów odpadów.",
+   "tags": [
+    "loro piana",
+    "moda",
+    "tekstylia",
+    "lamy"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Zwrot w modzie i koszulka za 5 zł",
+   "summary_1_sentence": "Rozmawiają o tym, czy ludzie coraz częściej wybierają lepsze ubrania, i o tym, jak tania koszulka z Pepco może powstać w godnych warunkach.",
+   "tags": [
+    "fast fashion",
+    "pepco",
+    "primark",
+    "jakość",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Podziemne balkony w Krakowie",
+   "summary_1_sentence": "Z przekąsem komentują krakowską inwestycję z balkonami dla mieszkań w suterenie i krytykę radnego Gibały.",
+   "tags": [
+    "deweloper",
+    "kraków",
+    "balkony",
+    "gibała",
+    "mieszkania"
+   ]
+  },
+  {
+   "start_seconds": 346,
+   "title": "Plac zabaw w Łodzi",
+   "summary_1_sentence": "Ironicznie zachwycają się łódzkim skwerem z żółtą posadzką i trzema ławkami, który internauci porównali do placu zabaw w więzieniu.",
+   "tags": [
+    "łódź",
+    "plac zabaw",
+    "deweloper",
+    "więzienie"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Polskie obozy mieszkaniowe",
+   "summary_1_sentence": "Czytają tabliczki z osiedli, na przykład zakaz wprowadzania psów spoza osiedla, i opowiadają o spacerze z psem Ramenem.",
+   "tags": [
+    "osiedla",
+    "tabliczki",
+    "psy",
+    "ramen"
+   ]
+  },
+  {
+   "start_seconds": 505,
+   "title": "Taksówkarz z Warszawy o rodzajach taksówek",
+   "summary_1_sentence": "Czytają mail Mateusza, taksówkarza, który radzi, jak odróżnić taksówki korporacyjne od tak zwanych głuchych i przewozu osób.",
+   "tags": [
+    "taksówki",
+    "warszawa",
+    "mail od widza",
+    "uber",
+    "bolt"
+   ]
+  },
+  {
+   "start_seconds": 634,
+   "title": "Taksówki na Maderze w Sylwestra",
+   "summary_1_sentence": "Opowiadają o przejazdach na Maderze w Sylwestra, stałej stawce w jedną stronę i porównują to z cenami Ubera w Polsce.",
+   "tags": [
+    "madera",
+    "sylwester",
+    "taksówki",
+    "ceny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol",
+  "Włodek",
+  "Karolina",
+  "Gibała",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "Ciągłe powtarzanie nazwy Loro Piana",
+  "Ironiczne zachwyty nad deweloperką jako inwestycją premium lub super premium",
+  "Balkony i mikroapartamenty w stylu potrzeb mieszkańców Chin"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 266,
+   "text": "Oni też mają prawa do balkonów."
+  },
+  {
+   "start_seconds": 319,
+   "text": "Ja tu widzę przynajmniej dwa mikroapartamenty."
+  },
+  {
+   "start_seconds": 399,
+   "text": "Jest jeden z najładniejszych placów zabaw, ja bym chciał mieć taki plac zabaw, jak byłem dzieckiem."
+  }
+ ]
+}

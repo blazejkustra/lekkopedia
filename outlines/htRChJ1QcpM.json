@@ -1,0 +1,83 @@
+{
+ "id": "htRChJ1QcpM",
+ "title": "XXL - LS #365",
+ "date": "2012-07-20",
+ "duration": 387,
+ "summary": "Włodek czyta z internetu artykuł o tym, jak kształt piersi ma opisywać charakter kobiety, a prowadzący kpią z jego poziomu. Potem rozmawiają o celebrycie z Wielkiej Brytanii zatrzymanym na lotnisku, o ładowarce na drewno i o tym, jak zareagowaliby widzowie na ich program o technologii, który parodiują na koniec.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Charakter kobiety z kształtu piersi",
+   "summary_1_sentence": "Włodek cytuje artykuł z portalu, który na podstawie kształtu piersi określa charakter kobiety, a Karol wyśmiewa jego logikę.",
+   "tags": [
+    "artykuł",
+    "piersi",
+    "humor",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Celebryta z lotniska",
+   "summary_1_sentence": "Opowieść o Brytyjczyku Johnie Falconie, zatrzymanym na lotnisku z powodu rozmiaru przyrodzenia, i spór o średnią długość.",
+   "tags": [
+    "john falcon",
+    "lotnisko",
+    "celebryta",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Ładowarka na drewno",
+   "summary_1_sentence": "Włodek opisuje drogą ładowarkę do telefonu, która zamienia ciepło ogniska w prąd.",
+   "tags": [
+    "technologia",
+    "ładowarka",
+    "telefon",
+    "gadżet"
+   ]
+  },
+  {
+   "start_seconds": 258,
+   "title": "Program o technologii",
+   "summary_1_sentence": "Pytanie do widzów, jak zareagowaliby na program Karola i Włodka o technologii, i obietnica podejścia na jednym cięciu.",
+   "tags": [
+    "technologia",
+    "widzowie",
+    "pomysł",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Próbka technologicznego odcinka",
+   "summary_1_sentence": "Parodia poważnego programu o gadżetach: tani tablet za 79 dolarów, iPad i Nexus.",
+   "tags": [
+    "parodia",
+    "tablet",
+    "ipad",
+    "nexus"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "John Falcon"
+ ],
+ "running_jokes": [
+  "Karol i Włodek porównują swoje rozmiary",
+  "\"rozbić o kant dupy\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Jak to jest, że kobiety z dużym biustem nie są zainteresowane seksem ze mną?"
+  },
+  {
+   "start_seconds": 78,
+   "text": "Jak można coś o kant dupy rozbić?"
+  }
+ ]
+}

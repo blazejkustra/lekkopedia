@@ -1,0 +1,106 @@
+{
+ "id": "FBabG0bdAIA",
+ "title": "Jacek Gmoch - LS #337",
+ "date": "2012-06-12",
+ "duration": 319,
+ "summary": "Prowadzący żartują o meczu Polska-Rosja, Smudzie i Błaszczykowskim, a potem przechodzą do rozmowy o tym, że nieużywany mózg zanika, i o medytacji. Odcinek kończy polecenie książki Woody'ego Allena i kolejna absurdalna taktyka meczowa z udziałem Szczęsnego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Suchary o Smudzie i Błaszczykowskim",
+   "summary_1_sentence": "Żarty o przewidywaniach jeża, Franciszku Smudzie i rzekomej kampanii reklamowej Błaszczykowskiego.",
+   "tags": [
+    "smuda",
+    "błaszczykowski",
+    "euro 2012",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Taktyka według pana Jacka",
+   "summary_1_sentence": "Parodia komentatorskiego dialogu o taktyce i podaniach do Ronaldo.",
+   "tags": [
+    "taktyka",
+    "komentarz",
+    "parodia",
+    "piłka"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Co robi nieużywany mózg",
+   "summary_1_sentence": "Rozmowa o tym, że nieużywane partie mózgu zanikają, i o tabliczce mnożenia po latach bez liczenia.",
+   "tags": [
+    "mózg",
+    "nauka",
+    "matematyka",
+    "starość"
+   ]
+  },
+  {
+   "start_seconds": 168,
+   "title": "Medytacja",
+   "summary_1_sentence": "Opowieść o blogerze, który przez 30 dni medytował, i o tym, jak Karol zasnął na wykładzie o medytacji.",
+   "tags": [
+    "medytacja",
+    "wyzwanie",
+    "blog",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 246,
+   "title": "Polecana książka Woody'ego Allena",
+   "summary_1_sentence": "Włodek poleca zbiór felietonów Woody'ego Allena z New Yorkera.",
+   "tags": [
+    "książki",
+    "woody allen",
+    "felietony",
+    "polecenie"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Taktyka z Szczęsnym",
+   "summary_1_sentence": "Absurdalny plan meczowy, w którym Szczęsny zwodzi przeciwników i lobuje pustą bramkę.",
+   "tags": [
+    "taktyka",
+    "szczęsny",
+    "lewandowski",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Franciszek Smuda",
+  "Jakub Błaszczykowski",
+  "Robert Lewandowski",
+  "Wojciech Szczęsny",
+  "Woody Allen",
+  "Christian Bale",
+  "Cristiano Ronaldo",
+  "Jacek Gmoch"
+ ],
+ "running_jokes": [
+  "Absurdalne taktyki meczowe kończące odcinek",
+  "Stek, który zawsze zamawia Christian Bale",
+  "Parodia 'stopo, rusz'"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 113,
+   "text": "Mózg mi wysyła sygnał do stopy: stopo, rusz, i stopa mówi okej."
+  },
+  {
+   "start_seconds": 240,
+   "text": "Karol twierdzi, że po spotkaniu z medytacją coś we mnie pękło."
+  },
+  {
+   "start_seconds": 297,
+   "text": "Wszyscy biegną na Szczęsnego, a Szczęsny ich lobuje na pustą bramkę i gol."
+  }
+ ]
+}

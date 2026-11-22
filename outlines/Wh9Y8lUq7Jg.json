@@ -1,0 +1,102 @@
+{
+ "id": "Wh9Y8lUq7Jg",
+ "title": "Niemożebna Niemożność - LS #108",
+ "date": "2011-07-27",
+ "duration": 390,
+ "summary": "Odcinek zaczyna się od narzekań i wspomnienia gier z bossem, po czym prowadzący rozmawiają o zaletach bycia singlem. Druga połowa to wspomnienia ze szkoły: spóźnienia, worki na buty, identyfikatory, internat i symulowane zatrucie pokarmowe.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Niemożebna niemożność",
+   "summary_1_sentence": "Początek z narzekaniem na hejterów i opowieścią o końcówce gry z bossem.",
+   "tags": [
+    "hejt",
+    "gry",
+    "boss",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Wolę być singlem",
+   "summary_1_sentence": "Rozmowa o zaletach i wadach bycia singlem, z żartami o podrywaniu w klubach.",
+   "tags": [
+    "singiel",
+    "związki",
+    "kobiety",
+    "podryw"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Krowa i traktor na posiadłości",
+   "summary_1_sentence": "Skecz o właścicielu posiadłości, który żąda mandatu dla kierowcy traktora.",
+   "tags": [
+    "skecz",
+    "mandat",
+    "traktor",
+    "krowa"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Spóźnienia i szkolne zwyczaje",
+   "summary_1_sentence": "Wspomnienia o spóźnianiu się do szkoły, workach na obuwie, identyfikatorach i paleniu za szkołą.",
+   "tags": [
+    "szkoła",
+    "liceum",
+    "wspomnienia",
+    "identyfikatory"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Internat",
+   "summary_1_sentence": "Karol wspomina życie w internacie i wspólne wypady z kolegami.",
+   "tags": [
+    "internat",
+    "liceum",
+    "wspomnienia",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Symulowane zatrucie",
+   "summary_1_sentence": "Opowieść o tym, jak ekipa z internatu udała zatrucie sałatką i dostała zwolnienie z lekcji.",
+   "tags": [
+    "symulowanie",
+    "szkoła",
+    "zwolnienie",
+    "anegdota"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika",
+  "Beata",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Niemożebna niemożność",
+  "Pani Kasia na dziś",
+  "Żarty o krowach i mleku",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 159,
+   "text": "Krowa, która dużo muczy, daje mało mleka."
+  },
+  {
+   "start_seconds": 212,
+   "text": "Mieliście w szkołach obowiązkowe worki na obuwie?"
+  },
+  {
+   "start_seconds": 316,
+   "text": "Postanowiliśmy udać, że poprzedniego wieczora na kolację była sałatka z nieświeżymi jajkami."
+  }
+ ]
+}

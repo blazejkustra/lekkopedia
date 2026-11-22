@@ -1,0 +1,98 @@
+{
+ "id": "atPRREuuAPY",
+ "title": "Radom - LS #474",
+ "date": "2012-12-20",
+ "duration": 389,
+ "summary": "Odcinek zaczyna się od viralowego filmiku z Wigilii w Radomiu i napoju Zbyszko Trzy Cytryny, a potem przechodzi do akcji o legalnym dzieleniu się muzyką i książkami. Na koniec Włodek i Karol żartują z zapowiadanego końca świata.",
+ "topics": [
+  {
+   "start_seconds": 21,
+   "title": "Wigilia w Radomiu",
+   "summary_1_sentence": "Prowadzący komentują filmik z miejskiej wigilii, na której ludzie rzucali się na darmowe jedzenie i napoje.",
+   "tags": [
+    "radom",
+    "wigilia",
+    "film",
+    "trzy cytryny"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Sprzedaż napoju Zbyszko",
+   "summary_1_sentence": "Żarty o tym, jak wzrosła sprzedaż Zbyszka Trzy Cytryny i czy ma datę ważności.",
+   "tags": [
+    "zbyszko",
+    "trzy cytryny",
+    "sprzedaż",
+    "data ważności"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Order dla pani ze zniczem",
+   "summary_1_sentence": "Wyróżnienie kobiety, która zauważyła kamerę i nie ukradła znicza.",
+   "tags": [
+    "order",
+    "radom",
+    "znicz",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Prawo do dzielenia się muzyką",
+   "summary_1_sentence": "Omówienie akcji w warszawskim metrze o dozwolonym użytku osobistym muzyki, filmów i książek.",
+   "tags": [
+    "prawo autorskie",
+    "muzyka",
+    "warszawa",
+    "dozwolony użytek"
+   ]
+  },
+  {
+   "start_seconds": 334,
+   "title": "Dzielenie się biletami",
+   "summary_1_sentence": "Rozmowa o oddawaniu biletów MPK i o kontrolerach, którzy to wychwytują.",
+   "tags": [
+    "bilety",
+    "mpk",
+    "kanar",
+    "komunikacja"
+   ]
+  },
+  {
+   "start_seconds": 360,
+   "title": "Zapowiedź końca świata",
+   "summary_1_sentence": "Zapowiedź jutrzejszego odcinka o końcu świata.",
+   "tags": [
+    "koniec świata",
+    "zapowiedź",
+    "internet",
+    "jutro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Trzy Cytryny Zbyszko",
+  "Gest 'cap' łapiących jedzenie na radomskiej wigilii",
+  "Radom jako ucieleśnienie absurdu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 179,
+   "text": "Ma Order Lekko Stronniczych: Order Dobre Serce Wielka Orkiestra."
+  },
+  {
+   "start_seconds": 257,
+   "text": "Masz prawo dzielić się muzyką."
+  },
+  {
+   "start_seconds": 154,
+   "text": "Jak do wczoraj, to ma datę ważności do 257 roku."
+  }
+ ]
+}

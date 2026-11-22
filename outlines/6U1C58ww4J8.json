@@ -1,0 +1,77 @@
+{
+ "id": "6U1C58ww4J8",
+ "title": "Polskie seriale są dobre! - LS #805",
+ "date": "2014-03-28",
+ "duration": 247,
+ "summary": "Prowadzący komentują wywiad ze scenarzystką, która broni polskich seriali. Nie zgadzają się z jej tezami, wskazują na piractwo House of Cards w Polsce i dyskutują, czy cukierkowe polskie seriale mają sens.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żarty o marynarce i zapowiedź tematu",
+   "summary_1_sentence": "Wstęp z żartami o łatach na marynarce i zapowiedź kontrowersyjnego tematu.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "marynarka"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Wywiad ze scenarzystką seriali",
+   "summary_1_sentence": "Omawiają wywiad z Agnieszką K., która broni polskich seriali jak Barwy szczęścia czy Na Wspólnej.",
+   "tags": [
+    "seriale",
+    "scenarzystka",
+    "wywiad",
+    "barwy szczęścia"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Skecz o studiach",
+   "summary_1_sentence": "Krótka scenka z notatkami na studia i uwalonym egzaminem z socjologii.",
+   "tags": [
+    "skecz",
+    "studia",
+    "socjologia"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Barciś, piractwo i House of Cards",
+   "summary_1_sentence": "Przytaczają Artura Barcisia o widzach i mówią, że Polacy piracą House of Cards, bo brakuje legalnej oferty.",
+   "tags": [
+    "piractwo",
+    "house of cards",
+    "netflix",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Polskie a amerykańskie seriale",
+   "summary_1_sentence": "Dyskutują o cukierkowych polskich serialach i o amerykańskich produkcjach z lektorem w polskiej telewizji.",
+   "tags": [
+    "seriale",
+    "lektor",
+    "telewizja",
+    "polska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Agnieszka K.",
+  "Artur Barciś",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Ateiści jako puenta w zakończeniu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 154,
+   "text": "Polacy chcą dobrych seriali, no bo ich nie dostają."
+  }
+ ]
+}

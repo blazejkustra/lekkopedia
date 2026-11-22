@@ -1,0 +1,123 @@
+{
+ "id": "NJSxtO-ONkU",
+ "title": "Więzienie ma też wady",
+ "date": "2025-12-15",
+ "duration": 888,
+ "summary": "Włodek i Karol opowiadają o rozmowie z panią o Ukraińcach, o koncercie Radiohead w Berlinie i o niemieckim przechodniu, który nie ustąpił z drogi. Potem komentują historię 40-latka z Chorzowa, który napadł na sklep, bo chciał trafić do więzienia na zimę. Rozmowa kończy się wątkiem resocjalizacji, Szlachetnej Paczki i kapitalizmu.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Pani pyta, kto tu mieszka",
+   "summary_1_sentence": "Włodek opowiada o rozmowie z kobietą, która życzyła sobie normalnych sąsiadów, a nie Ukraińców.",
+   "tags": [
+    "ukraińcy",
+    "sąsiedzi",
+    "uprzedzenia",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Radiohead w Berlinie",
+   "summary_1_sentence": "Karol opowiada o koncercie Radiohead w Uber Arenie i zauważa, jak sponsoring zmienia nazwy aren.",
+   "tags": [
+    "radiohead",
+    "berlin",
+    "koncert",
+    "uber arena"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Niemiec, który nie zszedł z drogi",
+   "summary_1_sentence": "Karol wspomina zderzenie ramionami z przechodniem i razem zastanawiają się, kiedy należy ustąpić miejsca na chodniku.",
+   "tags": [
+    "berlin",
+    "chodnik",
+    "konflikt",
+    "etykieta"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Śniadania i sznycel w Berlinie",
+   "summary_1_sentence": "Żartują o sieciówkach śniadaniowych, owsiance i sznyclu, który Włodek zjadł w Berlinie.",
+   "tags": [
+    "jedzenie",
+    "berlin",
+    "śniadanie",
+    "sznycel"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Radiohead w Krakowie",
+   "summary_1_sentence": "Żałują, że nie wiedzieli o krakowskim finale trasy, i dopytują widzów o wrażenia z koncertów.",
+   "tags": [
+    "radiohead",
+    "kraków",
+    "koncert",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "Napad w Chorzowie dla więzienia",
+   "summary_1_sentence": "Omawiają 40-latka, który z nożem napadł na sklep, bo chciał trafić do więzienia na zimę.",
+   "tags": [
+    "chorzów",
+    "więzienie",
+    "bezdomność",
+    "zima"
+   ]
+  },
+  {
+   "start_seconds": 586,
+   "title": "Resocjalizacja i życie po więzieniu",
+   "summary_1_sentence": "Pytają, czy system więzienny skutecznie przygotowuje skazanych do życia po wyjściu na wolność.",
+   "tags": [
+    "resocjalizacja",
+    "więzienie",
+    "system",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Szlachetna Paczka, bieda i kapitalizm",
+   "summary_1_sentence": "Rozmowa o materiale o ubóstwie w Polsce przechodzi w spór o to, czy kapitalizm czy socjalizm lepiej radzi sobie z nierównościami.",
+   "tags": [
+    "szlachetna paczka",
+    "bieda",
+    "kapitalizm",
+    "socjalizm"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Brooks",
+  "Eli"
+ ],
+ "running_jokes": [
+  "sieciówka śniadaniowa, w której podobno nie byli",
+  "Hans i Stefan z paulanerem",
+  "sign of times: Uber Arena zamiast Mercedes Arena",
+  "przypominanie filmów, w których ktoś woli więzienie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 168,
+   "text": "Mam nadzieję, że ktoś normalny idzie chodnikiem, a nie Polak."
+  },
+  {
+   "start_seconds": 509,
+   "text": "Dzisiaj to nie są już te same Niemcy."
+  },
+  {
+   "start_seconds": 560,
+   "text": "Kto trafił do więzienia? Bo chciał."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "zExv2SRpfVg",
+ "title": "Atomowy Klocek - LS #518",
+ "date": "2013-02-20",
+ "duration": 341,
+ "summary": "Włodek i Karol omawiają rosyjski pomysł pociągu napędzanego atomowo, wspominają amerykańskiego Forda Nukleona i dyskutują o energetyce jądrowej. Druga część odcinka dotyczy warszawskich policjantów rozliczanych ze \"słupków\" mandatów, odniesienia do serialu The Wire i żartobliwej groźby, że prowadzący widzą adresy IP widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i żarty o prostych ludziach",
+   "summary_1_sentence": "Włodek i Karol witają widzów żartami o tandetnym humorze i prostych odbiorcach programu.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Rosyjskie meteoryty",
+   "summary_1_sentence": "Zaczynają od meteorytów w Rosji i wątpliwości, czy są groźne dla ludzi.",
+   "tags": [
+    "rosja",
+    "meteoryty",
+    "kosmos",
+    "propaganda"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Pociąg napędzany atomowo",
+   "summary_1_sentence": "Rosjanie chcą zbudować pociąg z małym reaktorem jądrowym, a Włodek żartuje o wymianie klocka nuklearnego.",
+   "tags": [
+    "pociąg",
+    "nuklearny",
+    "rosja",
+    "putin",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Ford Nukleon i elektrownie jądrowe",
+   "summary_1_sentence": "Wspominają amerykański koncept auta atomowego Ford Nukleon i omawiają dlaczego nikt nie chce mieszkać koło elektrowni jądrowej.",
+   "tags": [
+    "ford nukleon",
+    "elektrownie jądrowe",
+    "motoryzacja",
+    "energetyka"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Policjanci i słupki mandatów",
+   "summary_1_sentence": "Warszawscy policjanci mają nie pouczać, tylko wystawiać mandaty, żeby słupki się zgadzały, co prowadzący uznają za absurd.",
+   "tags": [
+    "policja",
+    "mandaty",
+    "warszawa",
+    "władza"
+   ]
+  },
+  {
+   "start_seconds": 229,
+   "title": "The Wire i statystyki",
+   "summary_1_sentence": "Karol odwołuje się do serialu The Wire, w którym liczy się głównie statystyka zatrzymań.",
+   "tags": [
+    "the wire",
+    "seriale",
+    "statystyki",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Groźby wobec widzów i outro",
+   "summary_1_sentence": "Żartobliwie straszą, że widzą adresy IP widzów, którzy nie oglądają regularnie, po czym kończą odcinek.",
+   "tags": [
+    "adresy ip",
+    "widzowie",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Władimir Putin"
+ ],
+ "running_jokes": [
+  "klocek nuklearny",
+  "trzecia ręka Włodka",
+  "\"proste ludzie pracy, chleba, wody, mleka\"",
+  "groźba, że widzą IP widzów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 204,
+   "text": "Czemu ja się czuję niebezpiecznie, jak przejeżdżam koło policji?"
+  },
+  {
+   "start_seconds": 87,
+   "text": "W Stanach był już pomysł, żeby zrobić auto napędzane nuklearnie i miało się nazywać Ford Nukleon."
+  }
+ ]
+}

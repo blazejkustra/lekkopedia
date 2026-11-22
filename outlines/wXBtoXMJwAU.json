@@ -1,0 +1,103 @@
+{
+ "id": "wXBtoXMJwAU",
+ "title": "Kapibara - LS #214",
+ "date": "2011-12-22",
+ "duration": 348,
+ "summary": "Odcinek tuż przed Wigilią, pełen świątecznych potraw i fetyszy związanych z grupą na Facebooku o tęczy. Prowadzący opowiadają o próbie stworzenia dinozaura z kurczaka, boją się kapibary i omawiają najgłupsze sposoby utraty danych.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapach świąt i potrawy",
+   "summary_1_sentence": "Prowadzący wymieniają pierniki, barszcz z uszkami, kutię, karpia i kompot z suszu.",
+   "tags": [
+    "święta",
+    "jedzenie",
+    "wigilia",
+    "kolędy"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Fetysze i grupa o tęczy",
+   "summary_1_sentence": "Żarty o fetyszu pani Kasi i grupie żałującej, że nie da się podejść do tęczy.",
+   "tags": [
+    "facebook",
+    "tęcza",
+    "pani kasia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Moje miasto",
+   "summary_1_sentence": "Przypomnienie serialu Moje miasto i żarty o Krakowie i Warszawie.",
+   "tags": [
+    "moje miasto",
+    "serial",
+    "warszawa",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Dinozaur z kurczaka",
+   "summary_1_sentence": "Biolodzy próbują zrobić z kurczaka dinozaura, a prowadzący zastanawiają się, po co.",
+   "tags": [
+    "dinozaury",
+    "kurczak",
+    "biologia",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Kapibara jako największy strach",
+   "summary_1_sentence": "Karol wyznaje, że boi się kapibary, a Włodek opisuje film z kapibarą na desce surfingowej.",
+   "tags": [
+    "kapibara",
+    "fobie",
+    "zwierzęta",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Sposoby na utratę danych",
+   "summary_1_sentence": "Przegląd najgłupszych historii z interia.pl o utracie danych i pytanie do widzów o ich przypadki.",
+   "tags": [
+    "dane",
+    "pendrive",
+    "interia",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Żona programisty i zapach perfum",
+   "summary_1_sentence": "Mail o mężu programiście, który zauważył zmianę perfum, i żarty o życiu z programistą.",
+   "tags": [
+    "mail",
+    "programista",
+    "perfumy",
+    "związki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Marek Konrad"
+ ],
+ "running_jokes": [
+  "Moje miasto",
+  "Kapibara",
+  "Uniwersytet Wrocławski pasuje do wszystkiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 190,
+   "text": "Kapibary. To ja się boję. Bez kitu, to jest moja fobia."
+  }
+ ]
+}

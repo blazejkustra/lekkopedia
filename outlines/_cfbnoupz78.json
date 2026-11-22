@@ -1,0 +1,122 @@
+{
+ "id": "_cfbnoupz78",
+ "title": "Nasz widz znalazł sposób na darmowe piwo z Żabki - Lekko Stronniczy 1549",
+ "date": "2021-09-09",
+ "duration": 879,
+ "summary": "Prowadzący omawiają raport o wpływie streamingu na artystów i płacenie za muzykę, a potem subskrypcje filmowe i dostępność klasyki kina. Mail od widza opisuje sposób na darmowe piwo z Żabki dzięki trybowi samolotowemu, a odcinek kończy żart o Fiacie Uno i refleksją o frazie \"Jezu, ty się tym zajmij\".",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Hotel Paradise i otwarcie",
+   "summary_1_sentence": "Żartobliwy początek z powtarzanym Jezu, ty się tym zajmij i pozdrowieniem dla fanów Hotelu Paradise.",
+   "tags": [
+    "hotel paradise",
+    "początek",
+    "żarty",
+    "jezus"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Raport o streamingu muzyki",
+   "summary_1_sentence": "Omawiają raport o tym, że serwisy streamingowe szkodzą artystom, i tabelę zarobków za odtworzenia.",
+   "tags": [
+    "streaming",
+    "spotify",
+    "raport",
+    "artyści"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Wypożyczalnie wideo i piractwo",
+   "summary_1_sentence": "Wspominają wypożyczalnie wideo, Fire TV i to, czy streaming ograniczył piractwo.",
+   "tags": [
+    "piractwo",
+    "wypożyczalnia",
+    "netflix",
+    "torrenty"
+   ]
+  },
+  {
+   "start_seconds": 408,
+   "title": "Zbyt wiele subskrypcji",
+   "summary_1_sentence": "Narzekają na mnogość platform, ceny subskrypcji i brak filmów w jednym miejscu.",
+   "tags": [
+    "subskrypcje",
+    "netflix",
+    "player",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 553,
+   "title": "Żuławski i klasyka kina",
+   "summary_1_sentence": "Włodek czyta wywiad-rzekę z Andrzejem Żuławskim i zauważa, że wiele klasyki nie jest dostępnych w streamingu.",
+   "tags": [
+    "żuławski",
+    "kino",
+    "klasyka",
+    "dostępność"
+   ]
+  },
+  {
+   "start_seconds": 632,
+   "title": "Memy i Fiat Uno",
+   "summary_1_sentence": "Przegląd memów o motoryzacji z Fiatem Uno i legendą z Ropczyc.",
+   "tags": [
+    "memy",
+    "fiat uno",
+    "motoryzacja",
+    "ropczyce"
+   ]
+  },
+  {
+   "start_seconds": 710,
+   "title": "Darmowe piwo z Żabki",
+   "summary_1_sentence": "Widz opisuje sposób na odebranie promocji w aplikacji Żabka za pomocą trybu samolotowego, a prowadzący go nie popierają.",
+   "tags": [
+    "żabka",
+    "piwo",
+    "aplikacja",
+    "mail od widza"
+   ]
+  },
+  {
+   "start_seconds": 814,
+   "title": "Zakończenie i Jezu ty się tym zajmij",
+   "summary_1_sentence": "Refleksja o jakości odcinków i pożegnanie.",
+   "tags": [
+    "zakończenie",
+    "jezus",
+    "odcinki",
+    "refleksja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Andrzej Żuławski",
+  "Jan",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Jezu, ty się tym zajmij",
+  "Hotel Paradise jako najlepsza pralnia mózgu",
+  "Fiat Uno i legenda z Ropczyc"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 80,
+   "text": "Hotel Paradise, najlepsza pralnia mózgu, jaka istnieje w Polsce."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Nie popieramy tego typu akcji."
+  },
+  {
+   "start_seconds": 7,
+   "text": "Jezu, ty się tym zajmij."
+  }
+ ]
+}

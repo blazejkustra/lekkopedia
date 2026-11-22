@@ -1,0 +1,86 @@
+{
+ "id": "N3R_pXDX1-o",
+ "title": "Basen Narodowy - LS #428",
+ "date": "2012-10-17",
+ "duration": 340,
+ "summary": "Prowadzący komentują kompromitację na Stadionie Narodowym w Warszawie, gdzie deszcz zalał murawę, i żartują z PZPN, dachu oraz drenażu. W dalszej części parodiują reklamę banku, popisują się wiedzą o \"Bogactwie narodów\" i kończą skeczem o wizycie pana Bronisława.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Basen Narodowy",
+   "summary_1_sentence": "Komentarz do zalania Stadionu Narodowego, memów o basenie i braku drenażu pod murawą.",
+   "tags": [
+    "Stadion Narodowy",
+    "deszcz",
+    "mecz",
+    "memy"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "PZPN, dach i decyzje",
+   "summary_1_sentence": "Rozmowa o tym, kto odpowiada za niezamknięcie dachu, i o tym, że winy nie ponosi PZPN.",
+   "tags": [
+    "PZPN",
+    "dach",
+    "odpowiedzialność",
+    "stadion"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Parodia reklamy banku",
+   "summary_1_sentence": "Żartobliwe odgrywanie reklamy banku z prosiakiem i rozmowa o tym, że prowadzący założyli konto.",
+   "tags": [
+    "reklama",
+    "bank",
+    "prosiak",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Bogactwo narodów",
+   "summary_1_sentence": "Prowadzący udają znajomość ekonomistów i ustnie streszczają książkę Adama Smitha w absurdalnym stylu.",
+   "tags": [
+    "ekonomia",
+    "Adam Smith",
+    "książka",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Pan Bronisław i meczyk",
+   "summary_1_sentence": "Skecz o wizycie u pana Bronisława, wódeczce, ogóreczkach i oglądaniu meczu.",
+   "tags": [
+    "skecz",
+    "Bronisław",
+    "mecz",
+    "wódka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Adam Smith",
+  "Alan Greenspan",
+  "Grzegorz Kołodko",
+  "Bronisław"
+ ],
+ "running_jokes": [
+  "Stadion jako basen lub pole ryżowe",
+  "Reklama banku z prosiakiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Stadion Narodowy już jest gotowy do uprawy ryżu."
+  },
+  {
+   "start_seconds": 182,
+   "text": "Ja jestem ostoją dobroci, barankiem pokoju i gołąbkiem nadziei."
+  }
+ ]
+}

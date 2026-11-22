@@ -1,0 +1,118 @@
+{
+ "id": "hV7tnUwgpHw",
+ "title": "WPADKI YOUTUBERÓW",
+ "date": "2023-11-30",
+ "duration": 879,
+ "summary": "Odcinek o samotności i jej wpływie na zdrowie, kobiecie, która ukradła mleko i uciekła z ochroniarzem na masce, oraz o filmie „Gorączka” i fizycznych nośnikach filmów. Pod koniec prowadzący żartują o trasie reunion zespołu Creed i planują wyjazd do Stanów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i krzesła",
+   "summary_1_sentence": "Żarty o Hołowni w Sejmie, popuszczaniu pasa i niewygodnych siedziskach w studiu.",
+   "tags": [
+    "wstęp",
+    "Hołownia",
+    "krzesła",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Samotność skraca życie",
+   "summary_1_sentence": "Rozmowa o badaniu porównującym samotność do 15 papierosów dziennie i o roli smartfonów i mediów społecznościowych.",
+   "tags": [
+    "samotność",
+    "zdrowie",
+    "badania",
+    "smartfony"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Awaria internetu",
+   "summary_1_sentence": "Przerwa w nagraniu z powodu braku internetu i prądu oraz żarty o zaufaniu między prowadzącymi.",
+   "tags": [
+    "awaria",
+    "internet",
+    "kulisy"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Kradzież mleka i ochroniarz na masce",
+   "summary_1_sentence": "Komentarz do historii kobiety, która ukradła mleko w proszku i odjechała z ochroniarzem na masce samochodu.",
+   "tags": [
+    "wiadomości",
+    "kradzież",
+    "ochroniarz",
+    "Polska"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Gorączka i kinowy pokaz",
+   "summary_1_sentence": "Rozmowa o filmie „Gorączka” i żartobliwy pomysł pokazu specjalnego prowadzonego przez Michaela Manna, Roberta De Niro i Christophera Nolana.",
+   "tags": [
+    "Gorączka",
+    "film",
+    "De Niro",
+    "kino",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 507,
+   "title": "Christopher Nolan i fizyczne nośniki",
+   "summary_1_sentence": "Nolan jako zwolennik płyt, argumenty za kolekcją filmów oraz zmiany wprowadzane w filmach, np. zielona poświata w Matriksie.",
+   "tags": [
+    "Nolan",
+    "Blu-ray",
+    "Matrix",
+    "streaming",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 664,
+   "title": "Trasa reunion Creed",
+   "summary_1_sentence": "Reakcja na ogłoszenie trasy zespołu Creed i plan wyjazdu na koncert w Stanach.",
+   "tags": [
+    "Creed",
+    "koncert",
+    "USA",
+    "trasa",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Szymon Hołownia",
+  "Dominik Boss",
+  "Michael Mann",
+  "Robert De Niro",
+  "Val Kilmer",
+  "Christopher Nolan"
+ ],
+ "running_jokes": [
+  "Żarty z krzeseł w studiu",
+  "Pomysł pokazu Gorączki prowadzonego przez Manna, De Niro i Nolana",
+  "Podejrzliwość Karola po powrocie: co nabroiłeś, jak mnie nie było",
+  "Creed jako cel wyprawy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Samotność jest jak 15 papierosów dziennie."
+  },
+  {
+   "start_seconds": 298,
+   "text": "To jest bardzo zły pomysł, tak robić. Panie ochroniarzu."
+  },
+  {
+   "start_seconds": 507,
+   "text": "Nolan to taki boomer filmowy, który mówi, że lepiej mieć filmy u siebie."
+  }
+ ]
+}

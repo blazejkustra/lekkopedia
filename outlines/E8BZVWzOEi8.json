@@ -1,0 +1,73 @@
+{
+ "id": "E8BZVWzOEi8",
+ "title": "Bogactwo i bankomaty - LS #244",
+ "date": "2012-02-02",
+ "duration": 364,
+ "summary": "Odcinek zaczyna się od parodii bajki o Królewnie i siedmiu krasnoludkach, a potem prowadzący polecają tanie jedzenie dla studentów. Na koniec komentują historię mężczyzny we Francji, któremu dwie kobiety odwróciły uwagę i wypłaciły pieniądze z jego karty.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Bajka o Królewnie i siedmiu krasnoludkach",
+   "summary_1_sentence": "Karol opowiada pikantną wersję bajki z Gapciem podglądającym królewnę w łazience.",
+   "tags": [
+    "bajka",
+    "gapcio",
+    "królewna",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Przemiana w potwora",
+   "summary_1_sentence": "Krótka scenka, w której prowadzący pokazują, jak wyglądają po przemianie.",
+   "tags": [
+    "scenka",
+    "potwór",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Jedzenie studenckie za 2 zł",
+   "summary_1_sentence": "Dzielą się pomysłami na tanie posiłki, wspominają chleb z margaryną, ryż i keczup oraz własne finansowe wpadki ze studiów.",
+   "tags": [
+    "studenci",
+    "jedzenie",
+    "pieniądze",
+    "keczup"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Bankomat i dwie niewiasty",
+   "summary_1_sentence": "Opisują francuską historię, w której dwie kobiety odwróciły uwagę mężczyzny przy bankomacie i wypłaciły 300 euro.",
+   "tags": [
+    "bankomat",
+    "francja",
+    "oszustwo",
+    "wiadomości"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Królewna",
+  "Gapcio"
+ ],
+ "running_jokes": [
+  "archaizowany, patetyczny język Karola w streszczeniach newsów",
+  "jajecznica po studencku jako otwarcie lodówki",
+  "keczup za wszystko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 164,
+   "text": "Podchodzi student do lodówki, otwiera lodówkę, drapie się po jajkach i zamyka lodówkę."
+  },
+  {
+   "start_seconds": 271,
+   "text": "Idzie gość do bankomatu, podchodzą dwie laski, pokazują cycki, jedna wypłaca 300 euro."
+  }
+ ]
+}

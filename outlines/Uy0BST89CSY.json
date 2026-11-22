@@ -1,0 +1,111 @@
+{
+ "id": "Uy0BST89CSY",
+ "title": "WITAJ MAJOWA JUTRZENKO",
+ "date": "2026-05-01",
+ "duration": 1008,
+ "summary": "Majówkowy odcinek zaczyna się od absurdalnych rolek z muzycznymi montażami, które polecił słuchacz. Potem prowadzący rozmawiają o miłości i o kobiecie ze Słupska, która przerobiła paszport babci, żeby odwiedzić partnera w areszcie. Druga połowa to viral z pensjonatu Pod Lwem i Pawła Roli, który reklamuje wycieczki na Gran Canarię.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Absurdalny kanał z rolkami",
+   "summary_1_sentence": "Słuchacz poleca kanał z rolkami z dźwiękowymi montażami, a prowadzący oceniają je i doceniają brak AI slopu.",
+   "tags": [
+    "rolki",
+    "kanał",
+    "humor",
+    "mail",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 201,
+   "title": "Nowy model GPT i Igor o największej sile",
+   "summary_1_sentence": "Krótko o nowym modelu AI, po czym rozmowa przechodzi do pytania Igora o to, co jest najważniejsze w życiu.",
+   "tags": [
+    "ai",
+    "gpt",
+    "dzieci",
+    "miłość",
+    "maniery"
+   ]
+  },
+  {
+   "start_seconds": 356,
+   "title": "Paszport babci w areszcie",
+   "summary_1_sentence": "38-letnia kobieta ze Słupska wkleiła swoje zdjęcie do paszportu babci i trafiła w ręce policji zamiast na widzenie.",
+   "tags": [
+    "paszport",
+    "areszt",
+    "fałszerstwo",
+    "wiadomości",
+    "miłość"
+   ]
+  },
+  {
+   "start_seconds": 565,
+   "title": "Pensjonat Pod Lwem w Krynicy Morskiej",
+   "summary_1_sentence": "Prowadzący oglądają viralowy film z pensjonatu, w którym pojawiają się kluczyki do Mercedesa, keczup i kisiel w proszku.",
+   "tags": [
+    "viral",
+    "pensjonat",
+    "krynica morska",
+    "mail",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 822,
+   "title": "Paweł Rola i wycieczki na Gran Canarię",
+   "summary_1_sentence": "Oglądają reklamę Pawła Roli z Rainbow Galeria Mokotów i podziwiają jego styl wypowiadania się.",
+   "tags": [
+    "paweł rola",
+    "gran canaria",
+    "reklama",
+    "wycieczki",
+    "viral"
+   ]
+  },
+  {
+   "start_seconds": 954,
+   "title": "Pożegnanie przed majówką",
+   "summary_1_sentence": "Prowadzący życzą dobrej majówki, proszą o zdjęcia od widzów z urlopu i zapowiadają powrót w poniedziałek.",
+   "tags": [
+    "majówka",
+    "zakończenie",
+    "patroni",
+    "życzenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin",
+  "Grzegorz",
+  "Mati",
+  "Igor",
+  "Paweł Rola",
+  "Vanessa Rola",
+  "pani Beatka",
+  "pani Emilia",
+  "Monty Python"
+ ],
+ "running_jokes": [
+  "I wszystko jasne",
+  "Idziesz do pierdla",
+  "Nescafe, kefir, musztarda i keczup",
+  "Miłość to największa siła"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 487,
+   "text": "Mi się wydaje, że to jest tak źle przerobione, że to nie powinno być w ogóle karalne."
+  },
+  {
+   "start_seconds": 539,
+   "text": "Gdyby nie można było, to by pan Jezus inaczej stworzył."
+  },
+  {
+   "start_seconds": 616,
+   "text": "Paweł Rola, Gran Canaria Happy Life i wszystko jasne."
+  }
+ ]
+}

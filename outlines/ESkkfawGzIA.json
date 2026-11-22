@@ -1,0 +1,126 @@
+{
+ "id": "ESkkfawGzIA",
+ "title": "Historia Jednego Wywiadu",
+ "date": "2024-01-31",
+ "duration": 826,
+ "summary": "Odcinek zaczyna się od odejścia Jürgena Kloppa z Liverpoolu i reklamy diety od brokuła. Główny wątek to wywiad Piotra Gembarowskiego z Marianem Krzaklewskim, który zakończył jego karierę w TVP. Dalej prowadzący komentują Rywina i Rachonia, oglądają Maybacha oraz opowiadają o masażerze z AliExpress.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Koszulka Liverpoolu i smutek po Kloppie",
+   "summary_1_sentence": "Włodek tłumaczy, że płakał po odejściu Kloppa, i opowiada o blikowej historii z kurierem.",
+   "tags": [
+    "liverpool",
+    "klopp",
+    "wstęp",
+    "koszulka"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Dieta od brokuła i burger",
+   "summary_1_sentence": "Reklama cateringu dietetycznego z potrójnym burgerem w diecie.",
+   "tags": [
+    "reklama",
+    "dieta",
+    "burger",
+    "brokuł"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Piotr Gembarowski i wywiad z Krzaklewskim",
+   "summary_1_sentence": "Oglądają wywiad, który zniszczył karierę Gembarowskiego, i komentują jego postawę wobec Krzaklewskiego.",
+   "tags": [
+    "gembarowski",
+    "krzaklewski",
+    "wywiad",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Lew Rywin i Rachoń",
+   "summary_1_sentence": "Od żartów o zaoraniu i lwie Rywinie przechodzą do oglądalności programu Michała Rachonia w TV Republika.",
+   "tags": [
+    "rywin",
+    "rachoń",
+    "tv republika",
+    "zaoranie"
+   ]
+  },
+  {
+   "start_seconds": 556,
+   "title": "Lew i tygrys w Tajlandii",
+   "summary_1_sentence": "Oglądanie filmiku ze zwierzęciem wożonym samochodem i spór, czy to lew czy tygrys.",
+   "tags": [
+    "lew",
+    "tygrys",
+    "tajlandia",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Maybach i drogie samochody",
+   "summary_1_sentence": "Żarty o maybachu używanym do przewozu drewna.",
+   "tags": [
+    "maybach",
+    "samochody",
+    "luksus",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 634,
+   "title": "Masażer z AliExpress",
+   "summary_1_sentence": "Mail od Agnieszki o połamanym plastikowym masażerze i rozmowa o tanich zakupach.",
+   "tags": [
+    "masażer",
+    "aliexpress",
+    "maile",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 764,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Pożegnanie i spór o to, kto dostał mniejszy napój.",
+   "tags": [
+    "zakończenie",
+    "dieta",
+    "żart",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jürgen Klopp",
+  "Piotr Gembarowski",
+  "Marian Krzaklewski",
+  "Edyta Górniak",
+  "Lew Rywin",
+  "Michał Rachoń",
+  "Agnieszka"
+ ],
+ "running_jokes": [
+  "Postawa zaorania",
+  "Lew czy tygrys",
+  "Włodek kupuje badziewie",
+  "Płakanie po Kloppie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 317,
+   "text": "Mój błąd polegał na tym, że poniosły mnie emocje i nie okazałem rozmówcy szacunku."
+  },
+  {
+   "start_seconds": 445,
+   "text": "Postawa zaorania, w polskim show-biznesie prowadzi Karol."
+  },
+  {
+   "start_seconds": 505,
+   "text": "Takiego lwa jest tylko jeden: Lew Rywin."
+  }
+ ]
+}

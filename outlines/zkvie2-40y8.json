@@ -1,0 +1,69 @@
+{
+ "id": "zkvie2-40y8",
+ "title": "Tele As - LS #256",
+ "date": "2012-02-20",
+ "duration": 364,
+ "summary": "Odcinek zaczyna się podziękowaniami za nagrodę dla bloga i żartem o Kasi Tusk. Dalej prowadzą parodię poznańskiego teleturnieju Tele As oraz rozmawiają o polskich fotoradarach, z których działa tylko część.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nagroda i podziękowania",
+   "summary_1_sentence": "Prowadzący dziękują za statuetkę i żartują o Kasi Tusk.",
+   "tags": [
+    "nagroda",
+    "blog",
+    "kasia tusk"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Tele As",
+   "summary_1_sentence": "Parodia poznańskiego teleturnieju z nagrodami w rodzaju albumu na zdjęcia, żelazka i lodówki.",
+   "tags": [
+    "tele as",
+    "teleturniej",
+    "poznań",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Niebezpieczna prędkość",
+   "summary_1_sentence": "Z 800 fotoradarów w Polsce działa tylko 75, a część kierowców przyspiesza na ich widok.",
+   "tags": [
+    "fotoradary",
+    "drogi",
+    "kierowcy"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Pałac Kultury",
+   "summary_1_sentence": "Żartobliwa teoria spiskowa o ukrytych piętrach i bombach w prezencie od Rosji.",
+   "tags": [
+    "pałac kultury",
+    "teorie spiskowe",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kasia Tusk",
+  "Pani Kasia",
+  "Pan Julian"
+ ],
+ "running_jokes": [
+  "Nagroda dla lodziarzy",
+  "Dusić władzę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Niestety pan wygrał Walkmana bez Radia."
+  },
+  {
+   "start_seconds": 260,
+   "text": "Okazuje się, że 32% ludzi przyspiesza, jak widzi radar."
+  }
+ ]
+}

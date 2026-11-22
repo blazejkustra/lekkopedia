@@ -1,0 +1,88 @@
+{
+ "id": "lJg92QQhhdY",
+ "title": "Warszawskie Maratony - LS #816",
+ "date": "2014-04-14",
+ "duration": 263,
+ "summary": "Prowadzący komentują oburzenie warszawiaków, bo w jeden weekend odbyły się dwa maratony blokujące ulice. Dyskutują o tym, ile maratonów wystarczy w roku, i kończą żartobliwym hasłem \"zakazać\".",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dwa maratony w Warszawie",
+   "summary_1_sentence": "Zaczynają od sweterka Włodka i zapowiadają temat dwóch maratonów w Warszawie.",
+   "tags": [
+    "maraton",
+    "warszawa",
+    "wstęp",
+    "sweter"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Utrudnienia komunikacyjne",
+   "summary_1_sentence": "Opisują, że kierowcy nie mogą dojechać, a trasa maratonu musi być płaska i atrakcyjna.",
+   "tags": [
+    "korki",
+    "policja",
+    "trasy",
+    "kierowcy"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Biegacze kontra kierowcy",
+   "summary_1_sentence": "Zauważają, że ludzie dzielą się na zwolenników maratonów i tych, którym przeszkadzają.",
+   "tags": [
+    "spór",
+    "biegacze",
+    "kierowcy",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Ile maratonów w roku",
+   "summary_1_sentence": "Proponują jeden lub dwa maratony rocznie i żartują, że biegać można w lesie.",
+   "tags": [
+    "maraton",
+    "półmaraton",
+    "bieganie",
+    "zakazy"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Buty i technika biegania",
+   "summary_1_sentence": "Żartują o butach Nike i o tym, czy biega się z pięty czy z palców.",
+   "tags": [
+    "buty",
+    "nike",
+    "technika",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Zakazać maratonów",
+   "summary_1_sentence": "Kończą odcinek wspólnym hasłem \"zakazać\" i uznają problem za rozwiązany.",
+   "tags": [
+    "zakazać",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Chóralne \"zakazać, zakazać\"",
+  "Karol biega głównie do sklepu po piwo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 232,
+   "text": "Zakazać, zakazać, właśnie rozwiązaliśmy ten problem: zakazać."
+  }
+ ]
+}

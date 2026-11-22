@@ -1,0 +1,98 @@
+{
+ "id": "11rRcE6XgAw",
+ "title": "Kibicujemy Andrzejowi Dudzie - Lekko Stronniczy 1417",
+ "date": "2021-03-09",
+ "duration": 831,
+ "summary": "Prowadzący zaczynają od slalomu z udziałem prezydenta Andrzeja Dudy, a potem rozwiązują pytania z matury z geografii. Dalej omawiają nagranie z Collegium Medicum w Bydgoszczy i dyskusję o poprawianiu egzaminów, a następnie żartują z piosenek Leszka Millera i muzealnych sobowtórów Dudy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Slalom Andrzeja Dudy",
+   "summary_1_sentence": "Prowadzący trzymają kciuki za prezydenta startującego w maratonie slalomowym w Zakopanem.",
+   "tags": [
+    "duda",
+    "slalom",
+    "zakopane",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Matura z geografii",
+   "summary_1_sentence": "Karol i Włodek rozwiązują pytania z matury z geografii i komentują swoje odpowiedzi.",
+   "tags": [
+    "matura",
+    "geografia",
+    "quiz",
+    "odpowiedzi"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Egzaminy w Bydgoszczy",
+   "summary_1_sentence": "Omawiają nagranie z uczelni, na którym wykładowcy rozmawiają o zdawalności i poprawkach.",
+   "tags": [
+    "bydgoszcz",
+    "egzaminy",
+    "nagranie",
+    "uczelnia"
+   ]
+  },
+  {
+   "start_seconds": 602,
+   "title": "Piosenka o SLD",
+   "summary_1_sentence": "Parodiują piosenkę Leszka Millera o Sojuszu Lewicy Demokratycznej.",
+   "tags": [
+    "leszek miller",
+    "sld",
+    "piosenka",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 771,
+   "title": "Muzealne sobowtóry",
+   "summary_1_sentence": "Czytają list od Oli o obrazie z Muzeum Narodowego, który przypomina Andrzeja Dudę.",
+   "tags": [
+    "duda",
+    "muzeum",
+    "sobowtór",
+    "list widza"
+   ]
+  },
+  {
+   "start_seconds": 796,
+   "title": "Życzliwość na koniec",
+   "summary_1_sentence": "Włodek apeluje, by być dla siebie życzliwym i doceniać to, co dobre.",
+   "tags": [
+    "życzliwość",
+    "zakończenie",
+    "apel"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Andrzej Duda",
+  "Leszek Miller",
+  "Józef Oleksy",
+  "Marek Kalisz",
+  "Ola"
+ ],
+ "running_jokes": [
+  "SLD sojusz ludzkich serc",
+  "Andrzej Duda i jego szczęście",
+  "maturalne odpowiedzi w stylu na pewno Egipt"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 743,
+   "text": "Niech Leszek Miller prowadzi nas ku wolności."
+  },
+  {
+   "start_seconds": 796,
+   "text": "Kochajcie się, bądźcie dla siebie życzliwi, wybaczajcie sobie."
+  }
+ ]
+}

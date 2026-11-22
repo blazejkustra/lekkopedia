@@ -1,0 +1,103 @@
+{
+ "id": "W423-E26zMY",
+ "title": "Sto odcinków do końca - Lekko Stronniczy 1900",
+ "date": "2023-01-13",
+ "duration": 1520,
+ "summary": "Odcinek 1900 to składanka najlepszych momentów z poprzednich epizodów: skeczy, żartów i anegdot. Wracają m.in. pomysł Włodka na reklamę i pogrzeb, historia o talerzu w worku foliowym oraz wiele scenek z udziałem Karola i Włodka. Całość kończy się pożegnaniem i zachętą do oglądania kolejnych odcinków.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i skecze na ławce",
+   "summary_1_sentence": "Prowadzący zaczynają od serii krótkich scenek, w tym siedzenia na szkolnej ławce, rozmowy o TikToku i PayPalu.",
+   "tags": [
+    "skecz",
+    "powitanie",
+    "liceum",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Kamera, Włosi i historia o talerzu",
+   "summary_1_sentence": "Żarty o włoskim weselu i anegdota o siostrze, która rzuciła talerzem zapakowanym w worek foliowy.",
+   "tags": [
+    "anegdota",
+    "włosi",
+    "wesele",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 365,
+   "title": "Reklama infaktu i podróż samolotem",
+   "summary_1_sentence": "Wstawka reklamowa o zakładaniu firmy z infaktem i rozmowa o tym, że prowadzący nie potrafią trzymać się jednego tematu.",
+   "tags": [
+    "reklama",
+    "infakt",
+    "samolot",
+    "dygresje"
+   ]
+  },
+  {
+   "start_seconds": 450,
+   "title": "Monika, dzieci i łazanki",
+   "summary_1_sentence": "Żarty o Monice, dzieciach, bajce o Śwince Peppie oraz łazankach z bigosem.",
+   "tags": [
+    "monika",
+    "dzieci",
+    "łazanki",
+    "życie rodzinne"
+   ]
+  },
+  {
+   "start_seconds": 1079,
+   "title": "Pogrzeb, vipy i zdjęcie jak Lenin",
+   "summary_1_sentence": "Rozmowa o piosence na pogrzeb, klientach vipach i zdjęciu Włodka, które wygląda jak Lenin w mauzoleum.",
+   "tags": [
+    "pogrzeb",
+    "lenin",
+    "zdjęcie",
+    "vipy"
+   ]
+  },
+  {
+   "start_seconds": 1330,
+   "title": "Pezet, buty i hakowanie wirusem",
+   "summary_1_sentence": "Opowieść o butach od Pezeta, odkurzaczu-żółwiu oraz żarty o hakowaniu i sztucznej inteligencji rysującej dłonie.",
+   "tags": [
+    "pezet",
+    "buty",
+    "hakowanie",
+    "ai"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika",
+  "Pezet",
+  "Lenin",
+  "Natalia",
+  "Pawlikowski"
+ ],
+ "running_jokes": [
+  "Reklama programu jako wygodnego do przyczepienia do pończochy",
+  "Rozmowy o Monice po drugiej stronie telefonu",
+  "Dygresje i niemożność trzymania się jednego tematu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 1079,
+   "text": "Drodzy państwo, jak żył, tak umarł Włodek Markowicz."
+  },
+  {
+   "start_seconds": 1449,
+   "text": "Drodzy państwo, fajnie że pogadaliśmy o śmierci przed weekendem."
+  },
+  {
+   "start_seconds": 1502,
+   "text": "Bądźcie lekko stronniczy i na topie."
+  }
+ ]
+}

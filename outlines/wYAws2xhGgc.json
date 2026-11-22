@@ -1,0 +1,114 @@
+{
+ "id": "wYAws2xhGgc",
+ "title": "Autostrada A4 - historia najdziwniejszego odcinka w Polsce",
+ "date": "2025-02-26",
+ "duration": 889,
+ "summary": "Odcinek zaczyna się od żartów o zawale i serialu Dr House, wraz z historią pacjenta zdiagnozowanego dzięki fanowi serialu. Później prowadzący omawiają film o absurdalnych opłatach na autostradzie A4 i aferze z umową ze Stal Exportem, a także trend filmów AI w stylu POV z Auschwitz. Na koniec zapowiadają tłusty czwartek i polecają pączki w Krakowie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żarty o zawale i serial Dr House",
+   "summary_1_sentence": "Rozmowa o zawałach prowadzi do oglądania serialu Dr House i sporu o korekcję kolorów w pilocie.",
+   "tags": [
+    "dr house",
+    "serial",
+    "kolor korekcja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Pacjent zdiagnozowany dzięki serialowi",
+   "summary_1_sentence": "Czytają o niemieckim pacjencie z objawami po wymianie stawu biodrowego, którego przypadek rozpoznał lekarz, fan Dr House.",
+   "tags": [
+    "medycyna",
+    "dr house",
+    "diagnoza",
+    "niemcy"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Film o opłatach na A4",
+   "summary_1_sentence": "Włodek opowiada o filmie o autostradzie A4 i wysokich opłatach za przejazd odcinka z Krakowa.",
+   "tags": [
+    "a4",
+    "autostrada",
+    "opłaty",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Wąsacz, Stal Export i tajna umowa",
+   "summary_1_sentence": "Omawiają powstanie autostrady, konflikt interesów Emila Wąsacza i tajną umowę koncesyjną, która mogła blokować remonty konkurencyjnych dróg.",
+   "tags": [
+    "emil wąsacz",
+    "stal export",
+    "afera",
+    "umowa",
+    "remonty"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Filmy AI w stylu POV z Auschwitz",
+   "summary_1_sentence": "Rozmawiają o generowanych przez AI filmikach POV, w tym wersji z obozu Auschwitz, i o romantyzowaniu tragedii.",
+   "tags": [
+    "ai",
+    "pov",
+    "auschwitz",
+    "etyka",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 744,
+   "title": "Pamięć historyczna i słowa Mariana Turskiego",
+   "summary_1_sentence": "Dyskutują, czy ludzie uczą się na historii, przywołując Mariana Turskiego i obecne tragedie, takie jak Gaza.",
+   "tags": [
+    "historia",
+    "marian turski",
+    "pamięć",
+    "gaza"
+   ]
+  },
+  {
+   "start_seconds": 798,
+   "title": "Pączki na jutro i Szarotka w Krakowie",
+   "summary_1_sentence": "Zachęcają widzów do zjedzenia pączków w tłusty czwartek i polecają cukiernię przy ulicy Prostej w Krakowie.",
+   "tags": [
+    "pączki",
+    "kraków",
+    "tłusty czwartek",
+    "polecenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Emil Wąsacz",
+  "Jerzy Buzek",
+  "Marian Turski",
+  "Gregory House (postać)",
+  "James Wilson (postać)"
+ ],
+ "running_jokes": [
+  "Za wolność naszą i waszą",
+  "Porównanie relacji prowadzących do House'a i Wilsona",
+  "Obowiązek zjedzenia trzech pączków"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 241,
+   "text": "Myślałem, że nasza relacja jest taka jak House'a z Wilsonem."
+  },
+  {
+   "start_seconds": 426,
+   "text": "Jako rząd negocjujesz umowę, a potem jesteś po drugiej stronie."
+  },
+  {
+   "start_seconds": 798,
+   "text": "Proszę zjeść co najmniej po trzy pączki."
+  }
+ ]
+}

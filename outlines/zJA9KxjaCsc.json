@@ -1,0 +1,57 @@
+{
+ "id": "zJA9KxjaCsc",
+ "title": "Wszystko już w App Store",
+ "date": "2011-07-22",
+ "duration": 91,
+ "summary": "Krótki film Włodka Markowicza, bez Karola, o premierze aplikacji Wszystko na iPhone'a w App Store. Włodek opisuje funkcje: wszystkie odcinki, ulubione i udostępnianie, dziękuje firmie cocola.pl za wykonanie aplikacji i zapewnia, że będzie darmowa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Aplikacja Wszystko w App Store",
+   "summary_1_sentence": "Włodek ogłasza aplikację na iPhone'a o nazwie Wszystko, działającą od iPhone'a 2G do iPhone'a 4.",
+   "tags": [
+    "aplikacja",
+    "App Store",
+    "iPhone",
+    "premiera"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Funkcje aplikacji",
+   "summary_1_sentence": "W aplikacji są wszystkie odcinki, lista ulubionych i udostępnianie przez Facebooka i Twittera.",
+   "tags": [
+    "funkcje",
+    "ulubione",
+    "udostępnianie",
+    "odcinki"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Podziękowania dla cocola.pl",
+   "summary_1_sentence": "Włodek dziękuje wykonawcom i zapewnia, że aplikacja jest i będzie darmowa.",
+   "tags": [
+    "cocola.pl",
+    "podziękowania",
+    "za darmo",
+    "feedback"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Aplikacja nazywa się Wszystko, dlatego że wszystko jest w tej aplikacji."
+  },
+  {
+   "start_seconds": 51,
+   "text": "Jest za darmo ta aplikacja i zawsze będzie za darmo."
+  }
+ ]
+}

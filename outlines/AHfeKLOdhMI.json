@@ -1,0 +1,96 @@
+{
+ "id": "AHfeKLOdhMI",
+ "title": "Świat Youtube! - LS #353",
+ "date": "2012-07-04",
+ "duration": 433,
+ "summary": "Włodek prowadzi odcinek z Karolem, który jedzie na Openera. Rozmawiają o porannej audycji Figurskiego, o ulubionych vlogerkach kosmetycznych z YouTube i o drukarkach 3D. Zaczepki o dzieciństwo Karola i zaproszenie na piwo domykają odcinek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i Gdańsk",
+   "summary_1_sentence": "Włodek żartuje o formie od rana, a Karol zbiera się do wyjazdu do Gdańska.",
+   "tags": [
+    "powitanie",
+    "gdańsk",
+    "opener",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Poranny Figurski",
+   "summary_1_sentence": "Rozmowa o tym, czy Poranny Figurski i Wojewódzki jest wart słuchania.",
+   "tags": [
+    "radio",
+    "figurski",
+    "wojewódzki",
+    "poranek"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Vlogerki kosmetyczne",
+   "summary_1_sentence": "Włodek uwielbia oglądać blogerki kosmetyczne i szafiarki i parodiuje ich sposób mówienia.",
+   "tags": [
+    "youtube",
+    "vlogi",
+    "kosmetyki",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Własny vlog",
+   "summary_1_sentence": "Prowadzący uznają, że ich program jest vlogowaniem w najczystszej postaci, i wspominają spotkania z youtuberami.",
+   "tags": [
+    "vlog",
+    "youtube",
+    "program",
+    "blogerzy"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Drukarki 3D",
+   "summary_1_sentence": "Włodek opowiada o drukowaniu przedmiotów w 3D, np. okularów z lat 70., a Karol podchodzi sceptycznie.",
+   "tags": [
+    "druk 3d",
+    "technologia",
+    "okulary",
+    "sceptycyzm"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Karol jako dziecko",
+   "summary_1_sentence": "Skecz o narodzinach Karola, jego okularach i iPodzie, po którym następują pozdrowienia dla Openera.",
+   "tags": [
+    "skecz",
+    "dzieciństwo",
+    "opener",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Figurski",
+  "Wojewódzki",
+  "Niekryty Krytyk"
+ ],
+ "running_jokes": [
+  "Parodia vlogerek kosmetycznych: \"Witajcie moi kochani\"",
+  "Sceptycyzm Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 120,
+   "text": "Witajcie moi kochani, dziś zajmiemy się pudrem."
+  },
+  {
+   "start_seconds": 214,
+   "text": "To, co my robimy, to w sumie vlogowanie w najczystszej postaci."
+  }
+ ]
+}

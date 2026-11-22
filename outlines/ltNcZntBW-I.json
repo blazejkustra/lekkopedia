@@ -1,0 +1,130 @@
+{
+ "id": "ltNcZntBW-I",
+ "title": "Ulubiony podcast Karola Nawrockiego",
+ "date": "2026-11-04",
+ "duration": 885,
+ "summary": "Odcinek zaczyna się od nagrania, w którym prezydent Karol Nawrocki poleca podcast swojego doradcy Alwina Gajadura, co prowadzący komentują na wiele sposobów, w tym przez parodię rozmowy z Zenkiem Martyniukiem. Potem rozmawiają o wizerunku polityków, historii deski sedesowej ukradzionej z domu kultury w Sanoku i o Biedronce Siedem Bieg.",
+ "topics": [
+  {
+   "start_seconds": 34,
+   "title": "Nawrocki reklamuje podcast Gajadura",
+   "summary_1_sentence": "Prowadzący słuchają nagrania, w którym prezydent zachęca do oglądania Ostrej jazdy Gajadura, i żartują, że też chcieliby takiej reklamy.",
+   "tags": [
+    "nawrocki",
+    "gajadur",
+    "podcast",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Parodia rozmowy z Zenkiem Martyniukiem",
+   "summary_1_sentence": "Wcielają się w prowadzącego i gościa disco polo, zadając pytania o ostrą jazdę i mandaty.",
+   "tags": [
+    "zenek martyniuk",
+    "disco polo",
+    "parodia",
+    "ostra jazda"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Krytyka reklamowania podcastu przez prezydenta",
+   "summary_1_sentence": "Komentują krytykę Wojciecha Kardysia i dyskutują, czy prezydent powinien reklamować prywatne przedsięwzięcie.",
+   "tags": [
+    "kardyś",
+    "prezydent",
+    "wizerunek",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Trumpizacja polityki i Tusk w indyjskim stroju",
+   "summary_1_sentence": "Rozmowa o politykach odpornych na wpadki wizerunkowe i o tym, jak memy dotykają Donalda Tuska.",
+   "tags": [
+    "trump",
+    "tusk",
+    "wizerunek",
+    "memy",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 449,
+   "title": "Hierarchia państwowa i zazdrość o reklamę",
+   "summary_1_sentence": "Żartują o starcie w wyborach i o tym, że prezydent zareklamował podcast Gajadura, a nie ich własny.",
+   "tags": [
+    "wybory",
+    "marszałek",
+    "prezydent",
+    "podcast"
+   ]
+  },
+  {
+   "start_seconds": 527,
+   "title": "Deska sedesowa z domu kultury w Sanoku",
+   "summary_1_sentence": "Czytają historię kobiety, która ukradła deskę sedesową, i o apelu domu kultury, po którym ją oddała.",
+   "tags": [
+    "sanok",
+    "dom kultury",
+    "deska sedesowa",
+    "monitoring"
+   ]
+  },
+  {
+   "start_seconds": 733,
+   "title": "Biedronka Siedem Bieg",
+   "summary_1_sentence": "Wracają do prototypowej Biedronki Siedem Bieg i czytają relację słuchaczki o sklepie bez palet promocji.",
+   "tags": [
+    "biedronka",
+    "siedem bieg",
+    "promocje",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 837,
+   "title": "Łowca promocji i białe kłamstwa",
+   "summary_1_sentence": "Jeden z prowadzących wspomina, że mama nazywała go łowcą promocji na proszek do prania, i zastanawia się, czy to było białe kłamstwo.",
+   "tags": [
+    "promocje",
+    "mama",
+    "dzieciństwo",
+    "białe kłamstwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Nawrocki",
+  "Alwin Gajadur",
+  "Zenek Martyniuk",
+  "Wojciech Kardyś",
+  "Donald Tusk",
+  "Włodzimierz Czarzasty",
+  "Adam Małysz",
+  "Włodek Markowicz",
+  "Julia (słuchaczka)"
+ ],
+ "running_jokes": [
+  "Czas pokaże",
+  "Ostra jazda",
+  "Rączki jak z bursztynu",
+  "Great success",
+  "Prośba do prezydenta o promocję własnego podcastu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 291,
+   "text": "Wojtku, jesteś w błędzie, bo już teraz reprezentuje ostrą jazdę Gajadura."
+  },
+  {
+   "start_seconds": 631,
+   "text": "Jest tak zwana pozycja na małysza."
+  },
+  {
+   "start_seconds": 733,
+   "text": "Daj mu siedem z przodu. Mamy to."
+  }
+ ]
+}

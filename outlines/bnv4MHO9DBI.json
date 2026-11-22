@@ -1,0 +1,146 @@
+{
+ "id": "bnv4MHO9DBI",
+ "title": "Oszuści Internetowi są wszędzie - jak nie dać się oszukać?",
+ "date": "2024-03-05",
+ "duration": 954,
+ "summary": "Dominik Boss gości we wtorkowym odcinku, a prowadzący rozmawiają o sztucznej inteligencji: od oszustwa z deepfake'ami w Hongkongu po obawę, że kontent robiony przez AI zacznie konkurować z twórcami. Potem rozmowa schodzi na gry (Metal Gear Solid, wyścigi na dzielonym ekranie), młodzieżowe słowo \"przelotka\", komisje sejmowe i ubiór do telewizji.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i Dominik jako \"Włodek na ten tydzień\"",
+   "summary_1_sentence": "Karol wita Dominika Bossa, który zastępuje Włodka w tym tygodniu, i pytają się o streamowanie na Twitchu.",
+   "tags": [
+    "powitanie",
+    "dominik boss",
+    "twitch",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Oszustwo z deepfake'ami w Hongkongu",
+   "summary_1_sentence": "Opowieść o pracowniku, który na fałszywej rozmowie na zoomie przelał około 20 milionów funtów, bo wszyscy rozmówcy byli wygenerowani przez AI.",
+   "tags": [
+    "deepfake",
+    "oszustwo",
+    "ai",
+    "zoom",
+    "hongkong"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Deepfake'i na streamach i Will Smith",
+   "summary_1_sentence": "Karol pokazuje, jak szybko widzowie generują jego wizerunek i głos, a potem wspominają wideo z Willem Smithem i Sorą.",
+   "tags": [
+    "deepfake",
+    "ai",
+    "wizerunek",
+    "sora",
+    "stream"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Obawy zawodowe twórców",
+   "summary_1_sentence": "Prowadzący obawiają się, że treści generowane przez AI będą konkurować z ich pracą, a ratunkiem może być przyzwyczajenie widzów.",
+   "tags": [
+    "ai",
+    "twórcy",
+    "youtube",
+    "konkurencja"
+   ]
+  },
+  {
+   "start_seconds": 424,
+   "title": "Kanały generowane przez AI, WOŚP i Sejm",
+   "summary_1_sentence": "Dyskutują, czy ChatGPT mógłby robić filmy podsumowujące tematy takie jak WOŚP albo obrady Sejmu i jak szybko materiały na YouTubie tracą zasięg.",
+   "tags": [
+    "chatgpt",
+    "youtube",
+    "wośp",
+    "sejm",
+    "materiały"
+   ]
+  },
+  {
+   "start_seconds": 582,
+   "title": "Metal Gear Solid i wyścig na dzielonym ekranie",
+   "summary_1_sentence": "Rozmowa o grach: Kojima i Metal Gear Solid oraz historia, jak Karol przez cały wyścig patrzył na nie swoją połówkę ekranu.",
+   "tags": [
+    "gry",
+    "metal gear solid",
+    "kojima",
+    "split screen"
+   ]
+  },
+  {
+   "start_seconds": 710,
+   "title": "Przelotka",
+   "summary_1_sentence": "Karol tłumaczy, że istnieje słowo \"przelotka\", i opowiada, jak widzowie wyśmiali go za jego użycie.",
+   "tags": [
+    "młodzież",
+    "słowo",
+    "przelotka",
+    "czat"
+   ]
+  },
+  {
+   "start_seconds": 761,
+   "title": "Komisje sejmowe i Antoś Orłoś",
+   "summary_1_sentence": "Rozmawiają o tym, czy śledzą komisje sejmowe, o wywiadzie Tuckera Carlsona z Putinem i o Antosiu Orłosiu.",
+   "tags": [
+    "polityka",
+    "komisje",
+    "putin",
+    "orłoś",
+    "sejm"
+   ]
+  },
+  {
+   "start_seconds": 864,
+   "title": "Ubiór do telewizji i zakończenie",
+   "summary_1_sentence": "Karol wspomina swój strój do programu Polsatu, Dominik radzi, by koszulę włożyć w spodnie, i kończą odcinek.",
+   "tags": [
+    "ubiór",
+    "polsat news",
+    "styl",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Dominik Boss",
+  "Włodek Markowicz",
+  "Elon Musk",
+  "Cristiano Ronaldo",
+  "Will Smith",
+  "Jurek Owsiak",
+  "Hideo Kojima",
+  "Tucker Carlson",
+  "Władimir Putin",
+  "Antoś Orłoś",
+  "Maciej Orłoś"
+ ],
+ "running_jokes": [
+  "Dominik jako zastępca Włodka na ten tydzień",
+  "Przelotka jako słowo, którego nikt nie zna",
+  "Dominik nie był gościem Karola, tylko gospodarzem",
+  "Karol i Dominik jako starzy wyjadacze internetu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 213,
+   "text": "Hej Karol, lubię twój kanał, chcesz dostać Teslę Cybertruck?"
+  },
+  {
+   "start_seconds": 372,
+   "text": "Jedyną rzeczą, która nas będzie bronić, jest fakt, że jesteśmy po prostu długo w tej branży."
+  },
+  {
+   "start_seconds": 659,
+   "text": "Patrzyłem cały czas na nie swoją połówkę ekranu."
+  }
+ ]
+}

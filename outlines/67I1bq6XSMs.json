@@ -1,0 +1,99 @@
+{
+ "id": "67I1bq6XSMs",
+ "title": "Sygnaliści | KWTW",
+ "date": "2015-05-06",
+ "duration": 460,
+ "summary": "Odcinek o sygnalistach, czyli whistleblowerach: Karol Paciorek wymienia 12 prawdziwych historii nieprawidłowości z raportu i tłumaczy różnicę między sygnalistą a donosicielem. Opisuje, jak sygnalistów spotykają represje, gdzie mogą szukać pomocy i które filmy oraz jaki raport warto poznać.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "12 historii nieprawidłowości",
+   "summary_1_sentence": "Paciorek na wesoło wylicza 12 przypadków łamania prawa w firmach i instytucjach, w których pojawiła się jedna osoba, która o tym powiedziała.",
+   "tags": [
+    "sygnaliści",
+    "nieprawidłowości",
+    "mobbing",
+    "korupcja"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Sygnalista czy donosiciel",
+   "summary_1_sentence": "Sygnalista zgłasza łamanie prawa, a donosiciel biegnie do szefa z plotką, i warto je odróżniać.",
+   "tags": [
+    "whistleblower",
+    "donosiciel",
+    "definicja"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Znani sygnaliści i przykłady z życia",
+   "summary_1_sentence": "Obok Snowdena czy Assange'a Paciorek podaje codzienne sytuacje, w których każdy z nas może stanąć przed wyborem zgłoszenia nieprawidłowości.",
+   "tags": [
+    "snowden",
+    "assange",
+    "przykłady",
+    "szpital",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 258,
+   "title": "Dlaczego ludzie się boją",
+   "summary_1_sentence": "Mimo poparcia społecznego mało osób zgłasza, bo boją się utraty pracy, braku wsparcia i skojarzeń z donosicielstwem z czasów komuny.",
+   "tags": [
+    "strach",
+    "komuna",
+    "praca",
+    "poparcie społeczne"
+   ]
+  },
+  {
+   "start_seconds": 337,
+   "title": "Gdzie szukać pomocy",
+   "summary_1_sentence": "Fundacja Stefana Batorego udziela sygnalistom pomocy prawnej, a w dużych korporacjach istnieją wewnętrzne anonimowe kanały.",
+   "tags": [
+    "fundacja batorego",
+    "pomoc prawna",
+    "korporacje",
+    "anonimowość"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Filmy i raport do polecenia",
+   "summary_1_sentence": "Paciorek poleca Citizenfour, Serpico, Wszystkich ludzi prezydenta i Informatora oraz 50-stronicowy raport o sygnalistach.",
+   "tags": [
+    "filmy",
+    "citizenfour",
+    "serpico",
+    "raport",
+    "informator"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Edward Snowden",
+  "Julian Assange",
+  "Mark Felt",
+  "Bradley Manning",
+  "Al Pacino",
+  "Russell Crowe"
+ ],
+ "running_jokes": [
+  "Wstęp o \"12 gniewnych ludziach\" i \"12 zabawnych historiach\" jako żart o dodaniu śmiechu z puszki",
+  "Ironiczne wyliczanie przykrych losów bohaterów jako \"przyjemności\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 414,
+   "text": "Każda z tych osób powiedziała, że po raz drugi zrobiłaby dokładnie tak samo."
+  },
+  {
+   "start_seconds": 4,
+   "text": "Będę opowiadał o 12 gniewnych ludziach, którzy dmuchają w gwizdek."
+  }
+ ]
+}

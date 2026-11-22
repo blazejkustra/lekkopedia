@@ -1,0 +1,67 @@
+{
+ "id": "2Ib_7TH7t38",
+ "title": "Uważaj na używane samochody! - LS #794",
+ "date": "2014-03-13",
+ "duration": 276,
+ "summary": "Prowadzący omawiają kupowanie używanych samochodów w Polsce, gdzie auta bywają klepane, składane z kilku i wypełniane betonem. Tłumaczą, czym są strefy zgniotu i dlaczego warto uważać, nawet jeśli samemu jeździ się bezpiecznie.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Spowiedź rzeźbiarza",
+   "summary_1_sentence": "Wstęp z fragmentem o składaniu aut z dwóch i trzech oraz o betonie w Lagunie.",
+   "tags": [
+    "samochody",
+    "beton",
+    "laguna",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Pierwszy samochód za 4 do 10 tysięcy",
+   "summary_1_sentence": "Budżet pierwszego auta i trudność kupienia samochodu bez historii wypadków.",
+   "tags": [
+    "budżet",
+    "pierwsze auto",
+    "używane",
+    "fora"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Strefy zgniotu",
+   "summary_1_sentence": "Dlaczego nowoczesne auta są budowane tak, by przy wypadku się zgniatać, i co robią z nimi panowie Mietkowie.",
+   "tags": [
+    "strefy zgniotu",
+    "bezpieczeństwo",
+    "naprawa",
+    "fizyka"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Wypadki i rynek",
+   "summary_1_sentence": "Wypadek często zawinia ktoś inny, a na rynku mało jest aut z dobrą historią.",
+   "tags": [
+    "wypadki",
+    "rynek",
+    "kierowcy",
+    "rady"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Polak potrafi (kit na drzwiach)",
+  "Pan Mietek jako majsterkowicz"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 254,
+   "text": "Polak potrafi."
+  }
+ ]
+}

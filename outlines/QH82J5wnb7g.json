@@ -1,0 +1,88 @@
+{
+ "id": "QH82J5wnb7g",
+ "title": "Wirtualna Rzeczywistość - LS #768",
+ "date": "2014-02-05",
+ "duration": 236,
+ "summary": "Prowadzący rozmawiają o przyszłości gamingu z gogli Oculus Rift, o grze rozbrajania bomby z Global Game Jam i o wykorzystaniu wirtualnej rzeczywistości w szkoleniach. Pojawia się też wątek trollowania na Xboksie One i uzależnienia od gier.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro z długopisem",
+   "summary_1_sentence": "Krótki żart wizualny z długopisem i zapowiedź tematu gamingu.",
+   "tags": [
+    "intro",
+    "żarty",
+    "gaming"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Oculus Rift i gra o bombie",
+   "summary_1_sentence": "Omówienie gogli wirtualnej rzeczywistości i gry rozbrajania bomby z Global Game Jam.",
+   "tags": [
+    "oculus rift",
+    "global game jam",
+    "vr",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Życie po to, żeby grać",
+   "summary_1_sentence": "Żartobliwa dyskusja o uzależnieniu od gier i odcięciu od rzeczywistości.",
+   "tags": [
+    "gry",
+    "uzależnienie",
+    "battlefield",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Symulatory i szkolenia",
+   "summary_1_sentence": "Wirtualna rzeczywistość może się przydać pilotom i kierowcom, a technologie zaczyna testować wojsko.",
+   "tags": [
+    "symulatory",
+    "piloci",
+    "wojsko",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Trollowanie na Xboksie One",
+   "summary_1_sentence": "Użytkownik nazwał się jak komenda głosowa, która wyrzucała graczy do menu głównego.",
+   "tags": [
+    "xbox one",
+    "kinect",
+    "troll",
+    "call of duty"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Czy w ogóle warto grać",
+   "summary_1_sentence": "Włodek żartuje o usuwaniu konta, a prowadzący zapowiadają odcinek do kina o Zniewolonym.",
+   "tags": [
+    "gry",
+    "diablo",
+    "zniewolony",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Rodzice wołający na obiad, gdy grasz w gry",
+  "Włodek jako 13-letni gracz"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Przecież życie po to jest, żeby się bawić i grać, powiedział 13-letni Włodek."
+  }
+ ]
+}

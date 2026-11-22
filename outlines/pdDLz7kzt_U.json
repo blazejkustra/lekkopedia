@@ -1,0 +1,124 @@
+{
+ "id": "pdDLz7kzt_U",
+ "title": "Szczęsny w BARCELONIE!",
+ "date": "2024-09-30",
+ "duration": 809,
+ "summary": "Prowadzący zaczynają od wiadomości o Wojciechu Szczęsnym w Barcelonie i żartów o jego emeryturze. Polecają książkę Sama Harrisa, rozmawiają o maratonie Karola i komentują wypowiedź Jacka Żakowskiego o zarządzaniu powodzią. Na koniec omawiają wpisy o pagerach Hezbollahu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Szczęsny w Barcelonie",
+   "summary_1_sentence": "Szczęsny przechodzi do Barcelony po krótkiej emeryturze, a prowadzący żartują z szluga i dojazdów.",
+   "tags": [
+    "szczęsny",
+    "barcelona",
+    "piłka",
+    "emerytura"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Nowe studio i brak flagi",
+   "summary_1_sentence": "Pokazują zmiany w studiu i znów pytają, dlaczego nie ma flagi.",
+   "tags": [
+    "studio",
+    "flaga",
+    "półka"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Książka Sama Harrisa",
+   "summary_1_sentence": "Włodek poleca książkę, Karol ma zastrzeżenia do poglądów autora o Izraelu.",
+   "tags": [
+    "sam harris",
+    "książka",
+    "religia",
+    "izrael"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Lewandowski i reprezentacja",
+   "summary_1_sentence": "Rozmawiają o roli Roberta Lewandowskiego i o braku liderów w kadrze.",
+   "tags": [
+    "lewandowski",
+    "reprezentacja",
+    "lider",
+    "kapitan"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Maraton warszawski",
+   "summary_1_sentence": "Karol szacuje swój czas na maratonie tuż przed startem.",
+   "tags": [
+    "maraton",
+    "bieganie",
+    "czas",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 422,
+   "title": "Żakowski i powódź",
+   "summary_1_sentence": "Komentują słowa Jacka Żakowskiego o Tusku i usunięty wpis TVP Info.",
+   "tags": [
+    "żakowski",
+    "tusk",
+    "powódź",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 666,
+   "title": "Giertych, Michalik i metody krytyki",
+   "summary_1_sentence": "Dyskutują o tym, czy krytyka własnego obozu bywa piętnowana.",
+   "tags": [
+    "giertych",
+    "michalik",
+    "krytyka",
+    "komentariat"
+   ]
+  },
+  {
+   "start_seconds": 745,
+   "title": "Pagery Hezbollahu",
+   "summary_1_sentence": "Komentują wpis Tomasza Lisa o atakach na pagery i krótkofalówki.",
+   "tags": [
+    "tomasz lis",
+    "hezbollah",
+    "pagery",
+    "twitter"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Wojciech Szczęsny",
+  "Fabrizio Romano",
+  "Robert Lewandowski",
+  "Sam Harris",
+  "Jacek Żakowski",
+  "Donald Tusk",
+  "Roman Giertych",
+  "Eliza Michalik",
+  "Tomasz Lis"
+ ],
+ "running_jokes": [
+  "Dlaczego w studiu nie ma żadnej flagi",
+  "Wojtek Szczęsny i szlug",
+  "Głosowanie na Giertycha, bo kocha nasz kraj"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Miesiąc temu poszedł na emeryturę, ledwie jednego szluga zapalił, już halo."
+  },
+  {
+   "start_seconds": 442,
+   "text": "Prognozy nie są przesadnie alarmujące."
+  }
+ ]
+}

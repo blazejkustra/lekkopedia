@@ -1,0 +1,161 @@
+{
+ "id": "pW2A_IRxFs4",
+ "title": "Ta debata nie była ustawiona",
+ "date": "2024-06-10",
+ "duration": 800,
+ "summary": "Zdalne wydanie, w którym Karol łączy się z Nowego Jorku, a Włodek zostaje w Polsce po wyborach do europarlamentu. Prowadzący komentują debatę w TVP, tabelkę Demagoga o gościach w mediach, spór wokół debaty Stanowskiego, Euro 2024 i Michała Probierza porównywanego do Guardioli. Na koniec wracają do kwestii angielskiego u europosłów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wydanie zdalne z Nowego Jorku",
+   "summary_1_sentence": "Karol łączy się z Nowego Jorku, żartują z internetu w kablu pod oceanem i z historii o ramenowni, gdzie przedstawił się jak Karol Wojtyła.",
+   "tags": [
+    "nowy jork",
+    "wydanie zdalne",
+    "small talk",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Wybory do europarlamentu i debata w TVP",
+   "summary_1_sentence": "Rozmowa o tym, że debata z Borysem Budką wyglądała na ustawioną i nikomu się nie spodobała.",
+   "tags": [
+    "wybory",
+    "europarlament",
+    "debata",
+    "tvp",
+    "budka"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Demagog sprawdza nowe TVP",
+   "summary_1_sentence": "Omawiają tabelkę Demagoga pokazującą, że większość gości w TVP to politycy koalicji rządzącej, oraz proporcje gości w Polsacie, TVN i RMF.",
+   "tags": [
+    "demagog",
+    "tvp",
+    "media",
+    "politycy",
+    "polsat"
+   ]
+  },
+  {
+   "start_seconds": 330,
+   "title": "Debata Stanowskiego i Bartosiaka",
+   "summary_1_sentence": "Zdziwienie wpisem Stanowskiego, który wycofał debatę, bo Bartosiak i tak by go zniszczył.",
+   "tags": [
+    "stanowski",
+    "bartosiak",
+    "debata",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 380,
+   "title": "Robert Janowski i quizy telewizyjne",
+   "summary_1_sentence": "Żartobliwe komentarze do doniesień o powrocie Roberta Janowskiego do Jaka to melodia i do quizu na Polsacie, którego nie rozpoznają ze zdjęć.",
+   "tags": [
+    "janowski",
+    "quiz",
+    "telewizja",
+    "polsat"
+   ]
+  },
+  {
+   "start_seconds": 459,
+   "title": "Iga Świątek, mecz Polska Ukraina i Probierz",
+   "summary_1_sentence": "Włodek przyznaje, że o wynikach sportowych dowiaduje się po czasie, a Karol ogłasza Michała Probierza polskim Pepem Guardiolą.",
+   "tags": [
+    "świątek",
+    "probierz",
+    "reprezentacja",
+    "sport",
+    "guardiola"
+   ]
+  },
+  {
+   "start_seconds": 539,
+   "title": "Mbappé do Realu i żart o Koronie Kielce",
+   "summary_1_sentence": "Włodek zdradza od Sebastiana wiadomość o transferze Mbappé, po czym wymyślają, że przechodzi z Korony Kielce.",
+   "tags": [
+    "mbappé",
+    "real madryt",
+    "transfery",
+    "korona kielce"
+   ]
+  },
+  {
+   "start_seconds": 566,
+   "title": "Lewandowski i grupa Polski na Euro",
+   "summary_1_sentence": "Oburzenie rzekomą wypowiedzią Lewandowskiego, rozważania o grze bez gwiazdy i przegląd grupy z Francją, Holandią i Austrią.",
+   "tags": [
+    "lewandowski",
+    "euro 2024",
+    "reprezentacja",
+    "grupa"
+   ]
+  },
+  {
+   "start_seconds": 729,
+   "title": "Angielski w europarlamencie",
+   "summary_1_sentence": "Komentarz do wypowiedzi Beaty Szydło i dyskusja o tym, że europosłowie powinni mieć choć komunikatywny angielski.",
+   "tags": [
+    "szydło",
+    "europarlament",
+    "angielski",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 782,
+   "title": "Zakończenie: Polska czy Stany",
+   "summary_1_sentence": "Karol zapowiada, że w dniu emisji będzie już w Polsce, i wszyscy żegnają się z widzami.",
+   "tags": [
+    "zakończenie",
+    "powrót",
+    "polska",
+    "stany"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karol Wojtyła",
+  "Borys Budka",
+  "Krzysztof Stanowski",
+  "Bartosiak",
+  "Gawryluk",
+  "Robert Janowski",
+  "Rafał Brzozowski",
+  "Iga Świątek",
+  "Michał Probierz",
+  "Pep Guardiola",
+  "Kylian Mbappé",
+  "Sebastian",
+  "Robert Lewandowski",
+  "Marek Papszun",
+  "Beata Szydło"
+ ],
+ "running_jokes": [
+  "Michał Probierz to tak naprawdę Pep Guardiola",
+  "Mbappé przechodzi do Realu z Korony Kielce",
+  "uśmiechnięta Polska mówiąca po angielsku",
+  "wydanie zdalne dzięki internetowi w kablu pod oceanem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Dwa kraje, jeden kabel, cały internet. Wystarczy przeciąć jeden kabel, żeby odciąć internet w dwóch krajach."
+  },
+  {
+   "start_seconds": 514,
+   "text": "Michał Probierz to jest Pep Guardiola. To jest jeden człowiek tak naprawdę."
+  },
+  {
+   "start_seconds": 566,
+   "text": "Z Korony Kielce do Realu Madryt, takiego transferu jeszcze w historii nie było."
+  }
+ ]
+}

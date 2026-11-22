@@ -1,0 +1,127 @@
+{
+ "id": "VE2Xhxq3mNQ",
+ "title": "Dzisiaj TŁUSTY CZWARTEK",
+ "date": "2026-02-12",
+ "duration": 931,
+ "summary": "Odcinek w tłusty czwartek: pączki, rankingi imion dla dzieci i Marcin Rola. Włodek opowiada o pierwszej klasie w Pendolino, a prowadzący omawiają artykuł o wspólnotowości prawicy i lewicy oraz przejście Grzegorza Sroczyńskiego do Kanału Zero. Całość kończą żartem o Andrzeju Dudzie i Patronite.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Tłusty czwartek i pączki",
+   "summary_1_sentence": "Prowadzący pytają, ile pączków zjedzą i skąd, a w biurze ma się pojawić cała paleta.",
+   "tags": [
+    "tłusty czwartek",
+    "pączki",
+    "cukiernia",
+    "warszawa",
+    "biuro"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "Najpopularniejsze imiona w Polsce",
+   "summary_1_sentence": "Omawiają ranking imion nadawanych dzieciom i żartują z retro tendencji.",
+   "tags": [
+    "imiona",
+    "statystyki",
+    "dzieci",
+    "retro",
+    "chrzest"
+   ]
+  },
+  {
+   "start_seconds": 254,
+   "title": "Marcin Rola i stół na aukcji",
+   "summary_1_sentence": "Czytają o Marcinie Roli z tekstu Frontstory i żartują o stole wystawionym za kilkanaście tysięcy.",
+   "tags": [
+    "marcin rola",
+    "frontstory",
+    "aukcja",
+    "polityka",
+    "korwin"
+   ]
+  },
+  {
+   "start_seconds": 415,
+   "title": "Pendolino w pierwszej klasie",
+   "summary_1_sentence": "Włodek opowiada, jak przypadkiem kupił tańszy bilet w pierwszej klasie i dostał mikro śniadanie.",
+   "tags": [
+    "pendolino",
+    "pkp",
+    "pierwsza klasa",
+    "podróż",
+    "śniadanie"
+   ]
+  },
+  {
+   "start_seconds": 493,
+   "title": "Skrajna prawica i wspólnotowość",
+   "summary_1_sentence": "Rozmowa o artykule Agnieszki Pasieki wyjaśniającym, dlaczego młodzi ciążą ku prawicy, oraz o podziale prawo-lewo.",
+   "tags": [
+    "prawica",
+    "lewica",
+    "wspólnota",
+    "młodzi",
+    "pasieka"
+   ]
+  },
+  {
+   "start_seconds": 811,
+   "title": "Sroczyński w Kanale Zero",
+   "summary_1_sentence": "Prowadzący komentują przejście dziennikarza z Tok FM do Kanału Zero i kwestię jego pozycjonowania.",
+   "tags": [
+    "kanał zero",
+    "sroczyński",
+    "tok fm",
+    "dziennikarstwo",
+    "symetryzm"
+   ]
+  },
+  {
+   "start_seconds": 913,
+   "title": "Duda i Patronite",
+   "summary_1_sentence": "Na koniec żart, że Patronite odróżnia program od byłego prezydenta, i pożegnanie.",
+   "tags": [
+    "duda",
+    "patronite",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Magda Gessler",
+  "Marcin Rola",
+  "Janusz Korwin-Mikke",
+  "Agnieszka Pasieka",
+  "Maciej Okraszewski",
+  "Grzegorz Sroczyński",
+  "Grzegorz Braun",
+  "Donald Tusk",
+  "Andrzej Duda",
+  "Marta"
+ ],
+ "running_jokes": [
+  "Krakowska bieda",
+  "Mój drogi, mój drogi",
+  "Pani Wiesia i jej pączki",
+  "Wymyślony Liam z prywatnego liceum",
+  "Kanał Zero i jego dziennikarze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 175,
+   "text": "Kraków miasto królów i gołębi."
+  },
+  {
+   "start_seconds": 440,
+   "text": "Pierwsza klasa. Siup. Glamour."
+  },
+  {
+   "start_seconds": 913,
+   "text": "Patronite to jedyne, co nas różni od bycia byłym prezydentem Polski."
+  }
+ ]
+}

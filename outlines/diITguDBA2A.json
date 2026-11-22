@@ -1,0 +1,83 @@
+{
+ "id": "diITguDBA2A",
+ "title": "Pomysł na przekręt - Lekko Stronniczy #1090",
+ "date": "2019-12-06",
+ "duration": 546,
+ "summary": "Włodek proponuje Karolowi plan zarobku na kartach kredytowych bez pokrycia i zakupach w samolotach, a potem prowadzący komentują prawdziwą historię trójki Polaków, którzy w ten sposób wydali 150 tysięcy złotych. Pod koniec czytają mail widza, któremu program pomaga zasypiać razem z córką.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i rekwizyty",
+   "summary_1_sentence": "Odcinek zaczyna się od wygłupów ze statywem i rękawiczkami.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Pomysł na przekręt",
+   "summary_1_sentence": "Włodek przedstawia plan zarabiania na kartach bez pokrycia i lotach między Krakowem a Astaną.",
+   "tags": [
+    "przekręt",
+    "karty kredytowe",
+    "loty",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Trójka Polaków i zakupy w samolotach",
+   "summary_1_sentence": "Omówienie prawdziwej sprawy trójki Polaków, którzy przez dwa lata robili zakupy na pokładach samolotów kartami bez pokrycia.",
+   "tags": [
+    "wiadomości",
+    "karty",
+    "samoloty",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Dlaczego to trwało dwa lata",
+   "summary_1_sentence": "Prowadzący zastanawiają się, jak oszuści mogli działać tak długo i kto ich w końcu zgłosił.",
+   "tags": [
+    "policja",
+    "lotnisko",
+    "analiza",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 306,
+   "title": "Mail Michała o podcastach",
+   "summary_1_sentence": "Widz opisuje, że puszcza córce rozmowy Karola na dobranoc i że jej to pomaga zasypiać.",
+   "tags": [
+    "mail",
+    "widzowie",
+    "podcast",
+    "dzieci"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michał",
+  "Prokop"
+ ],
+ "running_jokes": [
+  "Plan zarobienia pieniędzy na przekręcie z kartami",
+  "Loty z Krakowa do Astany"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Mam taki pomysł, żeby zarobić."
+  },
+  {
+   "start_seconds": 421,
+   "text": "Dziecko mi przy tym zasypia."
+  }
+ ]
+}

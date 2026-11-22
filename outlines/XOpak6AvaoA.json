@@ -1,0 +1,125 @@
+{
+ "id": "XOpak6AvaoA",
+ "title": "Czy karma istnieje i czy karma wraca?",
+ "date": "2024-03-13",
+ "duration": 903,
+ "summary": "Odcinek zaczyna się od luźnych żartów, a potem prowadzący komentują film o karmie, który wraca do złodzieja whisky. Dalej są Napoleon Ridleya Scotta kontra Kubrick, zbiórka dla dzieci z DMD, Nikon kupujący Red, Linux, koń w bloku i wspomnienia z wiejskiego domku w Portugalii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Luźny początek i spodnie",
+   "summary_1_sentence": "Prowadzący żartują i sprawdzają, czy spodnie to Wizer czy inna marka, zanim zaczną odcinek.",
+   "tags": [
+    "intro",
+    "żarty",
+    "ubrania",
+    "kamera"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Karma wraca",
+   "summary_1_sentence": "Karol pokazuje film z polskim złodziejem, któremu nie poszło z kradzieżą butelek, i prowadzący rozważają, czy karma istnieje.",
+   "tags": [
+    "karma",
+    "kradzież",
+    "film",
+    "przestępczość"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Napoleon, Kubrick i filmy do samolotu",
+   "summary_1_sentence": "Karol tłumaczy, dlaczego nie obejrzał Napoleona Ridleya Scotta i poleca Barry'ego Lyndona Kubricka, a rozmowa schodzi na filmy do samolotu i American Fiction.",
+   "tags": [
+    "film",
+    "napoleon",
+    "kubrick",
+    "ridley scott",
+    "american fiction"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Zbiórka dla dzieci z DMD",
+   "summary_1_sentence": "Prowadzący zachęcają do wsparcia zbiórki na terapię genową dla dzieci z dystrofią mięśniową Duchenne'a na siepomaga.pl.",
+   "tags": [
+    "zbiórka",
+    "dmd",
+    "siepomaga",
+    "charytatywne"
+   ]
+  },
+  {
+   "start_seconds": 339,
+   "title": "Nikon kupuje Reda",
+   "summary_1_sentence": "Prowadzący komentują przejęcie producenta kamer filmowych Red przez Nikona i wspominają telefon Reda.",
+   "tags": [
+    "nikon",
+    "red",
+    "kamery",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 441,
+   "title": "Linux i Unix",
+   "summary_1_sentence": "Rozmowa o tym, czym jest Linux, czy macOS to Linux, i o instalowaniu sterowników jako pasji faceta.",
+   "tags": [
+    "linux",
+    "unix",
+    "it",
+    "systemy operacyjne"
+   ]
+  },
+  {
+   "start_seconds": 630,
+   "title": "Koń w bloku w Wejherowie",
+   "summary_1_sentence": "Prowadzący czytają policyjną relację o 19-latku, który próbował wprowadzić klacz na klatkę schodową.",
+   "tags": [
+    "koń",
+    "policja",
+    "wejherowo",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 736,
+   "title": "Życie na wsi w Portugalii",
+   "summary_1_sentence": "Wspomnienia z wiejskiego domku z kurami zamieniają się w spór o to, kto sprząta kurnik.",
+   "tags": [
+    "wieś",
+    "portugalia",
+    "kury",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ridley Scott",
+  "Stanley Kubrick",
+  "Jeffrey Wright"
+ ],
+ "running_jokes": [
+  "Włodek jako swój własny chłopak",
+  "Karol jako intelektualista (ja, kropka, intelektualista)",
+  "Pozdrowienia dla braci informatycznej",
+  "Kury żyją w syfie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 159,
+   "text": "Najlepszym filmem o Napoleonie nadal jest film Kubricka i nazywa się Barry Lyndon."
+  },
+  {
+   "start_seconds": 499,
+   "text": "Każdy ma jakichś swoich chłopaków. Ja jestem swoim chłopakiem."
+  },
+  {
+   "start_seconds": 577,
+   "text": "Linux ciągle daje ci tyle powodów, że coś nie działa. To jest jak zakup Alfy Romeo, tylko że sam naprawiasz."
+  }
+ ]
+}

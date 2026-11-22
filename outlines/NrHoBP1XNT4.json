@@ -1,0 +1,93 @@
+{
+ "id": "NrHoBP1XNT4",
+ "title": "Flappy Bird - LS #771",
+ "date": "2014-02-10",
+ "duration": 268,
+ "summary": "Prowadzący omawiają kolejne wpadki w Soczi, w tym brakujące piąte koło olimpijskie, a potem Flappy Bird, grę, którą jej twórca sam wycofał ze sklepu. Opowiadają też o telefonach z zainstalowaną grą sprzedawanych na eBayu.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Intro i Flappy Bird",
+   "summary_1_sentence": "Karol i Włodek grają we Flappy Bird i zapowiadają odcinek o grze.",
+   "tags": [
+    "flappy bird",
+    "intro",
+    "gry mobilne"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Piąte koło w Soczi",
+   "summary_1_sentence": "Prowadzący żartują z wpadki na ceremonii otwarcia oraz z plotek o losie technika.",
+   "tags": [
+    "soczi",
+    "piąte koło",
+    "plotki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Numer telefonu na kasku",
+   "summary_1_sentence": "Snowboardzista napisał numer telefonu na kasku i podobno dostawał tyle wiadomości, że padł mu iPhone.",
+   "tags": [
+    "snowboard",
+    "numer telefonu",
+    "iphone",
+    "sms"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Czym jest Flappy Bird",
+   "summary_1_sentence": "Gra polega na klikaniu w ekran, żeby ptaszek przelatywał między rurami, a jej autor wycofał ją z App Store.",
+   "tags": [
+    "flappy bird",
+    "dong nguyen",
+    "app store",
+    "nintendo"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Telefony z Flappy Birdem na eBayu",
+   "summary_1_sentence": "Telefony z zainstalowaną grą są wystawiane za tysiące dolarów, a żartobliwie Włodek próbuje sprzedać swój.",
+   "tags": [
+    "ebay",
+    "telefony",
+    "sprzedaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Prowadzący żegnają się, a Karol wciąż próbuje pobić rekord w grze.",
+   "tags": [
+    "outro",
+    "dwa w jednym",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Dong Nguyen",
+  "Mariusz Max Kolonko"
+ ],
+ "running_jokes": [
+  "Włodek próbuje sprzedać swój telefon z Flappy Birdem",
+  "To, co jest w internecie, to zawsze prawda"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 4,
+   "text": "Ta gra musi być dobra. Jest tak dobra, że ją usunęli."
+  },
+  {
+   "start_seconds": 57,
+   "text": "Pamiętajcie, to co się pojawi w internecie, to zawsze jest prawda."
+  }
+ ]
+}

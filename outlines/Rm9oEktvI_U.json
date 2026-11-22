@@ -1,0 +1,100 @@
+{
+ "id": "Rm9oEktvI_U",
+ "title": "Ronaldo Cipaldo - LS #187",
+ "date": "2011-11-15",
+ "duration": 349,
+ "summary": "Wtorkowy odcinek o Silvio Berlusconim, dystansie do siebie w polityce i o Cristiano Ronaldo, jego narzeczonej i pierścionku. Prowadzący komentują też komentarze widzów i symulację fauli piłkarza.",
+ "topics": [
+  {
+   "start_seconds": 17,
+   "title": "Powitanie i Gadu-Gadu",
+   "summary_1_sentence": "Wstęp z żartem o kamieniu i pani Kasią z grupą o kończeniu rozmów na Gadu-Gadu.",
+   "tags": [
+    "powitanie",
+    "pani kasia",
+    "Gadu-Gadu",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 44,
+   "title": "Silvio Berlusconi",
+   "summary_1_sentence": "Omawiają Berlusconiego jako polityka z poczuciem humoru i bunga bunga.",
+   "tags": [
+    "Berlusconi",
+    "Włochy",
+    "polityka",
+    "bunga bunga"
+   ]
+  },
+  {
+   "start_seconds": 94,
+   "title": "Dystans do siebie w Polsce",
+   "summary_1_sentence": "Rozważają, czemu w Polsce ludzie nie mają dystansu, i czytają złośliwe komentarze widzów.",
+   "tags": [
+    "dystans",
+    "komentarze",
+    "politycy",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 146,
+   "title": "Berlusconi i Obama",
+   "summary_1_sentence": "Żarty o słowach Berlusconiego o Obamie i wycieku jego rozmowy telefonicznej.",
+   "tags": [
+    "Berlusconi",
+    "Obama",
+    "wyciek",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 200,
+   "title": "Skecz o Romanie i marihuanie",
+   "summary_1_sentence": "Skecz o dilerze niezadowolonym z pomysłu legalizacji marihuany.",
+   "tags": [
+    "skecz",
+    "Palikot",
+    "legalizacja",
+    "diler"
+   ]
+  },
+  {
+   "start_seconds": 227,
+   "title": "Cristiano Ronaldo",
+   "summary_1_sentence": "Pierścionek za 100 tysięcy dla narzeczonej, tygodniówka i udawanie fauli.",
+   "tags": [
+    "Ronaldo",
+    "pierścionek",
+    "faule",
+    "piłka nożna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Silvio Berlusconi",
+  "Barack Obama",
+  "Michelle Obama",
+  "Cristiano Ronaldo",
+  "Krzysztof Bosak",
+  "Hanka Mostowiak",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Skecze o legalizacji marihuany",
+  "Ronaldo udający faule"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 94,
+   "text": "Dlaczego w innych krajach ludzie mają dystans do siebie, a w Polsce nie?"
+  },
+  {
+   "start_seconds": 304,
+   "text": "Cristiano Ronaldo pod względem udawania fauli jest jeszcze lepszy."
+  }
+ ]
+}

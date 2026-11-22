@@ -1,0 +1,126 @@
+{
+ "id": "FPKdWYqSMAw",
+ "title": "Znał odpowiedzi na wszystkie pytania",
+ "date": "2025-04-28",
+ "duration": 807,
+ "summary": "W studiu pojawia się Nina, córka Włodka, która towarzyszy prowadzącym przy nagraniu. Odcinek dotyczy rekordowego wyniku Artura Baranowskiego w 1 z 10, w którym zabrakło jednego punktu do rekordu, oraz czytania przez Ninę fragmentu książki o Andrzeju Dudzie. Dalej omawiają konwencję Grzegorza Brauna z koronacją w stylu bractwa kurkowego, sondaże i wątki o Obliwionie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nina w studiu",
+   "summary_1_sentence": "Nina przyjeżdża z tatą do Warszawy zobaczyć pracę i ogląda studio, a prowadzący pokazują jej prezenty od widzów.",
+   "tags": [
+    "nina",
+    "studio",
+    "dzieci",
+    "prezenty od widzów"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Śmierć papieża i kondolencje w Kopenhadze",
+   "summary_1_sentence": "Karol opowiada, że w burgerowni w Kopenhadze usłyszał kondolencje z powodu śmierci papieża Franciszka.",
+   "tags": [
+    "papież franciszek",
+    "kopenhaga",
+    "burgery",
+    "kondolencje"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Rekord w 1 z 10",
+   "summary_1_sentence": "Artur zdobywa 802 punkty, o jeden mniej niż rekordowy Artur Baranowski, a prowadzący oglądają przykładowe trudne pytania i sprawdzają się sami.",
+   "tags": [
+    "1 z 10",
+    "teleturniej",
+    "rekord",
+    "artur",
+    "wiedza"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Nina czyta książkę o Dudzie",
+   "summary_1_sentence": "Nina czyta fragment biografii Andrzeja Dudy, a prowadzący chwalą ją i żartują z tematu.",
+   "tags": [
+    "nina",
+    "andrzej duda",
+    "książka",
+    "czytanie"
+   ]
+  },
+  {
+   "start_seconds": 498,
+   "title": "Konwencja Brauna i bractwo kurkowe",
+   "summary_1_sentence": "Komentują nagrania z konwencji, śpiewy i szczerbiec, a także sprowadzają to do żartów o Obliwionie i koronacji na króla.",
+   "tags": [
+    "braun",
+    "bractwo kurkowe",
+    "konwencja",
+    "szczerbiec",
+    "oblivion"
+   ]
+  },
+  {
+   "start_seconds": 634,
+   "title": "Korwin-Mikke, Mentzen i wyścig wyborczy",
+   "summary_1_sentence": "Żartują, że Mentzen nie pokona Trzaskowskiego w drugiej turze, i komentują poparcie Janusza Korwin-Mikkego dla Brauna.",
+   "tags": [
+    "korwin-mikke",
+    "mentzen",
+    "braun",
+    "wybory",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Sondaże i wywiad Nawrockiego",
+   "summary_1_sentence": "Rozmawiają o tym, że Nawrocki dobrze wypadł w wywiadzie, a Trzaskowski traci w sondażach, i dziękują Ninie na koniec.",
+   "tags": [
+    "sondaże",
+    "nawrocki",
+    "trzaskowski",
+    "wywiad",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Nina",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Artur Baranowski",
+  "papież Franciszek",
+  "Andrzej Duda",
+  "Bronisław Komorowski",
+  "Grzegorz Braun",
+  "Janusz Korwin-Mikke",
+  "Sławomir Mentzen",
+  "Rafał Trzaskowski",
+  "Karol Nawrocki",
+  "Luciano Pavarotti",
+  "Radek (wujek Radek)"
+ ],
+ "running_jokes": [
+  "„Tak było. Nie zmyślam.”",
+  "Wujek Radek, który oglądając nagranie narzeka, że kamera skacze",
+  "Obliwion i „Brown's Revenge”",
+  "„W życiu pewne są trzy rzeczy: śmierć, podatki i to, że ktoś nie pokona Trzaskowskiego”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 15,
+   "text": "A to jest ta praca? Pora umierać."
+  },
+  {
+   "start_seconds": 215,
+   "text": "To jest normalnie chodząca encyklopedia."
+  },
+  {
+   "start_seconds": 712,
+   "text": "W życiu pewne są trzy rzeczy. Śmierć, podatki i to, że wielce czcigodny Grzegorz Braun nie pokona Rafała Trzaskowskiego."
+  }
+ ]
+}

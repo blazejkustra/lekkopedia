@@ -1,0 +1,120 @@
+{
+ "id": "ciJrI_49avI",
+ "title": "NIE DOTYKAĆ",
+ "date": "2026-04-13",
+ "duration": 957,
+ "summary": "Odcinek zaczyna się od fryzur i podejrzeń o spalenie papieskiego krzyża na Mokotowie, po czym Włodek narzeka na zapchany iCloud rodziny. Główną częścią jest anegdota o wizycie z Karoliną w krakowskim sklepie z metalowymi koszulkami, gdzie właściciel zabronił dotykania towaru, oraz przegląd opinii o nim w Google.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Długie włosy",
+   "summary_1_sentence": "Karol rozważa ścięcie włosów, a prowadzący żartują, kto mógłby go zatrzymać na ulicy.",
+   "tags": [
+    "włosy",
+    "fryzjer",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Spalony krzyż papieski na Mokotowie",
+   "summary_1_sentence": "Prowadzący żartują z Radka, montażysty z Mokotowa, w kontekście pożaru krzyża i komentują wersję policji o zniczach.",
+   "tags": [
+    "krzyż",
+    "pożar",
+    "mokotów",
+    "macierewicz",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "iCloud Apple Family",
+   "summary_1_sentence": "Karol skarży się, że wspólny iCloud z żoną jest zapchany zdjęciami, a Karolina nie aktualizuje telefonu ani nie zamyka zakładek.",
+   "tags": [
+    "icloud",
+    "apple",
+    "żona",
+    "zdjęcia",
+    "aktualizacje"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Igor i Seweryn Krajewski",
+   "summary_1_sentence": "Rozmowa o strzyżeniu Igora przechodzi w pomyłkę Andrzeja Seweryna z Sewerynem Krajewskim z Czerwonych Gitar.",
+   "tags": [
+    "igor",
+    "seweryn krajewski",
+    "czerwone gitary",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 474,
+   "title": "Metal Shop na Grodzkiej w Krakowie",
+   "summary_1_sentence": "Karol opowiada, jak właściciel krakowskiego sklepu z koszulkami metalowymi agresywnie zabronił Karolinie dotykać wieszaków.",
+   "tags": [
+    "kraków",
+    "metal shop",
+    "anegdota",
+    "koszulki",
+    "obsługa klienta"
+   ]
+  },
+  {
+   "start_seconds": 628,
+   "title": "Opinie o sklepie w Google",
+   "summary_1_sentence": "Prowadzący czytają negatywne i pozytywne opinie o właścicielu i spierają się, czy jego zasady są uzasadnione.",
+   "tags": [
+    "opinie",
+    "google",
+    "właściciel",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 887,
+   "title": "Napis „nie dotykać” i podsumowanie",
+   "summary_1_sentence": "Dyskusja, czy w sklepie wisiały wystarczająco widoczne kartki, i zakończenie odcinka sentymentem do sklepu.",
+   "tags": [
+    "napis",
+    "sklep",
+    "sentyment",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Radek",
+  "Igor",
+  "Antoni Macierewicz",
+  "Jan Paweł II",
+  "Seweryn Krajewski",
+  "Andrzej Seweryn",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Radek jako podejrzany o podpalenie krzyża",
+  "„Nigdy do niczego się nie przyznawaj”",
+  "Żarty z „dźwigania krzyża” żony",
+  "Odcinek zakończony „Czyli spalone krzyże i metal shop idealnie w jednym odcinku”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 366,
+   "text": "Każdy z nich dźwiga swój krzyż."
+  },
+  {
+   "start_seconds": 560,
+   "text": "Pan nam to szybko, bardzo agresywnie wytłumaczył, że przychodzą tu z tymi łapami po tych koszulkach."
+  },
+  {
+   "start_seconds": 704,
+   "text": "My też musimy mieć jakieś takie hasło. Przypadkiem utrzymaliśmy się na YouTubie, będąc miłymi."
+  }
+ ]
+}

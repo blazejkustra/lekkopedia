@@ -1,0 +1,118 @@
+{
+ "id": "C_QP9YLCIEc",
+ "title": "SEJM. Nasza recenzja. - Lekko Stronniczy #1171",
+ "date": "2020-03-30",
+ "duration": 653,
+ "summary": "Prowadzący recenzują pierwsze zdalne posiedzenie Sejmu, komentując problemy z logowaniem, wypowiedzi Krzysztofa Bosaka i wybory korespondencyjne. W tle pojawiają się porównania pracy posłów do ich własnych spotkań, dyskusja o maseczkach i wiadomość widza o relacji Włodka i Karola.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "Wstęp i maile od widzów",
+   "summary_1_sentence": "Odcinek zaczyna się luźną rozmową i mailem od autorki, która pisze o kradzieży wizerunku.",
+   "tags": [
+    "wstęp",
+    "mail",
+    "widzowie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Pytania o internet i zasięgi",
+   "summary_1_sentence": "Rozmawiają o popularności w internecie i o tym, co z niej wynika.",
+   "tags": [
+    "internet",
+    "popularność",
+    "gadanie",
+    "dygresje"
+   ]
+  },
+  {
+   "start_seconds": 199,
+   "title": "Kłótnie w Sejmie",
+   "summary_1_sentence": "Zastanawiają się, dlaczego w Sejmie więcej czasu zajmują przepychanki niż temat posiedzenia.",
+   "tags": [
+    "sejm",
+    "kłótnie",
+    "politycy",
+    "meritum"
+   ]
+  },
+  {
+   "start_seconds": 277,
+   "title": "Pierwsze zdalne posiedzenie Sejmu",
+   "summary_1_sentence": "Opisują problemy z logowaniem, w tym historię Krzysztofa Bosaka i trudności Rafała Trzaskowskiego jako rzekomego posła.",
+   "tags": [
+    "sejm",
+    "zdalne posiedzenie",
+    "bosak",
+    "logowanie"
+   ]
+  },
+  {
+   "start_seconds": 355,
+   "title": "Zasady spotkań i produktywność",
+   "summary_1_sentence": "Porównują pracę Sejmu ze spotkaniami w swoich firmach, gdzie najpierw ustala się cel spotkania.",
+   "tags": [
+    "spotkania",
+    "produktywność",
+    "sejm",
+    "firma"
+   ]
+  },
+  {
+   "start_seconds": 410,
+   "title": "Wybory korespondencyjne",
+   "summary_1_sentence": "Żartują o planowanych wyborach korespondencyjnych i o tym, że politycy zawsze chcą wygrać wybory.",
+   "tags": [
+    "wybory",
+    "korespondencyjne",
+    "10 maja",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 487,
+   "title": "Maseczki i rękawiczki posłów",
+   "summary_1_sentence": "Chwalą posłów za rękawiczki i maseczki, przypominając, by nie dotykać twarzy.",
+   "tags": [
+    "maseczki",
+    "rękawiczki",
+    "posłowie",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 540,
+   "title": "Co zrobiłby Bosak przy ataku nuklearnym",
+   "summary_1_sentence": "Zadają pytanie, co zrobiłby Krzysztof Bosak, gdyby wiedział o zbliżającej się głowicy, i kończą refleksją o ostatnim pokoleniu.",
+   "tags": [
+    "bosak",
+    "apokalipsa",
+    "refleksja",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Bosak",
+  "Rafał Trzaskowski",
+  "Martin",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Włodek jako Wołodymyr Markiewicz na liście wyborców",
+  "Żarty o oglądalności Sejmu i ŁS-a"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 383,
+   "text": "W polityce chodzi o jedno, zawsze jedno i to samo: żeby wygrać wybory, koniec kropka."
+  },
+  {
+   "start_seconds": 593,
+   "text": "Jesteś jedną kropką na mapie."
+  }
+ ]
+}

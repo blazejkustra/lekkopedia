@@ -1,0 +1,147 @@
+{
+ "id": "ELah4aRkgqg",
+ "title": "Nieznana historia najmłodszego polskiego milionera - Lekko Stronniczy 1883",
+ "date": "2022-12-21",
+ "duration": 886,
+ "summary": "Poważniejszy odcinek poświęcony artykułowi z Polityki o Piotrze Kaszubskim, byłym najmłodszym polskim milionerze znanym z żelu White Time. Prowadzący streszczają jego wersję wydarzeń, zastanawiają się nad brakiem drugiej strony w tekście i porównują sprawę do historii Optimusa. Na końcu komentują niszczenie dokumentów w śląskim sejmiku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Artykuł Polityki o Piotrze Kaszubskim",
+   "summary_1_sentence": "Karol przedstawia artykuł Wioletty Krasnowskiej z 10 grudnia o Piotrze Kaszubskim i drukuje go dla Włodka.",
+   "tags": [
+    "polityka",
+    "kaszubski",
+    "dziennikarstwo",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "White Time i pierwsze zarzuty",
+   "summary_1_sentence": "Wspominają firmę, żel do wybielania zębów, śniadaniówki i zarzuty o niebezpieczne produkty.",
+   "tags": [
+    "white time",
+    "biznes",
+    "żel",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Porównanie z Optimusem",
+   "summary_1_sentence": "Historię Kaszubskiego zestawiono z losami Romana Kluski i jego firmy.",
+   "tags": [
+    "optimus",
+    "kluska",
+    "biznes",
+    "urzędy"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Areszt, Austria i ekstradycja",
+   "summary_1_sentence": "Streszczenie sprawy: zarzuty, wyjazd do Austrii, areszt w Polsce i relacja matki Kaszubskiego.",
+   "tags": [
+    "areszt",
+    "prokuratura",
+    "austria",
+    "sprawa karna"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Strasburg i odszkodowanie",
+   "summary_1_sentence": "Po wyroku w Strasburgu Kaszubski domaga się 24 milionów złotych odszkodowania od państwa.",
+   "tags": [
+    "strasburg",
+    "odszkodowanie",
+    "wyrok",
+    "państwo"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Opinie prowadzących",
+   "summary_1_sentence": "Karol i Włodek rozważają, ile zaufania zasługuje na Kaszubski i kto powinien odpowiadać za błędy prokuratorów.",
+   "tags": [
+    "opinie",
+    "zaufanie",
+    "prokuratura",
+    "odpowiedzialność"
+   ]
+  },
+  {
+   "start_seconds": 521,
+   "title": "Brak drugiej strony w tekście",
+   "summary_1_sentence": "Krytyka artykułu, w którym zabrakło głosu prokuratury i weryfikacji faktów.",
+   "tags": [
+    "dziennikarstwo",
+    "weryfikacja",
+    "prokuratura",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 678,
+   "title": "PiS na Śląsku i worki z dokumentami",
+   "summary_1_sentence": "Rozmowa o zmianie władzy w śląskim sejmiku i o znalezionych workach z zniszczonymi dokumentami.",
+   "tags": [
+    "śląsk",
+    "pis",
+    "sejmik",
+    "dokumenty"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Komentarz i scena filmowa",
+   "summary_1_sentence": "Prowadzący komentują palenie dokumentów, a potem oglądają fragment filmu z udziałem Pazury.",
+   "tags": [
+    "film",
+    "pazura",
+    "humor",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 864,
+   "title": "Zakończenie i komisja śledcza",
+   "summary_1_sentence": "Prowadzący żartobliwie tęsknią za dobrą komisją śledczą transmitowaną w telewizji i żegnają widzów.",
+   "tags": [
+    "komisja śledcza",
+    "telewizja",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Piotr Kaszubski",
+  "Wioletta Krasnowska",
+  "Roman Kluska",
+  "Jakub Chełstowski",
+  "Łopatka",
+  "Pazura"
+ ],
+ "running_jokes": [
+  "Kaszubski jako \"najmłodszy polski milioner\" z pasków telewizyjnych",
+  "komentarze, że ktoś \"uwiesił się\" na przedsiębiorcy",
+  "Jezus Maria jako reakcja na wydarzenia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 442,
+   "text": "Nie ma dymu bez ognia, tak sobie myślę."
+  },
+  {
+   "start_seconds": 494,
+   "text": "Nie chcę płacić z moich podatków odszkodowania za jakiś dwóch typów, którzy się na kimś uwiesili."
+  },
+  {
+   "start_seconds": 864,
+   "text": "Brakuje nam jakiejś dobrej komisji śledczej transmitowanej w telewizji."
+  }
+ ]
+}

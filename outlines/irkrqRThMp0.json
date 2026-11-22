@@ -1,0 +1,103 @@
+{
+ "id": "irkrqRThMp0",
+ "title": "Carpooling - LS #898",
+ "date": "2014-08-06",
+ "duration": 430,
+ "summary": "Odcinek o carpoolingu i BlaBlaCar, zainspirowany spadkiem liczby pasażerów PKP Intercity. Prowadzący wymieniają żarty o dzieleniu paliwa, bezpieczeństwie podróży i rozmowach z pasażerami, a na koniec przypominają o zbieraniu fragmentów na 900. odcinek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Jedz jabłka",
+   "summary_1_sentence": "Krótki gag na otwarcie odcinka.",
+   "tags": [
+    "jabłka",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "PKP Intercity traci pasażerów",
+   "summary_1_sentence": "Intercity straciło 20 proc. pasażerów, a Karol opowiada o dziwnej podróży w Warsie.",
+   "tags": [
+    "pkp",
+    "intercity",
+    "pociąg"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Jak działa carpooling",
+   "summary_1_sentence": "Prowadzący tłumaczą ideę wspólnych przejazdów i żartują o dzieleniu paliwa.",
+   "tags": [
+    "blablacar",
+    "carpooling",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Bezpieczeństwo i miejskie legendy",
+   "summary_1_sentence": "Pytanie o ryzyko podróży z nieznajomym i miejskie opowieści o kierowcach skręcających do lasu.",
+   "tags": [
+    "bezpieczeństwo",
+    "urban stories",
+    "kierowca"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Program Karola na YouTubie",
+   "summary_1_sentence": "Karol zaczyna pokazywać laptopa z własnym programem.",
+   "tags": [
+    "youtube",
+    "program",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Rozmowy z pasażerami i Silent Disco",
+   "summary_1_sentence": "Włodek opowiada o swoich podróżach i wymyśla słuchawki z dwoma kanałami muzyki.",
+   "tags": [
+    "pasażerowie",
+    "muzyka",
+    "silent disco"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Apel o fragmenty",
+   "summary_1_sentence": "Prowadzący po raz kolejny proszą widzów o nadsyłanie ulubionych momentów do odcinka specjalnego.",
+   "tags": [
+    "900 odcinek",
+    "best of",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Adrian",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Jedz jabłka",
+  "Dzielenie paliwa w wiaderkach i wybór stacji",
+  "Silent Disco z szlagierami i techno"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 57,
+   "text": "PKP Intercity straciło w pierwszej połowie roku 2 miliony 800 tysięcy pasażerów."
+  },
+  {
+   "start_seconds": 337,
+   "text": "Wszyscy dostaliby słuchawki, na pierwszym kanale byłyby polskie szlagiery, a na drugim techno."
+  },
+  {
+   "start_seconds": 296,
+   "text": "Zacząłem kręcić swój program na YouTubie, może byś zerknął."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "8oVIkFH2xVc",
+ "title": "Uśmiech Andrzeja Grabowskiego",
+ "date": "2024-09-12",
+ "duration": 767,
+ "summary": "Odcinek zaczyna się historią barana, którego kobieta wzięła do pociągu, oraz żartami o Szepietowie. Potem prowadzący oglądają Andrzeja Grabowskiego w śniadaniówce Halo to Polsat i odgrywają wywiad z nim. W drugiej części Karol i Włodek droczą się o tajemnicy nowego programu telewizyjnego, dzwoniąc do Karoliny.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Baran w pociągu",
+   "summary_1_sentence": "Opowieść o kobiecie z psem i baranem w pierwszej klasie, którą konduktorka wyprosiła w Szepietowie.",
+   "tags": [
+    "baran",
+    "pociąg",
+    "pkp",
+    "szepietowo"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Szepietowo i Dino",
+   "summary_1_sentence": "Żarty o tym, co jest w Szepietowie, i szukanie miejscowości na mapie.",
+   "tags": [
+    "szepietowo",
+    "dino",
+    "mapa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Regulamin przewozu zwierząt",
+   "summary_1_sentence": "Omawiają, czy konduktor miał prawo wyprosić właścicielkę zwierzęcia, które brudziło.",
+   "tags": [
+    "regulamin",
+    "zwierzęta",
+    "konduktor",
+    "pociąg"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Andrzej Grabowski w Halo to Polsat",
+   "summary_1_sentence": "Oglądają Grabowskiego w kolorowej śniadaniówce i komentują prowadzących oraz serial Malanowski.",
+   "tags": [
+    "andrzej grabowski",
+    "halo to polsat",
+    "śniadaniówka",
+    "serial"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Parodia wywiadu z Grabowskim",
+   "summary_1_sentence": "Karol i Włodek odgrywają wywiad, w którym gość nie wie nic o swojej roli.",
+   "tags": [
+    "parodia",
+    "wywiad",
+    "grabowski",
+    "improwizacja"
+   ]
+  },
+  {
+   "start_seconds": 454,
+   "title": "Radom i nowy program",
+   "summary_1_sentence": "Włodek wspomina o swojej gościnnej roli w Radomiu i dopytuje o termin nowego programu.",
+   "tags": [
+    "radom",
+    "event",
+    "program",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 526,
+   "title": "Tajemnica nowego programu i telefon do Karoliny",
+   "summary_1_sentence": "Prowadzący dzwonią do Karoliny i udają, że nie mogą zdradzić szczegółów nowego programu.",
+   "tags": [
+    "telefon",
+    "karolina",
+    "niespodzianka",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 690,
+   "title": "Zakończenie i Krystal",
+   "summary_1_sentence": "Pożegnanie widzów i przedstawienie lamy Krystal jako lekko stronniczej lamy.",
+   "tags": [
+    "zakończenie",
+    "krystal",
+    "lama",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Andrzej Grabowski",
+  "Maciej Kurzajewski",
+  "Anna Maria Sieklucka",
+  "Karolina",
+  "Kamil",
+  "Krystal"
+ ],
+ "running_jokes": [
+  "Szepietowo i 40 minut przed Białymstokiem",
+  "Gdybym ja wiedział, to bym powiedział",
+  "Tajemnica nowego programu telewizyjnego",
+  "Lama Krystal jako członkini ekipy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 76,
+   "text": "Szepietowo jest około 40 minut przed Białymstokiem."
+  },
+  {
+   "start_seconds": 238,
+   "text": "Ja się utożsamiam z panem Andrzejem Grabowskim."
+  },
+  {
+   "start_seconds": 506,
+   "text": "Gdybym ja wiedział, to bym powiedział."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "fHF4p9ueVHA",
+ "title": "Reggae - LS #381",
+ "date": "2012-08-13",
+ "duration": 410,
+ "summary": "Odcinek zaczyna się od żartów o Espumisanie rozdawanym w kinach i o głupich słowach. Potem prowadzący wspominają festiwalowe koncerty, rozmawiają o polskich donosach na sąsiadów oraz o tym, że ludzi cieszy cudze nieszczęście bardziej niż własne szczęście.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Espumisan i głupie słowa",
+   "summary_1_sentence": "Żartują o środku na wzdęcia i o pomyśle słownika głupich wyrazów.",
+   "tags": [
+    "espumisan",
+    "słowa",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Koncerty i tabletki w kinie",
+   "summary_1_sentence": "Opowiadają o koncercie The Killers i o kinie, w którym rozdawano tabletki Espumisanu.",
+   "tags": [
+    "the killers",
+    "koncert",
+    "kino",
+    "espumisan"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Koncert Placebo i marihuana",
+   "summary_1_sentence": "Włodek broni koncertu zespołu, którego nie lubi, i żartuje o dymie marihuany układającym się w portret Boba Marleya.",
+   "tags": [
+    "placebo",
+    "marihuana",
+    "bob marley",
+    "koncert"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Polska i donosy na sąsiadów",
+   "summary_1_sentence": "Po pochwałach Polski i jej historii przechodzą do rosnącej liczby donosów na sąsiadów o renty, ogródki i paski na telewizorze.",
+   "tags": [
+    "polska",
+    "donosy",
+    "sąsiedzi",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Radość z cudzego nieszczęścia",
+   "summary_1_sentence": "Żartują, że ludzie wolą, by sąsiad miał gorzej, niż by oni mieli lepiej, od złamanej nogi po silnik w samochodzie.",
+   "tags": [
+    "zazdrość",
+    "sąsiedzi",
+    "nieszczęście",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Brandon Flowers",
+  "The Killers",
+  "Bob Marley",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Espumisan jako lek na wszystko",
+  "Polak Polakowi wilkiem",
+  "Volkswagen Passat rocznik 92"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 240,
+   "text": "Polak Polakowi wilkiem."
+  },
+  {
+   "start_seconds": 318,
+   "text": "Nie chciałbyś więcej zarabiać, tylko chciałbyś, żeby ktoś inny mniej zarabiał."
+  }
+ ]
+}

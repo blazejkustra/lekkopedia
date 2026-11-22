@@ -1,0 +1,100 @@
+{
+ "id": "pFnjrgzUpPQ",
+ "title": "TWÓJ KANDYDAT - Lekko Stronniczy #1124",
+ "date": "2020-01-23",
+ "duration": 652,
+ "summary": "Odcinek zaczyna się od żartów o pojedynkach i prawie, po czym prowadzący przedstawiają hrabiego Jana Zbigniewa Potockiego, monarchistę, który ogłasza start w wyborach prezydenckich. Komentują jego pomysły i referencje do dawnej konstytucji, a odcinek kończy się przemową do rodaków.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Ubezpieczenia i miecze samurajskie",
+   "summary_1_sentence": "Rozmowa o finansach przechodzi w żart o chęci walki z żoną na miecze.",
+   "tags": [
+    "ubezpieczenia",
+    "żart",
+    "pojedynki"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Pojedynki w prawie",
+   "summary_1_sentence": "Prowadzący sprawdzają, czy pojedynki są legalne, i wspominają prawo w Wielkiej Brytanii.",
+   "tags": [
+    "pojedynki",
+    "prawo",
+    "wielka brytania"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Wielki mistrz orderu",
+   "summary_1_sentence": "Pojawia się wielki mistrz orderu św. Stanisława, który zajmuje się „różnego typu działalnością”.",
+   "tags": [
+    "monarchista",
+    "order",
+    "działalność"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Kandydat na prezydenta",
+   "summary_1_sentence": "Hrabia Jan Zbigniew Potocki deklaruje start w wyborach prezydenckich jako prezydent RP na uchodźstwie.",
+   "tags": [
+    "wybory",
+    "kandydat",
+    "hrabia",
+    "prezydent"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Co mógłby zrobić prezydent",
+   "summary_1_sentence": "Prowadzący rozmawiają o ulgach podatkowych i strefach ekonomicznych w roli prezydenta.",
+   "tags": [
+    "prezydent",
+    "ulgi",
+    "strefa ekonomiczna"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Dawna konstytucja",
+   "summary_1_sentence": "Kandydat powołuje się na konstytucję, która już nie obowiązuje, i na prawowitego następcę.",
+   "tags": [
+    "konstytucja",
+    "polska",
+    "następca"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "Przemowa do rodaków",
+   "summary_1_sentence": "Żartobliwa przemowa „drodzy rodacy” z apelem o drobne gesty życzliwości.",
+   "tags": [
+    "przemowa",
+    "rodacy",
+    "polityka",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jan Zbigniew Potocki",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Zajmuję się różnego typu działalnością",
+  "Przeciągnięte „wtf” w napisach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Wiecie co, ja się zajmuję różnego typu działalnością."
+  },
+  {
+   "start_seconds": 595,
+   "text": "Małe gesty codziennej dobroci i życzliwości i może zmienimy kraj."
+  }
+ ]
+}

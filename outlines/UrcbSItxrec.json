@@ -1,0 +1,82 @@
+{
+ "id": "UrcbSItxrec",
+ "title": "Marissa Mayer - LS #571",
+ "date": "2013-05-06",
+ "duration": 402,
+ "summary": "Prowadzący zaczynają od ogłoszeń parafialnych i firmy robiącej ocieplenie bloku, po czym omawiają projekty sejmowe o fotoradarach. Druga część dotyczy Marissy Mayer, dyrektor zarządzającej Yahoo, i jej pensji, premii oraz gigantycznej odprawy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ogłoszenia parafialne i firma Gołuszka",
+   "summary_1_sentence": "Żartują z ogłoszeń parafialnych i reklamują firmę ocieplającą ich blok.",
+   "tags": [
+    "ogłoszenia",
+    "gołuszka",
+    "ocieplenie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Fotoradary w Sejmie",
+   "summary_1_sentence": "Omawiają projekty PiS, SLD i Solidarnej Polski o ograniczeniu fotoradarów i przeznaczeniu wpływów na drogi.",
+   "tags": [
+    "fotoradary",
+    "sejm",
+    "ustawa",
+    "drogi"
+   ]
+  },
+  {
+   "start_seconds": 150,
+   "title": "Rusztowanie pod oknem",
+   "summary_1_sentence": "Włodek skarży się, że rusztowanie przy bloku utrudnia mu życie prywatne.",
+   "tags": [
+    "rusztowanie",
+    "blok",
+    "żarty",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Marissa Mayer w Yahoo",
+   "summary_1_sentence": "Opowiadają o dyrektor zarządzającej Yahoo, która ma postawić firmę na nogi.",
+   "tags": [
+    "marissa mayer",
+    "yahoo",
+    "google",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Pensja i odprawa Marissy Mayer",
+   "summary_1_sentence": "Zastanawiają się nad jej pensją, premią i odprawą sięgającą kilkudziesięciu milionów dolarów.",
+   "tags": [
+    "pensja",
+    "odprawa",
+    "kontrakt",
+    "pieniądze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marissa Mayer"
+ ],
+ "running_jokes": [
+  "Podniesienie sobie diety w Sejmie",
+  "Praca w Yahoo w CV zamiast w Google",
+  "Paczka Oreo za pół miliona dolarów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 242,
+   "text": "Jeśli panią Marissę Mayer zwolnią, dostanie 36,6 miliona dolarów."
+  },
+  {
+   "start_seconds": 56,
+   "text": "Gdybyśmy byli w Sejmie, to pierwsze, co byśmy zrobili, to znieśli wszystkie fotoradary."
+  }
+ ]
+}

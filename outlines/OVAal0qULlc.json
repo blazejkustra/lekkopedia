@@ -1,0 +1,125 @@
+{
+ "id": "OVAal0qULlc",
+ "title": "Ostatnia Komórka Mózgowa Umiera - Lekko Stronniczy 1930",
+ "date": "2023-02-24",
+ "duration": 1055,
+ "summary": "Odcinek zaczyna się niewyraźnym fragmentem o wojnie w Ukrainie, po czym prowadzący przechodzą do lżejszych tematów. Głównym wątkiem jest satyryczny wywiad z maratonką Anną Kawalec, który część internautów wzięła na serio, oraz porównanie go z głośnym wywiadem z Wojciechem Waglewskim. W dalszej części pojawiają się reklama marketu Billa, rozmowa o książkach Houellebecqa i mail o wybielaniu zębów.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Fragment o wojnie w Ukrainie",
+   "summary_1_sentence": "Początek odcinka to ciężko zrozumiały fragment dotyczący ataku na Ukrainę (napisy są mocno zniekształcone).",
+   "tags": [
+    "ukraina",
+    "wojna",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 67,
+   "title": "Bieganie, rap i koszykówka",
+   "summary_1_sentence": "Włodek wpada do studia w stroju do biegania, prowadzący rozmawiają o muzyce i oglądają nagrania rzutów koszykarza.",
+   "tags": [
+    "bieganie",
+    "muzyka",
+    "koszykówka",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 174,
+   "title": "Wywiad z maratonką Anną Kawalec",
+   "summary_1_sentence": "Omawiają żartobliwy wywiad Michała Walczewskiego z maratonką, który zebrał oburzone reakcje osób niezrozumiejących konwencji.",
+   "tags": [
+    "maraton",
+    "wywiad",
+    "satyra",
+    "bieganie",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 410,
+   "title": "Reakcje na wywiad i Czerska",
+   "summary_1_sentence": "Prowadzący zauważają, że wywiad kalkuje typowe, głupie pytania zadawane biegaczom, a temat podchwyciła nawet redakcja z Czerskiej.",
+   "tags": [
+    "media",
+    "wyborcza",
+    "pytania",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 487,
+   "title": "Wywiad z Wojciechem Waglewskim",
+   "summary_1_sentence": "Słuchają kultowego wywiadu z Waglewskim i cierpią razem z jego rozmówcą nad nieprzygotowaną dziennikarką.",
+   "tags": [
+    "waglewski",
+    "wywiad",
+    "żenada",
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 620,
+   "title": "Reklama Billi i wspomnienia z zakupów",
+   "summary_1_sentence": "Oglądają reklamę krakowskiej Billi, a Karol wspomina zakupy z bratem i koszyk na monetę.",
+   "tags": [
+    "billa",
+    "reklama",
+    "kraków",
+    "wspomnienia",
+    "kawasaki"
+   ]
+  },
+  {
+   "start_seconds": 781,
+   "title": "Houellebecq i Cząstki elementarne",
+   "summary_1_sentence": "Karol opowiada o przeczytanej biografii i książkach Houellebecqa, polecając Cząstki elementarne.",
+   "tags": [
+    "houellebecq",
+    "książki",
+    "cząstki elementarne",
+    "literatura"
+   ]
+  },
+  {
+   "start_seconds": 910,
+   "title": "Mail o wybielaniu zębów",
+   "summary_1_sentence": "Czytają mail z pytaniem, jak mają tak jasne zęby, i żartują o obróbce obrazu oraz Amerykanach.",
+   "tags": [
+    "mail",
+    "zęby",
+    "kamera",
+    "amerykanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Anna Kawalec",
+  "Michał Walczewski",
+  "Wojciech Waglewski",
+  "Michel Houellebecq",
+  "Jan Paweł II"
+ ],
+ "running_jokes": [
+  "Kawasaki jako rzekoma nazwa bigosu z reklamy Billi",
+  "Tablica z napisem jako nagroda za wygranie maratonu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 281,
+   "text": "Biegam, bo kocham bieganie, a nie dla tablic."
+  },
+  {
+   "start_seconds": 515,
+   "text": "Tak boli mnie ten wywiad, tak bardzo."
+  },
+  {
+   "start_seconds": 647,
+   "text": "Bigos firmowy, Kawasaki, jogurty owocowe, Hortex, degustacja Coli."
+  }
+ ]
+}

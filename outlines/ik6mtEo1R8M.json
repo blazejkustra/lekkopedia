@@ -1,0 +1,105 @@
+{
+ "id": "ik6mtEo1R8M",
+ "title": "Co Rosjanie myślą o mobilizacji - Lekko Stronniczy 1821",
+ "date": "2022-09-26",
+ "duration": 921,
+ "summary": "Odcinek zaczyna się od testowania nowej kamery i rozmowy z Igorem, który został w domu z zachrypniętym głosem. Potem prowadzący omawiają rosyjską mobilizację i protesty, a Karol czyta mail Wojciecha o produkcji frytek dla McDonald's. Na koniec komentują wiadukt w Łodzi zbudowany o 7 cm za niski.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowa kamera i chiński Red",
+   "summary_1_sentence": "Włodek prezentuje nową kamerę, a Karol żartuje, że różnicy w jakości nikt nie zauważy.",
+   "tags": [
+    "kamera",
+    "chiński red",
+    "jakość",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Igor w studiu",
+   "summary_1_sentence": "Igor Markowicz odwiedza studio i prowadzący rozmawiają o dzieciach, przedszkolu i bajkach.",
+   "tags": [
+    "igor",
+    "dzieci",
+    "przedszkole",
+    "bajki"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Mobilizacja w Rosji i protesty",
+   "summary_1_sentence": "Omawiają drogie bilety lotnicze z Moskwy, kraje dostępne dla Rosjan i nagranie z demonstracji, na której zatrzymano ponad 1300 osób.",
+   "tags": [
+    "rosja",
+    "mobilizacja",
+    "protesty",
+    "bilety lotnicze"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Mail Wojciecha o frytkach McDonald's",
+   "summary_1_sentence": "Wojciech opisuje wizytę w fabryce frytek, w tym skanowanie ziemniaków w locie, a prowadzący porównują frytki w restauracji i na wynos.",
+   "tags": [
+    "mail",
+    "frytki",
+    "mcdonald's",
+    "fabryka",
+    "ziemniaki"
+   ]
+  },
+  {
+   "start_seconds": 644,
+   "title": "Żarty w stylu telewizji regionalnej",
+   "summary_1_sentence": "Prowadzący parodiują program telewizyjny z telefonami od widzów i łódzkie pozdrowienia.",
+   "tags": [
+    "telewizja",
+    "parodia",
+    "tvp",
+    "łódź"
+   ]
+  },
+  {
+   "start_seconds": 726,
+   "title": "Wiadukt w Łodzi o 7 cm za niski",
+   "summary_1_sentence": "Komentują inwestycję przy ulicy Przybyszewskiego, której projekt zawierał błędy, przez co filary wyszły za niskie dla pociągów.",
+   "tags": [
+    "łódź",
+    "wiadukt",
+    "projekt",
+    "miasto",
+    "inwestycja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor Markowicz",
+  "Wojciech",
+  "Remigiusz Mróz",
+  "Viktor Orbán",
+  "Andrzej Duda"
+ ],
+ "running_jokes": [
+  "chiński Red i brak widocznej różnicy w jakości",
+  "Igor i bajki z pieskami",
+  "zdanie z maila o butelkach w pociągu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "To jest tak zwany chiński Red."
+  },
+  {
+   "start_seconds": 478,
+   "text": "Jest skaner, który analizuje ziemniaka w trakcie lotu."
+  },
+  {
+   "start_seconds": 752,
+   "text": "Wybudowali wiadukt, który jest za niski."
+  }
+ ]
+}

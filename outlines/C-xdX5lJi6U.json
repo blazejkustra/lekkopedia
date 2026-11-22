@@ -1,0 +1,125 @@
+{
+ "id": "C-xdX5lJi6U",
+ "title": "Felix skacz! - LS #426",
+ "date": "2012-10-15",
+ "duration": 377,
+ "summary": "Odcinek jest wycinkiem z poniedziałkowego nagrania, w którym prowadzący komentują skok Felixa Baumgartnera i śpiewają „Sto lat”. W programie pojawia się też apel o zdjęcia do Rich Kids of Instagram Poland, kulisy reklamy Old Spice i parodia kontrowersyjnego wywiadu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pierwsze sto komentarzy i fakt o Skype",
+   "summary_1_sentence": "Prośba, by pierwsze sto komentarzy brzmiało „100 lat”, i losowy fakt, że nie można usunąć konta Skype.",
+   "tags": [
+    "komentarze",
+    "100 lat",
+    "skype",
+    "losowy fakt"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Oglądanie skoku Baumgartnera",
+   "summary_1_sentence": "Wspomnienie oglądania transmisji ze skoku Felixa Baumgartnera na małym telewizorku i żarty o czterech powtarzających się kadrach.",
+   "tags": [
+    "baumgartner",
+    "skok",
+    "transmisja",
+    "stratosfera"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Dzień cytowania Felixa i śpiewanie „Sto lat”",
+   "summary_1_sentence": "Prowadzący obwołują dzień cytowania Felixa i wspólnie śpiewają „Sto lat”.",
+   "tags": [
+    "felix",
+    "sto lat",
+    "cytaty",
+    "urodziny"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Rich Kids of Instagram Poland",
+   "summary_1_sentence": "Przypomnienie adresu, na który widzowie mogą wysyłać zdjęcia, wraz z prośbą, by na fotografiach byli oni sami.",
+   "tags": [
+    "rich kids",
+    "instagram",
+    "zdjęcia",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Kulisy reklamy Old Spice",
+   "summary_1_sentence": "Karol z Włodkiem oglądają materiał zza kulis reklamy Old Spice z Isaiah Mustafą.",
+   "tags": [
+    "old spice",
+    "reklama",
+    "kulisy",
+    "isaiah mustafa"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Powrót po antrakcie i kolejne sto lat",
+   "summary_1_sentence": "Prowadzący wracają zmęczeni po wydarzeniu i znów śpiewają „Sto lat”, żartując o wujku z flaszką na weselu.",
+   "tags": [
+    "antrakt",
+    "sto lat",
+    "wesele",
+    "zmęczenie"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Kontrowersyjne pytania",
+   "summary_1_sentence": "Parodia wywiadu, w której Karol udziela przesadnie skandalizujących odpowiedzi o pieniądzach, kościele i rodzinie.",
+   "tags": [
+    "parodia",
+    "wywiad",
+    "kontrowersje",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Event, koncert Smolika i pożegnanie",
+   "summary_1_sentence": "Wspomnienie eventu z koncertem Smolika, anegdota o zaciętym rozporku i pożegnanie widzów.",
+   "tags": [
+    "event",
+    "smolik",
+    "anegdota",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Felix Baumgartner",
+  "Isaiah Mustafa",
+  "Smolik",
+  "Wojtek Mozolewski",
+  "Monika"
+ ],
+ "running_jokes": [
+  "bogate dzieciaki Instagramu",
+  "śpiewanie „Sto lat”",
+  "Karol poświęcający wszystko dla pieniędzy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Pierwsze sto komentarzy pod tym odcinkiem ma być: sto lat!"
+  },
+  {
+   "start_seconds": 77,
+   "text": "Dzisiejszy dzień będzie dniem cytowania Felixa."
+  },
+  {
+   "start_seconds": 268,
+   "text": "Nie ma nic śmieszniejszego na weselu niż wujek, który podchodzi z flaszką wódki."
+  }
+ ]
+}

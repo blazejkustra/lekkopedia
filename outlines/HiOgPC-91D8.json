@@ -1,0 +1,88 @@
+{
+ "id": "HiOgPC-91D8",
+ "title": "Nowa belka - LS #316",
+ "date": "2012-05-14",
+ "duration": 365,
+ "summary": "Odcinek z nowym sponsorem Coca-Cola i jej przezroczystym napojem. Prowadzący reklamują swoje kanały o muzyce i filmach, omawiają maturalną akcję ze słowem kaktus i pytają o niechęć do TVN. Kończą żartami o misiu, który przebiegł przez szybę w USA.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i Beethoven",
+   "summary_1_sentence": "Karol przedstawia Włodka jako wykształconego muzycznie i żartuje z jego jedynej piosenki.",
+   "tags": [
+    "wstęp",
+    "humor",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Przezroczysta Coca-Cola",
+   "summary_1_sentence": "Nowy sponsor wprowadza przezroczystą colę, która wygląda jak woda.",
+   "tags": [
+    "coca-cola",
+    "sponsor",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Inne programy prowadzących",
+   "summary_1_sentence": "Reklamują programy o muzyce i filmach na stronach Karol i Włodek oraz Włodek i Karol.",
+   "tags": [
+    "kanały",
+    "programy",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Maturalna akcja z kaktusem",
+   "summary_1_sentence": "Maturzyści ustawili się, by w wypracowaniach z polskiego użyć słowa kaktus.",
+   "tags": [
+    "matura",
+    "kaktus",
+    "internet",
+    "język polski"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Niechęć do TVN",
+   "summary_1_sentence": "Pytają widzów, skąd bierze się hejt na TVN i zarzuty stronniczości.",
+   "tags": [
+    "tvn",
+    "media",
+    "hejt",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Miś przez szybę",
+   "summary_1_sentence": "Rozmawiają o niedźwiedziu w New Jersey i zasadach zachowania wobec niedźwiedzia.",
+   "tags": [
+    "niedźwiedź",
+    "usa",
+    "absurd"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Beethoven",
+  "Eliza Orzeszkowa"
+ ],
+ "running_jokes": [
+  "Karol i Włodek rywalizujący o strony",
+  "Superman jako odpowiedź na samolot",
+  "kaktus na maturze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Włodek Markowicz, który tak naprawdę potrafi tylko jedną piosenkę o tytule Dzień dobry."
+  }
+ ]
+}

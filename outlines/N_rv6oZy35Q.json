@@ -1,0 +1,90 @@
+{
+ "id": "N_rv6oZy35Q",
+ "title": "Zdjęcia Włodka na Pudelku - Lekko Stronniczy 1707",
+ "date": "2022-04-19",
+ "duration": 995,
+ "summary": "Napisy są w dużej części urywane, ale widać główne wątki: Elon Musk i jego plan kupna Twittera, sprzedaż pierwszego tweeta jako cyfrowego certyfikatu oraz kwestia, czy prywatne materiały stają się publiczne. Na koniec prowadzący opisują libację na placu zabaw w Kaliszu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zdjęcia, programy i prywatność",
+   "summary_1_sentence": "Początkowe fragmenty o zdjęciach i obrazie z kamery, zgodnie z tytułem odcinka o zdjęciach Włodka.",
+   "tags": [
+    "zdjęcia",
+    "pudelek",
+    "kamera",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 227,
+   "title": "Elon Musk chce kupić Twittera",
+   "summary_1_sentence": "Rozmowa o ofercie Muska za Twittera, o wolności słowa na platformie i o ryzyku skupienia władzy w rękach jednej osoby.",
+   "tags": [
+    "elon musk",
+    "twitter",
+    "wolność słowa",
+    "demokracja"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Personal branding i ryzyko przyklejenia marki do właściciela",
+   "summary_1_sentence": "Zastanawiają się, jak przyklejanie marki do osoby wpływa na firmę, gdy osoba ta budzi kontrowersje.",
+   "tags": [
+    "marka",
+    "personal branding",
+    "reakcje",
+    "polubienia"
+   ]
+  },
+  {
+   "start_seconds": 472,
+   "title": "Czy to, co prywatne, może stać się publiczne",
+   "summary_1_sentence": "Dyskusja o prywatnych materiałach, które autorzy świadomie publikują, z przykładem wywiadu o Nine Inch Nails.",
+   "tags": [
+    "prywatność",
+    "twórczość",
+    "nine inch nails",
+    "publikowanie"
+   ]
+  },
+  {
+   "start_seconds": 640,
+   "title": "Pierwszy tweet na sprzedaż",
+   "summary_1_sentence": "Pierwszy tweet założyciela Twittera zostaje sprzedany jako certyfikat autentyczności, a prowadzący komentują sens takich zakupów.",
+   "tags": [
+    "nft",
+    "jack dorsey",
+    "pierwszy tweet",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 802,
+   "title": "Kalisz, plac zabaw i libacja",
+   "summary_1_sentence": "Doniesienie portalu o placu zabaw w Kaliszu zamienionym w miejsce libacji, z butelkami i zniszczoną zjeżdżalnią.",
+   "tags": [
+    "kalisz",
+    "plac zabaw",
+    "libacja",
+    "śmieci"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Elon Musk",
+  "Jack Dorsey",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Libacja jako stały motyw doniesień z polskich miast"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 280,
+   "text": "Ja nie jestem wielkim fanem tego, żeby Elon Musk stał się takim właścicielem Twittera."
+  }
+ ]
+}

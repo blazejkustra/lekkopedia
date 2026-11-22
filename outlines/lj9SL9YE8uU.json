@@ -1,0 +1,96 @@
+{
+ "id": "lj9SL9YE8uU",
+ "title": "Fortuna na wysypisku",
+ "date": "2025-02-19",
+ "duration": 818,
+ "summary": "Prowadzący zaczynają od nowej, niższej normy temperatury ciała i od oczekiwania na wydarzenie Apple. Głównym tematem jest mężczyzna z Newport, który po latach walczy o przeszukanie wysypiska, bo wyrzucił tam dysk z 8000 bitcoinów. Dalej rozmawiają o dronach, o zaglądaniu ludziom w okna (z udziałem bota AI) i o książce ekstremalnego sportowca.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowa norma temperatury ciała",
+   "summary_1_sentence": "Najnowsze badania wskazują, że średnia temperatura zdrowego człowieka spadła poniżej dawnych 36,6 stopnia, a prowadzący mierzą się termometrem.",
+   "tags": [
+    "temperatura",
+    "badania",
+    "zdrowie",
+    "termometr"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Walentynki i premiera Apple",
+   "summary_1_sentence": "Żarty o tym, że nagrywają w dniu święta zakochanych i w oczekiwaniu na zapowiedź Apple, oraz o planowaniu walentynkowych wieczorów.",
+   "tags": [
+    "walentynki",
+    "apple",
+    "małżeństwo",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Dysk z bitcoinami na wysypisku",
+   "summary_1_sentence": "Mężczyzna z Newport wyrzucił dysk z 8000 bitcoinów i walczy w sądzie o zgodę na przeszukanie składowiska lub o odszkodowanie.",
+   "tags": [
+    "bitcoin",
+    "wysypisko",
+    "sąd",
+    "dysk twardy",
+    "newport"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Drony i zaglądanie w okna",
+   "summary_1_sentence": "Od wspomnień o dronie w Las Vegas prowadzący przechodzą do pytania, czy wolno patrzeć ludziom w okna, i pytają o to bota AI.",
+   "tags": [
+    "drony",
+    "prywatność",
+    "prawo",
+    "bot ai",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 550,
+   "title": "Książka o ekstremalnym sportowcu",
+   "summary_1_sentence": "Karol streszcza książkę człowieka, który po trudnej młodości schudł i biegał ultramaratony, a prowadzący dyskutują, czy to wzór do naśladowania.",
+   "tags": [
+    "książka",
+    "ultramaraton",
+    "motywacja",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 765,
+   "title": "Zakończenie i zapowiedź wydarzenia Apple",
+   "summary_1_sentence": "Prowadzący żegnają się, wspominając premierę Apple oraz nauczkę o zaglądaniu ludziom do mieszkań.",
+   "tags": [
+    "apple",
+    "zakończenie",
+    "bot ai"
+   ]
+  }
+ ],
+ "people_mentioned": [],
+ "running_jokes": [
+  "Rozmowa z botem AI o zaglądaniu w okna i pokazywaniu intymnych części ciała",
+  "Seks dwa razy do roku zaplanowany na walentynki i rocznicę ślubu",
+  "Brak entuzjazmu Karola przed premierą Apple"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "Ja to z żoną to mam seks dwa razy do roku zaplanowany: walentynki i rocznica ślubu."
+  },
+  {
+   "start_seconds": 186,
+   "text": "Ten pan ma dużo trudniejszą sytuację: wyrzucił dysk twardy, na którym spoczywa 8000 bitcoinów."
+  },
+  {
+   "start_seconds": 791,
+   "text": "Nie wolno zaglądać ludziom do mieszkań, a już szczególnie jak się ma wacka na wierzchu."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "1zMScFbRdGU",
+ "title": "Zawsze coś! - LS #352",
+ "date": "2012-07-03",
+ "duration": 351,
+ "summary": "Wtorkowy odcinek zaczyna się od żartów o nazwie timera i nowej frazie \"najgorzej\". Prowadzący omawiają historię mężczyzny, który spędził rekordowo długo na L4, kontynuują wątek ZUS i butelek Kropli Beskidu. Kończą zapowiedzią serii z Openera.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Timer i najgorzej",
+   "summary_1_sentence": "Żarty o nazwie timera na iPadzie i intonacji frazy \"najgorzej\" w stylu Maleńczuka.",
+   "tags": [
+    "timer",
+    "ipad",
+    "najgorzej",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Rekordowe L4",
+   "summary_1_sentence": "Rozmowa o pracowniku, któremu ZUS wypłacił ok. 250 tysięcy złotych zasiłku, choć nie stawiał się na badania.",
+   "tags": [
+    "zus",
+    "l4",
+    "zasiłek",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Butelki Kropli Beskidu",
+   "summary_1_sentence": "Dyskusja o reklamie z gniecioną butelką i o tym, że lekkie butelki są wygodniejsze do wyrzucania.",
+   "tags": [
+    "butelki",
+    "reklama",
+    "kropla beskidu",
+    "cisowianka"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Zawsze coś z ZUS",
+   "summary_1_sentence": "Prowadzący zastanawiają się, dlaczego z ZUS-em zawsze jest jakiś problem, i wspominają przetarg na czekoladę.",
+   "tags": [
+    "zus",
+    "przetarg",
+    "czekolada",
+    "urzędnicy"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Opener i loty tanimi liniami",
+   "summary_1_sentence": "Karol zapowiada wyjazd na Openera i serię odcinków nagrywanych w trasie, a żarty dotyczą tanich lotów.",
+   "tags": [
+    "opener",
+    "samoloty",
+    "ryanair",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciej Maleńczuk"
+ ],
+ "running_jokes": [
+  "Fraza \"najgorzej\"",
+  "ZUS jako czarna dziura na pieniądze",
+  "Parodia tanich linii lotniczych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 210,
+   "text": "Dlaczego zawsze coś? Zawsze coś, stary."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Musicie się nauczyć intonacji odpowiedniej, bo to trzeba ciągnąć, jak Maciej Maleńczuk."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "DipFnamUMBY",
+ "title": "Putin bierze - LS #603",
+ "date": "2013-06-19",
+ "duration": 438,
+ "summary": "Odcinek zaczyna się od oglądania starych reklam z lat 80, a potem prowadzący opowiadają o tym, jak Putin zabrał pierścień Super Bowl Robertowi Kraftowi. Następnie komentują historię dwuletniego geniusza z Londynu i polecają seriale. Napisy w tym odcinku są bardzo zniekształcone, więc część wątków trudno odtworzyć.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i środowy odcinek",
+   "summary_1_sentence": "Prowadzący zapowiadają środowy odcinek i żartują o programie, który ma zmienić życie widzów.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "środa"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Stare reklamy z lat 80",
+   "summary_1_sentence": "Oglądają zabawne reklamy sprzed lat, śmiejąc się ze stylu ubrań i fryzur.",
+   "tags": [
+    "reklamy",
+    "lata 80",
+    "retro",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Pierścień Putina",
+   "summary_1_sentence": "Opowiadają historię, jak Putin miał zabrać pierścień wart 15 tysięcy dolarów właścicielowi Patriotów, Robertowi Kraftowi.",
+   "tags": [
+    "putin",
+    "robert kraft",
+    "pierścień",
+    "super bowl"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Putin i demokracja",
+   "summary_1_sentence": "Żartują z demokratyzmu Rosji i z wizerunku Putina w zdjęciach z bronią i w lesie.",
+   "tags": [
+    "rosja",
+    "putin",
+    "polityka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Dwuletni geniusz z Londynu",
+   "summary_1_sentence": "Komentują historię chłopca z IQ 141, który w wieku dwóch lat zna tabliczkę mnożenia, języki i korzysta z toalety.",
+   "tags": [
+    "geniusz",
+    "dziecko",
+    "iq",
+    "edukacja domowa"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Seriale i pożegnanie",
+   "summary_1_sentence": "Polecają widzom seriale, między innymi Luthera i Dextera, i żegnają się standardową formułką.",
+   "tags": [
+    "seriale",
+    "luther",
+    "dexter",
+    "polecenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Władimir Putin",
+  "Robert Kraft",
+  "Dmitrij Pieskow",
+  "Snowden",
+  "Cristiano Ronaldo"
+ ],
+ "running_jokes": [
+  "Obejrzyjcie Luthera",
+  "Fantazje o dziecku geniuszu i jego rodzicach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 139,
+   "text": "Fajny pierścień, z tym pierścieniem mogę kogoś zabić."
+  },
+  {
+   "start_seconds": 387,
+   "text": "Obejrzyjcie sobie Luthera, obejrzyjcie sobie Dextera."
+  }
+ ]
+}

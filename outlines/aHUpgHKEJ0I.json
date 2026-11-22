@@ -1,0 +1,96 @@
+{
+ "id": "aHUpgHKEJ0I",
+ "title": "Nagi Karol - LS #186",
+ "date": "2011-11-13",
+ "duration": 338,
+ "summary": "Odcinek o Naszej Klasie, Facebooku i filmie Social Network, z wątkiem memów i piosenki z memami. Prowadzący opisują program i zapraszają na stronę z płytkami.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Powitanie i dwie panie Kasie",
+   "summary_1_sentence": "Prowadzący przedstawiają program i pokazują bliźniaczki Kasie.",
+   "tags": [
+    "powitanie",
+    "pani kasia",
+    "program",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Grupa na Facebooku i Sunrise",
+   "summary_1_sentence": "Grupa na Facebooku o patrzeniu i żarty o filmach Karola.",
+   "tags": [
+    "facebook",
+    "pani kasia",
+    "Karol",
+    "Ludzka stonoga"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Nasza Klasa kontra Facebook",
+   "summary_1_sentence": "Omawiają upadek Naszej Klasy i przejście na Facebooka.",
+   "tags": [
+    "Nasza Klasa",
+    "Facebook",
+    "nk",
+    "Social Network"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Nk bez fanpage'a",
+   "summary_1_sentence": "Zastanawiają się, jak docierać do osób siedzących wciąż na nk.",
+   "tags": [
+    "nk",
+    "fanpage",
+    "widzowie",
+    "komunikacja"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Memy i karteczki",
+   "summary_1_sentence": "Rozmowa o memach i wymienianiu się karteczkami z Archiwum X.",
+   "tags": [
+    "memy",
+    "karteczki",
+    "Archiwum X",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 279,
+   "title": "Piosenka z memami",
+   "summary_1_sentence": "Piosenka z około 40 memami, kot na tęczy i zakończenie odcinka.",
+   "tags": [
+    "memy",
+    "piosenka",
+    "kot na tęczy",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Ludzka stonoga",
+  "Nagi Karol"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 61,
+   "text": "Serwis Nasza Klasa już nie istnieje, bo zamienił się w nk."
+  },
+  {
+   "start_seconds": 279,
+   "text": "Kota lecącego na tęczy nigdy za wiele."
+  }
+ ]
+}

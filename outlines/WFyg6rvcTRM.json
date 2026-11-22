@@ -1,0 +1,151 @@
+{
+ "id": "WFyg6rvcTRM",
+ "title": "Coca-Cola zepsuła Święta",
+ "date": "2024-12-03",
+ "duration": 847,
+ "summary": "Prowadzący zaczynają od muzyki Nilsa Frahma i Black Friday, a potem omawiają wolną Wigilię i możliwe weto prezydenta Dudy. Główny wątek to krytyka reklamy Coca-Coli wygenerowanej przez AI i porównanie jej z pracami robionymi ręcznie. Na końcu pojawiają się mail o Gorączce oraz rozmowa o Twin Peaks i Yellowstone.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nils Frahm i relaksujące wideo",
+   "summary_1_sentence": "Rozmawiają o koncercie Nilsa Frahma i o tym, jak relaksują się, oglądając składanie silników.",
+   "tags": [
+    "nils frahm",
+    "koncert",
+    "relaks",
+    "silniki"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Black Friday i „zobacz, czy czegoś nie potrzebujesz”",
+   "summary_1_sentence": "Żartują o promocjach, zakupach na Amazonie i o tym, jak zwykle pytają partnerkę, czy czegoś trzeba ze sklepu.",
+   "tags": [
+    "black friday",
+    "zakupy",
+    "amazon",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Wolna Wigilia i weto Dudy",
+   "summary_1_sentence": "Omawiają ustawę o wolnej Wigilii, szerokie poparcie w Sejmie i możliwe weto prezydenta, argumentując za wprowadzeniem wolnego dnia.",
+   "tags": [
+    "wigilia",
+    "duda",
+    "weto",
+    "handel",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Duda jako były prezydent",
+   "summary_1_sentence": "Żartują, jak będzie wyglądać życie Andrzeja Dudy po prezydenturze, porównując go do Wałęsy i Kwaśniewskiego.",
+   "tags": [
+    "duda",
+    "prezydent",
+    "internet",
+    "wałęsa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 422,
+   "title": "Reklama Coca-Coli z AI",
+   "summary_1_sentence": "Krytykują reklamę Coca-Coli wygenerowaną przez AI, uznając ją za bezduszną jak na firmę z takim budżetem.",
+   "tags": [
+    "coca-cola",
+    "reklama",
+    "ai",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 528,
+   "title": "Canaletto ożywiony przez AI",
+   "summary_1_sentence": "Pokazują wideo Adriana Killera, który za pomocą narzędzi AI ożywił obrazy Canaletta, i chwalą takie twórcze użycie technologii.",
+   "tags": [
+    "ai",
+    "canaletto",
+    "instagram",
+    "twórczość"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Dawne reklamy Coca-Coli z YouTuberami",
+   "summary_1_sentence": "Wspominają starą reklamę Coca-Coli nagraną z polskimi YouTuberami i porównują ją z bezduszną reklamówką AI.",
+   "tags": [
+    "coca-cola",
+    "youtube",
+    "reklama",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 632,
+   "title": "Mail o oglądaniu Gorączki",
+   "summary_1_sentence": "Widz opowiada, jak znajomi oglądali Gorączkę na parapetówce, co skończyło się ciążą w gronie widzów.",
+   "tags": [
+    "mail",
+    "gorączka",
+    "kino",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 716,
+   "title": "Gorączka w 4K i IMAX",
+   "summary_1_sentence": "Komentują zapowiedź wydania filmu w 4K i możliwy powrót do kin w IMAX.",
+   "tags": [
+    "gorączka",
+    "4k",
+    "imax",
+    "blu-ray"
+   ]
+  },
+  {
+   "start_seconds": 769,
+   "title": "Twin Peaks i Yellowstone",
+   "summary_1_sentence": "Rozmawiają o ponownym oglądaniu trzeciego sezonu Twin Peaks i o nowych odcinkach Yellowstone bez spoilerów.",
+   "tags": [
+    "twin peaks",
+    "yellowstone",
+    "seriale",
+    "spoilery"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Nils Frahm",
+  "Andrzej Duda",
+  "Lech Wałęsa",
+  "Aleksander Kwaśniewski",
+  "Ryszard Petru",
+  "Adrian Killer",
+  "Martin Stankiewicz",
+  "Mati",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "„Zobacz, czy czegoś nie potrzebujesz”",
+  "Prezydent Duda jako „dobry znajomy”",
+  "Świąteczne intro programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 316,
+   "text": "Panie prezydencie, niech pan zwróci uwagę, że za rok pan będzie na bezrobociu."
+  },
+  {
+   "start_seconds": 475,
+   "text": "Firma tak ogromna jak Coca-Cola powinna się pompować tym, że nie korzysta z AI."
+  },
+  {
+   "start_seconds": 686,
+   "text": "Wszystkiego najlepszego życzę, można wyciąć ten fragment."
+  }
+ ]
+}

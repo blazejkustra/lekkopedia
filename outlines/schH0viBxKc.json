@@ -1,0 +1,84 @@
+{
+ "id": "schH0viBxKc",
+ "title": "Turystyczna melanżownia - LS #552",
+ "date": "2013-04-09",
+ "duration": 510,
+ "summary": "Wtorkowy odcinek o rozszerzaniu strefy parkowania w Warszawie i mapie nietypowych miejsc stolicy, a także o tym, dlaczego nie warto zdradzać swoich ulubionych melanżowni turystom. Głównym tematem jest francuski pomysł walki z planowanym postarzaniem produktów, który prowadzi do żartów o Samsungu i telefonie Jureczka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Chusteczki Carrefour i powitanie",
+   "summary_1_sentence": "Żartobliwa reklama chusteczek i historia o braku papieru w toalecie u znajomych.",
+   "tags": [
+    "chusteczki",
+    "carrefour",
+    "reklama",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Strefa parkowania i mapa Warszawy",
+   "summary_1_sentence": "Warszawa rozszerza strefę parkowania i dodaje mapkę 100 subiektywnie wybranych miejsc ukazujących klimat miasta.",
+   "tags": [
+    "warszawa",
+    "parkowanie",
+    "mapa",
+    "aplikacja"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Turystyczna melanżownia",
+   "summary_1_sentence": "Prowadzący nie chcą zdradzać swoich ulubionych miejsc w Krakowie, żeby nie stały się turystyczne.",
+   "tags": [
+    "kraków",
+    "turystyka",
+    "melanżownia",
+    "kluby"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Francja kontra postarzanie produktów",
+   "summary_1_sentence": "Francja chce m.in. wymiennych baterii, pięciu lat gwarancji i dziesięciu lat części oraz aktualizacji, a prowadzący dyskutują o skutkach.",
+   "tags": [
+    "francja",
+    "gwarancja",
+    "bateria",
+    "gospodarka"
+   ]
+  },
+  {
+   "start_seconds": 415,
+   "title": "Telefon Jureczka",
+   "summary_1_sentence": "Włodek opowiada o telefonie Jurka, który po rozładowaniu wpadł w pętlę restartów, i unika podania marki.",
+   "tags": [
+    "jurek",
+    "telefon",
+    "samsung",
+    "bateria"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Jureczek"
+ ],
+ "running_jokes": [
+  "Unikanie nazwy Samsung",
+  "Flame wars o Warszawie",
+  "Wszyscy powinni być lekko stronniczy jako kod"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 150,
+   "text": "Gdyby turyści wiedzieli o mojej ulubionej melanżowni, to już by była turystyczna melanżownia."
+  },
+  {
+   "start_seconds": 442,
+   "text": "Najlepsze orzechy spadają na placu Pigal."
+  }
+ ]
+}

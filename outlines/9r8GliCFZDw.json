@@ -1,0 +1,67 @@
+{
+ "id": "9r8GliCFZDw",
+ "title": "Lekko Stronniczy Mazurek",
+ "date": "2014-04-01",
+ "duration": 119,
+ "summary": "Krótki odcinek o konkursie na najlepszego mazurka w Kuchni Lidla, na którego prowadzący piekli ciasto w Poznaniu. Zachęcają do głosowania i rywalizują żartobliwie z Radosławem Kotarskim, który piekł paschę.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Pieczenie mazurka w Poznaniu",
+   "summary_1_sentence": "Wspominają, jak pierwszy raz w życiu piekli własne ciasto pod okiem profesjonalistów.",
+   "tags": [
+    "mazurek",
+    "poznań",
+    "pieczenie",
+    "lidl"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Głosowanie na kuchnialidla.pl",
+   "summary_1_sentence": "Proszą widzów o głosy na ich mazurka, a link ma być w opisie filmu.",
+   "tags": [
+    "głosowanie",
+    "konkurs",
+    "lidl",
+    "mazurek"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Rywalizacja z Radosławem Kotarskim",
+   "summary_1_sentence": "Żartują, że ich mazurek jest lepszy od paschy Radosława Kotarskiego, i obiecują odwdzięczyć się za głosy.",
+   "tags": [
+    "kotarski",
+    "pascha",
+    "rywalizacja",
+    "konkurs"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Prezentacja przepisu",
+   "summary_1_sentence": "Pokazują krótko pieczenie, w tym przesiewanie mąki i czekanie na wypiek.",
+   "tags": [
+    "przepis",
+    "mąka",
+    "ciasto",
+    "pieczenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Samoocena mazurka \"10 na 10\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 54,
+   "text": "Nasz mazurek był lepszy, zdecydowanie lepszy."
+  }
+ ]
+}

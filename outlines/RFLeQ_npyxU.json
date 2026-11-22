@@ -1,0 +1,90 @@
+{
+ "id": "RFLeQ_npyxU",
+ "title": "Rekordowe Dzień Dobry - LS #325",
+ "date": "2012-05-25",
+ "duration": 332,
+ "summary": "Odcinek zaczyna się od reklamy orzechów Rido i rekordowego „Dzień dobry”. Prowadzący postulują krótszy piątkowy dzień pracy, omawiają życie zawodowe widzów i najlepsze zawody na podryw. Pojawiają się też gagi o sponsorach i o konieczności dbania o palce muzyka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Reklama orzechów Rido",
+   "summary_1_sentence": "Włodek reklamuje orzechy arachidowe w czekoladzie z Biedronki i żartuje o mlaskaniu.",
+   "tags": [
+    "orzechy",
+    "biedronka",
+    "reklama",
+    "mlaskanie"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Rekordowe Dzień dobry",
+   "summary_1_sentence": "Prowadzący zastanawiają się, skąd wzięło się nietypowe „Dzień dobry”, i żartują, że ktoś posiadł ciało Karola.",
+   "tags": [
+    "dzień dobry",
+    "żarty",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Grupa na Facebooku i sponsorzy",
+   "summary_1_sentence": "Zapowiedź grupy o tym, kim dla kogo jesteśmy, a potem żarty o końcu kontraktu z Coca-Colą i reklamie Pepsi.",
+   "tags": [
+    "facebook",
+    "coca-cola",
+    "pepsi",
+    "product placement"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Krótszy piątek pracy",
+   "summary_1_sentence": "Prowadzący postulują skrócenie tygodnia pracy do 35 godzin i pytają widzów o ich godziny pracy.",
+   "tags": [
+    "praca",
+    "piątek",
+    "francja",
+    "petycja",
+    "tydzień pracy"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Zawody najlepsze na podryw",
+   "summary_1_sentence": "Prowadzący omawiają listę zawodów, które dobrze działają na podryw, i wspominają muzyków z delikatnymi palcami.",
+   "tags": [
+    "zawody",
+    "podryw",
+    "muzyk",
+    "urzędnik",
+    "mundur"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Grzegorz Turnau",
+  "Bartek"
+ ],
+ "running_jokes": [
+  "fałszywe reklamy i sponsorzy",
+  "Włodek jako muzyk z delikatnymi palcami",
+  "krew się poleje"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 110,
+   "text": "W piątek powinniśmy pracować krócej."
+  },
+  {
+   "start_seconds": 134,
+   "text": "Problem z Pepsi jest taki, że zawsze chciała być coca-colą."
+  },
+  {
+   "start_seconds": 225,
+   "text": "Za mundurem panny sznurem."
+  }
+ ]
+}

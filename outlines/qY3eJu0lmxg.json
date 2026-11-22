@@ -1,0 +1,103 @@
+{
+ "id": "qY3eJu0lmxg",
+ "title": "Kraków jak TVP: 2 miliardy tam, a w Hello Kraków 10 milionów i 0 wyświetleń  Lekko Stronniczy 1960",
+ "date": "2023-04-07",
+ "duration": 1120,
+ "summary": "Prowadzący komentują studio Hello Kraków za 10 milionów złotych i wywiad z prezydentem Krakowa, który ma bardzo mało wyświetleń. Potem dyskutują o głodówkach inspirowanych Chrisem Martinem i Bruce'em Springsteenem, a na koniec mówią o planach na odcinek 2000.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Studio Hello Kraków za 10 milionów",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek o miejskiej telewizji z Krakowa i parodiują jej wstęp.",
+   "tags": [
+    "kraków",
+    "telewizja",
+    "studio",
+    "10 milionów"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Za co płaci Kraków",
+   "summary_1_sentence": "Karol i Włodek analizują, ile miasto wydało na studio i spółkę Kraków 5020, i porównują to z lokalną telewizją w Ropczycach.",
+   "tags": [
+    "kraków 5020",
+    "budżet",
+    "ropczyce",
+    "podatki"
+   ]
+  },
+  {
+   "start_seconds": 330,
+   "title": "Wywiad z prezydentem Krakowa",
+   "summary_1_sentence": "Oglądają wywiad z prezydentem miasta, w którym padają pytania o bombki i choinkę, i komentują jego poziom.",
+   "tags": [
+    "wywiad",
+    "prezydent miasta",
+    "święta",
+    "laurka"
+   ]
+  },
+  {
+   "start_seconds": 567,
+   "title": "Pomysły na lokalną telewizję",
+   "summary_1_sentence": "Zastanawiają się, jakie treści lokalna telewizja mogłaby tworzyć, na przykład o sortowaniu śmieci.",
+   "tags": [
+    "telewizja lokalna",
+    "treści",
+    "śmieci",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 647,
+   "title": "Głodówki i Chris Martin",
+   "summary_1_sentence": "Włodek opowiada o swoich głodówkach inspirowanych Chrisem Martinem, a Karol woli biegać niż się głodzić.",
+   "tags": [
+    "głodówka",
+    "chris martin",
+    "bruce springsteen",
+    "bieganie"
+   ]
+  },
+  {
+   "start_seconds": 985,
+   "title": "Odcinek 2000",
+   "summary_1_sentence": "Odpowiadają na maila o terminie benefisu i mówią, że planują wydarzenie w Warszawie na początek czerwca z ograniczoną liczbą miejsc.",
+   "tags": [
+    "odcinek 2000",
+    "benefis",
+    "warszawa",
+    "czerwiec"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jacek Majchrowski",
+  "Rafał Trzaskowski",
+  "Chris Martin",
+  "Bruce Springsteen",
+  "Mikołaj",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Studio za 10 milionów złotych",
+  "Włodek głodzi się i je tylko kanapkę",
+  "Karol woli biegać niż się głodzić"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 57,
+   "text": "Zbudowaliśmy studio za 10 milionów złotych i to co widzicie jest efektem waszych pieniędzy."
+  },
+  {
+   "start_seconds": 330,
+   "text": "Barszcz czerwony czy grzybowa? A co w tym roku na pana prezydenta talerzu?"
+  },
+  {
+   "start_seconds": 1016,
+   "text": "Jeśli się odbędzie w jakiejś takiej formie zorganizowanej, to na pewno w Warszawie."
+  }
+ ]
+}

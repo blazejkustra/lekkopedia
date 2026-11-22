@@ -1,0 +1,88 @@
+{
+ "id": "HI1Ig0bGW3E",
+ "title": "Pracuj z NAMI - Lekko Stronniczy #1097",
+ "date": "2019-12-17",
+ "duration": 603,
+ "summary": "Prowadzący ogłaszają poszukiwania nowego montażysty programu i parodiują rozmowę o zwolnieniu Karola z telewizji. Omawiają też aplikację symulującą zwalnianie pracowników i czytają wzruszający mail od widzki, która wróciła do programu po latach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź tysiąc setnego odcinka",
+   "summary_1_sentence": "Karol zapowiada piątkowy jubileusz z najlepszymi materiałami sezonu.",
+   "tags": [
+    "jubileusz",
+    "zapowiedź",
+    "odcinek",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Konkurs na nowego montażystę",
+   "summary_1_sentence": "Prowadzący opisują, czego szukają w nowym montażyście, i zachęcają do pisania maili.",
+   "tags": [
+    "montażysta",
+    "rekrutacja",
+    "humor",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Parodia zwolnienia z telewizji",
+   "summary_1_sentence": "Skecz, w którym Karol jest zwalniany przez szefa stacji, a Włodek przejmuje jego rolę.",
+   "tags": [
+    "skecz",
+    "zwolnienie",
+    "tvn",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Aplikacja do symulowania zwolnień",
+   "summary_1_sentence": "Omówienie aplikacji, w której można poćwiczyć rozmowę o zwolnieniu z cyfrowym pracownikiem.",
+   "tags": [
+    "aplikacja",
+    "zwolnienie",
+    "symulator",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 470,
+   "title": "Mail od widzki z leśniczówki",
+   "summary_1_sentence": "Czytanie maila od widzki, która oglądała program w liceum i wróciła do niego jako dorosła.",
+   "tags": [
+    "mail",
+    "widzowie",
+    "wzruszenie",
+    "powrót"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Filip Chajzer"
+ ],
+ "running_jokes": [
+  "Montażysta lekko stronniczy z nieograniczonymi możliwościami rozwoju",
+  "Dzień dobry TVN jako cel kariery Karola",
+  "Regres osobisty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 103,
+   "text": "Ogromne pieniądze, niesamowita kariera, możliwości rozwoju, które są nieograniczone."
+  },
+  {
+   "start_seconds": 260,
+   "text": "Karol, nikt cię nie lubi, nie budzisz pozytywnych emocji u ludzi."
+  },
+  {
+   "start_seconds": 570,
+   "text": "Trzymajcie się tam w tych leśniczówkach."
+  }
+ ]
+}

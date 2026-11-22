@@ -1,0 +1,98 @@
+{
+ "id": "qeSRDy4nhHA",
+ "title": "Obcy na Marsie - LS #380",
+ "date": "2012-08-10",
+ "duration": 408,
+ "summary": "Prowadzący rozmawiają o tym, dlaczego sonda na Marsie ma kamerę o tylko dwóch megapikselach, i żartują z teorii o ukrywaniu przed ludźmi zdjęć z kosmitami. Są też wzmianki o rozbitym lądowniku, grupie z plakatami filmowymi, konkursie Kaps i długi apel o rozsądne spędzenie weekendu.",
+ "topics": [
+  {
+   "start_seconds": 15,
+   "title": "Zielone okulary i Moniczka",
+   "summary_1_sentence": "Karol ma zielone na okularach po malowaniu, a Moniczka wymalowała więcej niż Włodek.",
+   "tags": [
+    "malowanie",
+    "okulary",
+    "moniczka",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 67,
+   "title": "Kamera sondy na Marsie",
+   "summary_1_sentence": "Sonda ma matrycę CCD o dwóch megapikselach, bo była projektowana dawno temu i ma ograniczony przesył danych.",
+   "tags": [
+    "mars",
+    "sonda",
+    "matryca",
+    "megapiksele"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Cienie, kosmici i cenzura NASA",
+   "summary_1_sentence": "Żartują, że NASA ukrywa lepsze zdjęcia, na których widać aliena lub dwóch predatorów za skałą.",
+   "tags": [
+    "nasa",
+    "kosmici",
+    "mars",
+    "spisek"
+   ]
+  },
+  {
+   "start_seconds": 222,
+   "title": "Rozbity lądownik",
+   "summary_1_sentence": "Lądownik wart miliardy dolarów spalił się po starcie po roku testów.",
+   "tags": [
+    "lądownik",
+    "kosmos",
+    "porażka",
+    "nasa"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "Plakaty filmowe i goście z Warszawy",
+   "summary_1_sentence": "Polecają grupę na Facebooku z malowanymi plakatami filmowymi i opowiadają o przyjeździe znajomych prawnika i lekarza.",
+   "tags": [
+    "plakaty",
+    "facebook",
+    "film",
+    "goście"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Konkurs Kaps i apel na weekend",
+   "summary_1_sentence": "Przypominają o konkursie na zdjęcie w koszulce Kaps i życzą widzom kulturalnego weekendu.",
+   "tags": [
+    "kaps",
+    "konkurs",
+    "koszulki",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Moniczka",
+  "Jerzy Kryszak",
+  "Rockalone",
+  "Franz"
+ ],
+ "running_jokes": [
+  "National ASA, czyli NASA",
+  "pracownicy CSI Miami wyostrzają każde zdjęcie",
+  "troglodyci za skałą na Marsie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 191,
+   "text": "Zdjęcia publikowane przez National ASA, czyli NASA, zawierały materiały okrojone."
+  },
+  {
+   "start_seconds": 197,
+   "text": "Nawet oni nie wyostrzą tego bardziej, na Marsie nie ma życia."
+  }
+ ]
+}

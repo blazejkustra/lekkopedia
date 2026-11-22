@@ -1,0 +1,136 @@
+{
+ "id": "8h5O4byq0ms",
+ "title": "Celebracja - LS #100",
+ "date": "2011-07-15",
+ "duration": 1506,
+ "summary": "Setny, jubileuszowy odcinek, w dużej części nakręcony na ulicach Krakowa. Prowadzący szukają pani Kasi i pytają przechodniów, czy znają Lekko Stronniczy i wiedzą, że Wrocław nie jest częścią Polski. Odcinek jest montażem żartów, skeczy, tematów (m.in. Strauss-Kahn, radary, kobiety i bajzel) i kończy się zapowiedzią tortu Czarny Las w następnym odcinku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Setny odcinek",
+   "summary_1_sentence": "Powitanie jubileuszowego odcinka, pozdrowienie od Artura i wprowadzenie do ulicznej sondy.",
+   "tags": [
+    "setny odcinek",
+    "jubileusz",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Sonda uliczna w Krakowie",
+   "summary_1_sentence": "Prowadzący pytają przechodniów o program Lekko Stronniczy, o Wrocław i o panią Kasię.",
+   "tags": [
+    "sonda",
+    "Kraków",
+    "pani Kasia",
+    "Wrocław"
+   ]
+  },
+  {
+   "start_seconds": 406,
+   "title": "Rady na weekend i poezja",
+   "summary_1_sentence": "Pożegnanie fragmentu ulicznego, rady o spacerze po Krakowie i tomiku poezji Szymborskiej.",
+   "tags": [
+    "poezja",
+    "Szymborska",
+    "Kraków",
+    "rady"
+   ]
+  },
+  {
+   "start_seconds": 539,
+   "title": "Strauss-Kahn i przepowiednia Rzymu",
+   "summary_1_sentence": "Rozmowa o oskarżonym o gwałt Straussie-Kahnie i o przepowiedni, że Rzym się zawali.",
+   "tags": [
+    "Strauss-Kahn",
+    "Rzym",
+    "przepowiednia",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 646,
+   "title": "Radary na drogach",
+   "summary_1_sentence": "Porównanie polskich radarów z zachodnioeuropejskimi, które zmniejszają liczbę wypadków.",
+   "tags": [
+    "radary",
+    "drogi",
+    "wypadki",
+    "Polska"
+   ]
+  },
+  {
+   "start_seconds": 715,
+   "title": "Nudyści i dziewczyny",
+   "summary_1_sentence": "Żarty o nagiej zbiorowej sesji zdjęciowej osiemnastu tysięcy osób i o relacjach z dziewczynami.",
+   "tags": [
+    "nudyści",
+    "zdjęcie",
+    "dziewczyny",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 1149,
+   "title": "The Burning House",
+   "summary_1_sentence": "Pytanie, co każdy z prowadzących zabrałby z płonącego domu w dziesięć sekund.",
+   "tags": [
+    "Burning House",
+    "wybór",
+    "rzeczy"
+   ]
+  },
+  {
+   "start_seconds": 1260,
+   "title": "Kobiety oskarżają niesłusznie",
+   "summary_1_sentence": "Żarty o bajzlu w domu i o niesłusznym podejrzewaniu mężczyzn, potem kolejna uliczna rozmowa.",
+   "tags": [
+    "bajzel",
+    "kobiety",
+    "sonda",
+    "przystojni"
+   ]
+  },
+  {
+   "start_seconds": 1443,
+   "title": "Podsumowanie i tort Czarny Las",
+   "summary_1_sentence": "Włodek dziękuje za sto odcinków i zapowiada poprawiny z tortem Czarny Las w poniedziałek.",
+   "tags": [
+    "podsumowanie",
+    "tort",
+    "zapowiedź",
+    "poprawiny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Artur",
+  "pani Kasia",
+  "Agnieszka",
+  "Wisława Szymborska",
+  "Monika",
+  "Krzysztof ze Szczecina",
+  "Strauss-Kahn",
+  "Jack Sparrow"
+ ],
+ "running_jokes": [
+  "Wrocław nie jest częścią Polski",
+  "Czy zna pani program Lekko Stronniczy",
+  "Pani Kasia",
+  "Ślimak w środku miasta",
+  "Mim, którego nie wolno rozpraszać",
+  "Tort Czarny Las"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 212,
+   "text": "Nie spotkałem jeszcze żadnej osoby, która znałaby Lekko Stronniczy."
+  },
+  {
+   "start_seconds": 1469,
+   "text": "Skoro śluby mają poprawiny, to Lekko Stronniczy też powinien mieć poprawiny."
+  }
+ ]
+}

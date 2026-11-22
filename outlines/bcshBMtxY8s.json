@@ -1,0 +1,95 @@
+{
+ "id": "bcshBMtxY8s",
+ "title": "Szkoła idzie - LS #389",
+ "date": "2012-08-23",
+ "duration": 333,
+ "summary": "Odcinek na początek roku szkolnego: prowadzący wspominają szkolne czasy, pierwsze lekcje i religię. Rozmawiają o drogich i corocznie zmienianych podręcznikach oraz o pomyśle e-podręczników. Na koniec poruszają temat picia wśród studentów.",
+ "topics": [
+  {
+   "start_seconds": 23,
+   "title": "Sen o tablecie i kubek",
+   "summary_1_sentence": "Karol opowiada sen o Galaxy Tabie i pokazuje kubek ze sklepu Lekkostronniczych.",
+   "tags": [
+    "sen",
+    "galaxy tab",
+    "kubek",
+    "merch"
+   ]
+  },
+  {
+   "start_seconds": 49,
+   "title": "Wspomnienia ze szkoły",
+   "summary_1_sentence": "Obaj wspominają pierwsze lekcje, wypracowanie o wakacjach, minusy w półroczu i religię.",
+   "tags": [
+    "szkoła",
+    "wspomnienia",
+    "wakacje",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 125,
+   "title": "Koszt podręczników",
+   "summary_1_sentence": "Wyprawka szkolna kosztuje około 500 zł na ucznia, a wydawcy co roku zmieniają kilka obrazków i nazywają to nowym wydaniem.",
+   "tags": [
+    "podręczniki",
+    "wydawnictwa",
+    "pieniądze",
+    "wyprawka"
+   ]
+  },
+  {
+   "start_seconds": 177,
+   "title": "Jeden podręcznik na ławkę",
+   "summary_1_sentence": "Wspominają, jak na matematyce wystarczał jeden podręcznik na dwie osoby.",
+   "tags": [
+    "matematyka",
+    "ławka",
+    "wspomnienia",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "E-podręczniki",
+   "summary_1_sentence": "Pytają, dlaczego nie wprowadzić e-podręczników, skoro eksperci podchodzą do nich sceptycznie, i proszą widzów o opinie.",
+   "tags": [
+    "e-podręczniki",
+    "technologia",
+    "edukacja",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Pijący studenci",
+   "summary_1_sentence": "Omawiają artykuł, według którego pijący studenci są szczęśliwsi, i protest rodziców przeciwko piciu.",
+   "tags": [
+    "studenci",
+    "alkohol",
+    "studia",
+    "rodzice"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Adrian",
+  "Marek"
+ ],
+ "running_jokes": [
+  "Widzenie cycków po zamknięciu oczu i częste mruganie Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 100,
+   "text": "Za każdym razem jak zamykam oczy, widzę cycki."
+  },
+  {
+   "start_seconds": 233,
+   "text": "Wiesz, jak mało piłem na studiach."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "gewuSmduu7s",
+ "title": "Copy paste - LS #553",
+ "date": "2013-04-10",
+ "duration": 380,
+ "summary": "Odcinek o serwisie Kopiuj-Wklej z gotowymi rozwiązaniami zadań domowych, połączony ze skeczem o kumplu z budowy i szkolnych czasach z Tibią. W drugiej części prowadzący omawiają plan British Library, by archiwizować brytyjskie strony, i żartują z pomysłu zapisu internetu na dyskietce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Internet i kumpel z budowy",
+   "summary_1_sentence": "Parodia rozmowy z dawnym kolegą z liceum, który pracuje na budowie i czeka na pustaki.",
+   "tags": [
+    "skecz",
+    "budowa",
+    "internet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Serwis Kopiuj-Wklej",
+   "summary_1_sentence": "Nowy serwis z rozwiązaniami zadań z podręczników w abonamencie 2 zł tygodniowo, a według ankiety 93% uczniów ma trudności z pracami domowymi.",
+   "tags": [
+    "szkoła",
+    "zadania domowe",
+    "serwis",
+    "abonament"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Skecz o szkolnej przerwie",
+   "summary_1_sentence": "Dwaj uczniowie ustalają przepisywanie zadania z historii, grę w Tibię i ukrywanie tego przed matką.",
+   "tags": [
+    "skecz",
+    "tibia",
+    "szkoła",
+    "gildia"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "British Library archiwizuje internet",
+   "summary_1_sentence": "British Library chce zapisać brytyjskie strony, a prowadzący wspominają webarchive i żartują o dyskietce.",
+   "tags": [
+    "british library",
+    "archiwum",
+    "internet",
+    "dyskietka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Jędrek"
+ ],
+ "running_jokes": [
+  "Tibia",
+  "Pustaki na budowie",
+  "Dyskietka jako nośnik internetu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Nowy serwis zupełnie zwolni uczniów od myślenia."
+  },
+  {
+   "start_seconds": 337,
+   "text": "Rok internetu to tyle co 300 lat na papierze."
+  }
+ ]
+}

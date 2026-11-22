@@ -1,0 +1,58 @@
+{
+ "id": "5aTKK40bVdA",
+ "title": "Co to jest Lekko Stronniczy?",
+ "date": "2022-08-16",
+ "duration": 122,
+ "summary": "Krótki odcinek, w którym Włodek Markowicz i Karol Paciorek opowiadają, jak powstaje program Lekko Stronniczy. Wspominają zbieranie tematów, nagrywanie i montaż oraz nagrodę Blog Roku 2011.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Jak powstaje program",
+   "summary_1_sentence": "Żartobliwie opisują, jak zbierają tematy, nagrywają rozmowy i przekazują je montażystom.",
+   "tags": [
+    "format",
+    "program",
+    "tematy",
+    "montaż",
+    "kulisy"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Blog Roku 2011",
+   "summary_1_sentence": "Przypominają o nagrodzie dla bloga i wprowadzają się jako prowadzący.",
+   "tags": [
+    "blog roku",
+    "nagroda",
+    "prowadzący",
+    "historia",
+    "lekko stronniczy"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "inFakt i drugi kanał",
+   "summary_1_sentence": "Włodek wspomina pracę w inFakcie w Krakowie i drugim kanale, na którym rozmawia z ludźmi.",
+   "tags": [
+    "infakt",
+    "kraków",
+    "księgowość",
+    "kanał",
+    "włodek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Wybieramy najmniej ciekawe tematy i zaczynamy nagrywać"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 56,
+   "text": "To co przedstawiliśmy, zostało uhonorowane nagrodą Blog Roku 2011."
+  }
+ ]
+}

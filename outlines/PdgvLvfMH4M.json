@@ -1,0 +1,103 @@
+{
+ "id": "PdgvLvfMH4M",
+ "title": "Zakup kontrolowany - LS #895",
+ "date": "2014-08-01",
+ "duration": 293,
+ "summary": "Odcinek o badaniach śledzenia wzroku (eye tracking) na reklamach i półkach sklepowych. Prowadzący omawiają, gdzie patrzą mężczyźni i kobiety, jak marketingowcy wykorzystują twarze na billboardach i jak sklepy ustawiają towary.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kryzys wieku średniego",
+   "summary_1_sentence": "Włodek rozpoczyna od wątku o kryzysie wieku średniego i jego przesunięciu w czasie.",
+   "tags": [
+    "kryzys",
+    "wiek średni",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Gdzie patrzymy w reklamach",
+   "summary_1_sentence": "Prowadzący pokazują obrazki z zaznaczonymi punktami, na których zatrzymuje się wzrok widza.",
+   "tags": [
+    "reklama",
+    "billboardy",
+    "twarze"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Mięso i owoce",
+   "summary_1_sentence": "Rozmowa o tym, jak poznawać produkty, ze śmiechem o pukaniu w melony.",
+   "tags": [
+    "zakupy",
+    "mięso",
+    "owoce"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Różnice między mężczyznami i kobietami",
+   "summary_1_sentence": "Najpierw wszyscy patrzą na twarz, a kobiety zwracają też uwagę na buty.",
+   "tags": [
+    "płeć",
+    "twarz",
+    "buty"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Półki w sklepach",
+   "summary_1_sentence": "Znajoma opowiada o badaniu ruchu gałek ocznych w sklepach i cenach miejsc na półkach.",
+   "tags": [
+    "sklep",
+    "półki",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Porsche i baseballista",
+   "summary_1_sentence": "Przykłady plakatów, na których wzrok kieruje się na twarz modela lub produkt.",
+   "tags": [
+    "plakat",
+    "porsche",
+    "wzrok"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Weekend w galerii",
+   "summary_1_sentence": "Zakończenie z uwagą o świątyniach konsumpcji w weekend.",
+   "tags": [
+    "weekend",
+    "galeria",
+    "konsumpcja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Scarlett Johansson",
+  "Joseph Conrad",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Pukanie w melona zamiast lizania",
+  "Świątynie konsumpcji po kościele"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 56,
+   "text": "Marketingowcy zdają sobie świetnie z tego sprawę, że twarze na billboardach sprzedają się świetnie."
+  },
+  {
+   "start_seconds": 207,
+   "text": "Jeżeli chcesz, żeby twoje płatki były na tej półce, to jest drożej, bo tu więcej patrzą."
+  },
+  {
+   "start_seconds": 273,
+   "text": "Weekend się zbliża, wiadomo, świątynie konsumpcji wzywają po kościele w galerii."
+  }
+ ]
+}

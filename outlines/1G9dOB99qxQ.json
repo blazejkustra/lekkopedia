@@ -1,0 +1,68 @@
+{
+ "id": "1G9dOB99qxQ",
+ "title": "Lekko Stronniczy - Degustacja",
+ "date": "2013-03-15",
+ "duration": 200,
+ "summary": "Specjalny bonusowy odcinek o piwie, zainspirowany przesyłką od Tyskiego. Prowadzący robią ślepą degustację piw Tyskie Gronie i Tyskie Klasyczne, próbują techniki degustacji i pokazują planszę o odpowiedzialnym piciu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przesyłka od Tyskiego",
+   "summary_1_sentence": "Tyskie napisało do prowadzących, czy chcą piwa, i wysłało im dwa rodzaje.",
+   "tags": [
+    "tyskie",
+    "wstęp",
+    "piwo",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Ślepa degustacja",
+   "summary_1_sentence": "Karol i Włodek nalewają sobie nawzajem Gronie i Klasyczne, żeby zgadywać po wyglądzie i smaku.",
+   "tags": [
+    "degustacja",
+    "piwo",
+    "blind tasting",
+    "tyskie"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Technika degustacji",
+   "summary_1_sentence": "Wykonują instrukcje od producenta dotyczące wąchania, mieszania i smakowania piwa.",
+   "tags": [
+    "degustacja",
+    "technika",
+    "smak",
+    "zapach"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Plansza prawna",
+   "summary_1_sentence": "Z powodu rady prawnika wstawiają planszę o odpowiedzialnym piciu i nieprowadzeniu po alkoholu.",
+   "tags": [
+    "prawnik",
+    "alkohol",
+    "odpowiedzialność",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [],
+ "running_jokes": [
+  "Ślepa degustacja z błędnym rozpoznawaniem piw",
+  "Plansza prawna dla dojrzałych jak my"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 88,
+   "text": "Zajebiście wygląda, jak Kolak."
+  },
+  {
+   "start_seconds": 160,
+   "text": "Alkohol jest tylko i wyłącznie dla ludzi dorosłych, dojrzałych, tak jak my."
+  }
+ ]
+}

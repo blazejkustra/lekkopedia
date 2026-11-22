@@ -1,0 +1,104 @@
+{
+ "id": "GtP35jtnTGI",
+ "title": "Uwolnić muzykę Chopina - LS #665",
+ "date": "2013-09-13",
+ "duration": 285,
+ "summary": "Piątkowy odcinek zaczyna się parodią programu telewizyjnego z ekspertem od muzyki klasycznej. Prowadzący omawiają kampanię na Kickstarterze, która ma uwolnić muzykę Chopina, i komentarz do abonamentu TVP, a rozmowa przechodzi w absurdalne wywody o kawie i azbeście.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia programu telewizyjnego",
+   "summary_1_sentence": "Prowadzący zapowiadają odcinek o muzyce klasycznej jako parodię telewizyjnej rozmowy z ekspertem.",
+   "tags": [
+    "parodia",
+    "telewizja",
+    "muzyka klasyczna"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Wywiad z ekspertem",
+   "summary_1_sentence": "Karol przepytuje Włodka w manierze telewizyjnego prezentera i pyta o abonament TVP.",
+   "tags": [
+    "skecz",
+    "wywiad",
+    "abonament",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Kickstarter dla muzyki Chopina",
+   "summary_1_sentence": "Aaron Dan zbiera 75 tysięcy dolarów na zapłatę muzykom za nagranie wszystkich utworów Chopina.",
+   "tags": [
+    "chopin",
+    "kickstarter",
+    "muzyka klasyczna",
+    "prawa autorskie"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Telewizja Polska i abonament",
+   "summary_1_sentence": "Prowadzący pytają, dlaczego to Amerykanin musi uwalniać Chopina, i sugerują audyt w TVP.",
+   "tags": [
+    "tvp",
+    "abonament",
+    "audyt",
+    "kultura"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Azbest i kawa",
+   "summary_1_sentence": "Rozmowa w roli eksperta schodzi na azbest na dachu stajni i gorzką kawę.",
+   "tags": [
+    "azbest",
+    "kawa",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Kawa biała czy czarna",
+   "summary_1_sentence": "Dygresja o tym, czy mówić biała kawa, i o muzyce klasycznej przy seksie.",
+   "tags": [
+    "kawa",
+    "absurd",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Zakończenie w roli telewizji Wodzisław",
+   "summary_1_sentence": "Prowadzący żegnają się jako partyzancka telewizja, której nikt nie płaci abonamentu.",
+   "tags": [
+    "zakończenie",
+    "abonament",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Fryderyk Chopin",
+  "Aaron Dan",
+  "Rafał Blechacz",
+  "Juliusz Braun",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Telewizja Wodzisław bez abonamentu",
+  "Absurdalne pytania o kawę i azbest"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Muzyka klasyczna jest tak stara, że powinna być za darmo."
+  },
+  {
+   "start_seconds": 234,
+   "text": "Ostatnia babcia, która jeszcze płaciła abonament, już zmarła."
+  }
+ ]
+}

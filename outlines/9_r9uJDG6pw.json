@@ -1,0 +1,123 @@
+{
+ "id": "9_r9uJDG6pw",
+ "title": "Studiował, ale się nie zaciągał?",
+ "date": "2024-12-02",
+ "duration": 797,
+ "summary": "Prowadzący komentują sprawę studiów Szymona Hołowni w Collegium Humanum i jego tłumaczenia. Potem oglądają nagranie z kierowcą ciężarówki na przejeździe kolejowym oraz czytają mail o tym, że Gdańsk po zmianie przepisów stał się największym miastem Polski pod względem powierzchni.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Hołownia i Collegium Humanum",
+   "summary_1_sentence": "Rozmowa o tym, że Hołownia wcześniej zapisał się na studia w Collegium Humanum i jak z tego tłumaczy się publicznie.",
+   "tags": [
+    "hołownia",
+    "collegium humanum",
+    "studia",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Archiwalny wywiad o szkole",
+   "summary_1_sentence": "Pokazują nagranie, w którym Hołownia reaguje na pytania o uczelnię uznawaną za kuźnię kadr PiS.",
+   "tags": [
+    "wywiad",
+    "uczelnia",
+    "pis",
+    "mba"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Żart o dzienniczku",
+   "summary_1_sentence": "Wstawka komiczna o matce wracającej z wywiadówki i ocenach, która kończy się MBA na kolegium.",
+   "tags": [
+    "żart",
+    "wywiadówka",
+    "oceny",
+    "mba"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Nagonka czy wyjaśnienie",
+   "summary_1_sentence": "Oceniają konferencję i wywiad Hołowni, uznając, że brakuje konkretów, i porównują sprawę do mandatu za prędkość.",
+   "tags": [
+    "hołownia",
+    "wyjaśnienia",
+    "konferencja",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Newsweek i artykuły o Collegium Humanum",
+   "summary_1_sentence": "Przypominają artykuły o systemie wpisywania ocen i szybkich dyplomach MBA oraz o osobach, które stworzyły uczelnię.",
+   "tags": [
+    "newsweek",
+    "dyplomy",
+    "mba",
+    "czarnecki"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Przejazd kolejowy: nagranie z kierowcą",
+   "summary_1_sentence": "Komentują nagranie z przejazdu z rogatkami, na którym kierowca ciężarówki łamie szlaban, i dyskutują o psychice w sytuacji stresu.",
+   "tags": [
+    "przejazd",
+    "kolej",
+    "szlaban",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 635,
+   "title": "Gdańsk największym miastem Polski",
+   "summary_1_sentence": "Mail Olafa opisuje, że po zmianie przepisów wody terytorialne należą do gmin, więc Gdańsk stał się największy powierzchniowo.",
+   "tags": [
+    "gdańsk",
+    "mail",
+    "powierzchnia",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 714,
+   "title": "Ryby Bałtyku i byczki",
+   "summary_1_sentence": "Żartobliwy wątek o rybach „z paszportem gdańskim”, byczkach i innych zwierzętach Bałtyku.",
+   "tags": [
+    "bałtyk",
+    "ryby",
+    "byczki",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Szymon Hołownia",
+  "Leszek Miller",
+  "Ryszard Czarnecki",
+  "Olaf"
+ ],
+ "running_jokes": [
+  "„On palił, ale się nie zaciągał” wobec Hołowni",
+  "Koledzy Leszka Millera",
+  "Gdańsk jako największe miasto Polski",
+  "Byczki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Do niczego się nigdy nie przyznawaj, czyli on palił, ale się nie zaciągał."
+  },
+  {
+   "start_seconds": 218,
+   "text": "Z takimi ocenami to jedyne, co ci zostanie, to MBA na kolegium."
+  },
+  {
+   "start_seconds": 689,
+   "text": "Ryby mają normalnie gdańskie paszporty i mogą kupować mikrokawalerki."
+  }
+ ]
+}

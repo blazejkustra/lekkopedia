@@ -1,0 +1,102 @@
+{
+ "id": "m_-Hqob-pe8",
+ "title": "Matura to Bzdet - LS #361",
+ "date": "2012-07-16",
+ "duration": 466,
+ "summary": "Prowadzący rozmawiają o maturze zdawanej według klucza, o tym, że zbyt wielu Polaków chce mieć studia humanistyczne, i o imigrantach do prostych prac. Radzą widzom wybierać kierunki techniczne, wspominają szkolnych pedagogów, a odcinek kończy się żartem o gigantycznym robocie Karola.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Kącik niezadowolonego konsumenta",
+   "summary_1_sentence": "Włodek skarży się na klapki za 20 zł, które rozleciały się po dwóch tygodniach.",
+   "tags": [
+    "klapki",
+    "konsument",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Matura według klucza",
+   "summary_1_sentence": "Skecz z odpowiedzią ustną przechodzi w rozmowę o tym, że klucz maturalny premiuje wypisywanie rzeczy oczywistych i naukę z samych streszczeń.",
+   "tags": [
+    "matura",
+    "klucz",
+    "streszczenia",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Złota reguła z liceum",
+   "summary_1_sentence": "Karol opowiada, że nie pisał oczywistości na maturze i przez to tracił punkty.",
+   "tags": [
+    "matura",
+    "punkty",
+    "liceum"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Studia a rynek pracy",
+   "summary_1_sentence": "Rozmowa o tym, że za dużo osób studiuje kierunki typu pedagogika i kultura, a brakuje ludzi do zwykłych zawodów, w tym o pracownikach z zagranicy.",
+   "tags": [
+    "studia",
+    "praca",
+    "imigranci",
+    "pedagogika"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Rady przy wyborze kierunku",
+   "summary_1_sentence": "Karol odpowiada na maile widzów i zwykle radzi wybierać kierunki techniczne zamiast kolejnych humanistycznych.",
+   "tags": [
+    "wybór studiów",
+    "politechnika",
+    "maile",
+    "rada"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Pedagog i doradca szkolny",
+   "summary_1_sentence": "Prowadzący wspominają szkolnych pedagogów i żartują z rozmowy z pedagogiem po bójce.",
+   "tags": [
+    "pedagog",
+    "szkoła",
+    "skecz",
+    "doradca"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Robot Karola",
+   "summary_1_sentence": "Żartobliwy plan Karola, by zrekrutować absolwentów politechnik do budowy ogromnego robota i przejęcia świata.",
+   "tags": [
+    "robot",
+    "żart",
+    "uczelnie techniczne",
+    "plan"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Włodek jako uczeń, który nie przeczytał tekstu",
+  "Tajemny plan Karola i gigantyczny robot"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 3,
+   "text": "ilu potrzebujemy Pedagogów, ilu potrzebujemy specjalistów od stosunków międzynarodowych"
+  },
+  {
+   "start_seconds": 257,
+   "text": "po technicznych prędzej się dostanie pracę niż po kolejnej Animacji Kultury"
+  }
+ ]
+}

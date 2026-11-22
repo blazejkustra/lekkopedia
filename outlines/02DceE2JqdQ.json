@@ -1,0 +1,95 @@
+{
+ "id": "02DceE2JqdQ",
+ "title": "Film polski - LS #92",
+ "date": "2011-07-05",
+ "duration": 377,
+ "summary": "Odcinek wakacyjnej serii krótkich odcinków. Prowadzący krytykują film promujący polską prezydencję w UE i apelują do Tomasza Bagińskiego, żartują o biciu dzieci w stylu Wojciecha Manna i zapowiadają filmik kończący akcję charytatywną. Na koniec Włodek żartuje z Karola jako tybetańskiego mnicha.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Krótka seria wakacyjna",
+   "summary_1_sentence": "Powitanie i żarty o tym, że odcinki wakacyjne miały być krótsze, oraz o wzajemnych przedstawianiu się.",
+   "tags": [
+    "intro",
+    "wakacje",
+    "krótkie odcinki"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Film polskiej prezydencji i Bagiński",
+   "summary_1_sentence": "Prowadzący oglądają film o polskiej prezydencji i kierują oficjalny apel do Tomasza Bagińskiego, żeby wrócił do dobrej formy.",
+   "tags": [
+    "film",
+    "prezydencja",
+    "Bagiński",
+    "apel"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Nutella i grupa na Facebooku",
+   "summary_1_sentence": "Karol je kanapkę z nutellą przed kamerą, a prowadzący komentują grupę na dziś i nierozumienie płci przeciwnej.",
+   "tags": [
+    "nutella",
+    "grupa na facebooku",
+    "kobiety i mężczyźni"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Czy bić dzieci",
+   "summary_1_sentence": "Na podstawie wpisu z forum prowadzący żartobliwie cytują wychowawcze porady Wojciecha Manna.",
+   "tags": [
+    "bicie dzieci",
+    "forum",
+    "Wojciech Mann",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Zakończenie akcji charytatywnej",
+   "summary_1_sentence": "Zapowiedź filmiku kończącego akcję i informacja, że zebrano cztery tysiące złotych oraz dary od sponsorów.",
+   "tags": [
+    "akcja charytatywna",
+    "zbiórka",
+    "sponsorzy"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Karol jako tybetański mnich",
+   "summary_1_sentence": "Włodek stylizuje Karola na tybetańskiego mnicha, który medytuje i niczym się nie przejmuje.",
+   "tags": [
+    "mnich",
+    "medytacja",
+    "Karol",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tomasz Bagiński",
+  "Wojciech Mann",
+  "Arystoteles",
+  "Platon"
+ ],
+ "running_jokes": [
+  "Grupa na Facebooku na dziś",
+  "Karol jako mnich medytujący",
+  "Apel do Tomasza Bagińskiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 190,
+   "text": "Tomasz kiedyś robił dobre filmy, teraz robi złe, to jest puenta."
+  },
+  {
+   "start_seconds": 165,
+   "text": "Sztuka spadania była fajna, katedra była fajna, katedra była mega i to 10 lat temu."
+  }
+ ]
+}

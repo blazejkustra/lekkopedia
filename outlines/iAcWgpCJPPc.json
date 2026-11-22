@@ -1,0 +1,120 @@
+{
+ "id": "iAcWgpCJPPc",
+ "title": "Kilka słów o o. Adamie Szustaku 😇 - Lekko Stronniczy 1768",
+ "date": "2022-07-13",
+ "duration": 996,
+ "summary": "Odcinek z żartami o wakacjach, Mazurskiej Nocy Kabaretowej, piosence o Oli i kradzieżach w Żyrzynie. Pojawiają się też reklama Playa, mail o piosence „Czarne oczka” i wątek związany z o. Adamem Szustakiem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp w autobusie",
+   "summary_1_sentence": "Luźny początek z żartami i problemami z zasięgiem.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "autobus"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Kabaret i wakacje",
+   "summary_1_sentence": "Rozmawiają o Mazurskiej Nocy Kabaretowej i wakacyjnych kierunkach, w tym Słowenii i Batumi.",
+   "tags": [
+    "kabaret",
+    "mazury",
+    "wakacje",
+    "słowenia",
+    "batumi"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Piosenka o Oli",
+   "summary_1_sentence": "Włodek śpiewa żartobliwą piosenkę o Oli i spadającej na gitarę podłodze.",
+   "tags": [
+    "piosenka",
+    "ola",
+    "gitara",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Kradzieże w Żyrzynie",
+   "summary_1_sentence": "Opisują 41-latka z Żyrzyna, który kradł ławki i kwiaty, by udekorować własną posesję.",
+   "tags": [
+    "żyrzyn",
+    "kradzież",
+    "policja",
+    "posesja"
+   ]
+  },
+  {
+   "start_seconds": 551,
+   "title": "Grzegorz i Boris Johnson",
+   "summary_1_sentence": "Żartobliwa rozmowa o odejściu Borisa Johnsona i wakacjach w Wielkiej Brytanii.",
+   "tags": [
+    "boris johnson",
+    "wielka brytania",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 605,
+   "title": "Szarlotka z Biedronki",
+   "summary_1_sentence": "Dyskusja o tym, czy szarlotka z Biedronki jest dobra i czy to jeszcze szarlotka.",
+   "tags": [
+    "szarlotka",
+    "biedronka",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 710,
+   "title": "Reklama Play",
+   "summary_1_sentence": "Wstawka o wakacyjnej ofercie Play na kartę.",
+   "tags": [
+    "reklama",
+    "play",
+    "wakacje",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 843,
+   "title": "Czarne oczka i Szustak",
+   "summary_1_sentence": "Czytają maila o festynie parafialnym i piosence „Czarne oczka” oraz żartują z miniaturki o. Szustaka.",
+   "tags": [
+    "czarne oczka",
+    "szustak",
+    "festyn",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Boris Johnson",
+  "Adam Szustak",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Piosenka o Oli i spadającej podłodze",
+  "Żarty z nazw miejscowości (Żyrzyn, Kurowo)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 392,
+   "text": "Facet kradł ławki, kwiaty i ogólnie co mu się podobało"
+  },
+  {
+   "start_seconds": 665,
+   "text": "Ty potrafiłbyś sam sobie kupić kartkę i napisać laurkę dla Włodka"
+  },
+  {
+   "start_seconds": 15,
+   "text": "Czy to ładną piosenkę wprowadzimy Oli"
+  }
+ ]
+}

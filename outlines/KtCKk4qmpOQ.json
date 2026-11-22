@@ -1,0 +1,134 @@
+{
+ "id": "KtCKk4qmpOQ",
+ "title": "Taksówkarz - odpowiedź na krytykę",
+ "date": "2024-02-20",
+ "duration": 1043,
+ "summary": "Włodek i Karol odpowiadają na mail od wrocławskiego taksówkarza Stanisława, który krytykował ich materiał o zawyżonej cenie kursu spod Warszawy Centralnej. Dyskutują o taryfach, aplikacjach przewozowych, szarej strefie i uczciwości, czytają też historię słuchaczki Eweliny i kończą apelem o wzajemny szacunek.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Mail od taksówkarza Stanisława",
+   "summary_1_sentence": "Karol czyta wiadomość taksówkarza, który tłumaczy, czemu jego zdaniem nie warto zamawiać taksówek przez aplikacje.",
+   "tags": [
+    "mail",
+    "taksówkarz",
+    "aplikacje",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Uczciwy taksówkarz i prowizje aplikacji",
+   "summary_1_sentence": "Prowadzący wyłapują nieścisłości w liście i rozmawiają o prowizjach, kosztach i dokładaniu do kursów.",
+   "tags": [
+    "taksometr",
+    "prowizja",
+    "koszty",
+    "uczciwość"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Postój przy Centralnej i kurs za 64 zł",
+   "summary_1_sentence": "Włodek i Karol spierają się o intencje taksówkarza, który nie włączył taksometru i zażądał 64 zł.",
+   "tags": [
+    "postój",
+    "centralna",
+    "taksometr",
+    "cena"
+   ]
+  },
+  {
+   "start_seconds": 442,
+   "title": "Cennik, szara strefa i apka",
+   "summary_1_sentence": "Rozmowa o tym, że uczciwy taksówkarz ustala cenę przed kursem, i o tym, czemu obaj wybierają aplikację.",
+   "tags": [
+    "cennik",
+    "szara strefa",
+    "podatki",
+    "aplikacja"
+   ]
+  },
+  {
+   "start_seconds": 550,
+   "title": "Nawigacja kontra znajomość miasta",
+   "summary_1_sentence": "Prowadzący zgadzają się, że znajomość miasta się przydaje, ale nawigacja zwykle omija korki skuteczniej.",
+   "tags": [
+    "nawigacja",
+    "korki",
+    "miasto",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 685,
+   "title": "Bolt i jakość przejazdu",
+   "summary_1_sentence": "Karol mówi, że przy podobnej jakości woli tańszy przejazd z aplikacji niż drogą taksówkę.",
+   "tags": [
+    "bolt",
+    "jakość",
+    "cena",
+    "licencja"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Historia Eweliny w ciąży",
+   "summary_1_sentence": "Słuchaczka opisuje, jak taksówkarz pomógł jej zdążyć na pociąg w siódmym miesiącu ciąży.",
+   "tags": [
+    "historia",
+    "pociąg",
+    "ciąża",
+    "taksówkarz"
+   ]
+  },
+  {
+   "start_seconds": 842,
+   "title": "Dobre taksówki, napiwki i plecak w Bolcie",
+   "summary_1_sentence": "Obaj opowiadają o lepszych korporacjach, o licencjach i o kierowcy, który odwiózł zgubiony plecak.",
+   "tags": [
+    "taksówka",
+    "napiwek",
+    "licencje",
+    "plecak"
+   ]
+  },
+  {
+   "start_seconds": 973,
+   "title": "Bez nienawiści do taksówkarzy",
+   "summary_1_sentence": "Prowadzący deklarują, że chcą godziwie płacić za pracę taksówkarzy, i zachęcają obie strony do szacunku.",
+   "tags": [
+    "zakończenie",
+    "szacunek",
+    "taksówkarze",
+    "apel"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stanisław",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Ewelina",
+  "Łona"
+ ],
+ "running_jokes": [
+  "Raczej jestem uczciwym taksówkarzem",
+  "Złote klamki",
+  "Ocenianie intencji taksówkarza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Raczej jestem uczciwym taksówkarzem. Zawsze odpalam taksometr. Raczej zawsze."
+  },
+  {
+   "start_seconds": 259,
+   "text": "Frontem do klienta, a nie dupą się stoi."
+  },
+  {
+   "start_seconds": 973,
+   "text": "No hate taxi, ja używam taksówek i chciałbym wam płacić godziwie za waszą pracę."
+  }
+ ]
+}

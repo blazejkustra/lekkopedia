@@ -1,0 +1,145 @@
+{
+ "id": "kvq8BOrd1qo",
+ "title": "Piesek to zdrowie",
+ "date": "2026-02-25",
+ "duration": 745,
+ "summary": "Odcinek zaczyna się od historii policjanta i kierowcy zatrzymanych w Wołominie pod wpływem narkotyków oraz od kar za jazdę po alkoholu. Potem prowadzący omawiają fałszywe zdjęcia tworzone przez AI i nowe oszustwa z przerabianiem zdjęć jedzenia. Główny wątek to badanie o psach i spowolnieniu demencji, a na koniec rozmawiają o ciszy, słuchawkach i metodach nauki.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wstęp o atomach i świadomości",
+   "summary_1_sentence": "Karol zaczyna od absurdalnego monologu o pochodzeniu atomów i świadomości.",
+   "tags": [
+    "wstęp",
+    "humor",
+    "świadomość"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Policjant i kierowca pod wpływem w Wołominie",
+   "summary_1_sentence": "Prowadzący opowiadają z przymrużeniem oka historię policjanta zatrzymującego kierowcę, obaj zostali przyłapani na narkotykach.",
+   "tags": [
+    "policja",
+    "narkotyki",
+    "Wołomin",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Kary za jazdę po alkoholu",
+   "summary_1_sentence": "Włodek tłumaczy, od jakiego stężenia alkoholu grozi więzienie.",
+   "tags": [
+    "alkohol",
+    "prawo",
+    "kary",
+    "kierowcy"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Fałszywe zdjęcia z AI",
+   "summary_1_sentence": "Omawiają zdjęcia generowane przez AI, w tym rzekome ostatnie zdjęcie Philipa Seymoura Hoffmana, i pytają, po co ktoś to robi.",
+   "tags": [
+    "AI",
+    "dezinformacja",
+    "Hoffman",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 269,
+   "title": "Oszustwa na zwrot za jedzenie",
+   "summary_1_sentence": "Rozmawiają o przerabianiu zdjęć dostarczonego jedzenia, żeby wyłudzić zwrot, i o utracie zaufania do internetu.",
+   "tags": [
+    "oszustwa",
+    "dostawy jedzenia",
+    "AI",
+    "zaufanie"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Pies a ryzyko demencji",
+   "summary_1_sentence": "Badanie z Japonii sugeruje, że posiadanie psa wiąże się z lepszą odpornością na demencję przez ruch i kontakty z ludźmi.",
+   "tags": [
+    "psy",
+    "demencja",
+    "badanie",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Rozmowy z innymi psiarzami",
+   "summary_1_sentence": "Włodek opowiada, jak przez psa poznał wielu ludzi w parku i jak powstają nieformalne grupki spacerowiczów.",
+   "tags": [
+    "psy",
+    "park",
+    "znajomości",
+    "spacer"
+   ]
+  },
+  {
+   "start_seconds": 452,
+   "title": "Bez słuchawek, meblościanka i odśnieżanie",
+   "summary_1_sentence": "Luźna rozmowa o chodzeniu bez słuchawek, meblościance i bólu pleców po odśnieżaniu.",
+   "tags": [
+    "słuchawki",
+    "plecy",
+    "meblościanka",
+    "codzienność"
+   ]
+  },
+  {
+   "start_seconds": 554,
+   "title": "Cisza, hałas i nauka z YouTube",
+   "summary_1_sentence": "Rozmawiają o męczących bodźcach, pracy w ciszy i filmikach typu study with me z oddychaniem na kwadrat.",
+   "tags": [
+    "cisza",
+    "nauka",
+    "study with me",
+    "oddech"
+   ]
+  },
+  {
+   "start_seconds": 684,
+   "title": "Zakończenie: kłaniamy się aż po same kule",
+   "summary_1_sentence": "Żartobliwe pożegnanie, w którym Włodek kończy popularną frazę Karola.",
+   "tags": [
+    "outro",
+    "żarty",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Snoop Dogg",
+  "Philip Seymour Hoffman",
+  "Teresa Dobrzyńska"
+ ],
+ "running_jokes": [
+  "Kłaniamy się nisko, aż po same kule",
+  "Swój swego pozna",
+  "Idziesz do pierdla",
+  "Wołomin"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 35,
+   "text": "Nie wiemy skąd jest świadomość. Chyba, że Bóg."
+  },
+  {
+   "start_seconds": 400,
+   "text": "Ja poznałem tylu ludzi przez to, jak mam psa."
+  },
+  {
+   "start_seconds": 709,
+   "text": "Za każdym razem czekam, aż wreszcie raz powie: kłaniamy się wam aż po same kule."
+  }
+ ]
+}

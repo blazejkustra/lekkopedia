@@ -1,0 +1,123 @@
+{
+ "id": "CnMF9k6Spz8",
+ "title": "Polska policja i fotoradary w Polsce",
+ "date": "2023-10-27",
+ "duration": 868,
+ "summary": "Piątkowy odcinek zaczyna się od maila byłej pracownicy krakowskiej drogówki, która broni policyjnych radarów, co prowadzący komentują ironicznie. Potem odcinek schodzi na wspomnienia z 2010 roku, gdy Włodek i Karol z kolegą Jurkiem próbowali zrobić domowy obiektyw anamorficzny z pleksi, a wygrzebane stare maile i zaginiony film z Dropboxa dają sporo śmiechu. Na koniec prowadzący zachęcają widzów, żeby weekend poświęcili na własne pasje.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Mail Dominiki o radarach i drogówce",
+   "summary_1_sentence": "Była pracownica krakowskiej drogówki przekonuje, że policyjne mierniki prędkości są legalne i atestowane, a prowadzący ironicznie to komentują.",
+   "tags": [
+    "policja",
+    "radary",
+    "maile",
+    "drogówka"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Mierniki bez badania w Warszawie Zachód",
+   "summary_1_sentence": "Prowadzący przytaczają doniesienia RMF FM o nieprzebadanych miernikach używanych przez policjantów i dymisjach w komendzie.",
+   "tags": [
+    "policja",
+    "rmf fm",
+    "zaufanie",
+    "dyscyplinarne"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Matryca do starego aparatu z Kickstartera",
+   "summary_1_sentence": "Oglądają reklamę urządzenia, które za 1200 zł ma wkładać cyfrową matrycę do aparatu na kliszę, i oceniają je krytycznie.",
+   "tags": [
+    "kickstarter",
+    "aparat",
+    "klisza",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Anamorf z pleksi Jurka",
+   "summary_1_sentence": "Włodek i Karol wspominają rok 2010, własną małą firmę filmową i Jurka, który zbudował domowy anamorf z pleksi, jak sądzili wypełnionej wodą.",
+   "tags": [
+    "anamorf",
+    "wspomnienia",
+    "kino",
+    "pleksi",
+    "2010"
+   ]
+  },
+  {
+   "start_seconds": 450,
+   "title": "Stare maile z prototypem",
+   "summary_1_sentence": "Czytają archiwalne maile o prototypie anamorfa wersja 0.01 alfa i wspominają, jak bardzo chcieli robić kino mimo braku pieniędzy.",
+   "tags": [
+    "maile",
+    "prototyp",
+    "kino",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Zaginiony film i Dropbox",
+   "summary_1_sentence": "Okazuje się, że filmu z testu anamorfa nie da się odzyskać z Dropboxa, więc prowadzą żartobliwy apel do jego obsługi.",
+   "tags": [
+    "dropbox",
+    "załącznik",
+    "maile",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Jednak bez wody",
+   "summary_1_sentence": "Przeglądając materiały, odkrywają, że konstrukcja składała się z dwóch płyt pleksi bez wody, i prostują swoje wspomnienia.",
+   "tags": [
+    "anamorf",
+    "pleksi",
+    "sprostowanie",
+    "diy"
+   ]
+  },
+  {
+   "start_seconds": 822,
+   "title": "Rozwijaj pasje w weekend",
+   "summary_1_sentence": "Na zakończenie zachęcają widzów, żeby weekend poświęcili na hobby, tak jak Jurek poświęcił czas na pleksi.",
+   "tags": [
+    "pasje",
+    "hobby",
+    "zakończenie",
+    "motywacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dominika",
+  "Jurek",
+  "Daniel Craig",
+  "Quentin Tarantino",
+  "Christopher Nolan",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Piątkowy odcinek zawsze kończy się Danielem Craigiem",
+  "Ironiczne \"polska policja jest zajebiście miła w każdej sytuacji\"",
+  "\"Chcieliśmy robić kino\" mimo braku pieniędzy",
+  "Nazywanie widzów z policji kapusiami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 184,
+   "text": "Polska policja nie ma sobie absolutnie nic do zarzucenia."
+  },
+  {
+   "start_seconds": 531,
+   "text": "My chcieliśmy robić kino, Christopher Nolan, a mieliśmy 10 zł."
+  }
+ ]
+}

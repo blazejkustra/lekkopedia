@@ -1,0 +1,41 @@
+{
+ "id": "Cgwp76HDats",
+ "title": "Barista Of The Year - Warszawa",
+ "date": "2012-09-15",
+ "duration": 91,
+ "summary": "Krótki materiał reporterski z wyborów Barista of the Year w Galerii Mokotów w Warszawie. Włodek przedstawia wydarzenie, a Karol nagrywa, po czym uczą się obsługiwać ekspres i dziękują organizatorom.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Wstęp z Galerii Mokotów",
+   "summary_1_sentence": "Włodek wita widzów na evencie Barista of the Year w Warszawie.",
+   "tags": [
+    "barista",
+    "warszawa",
+    "wstęp",
+    "kawa"
+   ]
+  },
+  {
+   "start_seconds": 67,
+   "title": "Nauka obsługi ekspresu",
+   "summary_1_sentence": "Po zakończeniu wydarzenia prowadzący dziękują i chwalą się, że nauczyli się obsługiwać ekspres.",
+   "tags": [
+    "ekspres",
+    "kawa",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 67,
+   "text": "Ja się nauczyłem obsługiwać ekspres, jestem zadowolony."
+  }
+ ]
+}

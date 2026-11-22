@@ -1,0 +1,104 @@
+{
+ "id": "B2z2odlYaWg",
+ "title": "Ostatni odcinek - LS #1000",
+ "date": "2015-01-04",
+ "duration": 627,
+ "summary": "Tysięczny odcinek nagrany z publicznością w klubie Chwila. Prowadzący dziękują wszystkim, żartują o talent show, telewizji i swojej książce, wspominają przyjaciół, a na końcu kłócą się o zdjęcia w bieliźnie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wejście i podziękowania",
+   "summary_1_sentence": "Żartobliwe dziękowanie mamie, położnej i pani Ali z Rzeszowa.",
+   "tags": [
+    "podziękowania",
+    "publiczność",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Żona, Jureczek i Tytus",
+   "summary_1_sentence": "Podziękowania dla żon i osób zaangażowanych w program.",
+   "tags": [
+    "żona",
+    "tytus",
+    "podziękowania"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Talent show i SMS-y",
+   "summary_1_sentence": "Rozmowa o tym, że SMS-y w talent show nie mają wpływu i że programy są ustawiane przez producentów.",
+   "tags": [
+    "talent show",
+    "sms",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Telewizja kłamie",
+   "summary_1_sentence": "Żarty o tym, która stacja najbardziej oszukuje widzów.",
+   "tags": [
+    "telewizja",
+    "tvn",
+    "tv republika"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Książka lepsza od Biblii",
+   "summary_1_sentence": "Reklama książki prowadzących z porównaniem do Biblii.",
+   "tags": [
+    "książka",
+    "biblia",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Bałtroczyk i pożegnanie",
+   "summary_1_sentence": "Podziękowania za noc przeglądu kabaretów i brawa dla publiczności.",
+   "tags": [
+    "bałtroczyk",
+    "kabaret",
+    "pożegnanie"
+   ]
+  },
+  {
+   "start_seconds": 538,
+   "title": "Zdjęcia w bieliźnie",
+   "summary_1_sentence": "Prowadzący kłócą się o to, kto ma czyje zdjęcia w samej bieliźnie.",
+   "tags": [
+    "zdjęcia",
+    "bielizna",
+    "licytacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba Wojewódzki",
+  "Agnieszka Chylińska",
+  "Małgorzata Foremniak",
+  "Kamil Bednarek",
+  "Piotr Bałtroczyk",
+  "Tytus"
+ ],
+ "running_jokes": [
+  "SMS-y nie mają żadnego wpływu",
+  "Książka lepsza od Biblii (bo krótsza)",
+  "Zdjęcia Włodka w samej bieliźnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 300,
+   "text": "W historii pisarstwa była tylko jedna lepsza książka i oczywiście jest nią Biblia."
+  },
+  {
+   "start_seconds": 323,
+   "text": "Nasza jest krótsza."
+  }
+ ]
+}

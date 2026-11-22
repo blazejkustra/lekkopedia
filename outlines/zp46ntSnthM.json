@@ -1,0 +1,145 @@
+{
+ "id": "zp46ntSnthM",
+ "title": "Szymon Majewski vs TVN",
+ "date": "2026-04-21",
+ "duration": 1238,
+ "summary": "Prowadzący zaczynają od żartów o komentarzach pod adresem prezydenta Nawrockiego, po czym omawiają upadek giełdy Zonda Krypto i zgubione hasło do portfela. Dalej rozmawiają o oszustwach metodą na policjanta i prokuratora oraz o sporze Szymona Majewskiego z Edwardem Miszczakiem o kampanię PKO i odejście z TVN. Końcówka to memy, mail o Psychostachu i rozmowa o samochodzie elektrycznym z Home Assistantem.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Komentarze o prezydencie Nawrockim",
+   "summary_1_sentence": "Żartobliwe otwarcie o gradzie komentarzy pod poprzednim odcinkiem i o sympatii do prezydenta.",
+   "tags": [
+    "wstęp",
+    "komentarze",
+    "nawrocki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 38,
+   "title": "Zonda Krypto i zgubione hasło",
+   "summary_1_sentence": "Rozmowa o kłopotach z wypłatami na giełdzie Zonda Krypto, prezesie szukającym hasła do portfela i braku funduszu gwarancyjnego.",
+   "tags": [
+    "krypto",
+    "zonda",
+    "bitcoin",
+    "inwestowanie",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Party money i regulacja krypto",
+   "summary_1_sentence": "Prowadzący spierają się, ile warto inwestować w krypto, i żartobliwie proponują zderegulowanie rynku.",
+   "tags": [
+    "krypto",
+    "regulacje",
+    "party money",
+    "ryzyko"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Oszustwa na policjanta i prokuratora",
+   "summary_1_sentence": "Opowieść o metodycznym skamie z fałszywym pismem z prokuratury oraz o tym, jak banki zwracają i potem żądają zwrotu pieniędzy.",
+   "tags": [
+    "oszustwo",
+    "skam",
+    "bank",
+    "policja",
+    "zaniedbanie"
+   ]
+  },
+  {
+   "start_seconds": 430,
+   "title": "Szymon Majewski kontra Miszczak",
+   "summary_1_sentence": "Omówienie podcastu Szymona Majewskiego, który prostuje słowa Edwarda Miszczaka o kampanii PKO i o odejściu z TVN.",
+   "tags": [
+    "majewski",
+    "miszczak",
+    "tvn",
+    "pko",
+    "sąd",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Mem z demontażu o układzie binarnym",
+   "summary_1_sentence": "Wspólne oglądanie i rozbieranie memu o zerach i jedynkach z napisem 'prawdziwa inteligencja'.",
+   "tags": [
+    "mem",
+    "demontaż",
+    "humor",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 848,
+   "title": "Mail Aleksandry o Psychostachu",
+   "summary_1_sentence": "Słuchaczka pisze, że zna kierownika produkcji z kultowego nagrania z Psychostachem, co prowadzi do cytowania filmiku.",
+   "tags": [
+    "mail",
+    "psychostach",
+    "kierownik produkcji",
+    "kultowy filmik"
+   ]
+  },
+  {
+   "start_seconds": 952,
+   "title": "Suchary o Alfie i Lexusie dla Matiego",
+   "summary_1_sentence": "Dla montażysty Matiego prowadzący przygotowują motoryzacyjne żarty i zdjęcia aut.",
+   "tags": [
+    "mati",
+    "alfa romeo",
+    "lexus",
+    "suchary",
+    "motoryzacja"
+   ]
+  },
+  {
+   "start_seconds": 1059,
+   "title": "Auto elektryczne, fotowoltaika i Home Assistant",
+   "summary_1_sentence": "Rozmowa o ładowaniu auta z fotowoltaiki dzięki Raspberry Pi z Home Assistant oraz o realnym zasięgu na 44% baterii.",
+   "tags": [
+    "elektryk",
+    "fotowoltaika",
+    "home assistant",
+    "zasięg",
+    "tauron"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Nawrocki",
+  "Szymon Jadczak",
+  "Edward Miszczak",
+  "Szymon Majewski",
+  "Psychostach",
+  "Aleksandra",
+  "Mati",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Party money jako miara rozsądnego inwestowania",
+  "Zderegulujmy rynek krypto, będziemy jak Malta",
+  "Jestem elektrykiem wysokich napięć",
+  "Mem 'prawdziwa inteligencja' i pomyłka z zerem i jedynką",
+  "Suchary o Alfie Romeo dla Matiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 90,
+   "text": "Jeśli ziom, który jest prezesem spółki, mówi, że zgubili hasło do portfela, to jak traktować ten rynek poważnie?"
+  },
+  {
+   "start_seconds": 271,
+   "text": "Zderegulujmy rynek krypto. Będziemy jak Malta."
+  },
+  {
+   "start_seconds": 740,
+   "text": "Twitteroza to choroba najgorsza, ale wywiadoza bywa też trudna."
+  }
+ ]
+}

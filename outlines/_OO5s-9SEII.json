@@ -1,0 +1,97 @@
+{
+ "id": "_OO5s-9SEII",
+ "title": "McDonalds i 17kg mniej - LS #749",
+ "date": "2014-01-09",
+ "duration": 270,
+ "summary": "Odcinek o amerykańskim nauczycielu, który jadł tylko w McDonaldzie i w 90 dni schudł 17 kilogramów. Prowadzący sprzeczają się, czy to dowód na zdrowotność fast foodu, czy raczej przypadek jednostkowy. Na koniec zapowiadają recenzję Wilka z Wall Street.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Wstęp i Zuckerberg",
+   "summary_1_sentence": "Żartobliwy początek o spóźnieniu po awarii Facebooka i o nazwisku Zuckerberg.",
+   "tags": [
+    "wstęp",
+    "facebook",
+    "żarty",
+    "zuckerberg"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Nauczyciel i dieta w McDonaldzie",
+   "summary_1_sentence": "John Cisna założył się z uczniami, że jedząc tylko w McDonaldzie, schudnie 17 kg w 90 dni.",
+   "tags": [
+    "mcdonald",
+    "dieta",
+    "zakład",
+    "schudnięcie"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Menu i spacery",
+   "summary_1_sentence": "Ograniczał kalorie do około 2000, spacerował 45 minut dziennie, a cholesterol spadł mu z 249 do 170.",
+   "tags": [
+    "kalorie",
+    "cholesterol",
+    "spacer",
+    "wyniki"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Haczyk i przetworzona żywność",
+   "summary_1_sentence": "Prowadzący kłócą się, czy takie przykłady dowodzą czegokolwiek o żywności wysoko przetworzonej.",
+   "tags": [
+    "przetworzona żywność",
+    "fast food",
+    "kłótnia",
+    "indeks glikemiczny"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Pozwanie McDonalda",
+   "summary_1_sentence": "Absurdalne pomysły na procesy przeciwko McDonaldowi, od kawy po gorącą frytkę w uchu.",
+   "tags": [
+    "pozew",
+    "żarty",
+    "kawa",
+    "frytki"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Wilk z Wall Street i nowy aparat",
+   "summary_1_sentence": "Zapowiedź recenzji The Wolf of Wall Street i pierwszy odcinek nagrany lustrzanką.",
+   "tags": [
+    "do kina",
+    "wolf of wall street",
+    "aparat",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "John Cisna",
+  "Cezary Pazura",
+  "Mark Zuckerberg",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "McMuffin na śniadanie",
+  "Nosowy głos Karola jak u Cezarego Pazury",
+  "Pozywanie McDonalda"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 60,
+   "text": "Jedząc tylko w McDonaldzie, można schudnąć w 90 dni 17 kilogramów."
+  },
+  {
+   "start_seconds": 218,
+   "text": "Karol, widzę, że nasza dyskusja prowadzi w ciemną ścianę."
+  }
+ ]
+}

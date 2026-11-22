@@ -1,0 +1,124 @@
+{
+ "id": "yh-A7zUgh6s",
+ "title": "Chińczycy zaczęli już produkować ELEKTROWNIE jądrowe",
+ "date": "2025-06-05",
+ "duration": 842,
+ "summary": "Odcinek z 5 czerwca 2025 mieszanka tematów: lotnisko Kansai w Osace bez zgubionego bagażu, marcepanowe merci, chiński reaktor torowy TMSR-LF1, pytania widzów o kampery z dziećmi i kebaby w Warszawie i Krakowie. Na koniec prowadzący postanawiają następnego dnia spróbować wygenerować LSA w Veo 3.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i polemika o propagandzie",
+   "summary_1_sentence": "Początek odcinka z fragmentem o chińskiej technologii i przedstawieniem prowadzących.",
+   "tags": [
+    "intro",
+    "propaganda",
+    "przedstawienie"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Lotnisko Kansai bez zgubionego bagażu",
+   "summary_1_sentence": "Omawiają japońskie lotnisko, które od ponad 30 lat nie zgubiło ani jednej sztuki bagażu, i żartują o psychologii czekania na walizki.",
+   "tags": [
+    "lotnisko",
+    "japonia",
+    "bagaż",
+    "osaka"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Sztuczna wyspa i plany wyjazdu do Japonii",
+   "summary_1_sentence": "Dowiadują się z ChatGPT, że lotnisko stoi na sztucznej wyspie, i rozmawiają o październikowym wyjeździe Włodka do Japonii.",
+   "tags": [
+    "wyspa",
+    "japonia",
+    "inżynieria",
+    "urlop"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Marcepanowe merci",
+   "summary_1_sentence": "Komentują spór wokół marcepanowych merci po wypowiedzi Roberta Mazurka i głosach z redakcji.",
+   "tags": [
+    "merci",
+    "marcepan",
+    "mazurek",
+    "słodycze"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Chiński reaktor torowy",
+   "summary_1_sentence": "Czytają wyjaśnienie reaktora TMSR-LF1 na stopionej soli i zastanawiają się, czy to przyszłość czystej energii.",
+   "tags": [
+    "reaktor torowy",
+    "chiny",
+    "energia jądrowa",
+    "tmsr"
+   ]
+  },
+  {
+   "start_seconds": 565,
+   "title": "Kamper z dziećmi",
+   "summary_1_sentence": "Włodek odpowiada na pytanie widzki Kingi o wakacje kamperem z dziećmi i opowiada o Rydze.",
+   "tags": [
+    "kamper",
+    "dzieci",
+    "ryga",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 693,
+   "title": "Kebaby Warszawa kontra Kraków",
+   "summary_1_sentence": "Widz wylicza kebaby w Warszawie, a prowadzący pytają o to samo Gemini.",
+   "tags": [
+    "kebab",
+    "warszawa",
+    "kraków",
+    "gemini"
+   ]
+  },
+  {
+   "start_seconds": 769,
+   "title": "Plan generowania LSA w Veo 3",
+   "summary_1_sentence": "Postanawiają następnego dnia napisać prompt i spróbować wygenerować LSA w Veo 3.",
+   "tags": [
+    "veo 3",
+    "prompt",
+    "zapowiedź",
+    "lsa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Robert Mazurek",
+  "Maciek",
+  "Kinga",
+  "Karolina",
+  "Burner"
+ ],
+ "running_jokes": [
+  "wątek kamperów w każdym odcinku",
+  "pytanie o to, kim jest Robert Mazurek",
+  "czy to już koniec LSA, skoro AI może go zastąpić"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Ktoś kiedyś mądry mi powiedział, że 80% krzywdy robimy sami sobie."
+  },
+  {
+   "start_seconds": 85,
+   "text": "Ja nie mogę koszulki czasem znaleźć w mojej szafie."
+  },
+  {
+   "start_seconds": 474,
+   "text": "Jak budowali reaktory jądrowe w Czarnobylu, to też myśleli, że będzie spoko."
+  }
+ ]
+}

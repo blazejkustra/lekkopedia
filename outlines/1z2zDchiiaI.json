@@ -1,0 +1,87 @@
+{
+ "id": "1z2zDchiiaI",
+ "title": "Grubo ponad - LS #569",
+ "date": "2013-05-02",
+ "duration": 381,
+ "summary": "Prowadzący udają, że robią prawdziwą telewizję, a potem omawiają zarobki Hugh Laurie'ego za odcinek Doktora House'a i jego trudne życie rodzinne. Druga połowa to ranking tego, ile lat pracy w różnych zawodach potrzeba, by kupić mieszkanie w dużym mieście.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "To jest telewizja",
+   "summary_1_sentence": "Karol i Włodek żartują, że nagrywają pierwszy program telewizyjny aparatem na parapecie.",
+   "tags": [
+    "intro",
+    "telewizja",
+    "żarty",
+    "kamera"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Zarobki Hugh Laurie'ego w House'ie",
+   "summary_1_sentence": "Omawiają, że aktor dostawał ponad 250 tysięcy funtów za odcinek, i przeliczają to na złotówki.",
+   "tags": [
+    "house",
+    "hugh laurie",
+    "zarobki",
+    "serial"
+   ]
+  },
+  {
+   "start_seconds": 121,
+   "title": "Cena sławy i rodzina aktora",
+   "summary_1_sentence": "Wspominają, że aktor mieszkał w hotelach i był daleko od rodziny, mimo wielkich pieniędzy.",
+   "tags": [
+    "hugh laurie",
+    "rodzina",
+    "hotel",
+    "hollywood"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Ile lat pracy na mieszkanie",
+   "summary_1_sentence": "Przytaczają ranking, według którego górnik potrzebuje 4 lat, a pracownik administracji 11 lat, żeby kupić mieszkanie.",
+   "tags": [
+    "mieszkania",
+    "ranking",
+    "zarobki",
+    "górnicy",
+    "administracja"
+   ]
+  },
+  {
+   "start_seconds": 335,
+   "title": "Wyobrażenie programu w normalnej telewizji",
+   "summary_1_sentence": "Kończą żartem o tym, jak wyglądałby ich program w prawdziwej telewizji, i zapowiadają odcinek na 3 maja.",
+   "tags": [
+    "telewizja",
+    "3 maja",
+    "zapowiedź",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Hugh Laurie",
+  "Wilson",
+  "Donald Tusk",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Grubo ponad",
+  "Pierwszy program Karola w telewizji",
+  "Dużo wódki za 500 zł miesięcznie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "To jest telewizja."
+  },
+  {
+   "start_seconds": 77,
+   "text": "Grubo ponad milion, prawie milion trzysta."
+  }
+ ]
+}

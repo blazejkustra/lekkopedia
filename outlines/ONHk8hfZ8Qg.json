@@ -1,0 +1,118 @@
+{
+ "id": "ONHk8hfZ8Qg",
+ "title": "Obejrzeliśmy najlepszy program na TVP - Lekko Stronniczy #1346",
+ "date": "2020-11-30",
+ "duration": 890,
+ "summary": "Prowadzący komentują programy TVP, w których pokazuje się ludzi oglądających telewizję, oraz sejmową reakcję Jarosława Kaczyńskiego. Następnie Karol odkrywa kanał Piotra Rubika na YouTube i opowiada o nim z uznaniem. Na koniec odpowiadają na mail o ulubionym majonezie i polecają kolejny kanał.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powrót z gór i zapowiedź tematów",
+   "summary_1_sentence": "Początek odcinka z żartami o weekendzie i nowym rekwizycie na stole.",
+   "tags": [
+    "wstęp",
+    "weekend",
+    "rekwizyt"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Policja undercover na demonstracjach",
+   "summary_1_sentence": "Karol komentuje doniesienia o policjantach przebranych za zwykłych uczestników protestów.",
+   "tags": [
+    "policja",
+    "demonstracje",
+    "undercover",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 84,
+   "title": "Telewizja Polska i widzowie oglądający TVP",
+   "summary_1_sentence": "Prowadzący oglądają i komentują program, w którym pokazuje się reakcje ludzi na materiały z telewizji publicznej.",
+   "tags": [
+    "tvp",
+    "telewizja",
+    "reakcje",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Kaczyński w Sejmie",
+   "summary_1_sentence": "Żarty z reakcji Jarosława Kaczyńskiego w Sejmie i z tego, jak śmieją się bohaterowie programu.",
+   "tags": [
+    "kaczyński",
+    "sejm",
+    "pis",
+    "komizm"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Czy rodziny w programie są prawdziwe",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy ludzie w programie TVP są prawdziwymi rodzinami i skąd pochodzi ich wystrój wnętrz.",
+   "tags": [
+    "tvp",
+    "rodziny",
+    "wystrój",
+    "autentyczność"
+   ]
+  },
+  {
+   "start_seconds": 409,
+   "title": "Piotr Rubik na YouTube",
+   "summary_1_sentence": "Karol odkrył kanał Piotra Rubika, na którym kompozytor opowiada o powstawaniu piosenek, i chwali jego pozytywny content.",
+   "tags": [
+    "piotr rubik",
+    "youtube",
+    "muzyka",
+    "pozytywny content"
+   ]
+  },
+  {
+   "start_seconds": 696,
+   "title": "Który majonez najlepszy",
+   "summary_1_sentence": "Widzowie pytają o ulubiony majonez, a prowadzący porównują kielecki i wegański.",
+   "tags": [
+    "majonez",
+    "mail",
+    "kielecki",
+    "wegański"
+   ]
+  },
+  {
+   "start_seconds": 833,
+   "title": "Polecany kanał i zakończenie",
+   "summary_1_sentence": "Karol zapowiada polecenie kolejnego kanału i żegna widzów żartem o czerwonej sznurówce.",
+   "tags": [
+    "polecajki",
+    "youtube",
+    "zakończenie",
+    "czerwona nitka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jarosław Kaczyński",
+  "Piotr Rubik",
+  "Martyna i Mati"
+ ],
+ "running_jokes": [
+  "Czerwona nitka lub sznurówka na nadgarstku",
+  "Piotr Rubik jako źródło pozytywnego contentu",
+  "Prowadzący przeżywają program TVP jak rozrywkę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 136,
+   "text": "To jest najbardziej naturalny program, jaki widziałam w telewizji."
+  },
+  {
+   "start_seconds": 722,
+   "text": "Który majonez preferujecie i jaki jest wasz ulubiony?"
+  }
+ ]
+}

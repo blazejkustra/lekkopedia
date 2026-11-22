@@ -1,0 +1,115 @@
+{
+ "id": "m8e92vIIFXc",
+ "title": "Telefon na komendę - LS #123",
+ "date": "2011-08-17",
+ "duration": 479,
+ "summary": "Prowadzący komentują historię niemieckiego nastolatka, który zadzwonił na policję na matkę zmuszającą go do sprzątania, i wspominają własne konflikty z rodzicami o komputer. Odcinek zawiera też skecze: zgłoszenie na policji, abonament telefoniczny i biuro z kserowaniem.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Wesele i aparat",
+   "summary_1_sentence": "Włodek wspomina zachowanie Karola na weselu i aparat, którym go nagrywał.",
+   "tags": [
+    "wesele",
+    "aparat",
+    "karol",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Nastolatek dzwoni na policję",
+   "summary_1_sentence": "Historia 11-latka z Niemiec, który zgłosił na policję matkę zmuszającą go do sprzątania.",
+   "tags": [
+    "niemcy",
+    "nastolatek",
+    "policja",
+    "matka"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Komputer, klawisz Turbo i rodzice",
+   "summary_1_sentence": "Wspomnienia o grach na starych komputerach i rodzicach odłączających klawiatury.",
+   "tags": [
+    "komputer",
+    "turbo",
+    "rodzice",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Rodzice i dzieci w supermarkecie",
+   "summary_1_sentence": "Rozmowa o problemach rodziców z dziećmi i skecz o dziecku udającym zielonego cyklopa.",
+   "tags": [
+    "rodzice",
+    "dzieci",
+    "supermarket",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Zgłoszenie na policji",
+   "summary_1_sentence": "Sketch o kobiecie zgłaszającej rozwalone ciuchy w mieszkaniu i urzędniku wymagającym kodu pocztowego.",
+   "tags": [
+    "skecz",
+    "policja",
+    "zgłoszenie",
+    "ciuchy"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Internet w komórce i abonament",
+   "summary_1_sentence": "Prowadzący komentują droższe stawki po przekroczeniu limitu internetu i historię Moniczki z rachunkiem na 300 zł.",
+   "tags": [
+    "internet",
+    "abonament",
+    "telefon",
+    "moniczka"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Skecz o ksero",
+   "summary_1_sentence": "Sketch o szefie, który wybiera codziennie nową pracownicę do kserowania, i zwolnionym pracowniku.",
+   "tags": [
+    "skecz",
+    "ksero",
+    "praca",
+    "szef"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Moniczka",
+  "Mirek",
+  "Hanka",
+  "Mariolka",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia",
+  "Klawisz Turbo na obudowie",
+  "Lekko stronniczy na zakończenie",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Nad takimi gośćmi jak Włodek trzeba panować."
+  },
+  {
+   "start_seconds": 156,
+   "text": "Powiedz mi, rodzicu, czy potrafisz złapać za jaja sytuację, jeśli dziecko ci płacze w supermarkecie?"
+  },
+  {
+   "start_seconds": 310,
+   "text": "Wstałam rano, patrzę na ziemię, a tam ciuchy rozwalone leżą."
+  }
+ ]
+}

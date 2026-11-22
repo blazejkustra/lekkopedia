@@ -1,0 +1,137 @@
+{
+ "id": "bfrQ_BobCw4",
+ "title": "ZAŚMIEJESZ SIĘ = PRZEGRYWASZ",
+ "date": "2023-12-01",
+ "duration": 779,
+ "summary": "Luźny odcinek zaczyna się od butów i skarpetek Włodka, a potem przechodzi przez wstawki z internetu: czyszczenie utopionego auta, BMW Alpina i granie muzyki na spacji. Na koniec prowadzący czytają maile widzów o krowach słuchających jazzu i żartują z drukarki do etykiet dla mamy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Buty i skarpetki Włodka",
+   "summary_1_sentence": "Na początku nagrania prowadzący komentują buty i skarpetki Włodka (skarpetki od teścia) oraz jego strój.",
+   "tags": [
+    "buty",
+    "skarpetki",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Wstawki z TikToka i komentarze widzów",
+   "summary_1_sentence": "Przegląd krótkich wstawek, w tym kolega zaczynający karierę na TikToku, oraz uwaga o monotematycznych komentarzach.",
+   "tags": [
+    "tiktok",
+    "komentarze",
+    "wstawki",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Czyszczenie utopionego samochodu",
+   "summary_1_sentence": "Oglądają film o rozbieraniu i czyszczeniu auta po zalaniu i zastanawiają się, czy uda się je odpalić.",
+   "tags": [
+    "samochody",
+    "utopiec",
+    "OtoMoto",
+    "powódź",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "BMW Alpina",
+   "summary_1_sentence": "Rozmowa o BMW serii 5 Alpina z silnikiem V8 i ponad 600 końmi oraz porównanie Alpiny do Brabusa.",
+   "tags": [
+    "BMW",
+    "Alpina",
+    "samochody",
+    "Brabus"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Premier Morawiecki i montaż Matiego",
+   "summary_1_sentence": "Wstawka z Morawieckim i komentarze do montażu oraz napisów dodawanych przez Matiego.",
+   "tags": [
+    "Morawiecki",
+    "montaż",
+    "Mati",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Muzyka grana na spacji i dźwiękach Windowsa",
+   "summary_1_sentence": "Żartują o instrumencie Włodka (Safari i spacja) i o kompozycjach zrobionych z dźwięków Windowsa.",
+   "tags": [
+    "muzyka",
+    "Windows",
+    "spacja",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Symulator Polski z lat 90",
+   "summary_1_sentence": "Oglądają zwiastun gry symulującej polskie mieszkanie z lat 90 z boazerią, lodówką i wielkim zegarkiem.",
+   "tags": [
+    "gry",
+    "lata 90",
+    "PRL",
+    "symulator",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 533,
+   "title": "Mail Amelki: krowy i jazz",
+   "summary_1_sentence": "Studentka Akademii Muzycznej wyjaśnia, dlaczego krowy lubią jazz, a prowadzący komentują jej tłumaczenie.",
+   "tags": [
+    "krowy",
+    "jazz",
+    "maile",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 666,
+   "title": "Drukarka dla mamy na prezent",
+   "summary_1_sentence": "Pytanie widza o drukarkę do etykiet zamienia się w żart o metkownicy do przetworów.",
+   "tags": [
+    "drukarka",
+    "prezent",
+    "przetwory",
+    "sprzęt"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Mateusz Morawiecki",
+  "Amelka"
+ ],
+ "running_jokes": [
+  "Rozumiecie to?",
+  "Instrument Włodka to przeglądarka i spacja",
+  "Psycha siada",
+  "Utopiec jako potwór na pół straszny, na pół pokraczny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Utopiec lub topielec, potwór na pół straszny, na pół pokraczny."
+  },
+  {
+   "start_seconds": 367,
+   "text": "Instrument, na którym gra Włodek, to jest przeglądarka Safari i klawisz spacja."
+  },
+  {
+   "start_seconds": 666,
+   "text": "Stary, ja mam tak mocną psychikę."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "SEv22fpVyR0",
+ "title": "Ale jak to?! To historia przeglądania się zapisuje? - Lekko Stronniczy 1847",
+ "date": "2022-11-01",
+ "duration": 994,
+ "summary": "Odcinek zaczyna się od Safari i Chrome oraz afery z trybem incognito w przeglądarce Google. Potem prowadzący rozmawiają o ceremonii kakao, praktykach duchowych i kambo. W drugiej części rozpakowują plecaki ewakuacyjne od polskiego startupu, a na koniec komentują cenę Polsat Box.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Safari kontra Chrome",
+   "summary_1_sentence": "Karol zastanawia się nad przesiadką z coraz gorszego Safari na Chrome, mimo wątpliwości co do polityki Google.",
+   "tags": [
+    "safari",
+    "chrome",
+    "apple",
+    "przeglądarki"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Afera z trybem incognito",
+   "summary_1_sentence": "Wyciekły maile pracowników Google z 2018 roku, według których firma wiedziała, że tryb incognito nie zapewnia prywatności.",
+   "tags": [
+    "incognito",
+    "google",
+    "prywatność",
+    "pozew"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Ceremonia kakao i duchowość",
+   "summary_1_sentence": "Prowadzący żartują z kąpieli kakaowej oraz rozmawiają o modzie na duchowość i szukanie sensu.",
+   "tags": [
+    "kakao",
+    "duchowość",
+    "joga",
+    "ceremonia"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "Akupunktura i kambo",
+   "summary_1_sentence": "Karol opowiada o znajomym od akupunktury, który zniechęcał do dzieci jako uziemiających, co wywołuje dyskusję o rodzicielstwie.",
+   "tags": [
+    "akupunktura",
+    "kambo",
+    "dzieci",
+    "alternatywa"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Plecaki ewakuacyjne od startupu",
+   "summary_1_sentence": "Po mailu od twórcy firmy prowadzący rozpakowują modułowe zestawy ewakuacyjne i sprawdzają, że firma jest polska.",
+   "tags": [
+    "plecak ewakuacyjny",
+    "startup",
+    "prezent",
+    "polska firma"
+   ]
+  },
+  {
+   "start_seconds": 843,
+   "title": "Polsat Box i cena oglądania",
+   "summary_1_sentence": "Prowadzący dziwią się, że oglądanie Polsatu kosztuje 70 zł miesięcznie, i przechodzą do Ibisza oraz Wojewódzkiego.",
+   "tags": [
+    "polsat",
+    "streaming",
+    "cena",
+    "telewizja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Arkadiusz Ratajski",
+  "Krzysztof Lis",
+  "Radek",
+  "Monika",
+  "Krzysztof Ibisz",
+  "Kuba Wojewódzki"
+ ],
+ "running_jokes": [
+  "Włodek pilnuje, żeby w kąpieli kakaowej nie doszło do erekcji",
+  "Sprawdzanie na rejestrze, czy firma jest naprawdę polska"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 923,
+   "text": "Za oglądanie Polsatu 70 zł miesięcznie? Przecież to jest chore."
+  },
+  {
+   "start_seconds": 949,
+   "text": "Nigdy nie myślałem, że to powiem, ale Wojewódzki lepszy."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Jeśli będę sobie chciał pooglądać coś, nie mówiąc nikomu co oglądam, włączę tryb incognito."
+  }
+ ]
+}

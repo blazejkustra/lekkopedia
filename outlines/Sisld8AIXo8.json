@@ -1,0 +1,59 @@
+{
+ "id": "Sisld8AIXo8",
+ "title": "MLM! - LS #597",
+ "date": "2013-06-12",
+ "duration": 356,
+ "summary": "Prowadzący zapraszają widzów do zadawania pytań do specjalnego odcinka, a potem prezentują parodię wywiadu z młodym menadżerem MLM o imieniu Michał. W scence Michał przekonuje, że MLM to nie piramida finansowa, a pieniądze biorą się same.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pytania do specjalnego odcinka",
+   "summary_1_sentence": "Widzowie mogą pisać pytania w komentarzach, a prowadzący odpowiedzą w piątkowym odcinku.",
+   "tags": [
+    "pytania",
+    "widzowie",
+    "specjalny odcinek"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Parodia wywiadu z menadżerem MLM",
+   "summary_1_sentence": "Scenka z Michałem, który chwali się samochodem z salonu, wizją zarobków i zapewnia, że MLM to nie oszustwo.",
+   "tags": [
+    "MLM",
+    "parodia",
+    "biznes",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 319,
+   "title": "Zakończenie i przypomnienia",
+   "summary_1_sentence": "Powtórne zachęcanie do pytań i wzmianka o premierze nowego programu dla Orange Music w 600. odcinku.",
+   "tags": [
+    "pytania",
+    "Orange",
+    "600 odcinek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Zapewnienia, że MLM to nie oszustwo",
+  "Długie czoło rekina finansjery"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 293,
+   "text": "MLM jest zatwierdzonym przez polskie prawo pełnoprawnym sposobem zarabiania."
+  },
+  {
+   "start_seconds": 346,
+   "text": "Pamiętajcie o sukcesie, musicie go pragnąć."
+  }
+ ]
+}

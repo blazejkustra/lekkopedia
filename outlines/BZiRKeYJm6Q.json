@@ -1,0 +1,103 @@
+{
+ "id": "BZiRKeYJm6Q",
+ "title": "Polatane - LS #370",
+ "date": "2012-07-27",
+ "duration": 354,
+ "summary": "Odcinek zaczyna się parodią ogródka warzywnego wujka Włodka, a potem prowadzący komentują upadek linii OLT Express i powiązanie z Amber Gold. Żartują też z facebookowych proroków po fakcie, igrzysk i zapowiadają piwo w Warszawie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ogródek warzywny wujka Włodka",
+   "summary_1_sentence": "Włodek zaczyna parodię programu kulinarnego z cukiniami, kapustą i ogórkami od mamy.",
+   "tags": [
+    "parodia",
+    "warzywa",
+    "mama",
+    "start"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Niewyspanie i trendy na Facebooku",
+   "summary_1_sentence": "Karol żartuje, że żeby być trendi, trzeba pisać o upadku OLT i o nocnej premierze Batmana.",
+   "tags": [
+    "facebook",
+    "trendy",
+    "batman",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Upadek OLT Express",
+   "summary_1_sentence": "Skecz z reportażem z lotniska o zawieszeniu lotów OLT i zwrotach za bilety.",
+   "tags": [
+    "olt express",
+    "loty",
+    "odszkodowanie",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Prorocy po fakcie",
+   "summary_1_sentence": "Karol kpi z komentarzy na Facebooku, że wszyscy rzekomo wiedzieli o upadku linii.",
+   "tags": [
+    "olt",
+    "komentarze",
+    "facebook",
+    "prorocy"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Ceny biletów i Amber Gold",
+   "summary_1_sentence": "Rozmowa o cenach lotów OLT i o tym, że właścicielem był Amber Gold.",
+   "tags": [
+    "amber gold",
+    "olt",
+    "ceny",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Igrzyska olimpijskie",
+   "summary_1_sentence": "Luźne zgadywanie liczby polskich reprezentantów i zwycięzcy klasyfikacji medalowej.",
+   "tags": [
+    "igrzyska",
+    "medale",
+    "polska",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Piwo i pożegnanie",
+   "summary_1_sentence": "Zaproszenie na piwo w Warszawie, na które zapisało się ponad 400 osób, i zakończenie.",
+   "tags": [
+    "piwo",
+    "warszawa",
+    "facebook",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Piotr Gałązka",
+  "Adam Małysz"
+ ],
+ "running_jokes": [
+  "Włodek w roli reportera na lotnisku",
+  "polatane"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 183,
+   "text": "Ja mam tylko takich miłych ludzi, takich którzy widzą miłe ciepłe jutro."
+  }
+ ]
+}

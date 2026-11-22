@@ -1,0 +1,86 @@
+{
+ "id": "Xxr350G6k_A",
+ "title": "Głosuj z domu - LS #873",
+ "date": "2014-07-02",
+ "duration": 284,
+ "summary": "Odcinek zaczyna się od powtarzanych scenek filmowych, a potem prowadzący omawiają rezygnację Norwegii z elektronicznego głosowania. Rozmowa przechodzi w żarty o królu Polski i o możliwości oddania nieważnego głosu przez internet.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Scenka z porucznikiem Maurerem",
+   "summary_1_sentence": "Prowadzący odgrywają scenkę policyjną i wspominają, jak często robili podobne parodie filmowe.",
+   "tags": [
+    "scenka",
+    "parodia",
+    "filmy",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Norwegia rezygnuje z głosowania przez internet",
+   "summary_1_sentence": "Po anegdocie o norweskim alkoholu prowadzący opisują, że e-głosowanie nie podniosło frekwencji i zostało wycofane.",
+   "tags": [
+    "norwegia",
+    "e-voting",
+    "frekwencja",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Oświadczenie i król Polski",
+   "summary_1_sentence": "Żartobliwy lęk przed procesem sądowym przechodzi w pomysł z królem Polski.",
+   "tags": [
+    "żarty",
+    "monarchia",
+    "kryspin",
+    "sąd"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Nieważny głos przez internet",
+   "summary_1_sentence": "Prowadzący sądzą, że system e-głosowania uniemożliwiłby oddanie nieważnego głosu, a Polska uczy się na cudzych błędach.",
+   "tags": [
+    "nieważny głos",
+    "internet",
+    "bezpieczeństwo",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Monarchia jako rozwiązanie",
+   "summary_1_sentence": "Włodek ogłasza, że w Polsce powinna być monarchia, a królem Korwin.",
+   "tags": [
+    "monarchia",
+    "korwin",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kryspin Jasiejko",
+  "Janusz Korwin-Mikke",
+  "Tito",
+  "porucznik Maurer",
+  "kapitan Stopczyk",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Kryspin Jasiejko jako aktualny król Polski",
+  "powtarzane scenki z filmów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 225,
+   "text": "W Polsce powinna być monarchia, koniec."
+  },
+  {
+   "start_seconds": 182,
+   "text": "Kryspin Jasiejko, aktualny król Polski, szuka po prostu kobiety."
+  }
+ ]
+}

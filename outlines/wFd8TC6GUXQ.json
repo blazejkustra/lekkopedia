@@ -1,0 +1,116 @@
+{
+ "id": "wFd8TC6GUXQ",
+ "title": "Sprawdzamy nowe przepisy ruchu drogowego",
+ "date": "2025-11-20",
+ "duration": 1019,
+ "summary": "Prowadzący omawiają nowe przepisy o więzieniu za rażące łamanie prawa drogowego, chiński konkurs mówienia po polsku i język polski. Potem Włodek opowiada o lotnisku, a Karol czyta mail Oktawiana o nauczycielce, która obniżyła mu ocenę z powodu ateizmu. Na końcu oglądają piosenkę reklamową Makaronów Polskich.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Więzienie za prędkość",
+   "summary_1_sentence": "Omawiają nowe przepisy i wyjaśnienia ministra Żurka, że kara dotyczy tylko rażących i niebezpiecznych przypadków.",
+   "tags": [
+    "prawo drogowe",
+    "prędkość",
+    "żurek",
+    "więzienie"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Chiński konkurs języka polskiego",
+   "summary_1_sentence": "Oglądają materiał o konkursie w Xi'an, gdzie Chińczycy mówią po polsku, i żartują o tonowym języku chińskim.",
+   "tags": [
+    "chiny",
+    "język polski",
+    "konkurs",
+    "tymon"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Dbanie o język i rzucanie słów na wiatr",
+   "summary_1_sentence": "Rozmawiają o tym, czy kiedyś mówiło się ładniej, i o nieprecyzyjnym mówieniu Włodka.",
+   "tags": [
+    "język",
+    "polszczyzna",
+    "słowa",
+    "persona"
+   ]
+  },
+  {
+   "start_seconds": 427,
+   "title": "Terminal dla plebsu",
+   "summary_1_sentence": "Włodek opowiada o wczorajszym lotnisku z dwoma terminalami i o swoim niefortunnym określeniu \"plebs\".",
+   "tags": [
+    "lotnisko",
+    "terminal",
+    "tanie linie",
+    "plebs"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Mail Oktawiana o ateizmie i ocenie z polskiego",
+   "summary_1_sentence": "Czytają historię ucznia, któremu nauczycielka obniżyła ocenę po sporze o ateizm, i komentują takie traktowanie uczniów.",
+   "tags": [
+    "szkoła",
+    "ateizm",
+    "maile",
+    "oceny"
+   ]
+  },
+  {
+   "start_seconds": 766,
+   "title": "Piosenka Makaronów Polskich",
+   "summary_1_sentence": "Oglądają reklamowy teledysk z orkiestrą i pracownikami firmy, który przysłała Dominika.",
+   "tags": [
+    "makarony polskie",
+    "piosenka",
+    "reklama",
+    "dominika"
+   ]
+  },
+  {
+   "start_seconds": 955,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Dziękują Dominice, zachęcają do dzielenia się wrażeniami o makaronach i kończą odcinek.",
+   "tags": [
+    "zakończenie",
+    "makaron",
+    "dominika"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Waldemar Żurek",
+  "Łukasz Mejza",
+  "Tymon",
+  "Gustaw Holoubek",
+  "Oktawian",
+  "Dominika"
+ ],
+ "running_jokes": [
+  "Straight to jail",
+  "Kiedyś ludzie mieli mniej, lecz byli bliżej siebie",
+  "Trudne słowo",
+  "Nie zaprzeczam, nie potwierdzam",
+  "Proszę o film"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 454,
+   "text": "To jest terminal dla plepsu, no nie?"
+  },
+  {
+   "start_seconds": 714,
+   "text": "Ewangelizacja przez dopę."
+  },
+  {
+   "start_seconds": 848,
+   "text": "Po co jechać gdzieś, żeby makarony jeść?"
+  }
+ ]
+}

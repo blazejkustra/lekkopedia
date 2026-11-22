@@ -1,0 +1,93 @@
+{
+ "id": "qaU6_F9ZOu8",
+ "title": "3 maja - LS #309",
+ "date": "2012-05-03",
+ "duration": 360,
+ "summary": "Odcinek z okazji 3 maja prowadzony z udawaną powagą. Prowadzący sprzeczają się o Minecrafta, odgrywają wywiad polityczny o tuńczykach z Mołdawii i omawiają, dlaczego lody powodują ból głowy. Kończą żartami o tym, że Ziemia się nie kręci.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek na święto konstytucji",
+   "summary_1_sentence": "Prowadzący udają poważny, refleksyjny program z okazji rocznicy uchwalenia konstytucji.",
+   "tags": [
+    "3 maja",
+    "konstytucja",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Minecraft i krytyka bez grania",
+   "summary_1_sentence": "Kłócą się, czy można nie lubić gry, w którą się nie grało.",
+   "tags": [
+    "minecraft",
+    "gry",
+    "grupa na dziś",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Konkurs i wywiad polityczny",
+   "summary_1_sentence": "Zapowiadają konkurs audiotele i odgrywają wywiad z politykiem o emeryturach i kadencji.",
+   "tags": [
+    "konkurs",
+    "polityka",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Afera tuńczykowa",
+   "summary_1_sentence": "Politykowi zarzuca się import nieświeżych tuńczyków z Mołdawii i powiązania szwagra.",
+   "tags": [
+    "skecz",
+    "tuńczyk",
+    "afera",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Lody zamrażają mózg",
+   "summary_1_sentence": "Wyjaśniają z odkrywcy.pl, dlaczego po zjedzeniu lodów boli głowa.",
+   "tags": [
+    "lody",
+    "mózg",
+    "nauka",
+    "odkrywcy.pl"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Rolnik i kręcąca się Ziemia",
+   "summary_1_sentence": "Żartują z rolnika, który przeorał drogę, a potem z teorii, że Ziemia się nie kręci.",
+   "tags": [
+    "rolnik",
+    "ziemia",
+    "paradoks",
+    "absurd"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radzimir Dęski",
+  "Galileusz",
+  "Archimedes",
+  "Kopernik",
+  "Orłoś"
+ ],
+ "running_jokes": [
+  "stowarzyszenie Niekręcącej się Ziemi",
+  "odkrywcy.pl jako źródło wiedzy",
+  "rolnik z pługiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 309,
+   "text": "Ja ci mianuję na skarbnika naszego stowarzyszenia Niekręcącej się Ziemi."
+  }
+ ]
+}

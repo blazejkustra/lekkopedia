@@ -1,0 +1,117 @@
+{
+ "id": "l3ouxyHpzl0",
+ "title": "Kraków ma NAJGORSZE powietrze na świecie - Lekko Stronniczy 1621",
+ "date": "2021-12-20",
+ "duration": 984,
+ "summary": "Odcinek zaczyna się od ogłoszenia o mikroreaktorze jądrowym i od informacji, że Kraków miał najgorsze powietrze na świecie. W części sponsorowanej prowadzący grają w gry Electronic Arts. Potem Karol opowiada o drodze do Rzeszowa, rozmawiają o przyczynach smogu i aukcji Lamborghini, a na koniec czytają list widza o historii z parkowaniem.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Mikroreaktor jądrowy na aukcji",
+   "summary_1_sentence": "Włodek opowiada o ogłoszeniu, w którym ktoś wystawił rosyjski prototypowy reaktor jądrowy jako alternatywę dla fotowoltaiki.",
+   "tags": [
+    "aukcja",
+    "reaktor",
+    "ogłoszenie",
+    "fotowoltaika"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Najgorsze powietrze na świecie w Krakowie",
+   "summary_1_sentence": "Rozmowa o alercie RCB i rankingu, w którym Kraków zajął pierwsze miejsce wśród najbardziej zanieczyszczonych miast.",
+   "tags": [
+    "kraków",
+    "smog",
+    "alert rcb",
+    "ranking"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Gry Electronic Arts i RTV Euro AGD",
+   "summary_1_sentence": "Prowadzący grają w Battlefielda i FIFĘ 22, przypominając o ofercie gier EA w RTV Euro AGD.",
+   "tags": [
+    "gry",
+    "electronic arts",
+    "fifa 22",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Karol w drodze do Rzeszowa",
+   "summary_1_sentence": "Karol opowiada, jak 14 grudnia jechał z dziećmi z Krakowa i zaczął odczuwać drapanie w gardle.",
+   "tags": [
+    "rzeszów",
+    "dzieci",
+    "smog",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Skąd smog i co z nim zrobić",
+   "summary_1_sentence": "Prowadzący dyskutują o ruchu, starych samochodach, kopciuchach i o tym, że problem wychodzi poza granice miasta.",
+   "tags": [
+    "smog",
+    "kopciuchy",
+    "samochody",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 611,
+   "title": "Lamborghini Aventador i aukcja",
+   "summary_1_sentence": "Omówienie aukcji luksusowego Lamborghini, śledztwa prokuratury w Gdańsku i spadającej ceny wywoławczej.",
+   "tags": [
+    "lamborghini",
+    "aukcja",
+    "prokuratura",
+    "gdańsk"
+   ]
+  },
+  {
+   "start_seconds": 743,
+   "title": "Cło i porównanie do sprawy Optimusa",
+   "summary_1_sentence": "Włodek i Karol zastanawiają się, jak możliwe jest wprowadzenie drogiego auta bez opłacenia cła, i przywołują Romana Kluskę.",
+   "tags": [
+    "cło",
+    "optimus",
+    "roman kluska",
+    "auto"
+   ]
+  },
+  {
+   "start_seconds": 828,
+   "title": "List widza o Renault Clio",
+   "summary_1_sentence": "Karol czyta wiadomość od widzianki, która zareagowała na historię o zajęciu miejsca parkingowego przez Renault Clio na lubelskich numerach.",
+   "tags": [
+    "parkowanie",
+    "renault clio",
+    "widzowie",
+    "lublin"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Roman Kluska"
+ ],
+ "running_jokes": [
+  "nazywanie smogu smokiem",
+  "żart o tym, że wszyscy poza Włodkiem powinni mieć zakaz jazdy samochodem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 132,
+   "text": "Kraków zajmował pierwszą pozycję wśród najbardziej zanieczyszczonych miast."
+  },
+  {
+   "start_seconds": 449,
+   "text": "Mniej ludzi powinno mieszkać w Krakowie."
+  }
+ ]
+}

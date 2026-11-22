@@ -1,0 +1,93 @@
+{
+ "id": "ZDzjmhe142s",
+ "title": "W tym mieście jest niebezpiecznie - Lekko Stronniczy #1196",
+ "date": "2020-05-04",
+ "duration": 744,
+ "summary": "Karol i Włodek zaczynają od poprawiania mikrofonu, a potem omawiają policyjne wiadomości z gminy w okolicach Zakopanego: kradzież 47 czekolad ze sklepu oraz awanturę z kurierem. W drugiej części czytają komentarze widzów o powtarzających się żartach w programie i zapowiadają jubileuszowy odcinek 1200.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ustawianie mikrofonu i wstęp",
+   "summary_1_sentence": "Prowadzący poprawiają dźwięk i żartują o wieczorze Jarosława Kaczyńskiego w bamboszkach.",
+   "tags": [
+    "mikrofon",
+    "wstęp",
+    "żarty",
+    "kaczyński"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Kradzież 47 czekolad",
+   "summary_1_sentence": "Mężczyzna próbował wyjść ze sklepu z wózkiem pełnym słodyczy o wartości ok. 550 zł, a prowadzący zastanawiają się nad jego motywami.",
+   "tags": [
+    "policja",
+    "kradzież",
+    "czekolada",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Awantura z kurierem",
+   "summary_1_sentence": "Mieszkaniec gminy zaatakował kuriera dostarczającego sprzęt AGD, a prowadzący snują domysły, co mogło być powodem.",
+   "tags": [
+    "kurier",
+    "policja",
+    "paczka",
+    "awantura"
+   ]
+  },
+  {
+   "start_seconds": 544,
+   "title": "Uważajcie na siebie w miastach",
+   "summary_1_sentence": "Żartobliwe ostrzeżenie dla widzów odwiedzających miasta oraz pozdrowienia od widza Bartka.",
+   "tags": [
+    "pozdrowienia",
+    "widzowie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 603,
+   "title": "Powtarzające się żarty",
+   "summary_1_sentence": "Komentarz widza o powtarzaniu tych samych żartów prowadzi do rozmowy o roli running gagów w serialach komediowych.",
+   "tags": [
+    "żarty",
+    "komentarze",
+    "komedia",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 707,
+   "title": "Zapowiedź odcinka 1200",
+   "summary_1_sentence": "Prowadzący zapowiadają piątkowy jubileuszowy odcinek z najśmieszniejszymi fragmentami.",
+   "tags": [
+    "zapowiedź",
+    "odcinek 1200",
+    "jubileusz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jarosław Kaczyński",
+  "Bartłomiej Chojnacki"
+ ],
+ "running_jokes": [
+  "Dłuższe żarty powtarzane z odcinka na odcinek (o czym sami żartują w komentarzu widza)",
+  "Odcinek 1200 jako odcinek o długości 5 sekund"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 603,
+   "text": "Lubię dobrze ustanowione żarty."
+  },
+  {
+   "start_seconds": 735,
+   "text": "W piątek jest odcinek 1200."
+  }
+ ]
+}

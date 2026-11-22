@@ -1,0 +1,100 @@
+{
+ "id": "miXq1Rur4ww",
+ "title": "RMF FM - LS #838",
+ "date": "2014-05-14",
+ "duration": 437,
+ "summary": "Odcinek o stacji RMF FM, której prowadzący mają mieszane odczucia. Mówią o słabych żartach prowadzących i muzyce, parodiują ogłoszenia o pieniądzach do wygrania i kończą skeczem z konkursem z sejfami, w którym Hubert Urbański oferuje pieniądze.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Pogoda i żale na RMF",
+   "summary_1_sentence": "Włodek żali się na tydzień i na żarty w RMF FM, który mimo to ceni.",
+   "tags": [
+    "rmf fm",
+    "radio",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 33,
+   "title": "Żarty z kartki w radiu",
+   "summary_1_sentence": "Prowadzący naśmiewają się z durnych żartów czytanych w audycjach i ze słuchaczy RMF.",
+   "tags": [
+    "żarty",
+    "prowadzący",
+    "słuchacze",
+    "kategoria c"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Parodia: 400 000 zł do wygrania",
+   "summary_1_sentence": "Skecz z haseł RMF FM o muzyce pod słońcem i wygranych pieniądzach.",
+   "tags": [
+    "parodia",
+    "hasła",
+    "wygrana",
+    "rmf"
+   ]
+  },
+  {
+   "start_seconds": 117,
+   "title": "Informacja o mailach do urzędów",
+   "summary_1_sentence": "Parodia wiadomości o ustawie, która obliguje urzędy do odpowiadania na maile.",
+   "tags": [
+    "parodia",
+    "urząd",
+    "schetyna",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Dusza RMF i Pitbull",
+   "summary_1_sentence": "Prowadzący oceniają RMF jako profesjonalne, ale bez duszy, i krytykują Pitbulla.",
+   "tags": [
+    "rmf",
+    "muzyka",
+    "pitbull",
+    "profesjonalizm"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Skecz z sejfem Huberta Urbańskiego",
+   "summary_1_sentence": "Parodia konkursu, w którym Hubert Urbański oferuje coraz większe kwoty za sejf Bogusi.",
+   "tags": [
+    "hubert urbański",
+    "sejf",
+    "konkurs",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Hubert Urbański",
+  "Grzegorz Schetyna",
+  "Piotr Żyła",
+  "Pitbull",
+  "Enrique Iglesias",
+  "Bogusia"
+ ],
+ "running_jokes": [
+  "Hasło RMF: 400 000 zł do wygrania",
+  "RMF FM najlepsza muzyka pod słońcem",
+  "Płyta Enrique Iglesiasa jako pocieszenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 432,
+   "text": "I nigdy, nigdy już was nie będę słuchać. Żegnam."
+  },
+  {
+   "start_seconds": 152,
+   "text": "On ma luz w dupie. Po prostu jak Piotr Żyła."
+  }
+ ]
+}

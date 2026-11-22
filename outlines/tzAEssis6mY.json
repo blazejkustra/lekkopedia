@@ -1,0 +1,149 @@
+{
+ "id": "tzAEssis6mY",
+ "title": "PASJONACI: Król Altusów, czyli Pan Janusz Wójs",
+ "date": "2024-02-15",
+ "duration": 897,
+ "summary": "Odcinek z cyklu „Pasjonaci” poświęcony panu Januszowi Wójsowi, nazywanemu Królem Altusów, który w kilku domach trzyma ogromną kolekcję polskich kolumn Altus, sprzętu audio z czasów PRL i szafy grających. Prowadzący komentują materiał, żartują z zakupów sprzętu i porównują dawne kolumny z nowoczesnymi. W środku pojawia się reklama Sky Showtime, a na końcu dygresja o Mario Kart i krakowskim muzeum Arcade.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i ekrany Pioneera",
+   "summary_1_sentence": "Prowadzący żartują o porysowanych ekranach i drogim sprzęcie, po czym zaczyna się materiał z Januszem Wójsem.",
+   "tags": [
+    "wstęp",
+    "sprzęt",
+    "telewizory",
+    "pioneer",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Największa biblioteka muzyczna w Polsce",
+   "summary_1_sentence": "Pan Janusz pokazuje swoje pomieszczenie z gigantycznym nagłośnieniem i zbiorem muzyki.",
+   "tags": [
+    "kolekcja",
+    "nagłośnienie",
+    "muzyka",
+    "dom"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Kultowe kolumny Altus",
+   "summary_1_sentence": "Prowadzący wspominają Altusy jako najlepsze głośniki z czasów komuny, przy których bawiły się domówki ich rodziców.",
+   "tags": [
+    "altus",
+    "prl",
+    "kolumny",
+    "domówki",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Reklama Sky Showtime",
+   "summary_1_sentence": "Przy okazji rozmowy o domach pełnych altusów prowadzący polecają Sky Showtime, w tym serial Yellowstone.",
+   "tags": [
+    "reklama",
+    "sky showtime",
+    "yellowstone",
+    "seriale"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Szafa grająca i koszty pasji",
+   "summary_1_sentence": "Pokazane są płyty, odtwarzacze i szafa grająca, a prowadzący porównują wydatki Janusza do kampera pana Walkiewicza.",
+   "tags": [
+    "szafa grająca",
+    "płyty",
+    "koszty",
+    "pasja"
+   ]
+  },
+  {
+   "start_seconds": 377,
+   "title": "Własne przeróbki i światła sceniczne",
+   "summary_1_sentence": "Janusz opowiada, że sam modyfikuje korektory i procesory dźwięku, a prowadzący oglądają sterownik świateł scenicznych.",
+   "tags": [
+    "przeróbki",
+    "korektory",
+    "światła",
+    "diy"
+   ]
+  },
+  {
+   "start_seconds": 569,
+   "title": "Muzyka łączy ludzi i polski sprzęt",
+   "summary_1_sentence": "Pan Janusz mówi o jednoczącej sile muzyki i pokazuje polskie radia i sprzęt, który naprawia.",
+   "tags": [
+    "muzyka",
+    "polski sprzęt",
+    "radio",
+    "naprawy"
+   ]
+  },
+  {
+   "start_seconds": 676,
+   "title": "Stare Altusy kontra nowe",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy Janusz polubiłby nowe Altusy, i porównują dawny dźwięk z nowoczesnym.",
+   "tags": [
+    "altus",
+    "porównanie",
+    "dźwięk",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 756,
+   "title": "Mario Kart, knajpa i muzeum Arcade",
+   "summary_1_sentence": "Dygresja o grze Mario Kart, knajpie z grą i muzyką na żywo oraz krakowskim muzeum Arcade.",
+   "tags": [
+    "mario kart",
+    "gry",
+    "knajpa",
+    "kraków",
+    "arcade"
+   ]
+  },
+  {
+   "start_seconds": 862,
+   "title": "Pożegnanie i pozdrowienia",
+   "summary_1_sentence": "Prowadzący żegnają się, pozdrawiają pana Janusza i planują odwiedziny z prezentem.",
+   "tags": [
+    "zakończenie",
+    "pozdrowienia",
+    "prezent"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Janusz Wójs",
+  "Karol",
+  "Włodek",
+  "Pan Walkiewicz",
+  "Radek Kotarski",
+  "Maciek"
+ ],
+ "running_jokes": [
+  "Pauza pana zdradziła (żona i uwaga o liczbie głośników)",
+  "Porównania do Architekta z Matrixa i pokoju pełnego telewizorów",
+  "Pan Janusz jako potencjalny ambasador marki Altus",
+  "Prezent dla Janusza: nowy Altus albo porządne kable"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 51,
+   "text": "Nazywam się Janusz Wójs. Znajdujecie się w największej bibliotece muzycznej w Polsce."
+  },
+  {
+   "start_seconds": 377,
+   "text": "Ja to rozgryzłem i dlatego mi to działa."
+  },
+  {
+   "start_seconds": 569,
+   "text": "Nic tak nie łączy jak muzyka. Możesz na kijach zagrać, ale jak zagrasz dobrze, to wszyscy się bawią."
+  }
+ ]
+}

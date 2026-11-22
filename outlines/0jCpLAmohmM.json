@@ -1,0 +1,148 @@
+{
+ "id": "0jCpLAmohmM",
+ "title": "Krytyka w ogóle mnie nie rusza",
+ "date": "2026-02-16",
+ "duration": 921,
+ "summary": "Odcinek zaczyna się od żartów o kisielu, yerba mate i płaskiej Ziemi, po czym prowadzący przechodzą do Beaty Pawlikowskiej i jej wypowiedzi o lekach przeciwdepresyjnych. Główną częścią jest spór o reportaż Marii Wiernikowskiej z Rosji w Kanale Zero i o to, czy normalizuje on kraj wrogi Polsce. Na koniec czytają maile widzów, między innymi o puszkach romperów w Gdyni.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Powitanie i kisiel",
+   "summary_1_sentence": "Prowadzący witają widzów i żartują, że kisiel w ich programie to tylko stały żart.",
+   "tags": [
+    "powitanie",
+    "kisiel",
+    "żarty",
+    "herbata"
+   ]
+  },
+  {
+   "start_seconds": 101,
+   "title": "Yerba mate, kawa i płaskoziemcy",
+   "summary_1_sentence": "Rozmowa o piciu yerby i kawy przechodzi w żarty o chłopskim rozumie i zdjęciach satelitarnych.",
+   "tags": [
+    "yerba mate",
+    "kawa",
+    "płaska ziemia",
+    "biblia",
+    "google maps"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Cejrowski i Pawlikowska",
+   "summary_1_sentence": "Wspominają książki Wojciecha Cejrowskiego, a potem przechodzą do jego byłej żony Beaty Pawlikowskiej.",
+   "tags": [
+    "cejrowski",
+    "pawlikowska",
+    "książki",
+    "foliarstwo"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Pawlikowska o lekach przeciwdepresyjnych",
+   "summary_1_sentence": "Omawiają głośną sprawę jej wypowiedzi o depresji i reakcję Polskiego Towarzystwa Psychiatrycznego.",
+   "tags": [
+    "depresja",
+    "leki",
+    "psychiatria",
+    "dezinformacja",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 389,
+   "title": "Reportaż Wiernikowskiej o Rosji",
+   "summary_1_sentence": "Prowadzący spierają się, czy materiał Kanału Zero z Rosji pokazuje normalnych ludzi, czy normalizuje wroga.",
+   "tags": [
+    "rosja",
+    "kanał zero",
+    "wiernikowska",
+    "reportaż",
+    "normalizacja"
+   ]
+  },
+  {
+   "start_seconds": 521,
+   "title": "Stanowski i „mam to w dupie”",
+   "summary_1_sentence": "Żartują z Krzysztofa Stanowskiego, który wielokrotnie pisze, że ma krytykę w dupie, i przypominają jego tweet z 2022 roku.",
+   "tags": [
+    "stanowski",
+    "twitter",
+    "krytyka",
+    "kanał zero",
+    "hipokryzja"
+   ]
+  },
+  {
+   "start_seconds": 597,
+   "title": "Wojna informacyjna i Doppelganger",
+   "summary_1_sentence": "Rozmowa o rosyjskiej akcji dezinformacyjnej naśladującej polskie serwisy i o pozornych symetrystach.",
+   "tags": [
+    "dezinformacja",
+    "gru",
+    "wojna hybrydowa",
+    "propaganda",
+    "rosja"
+   ]
+  },
+  {
+   "start_seconds": 807,
+   "title": "Maile od widzów: rompery w Gdyni",
+   "summary_1_sentence": "Czytają mail Sylwii ze zdjęciem puszek romperów w śniegu i śmieją się z dopisku o iPhonie.",
+   "tags": [
+    "maile",
+    "rompery",
+    "gdynia",
+    "widzowie",
+    "fibak"
+   ]
+  },
+  {
+   "start_seconds": 883,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Prowadzący żegnają się, żartując o Radku, który montuje odcinek w mieszkaniu obok.",
+   "tags": [
+    "zakończenie",
+    "radek",
+    "montaż"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Wojciech Cejrowski",
+  "Beata Pawlikowska",
+  "Maria Wiernikowska",
+  "Krzysztof Stanowski",
+  "Władimir Korniłow",
+  "Grzegorz Braun",
+  "Putin",
+  "Sylwia",
+  "Wojciech Fibak",
+  "Radek"
+ ],
+ "running_jokes": [
+  "Imię Beaty Pawlikowskiej, które „ma pozostać nieskalane”",
+  "„Mam to w dupie” w odniesieniu do Stanowskiego",
+  "Paróweczki, kajzereczki i czteropak",
+  "Wysłane z iPhona, a nie z Wojciecha Fibaka",
+  "Borowanie dziur w stylu sąsiadów remontowych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 232,
+   "text": "Boże broń Beatę Pawlikowską."
+  },
+  {
+   "start_seconds": 495,
+   "text": "Mam to w dupie."
+  },
+  {
+   "start_seconds": 858,
+   "text": "Wysłane z iPhona, a nie z Wojciecha Fibaka."
+  }
+ ]
+}

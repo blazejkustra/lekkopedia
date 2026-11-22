@@ -1,0 +1,122 @@
+{
+ "id": "3ELMq6wwP3g",
+ "title": "Włodek kupił nowy telewizor. Kuro idzie w odstawkę? - Lekko Stronniczy 1645",
+ "date": "2022-01-21",
+ "duration": 1015,
+ "summary": "Karol opowiada o książkach przeczytanych na wyjeździe, w tym o rozmowach z terapeutami, powieści Marieke Lucas Rijneveld i klasykach Dostojewskiego. Potem prowadzący komentują rady brytyjskiego dostawcy energii (owsianka i hula-hop zamiast ogrzewania), Starlinka zajmowanego przez koty oraz holenderskie pomysły zakazu kryptowalut. Włodek zapowiada nowy telewizor i opowiada o wciskanym mu ubezpieczeniu, ale modelu nie zdradza.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Książki z wyjazdu",
+   "summary_1_sentence": "Karol poleca książkę z rozmowami z terapeutami, powieść Marieke Lucas Rijneveld i opowiada o swoim powrocie do Dostojewskiego.",
+   "tags": [
+    "książki",
+    "dostojewski",
+    "literatura",
+    "terapeuci"
+   ]
+  },
+  {
+   "start_seconds": 231,
+   "title": "Rady dostawcy energii",
+   "summary_1_sentence": "Brytyjski dostawca energii radzi klientom picie wody, owsiankę i hula-hop zamiast ogrzewania, co prowadzi do dygresji o podwyżkach i polskim VAT.",
+   "tags": [
+    "energia",
+    "ceny",
+    "wielka brytania",
+    "inflacja",
+    "morawiecki"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Starlink i koty",
+   "summary_1_sentence": "Prowadzący omawiają internet satelitarny Elona Muska i doniesienia, że koty zajmują ciepłe anteny.",
+   "tags": [
+    "starlink",
+    "elon musk",
+    "koty",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 501,
+   "title": "Holandia i kryptowaluty",
+   "summary_1_sentence": "Holenderski bank centralny bada ślad węglowy transakcji bitcoinowych, co daje pretekst do rozmowy o możliwym zakazie.",
+   "tags": [
+    "bitcoin",
+    "holandia",
+    "co2",
+    "kryptowaluty"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Kopalnie bitcoina",
+   "summary_1_sentence": "Żarty o kopalni bitcoinów postawionej na północy z energią geotermalną i zalanej kopalni pełnej kart graficznych.",
+   "tags": [
+    "bitcoin",
+    "kopalnia",
+    "gpu",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 633,
+   "title": "Nowy telewizor i HDR",
+   "summary_1_sentence": "Włodek zapowiada zakup nowego telewizora i tłumaczy różnicę między 4K, SDR i HDR oraz swoją miłość do Kuro.",
+   "tags": [
+    "telewizor",
+    "4k",
+    "hdr",
+    "kuro"
+   ]
+  },
+  {
+   "start_seconds": 712,
+   "title": "Ubezpieczenie do telewizora",
+   "summary_1_sentence": "Włodek opowiada o odbiorze telewizora w sklepie, gdzie wielu pracowników namawiało go na dodatkowe ubezpieczenie, i o presji psychologicznej.",
+   "tags": [
+    "ubezpieczenie",
+    "sklep",
+    "manipulacja",
+    "telewizor"
+   ]
+  },
+  {
+   "start_seconds": 948,
+   "title": "Zakończenie bez modelu telewizora",
+   "summary_1_sentence": "Prowadzący zostawiają widzów bez informacji o modelu telewizora i żartują o przedłużaniu napięcia do poniedziałku.",
+   "tags": [
+    "zakończenie",
+    "suspens",
+    "telewizor",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Fiodor Dostojewski",
+  "Lew Tołstoj",
+  "Marieke Lucas Rijneveld",
+  "Remigiusz Mróz",
+  "Mateusz Morawiecki",
+  "Elon Musk"
+ ],
+ "running_jokes": [
+  "Kuro (telewizor Włodka) i niezdradzany model nowego telewizora",
+  "Przedłużanie napięcia i żarty o odroczonym orgazmie z braku informacji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 948,
+   "text": "Jesteśmy trochę jak ostatnio kostka czekolady, którą jedliście, a tak naprawdę mieliście ochotę jeszcze na cały pasek."
+  },
+  {
+   "start_seconds": 1004,
+   "text": "Być może orgazm nadejdzie w następny poniedziałek."
+  }
+ ]
+}

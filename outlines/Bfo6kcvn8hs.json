@@ -1,0 +1,108 @@
+{
+ "id": "Bfo6kcvn8hs",
+ "title": "Szukasz pracy? Ta oferta może Cię zainteresować - Lekko Stronniczy #1355",
+ "date": "2020-12-11",
+ "duration": 931,
+ "summary": "Prowadzący udają, że Karol został „naprostowany”, i zaczynają odcinek parodią pobożnego programu rodzinnego. Potem omawiają kaktus z Sandomierza, osiemnastolatka bez prawa jazdy w Mławie, własną historię policyjnej kontroli i absurdalne ogłoszenie o pracę dla DJ-a z Milicza.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia nawróconego programu",
+   "summary_1_sentence": "Wstęp w stylu moralizatorskim, w którym Karol rzekomo przestaje zachęcać do imprez w piątkowych odcinkach.",
+   "tags": [
+    "parodia",
+    "wstęp",
+    "piątek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Weekendy i rodzina",
+   "summary_1_sentence": "Rozmowa o tym, jak prowadzący spędzają czas z dziećmi, w tym wizyta w ogrodzie świateł w Krakowie.",
+   "tags": [
+    "rodzina",
+    "weekend",
+    "kraków",
+    "ogród świateł"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Kaktus w sandomierskiej ciepłowni",
+   "summary_1_sentence": "Wiadomość o 13-metrowym kaktusie, który potrzebuje nowego domu z bardzo wysokim sufitem.",
+   "tags": [
+    "kaktus",
+    "sandomierz",
+    "teleexpress",
+    "ciepłownia"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Parodia rozmowy o prostym życiu",
+   "summary_1_sentence": "Scenka z udawaną rozmową sąsiadów o pogodzie i pomalutku płynącym życiu.",
+   "tags": [
+    "parodia",
+    "sąsiedzi",
+    "pogoda",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 390,
+   "title": "Osiemnastolatek bez prawa jazdy w Mławie",
+   "summary_1_sentence": "Młody kierowca audi uciekał przed policją, a prowadzący porównują to z własnymi przejazdami przed egzaminem.",
+   "tags": [
+    "policja",
+    "mława",
+    "prawo jazdy",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 523,
+   "title": "Kontrola policji w Kamionce",
+   "summary_1_sentence": "Karol opowiada, jak jako siedemnastolatek ćwiczył jazdę z rodzicami i został zatrzymany przez patrol.",
+   "tags": [
+    "anegdota",
+    "kamionka",
+    "policja",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 651,
+   "title": "Ogłoszenie o pracę DJ-a w Miliczu",
+   "summary_1_sentence": "Andrzej wysyła ofertę pracy konferansjera na sylwestra w Miliczu za 22 zł brutto za godzinę z paluszkami i napojami gazowanymi.",
+   "tags": [
+    "oferta pracy",
+    "milicz",
+    "sylwester",
+    "mail",
+    "absurd"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Andrzej",
+  "Karol Dickens"
+ ],
+ "running_jokes": [
+  "Paluszki i napoje gazowane jako wynagrodzenie",
+  "Parodia „pomalutku” w stylu rozmowy sąsiadów",
+  "Żart o Waterloo na ulicy Napoleońskiej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 729,
+   "text": "22 zł brutto za godzinę, organizator zapewnia paluszki, krakersy i napoje gazowane."
+  },
+  {
+   "start_seconds": 471,
+   "text": "Po krótkim pościgu został zatrzymany na ulicy Napoleońskiej, więc to było trochę takie Waterloo."
+  }
+ ]
+}

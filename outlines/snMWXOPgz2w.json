@@ -1,0 +1,115 @@
+{
+ "id": "snMWXOPgz2w",
+ "title": "Kiedy przypada NAJGORSZY rok w naszym życiu?",
+ "date": "2026-05-14",
+ "duration": 866,
+ "summary": "Prowadzący zaczynają od badania, według którego najgorszy wiek w życiu człowieka to około 47 lat (U-kształtna krzywa zadowolenia z życia). Potem rozmawiają o tym, czy ludzie mówią głównie do siebie, o słuchaniu rozmówcy i o zdrowych nawykach. W drugiej części czytają maile widzów (m.in. o Gran Canarii i hasło „i wszystko jasne”) oraz omawiają chińskie roboty biegnące na czas.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Powitanie i żarty na rozgrzewkę",
+   "summary_1_sentence": "Luźne wejście do odcinka i pierwsze docinki o wieku prowadzących.",
+   "tags": [
+    "intro",
+    "wiek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Najgorszy rok w życiu: 47,2 lat",
+   "summary_1_sentence": "Omówienie badania National Bureau of Economic Research, według którego najniższe zadowolenie z życia przypada na około 47 rok życia, oraz żartobliwe obawy o własne lata.",
+   "tags": [
+    "badania",
+    "wiek",
+    "krzywa U",
+    "kryzys wieku średniego",
+    "zadowolenie z życia"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Czy ludzie mówią głównie do siebie?",
+   "summary_1_sentence": "Rozmowa o tym, że próby przekonywania innych często pokazują, jak bardzo coś jest ważne dla mówiącego, i czy to mówienie do siebie, czy przez siebie.",
+   "tags": [
+    "psychologia",
+    "rozmowa",
+    "przekonywanie",
+    "hipokryzja"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Jak słuchać drugiej osoby",
+   "summary_1_sentence": "Prowadzący zastanawiają się, dlaczego nie słuchamy się nawzajem, przerzucamy się własnymi historiami (na przykład o wakacjach) i przekrzykujemy.",
+   "tags": [
+    "słuchanie",
+    "relacje",
+    "empatia",
+    "wakacje",
+    "dyskusja"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Zdrowe nawyki i ciało po trzydziestce",
+   "summary_1_sentence": "Powrót do badania: wiek około 36 do 48 lat jest ostatnim dobrym momentem na zdrowe nawyki, bo później rośnie ryzyko chorób i zanika masa mięśniowa.",
+   "tags": [
+    "zdrowie",
+    "nawyki",
+    "aktywność fizyczna",
+    "starzenie się",
+    "mięśnie"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Maile: Gran Canaria i „wszystko jasne”",
+   "summary_1_sentence": "Czytanie maili widzów o urlopie na Gran Canarii, nachalnym nieznajomym z rolek w hotelu i kolejnych pozdrowieniach z wyspy.",
+   "tags": [
+    "maile",
+    "Gran Canaria",
+    "wakacje",
+    "wszystko jasne",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 764,
+   "title": "Roboty biegające w Chinach",
+   "summary_1_sentence": "Okazuje się, że roboty z wyścigu nie biegły całkiem same, a część potrzebowała chłodzenia i wymiany baterii.",
+   "tags": [
+    "roboty",
+    "Chiny",
+    "technologia",
+    "wyścig",
+    "baterie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paweł Rola",
+  "Wiktoria"
+ ],
+ "running_jokes": [
+  "„I wszystko jasne” jako hasło z maili widzów",
+  "Nowe obawy Włodka o zbliżający się najgorszy wiek",
+  "Docinki o wieku prowadzących"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 34,
+   "text": "Jak myślisz, jaki rok w życiu człowieka jest rokiem, który obiektywnie jest uznawany za najgorszy?"
+  },
+  {
+   "start_seconds": 165,
+   "text": "Pora umierać."
+  },
+  {
+   "start_seconds": 842,
+   "text": "Nie biegają sami i się zatrzymują na wymianę baterii."
+  }
+ ]
+}

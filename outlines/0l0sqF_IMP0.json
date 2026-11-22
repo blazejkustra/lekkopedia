@@ -1,0 +1,105 @@
+{
+ "id": "0l0sqF_IMP0",
+ "title": "Hackowanie i bezpieczeństwo w sieci - LS #764",
+ "date": "2014-01-30",
+ "duration": 264,
+ "summary": "Prowadzący opowiadają historię Naoki Hiroshimy, który stracił cenne konto na Twitterze po tym, jak haker oszukał pracowników GoDaddy i PayPala. Omawiają błędy w zabezpieczeniach i wskazują, że szkoły z podobnych sytuacji powinny wyciągnąć same firmy.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Konto na Twitterze warte 50 000 dolarów",
+   "summary_1_sentence": "Naoki Hiroshima został zaszantażowany i stracił konto @N, które było warte ogromne pieniądze.",
+   "tags": [
+    "twitter",
+    "naoki hiroshima",
+    "hakerzy",
+    "wartość konta"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Atak przez GoDaddy",
+   "summary_1_sentence": "Haker przejął konto właściciela w serwisie GoDaddy i zażądał w zamian dostępu do Twittera.",
+   "tags": [
+    "godaddy",
+    "szantaż",
+    "hakowanie",
+    "domeny"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "PayPal i cztery cyfry karty",
+   "summary_1_sentence": "Haker wyciągnął od PayPala ostatnie cztery cyfry karty, a potem użył ich w rozmowie z GoDaddy.",
+   "tags": [
+    "paypal",
+    "karta kredytowa",
+    "socjotechnika",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Konsultant podpowiadał cyfry",
+   "summary_1_sentence": "Konsultant pozwalał zgadywać pierwsze cyfry karty do skutku, a potem przez pomyłkę oddał dostęp do konta.",
+   "tags": [
+    "konsultant",
+    "reset hasła",
+    "błąd ludzki",
+    "oszustwo"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Komentarze firm i hasła przez telefon",
+   "summary_1_sentence": "Prowadzący komentują reakcję firm oraz przestarzałe metody weryfikacji tożsamości.",
+   "tags": [
+    "bezpieczeństwo",
+    "godaddy",
+    "paypal",
+    "logowanie"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Fanpage i skutki zhakowanego konta",
+   "summary_1_sentence": "Karol i Włodek wyobrażają sobie, co mogłoby się stać po przejęciu konta admina dużego fanpage'a.",
+   "tags": [
+    "fanpage",
+    "canon",
+    "nikon",
+    "konsekwencje"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Zakończenie i polecane filmy",
+   "summary_1_sentence": "Prowadzący polecają film o hakowaniu i zapowiadają odcinek do kina o dwóch oskarowych filmach.",
+   "tags": [
+    "oskary",
+    "outro",
+    "twitter",
+    "do kina"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Naoki Hiroshima"
+ ],
+ "running_jokes": [
+  "Wycena konta Włodka na 29 zł 37 gr",
+  "Rzekoma sprzedaż LS kostkom rosołowym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 9,
+   "text": "Wycenił twoje konto na 29 zł 37 groszy."
+  },
+  {
+   "start_seconds": 137,
+   "text": "Bezpieczeństwo jest dla nas bardzo ważne, będziemy sprawdzać tę sprawę."
+  }
+ ]
+}

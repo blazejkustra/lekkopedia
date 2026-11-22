@@ -1,0 +1,110 @@
+{
+ "id": "nmkETUN-vlQ",
+ "title": "Jeden prosty trick aby osiągnąć sukces",
+ "date": "2026-04-15",
+ "duration": 961,
+ "summary": "Prowadzący omawiają pilotaż ograniczenia alkoholu w hotelach Władysława Grochowskiego, a potem spierają się o rolę farta w sukcesie po rolce Stanowskiego. Dalej relacjonują doniesienia o zabiegu syna senatora Lenza w szpitalu w Aleksandrowie Kujawskim, a na końcu czytają życzenia wójta stworzone przez AI.",
+ "topics": [
+  {
+   "start_seconds": 36,
+   "title": "Hotele Arche ograniczają alkohol",
+   "summary_1_sentence": "Władysław Grochowski testuje w wybranych obiektach ograniczoną sprzedaż alkoholu, a prowadzący zastanawiają się, jak to wpłynie na biznes.",
+   "tags": [
+    "grochowski",
+    "hotele arche",
+    "alkohol",
+    "biznes",
+    "pilotaż"
+   ]
+  },
+  {
+   "start_seconds": 219,
+   "title": "Alkoholizm, marże i wesela bez alkoholu",
+   "summary_1_sentence": "Rozmowa o tabu wokół alkoholizmu, marżach na trunkach i o tym, jak wyglądałyby własne wesela bez alkoholu.",
+   "tags": [
+    "alkoholizm",
+    "wesela",
+    "marże",
+    "trend"
+   ]
+  },
+  {
+   "start_seconds": 347,
+   "title": "Czy sukces to fart",
+   "summary_1_sentence": "Po rolce Stanowskiego prowadzący dyskutują, ile w sukcesie zależy od szczęścia, a ile od pracy.",
+   "tags": [
+    "sukces",
+    "fart",
+    "stanowski",
+    "praca",
+    "dyskusja"
+   ]
+  },
+  {
+   "start_seconds": 526,
+   "title": "Zabieg w szpitalu w Aleksandrowie Kujawskim",
+   "summary_1_sentence": "Streszczenie doniesień o operacji syna senatora Tomasza Lenza z pominięciem kolejki oraz jego oświadczenia z groźbą kroków prawnych.",
+   "tags": [
+    "lenz",
+    "szpital",
+    "nfz",
+    "senator",
+    "oświadczenie"
+   ]
+  },
+  {
+   "start_seconds": 761,
+   "title": "Zapowiedź filmu, który Karol obejrzy",
+   "summary_1_sentence": "Krótka wymiana zdań o filmie w przygotowaniu, który Karol zamierza obejrzeć nawet jako średni.",
+   "tags": [
+    "film",
+    "kino",
+    "pre production",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 788,
+   "title": "Mail Iwony i życzenia wójta stworzone przez AI",
+   "summary_1_sentence": "Prowadzący odtwarzają świąteczne życzenia wójta gminy Lipnik i żartują z wypełnionych banałami fraz tekstu generowanego przez AI.",
+   "tags": [
+    "mail",
+    "wójt",
+    "ai",
+    "życzenia",
+    "mem"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Władysław Grochowski",
+  "Robert Rutkowski",
+  "Krzysztof Stanowski",
+  "Tomasz Lenz",
+  "Mariusz Trojanowski",
+  "Łukasz",
+  "Iwona",
+  "Maciej",
+  "Andrzej Grządziel"
+ ],
+ "running_jokes": [
+  "Piwo, piwo, świeżutkie piwo",
+  "Proszę nas nie wtrącać do lochu",
+  "Spotkania, rozmowy (żart z życzeń wójta)",
+  "Pozdrowienia dla Macieja"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 115,
+   "text": "Piwo, piwo, świeżutkie piwo."
+  },
+  {
+   "start_seconds": 373,
+   "text": "Najważniejsze wiecie co jest, żeby osiągnąć sukces w życiu? Fart."
+  },
+  {
+   "start_seconds": 734,
+   "text": "Panie senatorze, proszę nas nie wtrącać do lochu."
+  }
+ ]
+}

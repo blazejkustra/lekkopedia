@@ -1,0 +1,98 @@
+{
+ "id": "DX6jjt0wu28",
+ "title": "#FreeArturo - LS #888",
+ "date": "2014-07-23",
+ "duration": 368,
+ "summary": "Odcinek o akcji #FreeArturo, czyli misiu polarnym trzymanym w zoo w Argentynie, którego internauci chcą przenieść do Kanady. Prowadzący rozmawiają o sensie istnienia ogrodów zoologicznych, a pod koniec o złotym krawacie Donalda Trumpa i o nocnej wizycie Karola u Włodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Hasztagi w mediach społecznościowych",
+   "summary_1_sentence": "Krótka rozmowa o tym, jakich hasztagów używa się najczęściej i jak łatwo zrezygnować z pisania posta.",
+   "tags": [
+    "hasztagi",
+    "social media",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "#FreeArturo",
+   "summary_1_sentence": "Prowadzący opisują akcję przeniesienia smutnego niedźwiedzia polarnego z Argentyny do Kanady.",
+   "tags": [
+    "arturo",
+    "miś polarny",
+    "argentyna",
+    "petycja"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Zoo jako smutne miejsce",
+   "summary_1_sentence": "Włodek i Karol dochodzą do wniosku, że płacenie za oglądanie zwierząt w klatkach to smutna idea, i przypominają belgijskie zoo z dzieckiem.",
+   "tags": [
+    "zoo",
+    "zwierzęta",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Antonio zamiast Arturo",
+   "summary_1_sentence": "Prowadzący przez żart mylą imię niedźwiedzia i apelują o uwolnienie Antonia.",
+   "tags": [
+    "arturo",
+    "antonio",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Złoty krawat Donalda Trumpa",
+   "summary_1_sentence": "Opowieść o znajomym, który kupił w Stanach złoty krawat z metką Donalda Trumpa.",
+   "tags": [
+    "donald trump",
+    "krawat",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Nocna wizyta Karola",
+   "summary_1_sentence": "Włodek opowiada, jak śpiąc u Karola, został obudzony przez jego powitanie w środku nocy.",
+   "tags": [
+    "anegdota",
+    "karol",
+    "włodek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Arturo",
+  "Leo Messi",
+  "Donald Trump",
+  "Janusz Korwin-Mikke",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek"
+ ],
+ "running_jokes": [
+  "Antonio zamiast Arturo",
+  "Wypełnianie klatek pytaniem o to, kto jest w Argentynie",
+  "Podobieństwo Włodka do Korwina i żarty z korwinistów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 108,
+   "text": "My płacimy pieniądze, żeby oglądać zwierzęta w klatkach."
+  },
+  {
+   "start_seconds": 215,
+   "text": "Wolimy Antonio, który jest w Argentynie."
+  },
+  {
+   "start_seconds": 288,
+   "text": "Donald Trump ma śmieszną fryzurę i posiada wszystko."
+  }
+ ]
+}

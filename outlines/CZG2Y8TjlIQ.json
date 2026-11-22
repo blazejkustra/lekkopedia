@@ -1,0 +1,103 @@
+{
+ "id": "CZG2Y8TjlIQ",
+ "title": "Wygrali 2 mln KRADZIONĄ KARTĄ",
+ "date": "2025-03-07",
+ "duration": 839,
+ "summary": "W piątkowym odcinku prowadzący omawiają loterię, w której skradzioną kartą kupiono zwycięski los, oraz proces przeciwko Meta o trenowanie AI na pirackich danych. Potem oglądają wzmiankę o sampling w piosence \"Indianka\" Norbiego, czytają maile widzów i żegnają się z oglądającymi.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wampiry i powitanie",
+   "summary_1_sentence": "Odcinek zaczyna się żartem o wpuszczaniu wampira do domu i wizycie Remigiusza Mroza.",
+   "tags": [
+    "intro",
+    "wampiry",
+    "żart",
+    "remigiusz mróz"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Los za skradzioną kartą",
+   "summary_1_sentence": "Omawiają historię złodziei, którzy skradzioną kartą kupili zdrapkę wartą 500 tysięcy euro.",
+   "tags": [
+    "loteria",
+    "francja",
+    "kradzież",
+    "zdrapka"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Meta i piracki dataset",
+   "summary_1_sentence": "Rozmawiają o pozwie, w którym Meta przyznała, że pobierała 82 TB danych z torrentów, ale ich nie udostępniała.",
+   "tags": [
+    "meta",
+    "ai",
+    "torrent",
+    "prawa autorskie"
+   ]
+  },
+  {
+   "start_seconds": 467,
+   "title": "Podmorski kabel Mety",
+   "summary_1_sentence": "Przedstawiają plan okablowania całej Ziemi długim kablem podmorskim i zastanawiają się nad jego celem.",
+   "tags": [
+    "kabel",
+    "meta",
+    "internet",
+    "infrastruktura"
+   ]
+  },
+  {
+   "start_seconds": 572,
+   "title": "Trumpet i sampel w piosence Norbiego",
+   "summary_1_sentence": "Pokazują, że w piosence \"Indianka\" użyto sampla z gry Tomb Raider, i komentują odpowiedź jej autora Nathana McCree.",
+   "tags": [
+    "muzyka",
+    "norbi",
+    "tomb raider",
+    "sampel"
+   ]
+  },
+  {
+   "start_seconds": 763,
+   "title": "Maile: maska w elektrykach Mercedesa",
+   "summary_1_sentence": "Czytają maila od Kuby o braku możliwości otwarcia maski w elektrycznych Mercedesach i żegnają się z widzami.",
+   "tags": [
+    "maile",
+    "mercedes",
+    "elektryki",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Remigiusz Mróz",
+  "Donald Tusk",
+  "Nathan McCree",
+  "Norbi",
+  "Kuba"
+ ],
+ "running_jokes": [
+  "Nie przerywaj mi teraz, bo to jest bardzo istotne",
+  "Pobierali, ale nie udostępniali (torrenty)",
+  "Kłanianie się nisko na zakończenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 310,
+   "text": "Najgorszy rodzaj torciara, rak na tkance torrentów, to jest leser."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Jak już raz zostanie wpuszczony wampir, to może wchodzić kiedy chce."
+  },
+  {
+   "start_seconds": 405,
+   "text": "Jeżeli film, którego nie ma w kinie, chcesz obejrzeć, to wchodzisz na The Pirate Bay."
+  }
+ ]
+}

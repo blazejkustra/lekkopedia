@@ -1,0 +1,113 @@
+{
+ "id": "BrKlxC2oZQ4",
+ "title": "Ogłupiający podryw - LS #151",
+ "date": "2011-09-26",
+ "duration": 400,
+ "summary": "Prowadzący wracają z Wrocławia i przechodzą do badania o tym, że ładne kobiety utrudniają mężczyznom rozmowę. Potem mówią o podrywie przez Facebooka, tenisiście Berdychu oraz o Gadu-Gadu, a odcinek kończy parodia kandydata Dymitra Samozwańca.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Relacja z Wrocławia",
+   "summary_1_sentence": "Prowadzący wspominają spotkanie we Wrocławiu, prezenty i podziękowania dla widzów.",
+   "tags": [
+    "wrocław",
+    "spotkanie",
+    "relacja",
+    "prezent"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Pani Kasia i zapowiedź tematów",
+   "summary_1_sentence": "Pani Kasia otwiera odcinek, a Włodek tłumaczy chrypkę po krzyczeniu na spotkaniu.",
+   "tags": [
+    "pani kasia",
+    "włodek",
+    "wrocław",
+    "kobiety"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Ładne kobiety i bezmózgie orangutany",
+   "summary_1_sentence": "Badanie wskazuje, że przy ładnych kobietach mężczyźni gorzej rozmawiają i pamiętają, a prowadzący żartują z metod badawczych.",
+   "tags": [
+    "badanie",
+    "kobiety",
+    "faceci",
+    "komplementy"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Berdych poderwał dziewczynę na Facebooku",
+   "summary_1_sentence": "Tenisista Tomáš Berdych poderwał dziewczynę przez Facebooka, co prowadzi do rozmowy o podrywie w sieci.",
+   "tags": [
+    "berdych",
+    "facebook",
+    "podryw",
+    "tenis"
+   ]
+  },
+  {
+   "start_seconds": 258,
+   "title": "Zdjęcia profilowe i pierwsze wrażenie",
+   "summary_1_sentence": "Rozważania o tym, że zdjęcia profilowe kłamią i że pierwsze wrażenie decyduje o wszystkim.",
+   "tags": [
+    "facebook",
+    "zdjęcia",
+    "photoshop",
+    "podryw"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Gadu-Gadu",
+   "summary_1_sentence": "Wspomnienia z epoki komunikatora Gadu-Gadu, długich rozmów i pisania przez obcych ludzi.",
+   "tags": [
+    "gadu-gadu",
+    "komunikator",
+    "wspomnienia",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 337,
+   "title": "Dymitr Samozwaniec na prezydenta",
+   "summary_1_sentence": "Włodek ogłasza parodię kampanii wyborczej jako Dymitr Samozwaniec.",
+   "tags": [
+    "parodia",
+    "wybory",
+    "dymitr samozwaniec",
+    "polityka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomáš Berdych",
+  "Dymitr Samozwaniec",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Pani Kasia",
+  "Ruch poparcia Włodka Markowicza",
+  "Numer telefonu 0797 do głosowania",
+  "Hello Kitty z Wrocławia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Faceci są jak bezmózgie orangutany."
+  },
+  {
+   "start_seconds": 180,
+   "text": "Jeśli podchodzicie do ładnej dziewczyny i mówicie, że jest piękna, to najgorszy tekst."
+  },
+  {
+   "start_seconds": 367,
+   "text": "Pójdźcie za mną, a nigdy nie zostaniecie sami."
+  }
+ ]
+}

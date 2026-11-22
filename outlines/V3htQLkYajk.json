@@ -1,0 +1,127 @@
+{
+ "id": "V3htQLkYajk",
+ "title": "Dlaczego ludzie oglądają Friza a nas nie? - Lekko Stronniczy 1542",
+ "date": "2021-08-31",
+ "duration": 883,
+ "summary": "Prowadzący zaczynają od szkolnego żartu o piosence i rozmawiają o książce z esejami Houellebecqa. Omawiają spór o niewidomego Holendra na paraolimpiadzie i doping polskich kolarzy, a potem wycieraczki, polską motoryzację i historię piekła. Odcinek kończą pożegnaniem i zapowiedzią cyklu o Tajnym Archiwum Watykańskim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Szkolny wstęp i piosenka",
+   "summary_1_sentence": "Odcinek zaczyna się od żartu o piosence i powrocie do szkoły.",
+   "tags": [
+    "intro",
+    "szkoła",
+    "piosenka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Houellebecq i esej o nihiliście",
+   "summary_1_sentence": "Rozmawiają o cytacie z książki oraz o zbiorze esejów Houellebecqa, który wygląda jak Baba Jaga.",
+   "tags": [
+    "literatura",
+    "Houellebecq",
+    "nihilizm",
+    "eseje"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Niewidomy Holender na paraolimpiadzie",
+   "summary_1_sentence": "Omawiają zarzuty Polaków wobec Holendra oraz argumenty o smartfonie i prowadzących ścieżkach dla niewidomych.",
+   "tags": [
+    "paraolimpiada",
+    "sport",
+    "niepełnosprawność",
+    "protest",
+    "Tokio"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Doping polskich kolarzy i EPO",
+   "summary_1_sentence": "Komentują wydalenie polskich paraolimpijczyków z wioski olimpijskiej i tłumaczą, czym jest EPO.",
+   "tags": [
+    "doping",
+    "EPO",
+    "kolarstwo",
+    "paraolimpiada"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Wycieraczki: Bosch czy Valeo",
+   "summary_1_sentence": "Odpowiadają na mail o tanich wycieraczkach i spierają się o najlepsze marki.",
+   "tags": [
+    "wycieraczki",
+    "Bosch",
+    "Valeo",
+    "samochód",
+    "mail od widza"
+   ]
+  },
+  {
+   "start_seconds": 610,
+   "title": "Polska motoryzacja",
+   "summary_1_sentence": "Stanisław pisze o polskich osiągnięciach w motoryzacji, a prowadzący porównują je z Koenigseggiem z Danii.",
+   "tags": [
+    "motoryzacja",
+    "Syrena",
+    "Maluch",
+    "Koenigsegg",
+    "Polska"
+   ]
+  },
+  {
+   "start_seconds": 743,
+   "title": "Historia piekła i paruzji",
+   "summary_1_sentence": "Włodek opowiada, że instytucja piekła rozwinęła się późno i miała związek z odpustami, a Karol zastrzega, że musi to sprawdzić.",
+   "tags": [
+    "religia",
+    "piekło",
+    "odpusty",
+    "historia",
+    "Kościół"
+   ]
+  },
+  {
+   "start_seconds": 826,
+   "title": "Pożegnanie",
+   "summary_1_sentence": "Zapowiadają Tajne Archiwum Watykańskie i żegnają się, żartując o przydomkach.",
+   "tags": [
+    "zakończenie",
+    "archiwum watykańskie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michel Houellebecq",
+  "Łukasz Szeliga",
+  "Stanisław"
+ ],
+ "running_jokes": [
+  "Karol ma ograniczone zaufanie do faktów Włodka i sprawdza je w źródłach",
+  "Nie kupuje się Valeo",
+  "Tajne Archiwum Watykańskie",
+  "Polska potęga motoryzacyjna"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 558,
+   "text": "Nie kupuje się Valeo, stary, błagam cię, nie kupuje się Valeo."
+  },
+  {
+   "start_seconds": 611,
+   "text": "Nie przepraszaj, Stanisławie, po co przepraszać."
+  },
+  {
+   "start_seconds": 770,
+   "text": "Mam ograniczone zaufanie do twoich wypowiedzi i muszę sprawdzać, czy to, co mówisz, jest prawdą."
+  }
+ ]
+}

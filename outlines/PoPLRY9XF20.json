@@ -1,0 +1,80 @@
+{
+ "id": "PoPLRY9XF20",
+ "title": "Piwo w Warszawie - LS #362",
+ "date": "2012-07-17",
+ "duration": 418,
+ "summary": "Prowadzący wracają do komentarzy o pedagogach, plotkują o powrocie Kuby Wojewódzkiego do radia Eska i rozmawiają o doradcach szkolnych oraz systemach socjalnych i medycznych. Zapraszają na piwo w Warszawie 4 sierpnia i komentują reportaż TVN24 o kuchniach fastfoodów nad morzem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Komentarze o pedagogach i jąkanie",
+   "summary_1_sentence": "Wspominają wczorajsze komentarze widzów o pedagogach i żartują z jąkania się Karola.",
+   "tags": [
+    "komentarze",
+    "pedagog",
+    "jąkanie"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Wojewódzki wraca do Eski",
+   "summary_1_sentence": "Rozmowa o nieoficjalnej informacji o powrocie Kuby Wojewódzkiego i o tym, czy poprzednie zwolnienie było prowokacją.",
+   "tags": [
+    "wojewódzki",
+    "eska",
+    "radio",
+    "plotki"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "School counselor i europejskie społeczeństwa",
+   "summary_1_sentence": "Wątek doradcy szkolnego przechodzi w rozmowę o zasiłkach w Szwecji i drogim systemie ubezpieczeń w USA.",
+   "tags": [
+    "doradca",
+    "szwecja",
+    "ubezpieczenia",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 204,
+   "title": "Piwo w Warszawie",
+   "summary_1_sentence": "Zaproszenie na lekko stronnicze piwo 4 sierpnia w warszawskiej Chwili, z wydarzeniem na Facebooku.",
+   "tags": [
+    "piwo",
+    "warszawa",
+    "chwila",
+    "tytus"
+   ]
+  },
+  {
+   "start_seconds": 258,
+   "title": "Fastfood nad morzem",
+   "summary_1_sentence": "Omawiają reportaż TVN24 z ukrytą kamerą z kuchni budek z fastfoodem i własne doświadczenia z kurortów.",
+   "tags": [
+    "fastfood",
+    "tvn24",
+    "kurort",
+    "jedzenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kuba Wojewódzki",
+  "Tytus",
+  "Karolina",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Tytus jako cierpliwy właściciel lokalu, na którego spada wina za wszystko",
+  "jąkanie się Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 355,
+   "text": "chodzenie bez stanika jest zdrowe"
+  }
+ ]
+}

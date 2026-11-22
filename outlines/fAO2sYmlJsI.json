@@ -1,0 +1,96 @@
+{
+ "id": "fAO2sYmlJsI",
+ "title": "Oświadczyny - LS #111",
+ "date": "2011-07-31",
+ "duration": 358,
+ "summary": "Prowadzący zaczynają od Starbucksa i laptopów w galeriach handlowych, potem rozmawiają o serialach w przerwie wakacyjnej (Twin Peaks, House). Odcinek zahacza też o zdrowe jedzenie i mężczyznę, który wytatuował swoje imię na ziemi.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Laptopy w galerii",
+   "summary_1_sentence": "Rozmowa o ludziach siedzących w galerii handlowej z laptopami i grających na padach.",
+   "tags": [
+    "laptop",
+    "galeria",
+    "lans",
+    "hotspot"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Starbucks",
+   "summary_1_sentence": "Spór o to, czy kawa ze Starbucksa jest lepsza od innych sieciówek.",
+   "tags": [
+    "starbucks",
+    "kawa",
+    "coffee heaven",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Seriale w przerwie wakacyjnej",
+   "summary_1_sentence": "Rozmowa o oglądaniu seriali takich jak Twin Peaks i House oraz o poleconych tytułach.",
+   "tags": [
+    "seriale",
+    "twin peaks",
+    "house",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Oponka i zdrowe jedzenie",
+   "summary_1_sentence": "Żarty o personal trainerze i naturalnym jedzeniu z małych sklepików.",
+   "tags": [
+    "jedzenie",
+    "oponka",
+    "trener",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Imię widoczne z księżyca",
+   "summary_1_sentence": "Historia Saudyjczyka, który wytatuował swoje imię na ziemi i wydał na to miliony.",
+   "tags": [
+    "saudyjczyk",
+    "imię",
+    "księżyc",
+    "ciekawostka"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Zaręczyny na księżycu",
+   "summary_1_sentence": "Karol żartuje, że to byłby dobry pomysł na zaręczyny z Moniczką.",
+   "tags": [
+    "zaręczyny",
+    "moniczka",
+    "księżyc",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Moniczka",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Moniczka",
+  "Pani Kasia na dziś",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Karol, Starbucks is the best."
+  },
+  {
+   "start_seconds": 294,
+   "text": "Pomyślałem, że to był świetny motyw na zaręczyny."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "pgvy0pHOO9c",
+ "title": "Google Glass - LS #819",
+ "date": "2014-04-17",
+ "duration": 300,
+ "summary": "Prowadzący rozmawiają o Google Glass i kontrowersjach wokół filmowania innych ludzi, na przykładzie Kyle'a Russella w San Francisco. Dyskutują, czy z prywatnością trzeba się pogodzić, i obawiają się nagrań na koncertach i w domach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czym jest Google Glass",
+   "summary_1_sentence": "Zapowiadają urządzenie z kamerą na nosie i kontrowersje wokół jego publicznej sprzedaży.",
+   "tags": [
+    "google glass",
+    "kamera",
+    "technologia",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Kyle Russell w San Francisco",
+   "summary_1_sentence": "Opisują pana, który filmował ludzi w mieście i prowokował ich reakcje.",
+   "tags": [
+    "kyle russell",
+    "san francisco",
+    "filmowanie",
+    "reakcje"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Przyzwyczajenie do wszechobecnych kamer",
+   "summary_1_sentence": "Włodek uważa, że trzeba się przyzwyczaić do nagrywania, a Karol martwi się o wyrwane z kontekstu rozmowy.",
+   "tags": [
+    "prywatność",
+    "postęp",
+    "monitoring",
+    "nagrania"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Prywatność i Facebook",
+   "summary_1_sentence": "Zauważają, że ludzie coraz bardziej dbają o prywatność przez doświadczenia z Facebookiem.",
+   "tags": [
+    "prywatność",
+    "facebook",
+    "dane",
+    "google"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Koncerty, imprezy i dom",
+   "summary_1_sentence": "Wyobrażają sobie, jak kamera zmieni zachowanie na imprezach, koncertach i w domach.",
+   "tags": [
+    "koncerty",
+    "dom",
+    "internet",
+    "zmiana"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Zakończenie i święta",
+   "summary_1_sentence": "Proszą o opinie i życzą spokojnych świąt, wspominając Wielki Piątek.",
+   "tags": [
+    "święta",
+    "wielki piątek",
+    "do kina",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kyle Russell",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "\"Gdzie mi z tymi okularami?\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Ok glass, filming."
+  },
+  {
+   "start_seconds": 105,
+   "text": "Nie jesteś w stanie zatrzymać postępu technologicznego."
+  }
+ ]
+}

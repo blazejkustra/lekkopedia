@@ -1,0 +1,108 @@
+{
+ "id": "tLF5NIDmUME",
+ "title": "Tylko najbogatsi mogli tam kupować",
+ "date": "2024-06-21",
+ "duration": 834,
+ "summary": "Prowadzący zaczynają od psa typującego wyniki grupy Polski i oglądają archiwalny materiał o otwarciu sklepu Jedynka w Mielcu. Następnie przechodzą do luksusowego salonu samochodowego Highlife w Katowicach i jego właściciela Ryszarda Boguckiego, skazanego za zabójstwo Andrzeja Kolikowskiego ps. Pershing. Na końcu czytają maile od widzów, m.in. o DJ-u Zimnym Gulaszu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pies typuje wyniki grupy",
+   "summary_1_sentence": "Pies corgi na TikToku wskazuje kolejność w grupie Polski na Euro.",
+   "tags": [
+    "euro 2024",
+    "pies",
+    "tiktok",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Otwarcie sklepu Jedynka w Mielcu",
+   "summary_1_sentence": "Oglądają archiwalny materiał lokalnej telewizji z otwarcia sklepu samoobsługowego w Mielcu z lat 90.",
+   "tags": [
+    "mielec",
+    "archiwum",
+    "sklep",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Hasło: zakupy to konieczność, w Jedynce to przyjemność",
+   "summary_1_sentence": "Hasło reklamowe sklepu wbija się Włodkowi w pamięć i staje się żartem odcinka.",
+   "tags": [
+    "hasło",
+    "reklama",
+    "żart",
+    "mielec"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Salon Highlife w Katowicach",
+   "summary_1_sentence": "Oglądają materiał o salonie drogich samochodów i zastanawiają się, kogo było stać na takie auta.",
+   "tags": [
+    "highlife",
+    "katowice",
+    "samochody",
+    "luksus"
+   ]
+  },
+  {
+   "start_seconds": 438,
+   "title": "Ryszard Bogucki i sprawa Pershinga",
+   "summary_1_sentence": "Czytają Wikipedię o właścicielu salonu, który został skazany na 25 lat więzienia za zlecenie zabójstwa Andrzeja Kolikowskiego.",
+   "tags": [
+    "bogucki",
+    "pershing",
+    "kolikowski",
+    "wikipedia",
+    "mafia"
+   ]
+  },
+  {
+   "start_seconds": 674,
+   "title": "Maile od widzów i DJ Zimny Gulasz",
+   "summary_1_sentence": "Na koniec czytają maile, w tym ten o DJ-u Zimnym Gulaszu znanym z TikToka.",
+   "tags": [
+    "maile",
+    "tiktok",
+    "dj zimny gulasz",
+    "wesele"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ryszard Bogucki",
+  "Andrzej Kolikowski",
+  "Marek Papała",
+  "Krzysztof Penderecki",
+  "Waldemar Pawlak",
+  "Bogdan Łazuka",
+  "Ewa Wachowicz",
+  "DJ Zimny Gulasz"
+ ],
+ "running_jokes": [
+  "Zakupy to konieczność, w Jedynce to przyjemność",
+  "Akumulator na kablu",
+  "Tęsknota za pierwszą dekadą XXI wieku w Polsce",
+  "Jeżeli to nie była mafia, to ja jestem Święty Mikołaj"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 193,
+   "text": "Zakupy to konieczność, w Jedynce to przyjemność."
+  },
+  {
+   "start_seconds": 384,
+   "text": "Jeżeli to nie była mafia, to ja jestem Święty Mikołaj."
+  },
+  {
+   "start_seconds": 438,
+   "text": "Skazany na łączną karę 25 lat więzienia za zabójstwo w 99 roku Andrzeja Kolikowskiego, pseudonim Pershing."
+  }
+ ]
+}

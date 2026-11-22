@@ -1,0 +1,121 @@
+{
+ "id": "vhbAkGTBHng",
+ "title": "Google Maps zepsuło Kraków. Ktoś musi to naprawić - Lekko Stronniczy 1588",
+ "date": "2021-11-03",
+ "duration": 1011,
+ "summary": "Karol opisuje korki i zawracanie w Wieliczce, które jego zdaniem wywołuje Google Maps, a potem rozmawiają o trasach z nawigacji. Dalej jest historia posta o Excelu, w którym ktoś napisał do jego twórcy, oraz porównanie jakości dźwięku w serwisach muzycznych. Na koniec czytają maile od widzów i omawiają film z Dakotą Fanning.",
+ "topics": [
+  {
+   "start_seconds": 79,
+   "title": "Włodek i sałatka",
+   "summary_1_sentence": "Zaczynają od żartów o diecie Włodka i zapowiedzi odcinka.",
+   "tags": [
+    "sałatka",
+    "włodek",
+    "intro",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Zawracanie w Wieliczce przez Google Maps",
+   "summary_1_sentence": "Karol pokazuje, że nawigacja kieruje kierowców do zawracania w miejscu, gdzie jest to niedozwolone.",
+   "tags": [
+    "google maps",
+    "wieliczka",
+    "korki",
+    "zawracanie"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Post o Excelu i twórca arkusza",
+   "summary_1_sentence": "Czytają post użytkownika, który napisał do wynalazcy arkusza kalkulacyjnego, że go nienawidzi.",
+   "tags": [
+    "excel",
+    "facebook",
+    "dan bricklin",
+    "arkusz"
+   ]
+  },
+  {
+   "start_seconds": 525,
+   "title": "Jakość dźwięku w serwisach muzycznych",
+   "summary_1_sentence": "Włodek porównuje jakość dźwięku na nowych słuchawkach w różnych serwisach i chwali tryb bezstratny.",
+   "tags": [
+    "muzyka",
+    "słuchawki",
+    "dolby atmos",
+    "jakość dźwięku"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Maile od widzów o Podgórzu",
+   "summary_1_sentence": "Czytają maile od widzów, w tym o zakręcie w Krakowie i problemach komunikacyjnych.",
+   "tags": [
+    "maile",
+    "kraków",
+    "podgórze",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 768,
+   "title": "Mail o mierzeniu dachu auta",
+   "summary_1_sentence": "Czytają historię widzki, której obcy człowiek chciał zmierzyć dach auta.",
+   "tags": [
+    "mail od widza",
+    "samochód",
+    "anegdota",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 851,
+   "title": "Film z Dakotą Fanning",
+   "summary_1_sentence": "Streszczają film o ochroniarzu pilnującym dziecka w Meksyku.",
+   "tags": [
+    "film",
+    "dakota fanning",
+    "meksyk",
+    "fabuła"
+   ]
+  },
+  {
+   "start_seconds": 956,
+   "title": "Lody i zakończenie",
+   "summary_1_sentence": "Przypominają o lodach programu i żegnają się z widzami.",
+   "tags": [
+    "lody",
+    "zakończenie",
+    "reklama",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Grzegorz Stefanek",
+  "Dan Bricklin",
+  "Damon Albarn",
+  "Dakota Fanning",
+  "Małgosia"
+ ],
+ "running_jokes": [
+  "narzekanie Karola na Google Maps i zakręt w Wieliczce",
+  "lody smaku Ropczyc",
+  "hipokryzja Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 181,
+   "text": "Okazuje się, że Google Maps tak kieruje ludzi, że się robi korek."
+  },
+  {
+   "start_seconds": 420,
+   "text": "Weź go znajdź i przekaż mu, że go nienawidzę."
+  }
+ ]
+}

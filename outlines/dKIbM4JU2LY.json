@@ -1,0 +1,111 @@
+{
+ "id": "dKIbM4JU2LY",
+ "title": "Gazeta Polska - LS #148",
+ "date": "2011-09-21",
+ "duration": 392,
+ "summary": "Prowadzący zapraszają do Wrocławia, a potem komentują słaby filmik promujący polską prezydencję w UE, zmontowany z wypowiedzi zagranicznych gwiazd. Druga część dotyczy artykułu Gazety Polskiej o debacie w warszawskim klubie i wyrywania słów z kontekstu.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Zaproszenie do Wrocławia",
+   "summary_1_sentence": "Włodek zaprasza na piwo w Siedmiu Kotach 24 września.",
+   "tags": [
+    "wrocław",
+    "piwo",
+    "spotkanie",
+    "zaproszenie"
+   ]
+  },
+  {
+   "start_seconds": 37,
+   "title": "Grupa na Facebooku i cycki",
+   "summary_1_sentence": "Pani Kasia i grupa o piersiach otwierają dzisiejszy odcinek.",
+   "tags": [
+    "pani kasia",
+    "facebook",
+    "cycki"
+   ]
+  },
+  {
+   "start_seconds": 63,
+   "title": "Filmik promujący polską prezydencję",
+   "summary_1_sentence": "Prowadzący krytykują filmik złożony z wypowiedzi zagranicznych gwiazd o Polsce, wykorzystanych bez ich wiedzy.",
+   "tags": [
+    "prezydencja",
+    "film",
+    "promocja polski",
+    "gwiazdy"
+   ]
+  },
+  {
+   "start_seconds": 150,
+   "title": "Dokument według twórców",
+   "summary_1_sentence": "Twórcy twierdzą, że to film dokumentalny, a prowadzący parodiują styl Bogusława Wołoszańskiego.",
+   "tags": [
+    "dokument",
+    "wołoszański",
+    "parodia",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 203,
+   "title": "Politycy w Krakowie i Gazeta Polska",
+   "summary_1_sentence": "Żart o przenoszeniu stolicy do Krakowa i o nazwie Gazeta Polska Niezależna.",
+   "tags": [
+    "gazeta polska",
+    "kraków",
+    "politycy",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Debaty Chwila Demokracji",
+   "summary_1_sentence": "Gazeta Polska pisze o debatach w warszawskim klubie, a prowadzący wyjaśniają, że były transmitowane i publiczne.",
+   "tags": [
+    "debata",
+    "klub",
+    "dziennikarze",
+    "ukrycie"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Wyrywanie słów z kontekstu",
+   "summary_1_sentence": "Prowadzący pokazują na własnym przykładzie, jak łatwo przekręcić czyjeś słowa, i zachęcają do samodzielnego myślenia.",
+   "tags": [
+    "kontekst",
+    "media",
+    "manipulacja",
+    "gazeta polska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Natalie Portman",
+  "Bogusław Wołoszański",
+  "Zbigniew Hołdys",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Reklama piwa we Wrocławiu",
+  "Pani Kasia",
+  "Włodek mówiący nie wiem, co ja gadam"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 359,
+   "text": "Nie dajcie się zwieść gazetom, oglądajcie lekko stronniczych."
+  },
+  {
+   "start_seconds": 332,
+   "text": "Włodek uważa, że Gazeta Polska jest zajebiste."
+  },
+  {
+   "start_seconds": 88,
+   "text": "To jest najgorzej zmontowany filmik promujący Polskę ever."
+  }
+ ]
+}

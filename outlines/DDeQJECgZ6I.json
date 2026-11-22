@@ -1,0 +1,120 @@
+{
+ "id": "DDeQJECgZ6I",
+ "title": "Po tym odcinku weźmiesz prysznic - Lekko Stronniczy 1822",
+ "date": "2022-09-27",
+ "duration": 1025,
+ "summary": "Odcinek w dużej części poświęcony jest vintage sprzętowi audio: Włodek przegląda ogłoszenia Pioneera SX-1980 i broni sensu starych wzmacniaczy, a Karol jest sceptyczny wobec podłączania Spotify do drogiego sprzętu. Prowadzący rozmawiają też o telewizorach i o oglądalności programu. Na końcu czytają mail Justyny o szamponie przeciwłupieżowym.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Mama ogląda i słodycze z Ameryki",
+   "summary_1_sentence": "Na początku prowadzący żartują o tym, że Włodka mama ogląda program, i rozmawiają o tym, czy w Polsce jest wszystko to, co w Ameryce.",
+   "tags": [
+    "mama",
+    "ameryka",
+    "słodycze",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Vintage audio i wzmacniacze z lat 70",
+   "summary_1_sentence": "Włodek tłumaczy, dlaczego uważa topowe wzmacniacze Pioneera z lat 70 za lepsze od dzisiejszych.",
+   "tags": [
+    "audio",
+    "vintage",
+    "pioneer",
+    "wzmacniacze"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Pioneer SX-1980, Święty Graal audio",
+   "summary_1_sentence": "Czytają ogłoszenie topowego modelu, jego cenę, wagę i opis, żartując z cen i wielkości.",
+   "tags": [
+    "pioneer sx-1980",
+    "ogłoszenie",
+    "cena",
+    "odbiornik"
+   ]
+  },
+  {
+   "start_seconds": 401,
+   "title": "SX-750, OLX i głośniki bez obudowy",
+   "summary_1_sentence": "Przeglądają tańsze modele na OLX i rozmawiają o głośnikach oraz o telewizorze LG.",
+   "tags": [
+    "sx-750",
+    "olx",
+    "głośniki",
+    "telewizor"
+   ]
+  },
+  {
+   "start_seconds": 505,
+   "title": "Dlaczego dawniej sprzęt brzmiał lepiej",
+   "summary_1_sentence": "Włodek streszcza film, według którego producenci zaczęli konkurować parametrami marketingowymi zamiast brzmieniem.",
+   "tags": [
+    "marketing",
+    "brzmienie",
+    "historia audio",
+    "parametry"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Spotify na drogim sprzęcie i akustyka pokoju",
+   "summary_1_sentence": "Spierają się, czy ma sens drogi sprzęt w nieprzygotowanym pokoju i podłączony do Spotify.",
+   "tags": [
+    "spotify",
+    "akustyka",
+    "sprzęt",
+    "głośniki google",
+    "sonos"
+   ]
+  },
+  {
+   "start_seconds": 799,
+   "title": "Wygląd sprzętu i 400 tysięcy widzów",
+   "summary_1_sentence": "Rozmawiają o tym, że sprzęt ma też ładnie wyglądać w salonie, i o oglądalności programu.",
+   "tags": [
+    "wygląd",
+    "telewizor",
+    "oglądalność",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 879,
+   "title": "Justyna i szampon przeciwłupieżowy",
+   "summary_1_sentence": "Justyna poleca Włodkowi szampon, który Włodek od razu kupuje, a prowadzący śmieją się z opinii w sklepie.",
+   "tags": [
+    "mail",
+    "szampon",
+    "łupież",
+    "opinie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał",
+  "Monika",
+  "Justyna"
+ ],
+ "running_jokes": [
+  "Pioneer SX-1980 jako Święty Graal",
+  "telewizor, którego starość widać tylko po zdradzeniu wieku",
+  "kupowanie rzeczy przez kliknięcie w link z maila"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 505,
+   "text": "Żeby sprzedać amplituner, musieli zrobić coś, co po prostu dobrze brzmi."
+  },
+  {
+   "start_seconds": 852,
+   "text": "Mamy 400 000 unikalnych widzów w ostatnim miesiącu."
+  }
+ ]
+}

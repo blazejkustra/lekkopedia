@@ -1,0 +1,125 @@
+{
+ "id": "DW3bdOelo7k",
+ "title": "Zatarg z prawem Włodka Markowicza - Lekko Stronniczy 1899",
+ "date": "2023-01-12",
+ "duration": 1117,
+ "summary": "Włodek opowiada, jak w Warszawie zaparkował przed przejściem dla pieszych i wywinął się od mandatu przed strażą miejską. Prowadzący rozmawiają też o funkcji łączenia komputerów Mac, czytają maile od widzów (Tinder, Sylwia) i komentują ciekawostkę o Oppenheimerze oraz Teslach, w których kierowcy zasypiają. Odcinek kończy zapowiedź jutrzejszego odcinka 1900.",
+ "topics": [
+  {
+   "start_seconds": 31,
+   "title": "Powitanie i plany na emeryturę",
+   "summary_1_sentence": "Prowadzący żartują, że do odcinka 2000 zostało im niewiele, i planują wspólną emeryturę.",
+   "tags": [
+    "powitanie",
+    "emerytura",
+    "zus",
+    "odcinek 1899"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Włodek i straż miejska",
+   "summary_1_sentence": "Włodek zaparkował przy przejściu dla pieszych, rozmawiał ze strażnikami i uniknął mandatu dzięki Świętu Trzech Króli.",
+   "tags": [
+    "mandat",
+    "parkowanie",
+    "straż miejska",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Kącik technologiczny",
+   "summary_1_sentence": "Rozmowa o tym, kiedy ostatnio technologia ich zachwyciła, i o funkcji sterowania kilkoma Macami jednym kursorem.",
+   "tags": [
+    "technologia",
+    "apple",
+    "mac",
+    "ipad"
+   ]
+  },
+  {
+   "start_seconds": 533,
+   "title": "Mail o Tinderze",
+   "summary_1_sentence": "Widzka opisuje, jak na Tinderze zaczęła rozmowę od Karola i Włodka, a Wojtek przestał odpisywać.",
+   "tags": [
+    "tinder",
+    "mail",
+    "randki",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 613,
+   "title": "Mail od Sylwii",
+   "summary_1_sentence": "Sylwia opowiada, jak w chorobie obejrzała mnóstwo odcinków, a jej mąż ma już dość intra.",
+   "tags": [
+    "mail",
+    "widzowie",
+    "ls",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 823,
+   "title": "Ciekawostki: biodro i Oppenheimer",
+   "summary_1_sentence": "Fakt o pierwszej próbie wymiany kości biodrowej w 1891 roku i oczekiwania wobec filmu o Oppenheimerze.",
+   "tags": [
+    "ciekawostki",
+    "medycyna",
+    "oppenheimer",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 891,
+   "title": "Śpiący kierowcy Tesli",
+   "summary_1_sentence": "Rozmowa o kierowcy Tesli ściganym przez policję i o obciążnikach oszukujących system wykrywania uwagi.",
+   "tags": [
+    "tesla",
+    "policja",
+    "autopilot",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 994,
+   "title": "Zapowiedź odcinka 1900",
+   "summary_1_sentence": "Prowadzący wspominają o montażu Julki i zastanawiają się, co zrobić w jubileuszowym odcinku.",
+   "tags": [
+    "odcinek 1900",
+    "montaż",
+    "zapowiedź",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Rafał Trzaskowski",
+  "Christopher Nolan",
+  "Julka",
+  "Wojtek",
+  "Sylwia"
+ ],
+ "running_jokes": [
+  "Włodek jako prowincjusz z Ropczyc w wielkim mieście",
+  "Pytanie o to, kto jest Karolem, a kto Włodkiem",
+  "Odliczanie do wielkiej przerwy i odcinka 2000"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 299,
+   "text": "No to na Trzech Króli pan jechał na procesję."
+  },
+  {
+   "start_seconds": 376,
+   "text": "Nie parkujcie przed pasami."
+  },
+  {
+   "start_seconds": 1000,
+   "text": "Spotkajmy się jutro w 1900 odcinku."
+  }
+ ]
+}

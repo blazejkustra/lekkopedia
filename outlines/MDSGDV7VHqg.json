@@ -1,0 +1,82 @@
+{
+ "id": "MDSGDV7VHqg",
+ "title": "Niezniszczalne hamburgery - LS #565",
+ "date": "2013-04-26",
+ "duration": 390,
+ "summary": "Odcinek zaczyna się od filmiku z kontrolą biletów Kolei Mazowieckich, w której konduktor bez czytnika kodów QR 'zeskanował' bilet oczami. Potem prowadzący opowiadają o najstarszym hamburgerze McDonald's, który po 14 latach wygląda niemal jak świeży, i o rozmijaniu się reklamy z rzeczywistością.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Konduktor ze skanerem w oczach",
+   "summary_1_sentence": "Oglądają filmik, na którym konduktor Kolei Mazowieckich akceptuje bilet z kodem QR bez czytnika.",
+   "tags": [
+    "koleje mazowieckie",
+    "kod qr",
+    "bilet",
+    "konduktor"
+   ]
+  },
+  {
+   "start_seconds": 117,
+   "title": "Przetarg na czytniki",
+   "summary_1_sentence": "Żartują, że spółka wprowadziła kody QR, ale zapomniała o czytnikach.",
+   "tags": [
+    "pkp",
+    "przetarg",
+    "europejskie standardy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Zdrowe jedzenie i fast food",
+   "summary_1_sentence": "Przechodzą do tematu fast foodów i wspominają, kiedy ostatnio byli w McDonaldzie.",
+   "tags": [
+    "fast food",
+    "siłownia",
+    "mcdonald's",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Niezniszczalny hamburger",
+   "summary_1_sentence": "Opisują hamburgera kupionego w 1999 roku, który po latach nadal wygląda jak jedzenie sprzed paru dni.",
+   "tags": [
+    "hamburger",
+    "mcdonald's",
+    "konserwanty",
+    "eksperyment"
+   ]
+  },
+  {
+   "start_seconds": 296,
+   "title": "Reklama kontra rzeczywistość",
+   "summary_1_sentence": "Komentują obietnice o 100% wołowiny i świeżej bułce na stronie sieci w zestawieniu ze zdjęciami starego burgera.",
+   "tags": [
+    "reklama",
+    "jedzenie",
+    "zdjęcia",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mirek",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Skaner w oczach konduktora",
+  "Trzymanie hamburgera w szafce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 58,
+   "text": "Jak to jest możliwe? Trzeba mieć skaner w oczach."
+  },
+  {
+   "start_seconds": 296,
+   "text": "Hamburger po 14 latach wygląda jak dwudniowy."
+  }
+ ]
+}

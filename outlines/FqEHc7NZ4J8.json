@@ -1,0 +1,119 @@
+{
+ "id": "FqEHc7NZ4J8",
+ "title": "Najdroższe Alko Na Świecie - Lekko Stronniczy 1934",
+ "date": "2023-03-02",
+ "duration": 930,
+ "summary": "Odcinek nagrywany w samochodzie zaczyna się od maila z listem miłosnym do montażysty Mateusza. Dalej prowadzący komentują wiadomości z Ropczyc, chińskie streamerki pod mostem i zatopioną whisky na dnie jeziora Michigan. Pojawiają się też anegdota o elo.tv oraz TikTok z lekcją polskiego dla Ukraińców.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "List miłosny do montażysty Mateusza",
+   "summary_1_sentence": "Czytają mail od Ady adresowany do Mateusza i żartują o montażystach programu.",
+   "tags": [
+    "maile",
+    "montaż",
+    "mateusz",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Brutalny faul grającego trenera z Ropczyc",
+   "summary_1_sentence": "Komentują lokalną wiadomość o przerwanym sparingu po brutalnym faulu grającego trenera Błękitnych.",
+   "tags": [
+    "ropczyce",
+    "piłka nożna",
+    "lokalne",
+    "faul"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Chińskie streamerki pod mostem",
+   "summary_1_sentence": "Omawiają, dlaczego chińskie streamerki nadają spod mostów, by trafić do bogatszych użytkowników.",
+   "tags": [
+    "chiny",
+    "streaming",
+    "geolokalizacja",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 440,
+   "title": "Podwodny skarb: whisky z dna jeziora",
+   "summary_1_sentence": "Rozmawiają o beczkach trunku odkrytych w jeziorze Michigan i o ich ewentualnej wartości.",
+   "tags": [
+    "whisky",
+    "skarb",
+    "michigan",
+    "wrak",
+    "alkohol"
+   ]
+  },
+  {
+   "start_seconds": 625,
+   "title": "Elo.tv i screenshot z Egiptu",
+   "summary_1_sentence": "Włodek tłumaczy, skąd wziął się zrzut ekranu z telewizji w Egipcie i dlaczego wywołał skojarzenia z ofertami matrymonialnymi.",
+   "tags": [
+    "telewizja",
+    "egipt",
+    "screenshot",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 676,
+   "title": "TikTok z lekcją polskiego dla Ukraińców",
+   "summary_1_sentence": "Wspominają zabawny TikTok uczący ukraińskich widzów polskiego, w tym zdania z pieprzem i wieprzem.",
+   "tags": [
+    "tiktok",
+    "język polski",
+    "ukraińcy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 832,
+   "title": "Zakończenie i uwagi o kierownicy BMW",
+   "summary_1_sentence": "Na koniec Karol komentuje twardą skórę kierownicy i zapowiada kolejny odcinek z samochodu.",
+   "tags": [
+    "bmw",
+    "samochód",
+    "pożegnanie",
+    "kierownica"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz",
+  "Ada",
+  "Radek",
+  "Ola",
+  "Rafał Rudny",
+  "Konrad Zabawa",
+  "Maciej",
+  "Weronika Truszczyńska",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Karol jako ekspert w BMW",
+  "żart o drewnie w Lexusie",
+  "żarty o Ropczycach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 521,
+   "text": "To jest jak token, którego nie ma więcej."
+  },
+  {
+   "start_seconds": 753,
+   "text": "Nie pieprz wieprza pieprzem."
+  },
+  {
+   "start_seconds": 882,
+   "text": "W lexusie miałem drewno."
+  }
+ ]
+}

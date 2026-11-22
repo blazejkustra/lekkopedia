@@ -1,0 +1,103 @@
+{
+ "id": "kwhrRT3WXU0",
+ "title": "Rosja płaci 4 mln! - LS #897",
+ "date": "2014-08-05",
+ "duration": 480,
+ "summary": "Odcinek zaczyna się od wzajemnych docinków o marihuanie i zapowiedzi zbierania fragmentów na 900. odcinek. Włodek opowiada anegdotę o żulu z Warszawy, kończącą się dyskusją o alkoholizmie, a potem prowadzący omawiają rosyjską nagrodę dla osoby, która zdeanonimizuje użytkowników Tora.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Spalony i marihuana",
+   "summary_1_sentence": "Rozmowa o żartach, w których pada określenie spalony.",
+   "tags": [
+    "żarty",
+    "marihuana",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Best of i przyjaciele z Rosji",
+   "summary_1_sentence": "Przypomnienie o zbieraniu fragmentów i dziwaczne ćwiczenie wymawiania zdania o przyjaciołach i Rosji.",
+   "tags": [
+    "900 odcinek",
+    "rosja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Żul w Warszawie",
+   "summary_1_sentence": "Włodek opowiada, jak dał żebrakowi złotówkę na bułkę, a ten kupił piwo.",
+   "tags": [
+    "warszawa",
+    "anegdota",
+    "żul"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Alkoholik i morał",
+   "summary_1_sentence": "Karol tłumaczy, że alkoholik potrzebuje piwa z powodu uzależnienia, a Włodek zbiera morał.",
+   "tags": [
+    "alkoholizm",
+    "morał",
+    "uzależnienie"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Rosyjska nagroda za złamanie Tora",
+   "summary_1_sentence": "Rosja oferuje 4 mln rubli temu, kto znajdzie sposób na identyfikację użytkowników sieci Tor.",
+   "tags": [
+    "tor",
+    "rosja",
+    "anonimowość",
+    "nagroda"
+   ]
+  },
+  {
+   "start_seconds": 337,
+   "title": "Rosyjskie prawo o blogerach",
+   "summary_1_sentence": "Prowadzący opisują przepisy zmuszające popularne strony do rejestracji i wzrost użycia Tora.",
+   "tags": [
+    "prawo",
+    "blogerzy",
+    "cenzura"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Podsumowanie i apel o best of",
+   "summary_1_sentence": "Włodek uznaje odcinek za jeden z najlepszych i zachęca do wysyłania fragmentów.",
+   "tags": [
+    "podsumowanie",
+    "900 odcinek",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Władimir Putin",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Jedz jabłka, przeciw rosyjskiemu embargo",
+  "Docinki o paleniu marihuany i spalonym żarcie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Przyjaciele i Rosja, jedz jabłka."
+  },
+  {
+   "start_seconds": 207,
+   "text": "Alkoholik naprawdę potrzebuje tego piwa."
+  },
+  {
+   "start_seconds": 360,
+   "text": "Rosja jest w ogóle piątym krajem na świecie, jeśli chodzi o użycie sieci Tor."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "ne8EAL0rtYI",
+ "title": "Raz na lodzie, raz pod lodem",
+ "date": "2026-01-21",
+ "duration": 915,
+ "summary": "Prowadzący żartują z Oli, która montuje odcinki, a potem w konwencji parodii telewizji informacyjnej omawiają film z samochodem na zamarzniętym jeziorze i sprawę kobiety z napisem \"bomba\" na lotnisku. Wątki wracają do tego, że wiele widzianych w sieci nagrań budzi podejrzenie, że to AI. Na końcu Włodek wraca do tematu diety i porad z Biedronki, a Karol do przeróbek Michała Wrzoska.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "Wstawki do LS-a i wolna wola",
+   "summary_1_sentence": "Rozmowa o tym, że prowadzący nie chcą odgrywać wstawek do LS-a, i o wolnej woli.",
+   "tags": [
+    "wstęp",
+    "wstawki",
+    "wolna wola",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 88,
+   "title": "Ola i montaż odcinka",
+   "summary_1_sentence": "Żartobliwe pytania o to, czy ten rok będzie dobry i czy Ola dobrze bawi się, montując LS-a.",
+   "tags": [
+    "ola",
+    "montaż",
+    "żarty",
+    "ls"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "TV Włodzisław i film z tonącym samochodem",
+   "summary_1_sentence": "Parodia serwisu informacyjnego, w której prowadzący czytają artykuł o filmie z samochodem załamującym lód i o tym, że policja znalazła wrak.",
+   "tags": [
+    "parodia",
+    "telewizja",
+    "wiadomości",
+    "jezioro",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Samochody na zamarzniętych jeziorach",
+   "summary_1_sentence": "Podobne wypadki zdarzyły się w tym samym tygodniu w kilku miejscach, a prowadzący zastanawiają się, czy ludzie wiedzą, że to niebezpieczne.",
+   "tags": [
+    "wypadki",
+    "jeziora",
+    "drift",
+    "lód",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Napis \"bomba\" na czole na lotnisku",
+   "summary_1_sentence": "Omawiają historię Ukrainki z napisem \"bomba\" na lotnisku Chopina, ilustrowaną obrazkiem z AI, i dlaczego z bomby się nie żartuje.",
+   "tags": [
+    "lotnisko",
+    "bomba",
+    "ai",
+    "media",
+    "mandat"
+   ]
+  },
+  {
+   "start_seconds": 735,
+   "title": "Porady z Biedronki od Agaty",
+   "summary_1_sentence": "Czytają wiadomość od widzki Agaty o produktach z Biedronki i spierają się o tłuszcze, białko oraz picie wody.",
+   "tags": [
+    "dieta",
+    "biedronka",
+    "siłownia",
+    "zdrowie",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 863,
+   "title": "Evil Michał Wrzosek",
+   "summary_1_sentence": "Karol tłumaczy internetowy żart z odwróconych porad Michała Wrzoska, czyli paróweczek, kajzereczek i czteropaku.",
+   "tags": [
+    "internet",
+    "memy",
+    "dieta",
+    "michał wrzosek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ola",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dawid Chełmecki",
+  "Agata",
+  "Michał Wrzosek"
+ ],
+ "running_jokes": [
+  "TV Włodzisław i wstawki w stylu telewizji",
+  "\"Pynko to się nie bój\" i cytrynko",
+  "Pytanie, czy Ola słyszy tyle samo sprośnych żartów poza LS-em",
+  "Evil Michał Wrzosek: paróweczki, kajzereczki i czteropak"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 374,
+   "text": "Pynko to się nie bój."
+  },
+  {
+   "start_seconds": 555,
+   "text": "Ci mediaworkerzy, którzy tak trwolnie używają sobie takich AI przeróbek, będą pierwszymi płaczącymi o to, że im AI zabiera pracę."
+  },
+  {
+   "start_seconds": 863,
+   "text": "Jedz paróweczki, kajzereczki i czteropak. To jest evil Michał Wrzosek."
+  }
+ ]
+}

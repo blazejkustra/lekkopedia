@@ -1,0 +1,117 @@
+{
+ "id": "FKxXZPwTvZo",
+ "title": "Cud w Parczewie i Blanka Solo: dostała za mało głosów? - Lekko Stronniczy 1991",
+ "date": "2023-05-22",
+ "duration": 1027,
+ "summary": "Odcinek zaczyna się od intro z darmową muzyką i butelką Pawła Kielera, a potem prowadzący komentują cud w Parczewie, czyli twarz na korze drzewa. Dalej omawiają występ Blanki na Eurowizji, wymyślają polski zespół na kolejny konkurs, wspominają zespół Refleks i opowiadają o koncercie Petera Gabriela.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro z muzyką Pawła Kielera",
+   "summary_1_sentence": "Żartobliwe wprowadzenie z wykorzystaniem muzyki granej na butelce piwa i pozdrowienie dla jej twórcy.",
+   "tags": [
+    "intro",
+    "paweł kieler",
+    "muzyka",
+    "butelka"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Cud w Parczewie",
+   "summary_1_sentence": "Komentarz do relacji o twarzy Chrystusa na korze drzewa oraz do odpowiedzi rzecznika diecezji siedleckiej.",
+   "tags": [
+    "parczew",
+    "cud",
+    "drzewo",
+    "kościół",
+    "objawienie"
+   ]
+  },
+  {
+   "start_seconds": 408,
+   "title": "Blanka na Eurowizji",
+   "summary_1_sentence": "Rozmowa o 19. miejscu Blanki, o oglądalności konkursu i o podcaście o historii Eurowizji.",
+   "tags": [
+    "eurowizja",
+    "blanka",
+    "liverpool",
+    "konkurs"
+   ]
+  },
+  {
+   "start_seconds": 566,
+   "title": "Polski zespół na kolejną Eurowizję",
+   "summary_1_sentence": "Pomysły na to, kto mógłby reprezentować Polskę, z żartem o tradycyjnym zespole starszego pokolenia.",
+   "tags": [
+    "eurowizja",
+    "lady pank",
+    "zespół",
+    "pomysły"
+   ]
+  },
+  {
+   "start_seconds": 765,
+   "title": "Zespół Refleks i pozdrowienia od pana Stanisława",
+   "summary_1_sentence": "Widzowie przysyłają wspomnienia o dawnym zespole Refleks, a jeden z nich nagrywa pozdrowienia.",
+   "tags": [
+    "refleks",
+    "zespół",
+    "widzowie",
+    "wspomnienia",
+    "kalinka"
+   ]
+  },
+  {
+   "start_seconds": 921,
+   "title": "Koncert Petera Gabriela w Krakowie",
+   "summary_1_sentence": "Włodek ocenia koncert w Tauron Arenie, narzeka na akustykę i zauważa wiek publiczności.",
+   "tags": [
+    "peter gabriel",
+    "koncert",
+    "kraków",
+    "akustyka"
+   ]
+  },
+  {
+   "start_seconds": 1001,
+   "title": "Zakończenie i zapowiedź 1 września",
+   "summary_1_sentence": "Pożegnanie i przypomnienie o odcinku na początek nowej serii.",
+   "tags": [
+    "pożegnanie",
+    "1 września",
+    "zapowiedź",
+    "live"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paweł Kieler",
+  "Blanka",
+  "Peter Gabriel",
+  "Ziemowit",
+  "Stanisław"
+ ],
+ "running_jokes": [
+  "muzyka grana na butelce piwa",
+  "test Rorschacha na korze drzewa",
+  "polski zespół w białych koszulach z krawatami na Eurowizji",
+  "Kalinka jako finał"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 147,
+   "text": "Ja się nie śmieję i ten pan reporter się nie śmieje."
+  },
+  {
+   "start_seconds": 602,
+   "text": "Ja bym typował tradycyjny zespół, który istnieje od 50 lat."
+  },
+  {
+   "start_seconds": 1001,
+   "text": "Co za odcinek, ta historia z tym wideo i ten pan Stanisław."
+  }
+ ]
+}

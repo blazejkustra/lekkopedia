@@ -1,0 +1,121 @@
+{
+ "id": "CA-kQ60I7y4",
+ "title": "Kto spał w łóżeczku Karola?",
+ "date": "2025-09-22",
+ "duration": 926,
+ "summary": "Odcinek nagrany bardzo wcześnie rano, po nocy Włodka u Karola. Rozmawiają o spektaklu Warlikowskiego, sprawie perowskitów Olgi Malinkiewicz, oparzeniu żelazkiem, a potem długo o wolności słowa w USA (Kimmel, Colbert) i kondycji late night showów.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Włodek spał u Karola",
+   "summary_1_sentence": "Żarty o bardzo wczesnym nagraniu, noclegu w biurze i wiadomościach o 8:00.",
+   "tags": [
+    "włodek",
+    "nocleg",
+    "żarty",
+    "poranek"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Apolonia Warlikowskiego",
+   "summary_1_sentence": "Karol opowiada o czterogodzinnej sztuce Krzysztofa Warlikowskiego i o tym, że nie trzeba rozumieć teatru w całości, by robił wrażenie.",
+   "tags": [
+    "teatr",
+    "warlikowski",
+    "apolonia",
+    "proust"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Perowskity i Olga Malinkiewicz",
+   "summary_1_sentence": "Omawiają list otwarty wynalazczyni do Donalda Tuska z apelem, by nie sprzedawać technologii do Chin.",
+   "tags": [
+    "perowskity",
+    "malinkiewicz",
+    "technologia",
+    "energia"
+   ]
+  },
+  {
+   "start_seconds": 369,
+   "title": "Żelazko, tapeta i maile",
+   "summary_1_sentence": "Włodek ma oparzenie od żelazka, a Karol żartuje z jego mamy, tapety i uporczywych maili słuchaczy.",
+   "tags": [
+    "żelazko",
+    "żarty",
+    "maile",
+    "mama"
+   ]
+  },
+  {
+   "start_seconds": 449,
+   "title": "Kimmel, Colbert i wolność słowa w USA",
+   "summary_1_sentence": "Karol omawia zawieszenie Jimmy'ego Kimmela po wypowiedzi o Charliem Kirku i nacisk korporacji medialnych związanych z Trumpem.",
+   "tags": [
+    "usa",
+    "kimmel",
+    "colbert",
+    "trump",
+    "wolność słowa"
+   ]
+  },
+  {
+   "start_seconds": 767,
+   "title": "Late night showy kontra podcasty",
+   "summary_1_sentence": "Rozmowa o spadających widzach late night i o dopracowanych wywiadach Bartletta.",
+   "tags": [
+    "late night",
+    "bartlett",
+    "fallon",
+    "oglądalność"
+   ]
+  },
+  {
+   "start_seconds": 899,
+   "title": "Podziękowania za Patronite",
+   "summary_1_sentence": "Dziękują za prawie 200 nowych patronów i zapowiadają rozmowę o wywiadzie z McConaugheyem.",
+   "tags": [
+    "patronite",
+    "podziękowania",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Warlikowski",
+  "Marcel Proust",
+  "Olga Malinkiewicz",
+  "Donald Tusk",
+  "Radek",
+  "Stephen Colbert",
+  "Jimmy Kimmel",
+  "Charlie Kirk",
+  "Donald Trump",
+  "Steven Bartlett",
+  "Jimmy Fallon",
+  "Matthew McConaughey",
+  "Kuba Wojewódzki"
+ ],
+ "running_jokes": [
+  "Włodek w łóżku Karola i wiadomość o 8:00",
+  "Włodek przypalony żelazkiem",
+  "Radek, który ma coś napisać w sprawie perowskitów",
+  "Zaproszenia do Patronite"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 742,
+   "text": "Donald Trump ci mówi, że jesteś komikiem, i dwa dni później ktoś ci ściąga program."
+  },
+  {
+   "start_seconds": 2,
+   "text": "To jest chyba najwcześniej nagrywany LS, który wy oglądacie oczywiście o 18."
+  },
+  {
+   "start_seconds": 899,
+   "text": "Dołączyło prawie 200 osób. Bardzo dziękujemy za to, że dołączacie."
+  }
+ ]
+}

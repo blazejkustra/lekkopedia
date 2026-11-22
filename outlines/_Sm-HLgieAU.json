@@ -1,0 +1,114 @@
+{
+ "id": "_Sm-HLgieAU",
+ "title": "PRAWDZIWE The Office PL",
+ "date": "2025-04-04",
+ "duration": 919,
+ "summary": "Prowadzący pokazują sobie nawzajem znalezione w sieci perełki. Najpierw oglądają film z firmowego spotkania w Pasłęku, nagrany jak scena z The Office, potem konto tiktokerki sprzedającej dywany i filiżanki, na koniec odkrywają platformę Selmo do sprzedaży na livach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i pokazywanie znalezisk",
+   "summary_1_sentence": "Karol i Włodek przedstawiają się i umawiają, że każdy pokaże drugiemu coś z internetu.",
+   "tags": [
+    "wstęp",
+    "targowisko",
+    "internet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Film z Pasłęka",
+   "summary_1_sentence": "Oglądają nagranie firmowego spotkania agencji ubezpieczeniowej Perfect Stanisława Jasiny z pracownikami Generali, nagrane przez firmę Imprezy Elbląg.",
+   "tags": [
+    "pasłęk",
+    "generali",
+    "ubezpieczenia",
+    "the office"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Szef, kalendarz i album zamiast podwyżki",
+   "summary_1_sentence": "Komentują wręczanie nagród, podziwiają kalendarz trójdzielny i album o Pasłęku wręczany Iwonce.",
+   "tags": [
+    "firma",
+    "kalendarz",
+    "album",
+    "podwyżka"
+   ]
+  },
+  {
+   "start_seconds": 402,
+   "title": "Slajdy i reklama dla pana Jasiny",
+   "summary_1_sentence": "Oceniają estetykę zdjęć i muzyki oraz chcą zrobić panu Stanisławowi Jasinie szczerą reklamę.",
+   "tags": [
+    "slajdy",
+    "reklama",
+    "estetyka",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "YouTube jako backup",
+   "summary_1_sentence": "Zgadują, że pan z Imprez Elbląg traktuje YouTube jak dysk do kopii zapasowej, i oglądają kolejne jego nagrania.",
+   "tags": [
+    "youtube",
+    "backup",
+    "imprezy elbląg",
+    "foto"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Tiktokerka od dywanów i skarpetek",
+   "summary_1_sentence": "Włodek pokazuje konto New VIP Fashion, na którym pani sprzedaje dywany, filiżanki i pół stopki na żywo.",
+   "tags": [
+    "tiktok",
+    "reseller",
+    "dywany",
+    "live"
+   ]
+  },
+  {
+   "start_seconds": 825,
+   "title": "Selmo i sprzedaż na livach",
+   "summary_1_sentence": "Odkrywają Selmo, aplikację do obsługi zamówień zbieranych kodami w komentarzach podczas transmisji na żywo.",
+   "tags": [
+    "selmo",
+    "live commerce",
+    "facebook",
+    "sprzedaż"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Stanisław Jasina",
+  "Mirosław Łobuda",
+  "Iwona",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Ciągłe „Rozumiecie to?”",
+  "Porównywanie filmu z Pasłęka do The Office",
+  "Album o Pasłęku zamiast podwyżki dla Iwonki",
+  "„Kocham” wyrażane o każdej kolejnej dziwnej rzeczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 372,
+   "text": "Nie no, album Pasłęk dziś dostaniesz. To rewelacja."
+  },
+  {
+   "start_seconds": 480,
+   "text": "Pan Stanisław Jasina naprawdę zasługuje."
+  },
+  {
+   "start_seconds": 885,
+   "text": "Nie wiedzieliśmy obaj o tym, że istnieje coś takiego jak Selmo. A teraz już wiemy."
+  }
+ ]
+}

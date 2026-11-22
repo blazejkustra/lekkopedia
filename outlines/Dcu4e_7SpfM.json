@@ -1,0 +1,131 @@
+{
+ "id": "Dcu4e_7SpfM",
+ "title": "Koniec wakacji",
+ "date": "2024-09-02",
+ "duration": 803,
+ "summary": "Pierwszy odcinek po wakacjach, w którym prowadzący opowiadają o urlopach: Energylandia, aquapark, kemping nad zatoką i domek na Warmii. Potem czytają maile, omawiają operację oka, ogłoszenie o kozach z tajemniczym skrótem CZN, zapowiadają walkę Fame MMA i polecają knajpy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powrót po przerwie",
+   "summary_1_sentence": "Witają widzów po wakacyjnej przerwie, liczą sezony i żartują z krzeseł w studiu.",
+   "tags": [
+    "powrót",
+    "sezon",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Wakacje: namiot, Energylandia, aquapark",
+   "summary_1_sentence": "Opowiadają o wyjazdach, cenach biletów do Energylandii i tłumach w krakowskim aquaparku.",
+   "tags": [
+    "wakacje",
+    "energylandia",
+    "aquapark",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Kemping i kuchenka elektryczna",
+   "summary_1_sentence": "Karol zachwyca się sprzętem do kawy na biwaku i opowiada o śniadaniach w Maku.",
+   "tags": [
+    "kemping",
+    "kawa",
+    "sprzęt",
+    "wyjazd"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Warmia i ukryte pole namiotowe",
+   "summary_1_sentence": "Włodek opowiada o domku na Warmii, a Karol o sekretnym polu namiotowym, rybie i wakacyjnych rytuałach Polaków.",
+   "tags": [
+    "warmia",
+    "pole namiotowe",
+    "ryba",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Rozpoznawanie na wakacjach i ranking tysiąca rzeczy",
+   "summary_1_sentence": "Opowiadają, jak ludzie ich rozpoznają, oraz o wzmiance w rankingu tysiąca najlepszych rzeczy w Polsce.",
+   "tags": [
+    "fani",
+    "ranking",
+    "internet",
+    "rozpoznawalność"
+   ]
+  },
+  {
+   "start_seconds": 448,
+   "title": "Maile: torba, operacja oka, przeszczep włosów",
+   "summary_1_sentence": "Czytają listy od widzów o torbie z ich wizerunkiem i pytania o operację oka Włodka, co kończy się żartem o włosach.",
+   "tags": [
+    "maile",
+    "operacja oka",
+    "włosy",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 554,
+   "title": "Sprzedam kozy: co znaczy CZN",
+   "summary_1_sentence": "Próbują odgadnąć skrót CZN w ogłoszeniu o kozach i sprawdzają to przez ChatGPT.",
+   "tags": [
+    "kozy",
+    "ogłoszenie",
+    "chatgpt",
+    "zagadka"
+   ]
+  },
+  {
+   "start_seconds": 607,
+   "title": "Gala Fame MMA i polecane knajpy",
+   "summary_1_sentence": "Wyjaśniają, dlaczego nie mogą omówić gali, i polecają Drewnego Kocura oraz Niv Restaurant.",
+   "tags": [
+    "fame mma",
+    "knajpy",
+    "polecenia",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Stół z podpisami i zakończenie",
+   "summary_1_sentence": "Wspominają stół z podpisami widzów i żegnają się, a Włodek zostaje na kempingu.",
+   "tags": [
+    "stół",
+    "podpisy",
+    "zakończenie",
+    "kemping"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Włodek jako elektryk wysokich napięć",
+  "Ola nie wydaje sekretnych miejscówek",
+  "Stół z podpisami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 314,
+   "text": "Na czym polegają wakacje Polaka: jedzie gdzieś, robi to coś, co można tam robić, tak bardzo, aż mu się to znudzi."
+  },
+  {
+   "start_seconds": 448,
+   "text": "Bez ust, bez oczu, prosimy następnego uczestnika."
+  },
+  {
+   "start_seconds": 794,
+   "text": "A ja byłem elektrykiem wysokich napięć."
+  }
+ ]
+}

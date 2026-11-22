@@ -1,0 +1,104 @@
+{
+ "id": "jBsUfwGV93c",
+ "title": "Dlaczego nie czytasz? Cz. 1 | KWTW",
+ "date": "2015-06-03",
+ "duration": 443,
+ "summary": "Pierwsza z dwóch części odcinka o czytaniu: Karol Paciorek opisuje zalety czytania, badanie londyńskich taksówkarzy i eksperyment z książką \"Pompeje\" Roberta Harrisa. Wyjaśnia też, dlaczego czytanie na ekranie jest mniej efektywne, i rzuca widzom wyzwanie przeczytania jednej książki w tydzień.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i pytanie o lubienie czytania",
+   "summary_1_sentence": "Odcinek zaczyna się od definicji czytania i ankietowego pytania do przechodniów.",
+   "tags": [
+    "czytanie",
+    "wstęp",
+    "ankieta"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Zalety czytania",
+   "summary_1_sentence": "Czytanie poprawia matematykę, powiększa pojemność pamięci i jest najlepszą formą relaksu, lepszą od muzyki i gier.",
+   "tags": [
+    "zalety czytania",
+    "pamięć",
+    "relaks"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Londyńscy taksówkarze i hipokamp",
+   "summary_1_sentence": "Badanie z 2003 roku pokazało rozwiniętą okolicę mózgu odpowiedzialną za orientację w terenie, a naukowcy dostali za to antynobla.",
+   "tags": [
+    "hipokamp",
+    "taksówkarze",
+    "antynobel",
+    "mózg"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Eksperyment z \"Pompejami\" Harrisa",
+   "summary_1_sentence": "Uczestnicy czytali po 30 stron wieczorem, a rezonans magnetyczny pokazał ślad aktywności emocjonalnej utrzymujący się do pięciu dni po zakończeniu książki.",
+   "tags": [
+    "robert harris",
+    "pompeje",
+    "rezonans",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Papier kontra ekran",
+   "summary_1_sentence": "Czytanie na elektronicznych urządzeniach jest mniej efektywne dla mózgu niż czytanie na papierze, bo gubimy się w scrollowaniu i myślimy o telefonie.",
+   "tags": [
+    "ebook",
+    "papier",
+    "scrollowanie",
+    "uwaga"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Co czytamy, ma znaczenie",
+   "summary_1_sentence": "Trudniejsze teksty jak poematy Szekspira zmuszają mózg do większej pracy i lepiej zapadają w pamięć.",
+   "tags": [
+    "szekspir",
+    "trudne teksty",
+    "mózg"
+   ]
+  },
+  {
+   "start_seconds": 377,
+   "title": "Wyzwanie: jedna książka w tydzień",
+   "summary_1_sentence": "Paciorek prosi widzów o przeczytanie jednej książki do następnej środy i zapowiada, że sam będzie czytał Foucaulta.",
+   "tags": [
+    "wyzwanie",
+    "książka",
+    "foucault",
+    "komentarze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Radosław Kotarski",
+  "Robert Harris",
+  "William Szekspir",
+  "Michel Foucault"
+ ],
+ "running_jokes": [
+  "Nie czytasz, nie idę z tobą do łóżka",
+  "Radosław Kotarski jako mistrz tematów o historii i definicjach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Antynobel to odpowiednik nagrody wyglądający, jakby podszedł do ciebie uznany naukowiec, poklepał cię po ramieniu i powiedział: nieźle."
+  },
+  {
+   "start_seconds": 403,
+   "text": "Jedna książka, jeden tydzień i potem zobaczymy, co dalej."
+  }
+ ]
+}

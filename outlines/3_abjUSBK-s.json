@@ -1,0 +1,99 @@
+{
+ "id": "3_abjUSBK-s",
+ "title": "ZJE**ŁEM - Lekko Stronniczy #1236",
+ "date": "2020-06-29",
+ "duration": 737,
+ "summary": "Prowadzący przepraszają za poprzedni, nieudany montażowo odcinek i komentują wyniki wyborów prezydenckich. Większość odcinka to żarty o zdjęciach wielbłądów, wielbłądzie w Kielcach i listy od widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ulubiona potrawa",
+   "summary_1_sentence": "Żartobliwy wstęp o kanapce, sałatce cezar i ulubionym jedzeniu Włodka.",
+   "tags": [
+    "wstęp",
+    "jedzenie",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Przeprosiny za poprzedni odcinek",
+   "summary_1_sentence": "Przepraszają za poniedziałkowy odcinek trwający godzinę i 53 minuty i opisują kłopoty z montażem w Windows Movie Makerze.",
+   "tags": [
+    "montaż",
+    "przeprosiny",
+    "movie maker"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Wybory",
+   "summary_1_sentence": "Komentują wyniki wyborów i to, na kogo głosowali.",
+   "tags": [
+    "wybory",
+    "polityka",
+    "kandydaci"
+   ]
+  },
+  {
+   "start_seconds": 246,
+   "title": "Zdjęcia wielbłądów",
+   "summary_1_sentence": "Żartują z udowadniania, że nie są wielbłądami, i pokazują zdjęcia z wyszukiwarki.",
+   "tags": [
+    "wielbłąd",
+    "zdjęcia",
+    "żart",
+    "google"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Wielbłąd w Kielcach",
+   "summary_1_sentence": "Opisują wielbłąda spacerującego po Kielcach z opiekunem i dziećmi.",
+   "tags": [
+    "kielce",
+    "wielbłąd",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 379,
+   "title": "Listy od widzów",
+   "summary_1_sentence": "Czytają wiadomości od widzów, w tym Konrada, i komentują ich uwagi.",
+   "tags": [
+    "widzowie",
+    "maile",
+    "pozdrowienia"
+   ]
+  },
+  {
+   "start_seconds": 666,
+   "title": "Zakończenie i podziękowania",
+   "summary_1_sentence": "Żartują z montażu i dziękują za oglądanie.",
+   "tags": [
+    "zakończenie",
+    "montaż",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stanisław Żółtek",
+  "Nostradamus",
+  "Sebastian",
+  "Konrad",
+  "Michał",
+  "Dawid"
+ ],
+ "running_jokes": [
+  "Wielbłąd i zdjęcia wielbłądów",
+  "Kłopoty z montażem",
+  "Przedłużające się odcinki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 271,
+   "text": "Po co tak skoro można po prostu pokazać zdjęcie, żeby od razu było widać, że nie jestem wielbłądem."
+  }
+ ]
+}

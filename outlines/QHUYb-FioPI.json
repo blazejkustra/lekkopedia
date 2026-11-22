@@ -1,0 +1,86 @@
+{
+ "id": "QHUYb-FioPI",
+ "title": "Zdalne wyłączanie auta - LS #766",
+ "date": "2014-02-03",
+ "duration": 261,
+ "summary": "Prowadzący omawiają Super Bowl, śmierć Philipa Seymoura Hoffmana i historię dziewczyny ze studniówki we Wrocławiu. Główny temat to pomysł UE na zdalne unieruchamianie aut, a dalej mowa o ZUS i Radku w teleturnieju na Dwójce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Super Bowl i śmierć Hoffmana",
+   "summary_1_sentence": "Seattle Seahawks wygrali Super Bowl, a prowadzący wspominają zmarłego Philipa Seymoura Hoffmana.",
+   "tags": [
+    "super bowl",
+    "philip seymour hoffman",
+    "igrzyska śmierci",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Dziewczyna ze studniówki we Wrocławiu",
+   "summary_1_sentence": "Karol tłumaczy, że za głośne zdjęcie odpowiada fotograf, a nie dziewczyna ze studniówki.",
+   "tags": [
+    "studniówka",
+    "wrocław",
+    "fotograf",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Zdalne wyłączanie aut przez UE",
+   "summary_1_sentence": "Pomysł urządzenia, które pozwala zdalnie zatrzymać samochód, wzbudza obawy o nadużycia i inwigilację.",
+   "tags": [
+    "unia europejska",
+    "samochody",
+    "inwigilacja",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Pieniądze z OFE w ZUS",
+   "summary_1_sentence": "Prowadzący łączą przepływ pieniędzy z OFE do ZUS z innymi pomysłami państwa.",
+   "tags": [
+    "zus",
+    "ofe",
+    "pieniądze",
+    "państwo"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Radek w teleturnieju na Dwójce",
+   "summary_1_sentence": "Rozmowa o udziale Radka w nowym teleturnieju TVP i o kolejnym teleturnieju, który ma zastąpić Jeden z 10.",
+   "tags": [
+    "teleturniej",
+    "tvp",
+    "radek kotarski",
+    "tadeusz sznuk"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Philip Seymour Hoffman",
+  "Mariusz Max Kolonko",
+  "Radek Kotarski",
+  "Tadeusz Sznuk"
+ ],
+ "running_jokes": [
+  "Włodek proponuje, że chętnie byłby szefem systemu",
+  "Radek żyjący za państwowe pieniądze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Włącz lewy kierunkowskaz, włącz prawy, otwórz klapę, wystrzel pasażera."
+  },
+  {
+   "start_seconds": 158,
+   "text": "Prezes ZUS nigdy nie upadnie, bo dostaje pieniądze od państwa, a państwo nie upadnie."
+  }
+ ]
+}

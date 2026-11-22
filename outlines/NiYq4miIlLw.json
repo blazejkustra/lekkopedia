@@ -1,0 +1,99 @@
+{
+ "id": "NiYq4miIlLw",
+ "title": "LOVE IS BLIND",
+ "date": "2026-05-19",
+ "duration": 919,
+ "summary": "Karol zachwycony opowiada Włodkowi o polskiej edycji Love Is Blind na Netflixie, której zasady i przebieg opisuje krok po kroku, od kabin po wyjazd do Grecji i spotkania z rodzinami. Włodek początkowo nie wie, o co chodzi, i dopytuje o szczegóły. Na koniec pokazują prezent od rajdowego mistrza Europy i zapowiadają wyjazd na wyścig Le Mans.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp: temat, który zna cała Polska",
+   "summary_1_sentence": "Karol zapowiada temat, którym rzekomo żyje cała Polska, a Włodek zgaduje, że chodzi o Wilanów, Lewandowskiego albo Stanowskiego.",
+   "tags": [
+    "wstęp",
+    "zapowiedź",
+    "żarty",
+    "wilanów"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Zasady Love Is Blind",
+   "summary_1_sentence": "Karol tłumaczy, że uczestnicy poznają się w osobnych kabinach, nie widzą się, a po oświadczynach spotykają się po raz pierwszy twarzą w twarz.",
+   "tags": [
+    "love is blind",
+    "netflix",
+    "zasady",
+    "randki",
+    "kabiny"
+   ]
+  },
+  {
+   "start_seconds": 439,
+   "title": "Grecja, tarcia i rodziny",
+   "summary_1_sentence": "Pary lecą na wakacje do Grecji, gdzie pojawiają się pierwsze konflikty, a po powrocie poznają swoje rodziny, co według Karola jest najlepszą częścią programu.",
+   "tags": [
+    "grecja",
+    "rodziny",
+    "pary",
+    "love is blind",
+    "zdrady"
+   ]
+  },
+  {
+   "start_seconds": 752,
+   "title": "Rajd z Mikołajem Marczykiem",
+   "summary_1_sentence": "Karol pokazuje prezent od widza, rajdowego mistrza Europy, i film z przejażdżki Skodą Fabią, w której jechał jako pilot.",
+   "tags": [
+    "rajdy",
+    "skoda fabia",
+    "widzowie",
+    "prezent",
+    "mistrz europy"
+   ]
+  },
+  {
+   "start_seconds": 855,
+   "title": "Le Mans i zakończenie",
+   "summary_1_sentence": "Karol i Mati zapowiadają wyjazd na 24-godzinny wyścig w Le Mans, gdzie możliwa jest kolejna wygrana Roberta Kubicy.",
+   "tags": [
+    "le mans",
+    "kubica",
+    "wyścig",
+    "plany"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zofia Zborowska",
+  "Adam Wrona",
+  "Magda Gessler",
+  "Mikołaj Marczyk",
+  "Robert Kubica",
+  "Robert Lewandowski",
+  "Kamil Stanowski",
+  "Mati"
+ ],
+ "running_jokes": [
+  "„Au” uczestnika Love Is Blind",
+  "Cała Polska tym żyje",
+  "Włodek nic nie wie o temacie dnia",
+  "Imprezę techno na Wilanowie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 413,
+   "text": "Chłopie, przestań robić au."
+  },
+  {
+   "start_seconds": 647,
+   "text": "Ja nie wierzę, że nie ma wydawcy, który im mówi: weź tam podejdź do niej."
+  },
+  {
+   "start_seconds": 727,
+   "text": "To jest szmatławe, niskich lotów rozrywka, żeby była jasność."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "Wfp96Gb8W6U",
+ "title": "Czy Billie Eilish źle brzmi? - Lekko Stronniczy #1313",
+ "date": "2020-10-14",
+ "duration": 918,
+ "summary": "Odcinek zaczyna się od mieszkania w Warszawie i Krakowie oraz masek w Sejmie, a potem przechodzi do dłuższej rozmowy o odbiorze sztuki: trybach obrazu w telewizorach, głośności w muzyce, Instagramie kontra galerie i kinie kontra dom. Na końcu czytają maila Karoliny o śnie, w którym wspólnie z nimi prowadziła program.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Wysypka i mieszkanie w Warszawie",
+   "summary_1_sentence": "Luźna rozmowa o kupnie mieszkania, Warszawie i Krakowie.",
+   "tags": [
+    "mieszkanie",
+    "warszawa",
+    "kraków",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 113,
+   "title": "Maseczki w Sejmie",
+   "summary_1_sentence": "Komentarz do posłów Konfederacji, którzy ostentacyjnie bez maseczek protestowali w sali plenarnej, w tym Krzysztofa Bosaka.",
+   "tags": [
+    "sejm",
+    "maseczki",
+    "konfederacja",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 168,
+   "title": "Tryby obrazu w telewizorze",
+   "summary_1_sentence": "Prowadzący dyskutują o różnicy między trybem referencyjnym a efektownym i o tym, jak twórcy chcieli, aby film był oglądany.",
+   "tags": [
+    "telewizor",
+    "obraz",
+    "kalibracja",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 335,
+   "title": "Głośność w muzyce",
+   "summary_1_sentence": "Wyjaśniają, jak walka o głośność w radiu spłaszczyła dynamikę utworów.",
+   "tags": [
+    "muzyka",
+    "głośność",
+    "dynamika",
+    "produkcja"
+   ]
+  },
+  {
+   "start_seconds": 415,
+   "title": "Instagram i prezentacja sztuki",
+   "summary_1_sentence": "Zdjęcia robione do wielkoformatowych wystaw wyglądają zupełnie inaczej na ekranie telefonu, więc odbiór ma ogromne znaczenie.",
+   "tags": [
+    "instagram",
+    "fotografia",
+    "galeria",
+    "odbiór"
+   ]
+  },
+  {
+   "start_seconds": 629,
+   "title": "Oświetlenie w galeriach i kino",
+   "summary_1_sentence": "Rozmowa o przyciemnionych salach z obrazami oraz o tym, dlaczego ludzie nadal chodzą do kina.",
+   "tags": [
+    "galeria",
+    "światło",
+    "kino",
+    "multipleks"
+   ]
+  },
+  {
+   "start_seconds": 809,
+   "title": "Mail senny od Karoliny",
+   "summary_1_sentence": "Karolina opowiada sen, w którym przeprowadziła się do prowadzących, a potem program się skończył, co prowokuje pytanie o trzecią osobę w LS.",
+   "tags": [
+    "mail sen",
+    "karolina",
+    "trzecia osoba",
+    "program"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krzysztof Bosak",
+  "Steve Jobs",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Mail sen jako najmniej realny temat tygodnia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 493,
+   "text": "Wydaje mi się, że odbiór ma ogromne znaczenie."
+  },
+  {
+   "start_seconds": 809,
+   "text": "Mail sen, czyli najmniej realny temat."
+  }
+ ]
+}

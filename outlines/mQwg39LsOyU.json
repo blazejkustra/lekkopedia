@@ -1,0 +1,83 @@
+{
+ "id": "mQwg39LsOyU",
+ "title": "Wesela i Facebooki - LS #501",
+ "date": "2013-01-28",
+ "duration": 338,
+ "summary": "Prowadzący zaczynają od opowieści z wesela o ludziach, którzy upijają się na smutno, w tym o koledze płaczącym przy ostatniej scenie Janosika. Główny temat to FOMO i pogoń za lajkami na Facebooku. Włodek i Karol dyskutują, czy to nowe zjawisko, czy stara potrzeba akceptacji przeniesiona do internetu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wesele i picie na smutno",
+   "summary_1_sentence": "Karol opowiada o weselu, na którym mowa była o ludziach płaczących po alkoholu.",
+   "tags": [
+    "wesele",
+    "alkohol",
+    "smutek",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Kuba i Janosik",
+   "summary_1_sentence": "Wspólny kolega po alkoholu ogląda ostatnią scenę Janosika i płacze, a potem dzwoni do byłej.",
+   "tags": [
+    "janosik",
+    "kolega",
+    "film",
+    "alkohol"
+   ]
+  },
+  {
+   "start_seconds": 116,
+   "title": "Czym jest FOMO",
+   "summary_1_sentence": "Dzień jednego tematu poświęcony obawie przed przegapieniem czegoś, częstej wśród młodych.",
+   "tags": [
+    "fomo",
+    "młodzi",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 141,
+   "title": "Lajki ważniejsze niż komplement męża",
+   "summary_1_sentence": "Prowadzący komentują opinię ekspertki, że 500 lajków liczy się dla nas bardziej niż pochwała obiadu od męża.",
+   "tags": [
+    "facebook",
+    "lajki",
+    "akceptacja",
+    "komplementy"
+   ]
+  },
+  {
+   "start_seconds": 253,
+   "title": "Powiadomienia i strach przed przegapieniem",
+   "summary_1_sentence": "Żartują, że sprawdzamy każde powiadomienie, bo boimy się przegapić, że Robert robi sobie obiad.",
+   "tags": [
+    "powiadomienia",
+    "urządzenia mobilne",
+    "fomo",
+    "ironia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba",
+  "Janosik"
+ ],
+ "running_jokes": [
+  "Dzień jednego tematu",
+  "Ironiczne przejmowanie się banalnymi wydarzeniami znajomych z Facebooka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 90,
+   "text": "On mówi, że jak się upija, to ogląda Janosika, ostatnią scenę, i płacze za tym Janosikiem."
+  },
+  {
+   "start_seconds": 201,
+   "text": "Ludzie od zawsze pragnęli splendoru, akceptacji społecznej, a to się nie wykształciło przez Facebooka."
+  }
+ ]
+}

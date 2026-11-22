@@ -1,0 +1,115 @@
+{
+ "id": "c2alQZlc_0k",
+ "title": "36 proc. Polaków nie wierzy w ewolucję - Lekko Stronniczy 1598",
+ "date": "2021-11-17",
+ "duration": 1003,
+ "summary": "Odcinek zaczyna się od żartów z maila księgowego i gry polecanej przez widza Łukasza, a główny wątek dotyczy badania Eurostatu o wierze Polaków w ewolucję i wiedzy naukowej. Potem prowadzący rozmawiają o weganach i depresji, o filmie Zaklinacz koni z Robertem Redfordem oraz o tym, że nawigacje (Google Maps, Tomtom) potrafią prowadzić niewłaściwie.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Wstęp i mail od księgowego",
+   "summary_1_sentence": "Luźne żarty o dniach, mailu od księgowego i płaceniu podatku.",
+   "tags": [
+    "wstęp",
+    "podatki",
+    "księgowy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Gra od Łukasza",
+   "summary_1_sentence": "Łukasz poleca grę, którą prowadzący mają wypróbować na wizji.",
+   "tags": [
+    "gra",
+    "mail",
+    "łukasz",
+    "tutorial"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Zadowolenie z życia i badanie Eurostatu",
+   "summary_1_sentence": "Prowadzący oceniają swoje zadowolenie z życia, po czym wchodzą w badanie Eurostatu o wiedzy naukowej Europejczyków.",
+   "tags": [
+    "eurostat",
+    "badania",
+    "polacy",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 303,
+   "title": "Skala czasu i ewolucja",
+   "summary_1_sentence": "Rozmawiają o tym, że ludziom trudno pojąć skalę czasu geologicznego, a część Polaków nie wierzy w ewolucję lub miesza ludzi z dinozaurami.",
+   "tags": [
+    "ewolucja",
+    "dinozaury",
+    "nauka",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 493,
+   "title": "Weganie i depresja",
+   "summary_1_sentence": "Po wizycie w wegańskim barze z ramenem omawiają artykuł o związku diety bezmięsnej z depresją i problemem w interpretacji takich badań.",
+   "tags": [
+    "weganizm",
+    "depresja",
+    "badania",
+    "dieta"
+   ]
+  },
+  {
+   "start_seconds": 681,
+   "title": "Zaklinacz koni i Robert Redford",
+   "summary_1_sentence": "Wspominają film Zaklinacz koni i zachwycają się urodą Roberta Redforda.",
+   "tags": [
+    "film",
+    "redford",
+    "zaklinacz koni",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 795,
+   "title": "Michał i problem z nawigacją",
+   "summary_1_sentence": "Po mailu Michała rozmawiają o błędach i pomysłowości nawigacji, o Google Maps, Tomtomie i płatnych mapach.",
+   "tags": [
+    "nawigacja",
+    "google maps",
+    "tomtom",
+    "mapy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Ewa Kopacz",
+  "Robert Redford",
+  "Brad Pitt",
+  "Łukasz",
+  "Michał",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Ewa Kopacz jako wzór wiedzy o dinozaurach",
+  "Narzekanie na nawigacje",
+  "Przypominanie, że po środzie zostało już niewiele odcinków do setki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 303,
+   "text": "Ludzie mają ogromny problem ze zrozumieniem skali czasu świata."
+  },
+  {
+   "start_seconds": 681,
+   "text": "Robert Redford jest bardziej niż przystojny."
+  },
+  {
+   "start_seconds": 978,
+   "text": "Dziewięć złotych za nawigację, mapy Apple nie przejadą."
+  }
+ ]
+}

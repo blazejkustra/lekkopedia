@@ -1,0 +1,82 @@
+{
+ "id": "GVwt_r7hf_M",
+ "title": "Szpiegujo Nas! - LS #595",
+ "date": "2013-06-07",
+ "duration": 468,
+ "summary": "Odcinek zaczyna się scenką z rozmowy o pracę, w której Włodek podaje swoje wynagrodzenie, a potem prowadzący tłumaczą, jak negocjować pensję. Dalej dyskutują o sprzedawaniu danych lokalizacyjnych przez operatorów komórkowych.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Scenka z rozmowy kwalifikacyjnej",
+   "summary_1_sentence": "Włodek jako student i Karol jako pracodawca odgrywają rozmowę o oczekiwaniach finansowych.",
+   "tags": [
+    "scenka",
+    "praca",
+    "wynagrodzenie",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Ćwiczenia i rozpiętki",
+   "summary_1_sentence": "Krótka dygresja o bólu po treningu klatki piersiowej i ilości białka.",
+   "tags": [
+    "siłownia",
+    "trening",
+    "dieta"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Ile żądać od pracodawcy",
+   "summary_1_sentence": "Rady, by nie podawać okrągłych kwot, i to, że wyliczona suma brzmi wiarygodniej.",
+   "tags": [
+    "negocjacje",
+    "praca",
+    "pensja",
+    "rady"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Sieci komórkowe śledzą użytkowników",
+   "summary_1_sentence": "Verizon sprzedaje anonimowe dane o lokalizacji firmom marketingowym, a Play nie wyklucza tego w przyszłości.",
+   "tags": [
+    "prywatność",
+    "operatorzy",
+    "dane",
+    "Verizon"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Spór o wolny rynek i dane",
+   "summary_1_sentence": "Włodek broni prawa operatora do zbierania danych, a Karol oczekuje jasnej informacji w umowie.",
+   "tags": [
+    "wolny rynek",
+    "umowy",
+    "prywatność",
+    "debata"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tytus Hołdys",
+  "Marcin Gruszka"
+ ],
+ "running_jokes": [
+  "Włodek podaje absurdalne kwoty wynagrodzenia w scence"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "Najważniejsze, żeby nie podawać okrągłych kwot."
+  },
+  {
+   "start_seconds": 334,
+   "text": "Operator nie ma żadnego prawa zbierać informacji o mnie, jeżeli mi o tym wyraźnie nie powie."
+  }
+ ]
+}

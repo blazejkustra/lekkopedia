@@ -1,0 +1,64 @@
+{
+ "id": "5OdzXSzpvWw",
+ "title": "Dziurawy Modlin - LS #629",
+ "date": "2013-07-25",
+ "duration": 232,
+ "summary": "Odcinek o lotnisku w Modlinie, które po naprawie pasa startowego nie odzyskało dużych tanich przewoźników. Na koniec prowadzący przypominają o akcji paczkowej dla domu dziecka.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Dziury w pasie startowym Modlina",
+   "summary_1_sentence": "Prowadzący wyśmiewają zamknięcie lotniska przez dwumetrowe dziury w nawierzchni i polskie łatanie dróg.",
+   "tags": [
+    "modlin",
+    "lotnisko",
+    "pas startowy"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Ryanair i Wizz Air zostają na Okęciu",
+   "summary_1_sentence": "Linie nie wracają do Modlina, choć lotnisko oferuje im duże oszczędności.",
+   "tags": [
+    "ryanair",
+    "wizz air",
+    "okęcie",
+    "tanie linie"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Prestiż i żart o załodze",
+   "summary_1_sentence": "Scenka o prestiżowych liniach lotniczych i załodze, która zapewnia rozkosze lotu.",
+   "tags": [
+    "samoloty",
+    "żart",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Akcja paczkowa dla domu dziecka",
+   "summary_1_sentence": "Przypomnienie o ostatnich dniach akcji, w której paczki nadaje się przez Paczkomaty.",
+   "tags": [
+    "akcja charytatywna",
+    "paczkomaty",
+    "dom dziecka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "polskie drogi i łatanie smołą",
+  "kawałek skrzydła"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 54,
+   "text": "Jak pas o chyba lecimy, bo już nie trzęsie."
+  }
+ ]
+}

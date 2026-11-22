@@ -1,0 +1,75 @@
+{
+ "id": "X3QKxpE0yy8",
+ "title": "Domek na balonach - LS #452",
+ "date": "2012-11-20",
+ "duration": 332,
+ "summary": "Prowadzący zaczynają od losowych faktów o poniedziałkowym kacu i czekoladzie. Omawiają domek podwieszony do balonów z filmu Odlot, który powstał naprawdę, a potem rozmawiają o piractwie, Chomikuj.pl i o tym, że wytwórnie nie potrafią dotrzeć do starszych klientów.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Sting w Łodzi i losowe fakty",
+   "summary_1_sentence": "Wspominają o koncercie Stinga w Łodzi i podają losowe fakty o sposobach na poniedziałek i o czekoladzie.",
+   "tags": [
+    "sting",
+    "random fact",
+    "czekolada",
+    "poniedziałek"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Domek na balonach",
+   "summary_1_sentence": "Omawiają informację o człowieku, który podwiesił dom do 51 balonów i przeleciał 2500 mil, jak w bajce Odlot.",
+   "tags": [
+    "balony",
+    "up",
+    "rekord guinnessa",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Piractwo i Chomikuj",
+   "summary_1_sentence": "Wyliczają nazwy piractwa internetowego i bronią Chomikuj.pl jako normalnej usługi udostępniania miejsca w chmurze.",
+   "tags": [
+    "piractwo",
+    "chomikuj",
+    "internet",
+    "hosting"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Wytwórnie i starsi odbiorcy",
+   "summary_1_sentence": "Rozmawiają o artykule, w którym wytwórnie nie potrafią dotrzeć do starszych klientów, którzy wolą płyty niż pliki.",
+   "tags": [
+    "muzyka",
+    "wytwórnie",
+    "płyty",
+    "itunes",
+    "koncerty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Sting",
+  "Steve Jobs",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "TVN i żółty pasek, czerwony pasek na wielkie wydarzenia",
+  "Steve Jobs rysował każdą klatkę",
+  "Karol nienawidzi Pink Floydów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 238,
+   "text": "Jezu, jak ja nienawidzę Pink Floydów."
+  },
+  {
+   "start_seconds": 160,
+   "text": "Jeśli znacie chociaż jedno z wymienionych przez nas słów, to znaczy, że jesteście piratami."
+  }
+ ]
+}

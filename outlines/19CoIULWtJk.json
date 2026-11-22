@@ -1,0 +1,128 @@
+{
+ "id": "19CoIULWtJk",
+ "title": "Kłopoty w raju. Grzegorz Braun kandyduje na prezydenta",
+ "date": "2025-01-22",
+ "duration": 914,
+ "summary": "Prowadzący komentują start Grzegorza Brauna w wyborach prezydenckich i rozstanie Konfederacji z Braunem, dworując z oświadczeń Bosaka i Mentzena. Potem żartują z zgubionych przez wojsko min i piosenki o Kosiniaku-Kamyszu, a na końcu czytają wypowiedź farmaceuty o Ozempicu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Braun kandyduje, wojsko gubi miny",
+   "summary_1_sentence": "Rozmowa zaczyna się od startu Grzegorza Brauna i drugiej, mniej poważnej sprawy zagubionych min.",
+   "tags": [
+    "braun",
+    "wybory",
+    "miny",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Konfederacja rozstaje się z Braunem",
+   "summary_1_sentence": "Czytają oświadczenie Mentzena o rozstaniu i spierają się, czy to wzmocni czy osłabi Konfederację.",
+   "tags": [
+    "konfederacja",
+    "mentzen",
+    "braun",
+    "oświadczenie"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Bosak wprowadzony w błąd",
+   "summary_1_sentence": "Komentują słowa Bosaka o ubolewaniu i drwią z Korony oraz wyższości wobec sojowego chłopca z Warszawy.",
+   "tags": [
+    "bosak",
+    "korona",
+    "polityka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 446,
+   "title": "Ateizm i żart Rogana",
+   "summary_1_sentence": "Karol przytacza żart o ateistach i dziewiczym poczęciu, a Włodek nie chce go słuchać.",
+   "tags": [
+    "ateizm",
+    "rogan",
+    "żart",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 498,
+   "title": "Zgubione miny",
+   "summary_1_sentence": "Omawiają zgubienie 240 min podczas transportu wojskowego i groźbę kar dla odpowiedzialnych.",
+   "tags": [
+    "wojsko",
+    "miny",
+    "transport",
+    "prokuratura"
+   ]
+  },
+  {
+   "start_seconds": 604,
+   "title": "Piosenka o Kosiniaku-Kamyszu",
+   "summary_1_sentence": "Wspominają utwór poświęcony Kosiniakowi-Kamyszowi i anegdotę z książki o Kwaśniewskim.",
+   "tags": [
+    "kosiniak-kamysz",
+    "piosenka",
+    "kwaśniewski",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 684,
+   "title": "Ozempic z perspektywy farmaceuty",
+   "summary_1_sentence": "Czytają wypowiedź farmaceuty o dostępności leku, brakach dla chorych na cukrzycę i przepisywaniu go na odchudzanie.",
+   "tags": [
+    "ozempic",
+    "farmaceuta",
+    "leki",
+    "otyłość"
+   ]
+  },
+  {
+   "start_seconds": 869,
+   "title": "Pozdrowienia i zakończenie",
+   "summary_1_sentence": "Włodek ma przekazać pozdrowienia od nauczycielki, a obaj żegnają się do następnego odcinka.",
+   "tags": [
+    "pozdrowienia",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Grzegorz Braun",
+  "Krzysztof Bosak",
+  "Sławomir Mentzen",
+  "Janusz Korwin-Mikke",
+  "Władysław Kosiniak-Kamysz",
+  "Baszar al-Asad",
+  "Joe Rogan",
+  "Aleksander Kwaśniewski"
+ ],
+ "running_jokes": [
+  "Kłopoty w raju",
+  "Kosiniak-Kamysz wygląda jak Baszar al-Asad",
+  "Rozjechanie na argumenty",
+  "Z Bożą i ludzką pomocą, w tej kolejności"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Ubolewam, że zostałem wprowadzony w błąd."
+  },
+  {
+   "start_seconds": 25,
+   "text": "Lepiej na miniaturkę będzie Grzegorz Braun niż Kosiniak-Kamysz."
+  },
+  {
+   "start_seconds": 418,
+   "text": "Z Bożą i ludzką pomocą, w tej kolejności."
+  }
+ ]
+}

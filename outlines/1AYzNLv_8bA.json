@@ -1,0 +1,126 @@
+{
+ "id": "1AYzNLv_8bA",
+ "title": "Jak brzmi audio przez ziemniaka",
+ "date": "2026-03-02",
+ "duration": 950,
+ "summary": "Odcinek zaczyna się od wywiadu z Elżbietą Zapendowską, który zainspirował prowadzących do tematu audiofilii. Omawiają eksperyment, w którym muzyka była odtwarzana przez banana i muł, a potem oglądają kanał JP Review z recenzjami wykałaczki i gumki. W drugiej połowie wracają do tematu jawności cen mieszkań, czytając mail Marioli ze Szwecji.",
+ "topics": [
+  {
+   "start_seconds": 17,
+   "title": "Wywiad z Elżbietą Zapendowską",
+   "summary_1_sentence": "Prowadzący komentują wywiad z Elżbietą Zapendowską, która narzeka na dzisiejszą muzykę, i rozmawiają o jej rozmówcy Kubie Śliwińskim.",
+   "tags": [
+    "Zapendowska",
+    "wywiad",
+    "muzyka",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Audiofilia i test przez muł",
+   "summary_1_sentence": "Przy okazji komentarza Zapendowskiej o Sanah prowadzący omawiają forumowy eksperyment, w którym nagrania odtwarzano przez banana i muł, i nikt nie słyszał różnic.",
+   "tags": [
+    "audiofilia",
+    "test audio",
+    "banan",
+    "muł"
+   ]
+  },
+  {
+   "start_seconds": 409,
+   "title": "JP Review: recenzja wykałaczki i gumki",
+   "summary_1_sentence": "Oglądają kanał, na którym autor recenzuje drobne gadżety, i zastanawiają się, dlaczego takie filmiki mają miliony wyświetleń.",
+   "tags": [
+    "JP Review",
+    "recenzje",
+    "gadżety",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 597,
+   "title": "Niepopularna opinia o sikaniu do umywalki",
+   "summary_1_sentence": "Krótka wstawka z mailem, w którym autor uważa, że sikanie do umywalki jest wygodniejsze od toalety.",
+   "tags": [
+    "niepopularne opinie",
+    "maile",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 622,
+   "title": "Reakcja na komentarze o jawności cen",
+   "summary_1_sentence": "Włodek odnosi się do wcześniejszego odcinka i tłumaczy, że nie ma pewności, czy publikowanie cen transakcyjnych jest w porządku.",
+   "tags": [
+    "deweloperzy",
+    "ceny mieszkań",
+    "follow-up",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 673,
+   "title": "Mariola o Szwecji i transparentności danych",
+   "summary_1_sentence": "Czytają mail o tym, że w Szwecji dane o nieruchomościach i osobach są jawne, i dyskutują, czy polska kultura by to udźwignęła.",
+   "tags": [
+    "Szwecja",
+    "prywatność",
+    "nieruchomości",
+    "dane"
+   ]
+  },
+  {
+   "start_seconds": 853,
+   "title": "Prywatność a stan rynku mieszkaniowego",
+   "summary_1_sentence": "Rozmowa o tym, że potrzeba jawności cen wynika z drożejących mieszkań, a koncepty trudniej omawia się z perspektywy kupujących na kredyt.",
+   "tags": [
+    "rynek mieszkaniowy",
+    "prywatność",
+    "kredyt",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 906,
+   "title": "Zakończenie i żart o odcinku puszczonym przez muł",
+   "summary_1_sentence": "Pożegnanie z żartem, że odcinek mógł być odtworzony przez muł i nikt by tego nie zauważył.",
+   "tags": [
+    "outro",
+    "żarty",
+    "muł",
+    "niepopularne opinie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Elżbieta Zapendowska",
+  "Kuba Śliwiński",
+  "Romuald Lipko",
+  "Sanah",
+  "Radek",
+  "Pan Tomasz",
+  "Mariola",
+  "Paweł"
+ ],
+ "running_jokes": [
+  "Słuchanie muzyki przez banana i muł",
+  "Recenzje gumki i wykałaczki z JP Review",
+  "Idziesz do piekła",
+  "Jezus Maria"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 226,
+   "text": "Nie wiedziałem, że można w ogóle przepuszczać dźwięk przez banana i przez muł."
+  },
+  {
+   "start_seconds": 384,
+   "text": "Skoro nie słychać różnicy, wszyscy powinniśmy słuchać muzyki przez banana."
+  },
+  {
+   "start_seconds": 465,
+   "text": "Dziwię się, że w review wykałaczki nie ma używania wykałaczki."
+  }
+ ]
+}

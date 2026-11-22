@@ -1,0 +1,76 @@
+{
+ "id": "weDjRwxTIJI",
+ "title": "Znajdź Kanara - LS #796",
+ "date": "2014-03-17",
+ "duration": 281,
+ "summary": "Prowadzący omawiają wrocławską aplikację \"Mam Kanara\", która ostrzega pasażerów o kontrolerach biletów. Porównują ją do Janosika dla kierowców, wspominają londyńskie naklejki zachęcające do donoszenia i zapowiadają odcinek \"dwa w jednym\".",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i Wrocław",
+   "summary_1_sentence": "Żartobliwe powitanie i przypomnienie sympatii do Wrocławia nadanej w 97. odcinku.",
+   "tags": [
+    "wrocław",
+    "wstęp",
+    "język wrocławski"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Aplikacja Mam Kanara",
+   "summary_1_sentence": "Aplikacja na Androida pozwala zgłaszać kanarów, a prowadzący dyskutują, czy zachęca do łamania prawa.",
+   "tags": [
+    "kanar",
+    "aplikacja",
+    "wrocław",
+    "bilety"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Korupcja kanarów",
+   "summary_1_sentence": "Skecz o negocjowaniu mandatu z kontrolerem.",
+   "tags": [
+    "mandat",
+    "korupcja",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Janosik i HCK",
+   "summary_1_sentence": "Podobne aplikacje dla kierowców i informacja o tysiącu użytkowników Mam Kanara.",
+   "tags": [
+    "janosik",
+    "patrol",
+    "kierowcy",
+    "hck"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Londyńskie naklejki",
+   "summary_1_sentence": "W londyńskiej kolejce prowadzący widzieli naklejkę zachęcającą do SMS-owego donosu na pasażerów bez biletu.",
+   "tags": [
+    "londyn",
+    "donos",
+    "kolejka",
+    "bilety"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Język wrocławski",
+  "Dresy z kolegami w transporcie publicznym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 233,
+   "text": "Kto przez całe swoje życie za wszystkie przejazdy płacił, niech pierwszy rzuci kamieniem."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "kcMKGfq-TkA",
+ "title": "SMS w kinie - LS #692",
+ "date": "2013-10-22",
+ "duration": 245,
+ "summary": "Po powrocie z Maroka prowadzący komentują pomysł sieci AMC na rząd dla ludzi piszących SMS-y w kinie. Dyskutują o kulturze w kinie i o zakazach, wspominają Madonnę i irytujące jedzenie na seansach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powrót i przedszkole obok",
+   "summary_1_sentence": "Wstęp po powrocie z wyjazdu i żarty o mieszkaniu Karola obok przedszkola.",
+   "tags": [
+    "wstep",
+    "powrot",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Rząd dla SMS-ujących w AMC",
+   "summary_1_sentence": "Sieć AMC rozważa osobny, ostatni rząd w kinie dla ludzi używających telefonów.",
+   "tags": [
+    "kino",
+    "amc",
+    "sms",
+    "telefony"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Zakazy czy kultura",
+   "summary_1_sentence": "Prowadzący wolą zmianę mentalności niż rzędy dla poszczególnych grup.",
+   "tags": [
+    "kultura",
+    "zakazy",
+    "kino",
+    "zachowanie"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Zdjęcie z Timberlakiem",
+   "summary_1_sentence": "Żarty o zdjęciu porównawczym i konkursie z płytą Timberlake'a.",
+   "tags": [
+    "timberlake",
+    "konkurs",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Jedzenie w kinie",
+   "summary_1_sentence": "Włodek woli zakaz jedzenia niż zakaz telefonów.",
+   "tags": [
+    "jedzenie",
+    "kino",
+    "popcorn"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Wojewódzki oblany kwasem",
+   "summary_1_sentence": "Krótka dygresja o Kubie Wojewódzkim i ustaleniach obdukcji.",
+   "tags": [
+    "wojewodzki",
+    "kwas",
+    "zakonczenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kuba Wojewódzki",
+  "Justin Timberlake",
+  "Madonna"
+ ],
+ "running_jokes": [
+  "Maczeta",
+  "Przystojniejszy od Timberlake'a"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 103,
+   "text": "Ja chcę, żeby kina były dokładnie takie jak zawsze, tylko żeby ludzie potrafili wyczuć subtelną różnicę."
+  }
+ ]
+}

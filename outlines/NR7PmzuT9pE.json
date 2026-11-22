@@ -1,0 +1,145 @@
+{
+ "id": "NR7PmzuT9pE",
+ "title": "Ile łyżeczek cukru to za dużo?",
+ "date": "2026-05-04",
+ "duration": 981,
+ "summary": "Prowadzący rozmawiają o bieganiu, Night Runie w Krakowie i kontrowersyjnej reklamie Nike na maratonie w Bostonie. Dalej przechodzą do spożycia cukru w Polsce, polityki, zmiany poglądów i nowych ugrupowań. Odcinek kończy historia 148 węży znalezionych w krakowskim bloku.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Kubeczki i audio z Tomaszem Foltą",
+   "summary_1_sentence": "Na początku prezentują kubeczki z krakowskiego spotkania i żartują z audiofilskiego sprzętu i muzyki z laptopa.",
+   "tags": [
+    "wstęp",
+    "kubeczki",
+    "audio",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Night Run w Krakowie",
+   "summary_1_sentence": "Słuchacz opisuje swoje pierwsze 10 km na zawodach i spotkanie z Włodkiem przy barierkach, a prowadzący dyskutują o bieganiu i kondycji.",
+   "tags": [
+    "bieganie",
+    "kraków",
+    "mail",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Kontrowersyjna reklama Nike",
+   "summary_1_sentence": "Billboard 'Runners welcome, walkers tolerated' na maratonie bostońskim wywołał hejt, a prowadzący uważają go za udaną reklamę.",
+   "tags": [
+    "nike",
+    "reklama",
+    "bieganie",
+    "hejt"
+   ]
+  },
+  {
+   "start_seconds": 373,
+   "title": "Spożycie cukru w Polsce",
+   "summary_1_sentence": "Karol pyta o mapkę z Reddita pokazującą Polskę w czołówce w spożyciu cukru, a research sprawdza, czy różnice wynikają z metodologii.",
+   "tags": [
+    "cukier",
+    "statystyka",
+    "polska",
+    "research",
+    "dieta"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Stanowski, Mazurek i wyrabianie sobie zdania",
+   "summary_1_sentence": "Karol tłumaczy, dlaczego nie ocenia szybko komentatorów i dlaczego jego poglądy na lewicę zmieniły się z czasem.",
+   "tags": [
+    "stanowski",
+    "mazurek",
+    "poglądy",
+    "lewica",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 687,
+   "title": "Czy zmiana zdania jest uczciwa",
+   "summary_1_sentence": "Dyskusja o zaufaniu do osób zmieniających poglądy, z żartem o Leszku Millerze i prawicy.",
+   "tags": [
+    "poglądy",
+    "zaufanie",
+    "miller",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Nowe ugrupowania polityczne",
+   "summary_1_sentence": "Rozmowa o planowanym ugrupowaniu Morawieckiego, możliwej partii technokratycznej i o tym, na kogo Karol mógłby zagłosować.",
+   "tags": [
+    "partie",
+    "morawiecki",
+    "konfederacja",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 845,
+   "title": "148 węży w krakowskim bloku",
+   "summary_1_sentence": "Na klatce na Białym Prądniku znaleziono pytona, a w mieszkaniu właściciela aż 148 węży.",
+   "tags": [
+    "węże",
+    "kraków",
+    "wiadomości",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 947,
+   "title": "Zapowiedź i pożegnanie",
+   "summary_1_sentence": "Włodek zapowiada opowieść o horrorze na jutrzejszy odcinek, a prowadzący żegnają się z patronami.",
+   "tags": [
+    "zakończenie",
+    "patroni",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Folta",
+  "Bruce Springsteen",
+  "Piotrek Juszczyk",
+  "Borys Szyc",
+  "Janusz Korwin-Mikke",
+  "Krzysztof Stanowski",
+  "Robert Mazurek",
+  "Roman Giertych",
+  "Leszek Miller",
+  "Karol Nawrocki",
+  "Donald Tusk",
+  "Mateusz Morawiecki",
+  "Brzoska",
+  "Paweł Tanajno"
+ ],
+ "running_jokes": [
+  "Raporty IPCC i chłopski rozum",
+  "Pachnie patologią",
+  "Ja cię bym tak zjadł",
+  "Pozdrawiam całą Legnicę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 451,
+   "text": "Czyli mapka z dupy i wnioski z dupy."
+  },
+  {
+   "start_seconds": 502,
+   "text": "Możemy ustalić, że to spożycie cukru jest głównie spowodowane ilością cukru sypanej do herbaty."
+  },
+  {
+   "start_seconds": 845,
+   "text": "Tłusty, wielki i głodny, żądny pyton."
+  }
+ ]
+}

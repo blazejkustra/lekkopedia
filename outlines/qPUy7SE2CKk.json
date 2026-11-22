@@ -1,0 +1,125 @@
+{
+ "id": "qPUy7SE2CKk",
+ "title": "Karol odchodzi na wizji - Lekko Stronniczy #1340",
+ "date": "2020-11-20",
+ "duration": 860,
+ "summary": "Karol ogłasza, że może to być jego ostatni tydzień w internecie, a prowadzący zaczynają od żartów o umieraniu i niskich lajkach. Główny temat to doniesienia portalu niezależna.pl o pokrewieństwie Joe Bidena z Mieszkiem I i rozmowa o tym, jak łatwo znaleźć dowolne powiązania rodowe. Potem przechodzą do rzeczy zostawianych w pociągach i czytają list widza o mamie, która pomyliła Karola Paciorka z pierożkiem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol umiera i odchodzi",
+   "summary_1_sentence": "Żarty o umieraniu, pożegnaniach i filmiku, który zdobył zaledwie około 600 lajków.",
+   "tags": [
+    "intro",
+    "żarty",
+    "lajki",
+    "pożegnanie"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Bertrand Russell o wytworach umysłu",
+   "summary_1_sentence": "Krótka dygresja filozoficzna o poglądach Bertranda Russella.",
+   "tags": [
+    "filozofia",
+    "Russell",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 216,
+   "title": "Joe Biden potomkiem Mieszka I",
+   "summary_1_sentence": "Czytają artykuł niezależna.pl o drzewie genealogicznym Bidena prowadzącym do księżnej cieszyńskiej Małgorzaty i komentują wiarygodność takich tez.",
+   "tags": [
+    "Biden",
+    "genealogia",
+    "Mieszko I",
+    "niezależna.pl"
+   ]
+  },
+  {
+   "start_seconds": 428,
+   "title": "Metoda naukowa a szukanie powiązań",
+   "summary_1_sentence": "Omawiają ryzyko potwierdzania własnej tezy i to, że przy odpowiedniej chęci każdego da się powiązać z każdym.",
+   "tags": [
+    "nauka",
+    "teorie",
+    "metodologia",
+    "pokrewieństwo"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Rzeczy zgubione w pociągach",
+   "summary_1_sentence": "Wymieniają nietypowe przedmioty zostawiane w pociągach i opowiadają własne historie o zgubionych rzeczach.",
+   "tags": [
+    "pociągi",
+    "zguby",
+    "anegdoty",
+    "przedmioty"
+   ]
+  },
+  {
+   "start_seconds": 662,
+   "title": "Ogłoszenia z biura rzeczy znalezionych",
+   "summary_1_sentence": "Czytają opisy znalezionych przedmiotów z Gdańska i Gdyni, w tym portfela z kotkiem Pusheen.",
+   "tags": [
+    "zguby",
+    "Gdańsk",
+    "Gdynia",
+    "ogłoszenia"
+   ]
+  },
+  {
+   "start_seconds": 719,
+   "title": "List o mamie i Karolu Pierożku",
+   "summary_1_sentence": "Widz opowiada, jak jego mama polubiła program i zaczęła mylić Karola Paciorka z pierożkiem.",
+   "tags": [
+    "widzowie",
+    "list",
+    "pierożek",
+    "mama"
+   ]
+  },
+  {
+   "start_seconds": 826,
+   "title": "Pożegnanie tygodnia",
+   "summary_1_sentence": "Prowadzący dziękują za tydzień i żartują, że to może być ostatni raz Karola w internecie.",
+   "tags": [
+    "zakończenie",
+    "pożegnanie",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Joe Biden",
+  "Mieszko I",
+  "Bertrand Russell",
+  "Małgorzata Cieszyńska",
+  "Ryszard II",
+  "Paulina",
+  "Małgosia"
+ ],
+ "running_jokes": [
+  "Karol umiera na wizji",
+  "Karol Pierożek zamiast Paciorek",
+  "Niezależna.pl jako źródło sensacji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 216,
+   "text": "Bardzo się cieszę, że nagrywam, ale wolałbym spać."
+  },
+  {
+   "start_seconds": 800,
+   "text": "Mama przechwyciła Karola Paciorka na Karola Pierożka."
+  },
+  {
+   "start_seconds": 826,
+   "text": "To może być twój ostatni tydzień w internecie."
+  }
+ ]
+}

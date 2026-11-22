@@ -1,0 +1,156 @@
+{
+ "id": "49FDlR6bTks",
+ "title": "Apple = Windows?",
+ "date": "2025-06-20",
+ "duration": 942,
+ "summary": "Prowadzący komentują konferencję Apple, liquid glass i niezręczny wywiad Federighiego dla Wall Street Journal, a potem zastanawiają się, czy Apple przestało być cool. W dalszej części są turniej figurek, żarty o prezentach urodzinowych i kamperze Włodka, fałszywe konto Parady Równości i regaty betonowych kajaków. Odcinek kończy zapowiedź ostatniego tygodnia przed wakacjami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź w stylu Wojciecha Manna",
+   "summary_1_sentence": "Odcinek startuje filmikiem, który ma pokazywać, że Wojciech Mann przewidział przyszłość.",
+   "tags": [
+    "wojciech mann",
+    "intro",
+    "retro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Konferencja Apple i liquid glass",
+   "summary_1_sentence": "Omawiają nowy design systemów Apple i hipotezę, że chodzi o przygotowanie pod okulary.",
+   "tags": [
+    "apple",
+    "liquid glass",
+    "okulary",
+    "design"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Wywiad Federighiego dla WSJ",
+   "summary_1_sentence": "Komentują sztuczność prezentacji Apple oraz wypowiedź o OpenAI i urządzeniu, które ma powstać z Johnnym Ivem.",
+   "tags": [
+    "apple",
+    "wywiad",
+    "openai",
+    "ai",
+    "federighi"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Czy Apple przestało być cool",
+   "summary_1_sentence": "Rozmowa o tym, że firma stała się nudna mimo dobrych produktów, i o własnych zegarkach prowadzących.",
+   "tags": [
+    "apple",
+    "garmin",
+    "smartwatch",
+    "johnny ive"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Turniej z figurkami i wojna z makiet",
+   "summary_1_sentence": "Oglądają relację ze zbliżającego się turnieju gry bitewnej na makietach i komentują zasady oraz klimat Lotra.",
+   "tags": [
+    "turniej",
+    "figurki",
+    "gry",
+    "lotr",
+    "relacja"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Prezent urodzinowy i lampy do T6",
+   "summary_1_sentence": "Karol znalazł prezent dla Włodka, a Włodek dopytuje i żartuje o lampach do transportera.",
+   "tags": [
+    "prezenty",
+    "urodziny",
+    "kamper",
+    "t6",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Fałszywe konto Parady Równości",
+   "summary_1_sentence": "Komentują fałszywy wpis o deweloperach i rozmawiają o tym, jak łatwo uwierzyć w rzeczy potwierdzające własne poglądy.",
+   "tags": [
+    "fake news",
+    "twitter",
+    "parada równości",
+    "uważność"
+   ]
+  },
+  {
+   "start_seconds": 683,
+   "title": "Volkswagen T6 California od Niemca",
+   "summary_1_sentence": "Żartobliwa opowieść o tym, że prawdziwe emocje mógłby dać tylko T6 California, i plany obejrzenia auta.",
+   "tags": [
+    "kamper",
+    "t6",
+    "california",
+    "zakup",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 739,
+   "title": "Regaty betonowych kajaków w Krakowie",
+   "summary_1_sentence": "Przy okazji jubileuszu Politechniki Krakowskiej studenci projektowali i wykonali betonowe dwuosobowe kajaki.",
+   "tags": [
+    "beton",
+    "kajaki",
+    "politechnika krakowska",
+    "kraków",
+    "studenci"
+   ]
+  },
+  {
+   "start_seconds": 871,
+   "title": "Zapowiedź ostatniego tygodnia przed wakacjami",
+   "summary_1_sentence": "Zapowiadają ostatni tydzień programu przed dwumiesięczną przerwą i wracają do żartów o Alfie.",
+   "tags": [
+    "zapowiedź",
+    "wakacje",
+    "pożegnanie",
+    "alfa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Wojciech Mann",
+  "Craig Federighi",
+  "Joanna Stern",
+  "Johnny Ive",
+  "Steve Jobs",
+  "Dariusz",
+  "Michael Scott",
+  "Mati"
+ ],
+ "running_jokes": [
+  "kamper i T6 California Włodka",
+  "lampy ledowe do T6 jako prezent",
+  "Mati i wstawka o Alfie",
+  "Karol lubi mieć rację"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 40,
+   "text": "Stary, nie pogadaliśmy w tym tygodniu w ogóle o konferencji Apple. Jesteśmy zgubieni."
+  },
+  {
+   "start_seconds": 140,
+   "text": "Oni wyglądają jak wyrzuceni z PDFa o tym jak przemawiać, jak się wysławiać."
+  },
+  {
+   "start_seconds": 560,
+   "text": "Nie kupię ci lamp."
+  }
+ ]
+}

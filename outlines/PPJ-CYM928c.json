@@ -1,0 +1,93 @@
+{
+ "id": "PPJ-CYM928c",
+ "title": "Bohemian Rhapsody - LS #294",
+ "date": "2012-04-12",
+ "duration": 320,
+ "summary": "Prowadzący omawiają mity o oddawaniu krwi i zakazy alkoholowe w różnych krajach. Pojawia się też amerykański pijany pasażer śpiewający w radiowozie i skecz o piwie z bezdomną.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Śmiechy na początku",
+   "summary_1_sentence": "Prowadzący wprowadzają się w dobry nastrój przed nagraniem.",
+   "tags": [
+    "intro",
+    "śmiech",
+    "nastrój"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Amerykańska domówka",
+   "summary_1_sentence": "Grupa na Facebooku marzy o amerykańskiej domówce z czerwonymi kubeczkami.",
+   "tags": [
+    "facebook",
+    "domówka",
+    "basen",
+    "kubeczki"
+   ]
+  },
+  {
+   "start_seconds": 76,
+   "title": "Mity o oddawaniu krwi",
+   "summary_1_sentence": "Rozmowa o tym, czy oddawanie krwi uzależnia i jakie można mieć z tego korzyści.",
+   "tags": [
+    "krew",
+    "krwiodawstwo",
+    "mity",
+    "serotonina"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Alkohol w różnych krajach",
+   "summary_1_sentence": "Prowadzący porównują przepisy w Anglii, Czechach i Finlandii.",
+   "tags": [
+    "alkohol",
+    "prawo",
+    "anglicy",
+    "europa"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Pijak śpiewa w radiowozie",
+   "summary_1_sentence": "Amerykanin zatrzymany pod wpływem alkoholu śpiewa Bohemian Rhapsody w radiowozie.",
+   "tags": [
+    "bohemian rhapsody",
+    "policja",
+    "ameryka"
+   ]
+  },
+  {
+   "start_seconds": 282,
+   "title": "Skecz z piwem na Rynku",
+   "summary_1_sentence": "Scenka z bezdomną pod Sukiennicami kończy się pomysłem na piwo w papierowym pakunku.",
+   "tags": [
+    "skecz",
+    "rynek",
+    "piwo",
+    "kraków"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Żarty, których nikt nie rozumie",
+  "Śmiech przed nagraniem",
+  "Włodek jako praktyk"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Serotonina jest pewnym rodzajem narkotyku, jednym z tych dobrych."
+  },
+  {
+   "start_seconds": 282,
+   "text": "Nie pozostaje nic innego, tylko wziąć piwo i zawinąć w papierowy pakunek."
+  }
+ ]
+}

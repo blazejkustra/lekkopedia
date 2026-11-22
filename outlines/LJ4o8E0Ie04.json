@@ -1,0 +1,84 @@
+{
+ "id": "LJ4o8E0Ie04",
+ "title": "Cała prawda o Fakcie! - LS #642",
+ "date": "2013-08-13",
+ "duration": 253,
+ "summary": "Prowadzący drwią z tabloidu Fakt, jego nagłówków i ogromnego nakładu, pytając, kto to czyta. Później omawiają sprawę Macieja Szczura wobec mediów i trafność ustawionych zdjęć.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Fakt jako najlepszy tygodnik",
+   "summary_1_sentence": "Prowadzący ironicznie nazywają dziennik Fakt najlepszą gazetą i dziwią się jego nakładowi 600 tysięcy.",
+   "tags": [
+    "fakt",
+    "gazeta",
+    "nakład",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Absurdalne nagłówki",
+   "summary_1_sentence": "Przegląd skandalizujących tytułów o ogórku, rozstaniach celebrytów i zdjęciach z ukrycia.",
+   "tags": [
+    "nagłówki",
+    "tabloid",
+    "celebryci"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Kto czyta Fakt",
+   "summary_1_sentence": "Pytanie do widzów, kto kupuje tę gazetę, skoro statystycznie ktoś musi.",
+   "tags": [
+    "czytelnicy",
+    "statystyka",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Ustawki w tabloidach",
+   "summary_1_sentence": "Żarty o rzekomo spontanicznych zdjęciach, które okazują się ustawione.",
+   "tags": [
+    "zdjęcia",
+    "ustawki",
+    "paparazzi"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Maciej Sztur i media",
+   "summary_1_sentence": "Omówienie wpisu Macieja Szczura na Facebooku i porównanie do sprawy Fibaka.",
+   "tags": [
+    "maciej sztur",
+    "facebook",
+    "media",
+    "fibak"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Maciej Sztur",
+  "Wojciech Fibak",
+  "Karolina Korwin Piotrowska",
+  "Beata Tadla",
+  "Robert Janowski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "kto to czyta",
+  "lemingi i zdrajcy polscy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Fakt ma powiedzmy 600 tysięcy, kto to czyta?"
+  },
+  {
+   "start_seconds": 209,
+   "text": "Daję lajka, a nie szczera, mnie to nie dotyczy."
+  }
+ ]
+}

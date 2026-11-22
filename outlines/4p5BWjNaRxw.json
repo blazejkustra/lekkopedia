@@ -1,0 +1,72 @@
+{
+ "id": "4p5BWjNaRxw",
+ "title": "Hibernacja - LS #465",
+ "date": "2012-12-07",
+ "duration": 374,
+ "summary": "Prowadzący rozmawiają o tym, dlaczego w Polsce trudno przyjmować komplementy, potem o głosowaniu na Facebooku w sprawie zmian regulaminu. Główna część to kriogenika: firma Kriorus mrożąca mózgi i ciała oraz żarty o szczurach i wyłączanych lodówkach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Komplementy w Polsce",
+   "summary_1_sentence": "Rozmowa o tym, dlaczego polskie społeczeństwo jest podejrzliwe wobec komplementów, w porównaniu z Hiszpanią i krajami skandynawskimi.",
+   "tags": [
+    "komplementy",
+    "polska",
+    "mentalność",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Ankieta na Facebooku",
+   "summary_1_sentence": "Apel o głosowanie przeciw zmianom na Facebooku, które wymagają udziału setek milionów użytkowników.",
+   "tags": [
+    "facebook",
+    "ankieta",
+    "zuckerberg",
+    "reklamy"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Zamrażanie ludzi",
+   "summary_1_sentence": "Firma Kriorus oferuje zamrożenie mózgu lub ciała w nadziei na przyszłe wyleczenie, a prowadzący żartują z jej metod.",
+   "tags": [
+    "kriogenika",
+    "kriorus",
+    "nauka",
+    "absurdy"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Szczury i pożegnanie",
+   "summary_1_sentence": "Statystyki rozmrażania szczurów i polecenie filmu Uśpieni na weekend.",
+   "tags": [
+    "szczury",
+    "film",
+    "weekend",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mark Zuckerberg",
+  "Robert De Niro",
+  "Brad Pitt",
+  "Dustin Hoffman"
+ ],
+ "running_jokes": [
+  "Wyłączanie lodówek na noc w Kriorusie",
+  "Przeżyć weekend",
+  "Karol się jąka, kiedy się zastanawia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 321,
+   "text": "Przeżywalność szczurów wynosi w tej fazie 0%. Ale to i tak wzrost względem poprzedniego roku."
+  }
+ ]
+}

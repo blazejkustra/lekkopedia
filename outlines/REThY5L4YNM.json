@@ -1,0 +1,107 @@
+{
+ "id": "REThY5L4YNM",
+ "title": "Kukiriniarze zawładnęli polskimi drogami",
+ "date": "2026-09-30",
+ "duration": 815,
+ "summary": "Odcinek filmowy zaczyna się od rozmowy o kukiriniarzach, czyli ludziach jeżdżących szybkimi hulajnogami Kukirin po polskich drogach. Potem prowadzący oglądają zwiastun filmu o Elizabeth Holmes i dyskutują o tym, czym jest bogactwo. Na koniec mówią o filmie Prime Time z Robertem Pattinsonem, opartym na programie Chrisa Hansena.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Kto to są kukiriniarze?",
+   "summary_1_sentence": "Włodek i Ola ustalają, kim są kukiriniarze, i omawiają popularność szybkich hulajnóg Kukirin.",
+   "tags": [
+    "kukirin",
+    "hulajnogi",
+    "żarty",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Bezpieczeństwo i legalność hulajnóg",
+   "summary_1_sentence": "Rozmawiają o prędkościach dochodzących do 90 km/h, przepisach, cenach na Allegro i obawach o bezpieczeństwo.",
+   "tags": [
+    "bezpieczeństwo",
+    "przepisy",
+    "allegro",
+    "prędkość"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Zwiastun filmu o Elizabeth Holmes",
+   "summary_1_sentence": "Oglądają drugi zwiastun filmu o Elizabeth Holmes i porównują go z pierwszym teaserem.",
+   "tags": [
+    "film",
+    "zwiastun",
+    "elizabeth holmes",
+    "teranos"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Co to znaczy być bogatym?",
+   "summary_1_sentence": "Dyskutują, od jakiej kwoty zaczyna się bogactwo, i czy motywacją bogaczy są pieniądze, czy realizacja planów.",
+   "tags": [
+    "bogactwo",
+    "pieniądze",
+    "polska",
+    "dziedzictwo"
+   ]
+  },
+  {
+   "start_seconds": 654,
+   "title": "Prime Time i Chris Hansen",
+   "summary_1_sentence": "Omawiają program To Catch a Predator i nadchodzący film Prime Time z Robertem Pattinsonem, o którym sam Hansen dowiedział się ze zwiastuna.",
+   "tags": [
+    "film",
+    "prime time",
+    "chris hansen",
+    "pattinson",
+    "a24"
+   ]
+  },
+  {
+   "start_seconds": 789,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Prowadzący żegnają się i zapowiadają ciekawą wiadomość o filmach w Polsce.",
+   "tags": [
+    "zakończenie",
+    "zapowiedź",
+    "filmy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Kacper",
+  "Elizabeth Holmes",
+  "Robert Pattinson",
+  "Chris Hansen",
+  "Mark Zuckerberg",
+  "Sting",
+  "Elon Musk",
+  "Jeff Bezos"
+ ],
+ "running_jokes": [
+  "Pomyłki w wymowie słowa „kukiriniarze”",
+  "Wołanie „Kacper będzie wiedział”",
+  "Gang kukiriniarzy jeżdżący środkiem Warszawy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 136,
+   "text": "Jak ja jadę samochodem 95, to muszę być skupiony."
+  },
+  {
+   "start_seconds": 447,
+   "text": "Kiedy realnie nie interesuje cię, ile coś kosztuje, to jest prawdziwe bogactwo."
+  },
+  {
+   "start_seconds": 757,
+   "text": "Czy Mark Zuckerberg widział The Social Network?"
+  }
+ ]
+}

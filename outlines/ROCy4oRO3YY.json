@@ -1,0 +1,76 @@
+{
+ "id": "ROCy4oRO3YY",
+ "title": "Zmierzch - LS #196",
+ "date": "2011-11-28",
+ "duration": 329,
+ "summary": "Odcinek o płacy minimalnej, która ma wzrosnąć do 1500 zł, oraz o filmie Zmierzch i jego rzekomo szkodliwych scenach. Na końcu prowadzący odpowiadają na mail Krzysztofa o radzeniu sobie z hejtem w internecie.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Powitanie i grupa na Facebooku",
+   "summary_1_sentence": "Początek odcinka z żartami o Spidermanie, a grupa na Facebooku brzmi: Mamo, wyślij pieniążki.",
+   "tags": [
+    "intro",
+    "facebook",
+    "pani kasia",
+    "spiderman"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Płaca minimalna",
+   "summary_1_sentence": "Omawiają planowany wzrost płacy minimalnej do 1500 zł i żartują o tym, co można za nią kupić.",
+   "tags": [
+    "płaca minimalna",
+    "ekonomia",
+    "praca",
+    "ciucholandy"
+   ]
+  },
+  {
+   "start_seconds": 164,
+   "title": "Zmierzch",
+   "summary_1_sentence": "Rozmawiają o filmie Zmierzch, jego aktorach i żartują o rzekomych scenach wywołujących epilepsję.",
+   "tags": [
+    "zmierzch",
+    "film",
+    "pattinson",
+    "stewart"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Jak radzić sobie z krytyką",
+   "summary_1_sentence": "Czytają mail Krzysztofa o hejcie w polskim internecie i żartują o zaginionym hejterze.",
+   "tags": [
+    "maile",
+    "hejt",
+    "krytyka",
+    "youtube"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Kristen Stewart",
+  "Robert Pattinson",
+  "Krzysztof"
+ ],
+ "running_jokes": [
+  "Proszę pana",
+  "pani Kasia",
+  "żarty o Zmierzchu",
+  "bagatelizowanie płacy minimalnej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 254,
+   "text": "Każdy widz lekko stronniczo ma oficjalny zakaz chodzenia do kina na czwartą część Zmierzchu."
+  },
+  {
+   "start_seconds": 85,
+   "text": "1386 złotych brutto, nie uczcie się dzieci, które nie znacie się na ekonomii."
+  }
+ ]
+}

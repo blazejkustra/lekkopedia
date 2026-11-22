@@ -1,0 +1,89 @@
+{
+ "id": "lywR7hKyEHE",
+ "title": "Ubrania dla Tęgawych - LS #661",
+ "date": "2013-09-09",
+ "duration": 229,
+ "summary": "Prowadzący omawiają startup umożliwiający kobietom o większych rozmiarach kupowanie ubrań online na podstawie zdjęć podobnych sylwetek. Dygresje dotyczą skrępowania przy zakupach i problemu otyłości dzieci w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Powitanie i zapowiedź",
+   "summary_1_sentence": "Prowadzący zapowiadają poniedziałkowy materiał o biznesie, który może zmienić czyjś wieczór.",
+   "tags": [
+    "intro",
+    "poniedziałek"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Problem z ubraniami dużych rozmiarów",
+   "summary_1_sentence": "Sieciówki szyją głównie na rozmiary 36 do 44, a reklamy pokazują wyłącznie szczupłe modelki.",
+   "tags": [
+    "moda",
+    "rozmiary",
+    "sieciówki",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 84,
+   "title": "Skrępowanie przy zakupach",
+   "summary_1_sentence": "Porównanie wstydu przy zakupach ubrań do wstydu przy kupowaniu wibratora w sklepie.",
+   "tags": [
+    "zakupy",
+    "wstyd",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "57 procent kobiet powyżej size 16",
+   "summary_1_sentence": "Statystyka mówiąca, że większość kobiet w Stanach nosi rozmiar większy niż 16, uzasadnia potencjał biznesu.",
+   "tags": [
+    "statystyka",
+    "rozmiary",
+    "biznes"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Jak działa system",
+   "summary_1_sentence": "Użytkowniczka podaje wymiary i zdjęcia, a system pokazuje, jak wyglądają w ubraniach osoby o podobnej sylwetce.",
+   "tags": [
+    "system",
+    "startup",
+    "sylwetka",
+    "ubrania"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Otyłość dzieci w Polsce",
+   "summary_1_sentence": "Prowadzący wymieniają przyczyny otyłości dzieci, w tym długie karmienie piersią i nadgorliwych rodziców.",
+   "tags": [
+    "otyłość",
+    "dzieci",
+    "polska",
+    "rodzice"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Koszulka z napisem poprawność polityczna",
+  "Żarty o wibratorach w sklepie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 134,
+   "text": "57 procent kobiet ma więcej niż size 16."
+  },
+  {
+   "start_seconds": 186,
+   "text": "Dziecko musi zjeść, i za mamusię, i za tatusia."
+  }
+ ]
+}

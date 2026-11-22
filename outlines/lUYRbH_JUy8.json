@@ -1,0 +1,140 @@
+{
+ "id": "lUYRbH_JUy8",
+ "title": "Testujemy LIFEHACKI, które uratują Ci życie",
+ "date": "2024-03-22",
+ "duration": 926,
+ "summary": "Prowadzący testują lifehacki, które brzmią jak fejki: od korzystania z toalet dla niepełnosprawnych po odwracanie procentów i zasadę „put it back”. Włodek i Karol przeglądają też listę z Reddita i maile widzów o aplikacji BeReal oraz o tym, dlaczego ludzie używają Linuxa. Na koniec pozdrawiają zespół Hamulec.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Toalety dla niepełnosprawnych na lotnisku",
+   "summary_1_sentence": "Karol przyznaje, że korzysta z wolnych toalet dla osób z niepełnosprawnością na lotniskach, a Włodek krytykuje ten sposób.",
+   "tags": [
+    "lifehack",
+    "toaleta",
+    "lotnisko",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Odwracanie procentów",
+   "summary_1_sentence": "Prowadzący sprawdzają zasadę, że x procent z y równa się y procent z x, i zauważają, że pomaga ona tylko w prostych przypadkach.",
+   "tags": [
+    "procenty",
+    "matematyka",
+    "lifehack",
+    "liczenie"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Lifehacki z Reddita",
+   "summary_1_sentence": "Przegląd rad z Reddita, między innymi dysk twardy w zamrażarce, podnoszenie stopy na nudnym spotkaniu i zasada dwóch minut.",
+   "tags": [
+    "reddit",
+    "lifehack",
+    "dysk twardy",
+    "zasada dwóch minut"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Zasada „put it back”",
+   "summary_1_sentence": "Włodek poleca odkładanie rzeczy od razu na miejsce, zamiast kładzenia ich byle gdzie.",
+   "tags": [
+    "porządek",
+    "nawyki",
+    "lifehack",
+    "dom"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Naprawy komputerów: wiatrak i iBook G3",
+   "summary_1_sentence": "Prowadzący wspominają stare sposoby naprawy MacBooka i iBooka G3 oraz anegdotę o kartce papieru dociskającej chip.",
+   "tags": [
+    "macbook",
+    "ibook",
+    "naprawa",
+    "retro"
+   ]
+  },
+  {
+   "start_seconds": 500,
+   "title": "Mówienie na głos o wyłączonym żelazku",
+   "summary_1_sentence": "Rada, by głośno potwierdzać wykonane czynności, prowadzi do żartów o zamykaniu auta i mieszkania oraz do ironicznej instrukcji prasowania.",
+   "tags": [
+    "pamięć",
+    "żelazko",
+    "nawyki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 586,
+   "title": "Maile o BeReal",
+   "summary_1_sentence": "Widzowie tłumaczą, że BeReal podoba się brakiem filtrów, lajków i influencerów, a Włodek porównuje go do Facebooka z 2010 roku.",
+   "tags": [
+    "bereal",
+    "social media",
+    "instagram",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Dlaczego ludzie używają Linuxa",
+   "summary_1_sentence": "Michał w mailu wylicza powody używania Linuxa: darmowość, serwery, narzędzia bezpieczeństwa, smart home i niechęć do śledzenia.",
+   "tags": [
+    "linux",
+    "maile",
+    "systemy",
+    "windows"
+   ]
+  },
+  {
+   "start_seconds": 874,
+   "title": "Pozdrowienia dla zespołu Hamulec",
+   "summary_1_sentence": "Karol poleca młody polski zespół Hamulec, jego merch i pozdrawia muzyków z imienia.",
+   "tags": [
+    "hamulec",
+    "muzyka",
+    "merch",
+    "pozdrowienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Kuźniar",
+  "Jordan Peterson",
+  "Jurek",
+  "Krzysiek",
+  "Michał",
+  "Karolina",
+  "Mikołaj Karolewski",
+  "Filip Karolewski",
+  "Kacper Sobczyk",
+  "Adrian Osowski"
+ ],
+ "running_jokes": [
+  "„Jarosław Kuźniar style” przy toaletach dla niepełnosprawnych",
+  "Jordan Peterson i ścielenie łóżka",
+  "Facebook jako bomerski",
+  "żarty o odwracaniu procentów i kalkulatorze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Jest jak na lotniskach korzystanie z toalet dla osób z niepełną sprawnością, bo one są zawsze wolne."
+  },
+  {
+   "start_seconds": 395,
+   "text": "Odłóż na miejsce, a nie odkładaj po prostu."
+  },
+  {
+   "start_seconds": 700,
+   "text": "Instastory jest już boomerskie, a Facebook jest bomerski w [ __ ]."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "IxkcLCRgZ0c",
+ "title": "Nowy wymiar słuchania muzyki na siłowni",
+ "date": "2026-01-22",
+ "duration": 874,
+ "summary": "Prowadzący zaczynają od żartów o zimnie i alkoholu, po czym Karol streszcza badanie o zespole autobrowarniczym, w którym bakterie jelitowe produkują alkohol. Włodek opowiada o nowej technologii monitorów Nvidia G-Sync Pulsar, która ma zmniejszać rozmazanie ruchu, a na koniec prezentuje Karolowi przenośny wzmacniacz z przetwornikiem DAC (Chord Mojo 2) podpięty do telefonu i słuchawek. Odcinek kończy spór o to, czy taki sprzęt faktycznie gra aż tak dobrze.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Zimno i pytanie o alkohol",
+   "summary_1_sentence": "Wstęp o tym, co jest okej przy zimnie, i zapowiedź odpowiedzi, czy Włodek pije alkohol.",
+   "tags": [
+    "wstęp",
+    "zimno",
+    "alkohol",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 63,
+   "title": "Zespół autobrowarniczy (ABS)",
+   "summary_1_sentence": "Karol streszcza badanie z Nature Microbiology o bakteriach jelitowych, które wytwarzają alkohol u osób niepijących, i o leczeniu przeszczepem kału.",
+   "tags": [
+    "nauka",
+    "bakterie",
+    "alkohol",
+    "zdrowie",
+    "przeszczep kału"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Nvidia G-Sync Pulsar",
+   "summary_1_sentence": "Włodek ekscytuje się monitorami z technologią imitującą działanie CRT, która ma ograniczać rozmazanie obrazu w ruchu.",
+   "tags": [
+    "technologia",
+    "nvidia",
+    "monitory",
+    "gaming",
+    "crt"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Mojo 2 i DAC w praktyce",
+   "summary_1_sentence": "Włodek pokazuje Karolowi przenośny DAC podpięty do telefonu, jego funkcje, kolorowe diody głośności i equalizer DSP.",
+   "tags": [
+    "audio",
+    "dac",
+    "słuchawki",
+    "sprzęt",
+    "mojo 2"
+   ]
+  },
+  {
+   "start_seconds": 774,
+   "title": "Czy DAC naprawdę robi różnicę",
+   "summary_1_sentence": "Karol jest sceptyczny wobec jakości dźwięku, a Włodek tłumaczy, że różnica jest większa na dużych, trudnych do napędzenia słuchawkach.",
+   "tags": [
+    "audio",
+    "opinie",
+    "słuchawki",
+    "dyskusja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Maciek"
+ ],
+ "running_jokes": [
+  "Obiecane jedno zdanie, które okazuje się wielokrotnie złożone",
+  "Wzajemne zachęcanie do przeszczepu kału",
+  "Turkusowy kolor jako opis głośności",
+  "Precyzyjna 40-stka dla zdrowotności"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 193,
+   "text": "Nie 20, nie 50-tkę, 40-tkę. Tak bardzo precyzyjnie to powiedziałem."
+  },
+  {
+   "start_seconds": 246,
+   "text": "Bardzo panu dziękuję za te garść bezcennych informacji."
+  },
+  {
+   "start_seconds": 673,
+   "text": "Stary, no nikt mi lepiej nie opisuje głośności niż turkusowy."
+  }
+ ]
+}

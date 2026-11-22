@@ -1,0 +1,95 @@
+{
+ "id": "E3bGyqWzA1s",
+ "title": "Kim jest Leszek Włodarski z Łęcznej? - Lekko Stronniczy #1008",
+ "date": "2019-08-14",
+ "duration": 526,
+ "summary": "Prowadzący parodiują lokalną telewizję i opisują historię burmistrza, który wskoczył do nowo wyremontowanego basenu. Rozmawiają o sanepidzie, kampanii wyborczej i uroku małych miejscowości. Odcinek kończy piosenka dla burmistrza.",
+ "topics": [
+  {
+   "start_seconds": 31,
+   "title": "Parodia lokalnej telewizji",
+   "summary_1_sentence": "Wstęp o wydarzeniu w gminie w stylu małej telewizji.",
+   "tags": [
+    "parodia",
+    "gmina",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 90,
+   "title": "Burmistrz i modernizacja basenu",
+   "summary_1_sentence": "Uroczyste otwarcie basenu i zaproszenie mieszkańców przez burmistrza Leszka.",
+   "tags": [
+    "basen",
+    "burmistrz",
+    "łęczna"
+   ]
+  },
+  {
+   "start_seconds": 167,
+   "title": "Kampania i film z burmistrzem",
+   "summary_1_sentence": "Żartobliwe pomysły na film o otwarciu basenu i kampanię reklamową.",
+   "tags": [
+    "kampania",
+    "film",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Sanepid po skoku burmistrza",
+   "summary_1_sentence": "Dyrektor szkoły zgłosił do sanepidu podejrzenie, że skok mógł pogorszyć jakość wody.",
+   "tags": [
+    "sanepid",
+    "woda",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Polityka i małe miejscowości",
+   "summary_1_sentence": "Rozmowa o tym, czy burmistrz robił to dla wyborów, i o sympatii do małych miast.",
+   "tags": [
+    "wybory",
+    "małe miasta",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 381,
+   "title": "Kampania burmistrza",
+   "summary_1_sentence": "Prowadzący żartują o kolejnych kadencjach i kandydacie Włodku Markowiczu.",
+   "tags": [
+    "kampania",
+    "kadencja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 461,
+   "title": "Piosenka dla pana Leszka",
+   "summary_1_sentence": "Piosenka pochwalna ku czci burmistrza, nawiązująca do filmu Miś.",
+   "tags": [
+    "piosenka",
+    "burmistrz",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Leszek Włodarski",
+  "Włodek Markowicz",
+  "Żebrowski",
+  "Zamachowski"
+ ],
+ "running_jokes": [
+  "Skok burmistrza do basenu",
+  "Dyskusja o chlorze i sanepidzie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 461,
+   "text": "Panie burmistrzu, za dokonania twe."
+  }
+ ]
+}

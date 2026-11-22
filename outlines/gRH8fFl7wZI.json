@@ -1,0 +1,82 @@
+{
+ "id": "gRH8fFl7wZI",
+ "title": "Dziwna Francja - LS #468",
+ "date": "2012-12-12",
+ "duration": 354,
+ "summary": "Dzień rasowego YouTubera: reklamy, serie na kanale i żarty o tym, że Wałbrzych nie jest częścią Polski. Prowadzący omawiają wynik głosowania na Facebooku, tańczącą kobietę na krakowskiej kładce i spór o białą Miss Francji.",
+ "topics": [
+  {
+   "start_seconds": 15,
+   "title": "Dzień rasowego YouTubera",
+   "summary_1_sentence": "Prowadzący opowiadają o reklamach i nowej serii o aplikacjach na Windows Phone.",
+   "tags": [
+    "youtube",
+    "reklamy",
+    "windows phone",
+    "kanał"
+   ]
+  },
+  {
+   "start_seconds": 66,
+   "title": "Facebook wygrał głosowanie",
+   "summary_1_sentence": "Ironiczne pretensje do widzów o niezagłosowanie i wzmianka o fotografie pozywającym Facebooka.",
+   "tags": [
+    "facebook",
+    "głosowanie",
+    "prawo autorskie"
+   ]
+  },
+  {
+   "start_seconds": 117,
+   "title": "Kraków i kładka",
+   "summary_1_sentence": "Pochwała Krakowa jako miasta młodych i historia kobiety, która tańczyła i zrzucała ubrania na kładce przed południem.",
+   "tags": [
+    "kraków",
+    "straż miejska",
+    "absurdy",
+    "kładka"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Miss Francji",
+   "summary_1_sentence": "Kontrowersje wokół wyboru białej Miss Francji i stereotypy o miss.",
+   "tags": [
+    "miss",
+    "francja",
+    "rasa",
+    "stereotypy"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Plany na wieczór i 12.12.12",
+   "summary_1_sentence": "Krótka rozmowa o dacie 12.12.12 i planach na wieczór.",
+   "tags": [
+    "12.12.12",
+    "wieczór",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Justin Bieber",
+  "Marine Le Pen",
+  "Jarosław Kuźniar",
+  "Grzegorz Turnau",
+  "Marek Grechuta",
+  "Doda"
+ ],
+ "running_jokes": [
+  "Czy Wałbrzych jest jeszcze częścią Polski",
+  "Zbieranie głosów przeciw Facebookowi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 117,
+   "text": "Kraków rozumie potrzeby młodych ludzi."
+  }
+ ]
+}

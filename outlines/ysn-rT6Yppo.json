@@ -1,0 +1,107 @@
+{
+ "id": "ysn-rT6Yppo",
+ "title": "Zbity ekran telefonu",
+ "date": "2023-10-31",
+ "duration": 750,
+ "summary": "Odcinek nagrany w NOSPR zaczyna się od żartów o stłuczonym ekranie telefonu, a potem prowadzący oglądają filmiki o Patricku Texasie i jego dziwnym bio. Dalej komentują pomysł Szymona Hołowni o ograniczeniu prac domowych i dyskutują o szkole, pracy w grupach i matematyce.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Stłuczona szybka telefonu",
+   "summary_1_sentence": "Włodek ma pękniętą szybkę, co staje się motywem całego odcinka.",
+   "tags": [
+    "telefon",
+    "szybka",
+    "żarty",
+    "iPhone"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Dedykacja utworu i Bytom",
+   "summary_1_sentence": "Karol dedykuje utwór wspomnieniom z dzieciństwa i opowiada o przejeździe z Bytomia do Katowic.",
+   "tags": [
+    "muzyka",
+    "Bytom",
+    "Katowice",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Kanał o Patricku Texasie",
+   "summary_1_sentence": "Oglądają filmiki z kanału związanego z Patrickiem Texasem i jego pokazem luksusu.",
+   "tags": [
+    "Patrick Texas",
+    "TikTok",
+    "YouTube",
+    "luksus"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "iMac, infakt i Rolex",
+   "summary_1_sentence": "Wspominają prezent w postaci iMaca, który pojawił się w reklamie infaktu.",
+   "tags": [
+    "iMac",
+    "infakt",
+    "prezent",
+    "Rolex"
+   ]
+  },
+  {
+   "start_seconds": 222,
+   "title": "Bio Patricka na Tindera",
+   "summary_1_sentence": "Czytają jego przechwałki w biografii i żartują o pisaniu własnego opisu.",
+   "tags": [
+    "bio",
+    "Tinder",
+    "przechwałki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 455,
+   "title": "Prace domowe wg Hołowni",
+   "summary_1_sentence": "Rozmawiają o zniesieniu prac domowych, odchudzeniu podstawy programowej i wspomnieniach ze szkoły.",
+   "tags": [
+    "Hołownia",
+    "szkoła",
+    "prace domowe",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Praca w grupach i matematyka",
+   "summary_1_sentence": "Omawiają badania o uczniach, pracy grupowej i negatywnym nastawieniu do matmy.",
+   "tags": [
+    "matematyka",
+    "szkoła",
+    "grupy",
+    "badania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Patrick Texas",
+  "Szymon Hołownia",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "stłuczony iPhone",
+  "NOSPR jako miejsce nagrań",
+  "Ja też nie wiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 272,
+   "text": "To jest idealne bio na Tindera."
+  },
+  {
+   "start_seconds": 716,
+   "text": "Jak będzie ci kiedyś smutno, Karol, to pomyśl sobie, że masz stłuczonego iPhona."
+  }
+ ]
+}

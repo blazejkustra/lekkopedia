@@ -1,0 +1,126 @@
+{
+ "id": "Rslz6_2yyYg",
+ "title": "Kuba Klawiter jest bohaterem - Lekko Stronniczy #1338",
+ "date": "2020-11-18",
+ "duration": 743,
+ "summary": "Chory Włodek i Karol zaczynają od przeziębienia, a potem komentują motywacyjne rady Mateusza Grzesiaka z Facebooka. Chwalą Kubę Klawitera za rzetelne wyjaśnienie historii dymiącego Xboxa i odpowiadają na pytania widzów o parowanie okularów. W wątku końcowym wracają do Grzesiaka, doktoratu i wizualizacji Michaela Phelpsa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przeziębienie i obawa o koronawirusa",
+   "summary_1_sentence": "Żartobliwa rozmowa o przeziębieniu, męskości i tym, kto poprowadzi program, jeśli Włodek umrze.",
+   "tags": [
+    "przeziębienie",
+    "koronawirus",
+    "intro",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Rady Mateusza Grzesiaka",
+   "summary_1_sentence": "Czytają listę motywacyjnych porad z Facebooka, wskazując ich losowość i wtrącając Dziennik Ustaw.",
+   "tags": [
+    "Grzesiak",
+    "motywacja",
+    "Facebook",
+    "cenzura"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Anegdota z Brazylii",
+   "summary_1_sentence": "Karol opowiada o spotkaniu na imprezie i historii o prawie-porwaniu w Brazylii.",
+   "tags": [
+    "Brazylia",
+    "anegdota",
+    "impreza",
+    "porwanie"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Arduino, Raspberry Pi i Burzum",
+   "summary_1_sentence": "Sprostowania po poprzednim odcinku: różnica między Arduino a Raspberry Pi oraz fakty o wokaliście Burzum.",
+   "tags": [
+    "Arduino",
+    "Raspberry Pi",
+    "Burzum",
+    "sprostowania"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Kuba Klawiter i dymiący Xbox",
+   "summary_1_sentence": "Chwalą Kubę Klawitera, który skontaktował się z autorem sprawy i pokazał, że historia z dymiącą konsolą nie była fałszywa.",
+   "tags": [
+    "Kuba Klawiter",
+    "Xbox",
+    "fake news",
+    "dziennikarstwo"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Parowanie okularów",
+   "summary_1_sentence": "Czytają porady widzów o piance do golenia i preparatach anti-fog na parujące okulary.",
+   "tags": [
+    "okulary",
+    "maseczki",
+    "porady",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Doktor Grzesiak i wizualizacja Phelpsa",
+   "summary_1_sentence": "Rozmawiają o tytule doktora Grzesiaka i o tym, że wizualizacja ma sens w sporcie, na przykładzie Michaela Phelpsa.",
+   "tags": [
+    "Grzesiak",
+    "Phelps",
+    "wizualizacja",
+    "doktorat"
+   ]
+  },
+  {
+   "start_seconds": 718,
+   "title": "Zakończenie tygodnia",
+   "summary_1_sentence": "Zbliżające się pożegnanie z hasłem, żeby się nie bać i dbać o psychikę.",
+   "tags": [
+    "zakończenie",
+    "psychika",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz Grzesiak",
+  "Józef Piłsudski",
+  "Kuba Klawiter",
+  "Michael Phelps",
+  "Maksymilian",
+  "Carlos"
+ ],
+ "running_jokes": [
+  "Nie bój się",
+  "Czytanie Dziennika Ustaw",
+  "Ściskam Mat",
+  "Rady Grzesiaka jako reklama"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 187,
+   "text": "Ktoś się boi, ma jakiś lęk, nawet uogólniony, a ty mówisz: nie bój się."
+  },
+  {
+   "start_seconds": 455,
+   "text": "Brawo Kuba."
+  },
+  {
+   "start_seconds": 718,
+   "text": "Nie bójcie się i dbajcie o swoją psychikę."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "qRUfpLaRJcc",
+ "title": "Der Spiegel atakuje Polskę. Mamy tego dość - Lekko Stronniczy 1404",
+ "date": "2021-02-18",
+ "duration": 974,
+ "summary": "Czwartkowy odcinek zapowiadany jako poważny, z muzycznym podkładem Bobby'ego McFerrina. Prowadzący komentują wypowiedź niemieckiego dziennikarza z Der Spiegel i reakcje polskich mediów, żartują z gali Marcina Najmana, tureckiego pracownika, który chciał zabić szefa, oraz z otruć politycznych, a na koniec wracają do jazzu i Milesa Davisa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Rymowanka i zapowiedź poważnego czwartku",
+   "summary_1_sentence": "Prowadzący otwierają odcinek rymowanką, zapowiadają czwartkowy poważny temat i rozmowę o polityce przy piosence w tle.",
+   "tags": [
+    "wstęp",
+    "polityka",
+    "gowin",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Dekielek i pijany montażysta",
+   "summary_1_sentence": "Gag o dekielku i żartobliwa wiadomość o zatrzymaniu pijanego montażysty programu Adama.",
+   "tags": [
+    "dekielek",
+    "montażysta",
+    "żart",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Der Spiegel i dotacje z Unii",
+   "summary_1_sentence": "Omówienie wypowiedzi niemieckiego dziennikarza o powiązaniu dotacji unijnych z sytuacją polityczną w Polsce i sarkastyczne komentarze do niej.",
+   "tags": [
+    "der spiegel",
+    "unia europejska",
+    "media",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Reakcje polskich mediów i Najman",
+   "summary_1_sentence": "Parodia oburzenia polskich komentatorów na niemieckie media, a potem żart o trollowaniu przez Marcina Najmana.",
+   "tags": [
+    "media",
+    "parodia",
+    "najman",
+    "komentatorzy"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Gala MMA i koniec kariery Najmana",
+   "summary_1_sentence": "Komentarz do przegranej walki Marcina Najmana na jego własnej gali i do jego słów o zakończeniu kariery.",
+   "tags": [
+    "mma",
+    "najman",
+    "gala",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Pracownik salonu i ślina chorego na COVID",
+   "summary_1_sentence": "Historia tureckiego pracownika salonu samochodowego, który miał poczęstować szefa napojem ze śliną chorego na COVID-19, i żarty o skuteczności takiego planu.",
+   "tags": [
+    "turcja",
+    "covid",
+    "zabójstwo",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 639,
+   "title": "Jak skuteczniej otruć kogoś",
+   "summary_1_sentence": "Rozmowa o bardziej wyrafinowanych truciznach, z odniesieniami do Nawalnego, Juszczenki i Putina.",
+   "tags": [
+    "nawalny",
+    "nowiczok",
+    "putin",
+    "trucizny"
+   ]
+  },
+  {
+   "start_seconds": 802,
+   "title": "Jazz i Miles Davis",
+   "summary_1_sentence": "Dyskusja o tym, co jest jazzem, z odwołaniami do płyt Milesa Davisa, i podsumowanie odcinka.",
+   "tags": [
+    "jazz",
+    "miles davis",
+    "muzyka",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Gowin",
+  "Bobby McFerrin",
+  "Martin Naumann",
+  "Jacek Sasin",
+  "Marcin Najman",
+  "Aleksiej Nawalny",
+  "Wiktor Juszczenko",
+  "Władimir Putin",
+  "Miles Davis"
+ ],
+ "running_jokes": [
+  "Dekielek i pozdrowienia dla pana Dariusza",
+  "Pijany montażysta Adam",
+  "Ani mnie to grzeje, ani ziębi, jak podaje...",
+  "Czwartek jako dzień poważnych tematów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Czwartek stał się w Lekko Stronniczym już od jakiegoś czasu dniem poważnego tematu społecznego."
+  },
+  {
+   "start_seconds": 506,
+   "text": "Jak zabić szefa? Mam nadzieję, że nikt z was nie ma takich planów."
+  }
+ ]
+}

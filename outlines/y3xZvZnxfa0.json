@@ -1,0 +1,101 @@
+{
+ "id": "y3xZvZnxfa0",
+ "title": "Kotarski Podsiadło Podcast, albo Podsiadło Kotarski Podcast WRÓCIŁ",
+ "date": "2023-11-13",
+ "duration": 851,
+ "summary": "Odcinek zaczyna się od żartobliwej rozmowy o podcaście Podsiadło Kotarski i o tym, że goście powinni mieć pretekst do spotkania. Prowadzący opowiadają o Mike Tysonie, który kupił gołębie w Polsce, i o spadku sprawności dzieci. Na koniec jest reklama Book Beat i podziękowania za wpłaty widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Podsiadło Kotarski Podcast",
+   "summary_1_sentence": "Żartują z powrotu podcastu Podsiadło Kotarski i z porad o tematach do rozmów.",
+   "tags": [
+    "podcast",
+    "podsiadło",
+    "kotarski",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Reklama Book Beat",
+   "summary_1_sentence": "Zachęcają do aplikacji z audiobookami, wspominając biografię Elona Muska i Chłopów, oraz podają kod ze zniżką.",
+   "tags": [
+    "reklama",
+    "audiobooki",
+    "book beat",
+    "elon musk"
+   ]
+  },
+  {
+   "start_seconds": 395,
+   "title": "Mike Tyson i gołębie",
+   "summary_1_sentence": "Opowiadają o wizycie Mike'a Tysona w Polsce, zakupie stu gołębi i historii o tym, jak gołębie zapoczątkowały jego karierę.",
+   "tags": [
+    "mike tyson",
+    "gołębie",
+    "malik montana",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Dziwny gołąb i Balenciaga",
+   "summary_1_sentence": "Oglądają dziwne wideo z gołębiem i śmieją się z jego wyglądu.",
+   "tags": [
+    "gołąb",
+    "wideo",
+    "dziwne",
+    "balenciaga"
+   ]
+  },
+  {
+   "start_seconds": 643,
+   "title": "Dzieci nie potrafią zrobić przewrotu",
+   "summary_1_sentence": "Omawiają badania pokazujące, że większość uczniów nie umie wykonać przewrotu w przód ani skakać przez skakankę.",
+   "tags": [
+    "dzieci",
+    "sprawność",
+    "szkoła",
+    "wf"
+   ]
+  },
+  {
+   "start_seconds": 720,
+   "title": "Darowizny i podziękowania",
+   "summary_1_sentence": "Czytają imiona darczyńców, dziękują za wpłaty i żartują o wydawaniu ich na luksusy.",
+   "tags": [
+    "darowizny",
+    "widzowie",
+    "podziękowania",
+    "wpłaty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dawid Podsiadło",
+  "Kotarski",
+  "Mike Tyson",
+  "Malik Montana",
+  "Walter Isaacson",
+  "Elon Musk",
+  "Marek Walczak",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Dawid Podsiadło ma się nas bać",
+  "Podcast, który wraca na osiem odcinków i znów znika na pół roku",
+  "Prośby o pieniądze na miesięczne utrzymanie programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 447,
+   "text": "Gdyby nie gołębie, to Mike Tyson być może nie byłby pięściarzem."
+  },
+  {
+   "start_seconds": 720,
+   "text": "Dowiedzieliśmy się, że Dawid Podsiadło nie przyjdzie, bo go przytłacza swoją osobowością."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "t1TBNOV9ZbI",
+ "title": "Kto pracuje na Służewcu? - LS #292",
+ "date": "2012-04-10",
+ "duration": 363,
+ "summary": "Wtorkowy odcinek zaczyna się od obżarstwa i grupy na Facebooku, a potem schodzi na dog walking, czyli wyprowadzanie cudzych psów. Prowadzący omawiają też brak miejsc parkingowych na warszawskim Służewcu i polecają książkę Houellebecqa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wtorek obżarstwa",
+   "summary_1_sentence": "Prowadzący żartują o brzuchach, spodniach i starej grze.",
+   "tags": [
+    "intro",
+    "obżarstwo",
+    "gra"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Grupa na Facebooku",
+   "summary_1_sentence": "Krótka scenka z grupą fanów i poprawianiem włosów.",
+   "tags": [
+    "facebook",
+    "włosy",
+    "scenka"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Dog walking",
+   "summary_1_sentence": "Rozmowa o nowym fachu wyprowadzania psów i wspomnienia o psie Soni.",
+   "tags": [
+    "dog walking",
+    "psy",
+    "sonia",
+    "zawód"
+   ]
+  },
+  {
+   "start_seconds": 150,
+   "title": "Włodek i wywiad dla gali",
+   "summary_1_sentence": "Włodek parodiuje gwiazdę wyznającą, że przez lata pisał na tablicy, że nie lubi Karola.",
+   "tags": [
+    "parodia",
+    "karol",
+    "wyznanie"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Parkingi na Służewcu",
+   "summary_1_sentence": "Biurowa dzielnica Warszawy ma za mało miejsc parkingowych i słabą komunikację.",
+   "tags": [
+    "służewiec",
+    "parking",
+    "warszawa",
+    "biurowce"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Aplikacja Find My Car",
+   "summary_1_sentence": "Opisują aplikację prowadzącą do zaparkowanego samochodu i żartują o zaginionych autach.",
+   "tags": [
+    "find my car",
+    "aplikacja",
+    "samochód"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Ruczaj w Krakowie",
+   "summary_1_sentence": "Podobny problem komunikacyjny dotyczy krakowskiego Ruczaju.",
+   "tags": [
+    "ruczaj",
+    "kraków",
+    "korki"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Konkurs i polecana książka",
+   "summary_1_sentence": "Zapraszają do konkursu i polecają nową książkę Houellebecqa, drogą jak na swoją grubość.",
+   "tags": [
+    "konkurs",
+    "książka",
+    "houellebecq",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sonia",
+  "Monika",
+  "Michel Houellebecq"
+ ],
+ "running_jokes": [
+  "Przerywane ej, ej, ej",
+  "Moniczka i tablica",
+  "Karol jako dog walker"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 75,
+   "text": "Polubiłem tego psa. Pies polubił mnie i sprzątałem kupy jego."
+  },
+  {
+   "start_seconds": 338,
+   "text": "Kupiłem najnowszą książkę Michela Houellebecqa, jest cholernie droga."
+  }
+ ]
+}

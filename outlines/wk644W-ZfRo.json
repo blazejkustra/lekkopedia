@@ -1,0 +1,127 @@
+{
+ "id": "wk644W-ZfRo",
+ "title": "Wesele widziane od drugiej strony",
+ "date": "2026-10-22",
+ "duration": 1041,
+ "summary": "Karol i Włodek zaczynają od kontrowersji wokół słów Magdy Mołek o niesłuchaniu podcastów oraz od sponsorowanego (a może niepodpisanego) artykułu o Samsungu i PKO BP. Dalej mowa o włamaniu do lodówek w Intermarché, wyspach Trobrianda i zamawianiu iPhone'a duo. Odcinek kończy się oglądaniem filmów z pracy ekip weselnych, nowym układem foteli w samolotach i żartami o kupnie całego kanału.",
+ "topics": [
+  {
+   "start_seconds": 29,
+   "title": "Magda Mołek i podcasty",
+   "summary_1_sentence": "Prowadzący komentują doniesienia Plejady o tym, że Magda Mołek nie słucha podcastów, i bronią jej odpowiedzi.",
+   "tags": [
+    "magda mołek",
+    "podcasty",
+    "blastcast",
+    "plejada",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Spider's Web, Samsung i PKO BP",
+   "summary_1_sentence": "Karol czyta artykuł o preinstalowanej aplikacji banku na telefonach Samsunga i sprawdza, czy ma oznaczenie materiału reklamowego.",
+   "tags": [
+    "dziennikarstwo",
+    "reklama",
+    "samsung",
+    "pko bp",
+    "seo"
+   ]
+  },
+  {
+   "start_seconds": 393,
+   "title": "Hakerzy i lodówki w Intermarché",
+   "summary_1_sentence": "Rozmowa o ataku hakerskim na lodówki w francuskich sklepach i o reakcjach internetu na takie newsy.",
+   "tags": [
+    "hakerzy",
+    "francja",
+    "newsy",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 446,
+   "title": "Malinowski i wyspy Trobrianda",
+   "summary_1_sentence": "Karol opowiada o rytuale kula z wysp Trobrianda i o pierwotnych systemach wymiany towaru za towar.",
+   "tags": [
+    "antropologia",
+    "malinowski",
+    "trobriandy",
+    "wymiana"
+   ]
+  },
+  {
+   "start_seconds": 524,
+   "title": "Zamawianie iPhone'a duo",
+   "summary_1_sentence": "Włodek namawia Karola na zakup iPhone'a duo, żeby móc go potem podotykać, a Karol zastanawia się, na co mógłby go wymienić.",
+   "tags": [
+    "iphone",
+    "apple",
+    "zakupy",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 601,
+   "title": "Wesele widziane od drugiej strony",
+   "summary_1_sentence": "Oglądają film o ekipach weselnych z pięcioma źródłami dźwięku i kilkunastoma aparatami oraz zastanawiają się, czy sami mogliby filmować wesela.",
+   "tags": [
+    "wesele",
+    "fotograf",
+    "sprzęt",
+    "dźwięk",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 815,
+   "title": "Nowy układ foteli w samolotach",
+   "summary_1_sentence": "Omawiają pomysł zagęszczenia pasażerów w samolotach bez schowków na bagaż oraz wspominają loty tanimi liniami.",
+   "tags": [
+    "samoloty",
+    "podróże",
+    "airbus",
+    "linie lotnicze"
+   ]
+  },
+  {
+   "start_seconds": 998,
+   "title": "Żarty o kupnie kanału",
+   "summary_1_sentence": "Prowadzący żartują, że ktoś mógłby kupić ich kanał jako złom YouTube'a, i wspominają o wizji ery AI.",
+   "tags": [
+    "youtube",
+    "kanał",
+    "ai",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Magda Mołek",
+  "Bronisław Malinowski",
+  "Steve Jobs",
+  "Kuba Wojewódzki",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Włodek namawia Karola na zamówienie iPhone'a duo",
+  "Modlitwa do Steve'a Jobsa zamiast różańca",
+  "Wyspy Trobrianda jako ulubiona anegdota",
+  "Przerywnik „ale się kochają” na początku i końcu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 186,
+   "text": "Moim zdaniem to jest jednostka chorobowa wtedy. Więc totalnie plus jeden do Magdy i nie ma żadnej kontrowersji."
+  },
+  {
+   "start_seconds": 398,
+   "text": "Chłop snu zamiast paciorka różańca odmawia modlitwę do Steva Jobsa."
+  },
+  {
+   "start_seconds": 998,
+   "text": "Kupujemy tanio kanały, płacimy za nie cokolwiek jeszcze są warte i japa."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "1ySKrTZ65zk",
+ "title": "Jedzenie frytek nago - Lekko Stronniczy #1334",
+ "date": "2020-11-12",
+ "duration": 859,
+ "summary": "Panowie rozmawiają o drugiej fali pandemii, a następnie opowiadają o radnym, który zapomniał o włączonej kamerce podczas zdalnych obrad i jadł frytki. Wątki uzupełniają zdalna nauka, uczelnia produkująca olej kokosowy oraz film widza Dominika z zegarami Passata sterowanymi przez Arduino. Na koniec Karol w roli motywatora prosi Włodka o przelew 10 tysięcy złotych.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Druga fala pandemii",
+   "summary_1_sentence": "Pytają, jak sobie radzą z drugą falą i zmęczeniem, a Włodek mówi o smutku z powodu chorób znajomych rodziców.",
+   "tags": [
+    "pandemia",
+    "nastrój",
+    "koronawirus"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Żart i reklama programu",
+   "summary_1_sentence": "Włodek i Karol opowiadają dowcip i zachęcają do łapki w górę.",
+   "tags": [
+    "żarty",
+    "baba do lekarza",
+    "intro",
+    "łapka w górę"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Radny jedzący frytki na sesji online",
+   "summary_1_sentence": "Radny z powiatu zapomniał, że ma włączoną kamerę, i jadł frytki podczas obrad.",
+   "tags": [
+    "radny",
+    "frytki",
+    "zdalne obrady",
+    "kamerka"
+   ]
+  },
+  {
+   "start_seconds": 354,
+   "title": "Zdalne lekcje i obrady",
+   "summary_1_sentence": "Rozmawiają o lekcjach online, radnym w łóżku i senatorze wołanym przez syna.",
+   "tags": [
+    "lekcje zdalne",
+    "nauka",
+    "kamerki",
+    "senator"
+   ]
+  },
+  {
+   "start_seconds": 439,
+   "title": "Bali i program randkowy",
+   "summary_1_sentence": "Rozmawiają o uczestnikach programu nagranego na Bali i o nagrodach w takim show.",
+   "tags": [
+    "reality show",
+    "Bali",
+    "telewizja",
+    "nagrody"
+   ]
+  },
+  {
+   "start_seconds": 511,
+   "title": "Uczelnia produkująca olej kokosowy",
+   "summary_1_sentence": "Akademia sprzedaje olej kokosowy i kosmetyki, a zyski trafiają do uczelni, co skłania do żartów o zapłacie towarem.",
+   "tags": [
+    "uczelnia",
+    "olej kokosowy",
+    "przedsiębiorczość",
+    "czesne"
+   ]
+  },
+  {
+   "start_seconds": 627,
+   "title": "Zegary Passata i Arduino",
+   "summary_1_sentence": "Widz Dominik pokazuje zegary z Passata B5 sterowane Arduino jako symulator gry, a prowadzący chwalą jego projekt.",
+   "tags": [
+    "Arduino",
+    "Passat",
+    "widzowie",
+    "projekt"
+   ]
+  },
+  {
+   "start_seconds": 763,
+   "title": "Skecz: motywator i 10 tysięcy złotych",
+   "summary_1_sentence": "Karol wciela się w coacha i przekonuje Włodka, żeby przelał mu 10 tysięcy złotych na przyszłość.",
+   "tags": [
+    "skecz",
+    "motywacja",
+    "pieniądze",
+    "Karol"
+   ]
+  },
+  {
+   "start_seconds": 817,
+   "title": "Zakończenie tygodnia",
+   "summary_1_sentence": "Plan na piątek to chipsy i Netflix, a prowadzący żegnają się z widzami.",
+   "tags": [
+    "piątek",
+    "netflix",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dominik"
+ ],
+ "running_jokes": [
+  "Baba przychodzi do lekarza",
+  "Prawo przyciągania i wiara w sukces programu",
+  "Paczka chipsów i Netflix w piątek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 763,
+   "text": "Wystarczy, że przelejesz mi na konto w tej chwili 10 tysięcy złotych."
+  },
+  {
+   "start_seconds": 719,
+   "text": "Brawo, to jest właśnie człowiek, jakich potrzebujemy w Polsce."
+  },
+  {
+   "start_seconds": 817,
+   "text": "Jutro jedyne, co nas czeka, to paczka chipsów i pewnie Netflix."
+  }
+ ]
+}

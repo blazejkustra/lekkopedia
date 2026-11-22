@@ -1,0 +1,139 @@
+{
+ "id": "xD6CfNcRBKw",
+ "title": "Nadszedł dzień dzisiejszy",
+ "date": "2025-09-15",
+ "duration": 823,
+ "summary": "Prowadzący ogłaszają start Patronite i kłócą się, czy plansza z patronami ma być na początku, czy na końcu odcinka. Potem rozmowa dryfuje przez pogodę, bilety w Warszawie, gust muzyczny i rozmowy o poważnych znajomych. Dalej pojawiają się nowe iPhone'y i AirPodsy, ataki dronów na Polskę oraz plany wyjazdu do Japonii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Start Patronite",
+   "summary_1_sentence": "Prowadzący ogłaszają uruchomienie Patronite i spierają się, kto pierwszy wpadł na ten pomysł.",
+   "tags": [
+    "patronite",
+    "wsparcie",
+    "premiera",
+    "historia programu"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Plansza z patronami na początku czy na końcu",
+   "summary_1_sentence": "Kłócą się, czy plansza z patronami ma pojawiać się na początku odcinka, jako wyraz szacunku, czy na końcu.",
+   "tags": [
+    "patroni",
+    "plansza",
+    "montaż",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Spodenki, pogoda i bilet w Warszawie",
+   "summary_1_sentence": "Żartują ze zdjęcia Karola w spodenkach, chłodu w pokoju oraz ceny biletu na tramwaj w Warszawie.",
+   "tags": [
+    "pogoda",
+    "warszawa",
+    "tramwaj",
+    "bilet"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Gust muzyczny i Spotify",
+   "summary_1_sentence": "Rozmawiają o zmianie gustu muzycznego Karola i o tym, że Spotify wprowadza jakość lossless.",
+   "tags": [
+    "muzyka",
+    "spotify",
+    "gust",
+    "streaming"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Program o waleniu konia w pracy i powaga",
+   "summary_1_sentence": "Karol i Włodek spierają się o to, czy w pracy trzeba udawać powagę, i cytują podział na żarty w wąskim gronie i przy innych.",
+   "tags": [
+    "powaga",
+    "praca",
+    "standup",
+    "humor",
+    "corpo"
+   ]
+  },
+  {
+   "start_seconds": 470,
+   "title": "Zaćmienie, koncerty i nowe iPhone'y",
+   "summary_1_sentence": "Rozmowa przechodzi przez koncerty w Warszawie, nowe iPhone'y i funkcje AirPodsów z tłumaczeniem na żywo.",
+   "tags": [
+    "apple",
+    "iphone",
+    "airpods",
+    "koncert"
+   ]
+  },
+  {
+   "start_seconds": 602,
+   "title": "Poranne rytuały w toalecie",
+   "summary_1_sentence": "Żartobliwe wymiany o odchrząkiwaniu w toalecie i planach nagrywek w domu Włodka.",
+   "tags": [
+    "toaleta",
+    "poranek",
+    "żarty",
+    "dom"
+   ]
+  },
+  {
+   "start_seconds": 654,
+   "title": "Ataki dronów i bilety do muzeum Ghibli",
+   "summary_1_sentence": "Włodek opowiada o nocnym wstawaniu po bilety do muzeum Ghibli, gdy do Polski wleciały drony.",
+   "tags": [
+    "drony",
+    "japonia",
+    "ghibli",
+    "bilety",
+    "wojna"
+   ]
+  },
+  {
+   "start_seconds": 733,
+   "title": "Mail od Weroniki i wyjazd do Japonii",
+   "summary_1_sentence": "Czytają mail od Weroniki, która występuje z chórem w Osace, i tłumaczą, że do Japonii lecą z powodu taniego jena i lotów, a nie przez Expo.",
+   "tags": [
+    "japonia",
+    "osaka",
+    "mail",
+    "expo",
+    "podróże"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karol Modzelewski",
+  "Daria Zawiałow",
+  "Łukasz Bok",
+  "Weronika",
+  "Gesaffelstein"
+ ],
+ "running_jokes": [
+  "Program o waleniu konia w pracy",
+  "Warszawa jako miasto seksu i biznesu",
+  "Karol w spodenkach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 235,
+   "text": "Cichość mojego serca jest zajebiście głośna. Tam leci Gesaffelstein."
+  },
+  {
+   "start_seconds": 288,
+   "text": "Powiedziałem, że o waleniu konia w pracy."
+  },
+  {
+   "start_seconds": 339,
+   "text": "Życie jest za krótkie, żeby udawać ciągle kogoś, kim się nie jest."
+  }
+ ]
+}

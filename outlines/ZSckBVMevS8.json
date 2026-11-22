@@ -1,0 +1,54 @@
+{
+ "id": "ZSckBVMevS8",
+ "title": "Karol Sprzedawca (تشارلز البائع)",
+ "date": "2013-10-19",
+ "duration": 77,
+ "summary": "Krótki skecz, w którym Karol gra sprzedawcę targującego się o cenę z klientem. Napisy wyglądają na automatyczne tłumaczenie z arabskiego i są mocno chaotyczne, a dialog kręci się wokół dobrej ceny i absurdalnie wysokich kwot w milionach.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powitanie i targowanie",
+   "summary_1_sentence": "Sprzedawca zaprasza klienta i zachwala dobrą cenę.",
+   "tags": [
+    "skecz",
+    "targowanie",
+    "sprzedawca"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Absurdalne ceny w milionach",
+   "summary_1_sentence": "Cena rośnie do milionów euro, a obie strony licytują się tym, co jest dobrą ceną.",
+   "tags": [
+    "ceny",
+    "miliony",
+    "targ",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Prośba o zniżkę",
+   "summary_1_sentence": "Klient próbuje wynegocjować zniżkę i prosi o dobrą cenę, a sprzedawca odmawia.",
+   "tags": [
+    "zniżka",
+    "negocjacje",
+    "kamera",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "dobra cena",
+  "zawyżone ceny w milionach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Wszystko dobra cena, wszystko dobry PR."
+  }
+ ]
+}

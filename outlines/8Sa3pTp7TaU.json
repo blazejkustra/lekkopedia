@@ -1,0 +1,62 @@
+{
+ "id": "8Sa3pTp7TaU",
+ "title": "Szeryf Internetu - LS #686",
+ "date": "2013-10-14",
+ "duration": 248,
+ "summary": "Po wyborach prowadzący żartują o wyjeździe do Maroka i o motywach robienia LS. Omawiają historię Szeryfa Internetu, pana Marka, który został złapany na metodzie na wnuczka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Po wyborach i plany na Maroko",
+   "summary_1_sentence": "Wstęp o przyjemnych rzeczach, które nadchodzą, czyli wyjeździe z kodami rabatowymi.",
+   "tags": [
+    "maroko",
+    "wstep",
+    "kody rabatowe"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Po co robimy LS",
+   "summary_1_sentence": "Żartobliwa rozmowa o robieniu programu dla pieniędzy i kontrowersyjnych poglądach o bogactwie.",
+   "tags": [
+    "pieniadze",
+    "ls",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Koszulki charytatywne",
+   "summary_1_sentence": "Przypomnienie, że koszulki ze sklepu są wciąż charytatywne.",
+   "tags": [
+    "koszulki",
+    "charytatywnie",
+    "sklep"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Szeryf Internetu",
+   "summary_1_sentence": "Pan Marek, który nagrywał kradzieże w swoim sklepie, okazał się oszustem okradającym starsze panie.",
+   "tags": [
+    "szeryf internetu",
+    "pan marek",
+    "wnuczek",
+    "oszustwo"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Pan Marek"
+ ],
+ "running_jokes": [
+  "Dziwne wnuczki i maczeta w finale"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 107,
+   "text": "Pan Marek od tego czasu stał się bardzo popularną osobą w polskim internecie."
+  }
+ ]
+}

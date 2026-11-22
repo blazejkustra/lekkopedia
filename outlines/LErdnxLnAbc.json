@@ -1,0 +1,138 @@
+{
+ "id": "LErdnxLnAbc",
+ "title": "Jaki będzie nowy Harry Potter?",
+ "date": "2026-03-31",
+ "duration": 1161,
+ "summary": "Karol przyjeżdża do Krakowa, co prowadzi do wątku o narkotykach wykrytych w ściekach miasta. Potem rozmawiają o tym, czy AI ujednolici myślenie i prawo, nawiązując do „Raportu mniejszości”, i polecają film „Ex Machina”. Dalej oceniają paletę kolorów w zwiastunie serialu o Harrym Potterze, wracają do komentarza o „chłopie, który leży gdzie” i do sprawy pozwanego tłumacza „Króla Lwa”.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Podróż pociągiem do Krakowa",
+   "summary_1_sentence": "Żarty o tym, że Karol dojechał do Krakowa pociągiem, i o klasie pociągu.",
+   "tags": [
+    "kraków",
+    "pociąg",
+    "pendolino",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Narkotyki w ściekach Krakowa",
+   "summary_1_sentence": "Materiał o badaniu ścieków w Krakowie i żarty o tym, dlaczego badana była stolica Małopolski, a nie Warszawa.",
+   "tags": [
+    "kraków",
+    "narkotyki",
+    "ścieki",
+    "ekstazy",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "AI i unifikacja myślenia",
+   "summary_1_sentence": "Rozmowa o tym, że powszechne użycie AI może ujednolicić sposób myślenia, pisania i tworzenia prawa.",
+   "tags": [
+    "ai",
+    "unifikacja",
+    "prawo",
+    "kultura",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 386,
+   "title": "Minority Report i AI w sądzie",
+   "summary_1_sentence": "Dyskusja o tym, czy AI mogłoby sądzić ludzi, z odwołaniem do „Raportu mniejszości” i filmu z Chrisem Prattem.",
+   "tags": [
+    "minority report",
+    "ai",
+    "sąd",
+    "film",
+    "chris pratt"
+   ]
+  },
+  {
+   "start_seconds": 536,
+   "title": "Ex Machina po latach",
+   "summary_1_sentence": "Włodek zachwala film Alexa Garlanda z 2014 roku, który zyskał na aktualności w czasach czata GPT.",
+   "tags": [
+    "ex machina",
+    "film",
+    "ai",
+    "garland",
+    "test turinga"
+   ]
+  },
+  {
+   "start_seconds": 691,
+   "title": "Serial Harry Potter i paleta kolorów",
+   "summary_1_sentence": "Zwiastun serialu HBO denerwuje Karola odbarwioną paletą kolorów, która nie pasuje do pierwszej części dla dzieci.",
+   "tags": [
+    "harry potter",
+    "hbo",
+    "serial",
+    "zwiastun",
+    "kolory"
+   ]
+  },
+  {
+   "start_seconds": 853,
+   "title": "Chłop, który leży gdzie",
+   "summary_1_sentence": "Komentarz widza o autorze legendarnej wstawki „może leży gdzie” i dyskusja, czy prowadzący z niego kpią.",
+   "tags": [
+    "komentarz",
+    "wstawki",
+    "humor",
+    "internet",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 1034,
+   "title": "Tłumacz „Króla Lwa” i pozew",
+   "summary_1_sentence": "Okazuje się, że komik błędnie tłumaczący tekst z „Króla Lwa” został pozwany na 27 milionów dolarów.",
+   "tags": [
+    "król lew",
+    "pozew",
+    "tłumaczenie",
+    "komik",
+    "fake news"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Chris Pratt",
+  "Alex Garland",
+  "Alicia Vikander",
+  "Oscar Isaac",
+  "Domhnall Gleeson",
+  "Elon Musk",
+  "David Fincher",
+  "Draco Malfoy",
+  "Voldemort",
+  "Jerrod Carmichael"
+ ],
+ "running_jokes": [
+  "Może leży gdzie (chłop i wstawki po angielsku)",
+  "Żarty o narkotykach w Krakowie i „nie tak źle jak w Warszawie”",
+  "Karol i Warszawa kontra Kraków",
+  "This is so deep"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 249,
+   "text": "Nastąpi pewna unifikacja myślenia i rozwiązywania problemów."
+  },
+  {
+   "start_seconds": 484,
+   "text": "Fakty są zeroedynkowe, czarne albo białe, a prawda jest zawsze w skali szarości."
+  },
+  {
+   "start_seconds": 1034,
+   "text": "Okazuje się, że on został pozwany przez twórcę na 27 milionów dolarów."
+  }
+ ]
+}

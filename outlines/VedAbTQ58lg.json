@@ -1,0 +1,140 @@
+{
+ "id": "VedAbTQ58lg",
+ "title": "To ON wygrał debatę w Końskich",
+ "date": "2025-04-14",
+ "duration": 791,
+ "summary": "Prowadzący omawiają piątkowe debaty przed wyborami prezydenckimi: debatę w Końskich z udziałem TVP, Polsatu i TVN oraz konkurencyjną debatę TV Republiki. Rozmawiają o Maciaku, Stanowskim, odrzuconych podpisach kandydatów i rosyjskich wpływach w kampanii. Na koniec żartobliwie pytają, na kogo głosować.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Włodek wrócił z wakacji",
+   "summary_1_sentence": "Anegdota o toalecie w kamperze, którego Włodek nie pozwolił używać w drodze powrotnej z Chorwacji.",
+   "tags": [
+    "kamper",
+    "toaleta",
+    "włodek",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Dwie debaty w piątek",
+   "summary_1_sentence": "Karol opisuje, jak oglądał jednocześnie debatę na rynku w Końskich organizowaną przez TV Republika oraz debatę przygotowaną przez Polsat, TVN i TVP.",
+   "tags": [
+    "debata",
+    "końskie",
+    "republika",
+    "tvp",
+    "wybory"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Skąd debata w Końskich",
+   "summary_1_sentence": "Rafał Trzaskowski zaprosił Nawrockiego na debatę w Końskich, czym wywołał sprzeciw pozostałych kandydatów i zmianę formuły.",
+   "tags": [
+    "trzaskowski",
+    "nawrocki",
+    "końskie",
+    "tvp",
+    "kandydaci"
+   ]
+  },
+  {
+   "start_seconds": 176,
+   "title": "Maciak i Stanowski",
+   "summary_1_sentence": "Pytanie Stanowskiego „kim pan jest?” skierowane do Macieja Maciaka i dyskusja o rosyjskich wpływach wokół niego.",
+   "tags": [
+    "maciak",
+    "stanowski",
+    "rosja",
+    "debata",
+    "służby"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Debata na rynku i opóźnienia",
+   "summary_1_sentence": "Losowanie miejsc na pulpitach, Senyszyn na środku oraz 45-minutowe opóźnienie debaty przy podwójnym streamie.",
+   "tags": [
+    "republika",
+    "senyszyn",
+    "pulpity",
+    "opóźnienie"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Dlaczego Końskie i co dalej",
+   "summary_1_sentence": "Wyjaśnienie, skąd bierze się znaczenie Końskich, oraz zapowiedź debaty w TVP 12 maja z kilkunastoma kandydatami.",
+   "tags": [
+    "końskie",
+    "duda",
+    "debata tvp",
+    "12 maja",
+    "kandydaci"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Odrzucone podpisy i wojna hybrydowa",
+   "summary_1_sentence": "Rozmowa o odrzuconych podpisach, weryfikacji danych i obawie, że Rosja próbuje podważać zaufanie do wyborów.",
+   "tags": [
+    "podpisy",
+    "rosja",
+    "wojna hybrydowa",
+    "wybory",
+    "stanowski"
+   ]
+  },
+  {
+   "start_seconds": 732,
+   "title": "Na kogo głosować",
+   "summary_1_sentence": "Żartobliwe podsumowanie debaty i deklaracje wyborcze prowadzących, w tym na Senyszyn.",
+   "tags": [
+    "wybory",
+    "senyszyn",
+    "hołownia",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Rafał Trzaskowski",
+  "Karol Nawrocki",
+  "Andrzej Duda",
+  "Szymon Hołownia",
+  "Adrian Zandberg",
+  "Sławomir Mentzen",
+  "Magda Biejat",
+  "Krzysztof Stanowski",
+  "Maciej Maciak",
+  "Piotr Witwicki",
+  "Joanna Senyszyn",
+  "Marek Jakubiak",
+  "Radomir Wit",
+  "Dawid Jackiewicz",
+  "Grzegorz Braun",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Włodek i toaleta w kamperze",
+  "Senyszyn jako ostateczny wybór",
+  "Końskie jako stały punkt kalendarza debat"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Wszystko jest w ogóle winą Trzaskowskiego i jego sztabu."
+  },
+  {
+   "start_seconds": 329,
+   "text": "Ja uważam, że Końskie już teraz powinny na stałe wejść do kalendarza debat polskich."
+  },
+  {
+   "start_seconds": 760,
+   "text": "Chyba na Senyszyn zagłosuję."
+  }
+ ]
+}

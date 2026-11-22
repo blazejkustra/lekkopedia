@@ -1,0 +1,102 @@
+{
+ "id": "Xuo22wTeitc",
+ "title": "Mniejszości - LS #377",
+ "date": "2012-08-07",
+ "duration": 435,
+ "summary": "Wtorkowy odcinek nagrany w Krakowie zaczyna się od wspominania Edyty Bartosiewicz i krytyki dzisiejszej muzyki. Główne wątki to protest internautów przeciw stereotypowym definicjom w słowniku PWN, rozmowa o radiach publicznych i komercyjnych oraz o średniej wieku widzów telewizji.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Edyta Bartosiewicz i muzyka dziś",
+   "summary_1_sentence": "Włodek tęskni za muzyką sprzed lat, a prowadzący żartują o wybuchach i filmach akcji w tle.",
+   "tags": [
+    "muzyka",
+    "bartosiewicz",
+    "klipy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Słownik PWN i stereotypy",
+   "summary_1_sentence": "Internauci oburzają się na stereotypowe definicje haseł Żyd i Cygan w słowniku, a prowadzący uważają, że słownik opisuje język, którego ludzie faktycznie używają.",
+   "tags": [
+    "pwn",
+    "słownik",
+    "stereotypy",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Bralczyk o poprawności językowej",
+   "summary_1_sentence": "Przywołują wywiad z profesorem Bralczykiem o słowach uznawanych za niepoprawne i o tym, że trzeba walczyć z negatywną konotacją, a nie ze słowem.",
+   "tags": [
+    "bralczyk",
+    "język",
+    "poprawność",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Radia publiczne i audycje",
+   "summary_1_sentence": "Parodiują radiowe audycje typu poranny lodzik i dyskutują o misji publicznej mediów finansowanych z abonamentu.",
+   "tags": [
+    "radio",
+    "abonament",
+    "misja publiczna",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Wiek widzów telewizji",
+   "summary_1_sentence": "Średnia wieku widzów telewizji w Polsce to około 49 lat, co ma tłumaczyć poziom teleturniejów i programów rozrywkowych.",
+   "tags": [
+    "telewizja",
+    "widzowie",
+    "teleturnieje",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 369,
+   "title": "Śpiewanie Łony i koniec",
+   "summary_1_sentence": "Cytują piosenkę Łony o nocnym powrocie i żartują z loginu Włodka na czacie.",
+   "tags": [
+    "łona",
+    "piosenka",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Edyta Bartosiewicz",
+  "Jerzy Bralczyk",
+  "Monika Jaruzelska",
+  "Wojciech Mann",
+  "Figurski",
+  "Wojewódzki",
+  "Robert Janowski",
+  "Łona",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "szara koszula Włodka",
+  "Bania u Cygana",
+  "audycje radiowe w stylu lodzika i bani"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 188,
+   "text": "Mi się wydaje, że ci internauci chcą, żeby słownik zmienił rzeczywistość."
+  },
+  {
+   "start_seconds": 290,
+   "text": "Pomyśl, że jak my oglądamy telewizję, to ktoś po drugiej stronie musi mieć 75, 80 lat."
+  }
+ ]
+}

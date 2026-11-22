@@ -1,0 +1,103 @@
+{
+ "id": "FjhzPzVY0Mk",
+ "title": "Young Leosia to nowy Kaliber 44",
+ "date": "2023-09-26",
+ "duration": 720,
+ "summary": "Prowadzący opowiadają o koncercie rapowym, na którym stara szkoła polskiego rapu spotkała się z Young Leosią, i porównują dawne teksty z dzisiejszymi. Dalej polecają głośniki Edifier, liczą kalorie spalone przez Martina Garrixa i żartują, że w środę nie będzie odcinka. Końcówka to dyskusja o ramach i technice w sztuce.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Bieganie i rapowy wątek",
+   "summary_1_sentence": "Prowadzący wracają do wczorajszego biegania i zapowiadają rozmowę o polskim rapie.",
+   "tags": [
+    "bieganie",
+    "rap",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Relacja z koncertu rapowego",
+   "summary_1_sentence": "Opowiadają o koncercie z Jimkiem i klasycznymi zespołami oraz o tym, jak publiczność reagowała na starą i nową szkołę.",
+   "tags": [
+    "koncert",
+    "rap",
+    "jimek",
+    "publiczność"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Stara szkoła kontra Young Leosia",
+   "summary_1_sentence": "Porównują teksty Kalibra 44 z utworami Young Leosi i zastanawiają się, co przetrwa próbę czasu.",
+   "tags": [
+    "kaliber 44",
+    "young leosia",
+    "teksty",
+    "próba czasu"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Głośniki Edifier",
+   "summary_1_sentence": "Włodek poleca brzydkie, ale dobrze grające bezprzewodowe kolumny Edifier.",
+   "tags": [
+    "edifier",
+    "głośniki",
+    "sprzęt",
+    "polecajka"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Kalorie Martina Garrixa",
+   "summary_1_sentence": "Czytają mail o kaloriach spalonych na dwugodzinnym koncercie Martina Garrixa i zgadują wynik.",
+   "tags": [
+    "martin garrix",
+    "dj",
+    "kalorie",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 642,
+   "title": "Brak odcinka w środę i sztuka",
+   "summary_1_sentence": "Żartują o odcinku, którego nie będzie, a potem spierają się o rolę ram i techniki w sztuce, w tym u Mariny Abramović.",
+   "tags": [
+    "sztuka",
+    "marina abramović",
+    "picasso",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Jimek",
+  "Young Leosia",
+  "Martin Garrix",
+  "Marina Abramović",
+  "Pablo Picasso",
+  "Leonardo da Vinci"
+ ],
+ "running_jokes": [
+  "Żart o braku odcinka w środę",
+  "Kolumny, które są brzydkie, ale świetnie grają"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 401,
+   "text": "Wcale nie jest tak, że kiedyś muza była lepsza, tylko próbę czasu przetrwały dobre kawałki."
+  },
+  {
+   "start_seconds": 453,
+   "text": "Te kolumny są paskudne, ale naprawdę zajebiście grają."
+  },
+  {
+   "start_seconds": 642,
+   "text": "Jutro nie ma odcinka."
+  }
+ ]
+}

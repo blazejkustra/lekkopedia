@@ -1,0 +1,108 @@
+{
+ "id": "Sr86fGQcH94",
+ "title": "Budda ZATRZYMANY",
+ "date": "2024-10-21",
+ "duration": 841,
+ "summary": "Włodek opowiada o tygodniu w Warszawie, o wizycie w klubie komediowym i o kręceniu reklam dla Infaktu. Główna część to omówienie zatrzymania Buddy: loterie z ebookami, VAT, CBŚP i auta warte kilkadziesiąt milionów. Na końcu jest rozmowa o filmie Napad i mail Dagmary o taksówkarzu z Nadarzyna.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Włodek w Warszawie i wieczne musimy się spotkać",
+   "summary_1_sentence": "Żartują, że w Warszawie wszyscy mówią musimy się spotkać, a potem się nie spotykają.",
+   "tags": [
+    "warszawa",
+    "spotkania",
+    "żarty",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Klub komediowy i Resort Komedii",
+   "summary_1_sentence": "Karol opowiada o występie w klubie improwizacji i o tym, jak aktorzy rozwijają anegdoty w nieoczekiwanych kierunkach.",
+   "tags": [
+    "improwizacja",
+    "komedia",
+    "warszawa",
+    "resort komedii",
+    "anegdoty"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Plan reklamowy dla Infaktu",
+   "summary_1_sentence": "Karol opowiada o próbach kaskaderskich, kręceniu reklam i masażu po zdjęciach.",
+   "tags": [
+    "infakt",
+    "reklama",
+    "plan",
+    "kaskader"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Budda zatrzymany",
+   "summary_1_sentence": "Omawiają zarzuty wobec Buddy, loterie z ebookami i VAT, interwencję CBŚP oraz skalę majątku w samochodach.",
+   "tags": [
+    "budda",
+    "cbś",
+    "vat",
+    "loterie",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Film Napad i Lubaszenko",
+   "summary_1_sentence": "Włodek omawia film Napad na Netflixie i pozycję aktora Lubaszenki w polskim kinie.",
+   "tags": [
+    "napad",
+    "netflix",
+    "lubaszenko",
+    "film",
+    "aktorstwo"
+   ]
+  },
+  {
+   "start_seconds": 713,
+   "title": "Mail Dagmary o taksówkarzu",
+   "summary_1_sentence": "Widzka opisuje, jak uniknęła naciągania na taksówce z Nadarzyna dzięki ostrzeżeniom Włodka i skorzystała z Ubera.",
+   "tags": [
+    "taksówkarz",
+    "uber",
+    "nadarzyn",
+    "mail",
+    "warszawa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Budda",
+  "Lubaszenko",
+  "Dagmara",
+  "Kardynał Wyszyński",
+  "ksiądz Popiełuszko",
+  "Jan Paweł II"
+ ],
+ "running_jokes": [
+  "Wszyscy w Warszawie mówią, że musimy się spotkać",
+  "Resort Komedii kontra klub komediowy",
+  "Odprowadzajcie VAT w Polsce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "W Warszawie wszyscy ciągle mówią, że musimy się spotkać, a potem się nie spotykają."
+  },
+  {
+   "start_seconds": 688,
+   "text": "Teatr, potem film, potem telewizja, potem reklamy."
+  },
+  {
+   "start_seconds": 819,
+   "text": "To naprawdę nie jest lewactwo płacić podatki w Polsce."
+  }
+ ]
+}

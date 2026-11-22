@@ -1,0 +1,122 @@
+{
+ "id": "sDPZGnhiVa8",
+ "title": "Męskie problemy",
+ "date": "2023-10-12",
+ "duration": 805,
+ "summary": "Odcinek zaczyna się od lekkich TikToków i quizu o polskim hip-hopie, a potem przechodzi do tematu z amerykańskich badań, według których wielu młodych mężczyzn nigdy nie podeszło do kobiety. Prowadzący rozmawiają o przyczynach, demografii, botoksie i aspartamie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zdjęcia, quiz hip-hopowy i Pezet",
+   "summary_1_sentence": "Żarty ze zdjęć i pytania za sto punktów o polskich raperów, w tym o fanostwo starego Pezeta.",
+   "tags": [
+    "quiz",
+    "hip-hop",
+    "pezet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "TikToki o myciu auta i chip tuningu",
+   "summary_1_sentence": "Prowadzący komentują nagrania z mycia samochodu oraz sprawdzania wgranego chip tuningu.",
+   "tags": [
+    "tiktok",
+    "samochody",
+    "chip tuning",
+    "diesel"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Młodzi mężczyźni i podchodzenie do kobiet",
+   "summary_1_sentence": "Analiza wykresów z USA pokazujących, że blisko połowa młodych mężczyzn nigdy nie podjęła kontaktu z kobietą.",
+   "tags": [
+    "badania",
+    "relacje",
+    "mężczyźni",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 480,
+   "title": "Przyczyny: kultura, pornografia i zgoda",
+   "summary_1_sentence": "Dyskusja o wpływie pandemii, internetu, pornografii i debaty o zgodzie na relacje damsko-męskie.",
+   "tags": [
+    "kultura",
+    "pornografia",
+    "zgoda",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 586,
+   "title": "Demografia: Japonia, Polska, Francja",
+   "summary_1_sentence": "Rozmowa o spadku liczby urodzeń, usługach towarzyskich w Japonii i roli imigracji.",
+   "tags": [
+    "demografia",
+    "japonia",
+    "przyrost naturalny",
+    "imigracja"
+   ]
+  },
+  {
+   "start_seconds": 640,
+   "title": "Botoks w mózgu",
+   "summary_1_sentence": "Prowadzący opowiadają o doniesieniach, że botoks może przedostawać się do neuronów.",
+   "tags": [
+    "botoks",
+    "zdrowie",
+    "badania",
+    "uroda"
+   ]
+  },
+  {
+   "start_seconds": 691,
+   "title": "Aspartam i klasyfikacja WHO",
+   "summary_1_sentence": "Wyjaśnienie, że aspartam trafił do tej samej kategorii kancerogenności co wiele powszechnych produktów.",
+   "tags": [
+    "aspartam",
+    "who",
+    "kancerogenność",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 768,
+   "title": "Pożegnanie i kierat montażysty",
+   "summary_1_sentence": "Życzenia dla widzów i żart o tym, że montażysta od razu siada do kolejnego odcinka.",
+   "tags": [
+    "zakończenie",
+    "montaż",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mateusz Morawiecki",
+  "Pezet",
+  "Dawid Myśliwiec",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Pytanie za 100 punktów w quizie o starym hip-hopie",
+  "Żart o auto z chip tuningiem, które musi trochę kopcić",
+  "\"Wszyscy umrzemy\" po komentarzu o aspartamie",
+  "Kierat montażysty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 428,
+   "text": "Podbijanie do dziewczyn zawsze wiązało się ze stresem."
+  },
+  {
+   "start_seconds": 586,
+   "text": "My się przestaniemy w ogóle rozmnażać za 10 lat."
+  },
+  {
+   "start_seconds": 743,
+   "text": "Znaczy, wszyscy umrzemy i to jest plus."
+  }
+ ]
+}

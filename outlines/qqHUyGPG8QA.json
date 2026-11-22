@@ -1,0 +1,101 @@
+{
+ "id": "qqHUyGPG8QA",
+ "title": "Dowcipne PKP - LS #463",
+ "date": "2012-12-05",
+ "duration": 385,
+ "summary": "Prowadzący szukają pracy dla Karola Strasburgera, komentując pomysł PKP, by za 8 milionów złotych od firmy doradczej poprawiać wizerunek spółki dowcipami z megafonu. W drugiej części mowa o prawach autorskich do Happy Birthday i o przegranej Mitta Romneya związanym z hotelem Marriott.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Praca dla Karola Strasburgera",
+   "summary_1_sentence": "Żartobliwa propozycja pracy dla Karola Strasburgera za 8 milionów i nawiązanie do wydatków PKP na doradztwo.",
+   "tags": [
+    "pkp",
+    "karol strasburger",
+    "doradztwo",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Dowcipy z megafonu na dworcach",
+   "summary_1_sentence": "Pomysł firmy doradczej, by opóźnienia pociągów osładzać dowcipami, i parodia takiego komunikatu.",
+   "tags": [
+    "pkp",
+    "dowcipy",
+    "opóźnienia",
+    "dworzec"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Choinki na biletach i PR",
+   "summary_1_sentence": "Pozostałe pomysły na ocieplanie wizerunku PKP zamiast realnej poprawy usług.",
+   "tags": [
+    "bilety",
+    "pr",
+    "wizerunek",
+    "kasowniki"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Artur Żmijewski w PKP",
+   "summary_1_sentence": "Pomysł zatrudnienia aktora do ocieplania wizerunku kolei.",
+   "tags": [
+    "artur żmijewski",
+    "reklama",
+    "pkp",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Happy Birthday i prawa autorskie",
+   "summary_1_sentence": "Losowy fakt o opłatach za wykonywanie piosenki Happy Birthday to You, rozbudowany w skecz z policją.",
+   "tags": [
+    "losowy fakt",
+    "prawa autorskie",
+    "happy birthday",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Romney i hotel Marriott",
+   "summary_1_sentence": "Ironiczna opowieść o Mittcie Romneyu zasiadającym w zarządzie korporacji Marriott i seria żartów o jakości hotelu.",
+   "tags": [
+    "mitt romney",
+    "marriott",
+    "hotel",
+    "usa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Strasburger",
+  "Artur Żmijewski",
+  "Mitt Romney",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Suchary Karola Strasburgera",
+  "Złośliwości pod adresem hotelu Marriott",
+  "PKP, które zawsze ma fantastyczne pomysły"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Przychodzi baba z żabą na głowie do lekarza, a lekarz pyta: co się stało?"
+  },
+  {
+   "start_seconds": 157,
+   "text": "Oni sobie nie potrafią poradzić z PR-em, dlatego muszą wydać 8 milionów na ocieplenie PR-u."
+  },
+  {
+   "start_seconds": 240,
+   "text": "Mitt Romney wyszedł ze strasznej biedy, z brudu pod paznokciami."
+  }
+ ]
+}

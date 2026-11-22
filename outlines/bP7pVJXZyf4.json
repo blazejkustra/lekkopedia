@@ -1,0 +1,110 @@
+{
+ "id": "bP7pVJXZyf4",
+ "title": "Karol pokazuje swój dom",
+ "date": "2024-05-27",
+ "duration": 796,
+ "summary": "Odcinek nagrany w domu Karola, który oprowadza po swoim eklektycznym studiu z Kryszną, Maryją i fototapetą z książkami. Potem prowadzący komentują powrót zespołu Just Five, pomysł numeru PESEL dla psów, fliperów mieszkań, głos Scarlett Johansson w ChatGPT oraz serial o Robercie Durście.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol pokazuje swój dom",
+   "summary_1_sentence": "Karol oprowadza po nowym studiu z fototapetą z książkami, figurkami Kryszny i Maryi oraz rekwizytami na przyszłe odcinki.",
+   "tags": [
+    "studio",
+    "dom",
+    "kryszna",
+    "rekwizyty",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Powrót zespołu Just Five",
+   "summary_1_sentence": "Wspominają debiut Just Five w 1997 roku i słuchają nowego utworu Bartka Wrony, żartując z wyglądu muzyków.",
+   "tags": [
+    "just five",
+    "muzyka",
+    "nostalgia",
+    "bartek wrona"
+   ]
+  },
+  {
+   "start_seconds": 269,
+   "title": "Piesel, czyli numer dla psa",
+   "summary_1_sentence": "Rozmawiają o pomyśle lewicy na numer identyfikacyjny dla psów, o krytyce w komentarzach i o chipowaniu zwierząt.",
+   "tags": [
+    "piesel",
+    "lewica",
+    "psy",
+    "chipowanie",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 506,
+   "title": "Fliperzy mieszkań",
+   "summary_1_sentence": "Ironicznie komentują dyskusję o zakazie flipowania mieszkań i znajomego, który ujawnił się jako fliper.",
+   "tags": [
+    "flipy",
+    "mieszkania",
+    "ironia",
+    "wrocław"
+   ]
+  },
+  {
+   "start_seconds": 561,
+   "title": "Scarlett Johansson i głos ChatGPT",
+   "summary_1_sentence": "Omawiają spór o to, że głos w nowej wersji ChatGPT brzmi jak Scarlett Johansson z filmu „Her”.",
+   "tags": [
+    "openai",
+    "chatgpt",
+    "scarlett johansson",
+    "film her",
+    "głos"
+   ]
+  },
+  {
+   "start_seconds": 695,
+   "title": "Serial „Przeklęty” o Robercie Durście",
+   "summary_1_sentence": "Polecają drugi sezon dokumentu HBO o Robercie Durście i chwalą jego zaskakujące zwroty akcji.",
+   "tags": [
+    "the jinx",
+    "hbo",
+    "robert durst",
+    "dokument",
+    "serial"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Bartek Wrona",
+  "Grzegorz Kopala",
+  "Daniel Muszczyński",
+  "Robert Kryła",
+  "Sławomir Sokołowski",
+  "Patryk Słowik",
+  "Scarlett Johansson",
+  "Spike Jonze",
+  "Joaquin Phoenix",
+  "Robert Durst",
+  "Remigiusz Mróz",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Rekwizyty jak strzelba Czechowa, która wystrzeli dopiero w piątek",
+  "Ramen, pies pod drzwiami, który przychodzi tylko po smakołyki",
+  "Azbest i deweloper jako żart z AI",
+  "„Hej Mercedes”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "To jest jak strzelba, która w pierwszym akcie pokazana musi wystrzelić."
+  },
+  {
+   "start_seconds": 210,
+   "text": "Czemu on wygląda, jakby handlował paliwem na granicy polsko-białoruskiej i przemycał ludzi?"
+  }
+ ]
+}

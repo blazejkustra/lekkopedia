@@ -1,0 +1,114 @@
+{
+ "id": "NnxXSY3RC3k",
+ "title": "Karol Junior - LS #386",
+ "date": "2012-08-20",
+ "duration": 424,
+ "summary": "Prowadzący zaczynają od weekendowego objazdu rodzinnego Karola i natrętnych pytań o dziecko. Potem omawiają wywiad z Edwardem Miszczakiem o TVN i Wojewódzkim, polecają temat narkotyków i piosenkę Fisza oraz opowiadają o reklamie pływaka Michaela Phelpsa z Louis Vuitton i o różnicy między igrzyskami a olimpiadą.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Test audio i weekend",
+   "summary_1_sentence": "Po teście dźwięku opowiadają, jak minął weekend, między innymi objazd rodzinny Karola.",
+   "tags": [
+    "weekend",
+    "wstęp",
+    "rodzina",
+    "test audio"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Karol Junior i pytania o dziecko",
+   "summary_1_sentence": "Rodzina Karola dopytuje na obiedzie, kiedy pojawi się mały Karol Junior.",
+   "tags": [
+    "rodzina",
+    "dziecko",
+    "karol junior",
+    "obiad"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Telewizja i Kubrick",
+   "summary_1_sentence": "Rozmawiają o tym, że nie oglądają telewizji, i o woli Stanleya Kubricka, by filmy nie były puszczane z dubbingiem.",
+   "tags": [
+    "telewizja",
+    "kubrick",
+    "lektor",
+    "filmy"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Miszczak, TVN i Wojewódzki",
+   "summary_1_sentence": "Omawiają wywiad z dyrektorem programowym TVN o formatach, przyjaźni z Wojewódzkim i odejściu Majewskiego.",
+   "tags": [
+    "tvn",
+    "miszczak",
+    "wojewódzki",
+    "telewizja",
+    "show"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Wybór tematu i piosenka Fisza",
+   "summary_1_sentence": "Wybierają temat narkotyków i komentują piosenkę Fisza oraz hopowych kaznodziejów.",
+   "tags": [
+    "narkotyki",
+    "fisz",
+    "hip-hop",
+    "piosenka"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Phelps w reklamie Louis Vuitton",
+   "summary_1_sentence": "Pływak Michael Phelps wystąpił w reklamie majtek Louis Vuitton, co według zasad może oznaczać odebranie medali.",
+   "tags": [
+    "phelps",
+    "louis vuitton",
+    "igrzyska",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Igrzyska a olimpiada",
+   "summary_1_sentence": "Prostują widzów, że to są igrzyska olimpijskie, a nie olimpiada, i żartują z błędów w rachowaniu lat.",
+   "tags": [
+    "igrzyska",
+    "olimpiada",
+    "matematyka",
+    "komentarze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Stanley Kubrick",
+  "Edward Miszczak",
+  "Kuba Wojewódzki",
+  "Szymon Majewski",
+  "Fisz",
+  "Michael Phelps",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "mały Karol Junior",
+  "Włodek wprost czyta gazetę",
+  "igrzyska nie olimpiada"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Kiedy będzie mały Karol Junior?"
+  },
+  {
+   "start_seconds": 392,
+   "text": "To się nazywa igrzyska olimpijskie, nie olimpiada."
+  }
+ ]
+}

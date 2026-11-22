@@ -1,0 +1,142 @@
+{
+ "id": "-s7Vl17FH1Y",
+ "title": "Marcin Prokop i ChatGPT: 4 przykłady jak sztuczna inteligencja nas pokonała - Lekko Stronniczy 1974",
+ "date": "2023-04-27",
+ "duration": 1048,
+ "summary": "Odcinek poświęcony sztucznej inteligencji: od zdjęcia wygenerowanego przez AI, które wygrało konkurs fotograficzny, przez vloga Caseya Neistata napisanego przez ChatGPT, po wideo tworzone przez Nvidię. Prowadzący omawiają też aplikację TiPark, tekst w prasie napisany przez AI i wygenerowany duet Peji z Tedem. Na koniec czytają mail od widza o zdjęciu stworzonym w Midjourney.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź i billboardy Marcina Prokopa",
+   "summary_1_sentence": "Odcinek zaczyna się żartem o wygenerowaniu go przez AI i uwagami o billboardach z Marcinem Prokopem.",
+   "tags": [
+    "marcin prokop",
+    "billboardy",
+    "wakacje.pl",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Wstęp o ChatGPT",
+   "summary_1_sentence": "Włodek zapowiada serię ciekawostek o ChatGPT i tłumaczy, dlaczego uważa ten moment za fascynujący.",
+   "tags": [
+    "chatgpt",
+    "sztuczna inteligencja",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 143,
+   "title": "Zdjęcie AI wygrywa konkurs Sony",
+   "summary_1_sentence": "Boris Eldagsen odmówił nagrody za zdjęcie wygenerowane przez AI, które wygrało w kategorii kreatywnej.",
+   "tags": [
+    "fotografia",
+    "sony",
+    "konkurs",
+    "ai",
+    "eldagsen"
+   ]
+  },
+  {
+   "start_seconds": 251,
+   "title": "Vlog Caseya Neistata z ChatGPT",
+   "summary_1_sentence": "Casey Neistat nagrał vloga według scenariusza ChatGPT i uznał go za najbardziej pozbawiony duszy w swojej karierze.",
+   "tags": [
+    "casey neistat",
+    "vlog",
+    "chatgpt",
+    "scenariusz"
+   ]
+  },
+  {
+   "start_seconds": 356,
+   "title": "Wideo generowane przez Nvidię",
+   "summary_1_sentence": "Prowadzący oglądają przykłady wideo z Nvidii i rozmawiają o tym, jak szybko rozwija się ta technologia.",
+   "tags": [
+    "nvidia",
+    "wideo",
+    "ai",
+    "technologia",
+    "awatary"
+   ]
+  },
+  {
+   "start_seconds": 513,
+   "title": "Aplikacja TiPark",
+   "summary_1_sentence": "Karol opowiada o aplikacji, która informuje kierowców o zwalnianych miejscach parkingowych w Warszawie i Krakowie.",
+   "tags": [
+    "tipark",
+    "parking",
+    "aplikacja",
+    "warszawa",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 643,
+   "title": "Tekst napisany przez AI i fałszywe autorstwo",
+   "summary_1_sentence": "Prowadzący omawiają artykuł podpisany pseudonimem, którego autorem okazała się AI, oraz sprawę programu CBS.",
+   "tags": [
+    "media",
+    "dziennikarstwo",
+    "ai",
+    "fake",
+    "cbs"
+   ]
+  },
+  {
+   "start_seconds": 803,
+   "title": "Peja i Tede wygenerowani przez AI",
+   "summary_1_sentence": "Prowadzący opowiadają o konflikcie Peji z Tedem i wspólnym utworze stworzonym przez sztuczną inteligencję.",
+   "tags": [
+    "peja",
+    "tede",
+    "rap",
+    "ai",
+    "konflikt"
+   ]
+  },
+  {
+   "start_seconds": 933,
+   "title": "Mail od Dawida o Midjourney",
+   "summary_1_sentence": "Widz Dawid opisuje, jak generator obrazów zamiast jego psa Dantego pokazał Włodka z psem.",
+   "tags": [
+    "mail",
+    "midjourney",
+    "pies",
+    "zdjęcia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcin Prokop",
+  "Boris Eldagsen",
+  "Casey Neistat",
+  "Elon Musk",
+  "Peja",
+  "Tede",
+  "Bolesław Breczko",
+  "Dawid (widz)"
+ ],
+ "running_jokes": [
+  "Odcinek rzekomo wygenerowany przez AI",
+  "Kolejny typ z dłuższymi włosami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 117,
+   "text": "Jesteśmy w bardzo ciekawym momencie historycznym."
+  },
+  {
+   "start_seconds": 277,
+   "text": "Najbardziej generyczny i pozbawiony duszy vlog jaki nagrał w życiu."
+  },
+  {
+   "start_seconds": 748,
+   "text": "Trzeba się przygotować na to że nie będziemy w stanie zorientować się, że coś było fejkiem."
+  }
+ ]
+}

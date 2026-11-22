@@ -1,0 +1,73 @@
+{
+ "id": "yO-G_zlpzs0",
+ "title": "Wesołego Jajka! - LS #290",
+ "date": "2012-04-06",
+ "duration": 179,
+ "summary": "Specjalny, niecięty odcinek świąteczny nagrany na zewnątrz w Krakowie. Prowadzący składają życzenia, zachęcają do wrzucania zdjęć koszyczków i zapowiadają lany poniedziałek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Plener na budowie",
+   "summary_1_sentence": "Odcinek zaczyna się skeczem z przechodniem i budową w Krakowie.",
+   "tags": [
+    "plener",
+    "skecz",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 33,
+   "title": "Odcinek bez cięć",
+   "summary_1_sentence": "Prowadzący tłumaczą, że odcinek jest jednym ujęciem, tak jak w zeszłym roku.",
+   "tags": [
+    "świąteczny",
+    "bez cięć",
+    "plener"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Kontemplacja i alarm Karola",
+   "summary_1_sentence": "Włodek próbuje usiąść w pozycji lotosu, a w tle dzwoni budzik Karola.",
+   "tags": [
+    "kontemplacja",
+    "budzik",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Życzenia i koszyczki",
+   "summary_1_sentence": "Składają życzenia wielkanocne i proszą o zdjęcia koszyczków na fejsie.",
+   "tags": [
+    "życzenia",
+    "koszyczek",
+    "wielkanoc"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Lany poniedziałek i 300. odcinek",
+   "summary_1_sentence": "Karol obiecuje oblać Włodka w poniedziałek, a do 300. odcinka zostało niewiele.",
+   "tags": [
+    "lany poniedziałek",
+    "300 odcinek",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karol obiecujący oblać Włodka",
+  "Zakaz żartów w piątek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 136,
+   "text": "W tym roku ja cię obleję."
+  }
+ ]
+}

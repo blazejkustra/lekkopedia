@@ -1,0 +1,122 @@
+{
+ "id": "m0MrSHgRjJ8",
+ "title": "Oglądamy Stary Teleturniej TVP: \"Krzyżówka 13-latków\"",
+ "date": "2024-02-01",
+ "duration": 920,
+ "summary": "Odcinek wokół starego teleturnieju TVP, w którym dzieci wygrywały rakietę tenisową, i gry Primal Rage. Prowadzący rozmawiają o głośności dźwięku, piosence Kultu, lodówce Beko z 1963 roku i tosterze z 1948. Dłuższy fragment poświęcają herbacie z mlekiem i sporowi, czy to bawarka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Leszno i korty tenisowe",
+   "summary_1_sentence": "Fragment teleturnieju, w którym dziecko ma jechać do najbliższego miasta z kortami.",
+   "tags": [
+    "teleturniej",
+    "leszno",
+    "tenis",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Głośność i dorosłość programu",
+   "summary_1_sentence": "Żarty o regulowaniu dźwięku i o tym, żeby LSA wydoroślało.",
+   "tags": [
+    "dźwięk",
+    "maciek",
+    "lsa",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Kult i piosenka o wakacjach",
+   "summary_1_sentence": "Rozmowa o piosence Kazika i Kultu o rodzicach, którzy bawią się, gdy dzieci wyjadą.",
+   "tags": [
+    "kult",
+    "kazik",
+    "piosenka",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Lodówka Beko z 1963 roku",
+   "summary_1_sentence": "Włodek pokazuje lodówkę z 1963 roku, oglądają jej szuflady i dyskutują o cenie.",
+   "tags": [
+    "lodówka",
+    "beko",
+    "agd",
+    "retro"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Toster z 1948 roku",
+   "summary_1_sentence": "Pokaz automatycznego tostera i rozmowa o współczesnych opiekaczach.",
+   "tags": [
+    "toster",
+    "agd",
+    "retro",
+    "chleb"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Herbata z solą i bawarka",
+   "summary_1_sentence": "Z herbaty z solą przechodzą do kłótni, czy herbata z mlekiem to bawarka.",
+   "tags": [
+    "herbata",
+    "bawarka",
+    "wielka brytania",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Scena łapania w Spider-Manie",
+   "summary_1_sentence": "Oglądają scenę z Tobeyem Maguire'em i oceniają, na ile jest przyspieszona.",
+   "tags": [
+    "spider-man",
+    "film",
+    "efekty",
+    "tobey maguire"
+   ]
+  },
+  {
+   "start_seconds": 714,
+   "title": "Rakieta, komputer i Primal Rage",
+   "summary_1_sentence": "Dalszy ciąg teleturnieju z nagrodami i wspomnienie gry Primal Rage.",
+   "tags": [
+    "rakieta",
+    "komputer",
+    "primal rage",
+    "teleturniej"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kazik Staszewski",
+  "Tobey Maguire",
+  "Maciek"
+ ],
+ "running_jokes": [
+  "Leszno i brak kortów",
+  "Primal Rage jako nagroda",
+  "Kącik AGD Włodka",
+  "Spór o bawarkę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 208,
+   "text": "Włodek dzisiaj ma kącik AGD."
+  },
+  {
+   "start_seconds": 636,
+   "text": "Przestańcie mówić wszyscy źle na to, że to jest bawarka."
+  },
+  {
+   "start_seconds": 881,
+   "text": "Mamy nadzieję, że macie korty, komputery i że możecie grać w Primal Rage."
+  }
+ ]
+}

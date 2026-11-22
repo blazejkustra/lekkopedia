@@ -1,0 +1,124 @@
+{
+ "id": "hz9KCt4lPPE",
+ "title": "Pupka w lustrze - LS #147",
+ "date": "2011-09-20",
+ "duration": 352,
+ "summary": "Odcinek zaczyna się od afery ze zdjęciami Scarlett Johansson, a potem prowadzący wspominają hakerów przejmujących kamery laptopów. Kolejna część dotyczy Nergala w The Voice of Poland oraz programów typu Mam Talent, a na koniec jest zaproszenie na spotkanie we Wrocławiu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pani Kasia i golizna",
+   "summary_1_sentence": "Prowadzący zapowiadają temat golizny w serwisach plotkarskich.",
+   "tags": [
+    "pani kasia",
+    "golizna",
+    "plotki"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Zdjęcia Scarlett Johansson",
+   "summary_1_sentence": "Aktorka zgłosiła sprawę wykradzionych zdjęć z telefonu na FBI, a prowadzący żartują z rad dotyczących nagich fotek.",
+   "tags": [
+    "scarlett johansson",
+    "zdjęcia",
+    "hakerzy",
+    "plotki"
+   ]
+  },
+  {
+   "start_seconds": 115,
+   "title": "Hakerzy i kamerki laptopów",
+   "summary_1_sentence": "Historia hakera, który nakłaniał kobiety do trzymania laptopów w parze i oglądał je przez kamerki.",
+   "tags": [
+    "hakerzy",
+    "laptopy",
+    "niebezpiecznik",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 141,
+   "title": "Grupa o herbacie granulowanej",
+   "summary_1_sentence": "Wspomnienia z dzieciństwa związane z jedzeniem granulowanej herbaty łyżkami.",
+   "tags": [
+    "facebook",
+    "herbata",
+    "dzieciństwo",
+    "grupa"
+   ]
+  },
+  {
+   "start_seconds": 167,
+   "title": "Nergal i biskupi",
+   "summary_1_sentence": "Nergal jest atakowany za dawne występy, w tym podarcie Biblii na scenie.",
+   "tags": [
+    "nergal",
+    "biskupi",
+    "religia",
+    "scena"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "The Voice of Poland",
+   "summary_1_sentence": "Włodek ocenia Nergala jako jednego z lepszych jurorów programu i wspomina, że TVP głosowała nad jego pozostaniem w składzie.",
+   "tags": [
+    "the voice",
+    "nergal",
+    "tvp",
+    "jury"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Mam Talent i Kozyra",
+   "summary_1_sentence": "Rozmowa o tym, że w talent show zawsze jest jedna osoba będąca główną atrakcją, i o Robercie Kozyrze.",
+   "tags": [
+    "mam talent",
+    "kozyra",
+    "telewizja",
+    "talent show"
+   ]
+  },
+  {
+   "start_seconds": 299,
+   "title": "Piwo we Wrocławiu",
+   "summary_1_sentence": "Zaproszenie na sobotnie spotkanie w knajpie Siedem Kotów we Wrocławiu 24 września.",
+   "tags": [
+    "wrocław",
+    "piwo",
+    "spotkanie",
+    "siedem kotów"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Scarlett Johansson",
+  "Kristen Stewart",
+  "Nergal",
+  "Robert Kozyra",
+  "Kuba Wojewódzki",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Pani Kasia",
+  "Instytut Brestologii i nagie fotki",
+  "Nergal i dwururka adwokata"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 254,
+   "text": "Zostawcie Nergala."
+  },
+  {
+   "start_seconds": 193,
+   "text": "Proszę pana, ja bez adwokata nie będę rozmawiał, to był akt sceniczny."
+  },
+  {
+   "start_seconds": 53,
+   "text": "Pierwsza rada wujka Karola: po co wysyłasz nagą fotkę do dziewczyny?"
+  }
+ ]
+}

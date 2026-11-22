@@ -1,0 +1,98 @@
+{
+ "id": "gwNtYOgMSoM",
+ "title": "Biegacz do wynajęcia - LS #954",
+ "date": "2014-10-23",
+ "duration": 396,
+ "summary": "Prowadzący omawiają artykuł o tym, że organizatorzy polskich biegów wystawiają kenijskich zawodników, by zgarniać nagrody pieniężne. Rozmowa przechodzi w żarty o liczeniu kroków i o modzie na bieganie, a kończy się poradą, że dla zdrowia lepszy jest godzinny spacer.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Wstęp i biegi w Polsce",
+   "summary_1_sentence": "Zapowiadają temat maratonów i półmaratonów oraz nagród pieniężnych w mniej znanych biegach.",
+   "tags": [
+    "maraton",
+    "biegi",
+    "nagrody",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Kenijczyk za 4000 zł",
+   "summary_1_sentence": "Opisują schemat, w którym organizator ściąga kenijczyka i zatrzymuje większość nagrody za wygraną.",
+   "tags": [
+    "kenia",
+    "organizator",
+    "nagrody",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Czy zabronić Kenijczykom",
+   "summary_1_sentence": "Dyskutują o nagrodach dla Polaków i o ograniczeniu biegów do obywateli polskich.",
+   "tags": [
+    "obywatelstwo",
+    "fair play",
+    "regulamin",
+    "nagroda"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Liczenie kroków",
+   "summary_1_sentence": "Żartują o aplikacji liczącej kroki i o tym, że zakupy w galerii handlowej to najbardziej aktywne dni.",
+   "tags": [
+    "kroki",
+    "żart",
+    "galeria",
+    "aktywność"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Moda na bieganie",
+   "summary_1_sentence": "Zastanawiają się, skąd bierze się moda na biegi i dlaczego rada, żeby po prostu wyjść i biec, bywa szkodliwa.",
+   "tags": [
+    "moda",
+    "bieganie",
+    "zdrowie",
+    "illuminati"
+   ]
+  },
+  {
+   "start_seconds": 346,
+   "title": "Spacer zamiast maratonu",
+   "summary_1_sentence": "Uznają, że dla nieaktywnych godzinny spacer jest zdrowszy niż nagły maraton.",
+   "tags": [
+    "spacer",
+    "zdrowie",
+    "dieta",
+    "rada"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ferdynand Kiepski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Kroki w galerii handlowej windą",
+  "Za modą na bieganie stoją Illuminati"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 82,
+   "text": "Kenijczyk za 4000 zł: tak się zarabia na biegach w Polsce."
+  },
+  {
+   "start_seconds": 294,
+   "text": "Kto za tym stoi? Illuminati."
+  },
+  {
+   "start_seconds": 346,
+   "text": "Dla zdrowia lepiej sobie zrobić godzinny spacer."
+  }
+ ]
+}

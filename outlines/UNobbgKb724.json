@@ -1,0 +1,124 @@
+{
+ "id": "UNobbgKb724",
+ "title": "Niech ta kampania się skończy",
+ "date": "2025-05-26",
+ "duration": 902,
+ "summary": "Karol i Włodek zaczynają od kawy, snu i poszukiwań kampera, po czym Karol wyżala się na kampanię przed drugą turą wyborów prezydenckich i stan demokracji. Później omawiają zakaz wjazdu dla diesli Euro 5 do części Włoch, korki po zamianie pasów na rowerowe w Strasburgu oraz newsy o 71-latku, który postrzelił hulajnogistę. Odcinek kończy zachęta do pójścia na wybory 1 czerwca.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kawa, sen i wstęp",
+   "summary_1_sentence": "Prowadzący porównują wyniki snu i opowiadają o niedospaniu po kawie.",
+   "tags": [
+    "sen",
+    "kawa",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Kamper od pani Mai z Niemiec",
+   "summary_1_sentence": "Włodek opowiada o poradzie, by kupić kampera od rodzinnej firmy w Niemczech, i żartuje o wspólnej wyprawie do Zurychu.",
+   "tags": [
+    "kampery",
+    "Niemcy",
+    "zakupy",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Technika sprzedaży i trzy razy tak",
+   "summary_1_sentence": "Rozmowa o malejącej umiejętności handlu i technice zadawania pytań, na które kupujący odpowiada twierdząco.",
+   "tags": [
+    "sprzedaż",
+    "psychologia",
+    "negocjacje",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Żal o kampanię wyborczą",
+   "summary_1_sentence": "Karol wylewa żal na poziom kampanii, dezinformację, manipulację wyborcami i kruchość demokracji.",
+   "tags": [
+    "wybory",
+    "kampania",
+    "dezinformacja",
+    "demokracja",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 486,
+   "title": "Zakaz wjazdu dla diesli Euro 5 we Włoszech",
+   "summary_1_sentence": "Włodek czyta o zakazie wjazdu starszych diesli do stref w północnych Włoszech i wpływie na kampery.",
+   "tags": [
+    "Włochy",
+    "Euro 5",
+    "kampery",
+    "przepisy"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Dwa pasy rowerowe i korki w Strasburgu",
+   "summary_1_sentence": "Włodek pokazuje artykuł o korkach po zwężeniu ulicy dla aut, a Karol ocenia asymetrię w relacjonowaniu konfliktu kierowców i rowerzystów.",
+   "tags": [
+    "rowery",
+    "Strasburg",
+    "korki",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 782,
+   "title": "71-latek postrzelił hulajnogistę",
+   "summary_1_sentence": "Karol streszcza wiadomość o awanturze, w której senior z legalną bronią postrzelił młodszego mężczyznę w stopę.",
+   "tags": [
+    "broń",
+    "policja",
+    "hulajnoga",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 887,
+   "title": "Zakończenie i zapowiedź",
+   "summary_1_sentence": "Prowadzący zachęcają do głosowania 1 czerwca i zapowiadają rozmowę o AI następnego dnia.",
+   "tags": [
+    "wybory",
+    "zapowiedź",
+    "AI",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Maja",
+  "Grzegorz Braun",
+  "Monika"
+ ],
+ "running_jokes": [
+  "kampery i ciągłe wracanie do tematu zakupu kampera",
+  "pan Włodek jako sprzedawca i pytania z odpowiedzią „tak”",
+  "PKB24 i „Najwyższy Czas” jako źródło newsów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 264,
+   "text": "Ta kampania wyborcza pokazała, że demokracja w naszym regionie świata jest bardzo krucha."
+  },
+  {
+   "start_seconds": 442,
+   "text": "Rzeczywistość mam wrażenie, że jest totalnie nie do ogarnięcia."
+  },
+  {
+   "start_seconds": 887,
+   "text": "Idźcie w niedzielę na wybory, 1 czerwca, w dzień dziecka."
+  }
+ ]
+}

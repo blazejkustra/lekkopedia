@@ -1,0 +1,94 @@
+{
+ "id": "UqD80iiyGtU",
+ "title": "Portfel Włodka - LS #879",
+ "date": "2014-07-10",
+ "duration": 290,
+ "summary": "Odcinek zaczyna się od przeprosin za słabe żarty i uwag o braku narkotyków na Openerze. Prowadzący opowiadają o amatorach, którzy przejęli satelitę ISEE-3 po NASA, i robią parodię z „wyostrzaniem” obrazu. Włodek opowiada też zmyśloną historię o noszeniu w portfelu siedmiu tysięcy złotych.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Przeprosiny i polecenie abstrahuj.TV",
+   "summary_1_sentence": "Żartobliwe przeprosiny za słabe żarty i polecenie najnowszego odcinka Abstrahuj.",
+   "tags": [
+    "przeprosiny",
+    "abstrahuj",
+    "żarty",
+    "polecenie"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Opener bez narkotyków",
+   "summary_1_sentence": "Prowadzący ironicznie przekonują, że Opener to festiwal wolny od alkoholu i narkotyków.",
+   "tags": [
+    "opener",
+    "narkotyki",
+    "ironia",
+    "festiwal"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Amatorzy przejmują satelitę",
+   "summary_1_sentence": "Grupa hobbystów przejęła nieczynną satelitę ISEE-3 z 1978 roku i uruchomiła z nią łączność.",
+   "tags": [
+    "satelita",
+    "isee-3",
+    "nasa",
+    "hobbyści"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Parodia filmowego wyostrzania",
+   "summary_1_sentence": "Scenka z prośbami o coraz większe wyostrzenie obrazu, jak w serialach.",
+   "tags": [
+    "parodia",
+    "wyostrz",
+    "seriale",
+    "polsat"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Portfel Włodka",
+   "summary_1_sentence": "Włodek opowiada, jak z portfelem z siedmioma tysiącami złotych idzie na miasto i odpycha butem biednego hipstera.",
+   "tags": [
+    "portfel",
+    "gotówka",
+    "historia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Powrót do satelity i podsumowanie",
+   "summary_1_sentence": "Uratowanie satelity zapobiegnie jej niekontrolowanemu spadkowi, a prowadzący podsumowują lekcje odcinka.",
+   "tags": [
+    "satelita",
+    "podsumowanie",
+    "facebook",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "historia o portfelu z siedmioma tysiącami",
+  "wyostrz jeszcze bardziej",
+  "pożegnanie „wszyscy umrzemy”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 112,
+   "text": "Nie warto nosić dużej gotówki w portfelu, bo ciśnie."
+  },
+  {
+   "start_seconds": 246,
+   "text": "Pamiętajcie, że wszyscy umrzemy."
+  }
+ ]
+}

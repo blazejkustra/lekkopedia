@@ -1,0 +1,128 @@
+{
+ "id": "TiA52Wox874",
+ "title": "Gołębie",
+ "date": "2026-11-05",
+ "duration": 879,
+ "summary": "Prowadzący zaczynają od żartów o bieganiu, a potem omawiają dwa maile słuchaczy o bojkocie wyjazdowym kibiców Wisły Kraków i o zasadach walk kibiców bez niebezpiecznych narzędzi. Dalej oglądają TikToka o gołębiu wyścigowym Diamond Porsche i rozmawiają o tym, skąd się wzięły gołębie w miastach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bieganie i fikcyjny dokument",
+   "summary_1_sentence": "Rozmowa o bieganiu, Stravie i żartobliwa wizja dokumentu o tym, jak bohater szuka siebie.",
+   "tags": [
+    "bieganie",
+    "strava",
+    "żarty",
+    "dokument"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Mail o bojkocie kibiców Wisły",
+   "summary_1_sentence": "Marcin opisuje, dlaczego kibiców Wisły nie wpuszcza się na stadiony innych klubów i jak wygląda umowa o walkach bez sprzętu.",
+   "tags": [
+    "wisła kraków",
+    "kibice",
+    "bojkot",
+    "pzpn",
+    "ustawki"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Mail kibica Wisły",
+   "summary_1_sentence": "Drugi mail pisze kibic Wisły, który przedstawia inną wersję wydarzeń i zachwala frekwencję oraz atmosferę na stadionie.",
+   "tags": [
+    "wisła kraków",
+    "kibice",
+    "frekwencja",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Anegdota Matta Damona o meczu Boca Juniors",
+   "summary_1_sentence": "Prowadzący odtwarzają opowieść Matta Damona o meczu w Buenos Aires i porównują ją z polskimi realiami.",
+   "tags": [
+    "matt damon",
+    "boca juniors",
+    "kibice",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 500,
+   "title": "Policja pilnuje kibiców",
+   "summary_1_sentence": "Jeden z prowadzących narzeka, że z podatków finansuje się liczną eskortę policji dla dorosłych mężczyzn, którzy lubią się bić.",
+   "tags": [
+    "policja",
+    "podatki",
+    "kibice",
+    "eskorta"
+   ]
+  },
+  {
+   "start_seconds": 552,
+   "title": "Gołąb Diamond Porsche",
+   "summary_1_sentence": "Oglądają TikToka o wyjątkowym gołębiu wyścigowym, którego potomstwo zdobyło ponad milion złotych nagród, i sprawdzają, jak wygląda rozmnażanie gołębi.",
+   "tags": [
+    "gołębie",
+    "tiktok",
+    "diamond porsche",
+    "hodowla"
+   ]
+  },
+  {
+   "start_seconds": 713,
+   "title": "Dlaczego miasta pełne są gołębi",
+   "summary_1_sentence": "Ciekawostka o tym, że gołębie były kiedyś pocztą i zostały przy ludziach, a potem krótki żart o Batmanie w Londynie.",
+   "tags": [
+    "gołębie",
+    "ciekawostka",
+    "miasto",
+    "batman"
+   ]
+  },
+  {
+   "start_seconds": 796,
+   "title": "Zakończenie odcinka",
+   "summary_1_sentence": "Podziękowania dla patronów i montażystki Oli, pozdrowienia dla kibiców oraz dyskusja o niepodobającym się tekście z poprzedniego odcinka.",
+   "tags": [
+    "zakończenie",
+    "patroni",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin (autor maila)",
+  "Michał Oleszczyk",
+  "Jarosław Królewski",
+  "Matt Damon",
+  "Jan Paweł II",
+  "Michał Trójczak",
+  "Karolina",
+  "Ola (montażystka)",
+  "Bruce Wayne"
+ ],
+ "running_jokes": [
+  "Nie będę mówił jak",
+  "Rączki jak z bursztynu",
+  "Czas pokaże",
+  "Imię Diamond, nazwisko Porsche"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 206,
+   "text": "Tak było jak Jan Paweł II umarł. Zawiązali szaliki i przez chyba tydzień się nie bili."
+  },
+  {
+   "start_seconds": 603,
+   "text": "Chłop ma normalnie w polu imię w dowodzie osobistym Diamond, a w polu nazwisko Porsche."
+  },
+  {
+   "start_seconds": 713,
+   "text": "Bo my je oswoiliśmy. Były nam potrzebne do wysyłania listów, a gołąb nie wie, że przestały być potrzebne."
+  }
+ ]
+}

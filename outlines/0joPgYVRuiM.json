@@ -1,0 +1,88 @@
+{
+ "id": "0joPgYVRuiM",
+ "title": "Tanie hotele w Warszawie - LS #312",
+ "date": "2012-05-08",
+ "duration": 406,
+ "summary": "Rozmowa o maturach z matematyki, szkolnych ciekawostkach i o busie Hangover Heaven w USA, który leczy kaca kroplówkami. Prowadzący zastanawiają się, ile kosztowałby taki serwis w Polsce, a potem mówią o hotelu Marriott. Dochodzą też do plotki o dentystce, która rzekomo wyrwała zęby byłemu chłopakowi.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dzień dobry na szkolnej scenie",
+   "summary_1_sentence": "Czytają maila o słuchaczu, który krzykiem dzień dobry rozruszał szkolną salę.",
+   "tags": [
+    "mail",
+    "szkoła",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Matura z matematyki",
+   "summary_1_sentence": "Wspominają maturę, na której nie było matematyki, i komentują obowiązkową matmę dziś.",
+   "tags": [
+    "matura",
+    "matematyka",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Hangover Heaven",
+   "summary_1_sentence": "Opowiadają o amerykańskim busie, w którym za 90 do 150 dolarów dostaje się kroplówkę na kaca.",
+   "tags": [
+    "kac",
+    "usa",
+    "hangover heaven",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Ceny alkoholu i hoteli",
+   "summary_1_sentence": "Porównują koszt kaca w Polsce z cenami w hotelu.",
+   "tags": [
+    "alkohol",
+    "ceny",
+    "hotel"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Plotka o wyrwanych zębach",
+   "summary_1_sentence": "Omawiają internetową plotkę o dentystce, która wyrwała zęby byłemu chłopakowi, i o rolniku z pługiem.",
+   "tags": [
+    "plotka",
+    "media",
+    "dentysta",
+    "rolnik"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Marriott w Warszawie",
+   "summary_1_sentence": "Odgrywają skecz o gościu hotelu Marriott i jego snobistycznej wizji Europy.",
+   "tags": [
+    "marriott",
+    "skecz",
+    "snobizm"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Obama",
+  "Tomasz Lis"
+ ],
+ "running_jokes": [
+  "Marriott jako luksusowy hotel dla biednych",
+  "rolnik z pługiem",
+  "Karol snobistycznym gościem hotelu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 152,
+   "text": "Wiesz, jestem twoim kolegą bez względu na to, w jakich hotelach czy hostelach będę spał."
+  }
+ ]
+}

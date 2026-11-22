@@ -1,0 +1,68 @@
+{
+ "id": "bWBo8UP4v6A",
+ "title": "Mikołajkowy Kraków - LS #725",
+ "date": "2013-12-06",
+ "duration": 356,
+ "summary": "W Mikołajki prowadzący nagrywają improwizowaną świąteczną piosenkę na krakowskim rynku. Odcinek to głównie wielokrotne wykonanie utworu, wpadki i śmieszny finał z gitarą.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Improwizowany temat świąteczny",
+   "summary_1_sentence": "Włodek ma piórko w ustach, a prowadzący ustalają, że temat to piosenka świąteczna.",
+   "tags": [
+    "mikołajki",
+    "piosenka",
+    "improwizacja"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Piosenka o magii świąt",
+   "summary_1_sentence": "Wykonują piosenkę o zakupach, galeriach i dobrym uczynku z refrenem o najpiękniejszym czasie w roku.",
+   "tags": [
+    "piosenka",
+    "święta",
+    "refren",
+    "rynek"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Reakcja przechodniów i publikacja",
+   "summary_1_sentence": "Przyznają, że zrobili 47 ujęć, a przechodnie na rynku mają ich dość.",
+   "tags": [
+    "47 ujęć",
+    "kraków",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Gitara spadła",
+   "summary_1_sentence": "Włodek upuszcza gitarę, a Karol oskarża go o jej zamordowanie.",
+   "tags": [
+    "gitara",
+    "wpadka",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Zamordowana gitara",
+  "Odniesienie do podcastu 35 mm i zabitego aparatu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 247,
+   "text": "Drodzy państwo, wszyscy na rynku mają nas już dość, to jest 47. ujęcie tej piosenki."
+  },
+  {
+   "start_seconds": 327,
+   "text": "Zabiłeś gitarę i zostawiasz ją tu."
+  }
+ ]
+}

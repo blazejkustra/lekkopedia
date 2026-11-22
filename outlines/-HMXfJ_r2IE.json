@@ -1,0 +1,99 @@
+{
+ "id": "-HMXfJ_r2IE",
+ "title": "Ekologiczne samochody",
+ "date": "2024-05-02",
+ "duration": 875,
+ "summary": "Odcinek zaczyna się od seriali i planów na majówkę, w tym wyjazdu do Berlina i dyskusji o tańcu. Potem prowadzący sprawdzają, czy 40-letni Mercedes może być ekologiczny, i tłumaczą działanie pasów oraz napinaczy pirotechnicznych. W drugiej połowie odpowiadają na mail o remoncie i sprzeczce Warszawa kontra Kraków, a kończą żartami o szeregowych domach i ogródkach.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Seriale i plany na majówkę",
+   "summary_1_sentence": "Rozmowa o Yellowstone, zmęczeniu po pracy i wyjeździe do Berlina.",
+   "tags": [
+    "seriale",
+    "majówka",
+    "berlin",
+    "yellowstone"
+   ]
+  },
+  {
+   "start_seconds": 90,
+   "title": "Balet, taniec i koncerty",
+   "summary_1_sentence": "Włodek nie rozumie, jak taniec może wyrażać emocje, a prowadzący planują wspólny koncert w Krakowie.",
+   "tags": [
+    "balet",
+    "taniec",
+    "koncert",
+    "tool"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Stary Mercedes kontra nowa Corolla",
+   "summary_1_sentence": "Czy 40-letni zadbany Mercedes z katalizatorem może emitować mniej tlenków azotu niż nowe auta.",
+   "tags": [
+    "mercedes",
+    "ekologia",
+    "samochody",
+    "katalizator"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Pasy bezpieczeństwa i napinacze",
+   "summary_1_sentence": "Wyjaśnienie, jak działają napinacze pirotechniczne i dlaczego zimą lepiej jeździć bez grubej kurtki.",
+   "tags": [
+    "pasy",
+    "bezpieczeństwo",
+    "wypadki",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 580,
+   "title": "Mail o remoncie: Warszawa czy Kraków",
+   "summary_1_sentence": "Para spiera się, czy słuchać rad fachowców z Krakowa czy z okolic Warszawy przy malowaniu pokoju.",
+   "tags": [
+    "mail",
+    "remont",
+    "kraków",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 747,
+   "title": "Roboty koszące i szeregowe domy",
+   "summary_1_sentence": "Polecanie robota koszącego i żarty z ciasnych osiedli, w których sąsiad stoi tuż za płotem.",
+   "tags": [
+    "robot koszący",
+    "ogródek",
+    "deweloperka",
+    "sąsiedzi"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Anna"
+ ],
+ "running_jokes": [
+  "Okazałoby się, że łamiące wiadomości",
+  "Spór Warszawa kontra Kraków",
+  "Herbata z jednego woreczka dla sąsiada"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 400,
+   "text": "Zimą generalnie bezpieczniej jest jeździć samochodem bez kurtki."
+  },
+  {
+   "start_seconds": 695,
+   "text": "Remont to test dla związku."
+  },
+  {
+   "start_seconds": 809,
+   "text": "Ty masz zwykłą skrzynkę, a on tu siedzi tuż za płotem."
+  }
+ ]
+}

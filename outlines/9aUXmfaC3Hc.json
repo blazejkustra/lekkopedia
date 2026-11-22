@@ -1,0 +1,96 @@
+{
+ "id": "9aUXmfaC3Hc",
+ "title": "Bawimy się! - LS #547",
+ "date": "2013-04-02",
+ "duration": 405,
+ "summary": "Odcinek zaczyna się od żartów o zabawie sobą i o tym, że prima aprilis już minął. Główne wątki to zmiana statusu marihuany w Czechach, suchary z Prison Break oraz pozew Piotra Tymochowicza przeciwko Google za strony, które go krytykują. Prowadzący sprawdzają, jak wyglądałaby podobna strona o Włodku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bawimy się",
+   "summary_1_sentence": "Powitanie i żarty z hasła odcinka, czyli zabawy internetem i samymi sobą.",
+   "tags": [
+    "intro",
+    "żarty",
+    "zabawa",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Po prima aprilis",
+   "summary_1_sentence": "Prowadzący wspominają kawały z 1 kwietnia, m.in. fałszywą nowość na Facebooku i hakowanie strony Gazety Wyborczej.",
+   "tags": [
+    "prima aprilis",
+    "facebook",
+    "gazeta wyborcza",
+    "kawały"
+   ]
+  },
+  {
+   "start_seconds": 75,
+   "title": "Marihuana w Czechach",
+   "summary_1_sentence": "Czechy przeniosły marihuanę z listy substancji zakazanych na listę leków, ale prowadzący wątpią, że apteczna będzie tańsza niż z czarnego rynku.",
+   "tags": [
+    "czechy",
+    "marihuana",
+    "leki",
+    "praga"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Suchary i Prison Break",
+   "summary_1_sentence": "Żart o Jezusie Chrystusie i Prison Break prowadzi do rozmowy o serialu i zakazie spoilerów w komentarzach.",
+   "tags": [
+    "suchary",
+    "prison break",
+    "spoilery",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Tymochowicz pozywa Google",
+   "summary_1_sentence": "Piotr Tymochowicz żąda 20 milionów od Google za wyniki wyszukiwania ze stronami, które go krytykują.",
+   "tags": [
+    "tymochowicz",
+    "google",
+    "pozew",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Strona o Włodku Markowiczu",
+   "summary_1_sentence": "Prowadzący żartują, jak wyglądałyby strony pt. cała prawda o Włodku, Karolu czy Jureczku, i dziękują za 20 milionów wyświetleń.",
+   "tags": [
+    "włodek",
+    "jureczek",
+    "strona",
+    "wyświetlenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Piotr Tymochowicz",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Jureczek"
+ ],
+ "running_jokes": [
+  "Marihuana jako temat, którego nie chcą poruszać",
+  "Cała prawda o Włodku",
+  "Suchary"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 232,
+   "text": "Piotr Tymochowicz pozywa Google na 20 milionów za to, że w wynikach wyszukiwania wyskakują strony nienawidzące."
+  },
+  {
+   "start_seconds": 384,
+   "text": "Pozywajcie nas, ale nie za 20 milionów, bo nie mamy tyle pieniążków."
+  }
+ ]
+}

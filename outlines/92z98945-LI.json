@@ -1,0 +1,107 @@
+{
+ "id": "92z98945-LI",
+ "title": "Słodkie brzuchy - LS #102",
+ "date": "2011-07-19",
+ "duration": 411,
+ "summary": "Prowadzący ogłaszają, że Warszawa nie jest częścią Polski, i rozmawiają o rowerzystach i pieszych. Potem żartują o kinach z Harrym Potterem, odpowiadają na pytania o sprzęt do nagrywania i komentują wypowiedź Dody o burakach.",
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Powitanie i fryzura",
+   "summary_1_sentence": "Wygłupy na początku odcinka, żarty o fryzurze i kwiatkach.",
+   "tags": [
+    "intro",
+    "fryzura",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 40,
+   "title": "Warszawa nie jest częścią Polski",
+   "summary_1_sentence": "Powód wykluczenia Warszawy: likwidacja drogi rowerowej, i rozmowa o relacjach rowerzystów z pieszymi.",
+   "tags": [
+    "Warszawa",
+    "rowerzyści",
+    "piesi",
+    "drogi rowerowe"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Harry Potter w kinach",
+   "summary_1_sentence": "Żarty o Kapitanie Paciorku i reklamach kin pokazujących Harry'ego Pottera.",
+   "tags": [
+    "Harry Potter",
+    "kino",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 196,
+   "title": "Słodycze i brzuch",
+   "summary_1_sentence": "Rozmowa o tym, czy w domu jest coś słodkiego, i o związku słodyczy z brzuchem.",
+   "tags": [
+    "słodycze",
+    "brzuch",
+    "dieta"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "Czym nagrywamy",
+   "summary_1_sentence": "Odpowiedź na pytania widzów: Canon 5D, Final Cut i serwisy do udostępniania.",
+   "tags": [
+    "sprzęt",
+    "Canon 5D",
+    "montaż",
+    "Q&A"
+   ]
+  },
+  {
+   "start_seconds": 276,
+   "title": "Doda i buraki",
+   "summary_1_sentence": "Komentarz do wypowiedzi Dody, że w Polsce jest za dużo buraków i że chce wyjechać.",
+   "tags": [
+    "Doda",
+    "buraki",
+    "wyjazd",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Wychowywanie dzieci",
+   "summary_1_sentence": "Skecz o tym, jak Karol rozmawiałby z dziećmi, i żarty o jego przyszłych dzieciach.",
+   "tags": [
+    "dzieci",
+    "wychowanie",
+    "skecz",
+    "GMO"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jared Leto",
+  "Doda",
+  "pani Kasia",
+  "Moniczka"
+ ],
+ "running_jokes": [
+  "Wykluczanie kolejnych miejsc z Polski",
+  "Pani Kasia na dziś",
+  "Grupa na Facebooku na dziś",
+  "Dzieci jako GMO"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 40,
+   "text": "Warszawa nie jest częścią Polski."
+  },
+  {
+   "start_seconds": 302,
+   "text": "Oni nie wiedzą, że Królowa jest tylko jedna."
+  }
+ ]
+}

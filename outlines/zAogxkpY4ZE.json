@@ -1,0 +1,126 @@
+{
+ "id": "zAogxkpY4ZE",
+ "title": "To pytanie zadała w telewizji Małgorzata Domagalik - Lekko Stronniczy 1835",
+ "date": "2022-10-14",
+ "duration": 1021,
+ "summary": "Piątkowy odcinek zaczyna się od piosenki o lekarzach i zbiórce, a potem prowadzący komentują felieton Tomasza Stawiszyńskiego o teoriach spiskowych z czasów covidu. Później oglądają wywiad z Małgorzatą Domagalik, reklamę podejrzanego noża i inne dziwne filmiki. Na końcu czytają maile słuchaczy o lekcji z filmem \"kropki\", o dziecku fanów i o diecie.",
+ "topics": [
+  {
+   "start_seconds": 39,
+   "title": "Piosenka dla lekarzy",
+   "summary_1_sentence": "Prowadzący słuchają utworu \"nie pytają cię o imię\" i dyskutują, o czym jest oraz po co zorganizowano zbiórkę na pomagam.pl.",
+   "tags": [
+    "piosenka",
+    "lekarze",
+    "zbiórka",
+    "challenge"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Teorie spiskowe z czasów covidu",
+   "summary_1_sentence": "Komentarz do felietonu Tomasza Stawiszyńskiego o tym, że przewidywane segregacje i światowy rząd nie nadeszły, oraz o wyroku dla Iwana Komarenki.",
+   "tags": [
+    "covid",
+    "stawiszyński",
+    "teorie spiskowe",
+    "komarenko"
+   ]
+  },
+  {
+   "start_seconds": 342,
+   "title": "\"Lubię seks, a pan?\"",
+   "summary_1_sentence": "Prowadzący oglądają wywiad z Małgorzatą Domagalik i żartują o pytaniu o seks oraz o cytacie dotyczącym nazywania rzeczy po imieniu.",
+   "tags": [
+    "domagalik",
+    "wywiad",
+    "seks",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Reklama podejrzanego noża",
+   "summary_1_sentence": "Omawiają ofertę japońskiego noża za 427 zł, który okazuje się zwykłym nożem sprzedawanym z reklamowym oszustwem.",
+   "tags": [
+    "nóż",
+    "skam",
+    "reklama",
+    "olx"
+   ]
+  },
+  {
+   "start_seconds": 570,
+   "title": "Dziwne klipy i konkurs talentów",
+   "summary_1_sentence": "Prowadzący oglądają zabawne filmiki, w tym przejazd na deskach i nigeryjski konkurs talentów.",
+   "tags": [
+    "klipy",
+    "talent show",
+    "śmieszne filmiki",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Żart o CV i vox populi",
+   "summary_1_sentence": "Rozmowa o starym dowcipie o szybkim liczeniu i o zwycięstwie dziennikarza w plebiscycie publiczności.",
+   "tags": [
+    "dowcip",
+    "cv",
+    "vox populi",
+    "statuetka"
+   ]
+  },
+  {
+   "start_seconds": 741,
+   "title": "Maile słuchaczy",
+   "summary_1_sentence": "Czytane są maile o lekcji z filmem \"kropki\", o ciąży i słuchaniu LS-a oraz o drodze do zdrowia po otyłości.",
+   "tags": [
+    "maile",
+    "kropki",
+    "dziecko",
+    "dieta"
+   ]
+  },
+  {
+   "start_seconds": 975,
+   "title": "Piątkowy kawałek na zakończenie",
+   "summary_1_sentence": "Na koniec rozmowa o weekendzie i piosenka o pizzy i piątku.",
+   "tags": [
+    "weekend",
+    "piosenka",
+    "piątek",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Małgorzata Domagalik",
+  "Tomasz Stawiszyński",
+  "Iwan Komarenko",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Klaudia",
+  "Magdalena",
+  "Wiktor"
+ ],
+ "running_jokes": [
+  "\"Lubię seks, a pan?\"",
+  "Skam z nożem za 20 zł sprzedawanym za 400 zł",
+  "Film \"kropki\" na lekcji wychowawczej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 342,
+   "text": "Lubię seks, a pan?"
+  },
+  {
+   "start_seconds": 208,
+   "text": "Gdzie jest ten rząd światowy, który miał przyjść?"
+  },
+  {
+   "start_seconds": 509,
+   "text": "To jest nóż za 20 zł, oni sprzedają za 400 zł."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "gg_2Ow9EPqQ",
+ "title": "W domu jeżyka! - LS #320",
+ "date": "2012-05-18",
+ "duration": 397,
+ "summary": "Odcinek nagrany w mieszkaniu Karola, co prowadzi do narzekań Włodka na scenografię. Tematy to najnudniejszy eksperyment świata (kropla bitumu), ciecze nienewtonowskie, serial „Moda na sukces” i Rich Forrester, a na koniec wiersz Czesława Miłosza w żartobliwym wykonaniu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowa scenografia: dom Karola",
+   "summary_1_sentence": "Odcinek nagrywany jest w mieszkaniu Karola, a Włodek nie czuje się dobrze w nowej scenografii.",
+   "tags": [
+    "scenografia",
+    "mieszkanie",
+    "jeże",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Jeże i grupa na Facebooku",
+   "summary_1_sentence": "Żarty o głaskaniu jeży i zapowiedź dwóch tematów dnia.",
+   "tags": [
+    "jeże",
+    "facebook",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Najnudniejszy eksperyment świata",
+   "summary_1_sentence": "Opis eksperymentu z kroplą bitumu, która spada raz na kilka lat i którą jedna kamera przegapiła.",
+   "tags": [
+    "bitum",
+    "eksperyment",
+    "kamera",
+    "nuda"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Ciecz nienewtonowska",
+   "summary_1_sentence": "Włodek wyjaśnia, że mieszanka skrobi kukurydzianej z wodą jest jednocześnie cieczą i ciałem stałym.",
+   "tags": [
+    "fizyka",
+    "ciecz nienewtonowska",
+    "skrobia",
+    "gif"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Moda na sukces i Rich",
+   "summary_1_sentence": "Prowadzący porównują swój program do „Mody na sukces”, żartują, że będą nagrywać do starości, i wyśmiewają wygląd bohatera.",
+   "tags": [
+    "moda na sukces",
+    "serial",
+    "rich",
+    "klan"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Wiersz Miłosza na zakończenie",
+   "summary_1_sentence": "Włodek recytuje wiersz Czesława Miłosza, a Karol komentuje go żartobliwie.",
+   "tags": [
+    "miłosz",
+    "poezja",
+    "wiersz",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Czesław Miłosz",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rich Forrester",
+  "Rysio z Klanu",
+  "Kasia"
+ ],
+ "running_jokes": [
+  "ironiczne narzekanie na scenografię",
+  "Włodek jako głupi i mądry jednocześnie",
+  "Rysio z Klanu jako punkt odniesienia",
+  "parodia emocjonalnej recytacji poezji"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Nie ma miłości bez bólu, powiedział zając, ściskając jeże."
+  },
+  {
+   "start_seconds": 152,
+   "text": "Albo głupi, albo mądry, tak nie może być i głupi, i mądry jednocześnie."
+  },
+  {
+   "start_seconds": 378,
+   "text": "Wsiadaj, pała, i tak to w życiu Włodka właśnie wyglądało."
+  }
+ ]
+}

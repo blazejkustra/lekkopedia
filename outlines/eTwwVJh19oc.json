@@ -1,0 +1,92 @@
+{
+ "id": "eTwwVJh19oc",
+ "title": "STONOGA kontra TVP - Lekko Stronniczy #1277",
+ "date": "2020-08-25",
+ "duration": 739,
+ "summary": "Prowadzący rozmawiają o książkach i autografach, o karaoke z imitatorami Niemena i Freddiego Mercury'ego oraz o awarii serwerów w siedzibie TVP przy Woronicza. Odcinek jest pełen dygresji i żartów, a pod koniec wraca do kwestii oglądalności i premiery.",
+ "topics": [
+  {
+   "start_seconds": 53,
+   "title": "Lektury na wakacje",
+   "summary_1_sentence": "Wątek o czytaniu książek i autografach.",
+   "tags": [
+    "książki",
+    "autografy",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Kandydat i ulubiona książka",
+   "summary_1_sentence": "Anegdota o pytaniu kandydata na prezydenta o ulubioną książkę.",
+   "tags": [
+    "wybory",
+    "książka",
+    "anegdota",
+    "kandydat"
+   ]
+  },
+  {
+   "start_seconds": 164,
+   "title": "Niemen i Freddie Mercury",
+   "summary_1_sentence": "Wspomnienie występu, w którym śpiewali Czesław Niemen i Freddie Mercury.",
+   "tags": [
+    "niemen",
+    "freddie mercury",
+    "koncert",
+    "karaoke"
+   ]
+  },
+  {
+   "start_seconds": 257,
+   "title": "Prawa autorskie i organizator",
+   "summary_1_sentence": "Rozmowa o opłatach za wykonywanie cudzych utworów na koncertach i odpowiedzialności organizatora.",
+   "tags": [
+    "prawo",
+    "koncert",
+    "organizator",
+    "opłaty"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Pożar serwerów TVP",
+   "summary_1_sentence": "Omówienie awarii serwerów na Woronicza i braku nowych materiałów w serwisach TVP.",
+   "tags": [
+    "tvp",
+    "serwery",
+    "woronicza",
+    "awaria"
+   ]
+  },
+  {
+   "start_seconds": 609,
+   "title": "Wyświetlenia i premiera",
+   "summary_1_sentence": "Uwagi o oglądalności odcinków po premierze 15 sierpnia.",
+   "tags": [
+    "wyświetlenia",
+    "premiera",
+    "youtube"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Czesław Niemen",
+  "Freddie Mercury",
+  "Zbigniew Herbert"
+ ],
+ "running_jokes": [
+  "„O rety” powtarzane w zapętleniu",
+  "Karaoke Niemena i Freddiego Mercury'ego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 330,
+   "text": "Spaliły się serwery, od piątku brak nowych materiałów w serwisach internetowych."
+  },
+  {
+   "start_seconds": 706,
+   "text": "Pamiętaj, żeby przeżyć do jutra i pozostać lekko stronniczy."
+  }
+ ]
+}

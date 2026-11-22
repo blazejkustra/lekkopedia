@@ -1,0 +1,123 @@
+{
+ "id": "aLaghzhnPI8",
+ "title": "Nowy wymiar sprawiedliwości",
+ "date": "2026-04-16",
+ "duration": 920,
+ "summary": "Po żartach o voucherze z McDonald's prowadzący omawiają artykuł ProPubliki o algorytmie COMPAS, który oceniał ryzyko recydywy w amerykańskich sądach i faworyzował białych oskarżonych. Potem rozmawiają o amerykańskim śnie i długu publicznym Polski, referendum w Krakowie i życiu w Grecji.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Pozerstwo i voucher z McDonald's",
+   "summary_1_sentence": "Włodek znajduje przy komputerze Karola voucher na powiększony zestaw i żartuje o jego zdrowym wizerunku.",
+   "tags": [
+    "wstęp",
+    "mcdonald's",
+    "żarty",
+    "pozer"
+   ]
+  },
+  {
+   "start_seconds": 73,
+   "title": "COMPAS i przykład Borden oraz Pratera",
+   "summary_1_sentence": "Karol streszcza artykuł ProPubliki o algorytmie oceniającym ryzyko recydywy i opisuje dwa przykładowe przypadki oskarżonych.",
+   "tags": [
+    "compas",
+    "propublica",
+    "ai w sądach",
+    "recydywa",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Uprzedzenia w danych i skuteczność algorytmów",
+   "summary_1_sentence": "Omówienie 137 pytań algorytmu, ukrytych korelacji z rasą i skuteczności na poziomie około 61 do 70 procent.",
+   "tags": [
+    "algorytm",
+    "uprzedzenia",
+    "dane",
+    "sprawiedliwość",
+    "psa"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "American Dream i ranczo",
+   "summary_1_sentence": "Prowadzący opowiadają, gdzie chcieliby mieszkać, od Nowego Jorku po ranczo, i porównują to z Ameryką Południową.",
+   "tags": [
+    "american dream",
+    "nowy jork",
+    "ranczo",
+    "podróże",
+    "yellowstone"
+   ]
+  },
+  {
+   "start_seconds": 599,
+   "title": "Dług publiczny Polski",
+   "summary_1_sentence": "Rozmowa o wyłączonym liczniku długu publicznego, porównaniach z innymi krajami i pytaniu, czy dług faktycznie zagraża.",
+   "tags": [
+    "dług publiczny",
+    "balcerowicz",
+    "ekonomia",
+    "pkb",
+    "deficyt"
+   ]
+  },
+  {
+   "start_seconds": 726,
+   "title": "Referendum w Krakowie i koszty sztywne",
+   "summary_1_sentence": "Cytat Jana Hartmana o prezydencie Krakowa oraz uwagi o tempie przyrostu długu i wydatkach zbrojeniowych.",
+   "tags": [
+    "kraków",
+    "referendum",
+    "hartman",
+    "wydatki zbrojeniowe",
+    "deficyt"
+   ]
+  },
+  {
+   "start_seconds": 855,
+   "title": "Grecja jako przykład zadłużenia",
+   "summary_1_sentence": "Prowadzący wskazują, że Grecja mimo długu funkcjonuje, i wspominają książkę Pauliny Młynarskiej o życiu tam.",
+   "tags": [
+    "grecja",
+    "dług",
+    "młynarska",
+    "kryzys"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Daria",
+  "Brisha Borden",
+  "Vernon Prater",
+  "Casey Neistat",
+  "Krzysztof Gonciarz",
+  "Taylor Sheridan",
+  "Leszek Balcerowicz",
+  "Jan Hartman",
+  "Paulina Młynarska",
+  "Dorota Wellman"
+ ],
+ "running_jokes": [
+  "Love this product (voucher z McDonald's)",
+  "Balcerowicz musi odejść",
+  "Top stosunki, treningi, dyscyplina",
+  "Karol jako totalny troglodyta ekonomiczny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 285,
+   "text": "Algorytm uczy się tych danych, które już zawierają uprzedzenia."
+  },
+  {
+   "start_seconds": 649,
+   "text": "Trzeba robić, remontować, budować, a nie przejmować się licznikiem."
+  },
+  {
+   "start_seconds": 675,
+   "text": "Balcerowicz musi odejść."
+  }
+ ]
+}

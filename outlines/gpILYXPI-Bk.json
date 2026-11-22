@@ -1,0 +1,122 @@
+{
+ "id": "gpILYXPI-Bk",
+ "title": "Nie dotykaj mnie",
+ "date": "2026-09-21",
+ "duration": 865,
+ "summary": "Odcinek zaczyna się skeczem o szkole i nowym wuefiście, a potem prowadzący omawiają maile o przebieraniu się po powrocie do domu, higienie komunikacji miejskiej i zasadach Zofii dotyczących czystości. Dalej mówią o urodzinach Karola, grzybach i stronie grzyby.pl, a na końcu o audiofilskim sprzęcie Włodka.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Skecz o szkole w Robczycach",
+   "summary_1_sentence": "Prowadzący odgrywają scenkę, w której Karol jest dyrektorem, a Włodek nowym nauczycielem WF-u.",
+   "tags": [
+    "skecz",
+    "szkoła",
+    "wf",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 123,
+   "title": "Przebieranie się po powrocie do domu",
+   "summary_1_sentence": "Przejście do maili o przebieraniu się po powrocie do domu i higienie ubrań z komunikacji miejskiej.",
+   "tags": [
+    "maile",
+    "higiena",
+    "przebieranie się",
+    "dom"
+   ]
+  },
+  {
+   "start_seconds": 174,
+   "title": "Zasady czystości Zofii",
+   "summary_1_sentence": "Odczytanie listy zasad czystości od Zofii i dyskusja o tym, które z nich prowadzący sami łamią.",
+   "tags": [
+    "zofia",
+    "czystość",
+    "zasady",
+    "mail",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Mundury medyczne w komunikacji i mail Julii",
+   "summary_1_sentence": "Mail Jarosława o personelu medycznym w uniformach w autobusach oraz historia Julii o mokrym siedzeniu w autobusie.",
+   "tags": [
+    "komunikacja miejska",
+    "szpital",
+    "mail",
+    "autobus",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 673,
+   "title": "Urodziny Karola i grill",
+   "summary_1_sentence": "Włodek wspomina rodzinną imprezę urodzinową Karola i grillowanie z teściem.",
+   "tags": [
+    "urodziny",
+    "grill",
+    "teść",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 727,
+   "title": "Grzyby i strona grzyby.pl",
+   "summary_1_sentence": "Prowadzący odkrywają płatną stronę grzyby.pl z mapą wysypu grzybów i żartują z jej wyglądu.",
+   "tags": [
+    "grzyby",
+    "grzyby.pl",
+    "strona",
+    "płatny dostęp"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Audiofilski dac i słuchawki",
+   "summary_1_sentence": "Karol pyta Włodka o jego audiofilski dac ze słuchawkami Sennheiser, nawiązując do filmu Seven.",
+   "tags": [
+    "audiofilia",
+    "sennheiser",
+    "seven",
+    "słuchawki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zofia",
+  "Adam",
+  "Jarosław",
+  "Julia",
+  "Tomasz",
+  "Monika",
+  "Karolina",
+  "Rafał Trzaskowski",
+  "Brad Pitt",
+  "Kevin Spacey"
+ ],
+ "running_jokes": [
+  "Strzelba z pierwszego aktu, która musi wystrzelić w trzecim",
+  "Tomasz i folia malarska z Castoramy",
+  "Rafał Trzaskowski wtrącany w niepasujące miejsca",
+  "Lizanie klamek i poręczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 106,
+   "text": "Skoro strzelba zawisła w pierwszym akcie naszej opowieści, to powinna wypalić w trzecim."
+  },
+  {
+   "start_seconds": 565,
+   "text": "Ja chcę human touch. Ja chcę prawdziwych ludzi."
+  },
+  {
+   "start_seconds": 806,
+   "text": "Ty jesteś teraz jak Brad Pitt w Seven."
+  }
+ ]
+}

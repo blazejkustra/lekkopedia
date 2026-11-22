@@ -1,0 +1,113 @@
+{
+ "id": "bYcd-S9KlBo",
+ "title": "Mamy problem",
+ "date": "2026-11-12",
+ "duration": 850,
+ "summary": "Odcinek zaczyna się od zdjęć widzów przebranych na Halloween za prowadzących i maila o pogarszającej się dykcji Włodka. Dalej prowadzący rozmawiają o sprzedaży kolumn głośnikowych, sondażu o e-hulajnogach, kołpakach na alufelgi oraz włoskim kucharzu zwolnionym za odmowę zrobienia pizzy z ananasem. Kończą żartami o Duolingo i zapowiedzią piątkowego odcinka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Widzowie przebrani za prowadzących",
+   "summary_1_sentence": "Prowadzący oglądają zdjęcia ludzi, którzy przebrali się za nich na Halloween, i kłócą się żartobliwie o to, czy to oni.",
+   "tags": [
+    "halloween",
+    "widzowie",
+    "przebranie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Mail o dykcji Włodka",
+   "summary_1_sentence": "Logopedzi piszą, że dykcja Włodka się pogorszyła, polecają ćwiczenia i rozgrzewkę aparatu mowy, a Włodek wspomina szkolne traumy.",
+   "tags": [
+    "dykcja",
+    "logopedia",
+    "mail",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Sprzedaż kolumn głośnikowych",
+   "summary_1_sentence": "Karol opowiada, że sprzedał swoje kolumny, i dzieli się historią o tym, jak żona dowiaduje się o cenie sprzętu.",
+   "tags": [
+    "audio",
+    "kolumny",
+    "małżeństwo",
+    "sprzedaż"
+   ]
+  },
+  {
+   "start_seconds": 396,
+   "title": "Sondaż o e-hulajnogach",
+   "summary_1_sentence": "Wyniki badania IBRiS pokazują, że większość Polaków chce ograniczeń dla e-hulajnóg, a prowadzący spierają się o prędkość i wypadki.",
+   "tags": [
+    "hulajnogi",
+    "sondaż",
+    "ibris",
+    "bezpieczeństwo",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 575,
+   "title": "Kołpaki na alufelgi",
+   "summary_1_sentence": "Widz poleca ringi chroniące felgi przed rysami, co prowadzi do rozmowy o folii na pilotach i zużywaniu się rzeczy.",
+   "tags": [
+    "felgi",
+    "mail",
+    "motoryzacja",
+    "rzeczy"
+   ]
+  },
+  {
+   "start_seconds": 653,
+   "title": "Kucharz zwolniony za odmowę pizzy z ananasem",
+   "summary_1_sentence": "Włoski kucharz Davide Tamburelli stracił pracę w Brisbane po tym, jak kilkakrotnie odmówił dodania ananasa do pizzy.",
+   "tags": [
+    "pizza",
+    "ananas",
+    "australia",
+    "news",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 788,
+   "title": "Duolingo, Harry Potter i zapowiedź piątku",
+   "summary_1_sentence": "Żarty o Duolingo i szafie ze szczotkami oraz zapowiedź piątkowego odcinka, w którym może zabraknąć tematów o Alfie Romeo.",
+   "tags": [
+    "duolingo",
+    "zakończenie",
+    "alfa romeo",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Asia",
+  "Filip",
+  "Davide Tamburelli"
+ ],
+ "running_jokes": [
+  "Sprzeczka „Tak. Nie.” przy oglądaniu przebrań",
+  "Alfa Romeo jako temat, którego brakuje na piątek",
+  "Duolingo, którego Karol nie zrobił",
+  "Żona, która nie wie, ile kosztują kolumny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Tak, ktoś się przebrał za nas."
+  },
+  {
+   "start_seconds": 106,
+   "text": "Ale to jest chyba najlepsze zdanie: ale wy to wy cudów się nie spodziewamy."
+  },
+  {
+   "start_seconds": 627,
+   "text": "Felga to felga, jak zderzak, zderzak jest od zderzenia."
+  }
+ ]
+}

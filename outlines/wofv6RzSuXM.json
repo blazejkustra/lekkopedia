@@ -1,0 +1,105 @@
+{
+ "id": "wofv6RzSuXM",
+ "title": "Start Upy - LS #875",
+ "date": "2014-07-04",
+ "duration": 352,
+ "summary": "Odcinek o startupach: prowadzący opisują upadek Springpada mimo pięciu milionów użytkowników i zastanawiają się nad modelami biznesowymi. Parodiują własny pomysł na startup i kończą ogłoszeniem aplikacji „Ja”, którą napisali w 37 minut.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żart i zapowiedź poważnego tematu",
+   "summary_1_sentence": "Krótka parodia koncertu przechodzi w zapowiedź tematu o startupach.",
+   "tags": [
+    "żarty",
+    "wstęp",
+    "startupy",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Upadek Springpada",
+   "summary_1_sentence": "Springpad zbankrutował mimo ponad pięciu milionów użytkowników i ofert zakupu od Google i Amazona.",
+   "tags": [
+    "springpad",
+    "upadłość",
+    "model biznesowy",
+    "użytkownicy"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Czy Lekko Stronniczy to startup",
+   "summary_1_sentence": "Prowadzący żartują, że nigdy nie dostali dotacji ani inwestora, i negocjują fikcyjne 100 tysięcy.",
+   "tags": [
+    "youtube",
+    "inwestor",
+    "finansowanie",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Parodia pomysłu na startup",
+   "summary_1_sentence": "Pomysł na różowego klona Facebooka o nazwie „Jo” i uwagi o modzie na zakładanie startupów.",
+   "tags": [
+    "parodia",
+    "facebook",
+    "różowy",
+    "startup"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Startupy w Krakowie",
+   "summary_1_sentence": "Zagłębie startupowe w Polsce to Kraków, a nie Warszawa, i stamtąd pochodzą znane na świecie pomysły.",
+   "tags": [
+    "kraków",
+    "startupy",
+    "polska",
+    "zagłębie"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Monetyzacja, Instagram i Facebook",
+   "summary_1_sentence": "O tym, że kluczowy jest timing monetyzacji i że nawet bez modelu biznesowego Instagram został kupiony przez Facebooka.",
+   "tags": [
+    "monetyzacja",
+    "instagram",
+    "facebook",
+    "whatsapp"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Aplikacja „Ja”",
+   "summary_1_sentence": "Prowadzący reklamują swoją aplikację do wysyłania komunikatu „ja”, napisaną w 37 minut.",
+   "tags": [
+    "aplikacja",
+    "reklamy",
+    "app store",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "pomysł na różowy Facebook",
+  "reklamy jako najlepszy model biznesowy",
+  "leżenie w pustej sypialni"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 264,
+   "text": "Pisaliśmy ją 37 minut. Nazywa się „Ja” i można do znajomych wysłać komunikat o treści „ja”."
+  },
+  {
+   "start_seconds": 290,
+   "text": "Pamiętajcie, że model biznesowy reklamy to najlepszy model biznesowy."
+  }
+ ]
+}

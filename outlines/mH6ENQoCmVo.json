@@ -1,0 +1,94 @@
+{
+ "id": "mH6ENQoCmVo",
+ "title": "Jaja dinozaura - LS #508",
+ "date": "2013-02-06",
+ "duration": 367,
+ "summary": "Odcinek obiecuje Hong Kong, labirynt woźnego i jaja dinozaura. Prowadzący opisują gęstą zabudowę Hongkongu i zdjęcia Michaela Wolfa, potem labirynt zbudowany w 7 lat przez woźnego. Kończą tematem sprzedaży jaj dinozaura w Indiach i fantazjami o przemycie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź odcinka",
+   "summary_1_sentence": "Włodek zapowiada jaja dinozaura, labirynt woźnego i zdjęcia Hongkongu.",
+   "tags": [
+    "zapowiedź",
+    "intro",
+    "środa"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Koreańscy licealiści i Hong Kong",
+   "summary_1_sentence": "Losowy fakt o nauce uczniów w Korei i płynne przejście do Hongkongu.",
+   "tags": [
+    "random fact",
+    "korea",
+    "nauka",
+    "hongkong"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Hong Kong i drapacze chmur",
+   "summary_1_sentence": "Hongkong ma więcej drapaczy chmur niż Nowy Jork, a tylko 6,8 proc. ziemi jest przeznaczone pod mieszkania.",
+   "tags": [
+    "hongkong",
+    "drapacze chmur",
+    "mieszkania",
+    "zabudowa"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Zdjęcia Michaela Wolfa",
+   "summary_1_sentence": "Fotograf Michael Wolf fotografuje monotonne pejzaże Hongkongu, a prowadzący spierają się o perspektywę i Photoshopa.",
+   "tags": [
+    "fotografia",
+    "michael wolf",
+    "perspektywa",
+    "hongkong"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Labirynt woźnego",
+   "summary_1_sentence": "Woźny przez 7 lat tworzył imponujący labirynt, a prowadzący zastanawiają się, czy ma wyjście.",
+   "tags": [
+    "labirynt",
+    "woźny",
+    "szczury",
+    "sztuka"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Jaja dinozaura z Indii",
+   "summary_1_sentence": "Jaja dinozaura kupowane w Indiach za kilka dolarów są sprzedawane na rynkach za setki tysięcy, więc prowadzący snują plan biznesowy.",
+   "tags": [
+    "dinozaury",
+    "indie",
+    "przemyt",
+    "biznes"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michael Wolf"
+ ],
+ "running_jokes": [
+  "TV Włodzisław jako telewizja elastyczna",
+  "Karol jako troll pytający o perspektywę",
+  "Przemyt jaj dinozaura z Indii"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 208,
+   "text": "7 lat tworzenia labiryntu i nie przez jakiegoś znanego astrofizyka, tylko przez woźnego."
+  },
+  {
+   "start_seconds": 312,
+   "text": "Miejscowa ludność nie zna prawdziwej wartości jaj, to się trzymaj."
+  }
+ ]
+}

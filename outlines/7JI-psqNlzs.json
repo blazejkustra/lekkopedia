@@ -1,0 +1,104 @@
+{
+ "id": "7JI-psqNlzs",
+ "title": "Siedziałeś na parapecie w szkole? - LS #113",
+ "date": "2011-08-02",
+ "duration": 346,
+ "summary": "Prowadzący wspominają szkolne czasy, nauczycieli i groźby rozmów z rodzicami, a potem rozmawiają o polskich wadach zapisanych rzekomo w genach. W drugiej części pojawiają się piosenki o świętach i parodia programu o idealnym mężczyźnie.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Gołębie i szkolne groźby",
+   "summary_1_sentence": "Wspomnienia o odganianiu gołębi i groźbach \"porozmawiam z twoją mamą\".",
+   "tags": [
+    "gołąb",
+    "szkoła",
+    "groźby",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 39,
+   "title": "Nauczyciel fizyki",
+   "summary_1_sentence": "Włodek opowiada o nauczycielu fizyki, który dawał mu złe oceny po odejściu taty ze szkoły.",
+   "tags": [
+    "szkoła",
+    "fizyka",
+    "nauczyciel",
+    "gimnazjum"
+   ]
+  },
+  {
+   "start_seconds": 91,
+   "title": "Wady w genach",
+   "summary_1_sentence": "Żartobliwa dyskusja o tym, że Europejczycy mają w genach tycie i marudzenie.",
+   "tags": [
+    "geny",
+    "polska",
+    "marudzenie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Auta z Austrii i polskie wady",
+   "summary_1_sentence": "Rozmowa o przywożeniu samochodów z Austrii i o tym, czy Polacy mogą się zmienić.",
+   "tags": [
+    "samochody",
+    "austria",
+    "polska",
+    "zmiana"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Przerwa na taśmę",
+   "summary_1_sentence": "Prowadzący tłumaczą, że w połowie nagrania muszą zmienić rolkę w kamerze.",
+   "tags": [
+    "taśma",
+    "kamera",
+    "nagranie",
+    "kuchnia"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Idealny mężczyzna",
+   "summary_1_sentence": "Karol i Włodek zastanawiają się, czy idealny mężczyzna istnieje, i parodiują program publicystyczny.",
+   "tags": [
+    "mężczyzna",
+    "ideał",
+    "parodia",
+    "wywiad"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariolka",
+  "Piotrek",
+  "Karolina",
+  "pani Kasia",
+  "Kubrick"
+ ],
+ "running_jokes": [
+  "Porozmawiam z twoją mamą",
+  "Pani Kasia na dziś",
+  "Rymowanki o świętach",
+  "Pęta na zakrętach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 39,
+   "text": "Ja sobie z nim porozmawiam."
+  },
+  {
+   "start_seconds": 249,
+   "text": "Nie mogę się doczekać, aż będą święta."
+  },
+  {
+   "start_seconds": 300,
+   "text": "Jestem ostatnim członkiem tej grupy. W przyszłym roku zakładamy kościół."
+  }
+ ]
+}

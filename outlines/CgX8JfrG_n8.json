@@ -1,0 +1,97 @@
+{
+ "id": "CgX8JfrG_n8",
+ "title": "Piwo, które nie powoduje kaca - LS #647",
+ "date": "2013-08-20",
+ "duration": 253,
+ "summary": "Prowadzący opowiadają o piwie, które ma nie powodować kaca dzięki elektrolitom, i omawiają zasady picia. Potem rozmawiają o odkrytej rurze alkoholowej między Kazachstanem a Kirgistanem i dzwonią po wyjaśnienia do Radka Kotarskiego.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Wstęp o alkoholu i kacu",
+   "summary_1_sentence": "Żarty o lejeniu wódki do kieliszka na początek odcinka.",
+   "tags": [
+    "alkohol",
+    "wstęp",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Piwo bez kaca",
+   "summary_1_sentence": "Nowe piwo z elektrolitami ma zapobiegać odwodnieniu, ale ma mniej alkoholu.",
+   "tags": [
+    "piwo",
+    "kac",
+    "elektrolity",
+    "izotonik"
+   ]
+  },
+  {
+   "start_seconds": 66,
+   "title": "Zasady picia",
+   "summary_1_sentence": "Nie mieszać alkoholi, przechodzić procentami w górę i nie pić na pusty żołądek.",
+   "tags": [
+    "zasady",
+    "alkohol",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Internet w Kirgistanie",
+   "summary_1_sentence": "Dygresja o łączu między Kazachstanem a Kirgistanem i jednym komputerze Celeron w świetlicy.",
+   "tags": [
+    "internet",
+    "kirgistan",
+    "kazachstan",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 113,
+   "title": "Rura z alkoholem",
+   "summary_1_sentence": "Opowieść o rurociągu, którym płynął nielegalny alkohol, i pytanie dlaczego powstał.",
+   "tags": [
+    "rura",
+    "alkohol",
+    "kazachstan",
+    "kirgistan"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Telefon do Radka Kotarskiego",
+   "summary_1_sentence": "Prowadzący dzwonią do Radka z pytaniem o przyczyny istnienia rury i słyszą jego domysły.",
+   "tags": [
+    "radek kotarski",
+    "telefon",
+    "wyjaśnienie"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Zakopane i zakończenie",
+   "summary_1_sentence": "Zapowiedź odcinka specjalnego z Zakopanego, w którym recenzują film Elysium.",
+   "tags": [
+    "zakopane",
+    "elysium",
+    "do kina"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "kolejka do rury z alkoholem",
+  "Kirgistan z 64 kilobitami internetu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 87,
+   "text": "Prezydent z tych 256 bierze sobie trzy czwarte."
+  }
+ ]
+}

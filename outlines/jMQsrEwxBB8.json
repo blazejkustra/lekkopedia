@@ -1,0 +1,104 @@
+{
+ "id": "jMQsrEwxBB8",
+ "title": "Sportowcy z Jamajki i geocaching- LS #759",
+ "date": "2014-01-23",
+ "duration": 332,
+ "summary": "Odcinek o internetowej zbiórce na wyjazd jamajskiej drużyny bobslejowej na igrzyska w Soczi oraz o grze geocaching. Prowadzący wspominają film Reggae na lodzie i tłumaczą zasady szukania ukrytych skrzynek z GPS-em. Na koniec polecają recenzję filmu Pod Mocnym Aniołem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zbiórka dla jamajskich bobsleistów",
+   "summary_1_sentence": "Internauci zebrali ponad 30 000 dolarów na wyjazd jamajskiej drużyny bobslejowej do Soczi.",
+   "tags": [
+    "bobsleje",
+    "jamajka",
+    "zbiórka",
+    "soczi"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Film Reggae na lodzie",
+   "summary_1_sentence": "Wspomnienie filmu o jamajskiej drużynie jadącej na igrzyska zimowe do Calgary.",
+   "tags": [
+    "film",
+    "jamajka",
+    "calgary",
+    "igrzyska"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Dogecoin i Indiegogo",
+   "summary_1_sentence": "Zbiórka na Indiegogo w kryptowalucie Dogecoin i spór o jej nazwę.",
+   "tags": [
+    "dogecoin",
+    "indiegogo",
+    "waluta",
+    "nazwa"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Czym jest geocaching",
+   "summary_1_sentence": "Polega na szukaniu skarbów ukrytych przez innych z pomocą GPS-u.",
+   "tags": [
+    "geocaching",
+    "gps",
+    "skarby",
+    "gra"
+   ]
+  },
+  {
+   "start_seconds": 195,
+   "title": "Jak działają skrzynki",
+   "summary_1_sentence": "Skrzynki zawierają zwitek papieru z loginami znalazców i zagadki, a ich opisy mogą być wielopoziomowe.",
+   "tags": [
+    "skrzynki",
+    "zagadki",
+    "kraków",
+    "łódź"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Geocaching z pieniędzmi",
+   "summary_1_sentence": "Żartobliwy pomysł na wersję dla bogatych, w której ukrywa się prawdziwe pieniądze.",
+   "tags": [
+    "pieniądze",
+    "pomysł",
+    "bogaci",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Pożegnanie i Pod Mocnym Aniołem",
+   "summary_1_sentence": "Wady geocachingu, zapowiedź recenzji Pod Mocnym Aniołem i Waltera Mitty'ego.",
+   "tags": [
+    "do kina",
+    "pożegnanie",
+    "recenzja",
+    "wady"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Dlaczego nazywa się tak, a nie inaczej",
+  "Geocaching dla bogatych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Internet zbiera ponad 30 000 dolarów dla jamajskiego zespołu, który jeździ bobslejami."
+  },
+  {
+   "start_seconds": 78,
+   "text": "Waluta była zbierana w Dogecoin, czyli po polsku w pieseł monecie."
+  }
+ ]
+}

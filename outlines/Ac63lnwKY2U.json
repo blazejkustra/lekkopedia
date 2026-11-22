@@ -1,0 +1,127 @@
+{
+ "id": "Ac63lnwKY2U",
+ "title": "Jest afera na Igrzyskach Olimpijskich",
+ "date": "2026-02-17",
+ "duration": 876,
+ "summary": "Prowadzący komentują plany Unii Europejskiej wobec uzależniającego algorytmu TikToka i porównują go z YouTube, Instagramem i Twitterem. Później omawiają zimowe igrzyska olimpijskie w Mediolanie: publiczne wyznanie medalisty, rozpadające się medale i polskie nagrody pieniężne, w tym tokeny kryptowalutowe. W tle toczą się żarty o regulacji głośności na konsolecie i o emeryturze olimpijskiej.",
+ "topics": [
+  {
+   "start_seconds": 16,
+   "title": "Unia Europejska kontra algorytm TikToka",
+   "summary_1_sentence": "Komisja Europejska chce wymusić na TikToku mniej uzależniający algorytm, a prowadzący porównują go z innymi platformami.",
+   "tags": [
+    "tiktok",
+    "algorytm",
+    "unia europejska",
+    "uzależnienie",
+    "social media"
+   ]
+  },
+  {
+   "start_seconds": 252,
+   "title": "Wyznanie medalisty na igrzyskach",
+   "summary_1_sentence": "Sportowiec zaraz po zdobyciu medalu publicznie przeprosił swoją partnerkę, a prowadzący zastanawiają się nad jego motywacją.",
+   "tags": [
+    "igrzyska",
+    "olimpiada",
+    "biatlon",
+    "wywiad",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 433,
+   "title": "Epstein i kwas",
+   "summary_1_sentence": "Krótka dygresja o doniesieniach, że Jeffrey Epstein kupił na swoją wyspę ogromne ilości żrącej substancji.",
+   "tags": [
+    "epstein",
+    "dygresja",
+    "plotki"
+   ]
+  },
+  {
+   "start_seconds": 459,
+   "title": "Rozwarstwiające się medale",
+   "summary_1_sentence": "Medale z Mediolanu się rozpadają, a winą obarczana jest włoska mennica i mechanizm odłączania wstążki.",
+   "tags": [
+    "medale",
+    "mediolan",
+    "afera",
+    "mennica",
+    "igrzyska"
+   ]
+  },
+  {
+   "start_seconds": 564,
+   "title": "Regulacja głośności na konsolecie",
+   "summary_1_sentence": "Karol żartuje z Włodka i jego kręcenia gałką głośności po czterystu odcinkach nagranych za cicho.",
+   "tags": [
+    "dźwięk",
+    "konsoleta",
+    "żarty",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 615,
+   "title": "Polskie nagrody za medale i krypto",
+   "summary_1_sentence": "Polscy medaliści dostają gotówkę, tokeny, samochód, mieszkanie i NFT, co prowadzący komentują z niedowierzaniem.",
+   "tags": [
+    "nagrody",
+    "krypto",
+    "tokeny",
+    "pkol",
+    "nft"
+   ]
+  },
+  {
+   "start_seconds": 746,
+   "title": "Emerytura olimpijska",
+   "summary_1_sentence": "Prowadzący liczą, ile warta jest emerytura olimpijska po czterdziestce i czy opłacałoby się wystartować.",
+   "tags": [
+    "emerytura",
+    "sport",
+    "pieniądze",
+    "zawody"
+   ]
+  },
+  {
+   "start_seconds": 823,
+   "title": "Wiertarki i zakończenie",
+   "summary_1_sentence": "Nagranie przeszkadzają prace remontowe za ścianą, więc odcinek kończy się podziękowaniami dla patronów.",
+   "tags": [
+    "remont",
+    "patronite",
+    "zakończenie",
+    "hałas"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Krzysztof Stanowski",
+  "Jeffrey Epstein",
+  "Adam Małysz"
+ ],
+ "running_jokes": [
+  "Zwroty „mój drogi”, „kochany” i „Krzysiu” w wymianie między prowadzącymi",
+  "Włodek kręcący gałką głośności na konsolecie",
+  "Wiertarki sąsiadów jako tło nagrania",
+  "Unia Europejska jako wróg ulubionego algorytmu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 252,
+   "text": "Nie skalałem jeszcze swych oczu tymi igrzyskami."
+  },
+  {
+   "start_seconds": 615,
+   "text": "Nie mów, że dostają krypto."
+  },
+  {
+   "start_seconds": 823,
+   "text": "Karol jest jak wojna jest. Czujesz się jak na wojnie."
+  }
+ ]
+}

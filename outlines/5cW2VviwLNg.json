@@ -1,0 +1,134 @@
+{
+ "id": "5cW2VviwLNg",
+ "title": "Tata Maty o tym, jak odnieść sukces - Lekko Stronniczy 1581",
+ "date": "2021-10-25",
+ "duration": 880,
+ "summary": "Odcinek zaczyna się od przeglądania miesięcznika z horoskopami, reklamami i artykułami o odchudzaniu. Potem prowadzący komentują tragedię na planie filmowym w Stanach, a główny temat to wypowiedź ojca Maty o 16-godzinnym dniu pracy i reakcje Zandberga, Kamila Dziubki i innych dziennikarzy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dogłębność i żarty na start",
+   "summary_1_sentence": "Rozmowa o tym, że program omawia tematy dogłębnie, i dwuznaczne żarty.",
+   "tags": [
+    "żarty",
+    "wstęp",
+    "dogłębnie"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Miesięcznik z horoskopami",
+   "summary_1_sentence": "Przegląd gazety z reklamą koktajlu odchudzającego i horoskopami.",
+   "tags": [
+    "horoskop",
+    "gazeta",
+    "odchudzanie",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Mail od pracownika i trailer serialu",
+   "summary_1_sentence": "Czytanie oferty szkolenia i komentarze do zwiastuna serialu.",
+   "tags": [
+    "serial",
+    "mail",
+    "reklama",
+    "zwiastun"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Portale plotkarskie",
+   "summary_1_sentence": "Komentarze o kłótniach celebrytów i o portalach plotkarskich.",
+   "tags": [
+    "plotki",
+    "celebryci",
+    "doda",
+    "portale"
+   ]
+  },
+  {
+   "start_seconds": 406,
+   "title": "Tragedia na planie filmowym",
+   "summary_1_sentence": "Rozmowa o wypadku z ostrą amunicją na planie w Stanach i skojarzenia z Krukiem.",
+   "tags": [
+    "film",
+    "wypadek",
+    "plan filmowy",
+    "stany"
+   ]
+  },
+  {
+   "start_seconds": 469,
+   "title": "Książki motywacyjne",
+   "summary_1_sentence": "Żarty z książek motywacyjnych i życiowych porad.",
+   "tags": [
+    "książki",
+    "motywacja",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 520,
+   "title": "16 godzin pracy dziennie",
+   "summary_1_sentence": "Omówienie wypowiedzi ojca Maty o pracy po 16 godzin i reakcji innych osób publicznych.",
+   "tags": [
+    "praca",
+    "sukces",
+    "tata maty",
+    "zandberg",
+    "godziny"
+   ]
+  },
+  {
+   "start_seconds": 641,
+   "title": "Praca w mediach a praca fizyczna",
+   "summary_1_sentence": "Dyskusja o tym, że sukces nie zawsze wynika z liczby przepracowanych godzin i że praca w mediach różni się od pracy w magazynie.",
+   "tags": [
+    "praca",
+    "media",
+    "sukces",
+    "dziennikarze"
+   ]
+  },
+  {
+   "start_seconds": 815,
+   "title": "Zakończenie i podziękowania dla Radka",
+   "summary_1_sentence": "Podziękowania za montaż i powtórzenie żartu o braku innej drogi.",
+   "tags": [
+    "zakończenie",
+    "montaż",
+    "radek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mata",
+  "Adrian Zandberg",
+  "Kamil Dziubka",
+  "Tomasz Lis",
+  "Krzysztof Stanowski",
+  "Doda",
+  "Nergal",
+  "Marysia Sadowska",
+  "Radek"
+ ],
+ "running_jokes": [
+  "Innej drogi dla normalnych ludzi nie ma",
+  "Dogłębne omawianie tematów",
+  "Horoskopy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 520,
+   "text": "Innej drogi dla normalnego człowieka nie ma."
+  },
+  {
+   "start_seconds": 840,
+   "text": "Pamiętaj, masz 16-godzinny dzień pracy."
+  }
+ ]
+}

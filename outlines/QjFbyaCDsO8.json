@@ -1,0 +1,117 @@
+{
+ "id": "QjFbyaCDsO8",
+ "title": "Jak naprawdę działa atom?",
+ "date": "2025-10-30",
+ "duration": 902,
+ "summary": "Tomek pokazuje własnoręcznie zbudowany spektroskop i tłumaczy, jak z widma światła odczytuje się skład atmosfery i zachowanie elektronów w atomie. Potem rozmowa schodzi na krach cen skórek w Counter-Strike 2, wdzięczność za komentarze pod filmami i najpopularniejszy film Tomka, czyli pizzę studenta.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Spektroskop na Raspberry Pi",
+   "summary_1_sentence": "Tomek prezentuje własny spektroskop z kamerą i sferą całkującą oraz tłumaczy, skąd bierze się niebieski pik w świetle LED.",
+   "tags": [
+    "spektroskop",
+    "raspberry pi",
+    "led",
+    "światło",
+    "diy"
+   ]
+  },
+  {
+   "start_seconds": 141,
+   "title": "Lepszy spektrometr astronomiczny",
+   "summary_1_sentence": "Pokazuje zaawansowany spektrometr z siatką dyfrakcyjną, służący do badania Słońca i gwiazd.",
+   "tags": [
+    "spektrometr",
+    "astronomia",
+    "słońce",
+    "siatka",
+    "wodór"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Widmo nieba i absorpcja",
+   "summary_1_sentence": "Wyjaśnia, że przerwy w widmie światła słonecznego pokazują, co pochłania energię w atmosferze.",
+   "tags": [
+    "widmo",
+    "absorpcja",
+    "atmosfera",
+    "tęcza",
+    "słońce"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Krach skórek w Counter-Strike 2",
+   "summary_1_sentence": "Rozmowa o aktualizacji, po której rzadkie skiny straciły wartość, a ekwipunki graczy potaniały o dziesiątki tysięcy dolarów.",
+   "tags": [
+    "counter-strike",
+    "skiny",
+    "krach",
+    "valve",
+    "inwestorzy"
+   ]
+  },
+  {
+   "start_seconds": 532,
+   "title": "Linie Fraunhofera i elektrony",
+   "summary_1_sentence": "Tomek tłumaczy, jak pierwiastki emitują światło o określonej długości fali, gdy elektrony spadają na niższe poziomy energii.",
+   "tags": [
+    "fizyka",
+    "elektrony",
+    "fraunhofer",
+    "foton",
+    "atom"
+   ]
+  },
+  {
+   "start_seconds": 712,
+   "title": "Wdzięczność za komentarze i krytykę",
+   "summary_1_sentence": "Tomek mówi, że lubi być poprawiany w komentarzach, i wyjaśnia, że jego film o telewizorach nie miał być rywalizacją ze Stilgarem.",
+   "tags": [
+    "komentarze",
+    "youtube",
+    "krytyka",
+    "stilgar",
+    "telewizory"
+   ]
+  },
+  {
+   "start_seconds": 842,
+   "title": "Pizza studenta",
+   "summary_1_sentence": "Najpopularniejszy film Tomka sprzed 10 lat to prosty przepis na pizzę, który ma miliony wyświetleń.",
+   "tags": [
+    "pizza",
+    "youtube",
+    "kanał",
+    "tomek",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomek",
+  "Stilgar",
+  "Karol"
+ ],
+ "running_jokes": [
+  "\"Nic nie rozumiem\" przy wyjaśnieniach fizyki",
+  "Clair Obscur: Expedition 33 jako najlepsze, co wymyśliła ludzkość",
+  "Tomek zapraszający do poprawiania go w komentarzach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2220,
+   "text": "Wszystko się przekłada na światło."
+  },
+  {
+   "start_seconds": 512,
+   "text": "Pół życia nauczyłem się z komentarzy na YouTubie."
+  },
+  {
+   "start_seconds": 850,
+   "text": "Wejdźmy na mój kanał. To jest materiał sprzed 10 lat, jak pokazywałem najprostszą pizzę."
+  }
+ ]
+}

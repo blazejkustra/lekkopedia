@@ -1,0 +1,98 @@
+{
+ "id": "rbp4JTs3fOY",
+ "title": "Nie rozpoznasz, że to fake",
+ "date": "2025-02-13",
+ "duration": 893,
+ "summary": "Odcinek dotyczy oszustw na Facebooku i treści generowanych przez AI, w tym fałszywych filmów, oraz spadku zaufania do mediów. W części mailowej prowadzący rozmawiają o warunkach w areszcie po wyjściu Janusza Palikota i o historii człowieka, któremu zabrano 24 lata życia. Na koniec oglądają fragment o dziennikarzu Davidzie Carrze i serwisie Vice, w nawiązaniu do Kanału Zero.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Oszustwa na Facebooku",
+   "summary_1_sentence": "Fałszywe posty o urodzinach służą do zbierania nabierających się osób, którym potem można wciskać oszustwa na wnuczka lub na BLIK-a.",
+   "tags": [
+    "facebook",
+    "oszustwa",
+    "phishing",
+    "seniorzy"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "AI i trudne do wykrycia deepfejki",
+   "summary_1_sentence": "Internet zalewają treści tworzone przez sztuczną inteligencję, a prowadzący zastanawiają się, jak je regulować.",
+   "tags": [
+    "ai",
+    "deepfake",
+    "regulacje",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 305,
+   "title": "Zaufanie do mediów i fałszywe wideo",
+   "summary_1_sentence": "Rozmowa o tym, komu ufać w internecie, o spadku zaufania do tradycyjnych mediów i o filmach wygenerowanych przez AI.",
+   "tags": [
+    "zaufanie",
+    "media",
+    "dezinformacja",
+    "kino",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 515,
+   "title": "Areszt tymczasowy i warunki w więzieniu",
+   "summary_1_sentence": "Po mailach widzów o warunkach w areszcie prowadzący omawiają kontrast między aresztem tymczasowym a karą pozbawienia wolności.",
+   "tags": [
+    "areszt",
+    "palikot",
+    "więzienie",
+    "prawo",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 675,
+   "title": "24 lata walki o odszkodowanie",
+   "summary_1_sentence": "Fragment materiału o człowieku, któremu zniszczono życie błędnymi oskarżeniami i który przez 24 lata walczy o sprawiedliwość.",
+   "tags": [
+    "wymiar sprawiedliwości",
+    "kanał zero",
+    "odszkodowanie",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 755,
+   "title": "David Carr i Vice",
+   "summary_1_sentence": "Prowadzący pokazują scenę, w której dziennikarz New York Timesa gasi pewność siebie twórców Vice, i zestawiają ją z Kanałem Zero.",
+   "tags": [
+    "vice",
+    "dziennikarstwo",
+    "new york times",
+    "kanał zero",
+    "media"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Janusz Palikot",
+  "David Carr",
+  "Adam Szustak"
+ ],
+ "running_jokes": [
+  "Gutenberg i powrót do prasy drukowanej",
+  "Tysiąc piesków robiących jogę synchronicznie",
+  "Telefon wpadł do kibla"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 84,
+   "text": "Hej, cześć mamo, to mój nowy telefon, zapisz sobie ten numer."
+  },
+  {
+   "start_seconds": 331,
+   "text": "To ja już będę chodził do teatru, bo przynajmniej będę wiedział, że to co oglądam, jest prawdziwe."
+  }
+ ]
+}

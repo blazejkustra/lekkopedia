@@ -1,0 +1,80 @@
+{
+ "id": "TUXomCB7PPQ",
+ "title": "Bytom - LS #408",
+ "date": "2012-09-19",
+ "duration": 308,
+ "summary": "Odcinek zaczyna się od rozmowy o makijażu i jego sensie, a główny temat to Bytom, w którym zamontowano kamery rozpoznające podejrzane zachowania. Prowadzący żartują o prywatności, Fundacji Panoptykon i scenariuszach z maczetą.",
+ "topics": [
+  {
+   "start_seconds": 27,
+   "title": "Wstęp i makijaż",
+   "summary_1_sentence": "Rozmowa o amerykańskich prezenterkach bez makijażu i o tym, dla kogo kobiety się malują.",
+   "tags": [
+    "makijaż",
+    "prezenterki",
+    "wstęp",
+    "kobiety"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Britney Spears i losowy fakt",
+   "summary_1_sentence": "Random o krótkim małżeństwie Britney Spears i porównanie z Kim Kardashian.",
+   "tags": [
+    "random",
+    "britney spears",
+    "małżeństwo"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Kamery w Bytomiu",
+   "summary_1_sentence": "Bytom instaluje kamery rozpoznające zachowania, co prowadzący komentują żartami o nazwie miasta.",
+   "tags": [
+    "bytom",
+    "kamery",
+    "monitoring",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 205,
+   "title": "Fundacja Panoptykon",
+   "summary_1_sentence": "Omawiają stanowisko fundacji w sprawie praw obywateli wobec monitoringu.",
+   "tags": [
+    "panoptykon",
+    "prywatność",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Scenariusz z maczetą",
+   "summary_1_sentence": "Absurdalna wizja rozstania z maczetą w ręku i policji obserwującej na monitorach.",
+   "tags": [
+    "maczeta",
+    "policja",
+    "absurd",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Chuck Norris",
+  "Britney Spears",
+  "Kim Kardashian"
+ ],
+ "running_jokes": [
+  "żarty z nazwy Bytom",
+  "maczeta kupiona w sklepie",
+  "Rich Kids of Instagram"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 232,
+   "text": "Patrz, kochanie, jaką maczetę kupiłem, patrz, jak błyska w słońcu."
+  }
+ ]
+}

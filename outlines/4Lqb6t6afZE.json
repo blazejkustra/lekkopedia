@@ -1,0 +1,79 @@
+{
+ "id": "4Lqb6t6afZE",
+ "title": "Włodek kupił BMW - Lekko Stronniczy 1491",
+ "date": "2021-06-21",
+ "duration": 879,
+ "summary": "Prowadzący nagrywają pod orzechem i próbują ukoić nerwy po sobotnim meczu Polski ze Słowacją. Rozmawiają o presji i psychice reprezentantów, o BMW Włodka oraz o historii czołgu przerobionego na kurnik.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Nagrywanie po meczu ze Słowacją",
+   "summary_1_sentence": "Siedzą pod drzewem i próbują ukoić nerwy po sobotnim meczu reprezentacji.",
+   "tags": [
+    "euro 2020",
+    "słowacja",
+    "mecz",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 203,
+   "title": "Dlaczego reprezentacja nie gra",
+   "summary_1_sentence": "Dyskutują o presji na kadrze i o roli Lewandowskiego w zespole.",
+   "tags": [
+    "reprezentacja",
+    "lewandowski",
+    "presja",
+    "piłka nożna"
+   ]
+  },
+  {
+   "start_seconds": 466,
+   "title": "BMW Włodka",
+   "summary_1_sentence": "Rozmawiają o zakupie samochodu BMW i jego wyposażeniu.",
+   "tags": [
+    "bmw",
+    "samochody",
+    "zakup"
+   ]
+  },
+  {
+   "start_seconds": 599,
+   "title": "Przygotowanie mentalne piłkarzy",
+   "summary_1_sentence": "Uważają, że kadrze brakuje dobrego przygotowania mentalnego i psychologa.",
+   "tags": [
+    "psychologia",
+    "piłkarze",
+    "kadra"
+   ]
+  },
+  {
+   "start_seconds": 692,
+   "title": "Czołg przerobiony na kurnik",
+   "summary_1_sentence": "Czytają maila o czołgu z 1939 roku, z którego powstał kurnik.",
+   "tags": [
+    "maile",
+    "czołg",
+    "historia",
+    "kurnik"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Lewandowski",
+  "Wojciech Szczęsny"
+ ],
+ "running_jokes": [
+  "Czołgi przerabiane na kurniki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 203,
+   "text": "Nagle każdy jest ekspertem i wie, co trzeba zrobić."
+  },
+  {
+   "start_seconds": 599,
+   "text": "Moim zdaniem brakuje dobrego przygotowania mentalnego."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "trQyNjUxokg",
+ "title": "Jesteś nim, jeśli oglądasz reklamy",
+ "date": "2024-07-08",
+ "duration": 780,
+ "summary": "Punktem wyjścia jest narzekanie Krzysztofa Stanowskiego na reklamy przed seansem w kinie, z którego prowadzący robią temat o niewolnikach reklam. W odcinku pojawiają się też zarobki, namiot na dachu Porsche, spotkanie z prezydentem Krakowa, viral z Bolesławca i recytowana Lokomotywa po 30 sekundach reklamy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i spóźnienie do kina",
+   "summary_1_sentence": "Luźny początek, w którym prowadzący żartują o spóźnieniu na film i o pomarańczach.",
+   "tags": [
+    "wstęp",
+    "kino",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Stanowski i reklamy w kinie",
+   "summary_1_sentence": "Omawiają skargę Krzysztofa Stanowskiego na reklamy przed filmem Inside Out i na to, że zrobiono z widzów niewolników.",
+   "tags": [
+    "stanowski",
+    "kino",
+    "reklamy",
+    "inside out"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Od jakich zarobków wolno narzekać",
+   "summary_1_sentence": "Rozmawiają o pytaniu, od ilu zarobków wypada narzekać na ceny, i o tym, że w Krakowie średnie zarobki przegoniły Warszawę.",
+   "tags": [
+    "zarobki",
+    "ceny",
+    "kraków",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Namiot na dachu Porsche",
+   "summary_1_sentence": "Oglądają post o namiocie dachowym do Porsche i dyskutują, czy spanie na dachu auta ma sens.",
+   "tags": [
+    "porsche",
+    "namiot",
+    "samochody",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Prezydent Krakowa i zaproszenie",
+   "summary_1_sentence": "Żartują o tym, że ekipa z Krakowa nie została oficjalnie zaproszona na spotkanie z prezydentem Aleksandrem Miszalskim.",
+   "tags": [
+    "kraków",
+    "miszalski",
+    "zaproszenie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Wypadek i pani z nagrania",
+   "summary_1_sentence": "Komentują viralowe nagranie z wypadkiem, w którym uczestniczył kierowca BMW, i reakcję pani na miejscu.",
+   "tags": [
+    "viral",
+    "bmw",
+    "wypadek",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Market w Bolesławcu",
+   "summary_1_sentence": "Oglądają materiał z Bolesławca, gdzie mieszkańcy czekają na budowę marketu, i komentują viral sprzed 10 lat.",
+   "tags": [
+    "bolesławiec",
+    "market",
+    "gazeta.pl",
+    "viral"
+   ]
+  },
+  {
+   "start_seconds": 581,
+   "title": "Reklama przed filmem i Lokomotywa",
+   "summary_1_sentence": "Przed puszczeniem wiersza Lokomotywa czekają na koniec reklam i wzywają widzów do odmowy bycia niewolnikami reklam.",
+   "tags": [
+    "reklamy",
+    "lokomotywa",
+    "niewolnicy",
+    "kino"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Stanowski",
+  "Aleksander Miszalski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Niewolnicy reklam",
+  "Przychodźcie do kina 20 minut po czasie",
+  "Porsche"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 54,
+   "text": "Zrobili z was niewolników."
+  },
+  {
+   "start_seconds": 741,
+   "text": "Nie dajmy zrobić z siebie niewolników."
+  },
+  {
+   "start_seconds": 741,
+   "text": "Przychodźcie do kina 20 minut po czasie."
+  }
+ ]
+}

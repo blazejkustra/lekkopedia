@@ -1,0 +1,111 @@
+{
+ "id": "M7k2aCBp-hE",
+ "title": "Komentujemy mecz POLSKA vs SZWECJA",
+ "date": "2026-04-07",
+ "duration": 975,
+ "summary": "Po świątecznym wstępie prowadzący komentują filmik o typowym dniu warszawiaka i omawiają nową kartę do kin studyjnych. Główną częścią jest rozmowa o meczu Polska–Szwecja, w którym Polska przegrała, oraz o stresie przy oglądaniu reprezentacji i roli Lewandowskiego.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Po świętach i typowy dzień warszawiaka",
+   "summary_1_sentence": "Prowadzący zaczynają od żartobliwego wiersza o świętach i komentują filmik pokazujący typowy dzień warszawiaka.",
+   "tags": [
+    "święta",
+    "warszawiacy",
+    "warszawa",
+    "żarty",
+    "filmik"
+   ]
+  },
+  {
+   "start_seconds": 169,
+   "title": "Karta do kin studyjnych",
+   "summary_1_sentence": "Omawiają nową kartę unlimited do kin studyjnych, jej ceny i porównują ją z Cinema City Unlimited.",
+   "tags": [
+    "kino",
+    "karta",
+    "cinema city",
+    "studyjne",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 326,
+   "title": "Wozy strażackie i szukanie sponsora",
+   "summary_1_sentence": "Krótka dygresja o tym, że w odcinku nie padła wzmianka o Alfie, oraz o wyższości Volvo nad MAN i Iveco.",
+   "tags": [
+    "straż",
+    "volvo",
+    "żarty",
+    "dygresja"
+   ]
+  },
+  {
+   "start_seconds": 353,
+   "title": "Mecz Polska–Szwecja",
+   "summary_1_sentence": "Karol przyznaje, że przy meczu zasnął ze stresu, a Włodek relacjonuje przebieg spotkania i oddaną wygraną.",
+   "tags": [
+    "piłka nożna",
+    "polska",
+    "szwecja",
+    "urban",
+    "mundial"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Lewandowski, Szczęsny i ocena meczu",
+   "summary_1_sentence": "Dyskusja o tym, czy Polska może grać bez Lewandowskiego, o bramkarzach i o tym, czy mecz był do wygrania.",
+   "tags": [
+    "lewandowski",
+    "szczęsny",
+    "kadra",
+    "analiza",
+    "mundial"
+   ]
+  },
+  {
+   "start_seconds": 922,
+   "title": "Moneyball i zakończenie",
+   "summary_1_sentence": "Włodek porównuje Karola do Billy’ego Beane’a z Moneyballa i polecają film na pożegnanie.",
+   "tags": [
+    "moneyball",
+    "netflix",
+    "film",
+    "stres",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Michael Jackson",
+  "Jan Urban",
+  "Robert Lewandowski",
+  "Wojciech Szczęsny",
+  "Kacper",
+  "Brad Pitt",
+  "Billy Beane",
+  "Matias de Boer"
+ ],
+ "running_jokes": [
+  "Włodek jako „NPC kibic” oglądający jeden mecz",
+  "Zgryźliwe uwagi o byciu „warszawiakiem”",
+  "Żarty o tym, że Karol nie może oglądać reprezentacji ze stresu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 1145,
+   "text": "Jak obejrzałem już ten jeden mecz, to ja już jestem ekspertem od polskiej piłki nożnej na każdy temat."
+  },
+  {
+   "start_seconds": 384,
+   "text": "Oglądanie meczu polskiej reprezentacji nie jest na moje nerwy."
+  },
+  {
+   "start_seconds": 2272,
+   "text": "Mam wrażenie, że jesteś jak trochę jak obcy, który przeleciał na ziemię po raz pierwszy."
+  }
+ ]
+}

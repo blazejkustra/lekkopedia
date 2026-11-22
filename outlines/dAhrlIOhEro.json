@@ -1,0 +1,111 @@
+{
+ "id": "dAhrlIOhEro",
+ "title": "The Pirate Bay - LS #401",
+ "date": "2012-09-10",
+ "duration": 401,
+ "summary": "Poniedziałkowy odcinek, w którym prowadzący omawiają serwis The Pirate Bay, ucieczkę jego współzałożyciela do Kambodży i szwedzką pomoc dla tego kraju. Później przechodzą do wesołego kierowcy autobusu linii 511 w Warszawie i do rozmowy o tym, że lubienie swojej pracy nie zależy od jej prestiżu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i pora nagrywania",
+   "summary_1_sentence": "Żartobliwe otwarcie odcinka i pytanie, dlaczego nagrywają wcześniej, niż go publikują.",
+   "tags": [
+    "wstęp",
+    "poniedziałek",
+    "nagrywanie"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Random na dziś o gwiazdach i chomikach",
+   "summary_1_sentence": "Karol czyta dziwaczne przesądy pogodowe i zwierzęce w ramach codziennego randomu.",
+   "tags": [
+    "random",
+    "pogoda",
+    "żarty",
+    "bogate dzieciaki"
+   ]
+  },
+  {
+   "start_seconds": 101,
+   "title": "The Pirate Bay i ucieczka do Kambodży",
+   "summary_1_sentence": "Omawiają serwis wymiany plików, oskarżenia wobec jego twórcy i jego ucieczkę do Kambodży.",
+   "tags": [
+    "pirate bay",
+    "kambodża",
+    "internet",
+    "ekstradycja"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Szwedzka pomoc dla Kambodży",
+   "summary_1_sentence": "Szwecja przeznacza 59 milionów dolarów dla Kambodży tuż po porozumieniu w sprawie wydania, co prowadzący komentują ironicznie.",
+   "tags": [
+    "szwecja",
+    "kambodża",
+    "pieniądze",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Marriott i apartamenty w Warszawie",
+   "summary_1_sentence": "Żarty o mieszkaniach z widokiem na hotel Marriott i o bogatych ludziach bez gustu.",
+   "tags": [
+    "warszawa",
+    "marriott",
+    "mieszkania",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 283,
+   "title": "Wesoły kierowca linii 511",
+   "summary_1_sentence": "Film z kierowcą warszawskiego autobusu, który wita pasażerów przez mikrofon.",
+   "tags": [
+    "autobus",
+    "warszawa",
+    "mpk",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 335,
+   "title": "Lubić swoją pracę",
+   "summary_1_sentence": "Rozmowa o tym, że radość z pracy nie zależy od jej statusu ani zarobków.",
+   "tags": [
+    "praca",
+    "zarobki",
+    "refleksja"
+   ]
+  },
+  {
+   "start_seconds": 388,
+   "title": "Mandat w MPK",
+   "summary_1_sentence": "Włodek przyznaje się do załatwienia mandatu w komunikacji miejskiej.",
+   "tags": [
+    "mpk",
+    "mandat",
+    "korupcja",
+    "anegdota"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Gottfrid Svartholm Warg"
+ ],
+ "running_jokes": [
+  "hotel Marriott w Warszawie",
+  "Rich Kids of Instagram",
+  "Random na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 388,
+   "text": "Ja nie miałem legitymacji przy sobie wtedy."
+  }
+ ]
+}

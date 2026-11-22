@@ -1,0 +1,152 @@
+{
+ "id": "kuxqpYJdpbI",
+ "title": "Komentujemy akcję łatwogang",
+ "date": "2026-05-11",
+ "duration": 960,
+ "summary": "Prowadzący poświęcają odcinek głośnemu streamowi charytatywnemu Łatwogang i Bedoesa dla dzieci chorych na raka. Omawiają występ Dody, uwagi sąsiadów, obecność celebrytów i to, czy faktycznie wpłacali pieniądze. W dalszej części wspominają własne dawne zbiórki, historię Włodka z DKMS oraz nieudaną licytację nocowanki z Julią Wieniawą na WOŚP.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Intro i tajne łowisko Włodka",
+   "summary_1_sentence": "Żarty z okularów i rozmowa o łowisku, które Włodek chce zachować w tajemnicy.",
+   "tags": [
+    "intro",
+    "wędkarstwo",
+    "łowisko",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Stream Łatwoganga i Bedoesa",
+   "summary_1_sentence": "Karol proponuje poświęcić cały odcinek akcji charytatywnej, która przez 9 dni zbierała pieniądze dla chorych dzieci.",
+   "tags": [
+    "Łatwogang",
+    "Bedoes",
+    "zbiórka",
+    "stream",
+    "charytatywność"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Doda śpiewa hymn",
+   "summary_1_sentence": "Karol ocenia występ Dody jako zbyt poprawny i bez emocji, choć ludziom się podobał.",
+   "tags": [
+    "Doda",
+    "hymn",
+    "występ",
+    "opinie",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Sąsiedzi i cisza nocna",
+   "summary_1_sentence": "Żartobliwa rozmowa o hałasie podczas wielodniowego streamu i o tym, że sąsiedzi w końcu odpuścili.",
+   "tags": [
+    "sąsiedzi",
+    "hałas",
+    "cisza nocna",
+    "stream",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 351,
+   "title": "Celebryci na streamie i ich wpłaty",
+   "summary_1_sentence": "Karol krytykuje celebrytów, którzy przyjeżdżali dla własnego wizerunku, a Włodek broni dobrych intencji i podkreśla wynik zbiórki.",
+   "tags": [
+    "celebryci",
+    "wizerunek",
+    "wpłaty",
+    "Monika Olejnik",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 535,
+   "title": "Pojednanie Tedego i Peji",
+   "summary_1_sentence": "Wątek tego, że akcja pomogła pogodzić się raperom, i dyskusja czy to prawdziwe pojednanie.",
+   "tags": [
+    "Tede",
+    "Peja",
+    "rap",
+    "pojednanie",
+    "kibice"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Dawne zbiórki Lekko Stronniczych",
+   "summary_1_sentence": "Wspomnienie własnych akcji charytatywnych bez dzisiejszych platform i problemów, które potrafią generować takie zbiórki.",
+   "tags": [
+    "zbiórki",
+    "Lekko Stronniczy",
+    "oszustwa",
+    "wspomnienia",
+    "pomaganie"
+   ]
+  },
+  {
+   "start_seconds": 793,
+   "title": "DKMS i Korwin-Mikke w Sopocie",
+   "summary_1_sentence": "Włodek opowiada, jak w 2013 roku na Openerze zapisał się do bazy DKMS po tym, jak natknęli się na przemawiającego Janusza Korwin-Mikkego.",
+   "tags": [
+    "DKMS",
+    "Korwin-Mikke",
+    "Opener",
+    "Sopot",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 871,
+   "title": "Nocowanka z Julią Wieniawą na WOŚP",
+   "summary_1_sentence": "Omówienie licytacji, której zwycięzca nie wpłacił pieniędzy, i kolejnych osób, które się wycofały.",
+   "tags": [
+    "WOŚP",
+    "Julia Wieniawa",
+    "licytacja",
+    "aukcja",
+    "kontakt się urwał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Łatwogang",
+  "Bedoes",
+  "Doda",
+  "Edyta Górniak",
+  "Monika Olejnik",
+  "Tede",
+  "Peja",
+  "Janusz Korwin-Mikke",
+  "Karolina Korwin Piotrowska",
+  "Julia Wieniawa",
+  "Monika",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Zdanie „Zanim napiszesz...” przed przewidywanymi komentarzami",
+  "„W głowach mi się poprzewracało”",
+  "Włodek jako fanatyk wędkarstwa z tajną miejscówką",
+  "Okrzyk „Szok”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 507,
+   "text": "Zawsze jest 1000 powodów, żeby czegoś nie zrobić."
+  },
+  {
+   "start_seconds": 741,
+   "text": "Ziomek, masz pozostałe 360 ileś tam dni w roku."
+  },
+  {
+   "start_seconds": 924,
+   "text": "Czyli możemy powiedzieć, że nikt nie chce pójść na nocowankę z Julią Wieniawą."
+  }
+ ]
+}

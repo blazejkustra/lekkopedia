@@ -1,0 +1,93 @@
+{
+ "id": "bf_IRequsLo",
+ "title": "Boguś z M3 - LS #858",
+ "date": "2014-06-11",
+ "duration": 298,
+ "summary": "Odcinek o Bogusiu z M3, kierowcy BMW M3 szalejącym po Warszawie, i o reakcjach policji, premiera i kierowcy rajdowego Tomasza Kuchara. Prowadzący krytykują pomysły ograniczeń mocy aut i obietnice premiera. Na koniec zachęcają do kupowania koszulek i wysyłania zdjęć do kolażu.",
+ "topics": [
+  {
+   "start_seconds": 14,
+   "title": "Boguś z M3 w Warszawie",
+   "summary_1_sentence": "Kierowca BMW M3 wywołał ogólnopolską kontrowersję, a premier zapowiedział zaostrzenie przepisów.",
+   "tags": [
+    "Boguś",
+    "BMW M3",
+    "Warszawa",
+    "premier"
+   ]
+  },
+  {
+   "start_seconds": 39,
+   "title": "Rzecznik policji i Tomasz Kuchar",
+   "summary_1_sentence": "Kuchar oburzył się na określenie kierowcy mianem rajdowca, bo rajdowcy ścigają się na torach.",
+   "tags": [
+    "rajdowiec",
+    "Sokołowski",
+    "Kuchar",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 92,
+   "title": "Elektroniczne ograniczniki prędkości",
+   "summary_1_sentence": "Prowadzący sceptycznie oceniają pomysł obowiązkowych ograniczników, porównując go do historii z alkomatami.",
+   "tags": [
+    "ograniczniki",
+    "alkomaty",
+    "prawo",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 144,
+   "title": "Boguś jak Batman",
+   "summary_1_sentence": "Żarty o zablurowanej twarzy i o tym, że Boguś jedzie lewym pasem po sprawiedliwość.",
+   "tags": [
+    "Batman",
+    "lewy pas",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 196,
+   "title": "Premier i dresiarstwo za kółkiem",
+   "summary_1_sentence": "Krytyka obietnicy premiera, że kierowca zostanie złapany do wtorku, i ocena ścigania się jako niedojrzałości.",
+   "tags": [
+    "Tusk",
+    "prawo jazdy",
+    "dresiarz",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 248,
+   "title": "Koszulki i kolaż",
+   "summary_1_sentence": "Prośba o zdjęcia w koszulkach z akcji do wspólnego kolażu.",
+   "tags": [
+    "koszulki",
+    "kolaż",
+    "akcja",
+    "dom dziecka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mariusz Sokołowski",
+  "Tomasz Kuchar",
+  "Donald Tusk"
+ ],
+ "running_jokes": [
+  "Boguś jako Batman warszawskich dróg",
+  "Skille w Photoshopie przy kolażu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 144,
+   "text": "Boguś jedzie odebrać sprawiedliwość niesprawiedliwym, jedzie wyprzedzić tych, którzy jadą wolno."
+  },
+  {
+   "start_seconds": 248,
+   "text": "Dajmy mu jeździć, tylko wyznaczmy mu drogi."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "-rHYrElFTvo",
+ "title": "Chuck Norris - LS #240",
+ "date": "2012-01-27",
+ "duration": 321,
+ "summary": "Piątkowy odcinek zaczyna się od zapowiedzi pani Kasi, a potem prowadzący żartują o protestach przeciw drożejącym cenom paliw. Dalej mowa o wywiadzie z Chuckiem Norrisem i o tym, że gwiazdy zawsze chwalą Polskę, a na końcu pojawia się pozdrowienie dla sprzedawcy Mateusza i dygresja o kaucji za butelki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wejście i trzy pani Kasie",
+   "summary_1_sentence": "Prowadzący witają widzów w piątek i zapowiadają trzy pani Kasie.",
+   "tags": [
+    "wstęp",
+    "pani kasia",
+    "piątek"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Ceny paliw i protest kierowców",
+   "summary_1_sentence": "Żartują z kryzysu, protestów kierowców jadących wolno na stację oraz z porównań ceny benzyny do piwa.",
+   "tags": [
+    "paliwo",
+    "protest",
+    "kryzys",
+    "benzyna"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Chuck Norris w Polsce",
+   "summary_1_sentence": "Komentują, że Chuck Norris chwali Polskę, i zastanawiają się, czy gwiazdy mówią tak z grzeczności.",
+   "tags": [
+    "chuck norris",
+    "gwiazdy",
+    "wywiady",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 237,
+   "title": "Mateusz i sklep z alkoholem",
+   "summary_1_sentence": "Prowadzący pozdrawiają sprzedawcę Mateusza i drwią z kaucji za butelki oraz piwa w puszce.",
+   "tags": [
+    "mateusz",
+    "sklep",
+    "kaucja",
+    "alkohol"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Chuck Norris",
+  "pani Kasia",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "pani Kasia wstawiona losowo w środek zdania",
+  "prawdziwi mężczyźni nie biorą piwa w puszce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 126,
+   "text": "Cena litra benzyny przekroczyła cenę litra piwa, więc nie bądź głupi, pij piwo."
+  },
+  {
+   "start_seconds": 79,
+   "text": "Proszę pana, wystrzelać protestujących, pozamykać do pudeł."
+  }
+ ]
+}

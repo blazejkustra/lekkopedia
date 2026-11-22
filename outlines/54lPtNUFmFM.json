@@ -1,0 +1,108 @@
+{
+ "id": "54lPtNUFmFM",
+ "title": "Mandaty - LS #416",
+ "date": "2012-10-01",
+ "duration": 372,
+ "summary": "Odcinek zaczyna się od żartów o weekendowych imprezach i bogatych dzieciach Instagramu, po czym przechodzi do spotkania Waldemara Pawlaka z producentami gier. W drugiej części prowadzący komentarzem opisują wysokie mandaty za jazdę bez biletu w Krakowie i dają porady dla studentów przed egzaminami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Weekend, którego nikt nie pamięta",
+   "summary_1_sentence": "Wstępne żarty o imprezach i o tym, że czego nie można opowiedzieć w programie, tego pewnie nie warto pamiętać.",
+   "tags": [
+    "weekend",
+    "imprezy",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Bogate dzieci i reklama portalu o nauce",
+   "summary_1_sentence": "Żart o bogatych dzieciach polskiego Instagramu i o radiowej reklamie, która kusi studentów informacją, że nie muszą płacić za egzaminy.",
+   "tags": [
+    "bogate dzieci",
+    "instagram",
+    "reklama",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Swag i Jarek Kuźniar",
+   "summary_1_sentence": "Losowy fakt o rzekomym pochodzeniu słowa „swag” i parodia powitania w stylu Jarka Kuźniara.",
+   "tags": [
+    "swag",
+    "losowy fakt",
+    "jarek kuźniar",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Pawlak i producenci gier",
+   "summary_1_sentence": "Rozmowa o spotkaniu wicepremiera Pawlaka z polską branżą gier, ze skeczem o rządowych iPadach i żartami o tym, co Karol wie o grach.",
+   "tags": [
+    "pawlak",
+    "gry",
+    "cd projekt",
+    "branża gier",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Wiedźmin i drewniane dialogi",
+   "summary_1_sentence": "Prowadzący żartują, że po wejściu Pawlaka do projektu Wiedźmin zacząłby gadać o rolnikach, i komentują drewniane dialogi gry.",
+   "tags": [
+    "wiedźmin",
+    "dialogi",
+    "gry",
+    "sapkowski"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Mandaty za jazdę bez biletu w Krakowie",
+   "summary_1_sentence": "Rozmowa o podniesionym do 240 zł mandacie za brak biletu i o tym, co może, a czego nie może kontroler.",
+   "tags": [
+    "mandat",
+    "kraków",
+    "bilet",
+    "kanary"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Porada dla studenta przed egzaminem ustnym",
+   "summary_1_sentence": "Nowy dział z radą, by przychodzić na czas albo spóźniony, ale nigdy za wcześnie, żeby nie siedzieć z panikującymi na korytarzu.",
+   "tags": [
+    "egzamin",
+    "student",
+    "porada",
+    "studia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Waldemar Pawlak",
+  "Jarek Kuźniar",
+  "Andrzej Sapkowski"
+ ],
+ "running_jokes": [
+  "bogate dzieci polskiego Instagramu",
+  "Karol jako wielki znawca gier",
+  "życzenie, żeby było „dobrze, ciepło i wilgotno”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 265,
+   "text": "Za naszych czasów była stówa i to było bardzo dużo."
+  },
+  {
+   "start_seconds": 343,
+   "text": "Żeby wam zawsze było dobrze, ciepło i wilgotno."
+  }
+ ]
+}

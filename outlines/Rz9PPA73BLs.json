@@ -1,0 +1,91 @@
+{
+ "id": "Rz9PPA73BLs",
+ "title": "Jesteśmy Kliętelą - LS #613",
+ "date": "2013-07-03",
+ "duration": 325,
+ "summary": "Odcinek nagrany podczas Openera zaczyna się od żartów o kosztach codziennych lotów do Krakowa, a potem przechodzi do obsługi klienta w polskich sklepach. Prowadzący opowiadają własne doświadczenia, a następnie komentują ultraszybki internet z laboratoriów i ofertę Orange.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Codzienne loty z Openera do Krakowa",
+   "summary_1_sentence": "Żartobliwe wyliczanie, ile kosztuje codzienne dojeżdżanie na nagranie, i ile trzeba na YouTubie zarobić, żeby to się opłacało.",
+   "tags": [
+    "opener",
+    "koszty",
+    "youtube",
+    "set"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Klienci i system MLM",
+   "summary_1_sentence": "Dygresja o tym, że wszyscy są klientami, oraz parodia sprzedawcy szamponu z systemu wielopoziomowego.",
+   "tags": [
+    "mlm",
+    "parodia",
+    "klient",
+    "szampon"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Ranking obsługi klienta w Polsce",
+   "summary_1_sentence": "Raport pokazuje, że sklepy z lepszą obsługą zarabiają więcej, a najgorzej obsługują sklepy odzieżowe i księgarnie.",
+   "tags": [
+    "obsługa klienta",
+    "raport",
+    "sklepy",
+    "ranking"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Historia ze sklepu z butami",
+   "summary_1_sentence": "Karol opowiada, jak w pustym sklepie nikt się nim nie zainteresował, bo sprzedawcy rozmawiali o sobotniej imprezie.",
+   "tags": [
+    "sklep",
+    "obsługa",
+    "anegdota",
+    "buty"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Rekordowo szybki internet",
+   "summary_1_sentence": "Naukowcy stworzyli łącze o prędkości 1,6 Tbit/s, które prowadzący porównują ze zwykłym domowym internetem.",
+   "tags": [
+    "internet",
+    "nauka",
+    "prędkość",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Orange i koncertowe zakończenie",
+   "summary_1_sentence": "Pochwała polskiego internetu, w tym oferty Orange na wakacje, i pożegnanie przed koncertami na Openerze.",
+   "tags": [
+    "orange",
+    "internet",
+    "opener",
+    "koncerty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Kabaret Ani Mru-Mru"
+ ],
+ "running_jokes": [
+  "Narzekanie na koszty dojazdu z Openera do Krakowa",
+  "Cytowanie kabaretu jako wzoru obsługi klienta"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 233,
+   "text": "To jest tylko wszystko takie dla nauki, Science for Science."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "S0ddDPOJJe0",
+ "title": "Mało contentu - LS #157",
+ "date": "2011-10-04",
+ "duration": 467,
+ "summary": "Odcinek o niczym: prowadzący komentują pomysł wyłączania świateł w nocy w Krakowie dla oszczędności, usługę wirtualnej dziewczyny i debatują w stylu politycznym. W tle trwa skecz o pośle, który traci poparcie i przesiada się na inną partię.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pierogi i pani Kasia",
+   "summary_1_sentence": "Grupa na Facebooku o pierogach i atrybuty pani Kasi otwierają odcinek.",
+   "tags": [
+    "pierogi",
+    "facebook",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Wyłączanie sygnalizacji świetlnej w nocy",
+   "summary_1_sentence": "Omawiają pomysł oszczędzenia 250 tysięcy miesięcznie przez wyłączenie świateł w mieście.",
+   "tags": [
+    "kraków",
+    "sygnalizacja",
+    "oszczędności",
+    "samorząd"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Moniczka w tle nagrania",
+   "summary_1_sentence": "Prowadzący zauważają odgłosy z drugiego pokoju i żartują o podchodzeniu do kobiet.",
+   "tags": [
+    "moniczka",
+    "kulisy",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Wirtualna dziewczyna",
+   "summary_1_sentence": "Przedstawiają stronę Fake Girlfriend i skecz o graczu w Minecrafta udającym zajęcie dziewczyną.",
+   "tags": [
+    "fake girlfriend",
+    "minecraft",
+    "samotność",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Odcinek bez contentu",
+   "summary_1_sentence": "Przyznają, że to odcinek o niczym, i wracają do debaty z posłem o kosztach hotelu poselskiego.",
+   "tags": [
+    "meta",
+    "debata",
+    "poseł",
+    "koszty"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Sondaże i zmiana partii",
+   "summary_1_sentence": "Poseł rozmawia z doradcą o sondażach, obwodnicy w Sułkowie i zmianie partii.",
+   "tags": [
+    "skecz",
+    "sondaże",
+    "obwodnica",
+    "partie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Moniczka",
+  "Maciek",
+  "Rysiu"
+ ],
+ "running_jokes": [
+  "Skecze polityczne w stylu Proszę pana",
+  "Odcinek bez contentu",
+  "Miasta jak Płock, Słupsk i Suwałki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 214,
+   "text": "Wstydzisz się samotności? Zamów sobie wirtualną dziewczynę."
+  },
+  {
+   "start_seconds": 267,
+   "text": "Ten odcinek będzie o niczym."
+  }
+ ]
+}

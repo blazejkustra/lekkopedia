@@ -1,0 +1,77 @@
+{
+ "id": "JPzi6FTVh_w",
+ "title": "Karolmoll - LS #492",
+ "date": "2013-01-15",
+ "duration": 322,
+ "summary": "Wtorkowy odcinek z ciekawostką o pochodzeniu hasła Just Do It oraz historią grupy, która odpaliła race na Giewoncie w Sylwestra i sama nagrała to na YouTube. Prowadzący opowiadają też o ekscentrycznym kandydacie na prezydenta Czech i kończą żartami o nutach.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Powitanie i przejęzyczenie o codzienności",
+   "summary_1_sentence": "Prowadzący witają się i zastanawiają, czy program jest naprawdę codzienny.",
+   "tags": [
+    "intro",
+    "powitanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Just Do It i metody tortur",
+   "summary_1_sentence": "Losowy fakt o rzekomych ostatnich słowach skazańca, które stały się sloganem Nike, oraz o tym, jak lód może przypominać oparzenie.",
+   "tags": [
+    "nike",
+    "just do it",
+    "losowy fakt",
+    "tortury"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Race na Giewoncie",
+   "summary_1_sentence": "Grupa odpaliła w Sylwestra race na szczycie Giewontu i wrzuciła nagranie na YouTube, przez co dowiedziały się o tym władze parku.",
+   "tags": [
+    "giewont",
+    "tpn",
+    "race",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "Vladimir Franz kandydatem na prezydenta Czech",
+   "summary_1_sentence": "Ekscentryczny prawnik i kompozytor z irokezem startuje w wyborach, a prowadzący porównują go do muzyka z The Prodigy.",
+   "tags": [
+    "czechy",
+    "franz",
+    "wybory",
+    "the prodigy"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Spór o nuty i fis-moll",
+   "summary_1_sentence": "Parodia lekcji muzyki o krzyżyku, kluczu basowym i tonacji fis-moll.",
+   "tags": [
+    "muzyka",
+    "nuty",
+    "fis-moll",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Vladimir Franz",
+  "The Prodigy"
+ ],
+ "running_jokes": [
+  "Skecz „zomb zomb”",
+  "Przerywniki „jest jest jest” przy braku pomysłu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 107,
+   "text": "Sprawiasz wrażenie, jakbyś na studia nie chodził: mówisz to samo innymi słowami."
+  }
+ ]
+}

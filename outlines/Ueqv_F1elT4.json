@@ -1,0 +1,100 @@
+{
+ "id": "Ueqv_F1elT4",
+ "title": "Padły mocne słowa ",
+ "date": "2026-04-10",
+ "duration": 828,
+ "summary": "Prowadzący komentują spot Ewy Kopacz przeciw zakazowi palenia z maila widza, po czym czytają maile, w tym o montażystach w czołówce i kieleckiej golonce. Na końcu omawiają, czym jest Triduum Paschalne i post ścisły.",
+ "tags": [],
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Mail o spocie Ewy Kopacz",
+   "summary_1_sentence": "Widzowie przesłali spot Ewy Kopacz przeciwko zakazowi palenia w miejscach publicznych, a prowadzący żartują z lobbingu tytoniowego.",
+   "tags": [
+    "ewa kopacz",
+    "palenie",
+    "spot",
+    "lobbing",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Komory dla palaczy i minister zdrowia",
+   "summary_1_sentence": "Rozmowa o paleniu na lotniskach i o tym, że minister zdrowia nie powinien palić.",
+   "tags": [
+    "palenie",
+    "lotnisko",
+    "minister zdrowia",
+    "komora gazowa"
+   ]
+  },
+  {
+   "start_seconds": 333,
+   "title": "Kieleckie grubasy i przysięgi",
+   "summary_1_sentence": "Prowadzący oglądają filmik z piosenką kieleckich grubasów i zastanawiają się, z czego mogliby zrezygnować, a potem przechodzą do schabowego i karpia.",
+   "tags": [
+    "kielce",
+    "golonka",
+    "jedzenie",
+    "schabowy",
+    "karp"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Montażyści w czołówce",
+   "summary_1_sentence": "Mail od widza (prawdopodobnie Matiego) postuluje umieszczenie montażystów w czołówce, a prowadzący opowiadają o spotkaniu z nimi.",
+   "tags": [
+    "montażyści",
+    "czołówka",
+    "mati",
+    "spotkanie",
+    "sushi"
+   ]
+  },
+  {
+   "start_seconds": 689,
+   "title": "Triduum Paschalne",
+   "summary_1_sentence": "Włodek pyta, czy Karol bierze udział w Triduum Paschalnym, i zaczyna się dyskusja o mszach, punktach bonusowych i poście ścisłym.",
+   "tags": [
+    "triduum",
+    "kościół",
+    "wielki czwartek",
+    "post",
+    "religia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ewa Kopacz",
+  "Victoria",
+  "Mati",
+  "Kacper",
+  "Radek",
+  "Ola",
+  "Grzegorz Jankowski",
+  "Philip Morris"
+ ],
+ "running_jokes": [
+  "Wstawki z Grzegorzem Jankowskim („Nie mogę w to uwierzyć. Naprawdę”)",
+  "Odcinek zaczyna się od „Ciąkającego czołgu”",
+  "Kieleckie golonki i przysięgi kulinarne"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2352,
+   "text": "Czyli cały czas możemy zakładać, że to Radek."
+  },
+  {
+   "start_seconds": 2652,
+   "text": "No bo jakbym był po prostu ministrem zdrowia, nie no taką firmą typu Philip Morris."
+  },
+  {
+   "start_seconds": 4324,
+   "text": "Czy bierzesz udział w triduum paschalnym od dziś?"
+  }
+ ]
+}

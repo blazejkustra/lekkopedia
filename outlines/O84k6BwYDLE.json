@@ -1,0 +1,121 @@
+{
+ "id": "O84k6BwYDLE",
+ "title": "Sprawdzamy naszą sprawność fizyczną",
+ "date": "2026-05-21",
+ "duration": 816,
+ "summary": "Odcinek zaczyna się od hałaśliwego remontu u sąsiadów, po czym prowadzący rozmawiają o Taco Hemingwayu, wywiadach i muzycznych blendach. Dalej omawiają imprezę techno Circo Loco w Wilanowie, sprawdzają swoją sprawność testem wstawania z krzesła przez 30 sekund i czytają mail o pamięci w telefonie. Kończy się żartami o iPhonie Wojciecha Fibaka.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Remont i młot pneumatyczny",
+   "summary_1_sentence": "Włodek opowiada o ostatnim etapie remontu sąsiadów, podczas którego co jakiś czas w środku dnia odzywa się młot pneumatyczny.",
+   "tags": [
+    "remont",
+    "sąsiedzi",
+    "hałas",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 63,
+   "title": "Taco Hemingway i wywiady",
+   "summary_1_sentence": "Prowadzący zastanawiają się, dlaczego Taco Hemingway nie chodzi na wywiady, i dochodzą do wniosku, że po prostu nie ma takiej potrzeby.",
+   "tags": [
+    "taco hemingway",
+    "wywiady",
+    "muzyka",
+    "podcasty"
+   ]
+  },
+  {
+   "start_seconds": 90,
+   "title": "Muzyka między odcinkami i blendy",
+   "summary_1_sentence": "Włodek przyznaje, że polubił tani emocjonalizm, i rozmawiają o muzycznych blendach, w tym o kawałku z Taco Hemingwayem i JD Head.",
+   "tags": [
+    "muzyka",
+    "blendy",
+    "taco hemingway",
+    "spotify",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 247,
+   "title": "Circo Loco w Wilanowie",
+   "summary_1_sentence": "Omawiają imprezę techno pod pałacem w Wilanowie, opinie mieszkańców, śmieci po wydarzeniu oraz to, czy imprezy masowe powinny odbywać się przy zabytkach.",
+   "tags": [
+    "wilanów",
+    "techno",
+    "impreza",
+    "mieszkańcy",
+    "zabytki"
+   ]
+  },
+  {
+   "start_seconds": 505,
+   "title": "Test krzesła: ryzyko śmierci",
+   "summary_1_sentence": "Prowadzący wykonują 30-sekundowy test wstawania z krzesła i dochodzą do wniosku, że chyba nie umierają.",
+   "tags": [
+    "test",
+    "krzesło",
+    "sprawność",
+    "zdrowie",
+    "geriatria"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Mail Sylwii o pełnym telefonie",
+   "summary_1_sentence": "Słuchaczka z Androidem opisuje, jak jej telefon zapełniają zdjęcia, filmy i 208 aplikacji, odwracając narrację o Karolinie i iCloudzie.",
+   "tags": [
+    "mail",
+    "telefon",
+    "pamięć",
+    "icloud",
+    "aplikacje"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "iPhone Wojciecha Fibaka",
+   "summary_1_sentence": "Prowadzący żartują, że kiedyś znajdą iPhone'a Wojciecha Fibaka, a Radek Kotarski mógłby go widzieć.",
+   "tags": [
+    "fibak",
+    "iphone",
+    "kotarski",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Taco Hemingway",
+  "Taylor Swift",
+  "Radek Kotarski",
+  "Wojciech Fibak",
+  "Karolina",
+  "Sylwia",
+  "Jurek"
+ ],
+ "running_jokes": [
+  "Wojciech Fibak i jego iPhone",
+  "„Czy panowie muszą tak napierd...?” o remoncie",
+  "tani emocjonalizm",
+  "i wszystko jasne"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 37,
+   "text": "Czy panowie muszą tak napierd...?"
+  },
+  {
+   "start_seconds": 142,
+   "text": "Tani emocjonalizm, tak, tani emocjonalizm."
+  },
+  {
+   "start_seconds": 740,
+   "text": "iPhone Wojciecha Fibaka jest w kieszeni Wojciecha Fibaka."
+  }
+ ]
+}

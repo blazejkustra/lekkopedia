@@ -1,0 +1,138 @@
+{
+ "id": "2a4o-U-eZwg",
+ "title": "W jego chłopa wjechało okno",
+ "date": "2026-03-23",
+ "duration": 971,
+ "summary": "Karol i Włodek podsumowują sobotni odcinek o audiofilskim zestawie pana Tomasza Foltego za około 2 miliony złotych i dzielą się wrażeniami, m.in. o audiofilskim switchu i głośnikach. Potem opowiadają o gołym sąsiedzie w oknie naprzeciwko, co prowadzi do żartobliwej dyskusji o obnażaniu publicznym z udziałem czata GPT. Na koniec czytają maile widzów i Karol ponawia apel o zgłaszanie starszych osób z ciekawym życiorysem.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Podsumowanie odcinka o sprzęcie audio",
+   "summary_1_sentence": "Prowadzący wracają do sobotniego, wydłużonego odcinka z wizytą u pana Tomasza i zastanawiają się, czy kupiliby taki sprzęt.",
+   "tags": [
+    "audio",
+    "pan tomasz",
+    "premiera",
+    "podsumowanie"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Audiofilski switch i skład zestawu",
+   "summary_1_sentence": "Dyskutują, czy audiofilski switch ethernetowy ma sens, i przypominają, że to tylko jeden element większego zestawu z transportem plików i dakiem.",
+   "tags": [
+    "audiofilski switch",
+    "dak",
+    "streamer",
+    "ethernet"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Cena zestawu a cena głośników",
+   "summary_1_sentence": "Dziwią się proporcji ceny: całość kosztuje około 2 mln zł, a głośniki po około 50 tys. zł, i zgadują, że zestaw jest budowany stopniowo.",
+   "tags": [
+    "cena",
+    "głośniki",
+    "2 miliony",
+    "klocki lego"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Audio w BMW i alternatywa Bang & Olufsen",
+   "summary_1_sentence": "Po nagraniu porównują brzmienie zwykłego audio w BMW i zastanawiają się, czy sami wybraliby raczej głośniki aktywne w stylu Bang & Olufsen.",
+   "tags": [
+    "bmw",
+    "bang & olufsen",
+    "głośniki aktywne",
+    "salon"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Wrażenia z wizyty u Tomasza",
+   "summary_1_sentence": "Chwalą otwartość pana Tomasza, żartują o zjedzonej drożdżówce i polecają go jako doradcę audio mieszkańcom Krakowa.",
+   "tags": [
+    "pan tomasz",
+    "kraków",
+    "drożdżówki",
+    "wizyta"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Nagi sąsiad w oknie",
+   "summary_1_sentence": "Karol opowiada o nagim mężczyźnie rozmawiającym przez telefon w mieszkaniu naprzeciwko, a Włodek potwierdza, że po pół godziny nadal tam chodził.",
+   "tags": [
+    "sąsiad",
+    "okno",
+    "anegdota",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 610,
+   "title": "Czy to obnażanie publiczne?",
+   "summary_1_sentence": "Pytają czat GPT o prawne granice chodzenia nago w mieszkaniu i w szatni na siłowni, żartując przy tym ze wszystkiego.",
+   "tags": [
+    "prawo",
+    "czat gpt",
+    "szatnia",
+    "obnażanie",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 813,
+   "title": "Maile od widzów",
+   "summary_1_sentence": "Czytają maile: od Olka, który przypomina Włodkowi wywiad w Gdyni, i od Anny o zabawie w zgadywanie, w której minucie zacznie się temat z tytułu odcinka.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "tytuł odcinka",
+    "wywiad"
+   ]
+  },
+  {
+   "start_seconds": 948,
+   "title": "Apel o starsze osoby do nagrania",
+   "summary_1_sentence": "Karol dziękuje za maile i ponawia prośbę o zgłaszanie starszych osób z ciekawą historią do nagrania.",
+   "tags": [
+    "apel",
+    "seniorzy",
+    "projekt",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Folta",
+  "Radek",
+  "Ilon Musk",
+  "Olek",
+  "Anna",
+  "Włodek",
+  "Karol"
+ ],
+ "running_jokes": [
+  "Chłop dalej chodził i gadał (nagi sąsiad)",
+  "Włodek nie pamięta Olka z wywiadu",
+  "Zabawa w zgadywanie, w której minucie zaczyna się temat z tytułu odcinka",
+  "Dwóch zgryźliwych tetryków w oknie na kocach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 8,
+   "text": "Ja na maksa szanuję taką zajawkę."
+  },
+  {
+   "start_seconds": 812,
+   "text": "Nigdy do niczego się nie przyznawaj."
+  },
+  {
+   "start_seconds": 752,
+   "text": "Wchodzisz do szatni i masz takie: no ten typ ewidentnie się obnaża."
+  }
+ ]
+}

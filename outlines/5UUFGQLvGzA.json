@@ -1,0 +1,139 @@
+{
+ "id": "5UUFGQLvGzA",
+ "title": "AI zmienia głos: Andrzej Duda i Blanka to fake news! - Lekko Stronniczy 1985",
+ "date": "2023-05-12",
+ "duration": 1004,
+ "summary": "Odcinek obraca się wokół sztucznej inteligencji: od deepfake'ów z głosem Andrzeja Dudy, przez plan IBM zastąpienia kilku tysięcy pracowników, po stanowisko Aleksandry Przegalińskiej i odejście Geoffreya Hintona z Google. Prowadzący omawiają też unijne regulacje AI oraz rodo. Włodek poleca książkę o komunistycznej Albanii, a na końcu pojawiają się maile od widzów, krypto i krzesła z wystawy projektantów.",
+ "topics": [
+  {
+   "start_seconds": 42,
+   "title": "Książka o komunistycznej Albanii",
+   "summary_1_sentence": "Włodek poleca reportaż Małgorzaty Rejmer o życiu po upadku komunizmu w Albanii.",
+   "tags": [
+    "książka",
+    "albania",
+    "komunizm",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 121,
+   "title": "Mati i głos Andrzeja Dudy",
+   "summary_1_sentence": "Żartują z deepfake'ów, w których sztuczny głos prezydenta Dudy opowiada absurdalne rzeczy.",
+   "tags": [
+    "deepfake",
+    "duda",
+    "ai",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 173,
+   "title": "IBM zastąpi pracowników sztuczną inteligencją",
+   "summary_1_sentence": "Omawiają zapowiedź wstrzymania rekrutacji w IBM i możliwego zastąpienia około 8000 pracowników przez AI.",
+   "tags": [
+    "ibm",
+    "ai",
+    "rynek pracy",
+    "automatyzacja"
+   ]
+  },
+  {
+   "start_seconds": 275,
+   "title": "Przegalińska i samozwańczy eksperci od AI",
+   "summary_1_sentence": "Czytają wpis Aleksandry Przegalińskiej o strachu przed AI i dyskutują o ekspertach, którzy wypowiadają się poza swoją dziedziną.",
+   "tags": [
+    "przegalińska",
+    "dragan",
+    "eksperci",
+    "strach"
+   ]
+  },
+  {
+   "start_seconds": 407,
+   "title": "Hinton odchodzi z Google",
+   "summary_1_sentence": "Rozmowa o ostrzeżeniach \"ojca chrzestnego AI\" i o tym, że ludzie często czytają tylko nagłówki.",
+   "tags": [
+    "hinton",
+    "google",
+    "ostrzeżenia",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 513,
+   "title": "Regulacje UE i rodo",
+   "summary_1_sentence": "Karol i Włodek komentują unijny akt o sztucznej inteligencji i jego związek z rodo.",
+   "tags": [
+    "unia europejska",
+    "regulacje",
+    "rodo",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 676,
+   "title": "Maile od widzów i film w kinie",
+   "summary_1_sentence": "Czytają maila od widzów, którzy po rekomendacji Karola poszli na wyczerpujący emocjonalnie film.",
+   "tags": [
+    "maile",
+    "kino",
+    "rekomendacje",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 831,
+   "title": "Kryptowaluta i zakończenie tygodnia",
+   "summary_1_sentence": "Wracają do kryptowaluty z dawnego odcinka, która straciła 90% wartości, i żegnają się żartem o zastąpieniu ich przez AI.",
+   "tags": [
+    "krypto",
+    "spadek",
+    "zakończenie",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 910,
+   "title": "Wystawa polskich krzeseł",
+   "summary_1_sentence": "Włodek pokazuje wystawę mebli polskich projektantów i wybiera ulubione i najmniej lubiane krzesła.",
+   "tags": [
+    "meble",
+    "design",
+    "wystawa",
+    "krzesła"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Małgorzata Rejmer",
+  "Aleksandra Przegalińska",
+  "Andrzej Dragan",
+  "Andrzej Duda",
+  "Arvind Krishna",
+  "Geoffrey Hinton",
+  "Filip Konopczyński"
+ ],
+ "running_jokes": [
+  "Wujek Władek opowiadający, jak to było za komuny",
+  "Andrzej Dragan jako ekspert od wszystkiego",
+  "Gułag w Sosnowcu po deepfake'u Dudy",
+  "Mati widział więcej niż powinien"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 95,
+   "text": "Wszyscy mieli te same buty, to prawda, ale wszyscy mieli takie same."
+  },
+  {
+   "start_seconds": 883,
+   "text": "Za jakiś czas prawdopodobnie i tak wszystkie będą zastąpione przez sztuczną inteligencję."
+  },
+  {
+   "start_seconds": 152,
+   "text": "Dla takich osób będzie Gułag w Sosnowcu."
+  }
+ ]
+}

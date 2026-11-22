@@ -1,0 +1,99 @@
+{
+ "id": "VuCuDzTCP58",
+ "title": "Big Love Pani Białowąs - LS #272",
+ "date": "2012-03-13",
+ "duration": 305,
+ "summary": "Prowadzący tłumaczą się, że nie zapowiedzieli pani Kasi we wczorajszym odcinku, a potem parodiują recenzentkę pani Białowąs w rapie o hip hopie. Poruszają też temat nauki o Facebooku w niemieckich szkołach i bronią konwencji parodii.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Niezapowiedziana pani Kasia",
+   "summary_1_sentence": "Prowadzący pytają, dlaczego pani Kasia została zapowiedziana w złym odcinku.",
+   "tags": [
+    "pani Kasia",
+    "pomyłka",
+    "zapowiedź",
+    "tłumaczenie"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Eldo i parodia pani Białowąs",
+   "summary_1_sentence": "Po grupie na Facebooku z cytatem Eldo zaczynają debatę o hip hopie w stylu pani Białowąs.",
+   "tags": [
+    "eldo",
+    "hip hop",
+    "białowąs",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Rapowana debata o krytyce",
+   "summary_1_sentence": "Rapują do siebie w rolach reżyserki i hiphopowca i powtarzają frazę słowa słowa słowa.",
+   "tags": [
+    "rap",
+    "krytyka",
+    "filmoznawstwo",
+    "słowa słowa słowa"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Sponsoring Szumowskiej",
+   "summary_1_sentence": "Włodek ocenia film Sponsoring jako pozbawiony fabuły i oparty na scenach seksu.",
+   "tags": [
+    "sponsoring",
+    "szumowska",
+    "film",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Lekcje o Facebooku w szkołach",
+   "summary_1_sentence": "Rozmawiają o niemieckich lekcjach korzystania z internetu i o zagrożeniach dla dzieci.",
+   "tags": [
+    "facebook",
+    "szkoła",
+    "dzieci",
+    "niemcy"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Konwencja i Breathless",
+   "summary_1_sentence": "Na koniec tłumaczą, że całość jest zabawą konwencją i odwołaniem do filmu Godarda.",
+   "tags": [
+    "godard",
+    "breathless",
+    "konwencja",
+    "transpozycja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Białowąs",
+  "Kasia (pani Kasia)",
+  "Eldo",
+  "Małgorzata Szumowska",
+  "Jean-Luc Godard"
+ ],
+ "running_jokes": [
+  "Słowa słowa słowa",
+  "Parodia pani Białowąs i jej filmoznawczego żargonu",
+  "Transpozycja i trawestacja"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 109,
+   "text": "Moje rymy są ostre i tnę nimi nawet skały, ty przy mnie jesteś taki mały."
+  },
+  {
+   "start_seconds": 267,
+   "text": "To ewidentna transpozycja sceny z filmu Jean-Luca Godarda, Do utraty tchu."
+  }
+ ]
+}

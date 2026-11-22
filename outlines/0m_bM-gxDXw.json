@@ -1,0 +1,124 @@
+{
+ "id": "0m_bM-gxDXw",
+ "title": "Dzwonimy do różdżkarza - Lekko Stronniczy #1362",
+ "date": "2020-12-22",
+ "duration": 1102,
+ "summary": "Odcinek jest rozbudowany tematycznie: od Grobu Nieznanego Żołnierza i muzyki do Cyberpunka, przez oszustwo z kłódką na klamce, po filmy Franka Darabonta i uzależnienie od gier. Na końcu prowadzący dzwonią do różdżkarza z ogłoszenia na OLX.",
+ "topics": [
+  {
+   "start_seconds": 25,
+   "title": "Praca i stuletnia babcia",
+   "summary_1_sentence": "Luźne rozważania o pracy i materiałach o stulatkach, które palą papierosy.",
+   "tags": [
+    "praca",
+    "babcia",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Grób Nieznanego Żołnierza",
+   "summary_1_sentence": "Rozmowa o warcie honorowej i tym, jak trudno stać godzinę w maseczce na baczność.",
+   "tags": [
+    "warta honorowa",
+    "warszawa",
+    "żołnierze"
+   ]
+  },
+  {
+   "start_seconds": 221,
+   "title": "Muzyka do Cyberpunka",
+   "summary_1_sentence": "Chwalą muzykę Marcina Przybyłowicza, kompozytora znanego też z Wiedźmina.",
+   "tags": [
+    "cyberpunk",
+    "muzyka",
+    "gry",
+    "wiedźmin"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Reklama gazety Reporter",
+   "summary_1_sentence": "Zachęcają do kupienia świątecznego wydania gazety z reklamą programu.",
+   "tags": [
+    "reporter",
+    "gazeta",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 354,
+   "title": "Kłódka na klamce",
+   "summary_1_sentence": "Omawiają metodę wyłudzania pieniędzy za kod do kłódki założonej na klamkę samochodu.",
+   "tags": [
+    "oszustwo",
+    "kłódka",
+    "blik",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 567,
+   "title": "Frank Darabont i ulubione filmy",
+   "summary_1_sentence": "Rozmowa o reżyserze Franku Daraboncie, zakończeniu Mgły i tym, który film jest najlepszy.",
+   "tags": [
+    "darabont",
+    "filmy",
+    "mgła",
+    "skazani na shawshank"
+   ]
+  },
+  {
+   "start_seconds": 751,
+   "title": "Przepisy i buraczki",
+   "summary_1_sentence": "Krótko o nowym przepisowniku roślinnym i buraczkach mamy Karola.",
+   "tags": [
+    "przepisy",
+    "buraczki",
+    "gotowanie"
+   ]
+  },
+  {
+   "start_seconds": 778,
+   "title": "Gry i uzależnienie",
+   "summary_1_sentence": "Rozmawiają o wpływie gier na młodych i historii nastolatka z Wrocławia.",
+   "tags": [
+    "gry",
+    "uzależnienie",
+    "młodzież",
+    "wrocław"
+   ]
+  },
+  {
+   "start_seconds": 939,
+   "title": "Dzwonimy do różdżkarza",
+   "summary_1_sentence": "Dzwonią do różdżkarza z ogłoszenia na OLX i pytają o koszt dojazdu do Ropczyc oraz gwarancję wody.",
+   "tags": [
+    "różdżkarz",
+    "olx",
+    "telefon",
+    "studnia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin Przybyłowicz",
+  "Frank Darabont",
+  "Krzysztof Bosak",
+  "Rafał Ziemkiewicz"
+ ],
+ "running_jokes": [
+  "Gazeta Reporter",
+  "Krem Nivea na wszystko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 966,
+   "text": "Wtedy jak się było chorym to się zawsze smarowało wszystko kremem Nivea."
+  },
+  {
+   "start_seconds": 993,
+   "text": "Dzień dobry panu, dzwonię w sprawie szukania wody."
+  }
+ ]
+}

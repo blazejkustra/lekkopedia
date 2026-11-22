@@ -1,0 +1,146 @@
+{
+ "id": "Rg6qFffyFL0",
+ "title": "Chat GPT 4o, sztuczna inteligencja, DAĆME więcej Open AI",
+ "date": "2024-05-21",
+ "duration": 955,
+ "summary": "Prowadzący omawiają premierę GPT-4o, jego demonstracje i współpracę OpenAI z Apple, a potem sami próbują nowego modelu. W odcinku wracają żarty o AI-owych przeróbkach i azbeście, a Włodek odpowiada na mail Niny o wchodzeniu w dorosłość.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Wstęp i żarty z przeróbek AI",
+   "summary_1_sentence": "Zaczynają od powtarzanych w ostatnich odcinkach żartów o przeróbkach z AI-owymi głosami.",
+   "tags": [
+    "wstęp",
+    "ai",
+    "przeróbki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Premiera GPT-4o i jej demonstracje",
+   "summary_1_sentence": "Komentują nagrania, w których model tłumaczy dziecku trygonometrię, i wątpią, czy prezentacje oddają realne działanie.",
+   "tags": [
+    "gpt-4o",
+    "openai",
+    "demo",
+    "google",
+    "prezentacja"
+   ]
+  },
+  {
+   "start_seconds": 228,
+   "title": "Nowe możliwości i współpraca z Apple",
+   "summary_1_sentence": "Omawiają analizę obrazu, szybszy głos i możliwość wejścia ChatGPT do iOS 18 jako szansę dla Siri.",
+   "tags": [
+    "apple",
+    "ios 18",
+    "siri",
+    "gpt-4o"
+   ]
+  },
+  {
+   "start_seconds": 280,
+   "title": "Próba modelu na telefonie",
+   "summary_1_sentence": "Testują aplikację na żywo i odkrywają, że obiecana funkcja kamery jeszcze nie jest dostępna.",
+   "tags": [
+    "test",
+    "chatgpt",
+    "kamera",
+    "rozczarowanie"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "AI do notatek ze spotkań",
+   "summary_1_sentence": "Rozmawiają o badaniach nad użyciem modeli językowych do podsumowań spotkań i o botach notujących na callach.",
+   "tags": [
+    "llm",
+    "spotkania",
+    "podsumowania",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 461,
+   "title": "Pasażerka w schowku na bagaż",
+   "summary_1_sentence": "Komentują nagranie pasażerki, która ucięła sobie drzemkę w schowku na bagaż w samolocie.",
+   "tags": [
+    "samolot",
+    "viral",
+    "podróże",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 489,
+   "title": "Nowe słuchawki douszne",
+   "summary_1_sentence": "Prowadzący testują i komentują tanie słuchawki za około 100 zł i dyskutują o dźwięku oraz komforcie.",
+   "tags": [
+    "słuchawki",
+    "sprzęt",
+    "airpods",
+    "amazon"
+   ]
+  },
+  {
+   "start_seconds": 648,
+   "title": "Sondaż: przywrócić azbest?",
+   "summary_1_sentence": "Pytają widzów w żartobliwym sondażu, czy chcą powrotu azbestu, i spierają się o jego szkodliwość.",
+   "tags": [
+    "azbest",
+    "żarty",
+    "sondaż",
+    "budownictwo"
+   ]
+  },
+  {
+   "start_seconds": 699,
+   "title": "Maile widzów: quizy i dorosłość",
+   "summary_1_sentence": "Czytają maile o odcinkach quizowych i od szesnastoletniej Niny, która pyta, jak wejść w dorosłość.",
+   "tags": [
+    "maile",
+    "dorosłość",
+    "widzowie",
+    "quiz"
+   ]
+  },
+  {
+   "start_seconds": 803,
+   "title": "Rada Włodka o dorosłości",
+   "summary_1_sentence": "Włodek tłumaczy, że dorosłość narasta stopniowo przez około dekadę, a Karol z żartem dodaje wątek azbestu.",
+   "tags": [
+    "dorosłość",
+    "rada",
+    "życie",
+    "azbest"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Nina",
+  "Jarosław",
+  "Artur Rojek"
+ ],
+ "running_jokes": [
+  "„Nie uwierzę w to, czym jest [LLM]” z przeróbek AI",
+  "Lanie azbestu i „natychmiast beton”",
+  "„Nie karoluj do mnie”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 254,
+   "text": "Siri przestanie się nadawać tylko do tego, żeby ustawić budzik na jutro."
+  },
+  {
+   "start_seconds": 595,
+   "text": "Nie karoluj do mnie."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Musisz po prostu skupić się na laniu azbestu."
+  }
+ ]
+}

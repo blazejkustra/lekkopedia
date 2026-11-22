@@ -1,0 +1,139 @@
+{
+ "id": "mkck0UCRZB0",
+ "title": "Nowe szokujące fakty",
+ "date": "2026-05-07",
+ "duration": 834,
+ "summary": "Prowadzący zaczynają od żartu o magiku i polityce, potem komentują przerwaną transmisję przemówienia Andrzeja Seweryna w TVN24 i wspominają początki programu. Dalej omawiają symulację negocjacji nuklearnych z udziałem modeli AI, rozmawiają o starzeniu się, wierze i niebie oraz czytają mail o Karolinie. Odcinek kończą historią złodzieja klocków LEGO, który wkładał do pudełek makaron.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Magik i polityka",
+   "summary_1_sentence": "Żartobliwe otwarcie o sztuczce ze zdjętym zegarkiem, która prowadzi do porównania z polityką i Donaldem Tuskiem.",
+   "tags": [
+    "żarty",
+    "polityka",
+    "wstęp",
+    "magia"
+   ]
+  },
+  {
+   "start_seconds": 44,
+   "title": "Seweryn w TVN24 i widzowie przechodzący na TVP Info",
+   "summary_1_sentence": "Przerwana na żywo transmisja przemówienia Andrzeja Seweryna wywołała oburzenie widzów, a Karol dostał o tym wiadomość od znajomych.",
+   "tags": [
+    "tvn24",
+    "seweryn",
+    "telewizja",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 176,
+   "title": "Włodek i apolityczność do trzydziestki",
+   "summary_1_sentence": "Włodek opowiada, że do 30. roku życia nie interesował się polityką ani wiedział nic o aferach i stacjach telewizyjnych, a dziś żałuje nadmiaru wiedzy.",
+   "tags": [
+    "włodek",
+    "polityka",
+    "wspomnienia",
+    "tvn"
+   ]
+  },
+  {
+   "start_seconds": 254,
+   "title": "AI i symulacje nuklearne",
+   "summary_1_sentence": "Omawiają badanie, w którym modele Claude, GPT i Gemini negocjowały jako państwa i w większości scenariuszy sięgały po broń jądrową.",
+   "tags": [
+    "ai",
+    "sztuczna inteligencja",
+    "wojna",
+    "badania",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 361,
+   "title": "Starzenie się i przemijanie",
+   "summary_1_sentence": "Rozmowa o empatii, o wywiadzie z panem po sześćdziesiątce i o tym, jak prowadzący odczuwają upływ czasu na własnym ciele.",
+   "tags": [
+    "starzenie",
+    "empatia",
+    "przemijanie",
+    "refleksje"
+   ]
+  },
+  {
+   "start_seconds": 439,
+   "title": "Wiara, niebo i czwarty wymiar",
+   "summary_1_sentence": "Włodek i Karol spierają się o istnienie nieba i życia wiecznego, wspominając przy okazji Marcina Najmana i tłumaczenie wymiarów.",
+   "tags": [
+    "wiara",
+    "niebo",
+    "religia",
+    "fizyka",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 623,
+   "title": "Mail o Karolinie",
+   "summary_1_sentence": "Słuchaczka chwali sposób, w jaki Karol mówi o żonie, a Karol żartuje z jej obsługi telefonu i miejsca w iCloudzie.",
+   "tags": [
+    "mail",
+    "karolina",
+    "małżeństwo",
+    "słuchacze"
+   ]
+  },
+  {
+   "start_seconds": 702,
+   "title": "Złodziej klocków LEGO i makaron",
+   "summary_1_sentence": "Historia amerykańskiego złodzieja, który wyjmował klocki z zestawów, wsypywał do pudełek makaron i żądał zwrotu pieniędzy.",
+   "tags": [
+    "lego",
+    "kradzież",
+    "ciekawostki",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 779,
+   "title": "Zapowiedź ostatniego odcinka tygodnia",
+   "summary_1_sentence": "Prowadzący zapowiadają jutrzejszy odcinek i żartują, że nie pamiętają, o czym były poprzednie nagrania.",
+   "tags": [
+    "zakończenie",
+    "zapowiedź",
+    "nagrywanie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Donald Tusk",
+  "Tomasz Lis",
+  "Andrzej Seweryn",
+  "Tomasz Sianecki",
+  "Mariusz Walter",
+  "Marcin Najman",
+  "Edyta Górniak",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Marcin Najman jako ekspert od fizyki kwantowej",
+  "Karolina i jej nieumiejętna obsługa telefonu",
+  "Wyciąć fragment, w którym Włodek mówi, że był zakochany w TVN"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 254,
+   "text": "Uwaga, wielki spoiler: większość tych symulacji doprowadziła do ataków nuklearnych. No to zajebiście."
+  },
+  {
+   "start_seconds": 227,
+   "text": "Dużo lepiej mi było, jak nie wiedziałem, w sumie teraz jak o tym myślę."
+  },
+  {
+   "start_seconds": 545,
+   "text": "Życie jest piękne właśnie dlatego, że się kończy."
+  }
+ ]
+}

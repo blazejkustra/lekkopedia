@@ -1,0 +1,140 @@
+{
+ "id": "JXWh9AphCO8",
+ "title": "Artur Domosławski | KWTW wywiady odc. 11",
+ "date": "2017-08-08",
+ "duration": 975,
+ "summary": "Rozmowa z reporterem Arturem Domosławskim, autorem biografii Kapuścińskiego i książki Wykluczeni (nominowanej do Nike). Dyskutują o tym, dlaczego warto interesować się odległymi ludźmi i miejscami, o kondycji reportażu zagranicznego i o historiach wykluczonych opisanych w książce. Pada też wątek Christophera Hitchensa, researchu i faktów oraz pytanie, czy pisać ładnie czy prawdziwie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Gość i nominacja do Nike",
+   "summary_1_sentence": "Prowadzący przedstawia Artura Domosławskiego, autora biografii Kapuścińskiego i nominowanych Wykluczonych.",
+   "tags": [
+    "domosławski",
+    "nike",
+    "wykluczeni",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Dlaczego interesować się odległymi ludźmi",
+   "summary_1_sentence": "Domosławski odpowiada filozoficznie (Jaspers, solidarność, wspólne człowieczeństwo) i pragmatycznie, że problemy świata nas dotyczą.",
+   "tags": [
+    "solidarność",
+    "filozofia",
+    "jaspers",
+    "świat"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Kondycja reportażu zagranicznego i mediów",
+   "summary_1_sentence": "Rozmawiają o tym, że książki mają wąskie grono odbiorców, a media w czasach polaryzacji rzadko tłumaczą złożone zjawiska.",
+   "tags": [
+    "media",
+    "reportaż",
+    "polaryzacja",
+    "telewizja publiczna"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Liban i wątpliwości przy pisaniu",
+   "summary_1_sentence": "Prowadzący mówi o kłopocie z materiałem z Libanu, a gość radzi, by po prostu opowiedzieć historię tak, jak się ją zobaczyło.",
+   "tags": [
+    "liban",
+    "pisanie",
+    "rada",
+    "reportaż"
+   ]
+  },
+  {
+   "start_seconds": 319,
+   "title": "Jak powstawała książka Wykluczeni",
+   "summary_1_sentence": "Domosławski opowiada, że historie zbierał około 20 lat, a tytuł pojawił się, zanim książka była gotowa.",
+   "tags": [
+    "wykluczeni",
+    "geneza książki",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Rodzaje wykluczenia",
+   "summary_1_sentence": "Autor wymienia wykluczenia polityczne, ekonomiczne, płciowe, etniczne, religijne i obyczajowe, od Palestyńczyków i kobiet z Juárez po Rohingjów i osoby LGBT na Kubie.",
+   "tags": [
+    "wykluczenie",
+    "palestyńczycy",
+    "juarez",
+    "rohingja",
+    "kuba"
+   ]
+  },
+  {
+   "start_seconds": 593,
+   "title": "Christopher Hitchens",
+   "summary_1_sentence": "Rozmawiają o Hitchensie, jego obsesji antyreligijnej, nastawieniu do praw kobiet i pisarskiej niesforności.",
+   "tags": [
+    "hitchens",
+    "kobiety",
+    "religia",
+    "publicystyka"
+   ]
+  },
+  {
+   "start_seconds": 696,
+   "title": "Research i fact checking",
+   "summary_1_sentence": "Na przykładzie Hitchensa i mitów Matki Teresy oraz Kissingera omawiają znaczenie sprawdzania faktów w dokumentach i na miejscu.",
+   "tags": [
+    "fact checking",
+    "research",
+    "matka teresa",
+    "kissinger"
+   ]
+  },
+  {
+   "start_seconds": 774,
+   "title": "Pisać ładnie czy prawdziwie",
+   "summary_1_sentence": "Według Domosławskiego to fałszywa alternatywa, bo trzeba pisać dobrze, prosto i wiarygodnie, a siła reportażu zależy od zaufania do faktów.",
+   "tags": [
+    "styl",
+    "prawda",
+    "język",
+    "zaufanie"
+   ]
+  },
+  {
+   "start_seconds": 907,
+   "title": "Polecenie książek i Kapuściński nonfiction",
+   "summary_1_sentence": "Prowadzący poleca najpierw Wykluczonych, potem Kapuściński non-fiction, książkę także o PRL i zimnej wojnie, którą dobrze się czyta.",
+   "tags": [
+    "kapuściński",
+    "prl",
+    "polecenie",
+    "zimna wojna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Artur Domosławski",
+  "Ryszard Kapuściński",
+  "Karl Jaspers",
+  "Christopher Hitchens",
+  "Matka Teresa",
+  "Henry Kissinger"
+ ],
+ "running_jokes": [
+  "Prowadzący chce uniknąć rozmowy tylko o Kapuścińskim, bo książka ma już swoje lata"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 236,
+   "text": "Opowiedz tę historię tak, jak ją zobaczyłeś."
+  },
+  {
+   "start_seconds": 774,
+   "text": "Trzeba pisać nie tyle ładnie, co dobrze."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "Fj24WvDQ1IM",
+ "title": "Matóry - LS #584",
+ "date": "2013-05-23",
+ "duration": 396,
+ "summary": "Prowadzący komentują błędy CKE na maturach z fizyki i informatyki, wspominając opis słońca i zadanie z ciągiem. Potem omawiają pomysł Kancelarii Prezydenta, by ograniczyć billboardy przy drogach. Odcinek pełen dygresji o komunie, Korwin-Mikkem i systemie Bada.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Paluszki i wizyta Zuckerberga",
+   "summary_1_sentence": "Skecz o pustym stole i ministrze Boniem pokazującym czerwony notatnik zamiast tabletu.",
+   "tags": [
+    "skecz",
+    "Boni",
+    "Zuckerberg",
+    "cyfryzacja"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Błąd CKE na maturze z fizyki",
+   "summary_1_sentence": "W opisie ewolucji słońca podano błędne informacje o karłach, ale CKE uznało, że błędu nie ma.",
+   "tags": [
+    "matura",
+    "fizyka",
+    "CKE",
+    "błąd"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Informatyka i cyfra jeden",
+   "summary_1_sentence": "Zadanie z ciągiem arytmetycznym zostało unieważnione, bo przypadkowo wprowadzono dodatkową jedynkę.",
+   "tags": [
+    "matura",
+    "informatyka",
+    "zadanie",
+    "unieważnienie"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Prezydent i billboardy",
+   "summary_1_sentence": "Kancelaria Prezydenta chce ograniczyć reklamy i plandeki szpecące krajobraz.",
+   "tags": [
+    "billboardy",
+    "Komorowski",
+    "krajobraz",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Komuna i Korwin-Mikke",
+   "summary_1_sentence": "Rozmowa o tym, że za komuny reklam nie było, i cytaty z Janusza Korwin-Mikkego.",
+   "tags": [
+    "komuna",
+    "Korwin-Mikke",
+    "polityka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Aplikacje i Bada OS",
+   "summary_1_sentence": "Przypominają o aplikacjach Lekko Stronniczego i żartują z użytkownika systemu Bada.",
+   "tags": [
+    "aplikacje",
+    "Bada",
+    "Samsung",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Boni",
+  "Mark Zuckerberg",
+  "Bronisław Komorowski",
+  "Janusz Korwin-Mikke",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "czerwony notatnik Boniego zamiast tabletu",
+  "a za komuny było lepiej",
+  "Bada OS i ciągłe maile o nim",
+  "białe, brązowe i czarne karły"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 232,
+   "text": "Matura maturą, a prezydent prezydentem, a Komorowski Komorowskim."
+  },
+  {
+   "start_seconds": 362,
+   "text": "Już czwarty mail wysyłam do was, co z systemem Bada OS?"
+  }
+ ]
+}

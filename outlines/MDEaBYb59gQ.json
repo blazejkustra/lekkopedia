@@ -1,0 +1,69 @@
+{
+ "id": "MDEaBYb59gQ",
+ "title": "Lokowanie Produktu Lekko Stronniczych",
+ "date": "2014-11-18",
+ "duration": 190,
+ "summary": "Krótki odcinek, w którym prowadzący udają dziennikarzy śledczych i domagają się lustracji lekko stronniczych oraz youtuberów. Żartują z nieoznaczonego lokowania produktów, koszulek i rzekomych reklam banku Millenium.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Lustracja lekko stronniczych",
+   "summary_1_sentence": "Podejrzewają, że ich kolega ukrywa prawdę o wyjeździe do Indii, i domagają się przejrzystości mediów.",
+   "tags": [
+    "lustracja",
+    "śledztwo",
+    "indie",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Lokowanie produktu w filmach",
+   "summary_1_sentence": "Pytają, czy książka trzymana w kadrze to reklama, bo nie ma tabliczki o lokowaniu produktu.",
+   "tags": [
+    "lokowanie produktu",
+    "reklama",
+    "książka"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Koszulki i marki",
+   "summary_1_sentence": "Rozważają, czy koszulka znanej marki jest zapłaconą reklamą.",
+   "tags": [
+    "koszulka",
+    "marka",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Kotarski i bank Millenium",
+   "summary_1_sentence": "Sugerują, że wzmianki Radka Kotarskiego o banku Millenium mogą być reklamą.",
+   "tags": [
+    "kotarski",
+    "millenium",
+    "polimat",
+    "afera"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Radek Kotarski i bank Millenium",
+  "\"ja tylko pytam\"",
+  "tabliczka Audycja zawierała lokowanie produktów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 57,
+   "text": "Nie jest nigdzie tabliczka: Audycja zawierała lokowanie produktów."
+  },
+  {
+   "start_seconds": 139,
+   "text": "Ja nie stwierdzam, ja tylko pytam."
+  }
+ ]
+}

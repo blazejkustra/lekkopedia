@@ -1,0 +1,95 @@
+{
+ "id": "xrzXIR-nceU",
+ "title": "Co kupić na Komunię?",
+ "date": "2025-04-25",
+ "duration": 921,
+ "summary": "Odcinek otwiera parodia konferencji z Włodkiem Markowiczem jako influencerem podatkowym i wykresami zarobków. Potem prowadzący omawiają sezon komunijny, czyli ile włożyć do koperty i jaki prezent kupić, a następnie oglądają kultowe trzecie urodziny Oli Kordas. W drugiej połowie komentują nagranie o nietypowej diecie opartej na „jebańcach” z Biedronki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia konferencji Markowicza",
+   "summary_1_sentence": "Karol prowadzi rozmowę z Włodkiem jako „celebrytą podatkowym”, a ten prezentuje wykresy zarobków i slajdy.",
+   "tags": [
+    "parodia",
+    "konferencja",
+    "markowicz",
+    "wykresy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Sezon komunijny i koperty",
+   "summary_1_sentence": "Czytają artykuł o tym, ile włożyć do koperty (od 100 zł do 1000 zł) i jak dopasować kwotę do ceny talerzyka.",
+   "tags": [
+    "komunia",
+    "koperta",
+    "prezenty",
+    "chrzestni",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Co kupić na komunię",
+   "summary_1_sentence": "Przeglądają listę prezentów od medalika po smartwatch i laptopa, żartując z tradycji i nowoczesnych pomysłów.",
+   "tags": [
+    "komunia",
+    "prezenty",
+    "smartwatch",
+    "tradycja"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Trzecie urodziny Oli Kordas",
+   "summary_1_sentence": "Oglądają fragmenty kultowego nagrania z imprezy i kończą życzeniem, żeby Ola Kordas miała dobre życie.",
+   "tags": [
+    "ola kordas",
+    "urodziny",
+    "kultowe nagranie",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 502,
+   "title": "Jebańce z Biedronki i dieta na redukcji",
+   "summary_1_sentence": "Komentują nagrania chłopaka, który na redukcji je 4500 kalorii dziennie ze słodyczy, Monsterów i pizzy, i zastanawiają się, ile w tym żartu.",
+   "tags": [
+    "jebańce",
+    "biedronka",
+    "dieta",
+    "redukcja",
+    "monster"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Ola Kordas",
+  "Radek",
+  "Ania (autorka maila)",
+  "Mati"
+ ],
+ "running_jokes": [
+  "„Jebaniec” jako nazwa ciasta z Biedronki i końcowe „bądźcie lekko jebańcniczy”",
+  "Rola Włodka jako influencera pitowego i lotnika spodroniarza",
+  "„The floor is yours” i prezentacja z wykresami",
+  "Imprezy w stylu Elbląga jako prezent komunijny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Celebryty podatkowego, influencera pitowego, no i przede wszystkim lotnika spodroniarza."
+  },
+  {
+   "start_seconds": 476,
+   "text": "Ja zawsze mam nadzieję, żeby Ola Kordas miała dobre życie."
+  },
+  {
+   "start_seconds": 895,
+   "text": "Bądźcie lekko jebańcniczy, oczywiście stronniczy."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "qtEDgEQruKk",
+ "title": "Czego nie mówić na CB radio?",
+ "date": "2025-04-11",
+ "duration": 921,
+ "summary": "Prowadzący zaczynają od Kanye Westa i historii o lotnisku, a potem wracają do słynnego nagrania z kanału 19 CB radia, gdzie nadaje Prałat. W drugiej części oglądają materiał o dyskotece w Cieszynie z 1999 roku. Całość kończy zapowiedź weekendowego nagrywania w kamperze.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Belmondo i Kanye West",
+   "summary_1_sentence": "Rozmowa o Kanye Weście, jego albumie i zachowaniu oraz o historii lotu United Airlines zawróconego do San Francisco.",
+   "tags": [
+    "kanye west",
+    "muzyka",
+    "lot",
+    "samolot",
+    "belmondo"
+   ]
+  },
+  {
+   "start_seconds": 125,
+   "title": "Samolot do Szanghaju zawrócony",
+   "summary_1_sentence": "Odczytanie wiadomości CNN, że samolot United Airlines zawrócił, bo pilot nie miał przy sobie paszportu.",
+   "tags": [
+    "samolot",
+    "united airlines",
+    "cnn",
+    "paszport",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Wczorajszy wątek i continuity",
+   "summary_1_sentence": "Prowadzący przypominają sobie niedokończony wątek z poprzedniego odcinka i żartują o utrzymaniu ciągłości programu.",
+   "tags": [
+    "program",
+    "continuity",
+    "żart",
+    "cb radio"
+   ]
+  },
+  {
+   "start_seconds": 366,
+   "title": "Prałat i kanał 19 CB radia",
+   "summary_1_sentence": "Oglądają nagrania Prałata, znanego też jako Staszek, który od lat zakłóca kanał 19 CB radia i słynie z bajo jajo.",
+   "tags": [
+    "cb radio",
+    "prałat",
+    "bajo jajo",
+    "wrocław",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 630,
+   "title": "Cieszyn 99",
+   "summary_1_sentence": "Oglądają materiał TVP z 1999 roku o dyskotece w Cieszynie i o sporze miasta z właścicielem klubu.",
+   "tags": [
+    "cieszyn",
+    "dyskoteka",
+    "tvp",
+    "1999",
+    "burmistrz"
+   ]
+  },
+  {
+   "start_seconds": 872,
+   "title": "Plany na weekend",
+   "summary_1_sentence": "Zakończenie odcinka i zapowiedź niedzielnego nagrywania w kamperze.",
+   "tags": [
+    "weekend",
+    "kamper",
+    "plany",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kanye West",
+  "Belmondo",
+  "DJ Academic",
+  "Maciek",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Prałat",
+  "Staszek",
+  "Mariusz Makkolonko"
+ ],
+ "running_jokes": [
+  "Bajo jajo",
+  "Prałat jako legenda CB radia",
+  "Ciągłość programu i cliffhanger na jutro",
+  "Lekko stronniczy jako blog roku 2011"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 341,
+   "text": "To prawda, to było niero kur trzymanie wątków albo wczoraj coś było."
+  },
+  {
+   "start_seconds": 486,
+   "text": "Prałat legenda CB."
+  },
+  {
+   "start_seconds": 735,
+   "text": "Tak Karol parę osób bez majtek to od razu orgia."
+  }
+ ]
+}

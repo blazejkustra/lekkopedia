@@ -1,0 +1,106 @@
+{
+ "id": "Aun14fD9fLc",
+ "title": "Dobra, jeszcze zostajemy - Lekko Stronniczy 1497",
+ "date": "2021-06-29",
+ "duration": 945,
+ "summary": "Prowadzący przechodzą od żartów o bieganiu i socjalizmie do kultury rosyjskiej, kontrowersji wokół gali serialowej oraz polskiego filmu o influencerce fitness. Odcinek zawiera też reklamę sklepu z biżuterią i prośbę o subskrypcje.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bieganie",
+   "summary_1_sentence": "Prowadzący wyznają, że od zawsze uważali bieganie za najtrudniejszą rzecz pod słońcem.",
+   "tags": [
+    "bieganie",
+    "sport",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 149,
+   "title": "Żartobliwa agitacja za socjalizmem",
+   "summary_1_sentence": "Parodiują nawróconego kapitalistę, który ogłasza socjalizm jedyną słuszną drogą.",
+   "tags": [
+    "socjalizm",
+    "parodia",
+    "polityka",
+    "konfederacja"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Kultura rosyjska",
+   "summary_1_sentence": "Rozmawiają o rosyjskiej muzyce, literaturze i poezji.",
+   "tags": [
+    "rosja",
+    "kultura",
+    "literatura"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Gala serialowa bez zaproszenia",
+   "summary_1_sentence": "Omawiają sprawę twórcy nagrodzonego serialu, którego nie zaproszono na galę.",
+   "tags": [
+    "serial",
+    "gala",
+    "nagroda"
+   ]
+  },
+  {
+   "start_seconds": 625,
+   "title": "Film o influencerce fitness",
+   "summary_1_sentence": "Polecają polski film z główną rolą inspirowaną Ewą Chodakowską.",
+   "tags": [
+    "film",
+    "influencerzy",
+    "fitness",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 729,
+   "title": "Reklama sklepu z biżuterią",
+   "summary_1_sentence": "Opowiadają o sklepie z limitowaną biżuterią, który prowadzi żona jednego z nich, i zachęcają do newslettera.",
+   "tags": [
+    "reklama",
+    "biżuteria",
+    "sklep",
+    "newsletter"
+   ]
+  },
+  {
+   "start_seconds": 899,
+   "title": "Prośba o subskrypcje",
+   "summary_1_sentence": "Przypominają, że jedna czwarta widzów nie subskrybuje kanału, i zapowiadają jutrzejszy odcinek.",
+   "tags": [
+    "subskrypcje",
+    "kanał",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ewa Chodakowska",
+  "Jarosław Kaczyński",
+  "Dostojewski",
+  "Tołstoj"
+ ],
+ "running_jokes": [
+  "Okrzyki \"socjalizm, socjalizm, socjalizm\"",
+  "Powtarzające się zapowiedzi końca programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Przez całe moje życie uważam bieganie za najtrudniejszą rzecz pod słońcem."
+  },
+  {
+   "start_seconds": 180,
+   "text": "Socjalizm jest jedynie słuszną drogą."
+  },
+  {
+   "start_seconds": 899,
+   "text": "Mamy dwadzieścia sześć procent widzów bez subskrypcji."
+  }
+ ]
+}

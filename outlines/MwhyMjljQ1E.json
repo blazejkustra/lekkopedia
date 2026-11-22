@@ -1,0 +1,75 @@
+{
+ "id": "MwhyMjljQ1E",
+ "title": "Profesor Paciorek Wyjaśnia - LS #499",
+ "date": "2013-01-24",
+ "duration": 368,
+ "summary": "Odcinek 499, dzień przed jubileuszem. Prowadzący komentują zakaz robienia zdjęć jedzenia w nowojorskiej restauracji i opowiadają o dwufazowym śnie, w którym śpi się w dwóch blokach po trzy godziny.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Odcinek 499",
+   "summary_1_sentence": "Prowadzący witają się, wspominają prawie dwa lata programu i zapowiadają jutrzejszy jubileusz.",
+   "tags": [
+    "intro",
+    "499",
+    "jubileusz"
+   ]
+  },
+  {
+   "start_seconds": 29,
+   "title": "Zakaz zdjęć jedzenia w restauracji",
+   "summary_1_sentence": "Szef nowojorskiej restauracji zabronił fotografowania potraw, a prowadzący kpią z Instagrama i filtrów.",
+   "tags": [
+    "restauracja",
+    "instagram",
+    "nowy jork",
+    "zdjęcia"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Sen dwufazowy",
+   "summary_1_sentence": "Dawniej ludzie spali w dwóch blokach po trzy–cztery godziny z przerwą na czuwanie.",
+   "tags": [
+    "sen",
+    "historia",
+    "bloki snu",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Eksperyment i minusy budzika",
+   "summary_1_sentence": "Gość testujący taki sen czuł się wyspany, ale męczyło go wstawanie samemu i budzik w głębokiej fazie snu.",
+   "tags": [
+    "eksperyment",
+    "budzik",
+    "faza snu",
+    "aplikacja"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Zakończenie i zapowiedź 500 odcinka",
+   "summary_1_sentence": "Prowadzący proszą o komentarze o własnych doświadczeniach ze snem i żegnają się do jubileuszu.",
+   "tags": [
+    "zakończenie",
+    "500 odcinek",
+    "komentarze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Szymon Majewski"
+ ],
+ "running_jokes": [
+  "Seria o tym, co robimy źle (toaleta, sen)",
+  "Wczesne wstawanie na audycję"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 125,
+   "text": "Wszyscy śpimy źle."
+  }
+ ]
+}

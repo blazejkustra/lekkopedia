@@ -1,0 +1,162 @@
+{
+ "id": "TLaJTGS7QoU",
+ "title": "Lekko Stronniczy w TOK FM - Materializacja z dn. 25.01.2012 r.",
+ "date": "2012-01-26",
+ "duration": 2461,
+ "summary": "Paciorek i Markowicz gościli w audycji TOK FM i opowiadali o tym, jak powstał ich codzienny program internetowy. Rozmawiali o prawie cytatu, reklamie w internecie, memach, hejtowaniu i trollowaniu oraz o ACTA. Pod koniec komentowali polityków na Twitterze i pytali o oglądanie telewizji.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Prezentacja programu i zapowiedź audycji",
+   "summary_1_sentence": "Prowadzący TOK FM przedstawia gości, ich program emitowany codziennie o 18:00 i zapowiada kolejny blok audycji.",
+   "tags": [
+    "tok fm",
+    "prezentacja",
+    "fanpage",
+    "wyświetlenia"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Wiek, studia i początki projektu",
+   "summary_1_sentence": "Włodek i Karol opowiadają o studiach, rezygnacji z nich i wcześniejszych osobnych programach o produktach Apple i fotografii.",
+   "tags": [
+    "studia",
+    "początki",
+    "apple",
+    "fotografia"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Jak powstaje odcinek",
+   "summary_1_sentence": "Program jest nagrywany, codziennie montowany i emitowany o stałej porze, a po nim bywają wejścia na żywo z widzami.",
+   "tags": [
+    "nagrywanie",
+    "montaż",
+    "regularność",
+    "na żywo"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Pani Kasia i prawo cytatu",
+   "summary_1_sentence": "Wyjaśniają, po co jest pani Kasia na miniaturce i dlaczego niekomercyjny charakter programu pozwala korzystać z prawa cytatu.",
+   "tags": [
+    "pani kasia",
+    "miniaturka",
+    "prawo cytatu",
+    "niekomercyjność"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Telewizja, radio i reklamy w internecie",
+   "summary_1_sentence": "Rozmawiają o propozycjach z mediów tradycyjnych i o tym, że internauci źle znoszą reklamy w twórczości niekomercyjnej.",
+   "tags": [
+    "telewizja",
+    "reklama",
+    "sponsorzy",
+    "internauci"
+   ]
+  },
+  {
+   "start_seconds": 605,
+   "title": "Reklama internetowa, memy i viral",
+   "summary_1_sentence": "Prowadzący tłumaczą, że dobra reklama w sieci opiera się na memach i viralu, a typowa reklamowa gadka nie przechodzi.",
+   "tags": [
+    "reklama",
+    "memy",
+    "viral",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 840,
+   "title": "Język internetu: hejt i trolling",
+   "summary_1_sentence": "Objaśniają, czym jest hejtowanie i trollowanie, i wiążą to z anonimowością w serwisach takich jak YouTube.",
+   "tags": [
+    "hejt",
+    "trolling",
+    "anonimowość",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 1073,
+   "title": "Komentarze, ton programu i Matka Teresa",
+   "summary_1_sentence": "Program ma być pozytywnym zakończeniem dnia, a rozmowa schodzi na pytanie, czy reklamowanie czegoś zniszczyłoby wiarygodność twórców.",
+   "tags": [
+    "komentarze",
+    "wiarygodność",
+    "matka teresa",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 1515,
+   "title": "ACTA i powielanie głupstw",
+   "summary_1_sentence": "Komentują dyskusję o ACTA, brak czytania umowy przez wielu ludzi i panikę w sieci.",
+   "tags": [
+    "acta",
+    "panika",
+    "prawo",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 2067,
+   "title": "Politycy na Twitterze",
+   "summary_1_sentence": "Omawiają, jak politycy i Barack Obama korzystają z Twittera i Instagrama oraz jakie niesie to ryzyka.",
+   "tags": [
+    "twitter",
+    "politycy",
+    "obama",
+    "instagram"
+   ]
+  },
+  {
+   "start_seconds": 2301,
+   "title": "Przyszłość telewizji i ulubione programy",
+   "summary_1_sentence": "Zastanawiają się, czy telewizja zniknie, ile sami jej oglądają i jakie programy internetowe polecają.",
+   "tags": [
+    "telewizja",
+    "generacje",
+    "polecenia",
+    "podcast"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Zbigniew Hołdys",
+  "Matka Teresa z Kalkuty",
+  "Radosław Sikorski",
+  "Barack Obama",
+  "Waldemar Pawlak",
+  "Kasia Tusk",
+  "Ryan Gosling",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "pani Kasia na miniaturce odcinków",
+  "masło jako sponsor",
+  "Matka Teresa reklamująca sneakersy",
+  "telewizja dzwoni, a my jemy śniadanie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2441,
+   "text": "Najlepsza improwizacja to ta przygotowana."
+  },
+  {
+   "start_seconds": 761,
+   "text": "Reklama w internecie musi być skrojona pod internet."
+  },
+  {
+   "start_seconds": 1909,
+   "text": "Wnerwia mnie głupota i traktowanie ludzi zbyt inteligentnie."
+  }
+ ]
+}

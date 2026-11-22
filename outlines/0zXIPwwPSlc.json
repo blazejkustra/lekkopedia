@@ -1,0 +1,134 @@
+{
+ "id": "0zXIPwwPSlc",
+ "title": "Przegląd toalet kamperowych",
+ "date": "2025-06-19",
+ "duration": 888,
+ "summary": "Karol i Włodek zaczynają od soku pomidorowego i coli, potem komentują coraz lepsze podróbki AI oraz chiński egzamin gaokao z blokadą chatbotów. Odcinek skręca w chińskie pociągi i kampery, a potem w historię Włodka z kupnem Volkswagena Californii od rzekomo niemieckiego sprzedawcy z Bielska. Całość kończy się przeglądem toalet kamperowych, w tym toalety na hak.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Sok pomidorowy i cola",
+   "summary_1_sentence": "Prowadzący kłócą się o sens istnienia pikantnego soku pomidorowego i coli oraz wspominają sejmową \"otwartą colę\".",
+   "tags": [
+    "sok pomidorowy",
+    "cola",
+    "alkohol",
+    "sejm"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Podróbki AI i fake newsy",
+   "summary_1_sentence": "Oglądają niewiarygodne zdjęcie z zawodów w opalaniu i dyskutują, jak szybko AI zbliża się do idealnych fałszywek, od obrazków po wideo.",
+   "tags": [
+    "ai",
+    "fake news",
+    "deepfake",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Gaokao i chatboty w Chinach",
+   "summary_1_sentence": "W czasie chińskiego egzaminu gaokao zablokowano część funkcji aplikacji i chatbotów, żeby uczniowie nie ściągali.",
+   "tags": [
+    "chiny",
+    "gaokao",
+    "chatbot",
+    "egzamin",
+    "ściąganie"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "ChatGPT zabija ruch na portalach",
+   "summary_1_sentence": "Streszczenia AI w Google i ChatGPT odbierają odsłony portalom informacyjnym, a pokolenia korzystają z czata w różny sposób.",
+   "tags": [
+    "chatgpt",
+    "media",
+    "google",
+    "pokolenia"
+   ]
+  },
+  {
+   "start_seconds": 346,
+   "title": "Chiński pociąg i kampery",
+   "summary_1_sentence": "Oglądają film o biznes klasie w chińskim pociągu CR400 i porównują cenę z Pendolino.",
+   "tags": [
+    "chiny",
+    "pociąg",
+    "biznes klasa",
+    "pendolino"
+   ]
+  },
+  {
+   "start_seconds": 451,
+   "title": "Auto do sprzedania i sprzedawca z Niemiec",
+   "summary_1_sentence": "Włodek opowiada o rozmowie z sprzedawcą kampera, który tłumaczył ogłoszenie translatorem, a Karol docieka, kim ten pan właściwie jest.",
+   "tags": [
+    "kamper",
+    "ogłoszenie",
+    "bielsko",
+    "niemcy"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Kalifornia: T6.1 kontra T7",
+   "summary_1_sentence": "Karol próbuje zrozumieć różnice między wersjami Californii i pytaniem o toaletę w kamperze.",
+   "tags": [
+    "california",
+    "volkswagen",
+    "kamper",
+    "wersje"
+   ]
+  },
+  {
+   "start_seconds": 608,
+   "title": "Toalety kamperowe",
+   "summary_1_sentence": "Przegląd przenośnych kibli, od składanego klopa po Porta Potti, z żartami o stłuczce i pojemniku.",
+   "tags": [
+    "toaleta",
+    "porta potti",
+    "kamper",
+    "akcesoria"
+   ]
+  },
+  {
+   "start_seconds": 802,
+   "title": "Plan B i kibel na hak",
+   "summary_1_sentence": "Włodek ma plan B w postaci T6.1 California, a odcinek kończy się pochwałą kibla na hak.",
+   "tags": [
+    "plan b",
+    "california",
+    "kibel na hak",
+    "bielsko"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Joe Rogan",
+  "Piotr Wiśniewski",
+  "Donald Tusk"
+ ],
+ "running_jokes": [
+  "Co jest hit? No dawaj. Prawdziwe?",
+  "Niemiec z Bielska, który sprzedaje kampera",
+  "Kampery i Kalifornia przy każdej okazji",
+  "Porta Potti"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 30,
+   "text": "Sok pomidorowy pikantny de facto tylko po to istnieje na świecie, żeby ludzie sobie dolewali do niego wódki."
+  },
+  {
+   "start_seconds": 2,
+   "text": "Co jest hit? No dawaj. Prawdziwe?"
+  },
+  {
+   "start_seconds": 855,
+   "text": "Portapoti im się wypoti, ale ten na hak jest hit."
+  }
+ ]
+}

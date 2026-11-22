@@ -1,0 +1,151 @@
+{
+ "id": "NIc102WM7yo",
+ "title": "Mamy nowego papieża!",
+ "date": "2025-05-12",
+ "duration": 827,
+ "summary": "Prowadzący komentują wybór nowego papieża, Leona XIV (Roberta Prevosta), żartując z konklawe jak z filmu i z teorii o JD Vansie. Potem przechodzą do TV Republiki, konferencji CPAC w Rzeszowie, Grzegorza Brauna i pseudopaństwowców z biurem w Pszczynie. Odcinek kończy się pierwszymi słowami papieża i pomysłem papieskiej książki kucharskiej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Biały dym i papieskie imię",
+   "summary_1_sentence": "Prowadzący wymyślają, jakie imię przyjęliby jako papieże, i opowiadają, jak oglądali biały dym na TikToku.",
+   "tags": [
+    "papież",
+    "biały dym",
+    "konklawe",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Robert Prevost niespodzianką",
+   "summary_1_sentence": "Rozmawiają o tym, że wybrany Robert Prevost nie był faworytem, i o szybkim przebiegu głosowania.",
+   "tags": [
+    "papież",
+    "leon xiv",
+    "głosowanie",
+    "kardynałowie"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Konklawe jak z filmu",
+   "summary_1_sentence": "Żartują z filmowej realizacji transmisji z Kaplicy Sykstyńskiej i z tego, że wygląda jak dobrze zbudowany set.",
+   "tags": [
+    "konklawe",
+    "film",
+    "kaplica sykstyńska",
+    "realizacja"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "JD Vance i tweety papieża",
+   "summary_1_sentence": "Omawiają teorię, że to JD Vance załatwił wybór, i dawne wpisy Prevosta krytykujące Vance'a, oraz pytają ChatGPT o charakter nowego papieża.",
+   "tags": [
+    "jd vance",
+    "twitter",
+    "papież",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Lefebryści i Druga RP",
+   "summary_1_sentence": "Trafiają na nagranie o ludziach twierdzących, że Polska jest prywatną korporacją, i porównują je do polskiej dokumentalnej fikcji.",
+   "tags": [
+    "lefebryści",
+    "pseudopaństwo",
+    "pszczyna",
+    "teorie spiskowe"
+   ]
+  },
+  {
+   "start_seconds": 390,
+   "title": "TV Republika i Danuta Holecka",
+   "summary_1_sentence": "Karol opowiada o pierwszym w życiu obejrzeniu wydarzeń TV Republiki i o prowadzącej Danucie Holeckiej.",
+   "tags": [
+    "tv republika",
+    "holecka",
+    "media",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 442,
+   "title": "CPAC w Rzeszowie",
+   "summary_1_sentence": "Żartują o bilecie za 2000 zł na polską edycję CPAC, o Sakiewiczu i o spotkaniu Rafała Królikowskiego w pociągu.",
+   "tags": [
+    "cpac",
+    "rzeszów",
+    "bilety",
+    "sakiewicz",
+    "infakt"
+   ]
+  },
+  {
+   "start_seconds": 545,
+   "title": "Wybory i Grzegorz Braun",
+   "summary_1_sentence": "Rozmawiają o sondażach, reklamach wyborczych Brauna i o tym, że Włodek odmówił zaproszenia go do programu.",
+   "tags": [
+    "wybory",
+    "braun",
+    "sondaże",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 674,
+   "title": "Pierwsze słowa papieża",
+   "summary_1_sentence": "Żartobliwie parafrazują pierwsze przemówienie Leona XIV i mówią, czego oczekują od jego pontyfikatu.",
+   "tags": [
+    "papież",
+    "pontyfikat",
+    "przemówienie",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 778,
+   "title": "Papieska książka kucharska",
+   "summary_1_sentence": "Wspominają książkę kucharską Szymona Hołowni z przepisami marszałków i proponują, żeby papież zrobił podobną.",
+   "tags": [
+    "hołownia",
+    "książka kucharska",
+    "kanał zero",
+    "wośp"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Leon XIV (Robert Prevost)",
+  "JD Vance",
+  "Danuta Holecka",
+  "Tomasz Sakiewicz",
+  "Rafał Królikowski",
+  "Grzegorz Braun",
+  "Szymon Hołownia",
+  "Karol Wojtyła",
+  "Jan Paweł II"
+ ],
+ "running_jokes": [
+  "Habemus lekko stronniczy",
+  "To jest wizja komunizmu niestety",
+  "Pomyłki z numeracją papieża (Leon XV zamiast XIV)",
+  "Reklamy Infaktu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Witam w 22 wieku."
+  },
+  {
+   "start_seconds": 52,
+   "text": "Ja bym chciał być tym ziomkiem, co trzyma tą książkę."
+  },
+  {
+   "start_seconds": 804,
+   "text": "Habemus lekko stronniczy."
+  }
+ ]
+}

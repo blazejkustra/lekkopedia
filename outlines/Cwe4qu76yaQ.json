@@ -1,0 +1,111 @@
+{
+ "id": "Cwe4qu76yaQ",
+ "title": "Musimy zatrzymać tych ludzi",
+ "date": "2024-06-04",
+ "duration": 889,
+ "summary": "Odcinek zaczyna się fałszywą wiadomością o awarii wodociągu w Kielcach i parodią materiału TVP3, po czym dołącza Karolina, żona Karola, i tłumaczy temat organoidów mózgowych jako komputerów. Dalej prowadzący komentują elektryczny bus do Morskiego Oka zamiast koni i dyskutują o szkodliwości jazdy konnej dla koni.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Awaria wodociągu w Kielcach",
+   "summary_1_sentence": "Pastisz wiadomości o awarii w Kielcach, w którym urzędnicy nie odpowiadają na pytanie o przyczynę.",
+   "tags": [
+    "kielce",
+    "wodociągi",
+    "parodia",
+    "tvp3"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Karolina i organoidy",
+   "summary_1_sentence": "Karolina dołącza jako ekspertka i opowiada o mikromózgach hodowanych z ludzkich komórek macierzystych.",
+   "tags": [
+    "organoidy",
+    "mózg",
+    "komórki macierzyste",
+    "karolina"
+   ]
+  },
+  {
+   "start_seconds": 329,
+   "title": "Mózgi zamiast chipów",
+   "summary_1_sentence": "Oglądają tiktoka o organoidach i wyjaśniają, że żywa tkanka może uczyć się jak komputer.",
+   "tags": [
+    "tiktok",
+    "organoidy",
+    "komputery",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "Chipy, energia i etyka",
+   "summary_1_sentence": "Dyskusja o tym, dlaczego akcje producentów chipów rosną, ile prądu zużywa GPT i czy to jeszcze etyczne.",
+   "tags": [
+    "nvidia",
+    "etyka",
+    "energia",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 568,
+   "title": "Terminator 2 i Szwajcaria",
+   "summary_1_sentence": "Przypominają scenę z Terminatora 2, a potem zastanawiają się, gdzie powstają badania nad organoidami.",
+   "tags": [
+    "terminator",
+    "film",
+    "szwajcaria",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Elektryczny bus do Morskiego Oka",
+   "summary_1_sentence": "Komentują testy elektrycznego busa, który ma zastąpić konie na trasie do Morskiego Oka.",
+   "tags": [
+    "morskie oko",
+    "zakopane",
+    "bus",
+    "konie"
+   ]
+  },
+  {
+   "start_seconds": 725,
+   "title": "Fiakrzy i jazda konna",
+   "summary_1_sentence": "Rozmowa o losie fiakrów oraz o tym, że jazda konna może być niezdrowa dla końskiego kręgosłupa.",
+   "tags": [
+    "konie",
+    "fiakrzy",
+    "jazda konna",
+    "zwierzęta"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina Paciorek",
+  "Elon Musk"
+ ],
+ "running_jokes": [
+  "Wodociągi Kieleckie wzorcowo usuwają awarie",
+  "Karolina musi pokazać rękę do kamery",
+  "Matrix i podłączanie organoidów do robotów Boston Dynamics"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "Wodociągi Kieleckie wzorcowo usuwają awarie, jesteśmy w czołówce krajowej, a nawet światowej."
+  },
+  {
+   "start_seconds": 648,
+   "text": "Jestem totalnie za tym, żeby podpinać sztucznie wyhodowane mózgi do robotów z Boston Dynamics."
+  },
+  {
+   "start_seconds": 699,
+   "text": "Mi najbardziej tutaj brakuje stukotu końskich kopyt."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "IJN3SpcCHOc",
+ "title": "Milenialsi a pokolenie Z: jaka jest generacja Z?",
+ "date": "2024-01-24",
+ "duration": 868,
+ "summary": "Luźny odcinek zaczyna się od zakupów, masażu i badań krwi, potem schodzi na zdjęcia ludzi udających konie oraz pingwiny. Dalej pojawia się przekop pod synagogą, ulica Ropczycka w Poznaniu i wiadomość od widzki o pokoleniu Z oraz GPT w szkole. Na końcu wracają słodycze z USA i zapowiedź tematu Zaorskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Ostatnie zakupy",
+   "summary_1_sentence": "Rozmowa o tym, co kupili, w tym o najnowszej książce o historii politycznej Polski.",
+   "tags": [
+    "zakupy",
+    "książki",
+    "imponderabilia",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Masaż i roller",
+   "summary_1_sentence": "Karol zastanawia się nad masażem, a Włodek odradza kupowanie kolejnego plastikowego gadżetu i proponuje fizjoterapeutę.",
+   "tags": [
+    "masaż",
+    "fizjoterapia",
+    "dropshipping",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Badania krwi i człowiek czy koń",
+   "summary_1_sentence": "Żarty o badaniu krwi całej rodziny przechodzą w zagadkę, czy kobieta ze zdjęcia jest człowiekiem czy koniem.",
+   "tags": [
+    "badania",
+    "żarty",
+    "konie",
+    "centaur"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Ludzie udający zwierzęta",
+   "summary_1_sentence": "Prowadzący komentują człowieka, który żyje jak pies, i dyskutują o pozie na czworakach.",
+   "tags": [
+    "zwierzęta",
+    "performance",
+    "kręgosłup",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Zdjęcie pingwinów",
+   "summary_1_sentence": "Karol czyta artykuł o wzruszającym zdjęciu pingwinów, a Włodek podejrzewa, że fotograf je ustawił.",
+   "tags": [
+    "pingwiny",
+    "fotografia",
+    "zwierzęta",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 429,
+   "title": "Przekop pod synagogą",
+   "summary_1_sentence": "Omawiają zamieszki wokół przekopu przy warszawskiej synagodze i zeznania mieszkańców, którzy twierdzili, że słyszą Żydów.",
+   "tags": [
+    "synagoga",
+    "warszawa",
+    "przekop",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 533,
+   "title": "Pokolenie Z i ChatGPT w szkole",
+   "summary_1_sentence": "Wiadomość od nauczycielki polskiego o roszczeniowości młodszej generacji prowadzi do rozmowy o wypracowaniach pisanych przez GPT.",
+   "tags": [
+    "pokolenie z",
+    "chatgpt",
+    "szkoła",
+    "wiadomość widza"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Ropczyce i ulica Ropczycka",
+   "summary_1_sentence": "Śledztwo w sprawie maila z tematem Ropczyca przechodzi w spór o ulicę Ropczycką w Poznaniu i kierunek do Podkarpacia.",
+   "tags": [
+    "ropczyce",
+    "poznań",
+    "mail",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 665,
+   "title": "Słodycze z USA smakują inaczej",
+   "summary_1_sentence": "Widzka Kasia tłumaczy, że amerykańskie batony różnią się składem, co kieruje rozmowę na wątek paczki.",
+   "tags": [
+    "słodycze",
+    "usa",
+    "kasia",
+    "batony"
+   ]
+  },
+  {
+   "start_seconds": 717,
+   "title": "Przesłuchanie Włodka w sprawie paczki",
+   "summary_1_sentence": "Karol czyta wiadomość od Mateusza o paczce ze słodyczami, a Włodek odmawia składania zeznań i zapowiada temat Zaorskiego.",
+   "tags": [
+    "paczka",
+    "mateusz",
+    "przesłuchanie",
+    "zaorski"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Kasia",
+  "Mateusz",
+  "Ola",
+  "Józef Oleksy",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Paczka ze słodyczami z USA",
+  "Ropczyce",
+  "Zagadka człowiek czy koń",
+  "Z perspektywy Drogi Mlecznej wszyscy jesteśmy z Radomia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 210,
+   "text": "A jak centaur nosiłby dżinsy, to tylko na tył czy na cztery kopyta?"
+  },
+  {
+   "start_seconds": 665,
+   "text": "Z perspektywy Drogi Mlecznej wszyscy jesteśmy z Radomia."
+  },
+  {
+   "start_seconds": 780,
+   "text": "Wszystko, co miałem do powiedzenia, zawarłem w swobodnej fazie wypowiedzi."
+  }
+ ]
+}

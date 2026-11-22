@@ -1,0 +1,82 @@
+{
+ "id": "bv8NCYi6tdY",
+ "title": "Szyfr złamany! - LS #762",
+ "date": "2014-01-28",
+ "duration": 304,
+ "summary": "Po rozbudowanym powitaniu i żartach o żółwiach prowadzący opowiadają o panu z Bartoszyc, który wrócił do więzienia, i o szyfrze rozwiązanym na MetaFilter w 14 minut. Na koniec wspominają historię Jenny Jameson i jej hakowanego konta.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie wszystkich i żółwie",
+   "summary_1_sentence": "Długie powitanie kolejnych grup widzów przechodzi w absurdalne żarty o żółwiach.",
+   "tags": [
+    "intro",
+    "żółwie",
+    "żarty",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Pan z Bartoszyc wraca do więzienia",
+   "summary_1_sentence": "Mężczyzna wypuszczony z więzienia przepił pieniądze i zaczął pukać do bramy, żeby go wpuścili z powrotem.",
+   "tags": [
+    "bartoszyce",
+    "więzienie",
+    "zima",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Szyfr rozwiązany na MetaFilter",
+   "summary_1_sentence": "Zagadka liścika po babci, nad którą siostry myślały 18 lat, została rozwiązana w 14 minut, bo litery były początkami słów modlitwy.",
+   "tags": [
+    "metafilter",
+    "szyfr",
+    "modlitwa",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Jenna Jameson i hakowane konto",
+   "summary_1_sentence": "Aktorka poprosiła internautów o pomoc w znalezieniu sprawcy, a okazało się, że była to akcja promująca jej książkę.",
+   "tags": [
+    "jenna jameson",
+    "4chan",
+    "akcja promocyjna",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Pogoda i zakończenie",
+   "summary_1_sentence": "Prowadzący żegnają się żartem o prognozie pogody i zapowiadają najnowszy odcinek dwa w jednym.",
+   "tags": [
+    "pogoda",
+    "outro",
+    "dwa w jednym"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Jenna Jameson"
+ ],
+ "running_jokes": [
+  "Żółwie i pukanie do ich skorupy",
+  "Kochamy was, zwłaszcza ładne Wicki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Witamy wszystkich bez wyjątku, dlatego że my nie wartościujący witają."
+  },
+  {
+   "start_seconds": 79,
+   "text": "Ja tego człowieka w 100% rozumiem, miał co jeść, miał gdzie spać."
+  }
+ ]
+}

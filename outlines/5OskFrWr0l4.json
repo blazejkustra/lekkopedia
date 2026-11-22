@@ -1,0 +1,101 @@
+{
+ "id": "5OskFrWr0l4",
+ "title": "Papier lepszy od CD - LS #341",
+ "date": "2012-06-18",
+ "duration": 378,
+ "summary": "Prowadzący opowiadają o Monice Koperskiej z UJ, która na konferencji w Londynie mówiła o trwałości papieru w porównaniu z nośnikami cyfrowymi. Wokół tego tematu pojawiają się żarty o akrylu z reklamy, kibicowaniu Ukrainie i przypomnienie o aukcji maski.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Monika Koperska na konferencji",
+   "summary_1_sentence": "Doktorantka z UJ zdobyła nagrodę publiczności na konferencji w Londynie, mówiąc o papierze.",
+   "tags": [
+    "uj",
+    "konferencja",
+    "londyn",
+    "papier"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Reklama akrylu w radiu",
+   "summary_1_sentence": "Żarty o reklamie akrylu do gładzi ścian, która bawi prowadzących.",
+   "tags": [
+    "reklama",
+    "radio",
+    "akryl",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Kibicowanie Ukrainie",
+   "summary_1_sentence": "Prowadzący deklarują wsparcie dla Ukrainy i opowiadają o wyobrażonych taktykach ukraińskich piłkarzy.",
+   "tags": [
+    "ukraina",
+    "euro 2012",
+    "kibicowanie",
+    "szaliki"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Papier kontra CD i internet",
+   "summary_1_sentence": "Płyty CD psują się po latach, dane w internecie znikają, a papier wytrzymuje setki lat.",
+   "tags": [
+    "papier",
+    "cd",
+    "backup",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Otwieranie karty i zapominanie",
+   "summary_1_sentence": "Grupa na Facebooku o zapominaniu, co chciało się wpisać po otwarciu nowej karty w przeglądarce.",
+   "tags": [
+    "facebook",
+    "przeglądarka",
+    "zapominanie",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Aukcja maski i szanse Ukrainy",
+   "summary_1_sentence": "Przypomnienie o aukcji maski Iron Mana i rozmowa o tym, jak sprawdzić szanse w meczu.",
+   "tags": [
+    "maska",
+    "allegro",
+    "ukraina",
+    "mecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika Koperska",
+  "Grzegorz Turnau",
+  "Franciszek Smuda"
+ ],
+ "running_jokes": [
+  "Strona Włodek Marko.pl z fotką z gołą dupą",
+  "Akryl z reklamy radiowej",
+  "Maska Iron Mana na Allegro"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 237,
+   "text": "Papier wytrzymuje 300, 400 lat w przeciwieństwie do CD-romów czy dyskietek."
+  },
+  {
+   "start_seconds": 201,
+   "text": "Wszyscy mówią, że nic w internecie nie ginie."
+  },
+  {
+   "start_seconds": 366,
+   "text": "Proszę nie mierzyć ludzi swoją miarą."
+  }
+ ]
+}

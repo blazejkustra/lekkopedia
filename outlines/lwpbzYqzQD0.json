@@ -1,0 +1,125 @@
+{
+ "id": "lwpbzYqzQD0",
+ "title": "Jak użyć 100% mózgu?",
+ "date": "2023-10-04",
+ "duration": 790,
+ "summary": "Włodek Markowicz i Dawid Myśliwiec żartują z ostrzyżenia Karola i demonstrują AI zmieniającą głos. Rozmowa dotyczy okularów VR Meta Quest 3, awatarów, obaw związanych z rozwojem sztucznej inteligencji oraz wykluczenia cyfrowego. Odcinek kończy się mailem od widzki o włosach Karola.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol ściął włosy i kto jest kim",
+   "summary_1_sentence": "Prowadzący żartują o fryzurze Karola i o tym, że widzowie mogą mylić, kto jest kim.",
+   "tags": [
+    "karol",
+    "włosy",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "AI zmieniająca głos",
+   "summary_1_sentence": "Dawid pokazuje fragment, w którym jego głos został zastąpiony przez sztuczną inteligencję, i wspomina wcześniejsze podmiany w filmach.",
+   "tags": [
+    "sztuczna inteligencja",
+    "głos",
+    "deepfake",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Zagrożenia deepfake'ów głosu",
+   "summary_1_sentence": "Rozmawiają o oszustwach z użyciem sklonowanego głosu i o filmach z Jarosławem Kaczyńskim mówiącym rzeczy, których nie mówił.",
+   "tags": [
+    "deepfake",
+    "oszustwa",
+    "tiktok",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 200,
+   "title": "Meta Quest 3 i awatary",
+   "summary_1_sentence": "Oceniają nowe gogle VR oraz wywiad Lexa Fridmana z Markiem Zuckerbergiem prowadzony przez zeskanowane awatary.",
+   "tags": [
+    "vr",
+    "meta quest",
+    "metawers",
+    "awatary"
+   ]
+  },
+  {
+   "start_seconds": 452,
+   "title": "Niepokój związany z AI i protokół montrealski",
+   "summary_1_sentence": "Dyskutują, czy da się zatrzymać rozwój AI, i przywołują protokół montrealski jako przykład światowego porozumienia.",
+   "tags": [
+    "ai",
+    "regulacje",
+    "protokół montrealski",
+    "freony"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "Singularity, Lucy i wykluczenie cyfrowe",
+   "summary_1_sentence": "Żartują z filmu Lucy, a potem poważnie rozmawiają o osobach wykluczonych cyfrowo i o ilustratorach korzystających z AI.",
+   "tags": [
+    "singularity",
+    "lucy",
+    "wykluczenie cyfrowe",
+    "ilustratorzy"
+   ]
+  },
+  {
+   "start_seconds": 666,
+   "title": "Piesek Dawida i kawiarnie",
+   "summary_1_sentence": "Do studia przychodzi piesek, a rozmowa schodzi na kawiarnie z psami, dziećmi i kotami.",
+   "tags": [
+    "psy",
+    "kawiarnie",
+    "koty",
+    "luźna rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Mail od widzki o włosach Karola",
+   "summary_1_sentence": "Widzka pisze, że Karol po zapuszczeniu włosów wygląda jeszcze lepiej, a prowadzący żartują z tytułu maila i zamykają odcinek.",
+   "tags": [
+    "maile",
+    "karol",
+    "włosy",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dawid Myśliwiec",
+  "Adam Mazurkiewicz",
+  "Jarosław Kaczyński",
+  "Lex Fridman",
+  "Mark Zuckerberg",
+  "Radek Kotarski"
+ ],
+ "running_jokes": [
+  "Mylenie tożsamości prowadzących i podmiana głosu Dawida",
+  "Dawid jako zastępca Karola"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 534,
+   "text": "Zacznę używać 100% swojego mózgu jak w filmie Lucy, wtedy zostanę pendrive'em."
+  },
+  {
+   "start_seconds": 561,
+   "text": "Jak odblokowujesz 100% umiejętności swojego mózgu, to dostajesz pendriva?"
+  },
+  {
+   "start_seconds": 746,
+   "text": "Karol od kiedy zapuścił włosy wygląda jeszcze bardziej seksownie niż wcześniej."
+  }
+ ]
+}

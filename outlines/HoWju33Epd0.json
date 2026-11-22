@@ -1,0 +1,65 @@
+{
+ "id": "HoWju33Epd0",
+ "title": "Stop Reklamom! - LS #701",
+ "date": "2013-11-04",
+ "duration": 269,
+ "summary": "Krótki odcinek zaczyna się od cmentarnych anegdot z 1 listopada. Główny temat to rosyjskie Magnitogorsk, gdzie automat bez przerwy dzwoni pod numery z nielegalnych ogłoszeń, a prowadzący wyobrażają sobie, jak to wprowadzić w Polsce.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Cmentarne anegdoty",
+   "summary_1_sentence": "Opowiadają absurdalne scenki z cmentarza w święto Wszystkich Świętych, w tym zdjęcia iPadem przy grobowcu i prawosławny pogrzeb.",
+   "tags": [
+    "cmentarz",
+    "anegdoty",
+    "wszystkich świętych"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Magnitogorsk kontra nielegalne ogłoszenia",
+   "summary_1_sentence": "W rosyjskim mieście numery z ogłoszeń na słupach trafiają do bazy i są zasypywane automatycznymi telefonami.",
+   "tags": [
+    "rosja",
+    "ogłoszenia",
+    "reklama",
+    "magnitogorsk"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Student gitarzysta i ogłoszenia",
+   "summary_1_sentence": "Żartują, że pechowy student oferujący lekcje gry na gitarze dostawałby telefony bez końca.",
+   "tags": [
+    "student",
+    "gitara",
+    "żart",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Konkurs na Xboxa i pożegnanie",
+   "summary_1_sentence": "Przypominają o konkursie na Xboxa i najnowszym odcinku Do kina, po czym się żegnają.",
+   "tags": [
+    "konkurs",
+    "xbox",
+    "do kina"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Miley Cyrus"
+ ],
+ "running_jokes": [
+  "pożegnanie z prośbą, by być lekko stronniczym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 135,
+   "text": "Telefony z tym komunikatem będą kontynuowane do czasu, aż nielegalne ogłoszenia zostaną usunięte."
+  }
+ ]
+}

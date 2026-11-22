@@ -1,0 +1,89 @@
+{
+ "id": "1pbb7_1I8Nc",
+ "title": "Asteroida w Manhattan - LS #970",
+ "date": "2014-11-14",
+ "duration": 673,
+ "summary": "Prowadzący omawiają doniesienia o asteroidzie 2014 UR116, która ma grozić Ziemi, i wyobrażają sobie filmowy scenariusz końca świata. Odcinek kończy się improwizowaną piosenką o Radosławie Kotarskim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Katastrofa na start",
+   "summary_1_sentence": "Zaczynają od żartów o końcu świata.",
+   "tags": [
+    "koniec świata",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Asteroida 2014 UR116",
+   "summary_1_sentence": "Omawiają doniesienia rosyjskich naukowców o obiekcie mogącym zagrozić Ziemi.",
+   "tags": [
+    "asteroida",
+    "naukowcy",
+    "rosja",
+    "czelabińsk"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Przemówienie szefa NASA",
+   "summary_1_sentence": "Wyobrażają sobie komunikat do ziemian i odliczanie czasu.",
+   "tags": [
+    "nasa",
+    "parodia",
+    "przemówienie"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Hollywoodzka komedia",
+   "summary_1_sentence": "Wymyślają scenariusz filmu, w którym przypadkowy bohater ratuje świat.",
+   "tags": [
+    "film",
+    "komedia",
+    "bohater",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 336,
+   "title": "Kolejne końce świata",
+   "summary_1_sentence": "Wspominają, w ile przepowiedni o końcu świata wierzyli i jak to zawodziło.",
+   "tags": [
+    "majowie",
+    "przepowiednie",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 504,
+   "title": "Piosenka o Radosławie Kotarskim",
+   "summary_1_sentence": "Śpiewają sentymentalną balladę o Radosławie Kotarskim.",
+   "tags": [
+    "piosenka",
+    "kotarski",
+    "ballada",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Radosław Kotarski jako bohater ballady",
+  "wymyślanie filmowych klisz"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 206,
+   "text": "Zostało nam dwa miesiące, 7 dni i 5 godzin."
+  },
+  {
+   "start_seconds": 531,
+   "text": "Więc wróć, więc wróć, Radosławie Kotarski."
+  }
+ ]
+}

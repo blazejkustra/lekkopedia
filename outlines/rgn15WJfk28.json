@@ -1,0 +1,99 @@
+{
+ "id": "rgn15WJfk28",
+ "title": "Lekarz, któremu możesz zaufać - Lekko Stronniczy #1086",
+ "date": "2019-12-02",
+ "duration": 688,
+ "summary": "Prowadzący komentują nową ustawę zakazującą wykorzystywania wizerunku lekarza w reklamach suplementów diety i zastanawiają się, jak reklamy sugerują, że suplementy są niezbędne. Na końcu odpowiadają na pytanie widzki o dodawanie napisów do filmów.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Wstęp i żarty",
+   "summary_1_sentence": "Luźne wejście z żartami o imieniu Karol i zapachu jazz clubu.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Ból kolana",
+   "summary_1_sentence": "Fragment poradnika o bólu kolana przygotowany przez Roberta Śmigielskiego.",
+   "tags": [
+    "kolano",
+    "lekarz",
+    "poradnik"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Koniec lekarzy w reklamach",
+   "summary_1_sentence": "Od 1 grudnia z reklam zniknie wizerunek lekarza, a prowadzący opisują, co zakazuje ustawa.",
+   "tags": [
+    "ustawa",
+    "reklamy",
+    "lekarze",
+    "suplementy"
+   ]
+  },
+  {
+   "start_seconds": 258,
+   "title": "Jak działa reklama suplementów",
+   "summary_1_sentence": "Rozmowa o tym, jak reklamy sprawiają wrażenie, że suplement jest niezbędny.",
+   "tags": [
+    "suplementy",
+    "reklama",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Apteka i homeopatia",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy pani w aptece wskazuje najlepsze rozwiązania i co robią produkty homeopatyczne na półkach.",
+   "tags": [
+    "apteka",
+    "homeopatia",
+    "leki"
+   ]
+  },
+  {
+   "start_seconds": 416,
+   "title": "Polacy a suplementy",
+   "summary_1_sentence": "Statystyka o tym, że ponad 70 procent Polaków używa suplementów, i skecz o lekarzu.",
+   "tags": [
+    "statystyki",
+    "suplementy",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 472,
+   "title": "Napisy dla niesłyszących",
+   "summary_1_sentence": "Julia pyta o napisy dla osób niesłyszących, a prowadzący zachęcają widzów do tworzenia napisów społecznościowych.",
+   "tags": [
+    "napisy",
+    "dostępność",
+    "mail",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Śmigielski",
+  "Julia"
+ ],
+ "running_jokes": [
+  "Skecz Jestem lekarzem",
+  "Suplement jako uzdrowiciel"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 445,
+   "text": "Panie doktorze, to ja jestem lekarzem."
+  },
+  {
+   "start_seconds": 258,
+   "text": "Suplementy diety w swoim założeniu nie są niezbędne do życia."
+  }
+ ]
+}

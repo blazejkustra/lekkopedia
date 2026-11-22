@@ -1,0 +1,85 @@
+{
+ "id": "mpuJ07eaMA0",
+ "title": "Hollywood nas oszukuje",
+ "date": "2025-03-13",
+ "duration": 849,
+ "summary": "Odcinek zaczyna się od żartów o kryzysie wieku średniego i przekonaniu, że wszystko po jakimś momencie jest gorsze. Potem prowadzący omawiają odmładzanie aktorów w filmach i ocenę efektów specjalnych wobec jakości filmu. Dalej rozmawiają o Gibberlinku, czyli komunikacji modeli AI dźwiękiem, i czytają mail o reklamie kebaba z Radomia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kryzys wieku średniego i nostalgia",
+   "summary_1_sentence": "Prowadzący żartują, że po kryzysie wieku średniego wszystko, od kart CF po seriale, jest gorsze niż w młodości.",
+   "tags": [
+    "kryzys wieku średniego",
+    "nostalgia",
+    "żarty",
+    "seriale"
+   ]
+  },
+  {
+   "start_seconds": 109,
+   "title": "Odmładzanie aktorów w filmach",
+   "summary_1_sentence": "Rozmowa o technologii de-agingu, filmach takich jak Benjamin Button i Forrest Gump oraz o tym, że film ma być dobry, a efekty niewidoczne.",
+   "tags": [
+    "de-aging",
+    "film",
+    "efekty specjalne",
+    "forrest gump"
+   ]
+  },
+  {
+   "start_seconds": 442,
+   "title": "Gibberlink i rozmowa modeli AI",
+   "summary_1_sentence": "Omówienie dźwiękowego języka, w którym dwa modele AI mogą rozmawiać przez telefon, i obaw przed niezrozumiałą dla ludzi komunikacją.",
+   "tags": [
+    "gibberlink",
+    "ai",
+    "llm",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 622,
+   "title": "Strój polityka na konferencji",
+   "summary_1_sentence": "Krótki komentarz do ubioru polityka na konferencji i do tego, jak powinien wyglądać garnitur.",
+   "tags": [
+    "moda",
+    "polityka",
+    "garnitur",
+    "konferencja"
+   ]
+  },
+  {
+   "start_seconds": 673,
+   "title": "Reklama kebaba Samira z Radomia",
+   "summary_1_sentence": "Czytają mail Natalii i oglądają tiktokową reklamę kebabu z chwytliwą piosenką, którą prowadzący chwalą jako wzór marketingu.",
+   "tags": [
+    "reklama",
+    "kebab",
+    "radom",
+    "tiktok"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tom Hanks",
+  "Natalia",
+  "Radek (montażysta)"
+ ],
+ "running_jokes": [
+  "Po tym już nie wyszło nic dobrego",
+  "Piosenka reklamowa kebabu Samira z Radomia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 335,
+   "text": "Najlepsze efekty specjalne to są te, których nie widać."
+  },
+  {
+   "start_seconds": 415,
+   "text": "Po tym już nie wyszło nic dobrego i dla mnie to jest ważniejsze."
+  }
+ ]
+}

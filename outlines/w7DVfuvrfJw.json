@@ -1,0 +1,104 @@
+{
+ "id": "w7DVfuvrfJw",
+ "title": "Oryginalny Windows - LS #120",
+ "date": "2011-08-12",
+ "duration": 314,
+ "summary": "Prowadzący zaczynają od skeczu o koszulach, potem komentują zachowanie Kanye Westa wobec Taylor Swift i badania o wspólnych biurkach. W dalszej części pojawia się skecz o sprzedaży laptopów z podejrzanym Windowsem oraz humorystyczna piosenka na weekend.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Powitanie i pani Kasia",
+   "summary_1_sentence": "Powitanie widzów i komplementy dla pani Kasi.",
+   "tags": [
+    "wstęp",
+    "pani kasia",
+    "powitanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Kanye West i Taylor Swift",
+   "summary_1_sentence": "Prowadzący spierają się, czy wyskok Kanye Westa był aktem scenicznym i czy warto mu wybaczyć.",
+   "tags": [
+    "kanye west",
+    "taylor swift",
+    "grammy",
+    "skandal"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Wspólne biurka",
+   "summary_1_sentence": "Rozmowa o badaniu, według którego pracujący przy wspólnych biurkach są mniej wydajni.",
+   "tags": [
+    "biurko",
+    "praca",
+    "badania",
+    "fajka"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Laptopy z oryginalnym Windowsem",
+   "summary_1_sentence": "Skecz o sprzedawcy laptopów z rzekomo oryginalnym systemem i kopiami płyt.",
+   "tags": [
+    "skecz",
+    "laptopy",
+    "windows",
+    "piractwo"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Zmęczony syn i mama",
+   "summary_1_sentence": "Sketch o mężczyźnie, który skarży się matce na zmęczenie życiem, a ona mówi tylko o maśle i zupie.",
+   "tags": [
+    "skecz",
+    "mama",
+    "zmęczenie",
+    "zupa"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Piosenka na weekend",
+   "summary_1_sentence": "Pożegnanie piątkową piosenką o wyjściu na miasto.",
+   "tags": [
+    "piosenka",
+    "weekend",
+    "miasto",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kanye West",
+  "Taylor Swift",
+  "Beyoncé",
+  "Czesław Miłosz",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Pani Kasia",
+  "Rok Miłosza w Krakowie",
+  "Czarne koszulki",
+  "Lekko stronniczy na zakończenie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 79,
+   "text": "Dobrze ci tak, jesteś tam, gdzie zasłużyłeś."
+  },
+  {
+   "start_seconds": 157,
+   "text": "Oczywiście oryginalny system Windows 7 Ultimate 64 bity."
+  },
+  {
+   "start_seconds": 239,
+   "text": "Ponieważ dziś jest piątek, rozpocznijmy więc weekend."
+  }
+ ]
+}

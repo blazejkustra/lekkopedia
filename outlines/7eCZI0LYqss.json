@@ -1,0 +1,128 @@
+{
+ "id": "7eCZI0LYqss",
+ "title": "Stare Programy TVP: 997 Magazyn Kryminalny, kultowe sceny",
+ "date": "2023-11-10",
+ "duration": 859,
+ "summary": "Prowadzący zaczynają od nagrobka Jerzego Ficowskiego i przechodzą do kultowego programu 997, oglądając scenę ucieczki z gliwickiego sądu. Potem przeglądają luźne newsy tygodnia: herbaty z pestycydami, lisa i zwierzęta w mieście, badanie o seksie w serialach i list ze spłatą długu za wino. Na koniec rozmawiają o Marii Skłodowskiej-Curie i jej trumnie wyłożonej ołowiem.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Nagrobek Jerzego Ficowskiego",
+   "summary_1_sentence": "Czytają zabawny i wzruszający napis na nagrobku, który Ficowski napisał dla siebie.",
+   "tags": [
+    "nagrobek",
+    "ficowski",
+    "poezja",
+    "śmierć"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Program 997 i ucieczka Najmrodzkiego",
+   "summary_1_sentence": "Oglądają stare fragmenty magazynu kryminalnego 997, w tym rekonstrukcję ucieczki z gliwickiego sądu.",
+   "tags": [
+    "997",
+    "tvp",
+    "najmrodzki",
+    "rekonstrukcja"
+   ]
+  },
+  {
+   "start_seconds": 279,
+   "title": "Mordercy jako statyści",
+   "summary_1_sentence": "Wspominają przypadki, gdy prawdziwy morderca zagrał w rekonstrukcji własnej zbrodni i wydał się, poprawiając reżysera.",
+   "tags": [
+    "997",
+    "morderca",
+    "rekonstrukcja",
+    "kryminalne"
+   ]
+  },
+  {
+   "start_seconds": 357,
+   "title": "Herbaty z pestycydami",
+   "summary_1_sentence": "Omawiają test herbat, w którym większość nie dostała dobrej oceny z powodu pestycydów, i żartują o Liptonie.",
+   "tags": [
+    "herbata",
+    "pestycydy",
+    "test",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 434,
+   "title": "Zwierzę na klatce i lis w Warszawie",
+   "summary_1_sentence": "Rozmawiają o dziwnym zwierzęciu na klatce schodowej w Olsztynie i o lisie, którego Włodek zobaczył w parku na Mokotowie.",
+   "tags": [
+    "zwierzęta",
+    "lis",
+    "olsztyn",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 535,
+   "title": "Najdłużej działająca żarówka",
+   "summary_1_sentence": "Szukają informacji o żarówce, która świeci od dziesięcioleci w remizie.",
+   "tags": [
+    "żarówka",
+    "ciekawostki",
+    "remiza",
+    "rekordy"
+   ]
+  },
+  {
+   "start_seconds": 562,
+   "title": "Seks w serialach i badanie młodzieży",
+   "summary_1_sentence": "Omawiają badanie, według którego wielu nastolatków nie uważa scen seksu za potrzebne fabule.",
+   "tags": [
+    "badanie",
+    "młodzież",
+    "seriale",
+    "seks"
+   ]
+  },
+  {
+   "start_seconds": 694,
+   "title": "List z przeprosinami za wypite wino",
+   "summary_1_sentence": "Czytają wiadomość o mężczyźnie, który po latach odesłał pieniądze za wypite wino.",
+   "tags": [
+    "włochy",
+    "list",
+    "wino",
+    "uczciwość"
+   ]
+  },
+  {
+   "start_seconds": 721,
+   "title": "Maria Skłodowska-Curie",
+   "summary_1_sentence": "Dyskutują o pisowni nazwiska uczonej i o ołowianej trumnie chroniącej przed promieniowaniem.",
+   "tags": [
+    "skłodowska-curie",
+    "nauka",
+    "promieniowanie",
+    "panteon"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jerzy Ficowski",
+  "Zdzisław Najmrodzki",
+  "Artur Korczak",
+  "Maria Skłodowska-Curie",
+  "Mateusz Borek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Wypychanie wszystkich tematów w piątek",
+  "Fabularyzowana rekonstrukcja w programie 997",
+  "Ślimak zamiast lisa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 59,
+   "text": "Usilnie proszę moich bliskich i moich dalekich o błogosławieństwo uśmiechu i łaskę pogody ducha zamiast westchnień i smutku."
+  }
+ ]
+}

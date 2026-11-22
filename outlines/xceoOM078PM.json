@@ -1,0 +1,152 @@
+{
+ "id": "xceoOM078PM",
+ "title": "Robert Makłowicz i pizza hawajska",
+ "date": "2025-02-04",
+ "duration": 894,
+ "summary": "Odcinek zaczyna się od żartów o wyborach prezydenckich i sporu o to, czy gitarzysta z internetu jest lepszy od Marcina. Główna część dotyczy pizzy hawajskiej, od lokalu Tutti Santi w Krakowie po opinię Makłowicza i historię jej wynalazcy. Na końcu prowadzący komentują cytat o pistolecie Kaczyńskiego z debaty i tłumaczą, dlaczego odcinki trwają około 30 minut.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Choroba i żarty o wyborach prezydenckich",
+   "summary_1_sentence": "Rozmowa o samopoczuciu przechodzi w żarty o głosowaniu na Jakubiaka, Zandberga i Stanowskiego oraz o zbieraniu podpisów.",
+   "tags": [
+    "wybory",
+    "stanowski",
+    "jakubiak",
+    "zandberg",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Spór o gitarzystę i Marcina",
+   "summary_1_sentence": "Karol i Włodek kłócą się, czy filmik z technicznie trudną grą na gitarze bije występy ich ulubionego Marcina.",
+   "tags": [
+    "gitara",
+    "muzyka",
+    "marcin",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 253,
+   "title": "Serial 1670 i psy na deskorolce",
+   "summary_1_sentence": "Karol przyznaje, że nie skończył pierwszego sezonu „1670”, a potem pokazują filmiki z psami jeżdżącymi na desce.",
+   "tags": [
+    "1670",
+    "serial",
+    "psy",
+    "tiktok",
+    "deskorolka"
+   ]
+  },
+  {
+   "start_seconds": 333,
+   "title": "Klip z historią o kasynach i kosmosie",
+   "summary_1_sentence": "Prowadzący oglądają i oceniają wypowiedź twórcy o zarobkach, kasynach i marzeniu o locie w kosmos.",
+   "tags": [
+    "klip",
+    "memy",
+    "zarobki",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 384,
+   "title": "Pizzeria Tutti Santi na Zakopiance",
+   "summary_1_sentence": "Włodek opowiada o pełnej pizzerii we wtorek podczas ferii i o tym, że to franczyza.",
+   "tags": [
+    "pizza",
+    "kraków",
+    "tutti santi",
+    "restauracje"
+   ]
+  },
+  {
+   "start_seconds": 490,
+   "title": "Pizza hawajska za 100 funtów",
+   "summary_1_sentence": "Czytają o angielskiej restauracji, która sprzedaje pizzę z ananasem za 100 funtów, i o sondażach na temat ananasa.",
+   "tags": [
+    "pizza hawajska",
+    "ananas",
+    "wielka brytania",
+    "sondaż"
+   ]
+  },
+  {
+   "start_seconds": 541,
+   "title": "Makłowicz o ananasie na pizzy",
+   "summary_1_sentence": "Oglądają trzy wypowiedzi Roberta Makłowicza, który raz krytykuje, a raz pozwala jeść pizzę z ananasem.",
+   "tags": [
+    "makłowicz",
+    "ananas",
+    "pizza",
+    "kuchnia włoska"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Skąd wzięła się pizza hawajska",
+   "summary_1_sentence": "Rozmowa o Samie Panopoulosie, kanadyjskim restauratorze greckiego pochodzenia, i o smaku łączącym słodkie ze słonym.",
+   "tags": [
+    "panopoulos",
+    "historia",
+    "pizza hawajska",
+    "kanada"
+   ]
+  },
+  {
+   "start_seconds": 724,
+   "title": "Pistolet Kaczyńskiego w debacie",
+   "summary_1_sentence": "Oglądają fragment, w którym Tusk i Kaczyński wymieniają zdania o pistolecie w Sejmie, i komentują rozmowę.",
+   "tags": [
+    "tusk",
+    "kaczyński",
+    "debata",
+    "pistolet",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 805,
+   "title": "Dlaczego odcinki trwają 30 minut",
+   "summary_1_sentence": "Prowadzący tłumaczą umowę z montażystami, odpowiadają na komentarz widza i zapowiadają czwartkowy live.",
+   "tags": [
+    "montaż",
+    "odcinki",
+    "komentarze",
+    "rocketjobs",
+    "live"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marek Jakubiak",
+  "Adrian Zandberg",
+  "Krzysztof Stanowski",
+  "Robert Makłowicz",
+  "Sam Panopoulos",
+  "Donald Tusk",
+  "Jarosław Kaczyński",
+  "Michael Scott"
+ ],
+ "running_jokes": [
+  "Włodek jako ten, który zawsze pyta „dlaczego pytasz”",
+  "ChatGPT jako źródło wiedzy o pochodzeniu nazwy pizzy",
+  "Michael Scott z pistoletem jako argument w sporze o pracę"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 568,
+   "text": "Dzisiaj mam dobry dzień, jedzcie pizzę z ananasem."
+  },
+  {
+   "start_seconds": 647,
+   "text": "To jest połączenie słodkiego ze słonym, to jest najsmaczniejsze połączenie."
+  },
+  {
+   "start_seconds": 805,
+   "text": "Jesteśmy umówieni z montażystami, że dostają około 30 minut materiału."
+  }
+ ]
+}

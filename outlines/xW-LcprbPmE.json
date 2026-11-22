@@ -1,0 +1,119 @@
+{
+ "id": "xW-LcprbPmE",
+ "title": "Msza święta w samochodzie",
+ "date": "2026-03-20",
+ "duration": 996,
+ "summary": "Karol i Włodek rozmawiają o kościele typu drive-in, o chronologicznej wersji filmu Memento na DVD i o ładowaniu samochodu elektrycznego w długiej trasie. Są też maile widzów o patronach i o mówieniu \"na zdrowie\" po kichnięciu. Włodek ponawia apel o zgłaszanie starszych osób z ciekawym życiorysem.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Kościół drive-in",
+   "summary_1_sentence": "Na podstawie maila widzki rozmawiają o kościele działającym jak kino samochodowe i o tym, czy by w nim uczestniczyli.",
+   "tags": [
+    "kościół",
+    "drive-in",
+    "religia",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Memento na DVD",
+   "summary_1_sentence": "Włodek opowiada o ukrytej chronologicznej wersji Memento na DVD jako argumencie za fizycznymi nośnikami.",
+   "tags": [
+    "memento",
+    "dvd",
+    "nośniki fizyczne",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 330,
+   "title": "Piosenka z Króla Lwa",
+   "summary_1_sentence": "Oglądają materiał o tym, co naprawdę śpiewa się na początku piosenki z Króla Lwa.",
+   "tags": [
+    "król lew",
+    "piosenka",
+    "soundtrack",
+    "zabawne"
+   ]
+  },
+  {
+   "start_seconds": 411,
+   "title": "Apel o starsze osoby i pan Andrzej",
+   "summary_1_sentence": "Rozmawiają o panu Andrzeju z kampera i Karol prosi o zgłaszanie starszych osób z ciekawą historią do projektu.",
+   "tags": [
+    "pan andrzej",
+    "seniorzy",
+    "projekt",
+    "apel"
+   ]
+  },
+  {
+   "start_seconds": 489,
+   "title": "Ładowanie elektryka w trasie",
+   "summary_1_sentence": "Włodek relacjonuje podróż autem elektrycznym, a Karol żartuje z jego ładowania i z tego, że wolniejsza jazda to nagle zaleta.",
+   "tags": [
+    "samochód elektryczny",
+    "ładowanie",
+    "trasa",
+    "slow life"
+   ]
+  },
+  {
+   "start_seconds": 798,
+   "title": "Patron Kamil i mail o kichaniu",
+   "summary_1_sentence": "Czytają maile: o miejscu na tablicy patronów jako prezencie dla dziewczyny oraz o bezsensie mówienia \"na zdrowie\".",
+   "tags": [
+    "maile",
+    "patroni",
+    "na zdrowie",
+    "smacznego"
+   ]
+  },
+  {
+   "start_seconds": 928,
+   "title": "Zakończenie i zapowiedź",
+   "summary_1_sentence": "Żegnają się z widzami i pokazują fragmenty odcinka z wizyty u pana Tomasza.",
+   "tags": [
+    "zakończenie",
+    "zajawka",
+    "pan tomasz",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Katarzyna",
+  "Steve Jobs",
+  "Jerzy Urban",
+  "Pan Andrzej",
+  "Pan Tomasz",
+  "Kamil",
+  "Emil",
+  "Norbert",
+  "Karol",
+  "Włodek"
+ ],
+ "running_jokes": [
+  "Chłopa nie ma",
+  "Chwilkę (ładowania)",
+  "Włodek jako nowy elektryk i slow life",
+  "Kampery i pan Andrzej",
+  "Nabijanie się z Alfy Romeo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Nie Karoluj do mnie teraz."
+  },
+  {
+   "start_seconds": 534,
+   "text": "Samochody elektryczne to nie jest czarna magia."
+  },
+  {
+   "start_seconds": 757,
+   "text": "Nie jesteś prawdziwym przyjacielem, bo nie mówisz mi tego, co chcę usłyszeć, tylko prawdę."
+  }
+ ]
+}

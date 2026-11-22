@@ -1,0 +1,102 @@
+{
+ "id": "DXSfYhKDXDs",
+ "title": "Jakich zespołów sluchasz? - LS #962",
+ "date": "2014-11-04",
+ "duration": 331,
+ "summary": "Prowadzący komentują ankietę łączącą gusta muzyczne z wynikami testu SAT, w której słuchacze Radiohead wypadają inteligentnie, a fani Beyoncé i Lil Wayne'a słabo. Żartują z fanów zespołu Tool, wspominają hiphopowe czasy i podkreślają, że badania nie należy brać na poważnie.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Muzyka a inteligencja",
+   "summary_1_sentence": "Wstęp do tematu badania, które z gustu muzycznego wnioskuje o inteligencji słuchacza.",
+   "tags": [
+    "muzyka",
+    "inteligencja",
+    "badanie",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Radiohead na szczycie, Beyoncé na dole",
+   "summary_1_sentence": "Komentują wyniki rankingu i żartują z muzyki Radiohead oraz z jęków Thoma Yorke'a.",
+   "tags": [
+    "radiohead",
+    "ranking",
+    "beyoncé",
+    "thom yorke"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Fani Toola i wikariusz",
+   "summary_1_sentence": "Żartują z fanów zespołu Tool, którzy potrafią rozmawiać tylko o swoim ulubionym zespole, oraz z tytułu utworu Vicarious.",
+   "tags": [
+    "tool",
+    "fani",
+    "żart",
+    "metal"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "SAT, Lil Wayne i jazz",
+   "summary_1_sentence": "Wyjaśniają, że badanie opiera się na amerykańskiej maturze SAT, a na szczycie jest jazz i Beethoven.",
+   "tags": [
+    "sat",
+    "lil wayne",
+    "jazz",
+    "beethoven"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Hip hop i muzyczne wspomnienia",
+   "summary_1_sentence": "Wspominają czasy hiphopowców w szerokich spodniach, gdy hip hop był zwykłą popkulturą, oraz własne dziwne gusta z młodości.",
+   "tags": [
+    "hip hop",
+    "wspomnienia",
+    "incubus",
+    "popkultura"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Muzyka jak obraz i wątpliwości wobec badania",
+   "summary_1_sentence": "Zastanawiają się, czy badanie nie jest żartem, i przypominają, żeby nie brać do siebie ocen w programie.",
+   "tags": [
+    "badanie",
+    "ironia",
+    "internet",
+    "dystans"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Thom Yorke",
+  "Beyoncé",
+  "Lil Wayne",
+  "Johnny Cash",
+  "Beethoven",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Wikariusz zamiast Vicarious",
+  "Włodek nie poszedł jeszcze do fryzjera",
+  "Nie brać do siebie tego, co mówią w LS"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 240,
+   "text": "Opisywanie muzyki jest jak opisywanie obrazu: albo trafia, albo nie trafia."
+  },
+  {
+   "start_seconds": 270,
+   "text": "Jeżeli kumają ironię, to nie mogą być głupi."
+  },
+  {
+   "start_seconds": 280,
+   "text": "Nie można się przejmować tym, co tutaj mówimy."
+  }
+ ]
+}

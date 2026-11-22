@@ -1,0 +1,98 @@
+{
+ "id": "6egBM7504t4",
+ "title": "Największa promocja na PlayStation 4 w historii - Lekko Stronniczy #1095",
+ "date": "2019-12-13",
+ "duration": 425,
+ "summary": "Piątkowy odcinek zaczyna się od problemów z mikrofonem i próśb o subskrypcje. Prowadzący czytają mail o weekendzie, komentują kradzież PS4 w Nicei, wspominają swoje pierwsze komputery do gier i kończą żartami o overclockingu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Mikrofon i wstęp",
+   "summary_1_sentence": "Prowadzący sprawdzają mikrofon i przypominają o subskrybowaniu kanału.",
+   "tags": [
+    "mikrofon",
+    "subskrypcja",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Mikołaj i łamigłówki",
+   "summary_1_sentence": "Luźne wstawki o prezentach i łamigłówce z Pinkie Pie.",
+   "tags": [
+    "mikołaj",
+    "prezent",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Mail o piątkach i studiach",
+   "summary_1_sentence": "Widzka prosi, żeby nie przypominać o weekendzie, bo studiuje w soboty i niedziele.",
+   "tags": [
+    "mail",
+    "piątek",
+    "studia",
+    "weekend"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Kradzież PS4 w Nicei",
+   "summary_1_sentence": "Nastolatek zważył konsolę jak owoce na kasie samoobsługowej i zapłacił 9 euro.",
+   "tags": [
+    "ps4",
+    "kradzież",
+    "francja",
+    "kasa samoobsługowa"
+   ]
+  },
+  {
+   "start_seconds": 288,
+   "title": "Komputery do gier",
+   "summary_1_sentence": "Prowadzący wspominają swoje pierwsze komputery, Maxa Payne'a i dzisiejsze karty graficzne.",
+   "tags": [
+    "komputery",
+    "gry",
+    "wspomnienia",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Overclocking i pożegnanie",
+   "summary_1_sentence": "Żarty o podkręcaniu procesorów jako weekendowym hobby oraz piątkowe pożegnanie.",
+   "tags": [
+    "overclocking",
+    "amd",
+    "intel",
+    "weekend"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dominika",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Piąteczek, piątunio",
+  "Pytanie o ubieranie się Karola na weekend",
+  "Prośby o subskrypcje, żeby uchronić się przed zemstą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 28,
+   "text": "Pamiętajcie, żeby subskrybować ten kanał."
+  },
+  {
+   "start_seconds": 367,
+   "text": "Jest piątek, piąteczek, piątunio, weekend się zaczyna."
+  },
+  {
+   "start_seconds": 394,
+   "text": "Ten weekend poświęćcie na overclocking waszych maszyn."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "8NbuRJKgqkU",
+ "title": "Betasuple - LS #561",
+ "date": "2013-04-22",
+ "duration": 406,
+ "summary": "Prowadzący opowiadają o siłowni i diecie o niskim indeksie glikemicznym, po czym dyskutują o egzaminie na prawo jazdy własnym autem. Druga połowa to audiodeskrypcja meczów na stadionach we Wrocławiu i Warszawie dla osób niewidzących.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Siłownia i odżywki",
+   "summary_1_sentence": "Żartują o chodzeniu na siłownię i braniu odżywek typu beta-suple i arginina.",
+   "tags": [
+    "siłownia",
+    "odżywki",
+    "koksiarz",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Dieta o niskim indeksie glikemicznym",
+   "summary_1_sentence": "Karol czyta listę produktów, które Włodek może i których nie może jeść, i zapowiada pilnowanie go.",
+   "tags": [
+    "dieta",
+    "indeks glikemiczny",
+    "jedzenie",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 108,
+   "title": "Egzamin na prawo jazdy własnym autem",
+   "summary_1_sentence": "Dyskutują o postulacie, by zdawać egzamin na własnym samochodzie, i porównują silniki diesla do kobiet i mężczyzn.",
+   "tags": [
+    "prawo jazdy",
+    "egzamin",
+    "samochody",
+    "diesel"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Audiodeskrypcja na stadionach",
+   "summary_1_sentence": "Omawiają artykuł o komentarzu dla niewidomych na Stadionie Narodowym i we Wrocławiu oraz o tym, jak pracują audiodeskryptorzy.",
+   "tags": [
+    "audiodeskrypcja",
+    "stadion",
+    "niewidomi",
+    "mecz",
+    "wrocław"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Zimoch",
+  "Włodzimierz Szaranowicz",
+  "Dariusz Szpakowski",
+  "Mirek"
+ ],
+ "running_jokes": [
+  "Włodek na diecie i pilnowanie brzoskwiń z puszki",
+  "Porównania silnika diesla do kobiet i mężczyzn"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 325,
+   "text": "To jest robione jako coś, co powinno być zrobione."
+  },
+  {
+   "start_seconds": 341,
+   "text": "To jest fantastyczna rzecz dla ludzi, którzy nie mogą oglądać meczów, a chcą iść na stadion."
+  }
+ ]
+}

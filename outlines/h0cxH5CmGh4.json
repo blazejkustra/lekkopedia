@@ -1,0 +1,115 @@
+{
+ "id": "h0cxH5CmGh4",
+ "title": "Cebulandia - LS #850",
+ "date": "2014-05-30",
+ "duration": 362,
+ "summary": "Prowadzący rozmawiają o wyłudzaniu i nadużywaniu gwarancji, czyli o tym, jak klienci oszukują sprzedawców, a nie odwrotnie. Dają przykłady od zwrotu burgera po roszczeniowe zachowanie w sklepach, wspominają politykę koszulek Kapsel i planują ironiczny PDF o wyłudzaniu. Na końcu zapowiadają niedzielny odcinek z domu dziecka i start akcji.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Polak cebulak",
+   "summary_1_sentence": "Wstęp o oszukiwaniu i tym, że w Polsce uczciwych często uznaje się za frajerów.",
+   "tags": [
+    "cebula",
+    "oszustwo",
+    "polacy",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Klienci oszukują sprzedawców",
+   "summary_1_sentence": "Artykuł mówi, że klienci coraz częściej wykorzystują luki w prawie, by oszukiwać sprzedawców.",
+   "tags": [
+    "klienci",
+    "luki",
+    "prawo",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Burger w knajpie",
+   "summary_1_sentence": "Przykład wyłudzenia darmowego burgera przez skarżenie się, że jest za słony.",
+   "tags": [
+    "burger",
+    "knajpa",
+    "wyłudzenie",
+    "reklamacja"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Roszczeniowy ton i gwarancja",
+   "summary_1_sentence": "Rozmowa o tym, że roszczeniowe zachowanie przy kasie często działa lepiej niż uprzejmość.",
+   "tags": [
+    "gwarancja",
+    "roszczeniowość",
+    "sklep",
+    "menadżer"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Nowe prawo o dwóch naprawach",
+   "summary_1_sentence": "Planowany przepis pozwoli żądać zwrotu pieniędzy po dwóch awariach w ciągu dwóch lat.",
+   "tags": [
+    "prawo",
+    "zwrot",
+    "gwarancja",
+    "klienci"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Polityka koszulek Kapsel",
+   "summary_1_sentence": "Kapsel wymieniał koszulki bez pytań, a prowadzący żartują, co by było, gdyby ktoś to nadużył.",
+   "tags": [
+    "kapsel",
+    "koszulki",
+    "polityka",
+    "zaufanie"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "PDF o wyłudzaniu",
+   "summary_1_sentence": "Żartobliwy pomysł napisania i sprzedawania poradnika Polaka cebulaka.",
+   "tags": [
+    "pdf",
+    "poradnik",
+    "pomysł",
+    "cebula"
+   ]
+  },
+  {
+   "start_seconds": 324,
+   "title": "Zapowiedź niedzielnego odcinka",
+   "summary_1_sentence": "Niedzielny odcinek z domu dziecka i start akcji punktualnie o północy w sobotę.",
+   "tags": [
+    "akcja",
+    "zapowiedź",
+    "niedziela",
+    "dom dziecka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Polak cebulak",
+  "Człowiek leżący obok planu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 9,
+   "text": "Tylko frajerzy nie oszukują."
+  },
+  {
+   "start_seconds": 270,
+   "text": "Ty nawet nie wiesz, jak sprytny jest Polak cebulak."
+  }
+ ]
+}

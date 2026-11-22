@@ -1,0 +1,97 @@
+{
+ "id": "XyKLgQDqSm8",
+ "title": "Rajstopy Męskie - LS #246",
+ "date": "2012-02-06",
+ "duration": 386,
+ "summary": "Poniedziałkowy odcinek jest pełen mroźnych tematów: prowadzący przedstawiają nową pani Kasię z Polski, rozmawiają o bieganiu przy minusowych temperaturach i śmieją się z męskich rajstop. Potem opisują warszawskie grillowanie na koksownikach i krakowskie kiełbaski spod hali Targowej.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Mróz i wiadomości na bieżąco",
+   "summary_1_sentence": "Żartobliwy wstęp o mrozie i subskrypcjach różnych kanałów informacyjnych.",
+   "tags": [
+    "wstęp",
+    "mróz",
+    "wiadomości",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 33,
+   "title": "Nowa pani Kasia z Polski",
+   "summary_1_sentence": "Ogłaszają zmianę: pani Kasia z zagranicy zostaje zastąpiona polską, z grupy Polish Pride.",
+   "tags": [
+    "pani kasia",
+    "polish pride",
+    "ogłoszenie",
+    "zmiana"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Grupa na Facebooku i bieganie w mrozie",
+   "summary_1_sentence": "Po scence z grupy rozmawiają o ludziach biegających zimą, męskich rajstopach i kontrowersjach wokół zdrowia biegaczy.",
+   "tags": [
+    "bieganie",
+    "mróz",
+    "rajstopy",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Olympic Games i złe bieganie",
+   "summary_1_sentence": "Wspominają starą grę komputerową z bieganiem i śmieją się z teorii, że można biegać źle.",
+   "tags": [
+    "gry",
+    "olympic games",
+    "bieganie",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Koksowniki jako grille w Warszawie",
+   "summary_1_sentence": "Opowiadają o młodych ludziach, którzy robili grilla na miejskich koksownikach przy użyciu folii aluminiowej.",
+   "tags": [
+    "koksowniki",
+    "grill",
+    "warszawa",
+    "zima"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Kiełbaski spod hali Targowej i oranżada",
+   "summary_1_sentence": "Wspominają nocną budę z kiełbaskami w Krakowie i starą oranżadę w butelkach zwrotnych.",
+   "tags": [
+    "kraków",
+    "kiełbasa",
+    "oranżada",
+    "hala targowa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Jessica Alba",
+  "Monica Bellucci"
+ ],
+ "running_jokes": [
+  "pani Kasia, tym razem Polish Pride",
+  "męskie rajstopy firmy Adrian",
+  "wódka nie zamarza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 33,
+   "text": "Tylko Polska z certyfikatem jakości, dobre, bo polskie."
+  },
+  {
+   "start_seconds": 140,
+   "text": "Ostatnio widziałem reklamę rajstop męskich, firma Adrian robi rajstopy męskie."
+  }
+ ]
+}

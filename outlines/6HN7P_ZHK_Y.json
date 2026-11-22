@@ -1,0 +1,128 @@
+{
+ "id": "6HN7P_ZHK_Y",
+ "title": "Adam Bodnar | KWTW wywiady odc. 10",
+ "date": "2017-07-05",
+ "duration": 972,
+ "summary": "Rozmowa z Rzecznikiem Praw Obywatelskich Adamem Bodnarem, rok po ich pierwszym spotkaniu. Mówią o osłabieniu Trybunału Konstytucyjnego, taktyce salami, mediach publicznych, prokuraturze i wpływie zmian na codzienne życie, a także o uchodźcach i formach protestu. Bodnar zachowuje urzędowy optymizm.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Trybunał Konstytucyjny rok później",
+   "summary_1_sentence": "Bodnar tłumaczy, że Trybunał praktycznie przestał chronić prawa i wolności, a w składzie zasiadają osoby, które według orzecznictwa nie powinny być sędziami.",
+   "tags": [
+    "trybunał",
+    "sędziowie",
+    "prawa i wolności"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Pozór normalności i mechanizmy polityczne",
+   "summary_1_sentence": "Pozór, że nic się nie stało, sprawia, że zostają protesty i petycje, a Bodnar robi to, co może, czyli opiniuje ustawy i uczestniczy w postępowaniach.",
+   "tags": [
+    "protesty",
+    "praworządność",
+    "rpo",
+    "konstytucja"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Taktyka salami",
+   "summary_1_sentence": "Zmiany polegają na odcinaniu kolejnych plasterków demokracji: Trybunał, media publiczne, służba cywilna, połączenie ministra sprawiedliwości z prokuratorem generalnym.",
+   "tags": [
+    "taktyka salami",
+    "media publiczne",
+    "prokuratura",
+    "służba cywilna"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "16 grudnia 2016 i język protestów",
+   "summary_1_sentence": "Rozmawiają o przeniesieniu obrad do Sali Kolumnowej i o tym, czy należy oczekiwać estetyki od emocjonalnych demonstracji.",
+   "tags": [
+    "sejm",
+    "kod",
+    "protesty",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Granice wolności w codziennym życiu",
+   "summary_1_sentence": "Bodnar pokazuje na przykładzie Muzeum II Wojny Światowej, festiwalu w Opolu i dostępności tabletki dzień po, że ograniczenia dotykają zwykłych ludzi.",
+   "tags": [
+    "muzeum ii wojny",
+    "opole",
+    "tabletka dzień po",
+    "klauzula sumienia"
+   ]
+  },
+  {
+   "start_seconds": 602,
+   "title": "Odwołanie RPO i polityka społeczna",
+   "summary_1_sentence": "Bodnar tłumaczy, że odwołanie to skomplikowana procedura, i przyznaje, że w polityce mieszkaniowej rząd realizuje dawne postulaty.",
+   "tags": [
+    "odwołanie",
+    "mieszkanie plus",
+    "polityka mieszkaniowa",
+    "komorowski"
+   ]
+  },
+  {
+   "start_seconds": 733,
+   "title": "Uchodźcy i rasizm w Polsce",
+   "summary_1_sentence": "RPO wymienia trzy poziomy: zachowania rasistowskie, integrację cudzoziemców i kwestię przyjmowania uchodźców jako moralny obowiązek.",
+   "tags": [
+    "uchodźcy",
+    "rasizm",
+    "integracja",
+    "obowiązek"
+   ]
+  },
+  {
+   "start_seconds": 837,
+   "title": "Formy protestu poza ulicą",
+   "summary_1_sentence": "Bodnar zachęca, by wspierać organizacje pozarządowe i angażować się zawodowo, jeśli ktoś nie może protestować na ulicy.",
+   "tags": [
+    "protest",
+    "ngo",
+    "obywatele",
+    "aktywność"
+   ]
+  },
+  {
+   "start_seconds": 888,
+   "title": "Urzędowy optymizm",
+   "summary_1_sentence": "Rzecznik mówi, że wiara w możliwość zmiany jest warunkiem jego pracy, a wsparcie obywateli daje mu energię.",
+   "tags": [
+    "optymizm",
+    "motywacja",
+    "praca rzecznika"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Adam Bodnar",
+  "Bronisław Komorowski",
+  "Artur Domosławski",
+  "Muszyński",
+  "Morawski",
+  "Cioch"
+ ],
+ "running_jokes": [
+  "Prowadzący na początku zapowiada rozmowę z gwiazdą muzyki popularnej, gdy gościem jest RPO",
+  "Prowadzący zerka na półkę i żartuje z reportaży Domosławskiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 182,
+   "text": "To, co obserwujemy w Polsce, to stosowanie tak zwanej taktyki salami."
+  },
+  {
+   "start_seconds": 888,
+   "text": "Ja mam troszeczkę wpisany taki urzędowy optymizm."
+  }
+ ]
+}

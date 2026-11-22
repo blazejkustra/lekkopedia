@@ -1,0 +1,129 @@
+{
+ "id": "Kgt31zf6JdY",
+ "title": "Wezwijcie SANEPID",
+ "date": "2025-06-13",
+ "duration": 955,
+ "summary": "Odcinek zaczyna się od żartów o Matim i Alfie, a potem omawia problemy pracowników Poczty Polskiej, jej współpracę z Temu i produkty sprzedawane przez listonoszy. Dalej prowadzący komentują ranking najgorszych potraw Taste Atlas oraz opowiadają o spleśniałym deserze w drogiej restauracji. Na końcu czytają maile o statkach wycieczkowych i o imieniu Aldona.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Mati i Alfa",
+   "summary_1_sentence": "Żarty o Matim, który czeka i denerwuje się, oraz o kupnie Alfy.",
+   "tags": [
+    "mati",
+    "alfa romeo",
+    "intro",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Listonosze i Poczta Polska",
+   "summary_1_sentence": "Czytają maila o pracy listonoszy, którzy mają sprzedawać produkty i namawiać na usługi bankowe za niską pensję.",
+   "tags": [
+    "poczta polska",
+    "listonosze",
+    "praca",
+    "pensje"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Poczta Polska i Temu",
+   "summary_1_sentence": "Poczta ogłosiła partnerstwo z platformą Temu, co wywołało falę oburzenia, a prowadzący wytykają sprzeczności w komunikacie.",
+   "tags": [
+    "poczta",
+    "temu",
+    "logistyka",
+    "oburzenie"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Najgorsze potrawy świata wg Taste Atlas",
+   "summary_1_sentence": "Omawiają ranking Taste Atlas, w którym wśród najgorszych potraw są polskie żymlok i flaczki, a na czele islandzka owcza głowa.",
+   "tags": [
+    "taste atlas",
+    "jedzenie",
+    "ranking",
+    "kuchnia polska"
+   ]
+  },
+  {
+   "start_seconds": 440,
+   "title": "Pleśń w restauracyjnym deserze",
+   "summary_1_sentence": "Karol opowiada, jak w eleganckiej restauracji dostali desery z pleśnią i jak obsługa zareagowała.",
+   "tags": [
+    "restauracja",
+    "pleśń",
+    "deser",
+    "sanepid"
+   ]
+  },
+  {
+   "start_seconds": 622,
+   "title": "Nieświeża edamame w Nobu",
+   "summary_1_sentence": "Włodek wspomina nieświeżą edamame w warszawskim Nobu i spór, czy to się nadaje do jedzenia.",
+   "tags": [
+    "nobu",
+    "edamame",
+    "restauracja",
+    "świeżość"
+   ]
+  },
+  {
+   "start_seconds": 831,
+   "title": "Maile: Wisła i statki wycieczkowe",
+   "summary_1_sentence": "Czytają maile o Wiśle, statkach wycieczkowych i eseju Davida Fostera Wallace'a.",
+   "tags": [
+    "maile",
+    "wisła",
+    "statki",
+    "wallace"
+   ]
+  },
+  {
+   "start_seconds": 909,
+   "title": "Aldona i zakończenie",
+   "summary_1_sentence": "Widzka Aldona cieszy się, że jej imię padło w odcinku, a prowadzący zapraszają na wydarzenie pod Pałacem Kultury.",
+   "tags": [
+    "aldona",
+    "imię",
+    "zakończenie",
+    "pałac kultury"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Mati",
+  "Siostra Anastazja",
+  "David Foster Wallace",
+  "Robert De Niro",
+  "Aldona",
+  "Wiktoria",
+  "Kasia",
+  "Karolina",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Proszę państwa, to są ręce, które opadają",
+  "Nieuleganie propagandzie pieniądza",
+  "Żymlok jako przysmak",
+  "Wezwijcie SANEPID"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 181,
+   "text": "Podoba mi się nieuleganie propagandzie pieniądza."
+  },
+  {
+   "start_seconds": 286,
+   "text": "Nie ma gorzej niż flaczki."
+  },
+  {
+   "start_seconds": 263,
+   "text": "Dwie z tych potraw są polskie."
+  }
+ ]
+}

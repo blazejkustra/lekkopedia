@@ -1,0 +1,94 @@
+{
+ "id": "wmw-SVTMvlk",
+ "title": "Koncert w Chwili - LS #871",
+ "date": "2014-06-30",
+ "duration": 444,
+ "summary": "Odcinek nagrany na żywo podczas koncertu w klubie Chwila w Warszawie, w dniu przeprowadzki Karola. Prowadzący omawiają tajny eksperyment Facebooka na 700 tysiącach użytkowników, a potem odcinek przechodzi w luźną zabawę z publicznością: hasło do MacBooka, rzucanie bluz, parodia wideo i żarty z biletów z Kielc.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Rozgrzewka i mecz Brazylia Chile",
+   "summary_1_sentence": "Prowadzący witają publiczność, wspominają przeprowadzkę do Warszawy i cztery zawały na stadionie w Brazylii.",
+   "tags": [
+    "koncert",
+    "warszawa",
+    "mundial",
+    "publiczność"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Tajny eksperyment Facebooka",
+   "summary_1_sentence": "Facebook ukrycie manipulował wiadomościami 700 tysięcy osób, a prowadzący zastanawiają się, co to mówi o wpływie negatywnych treści.",
+   "tags": [
+    "facebook",
+    "eksperyment",
+    "media",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Hasło do MacBooka i Tytus",
+   "summary_1_sentence": "Na scenie pojawia się kolega Tytus, a prowadzący zgadują hasło do drogiego MacBooka.",
+   "tags": [
+    "macbook",
+    "tytus",
+    "żarty",
+    "scena"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Rozdawanie bluz",
+   "summary_1_sentence": "Podczas odcinka rozdawane są bluzy, w tym bluza z pandą, rzucane w publiczność.",
+   "tags": [
+    "bluzy",
+    "konkurs",
+    "publiczność",
+    "panda"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Etyka eksperymentu i wideo o Polsce",
+   "summary_1_sentence": "Karol pyta, czy eksperyment był etyczny, a potem puszczają zabawne nagranie o Polsce na skraju przepaści.",
+   "tags": [
+    "etyka",
+    "regulamin",
+    "wideo",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Bilety z Kielc i zakończenie",
+   "summary_1_sentence": "Żarty z widzami, którzy przyszli na melo, i zapowiedź kolejnego nagrania w mieszkaniu pełnym pudeł.",
+   "tags": [
+    "kielce",
+    "melo",
+    "zakończenie",
+    "przeprowadzka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tytus",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "śmiech z puszki, którego brak",
+  "pozdrowienie „bądźcie lekko stronniczy”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 50,
+   "text": "Ci, którzy oglądają tutaj, myślą, że mamy śmiech z puszki, wiesz?"
+  },
+  {
+   "start_seconds": 2057,
+   "text": "Jutro będziemy nagrywać w moim mieszkaniu, w którym są same pudła."
+  }
+ ]
+}

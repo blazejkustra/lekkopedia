@@ -1,0 +1,127 @@
+{
+ "id": "e-Zq2WDR8XQ",
+ "title": "#KyivNotKiev - Lekko Stronniczy 1675",
+ "date": "2022-03-04",
+ "duration": 962,
+ "summary": "Ostatni odcinek tygodnia ukraińskiego, w którym prowadzący czytają maile widzów: o telewizorze OLED, serialu Arcane, teście słuchawek i zagadce o zabójstwie. Rozmawiają też o wojnie informacyjnej w mediach społecznościowych, Starlinku Elona Muska, pisowni Kijowa (#KyivNotKiev) i podróżach po Ukrainie, a na koniec czytają mail Anny z Kilimandżaro.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i duże uszy Włodka",
+   "summary_1_sentence": "Prowadzący żartują z jedzenia w telewizji i dziękują za komentarze popierające tezę, że Włodek ma duże uszy.",
+   "tags": [
+    "wstęp",
+    "uszy",
+    "komentarze",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Mail Mariusza: telewizor Sony i Arcane",
+   "summary_1_sentence": "Mariusz opisuje zakup telewizora OLED Sony, wrażenia z serialu Arcane i wynik testu słuchawek.",
+   "tags": [
+    "telewizor",
+    "sony",
+    "arcane",
+    "słuchawki",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Hotel Paradise i obsuwa w odcinkach",
+   "summary_1_sentence": "Rozmawiają o programie Hotel Paradise, który Mariusz rzucił przez sytuację na świecie.",
+   "tags": [
+    "hotel paradise",
+    "obsuwa",
+    "reality show",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Zagadka o zabójcy i palcach",
+   "summary_1_sentence": "Włodek opowiada zagadkę o skazanym za zabójstwo żony, którego po kolejnym zabójstwie policja od razu wypuszcza.",
+   "tags": [
+    "zagadka",
+    "zabójstwo",
+    "pasta",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Wojna informacyjna, media społecznościowe i Starlink",
+   "summary_1_sentence": "Omawiają rolę mediów społecznościowych w narracji wojennej, Starlinka od Elona Muska oraz apel o zdejmowanie znaków drogowych.",
+   "tags": [
+    "wojna informacyjna",
+    "media społecznościowe",
+    "elon musk",
+    "starlink"
+   ]
+  },
+  {
+   "start_seconds": 476,
+   "title": "Jak mówić Kijów i nauka jedzenia banana",
+   "summary_1_sentence": "Rozmawiają o #KyivNotKiev, o tym, jak nazwa miasta brzmi po ukraińsku i po rosyjsku, a potem śmieją się z tiktoka o jedzeniu banana nożem i widelcem.",
+   "tags": [
+    "kyivnotkiev",
+    "kijów",
+    "język",
+    "tiktok",
+    "banan"
+   ]
+  },
+  {
+   "start_seconds": 578,
+   "title": "Ukraińska kultura i podróże po Ukrainie",
+   "summary_1_sentence": "Wspominają ukraińską muzykę i wypady do Lwowa, Kijowa i nad morze.",
+   "tags": [
+    "muzyka",
+    "lwów",
+    "podróże",
+    "kijów"
+   ]
+  },
+  {
+   "start_seconds": 747,
+   "title": "Koniec tygodnia ukraińskiego i Kilimandżaro",
+   "summary_1_sentence": "Czytają mail Anny z wyprawy na Kilimandżaro i żegnają się z widzami.",
+   "tags": [
+    "kilimandżaro",
+    "maile",
+    "anna",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariusz Przeździecki",
+  "Elon Musk",
+  "Harlan Coben",
+  "Vin Diesel",
+  "Anna"
+ ],
+ "running_jokes": [
+  "Duże uszy Włodka",
+  "Zagadki w stylu Sherlocka Holmesa i pasty",
+  "Tydzień ukraiński"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Dziękuję wam za komentarze, które popierały moją tezę, że Włodek ma duże uszy."
+  },
+  {
+   "start_seconds": 239,
+   "text": "Pewien gość został skazany na 20 lat za zabójstwo swojej żony."
+  },
+  {
+   "start_seconds": 747,
+   "text": "Kończymy nasz tydzień ukraiński."
+  }
+ ]
+}

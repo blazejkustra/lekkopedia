@@ -1,0 +1,114 @@
+{
+ "id": "aHQ4_ehRrNk",
+ "title": "Steve Jobs o nowym Mac Mini M4",
+ "date": "2024-11-07",
+ "duration": 722,
+ "summary": "Prowadzący polecają podcasty, po czym kłócą się o nowy Mac mini z chipem M4 i o to, czy ten sam procesor w iPadzie i komputerze może budzić ekscytację. Dalej omawiają odbieranie dowodów rejestracyjnych w paczkomacie w Katowicach oraz sztuczny podcast, w którym AI udaje Steve'a Jobsa. Rozmowa schodzi na pytanie, czy odtwarzanie zmarłych za pomocą AI jest zdrowe.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Polecajki podcastów",
+   "summary_1_sentence": "Karol poleca podcast Michała Leszczyka z Kamilem Przełęckim o produkcji filmowej oraz podcast Animal o dziwnych zwyczajach zwierząt.",
+   "tags": [
+    "podcasty",
+    "polecajki",
+    "film",
+    "zwierzęta"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Mac mini M4 i ten sam chip w iPadzie",
+   "summary_1_sentence": "Włodek nie widzi powodu do ekscytacji komputerem z procesorem z iPada, a Karol broni Mac mini jako taniego i szybkiego urządzenia.",
+   "tags": [
+    "apple",
+    "mac mini",
+    "m4",
+    "procesory",
+    "ipad"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Odbiór dowodów rejestracyjnych w paczkomacie",
+   "summary_1_sentence": "W Katowicach ruszył całodobowy urzędowy automat do odbioru dowodów rejestracyjnych, co prowadzący komentują żartobliwie.",
+   "tags": [
+    "katowice",
+    "paczkomat",
+    "urząd",
+    "dowód rejestracyjny"
+   ]
+  },
+  {
+   "start_seconds": 364,
+   "title": "Steve Jobs w AI podcaście Joe Rogana",
+   "summary_1_sentence": "Prowadzący oglądają sztuczny wywiad z Jobsem i porównują go do AI Radia Kraków.",
+   "tags": [
+    "ai",
+    "steve jobs",
+    "joe rogan",
+    "radio kraków"
+   ]
+  },
+  {
+   "start_seconds": 427,
+   "title": "AI odtwarzające zmarłych i żałoba",
+   "summary_1_sentence": "Dyskutują, czy aplikacje odtwarzające bliskich na podstawie ich danych mogą utrudniać pogodzenie się ze stratą.",
+   "tags": [
+    "ai",
+    "żałoba",
+    "śmierć",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Banały wygenerowanego Jobsa",
+   "summary_1_sentence": "Uważają, że sztuczny Jobs mówi mieszankę znanych cytatów bez własnej iskry kreatywności.",
+   "tags": [
+    "ai",
+    "cytaty",
+    "steve jobs",
+    "krytyka"
+   ]
+  },
+  {
+   "start_seconds": 643,
+   "title": "TikTok o Plebanii i zakończenie",
+   "summary_1_sentence": "Karol pokazuje tiktoka związanego z serialem Plebania, a odcinek kończy zapowiedź otwierania paczek następnego dnia.",
+   "tags": [
+    "tiktok",
+    "plebania",
+    "paczki",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Leszczyk",
+  "Kamil Przełęcki",
+  "Andrzej Wajda",
+  "Steve Jobs",
+  "Joe Rogan",
+  "Wisława Szymborska"
+ ],
+ "running_jokes": [
+  "Mac mini jako budżetowy komputerek",
+  "Radio Kraków i AI",
+  "Zapowiedź otwierania paczek następnego dnia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Nie wywołuje to we mnie żadnej ekscytacji."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Zmarnowany potencjał."
+  },
+  {
+   "start_seconds": 427,
+   "text": "To nie jest Steve Jobs i to nigdy nie będzie Steve Jobs."
+  }
+ ]
+}

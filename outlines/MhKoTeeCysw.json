@@ -1,0 +1,103 @@
+{
+ "id": "MhKoTeeCysw",
+ "title": "Czy był gol? - LS #343",
+ "date": "2012-06-20",
+ "duration": 321,
+ "summary": "Środowy odcinek zaczyna się od sporu o to, czy w meczu Ukrainy z Anglią padł gol, i rozmowy o technologii na linii bramkowej. Potem prowadzący omawiają tematy z Facebooka: bezdomnego ze skarbem, miesiączkowanie pingwinów pod zorzą polarną oraz filmy w kinie.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Czy był gol?",
+   "summary_1_sentence": "Prowadzący spierają się o sporną sytuację z meczu i oglądają powtórkę.",
+   "tags": [
+    "gol",
+    "mecz",
+    "sędzia",
+    "powtórka"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Facebook i cotygodniowy live",
+   "summary_1_sentence": "Przypomnienie o poście z tematami od widzów i spontanicznym live raz w tygodniu.",
+   "tags": [
+    "facebook",
+    "live",
+    "widzowie",
+    "tematy"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Technologia na linii bramkowej",
+   "summary_1_sentence": "Rozmowa o chipach w piłce i diodzie na bramce oraz o argumencie, że błędy sędziów to piękno futbolu.",
+   "tags": [
+    "gol",
+    "technologia",
+    "chip",
+    "futbol"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Bezdomny z sakiewką",
+   "summary_1_sentence": "Bezdomny znalazł w rzece sakiewkę z monetami warty 70 tysięcy dolarów, a rada miasta zdecydowała, że ma ją dostać.",
+   "tags": [
+    "bezdomny",
+    "sakiewka",
+    "pieniądze",
+    "miasto"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Zorza polarna i pingwiny",
+   "summary_1_sentence": "Pytanie widza o wpływ zorzy na miesiączkowanie pingwinów kończy się absurdalną teorią o bogu pingwinów.",
+   "tags": [
+    "pingwiny",
+    "zorza",
+    "pytanie widza",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Filmy w kinie",
+   "summary_1_sentence": "Rozmowa o ostatnich filmach, programie filmowym i Nicole Kidman, która kończy 45 lat.",
+   "tags": [
+    "kino",
+    "filmy",
+    "nicole kidman",
+    "kubrick"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Diego Maradona",
+  "Nicole Kidman",
+  "Stanley Kubrick",
+  "Maria Wilk",
+  "Michał Lipski"
+ ],
+ "running_jokes": [
+  "Pingwiny nieloty i ich bóg",
+  "Spór o to, czy gol padł",
+  "Środkowo-środowy odcinek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 27,
+   "text": "Dzień dobry i witamy, środa jest przecież od środka tygodnia, więc środkowo-środowy odcinek."
+  },
+  {
+   "start_seconds": 102,
+   "text": "Gdyby była normalna zielona czerwona dioda na bramce, wpada, czerwona."
+  },
+  {
+   "start_seconds": 186,
+   "text": "Pingwiny jako ptaki nieloty mają bardzo duży kompleks."
+  }
+ ]
+}

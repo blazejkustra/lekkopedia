@@ -1,0 +1,141 @@
+{
+ "id": "hl5rR2JtE_4",
+ "title": "Sejm RP na żywo i RURA RURA RURA MUSI...",
+ "date": "2023-12-19",
+ "duration": 831,
+ "summary": "Odcinek z parodią sejmowej awantury i żartami o marszałku, nauczycielach i wystąpieniu posła Patryka Jaskulskiego. Potem prowadzący pokazują windę na dworcu Gdańsk Główny, wracają do utworu \"rura rura rura musi\" i długo omawiają wywiad oraz koncert Igora Herbuta.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia sejmowej awantury",
+   "summary_1_sentence": "Żartobliwa scenka w stylu sejmowym o Tusku, Morawieckim i trybie wniosków formalnych.",
+   "tags": [
+    "sejm",
+    "parodia",
+    "tusk",
+    "morawiecki"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Nauczyciele i opieka nad dziećmi",
+   "summary_1_sentence": "Dygresja o tym, że nauczyciele wczesnoszkolni opiekują się dwudziestką dzieci naraz.",
+   "tags": [
+    "nauczyciele",
+    "dzieci",
+    "szkoła",
+    "odpowiedzialność"
+   ]
+  },
+  {
+   "start_seconds": 200,
+   "title": "Jakim cudem ten program istnieje",
+   "summary_1_sentence": "Karol i Włodek żartują o wpadnięciu czegoś w drugą dziurkę i o tym, że w tym programie nikt niczego nie wycina.",
+   "tags": [
+    "kaszel",
+    "nagrywanie",
+    "żarty",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 228,
+   "title": "Poseł Jaskulski",
+   "summary_1_sentence": "Omawiają wystąpienie posła Patryka Jaskulskiego pokazywane w Szkle kontaktowym i wspominają skecze Materny.",
+   "tags": [
+    "jaskulski",
+    "sejm",
+    "szkło kontaktowe",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Rura rura rura",
+   "summary_1_sentence": "Włodek nalega na przypomnienie przeróbki z Hołownią i oryginalnego kawałka o rurze.",
+   "tags": [
+    "rura",
+    "hołownia",
+    "przeróbka",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 389,
+   "title": "Winda na Gdańsku Głównym",
+   "summary_1_sentence": "Prezentują dziwną windę na dworcu, pytają, ile taka winda kosztuje i dlaczego nie ma schodów.",
+   "tags": [
+    "gdańsk",
+    "winda",
+    "dworzec",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 495,
+   "title": "Koncert i wywiad z Igorem Herbutem",
+   "summary_1_sentence": "Rozmowa o koncercie Igora Herbuta, jego repertuarze i tym, że przy rozmowie w impo był wyjątkowo szczery.",
+   "tags": [
+    "igor herbut",
+    "koncert",
+    "wywiad",
+    "imponderabilia"
+   ]
+  },
+  {
+   "start_seconds": 573,
+   "title": "Głos Igora",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy talent i głos Igora to dar, i omawiają wywiad pełen smutnych wątków.",
+   "tags": [
+    "głos",
+    "talent",
+    "wywiad",
+    "nastrój"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Stand-up na koncertach",
+   "summary_1_sentence": "Dyskusja o proporcji muzyki i gadania na koncertach oraz o wokalistach, którzy śpiewają czysto.",
+   "tags": [
+    "koncert",
+    "stand-up",
+    "wokal",
+    "soundgarden"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Donald Tusk",
+  "Mateusz Morawiecki",
+  "Szymon Hołownia",
+  "Patryk Jaskulski",
+  "Radek Kotarski",
+  "Igor Herbut",
+  "Monika",
+  "Mati",
+  "Chris Cornell"
+ ],
+ "running_jokes": [
+  "rura rura rura musi",
+  "Mati usuwa lub zostawia wpadki",
+  "Włodek i Karol żartują o własnej odpowiedzialności marszałka",
+  "Igor nie wie, że LS istnieje"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 200,
+   "text": "Wpadło mi coś tłustego w drugą dziurkę."
+  },
+  {
+   "start_seconds": 240,
+   "text": "Jakim cudem ten program ma prawo nadawać?"
+  },
+  {
+   "start_seconds": 573,
+   "text": "Tego typu głosy się nie rozdaje na lewo i na prawo."
+  }
+ ]
+}

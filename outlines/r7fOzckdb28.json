@@ -1,0 +1,91 @@
+{
+ "id": "r7fOzckdb28",
+ "title": "Nie masz pracy? Zmień zawód - Lekko Stronniczy #1331",
+ "date": "2020-11-09",
+ "duration": 719,
+ "summary": "Prowadzący zapowiadają wyjątkowy tydzień pełen tematów i przepraszają widzów za żarty z poprzedniego odcinka. Komentują radę wiceministra, żeby bezrobotni zmienili zawód, oraz historię właściciela baru z makaronem, który miał dodawać opium do potraw. Na koniec pokazują obraz od widza Adama.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź tygodnia",
+   "summary_1_sentence": "Prowadzący zapowiadają tydzień z wieloma tematami i obiecują opowiedzieć każdy dogłębnie.",
+   "tags": [
+    "zapowiedź",
+    "intro",
+    "tydzień"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Przeprosiny za poprzedni odcinek",
+   "summary_1_sentence": "Widzowie napisali, że żarty z bekania ludziom w twarz mogły być krzywdzące, więc prowadzący przepraszają.",
+   "tags": [
+    "przeprosiny",
+    "widzowie",
+    "odpowiedzialność"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Przebranżowienie według wiceministra",
+   "summary_1_sentence": "Wiceminister radzi ludziom z zamkniętych branż zmianę pracy, a prowadzący żartują, że wszyscy mogą zostać youtuberami.",
+   "tags": [
+    "polityka",
+    "praca",
+    "przebranżowienie",
+    "youtuber"
+   ]
+  },
+  {
+   "start_seconds": 420,
+   "title": "Makaron z opium",
+   "summary_1_sentence": "Właściciel sklepu z makaronem miał dodawać opium do dań, żeby uzależnić klientów, aż jeden z nich wykrył morfinę w teście.",
+   "tags": [
+    "narkotyki",
+    "makaron",
+    "biznes",
+    "opium"
+   ]
+  },
+  {
+   "start_seconds": 553,
+   "title": "Obraz od Adama",
+   "summary_1_sentence": "Widz Adam przysłał obraz przedstawiający prowadzących, który opisał jako dzieło o hrabim i uzurpatorze.",
+   "tags": [
+    "widzowie",
+    "obraz",
+    "sztuka",
+    "hrabia"
+   ]
+  },
+  {
+   "start_seconds": 690,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Prowadzący przypominają o kolejnym odcinku jutro o 18 i żartują, że widzowie nie powinni marnować najbliższych 24 godzin.",
+   "tags": [
+    "outro",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Adam"
+ ],
+ "running_jokes": [
+  "Hrabia i uzurpator jako postać z obrazu",
+  "Marnowanie czasu przed kolejnym odcinkiem",
+  "Youtuber jako zawód zaufania publicznego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 300,
+   "text": "Youtuber to jest zawód zaufania publicznego."
+  },
+  {
+   "start_seconds": 690,
+   "text": "Najbliższe 24 godziny to też nie jest czas, który ma być zmarnowany."
+  }
+ ]
+}

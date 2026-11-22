@@ -1,0 +1,109 @@
+{
+ "id": "b6dAYiQNdXk",
+ "title": "Medycyna reklamowa | KWTW",
+ "date": "2015-03-11",
+ "duration": 570,
+ "summary": "Po skeczu o szukaniu pracy Karol Paciorek opowiada o leczeniu na każdym kroku: popularności leków OTC, ich reklamach i suplementach diety. Pokazuje, jak wiele z tych produktów nie musi nic leczyć. Kończy ostrzeżeniem, by nie ufać aktorom w białych kitlach.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Włodek pociesza Karola",
+   "summary_1_sentence": "Skecz o bezrobotnym Karolu, któremu Włodek obiecuje pracę na umowę śmieciową.",
+   "tags": [
+    "skecz",
+    "praca",
+    "umowa śmieciowa"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Karol szuka współpracy z youtuberami",
+   "summary_1_sentence": "Karol próbuje nagrywać z innymi twórcami i spotyka się z odmowami.",
+   "tags": [
+    "youtube",
+    "skecz",
+    "współpraca"
+   ]
+  },
+  {
+   "start_seconds": 192,
+   "title": "Leki OTC w Polsce",
+   "summary_1_sentence": "Leki bez recepty stanowią 42 proc. rynku i są dostępne niemal wszędzie.",
+   "tags": [
+    "leki otc",
+    "apteki",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Reklamy leków",
+   "summary_1_sentence": "Reklamy leków zajmują ogromną część telewizji, a Aflofarm wydał na nie ponad miliard złotych.",
+   "tags": [
+    "reklamy",
+    "telewizja",
+    "aflofarm"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Suplementy diety",
+   "summary_1_sentence": "Suplementy nie muszą działać, a ich opisy kończą się formułką o innym efekcie fizjologicznym.",
+   "tags": [
+    "suplementy",
+    "regulacje",
+    "skuteczność"
+   ]
+  },
+  {
+   "start_seconds": 353,
+   "title": "Syrop na wzrost i bambus",
+   "summary_1_sentence": "Karol wyśmiewa Wzrostan z wyciągiem z bambusa oraz leki na kaszel palacza.",
+   "tags": [
+    "wzrostan",
+    "bambus",
+    "kaszel palacza"
+   ]
+  },
+  {
+   "start_seconds": 432,
+   "title": "Leki przeciwbólowe i aspiryna",
+   "summary_1_sentence": "Polska jest wysoko w światowym rankingu przyjmowania leków przeciwbólowych, co kończy się szpitalami i niepotrzebną aspiryną.",
+   "tags": [
+    "leki przeciwbólowe",
+    "aspiryna",
+    "szpitale"
+   ]
+  },
+  {
+   "start_seconds": 486,
+   "title": "Zakończenie i prośba o subskrypcję",
+   "summary_1_sentence": "Karol zaleca ostrożność wobec reklamowych lekarzy i dopytuje o płacenie widzom.",
+   "tags": [
+    "zakończenie",
+    "subskrypcja",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Umowa śmieciowa",
+  "Zajebiście jako puenta",
+  "Karol król ścianek polskiego YouTube"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 486,
+   "text": "Nawet jeżeli widzicie kogoś w białym kitlu, kto wygląda jak lekarz, ale jest w reklamie, niekoniecznie to jest prawdziwy lekarz."
+  },
+  {
+   "start_seconds": 353,
+   "text": "Ten syrop nazywa się Wzrostan i ma wyciąg z pędu bambusa."
+  }
+ ]
+}

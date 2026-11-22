@@ -1,0 +1,145 @@
+{
+ "id": "KEL_ta02QJs",
+ "title": "Czy to będzie nowy telefon Włodka?",
+ "date": "2026-01-12",
+ "duration": 971,
+ "summary": "Włodek wyznaje, że zamówił telefon Clicks Communicator za 1600 zł, żeby odkleić się od smartfona, a Karol wypytuje go o motywacje. Rozmowa przechodzi na sprzęt audio: słuchawki Sennheiser IE900, przenośny DAC Chord Mojo 2 i porównanie Tidala ze Spotify. Na koniec czytają mail od Tomasza, specjalisty od strojenia systemów audio, i rozważają odcinek u niego.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Słabe audio i początek odcinka",
+   "summary_1_sentence": "Prowadzący żartują z jakości dźwięku w programie i z przywitań.",
+   "tags": [
+    "audio",
+    "intro",
+    "mikrofon",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Kiss a Ginger Day",
+   "summary_1_sentence": "Karol tłumaczy święto całowania rudych osób, a Włodek żartuje z kolejnych pokoleń w rodzinie.",
+   "tags": [
+    "kiss a ginger day",
+    "rudzi",
+    "święto",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Włodek i Clicks Communicator",
+   "summary_1_sentence": "Karol pyta, czy Włodek zamówił telefon od twórców klawiatury do iPhone'a, a ten opowiada o preorderze.",
+   "tags": [
+    "clicks",
+    "smartfon",
+    "preorder",
+    "blackberry"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Wątpliwości i odklejanie się od telefonu",
+   "summary_1_sentence": "Włodek tłumaczy, że chce telefonu do komunikacji, i broni się przed zarzutami o zakup kolejnego gadżetu.",
+   "tags": [
+    "minimalizm",
+    "telefon",
+    "android",
+    "komunikacja"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Drugi telefon i aplikacje",
+   "summary_1_sentence": "Karol zwraca uwagę, że Clicks reklamuje się jako drugi telefon, i wspomina porzuconą aplikację ograniczającą apki.",
+   "tags": [
+    "drugi telefon",
+    "aplikacje",
+    "slack",
+    "spotify"
+   ]
+  },
+  {
+   "start_seconds": 500,
+   "title": "Chord Mojo 2 i jakość dźwięku",
+   "summary_1_sentence": "Włodek opowiada o przenośnym DAC-u Chord Mojo 2, który nosi na siłownię, i o jego cenie na rynku wtórnym.",
+   "tags": [
+    "chord mojo",
+    "dac",
+    "audio",
+    "siłownia"
+   ]
+  },
+  {
+   "start_seconds": 554,
+   "title": "Sennheisery IE900 z Niemiec",
+   "summary_1_sentence": "Włodek opisuje zakup słuchawek IE900 i IE600 z uszkodzeniem za 240 euro oraz wymianę kabla.",
+   "tags": [
+    "sennheiser",
+    "ie900",
+    "słuchawki",
+    "okazja"
+   ]
+  },
+  {
+   "start_seconds": 658,
+   "title": "Tidal czy Spotify",
+   "summary_1_sentence": "Włodek słyszy lekką różnicę między serwisami, a Karol uważa ją za mikroskopijną i zwraca uwagę na rolę DAC-a i słuchawek.",
+   "tags": [
+    "tidal",
+    "spotify",
+    "dac",
+    "lossless"
+   ]
+  },
+  {
+   "start_seconds": 764,
+   "title": "Mail od Tomasza z Audio Myśli Consulting",
+   "summary_1_sentence": "Tomasz po obejrzeniu odcinka pisze, że jest zachwycony, i zaprasza na odsłuch u siebie.",
+   "tags": [
+    "mail",
+    "tomasz",
+    "audiofilia",
+    "zaproszenie"
+   ]
+  },
+  {
+   "start_seconds": 867,
+   "title": "Pomysł na odcinek u audiofila",
+   "summary_1_sentence": "Prowadzący zastanawiają się nad nagraniem odcinka u Tomasza i obawiają się, że po odsłuchu ich sprzęt zabrzmi gorzej.",
+   "tags": [
+    "odcinek",
+    "referencje",
+    "kryzys wieku średniego",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika",
+  "Tomasz (Audio Myśli Consulting)",
+  "Kacper"
+ ],
+ "running_jokes": [
+  "Włodek jako ofiara kryzysu wieku średniego i późnego kapitalizmu",
+  "Refren „uważam, że już nic więcej człowiekowi nie trzeba”",
+  "Kabel wystający z kloca DAC-a, który „wygląda jak debil”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 370,
+   "text": "Ja się po prostu chcę odkleić od telefonu."
+  },
+  {
+   "start_seconds": 449,
+   "text": "Lepszym rozwiązaniem jest wydać 1600 zł na nowy telefon."
+  },
+  {
+   "start_seconds": 540,
+   "text": "Uważam, że już nic więcej człowiekowi nie trzeba."
+  }
+ ]
+}

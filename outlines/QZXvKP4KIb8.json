@@ -1,0 +1,96 @@
+{
+ "id": "QZXvKP4KIb8",
+ "title": "Robert Makłowicz i METRO W KRAKOWIE!",
+ "date": "2024-10-31",
+ "duration": 776,
+ "summary": "Odcinek zaczyna się od afery wokół metra w Krakowie i działek rodziny prezydenta miasta, po czym prowadzący żartują o Robercie Makłowiczu czytającym nazwy przystanków. Dalej omawiają wybory w USA i artykuł o nawykach żywieniowych wyborców, historię kuriera Glovo i napiwki oraz absurdalny mail z Urzędu Miasta w Kielcach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Metro w Krakowie i działki rodziny prezydenta",
+   "summary_1_sentence": "Prowadzący komentują doniesienia, że krewni prezydenta i wiceprezydenta Krakowa mają nieruchomości przy planowanym metrze, co utrudnia wydanie decyzji środowiskowej.",
+   "tags": [
+    "kraków",
+    "metro",
+    "afera",
+    "samorząd"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Makłowicz czyta nazwy przystanków",
+   "summary_1_sentence": "Żartują z nagrania, w którym Robert Makłowicz zapowiada przystanki w krakowskich tramwajach.",
+   "tags": [
+    "makłowicz",
+    "kraków",
+    "tramwaje",
+    "przystanki"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Wybory w USA i fast foody wyborców",
+   "summary_1_sentence": "Omawiają Trumpa w McDonaldzie oraz artykuł Washington Post o tym, w jakich sieciach częściej jedzą wyborcy obu partii.",
+   "tags": [
+    "usa",
+    "wybory",
+    "trump",
+    "fast food",
+    "washington post"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Kurier Glovo i napiwki",
+   "summary_1_sentence": "Czytają wpis kuriera o rozmowie z botem w sprawie bonusu za ciężką przesyłkę i rozmawiają o napiwkach dla kurierów i kelnerów.",
+   "tags": [
+    "glovo",
+    "kurierzy",
+    "napiwki",
+    "praca",
+    "bot"
+   ]
+  },
+  {
+   "start_seconds": 491,
+   "title": "Mail z Urzędu Miasta w Kielcach",
+   "summary_1_sentence": "Śmieją się z identycznych, powtarzanych wzorcowych odpowiedzi urzędu i wodociągów w Kielcach na pytania mediów.",
+   "tags": [
+    "kielce",
+    "urząd",
+    "wodociągi",
+    "maile widzów",
+    "absurd"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Makłowicz",
+  "Donald Trump",
+  "Michael Jordan",
+  "Błażej Strzelczyk",
+  "Kanye West",
+  "Rafał",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "W sposób wzorowy (Kielce)",
+  "Cieszymy się, że mogliśmy pomóc (bot Glovo)",
+  "Samo spaliło się",
+  "Dentysta piszący maile po północy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 156,
+   "text": "Czy trafiło do waszej uwagi, że Donald Trump był w McDonaldzie?"
+  },
+  {
+   "start_seconds": 183,
+   "text": "Republikanie też noszą buty."
+  },
+  {
+   "start_seconds": 547,
+   "text": "Wodociągi Kieleckie w sposób wzorcowy usuwają awarię."
+  }
+ ]
+}

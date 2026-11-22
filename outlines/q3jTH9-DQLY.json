@@ -1,0 +1,99 @@
+{
+ "id": "q3jTH9-DQLY",
+ "title": "Kto steruje CURIOSITY na Marsie? - Lekko Stronniczy #1193",
+ "date": "2020-04-29",
+ "duration": 722,
+ "summary": "Prowadzący żartują o teoriach spiskowych dotyczących 5G i sterowania łazikiem Curiosity z domów pracowników NASA, wyjaśniając opóźnienie sygnału na Marsa. Dalej rozmawiają o YouTubie jako najlepszym serwisie społecznościowym, optymalizacji kodu w Super Mario 64 i zabawie z modelami 3D zwierząt w Google.",
+ "topics": [
+  {
+   "start_seconds": 46,
+   "title": "Co robicie ze swoim życiem",
+   "summary_1_sentence": "Żartobliwa dygresja o dobrych uczynkach i sensie życia.",
+   "tags": [
+    "życie",
+    "żarty",
+    "dobre uczynki"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "NASA, 5G i łaziki z domu",
+   "summary_1_sentence": "Parodia spiskowych teorii: NASA przyznaje, że pracownicy sterują łazikiem z domów, a prowadzący wyjaśniają opóźnienie sygnału.",
+   "tags": [
+    "nasa",
+    "mars",
+    "5g",
+    "teorie spiskowe"
+   ]
+  },
+  {
+   "start_seconds": 390,
+   "title": "Nie jestem lekarzem, ale",
+   "summary_1_sentence": "Żarty o frazesach z dyskusji na Facebooku i rozmowa o tym, czy YouTube robi więcej dobrego niż złego.",
+   "tags": [
+    "youtube",
+    "facebook",
+    "social media",
+    "dyskusje"
+   ]
+  },
+  {
+   "start_seconds": 466,
+   "title": "Optymalizacja kodu w Super Mario 64",
+   "summary_1_sentence": "Ciekawostka o tym, że gra na Nintendo 64 nie miała włączonej optymalizacji kompilatora.",
+   "tags": [
+    "super mario 64",
+    "optymalizacja",
+    "nintendo",
+    "programowanie"
+   ]
+  },
+  {
+   "start_seconds": 520,
+   "title": "Zwierzątka 3D w Google",
+   "summary_1_sentence": "Instrukcja, jak wyświetlić zwierzę w 3D w pokoju za pomocą telefonu.",
+   "tags": [
+    "google",
+    "3d",
+    "dzieci",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 604,
+   "title": "Maile widzów i podsumowanie",
+   "summary_1_sentence": "Czytanie maili o poczuciu humoru żon prowadzących oraz podsumowanie żartów o łaziku i optymalizacji.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "żony",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bill Gates",
+  "Emilia z Krakowa"
+ ],
+ "running_jokes": [
+  "Parodia teorii spiskowych o 5G, rządzie światowym i szczepionkach",
+  "Opóźnienie 13 minut przy sterowaniu łazikiem",
+  "Zalecana optymalizacja -O2"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 330,
+   "text": "Żeby skręcić w prawo, musisz 13 minut czekać."
+  },
+  {
+   "start_seconds": 390,
+   "text": "Nie jestem naukowcem, ale."
+  },
+  {
+   "start_seconds": 683,
+   "text": "Nie zapomnijcie kliknąć optymalizacji O2."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "0ii937Sfpxk",
+ "title": "Poważna analiza MARCINA NAJMANA - Lekko Stronniczy #1366",
+ "date": "2020-12-28",
+ "duration": 806,
+ "summary": "Pierwszy odcinek po świętach: prowadzący reklamują świąteczną gazetę Reporter z ogłoszeniem programu, czytają życzenia burmistrza Ropczyc i horoskop. Dalej komentują aferę wokół Marcina Najmana i Krzysztofa Stanowskiego oraz zapowiadają sylwestrowy tydzień.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie po świętach",
+   "summary_1_sentence": "Krótkie wprowadzenie, polecenie piątkowego odcinka i luźna rozmowa o świętach.",
+   "tags": [
+    "święta",
+    "powitanie",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Reklama w gazecie Reporter",
+   "summary_1_sentence": "Pokazują ogłoszenie programu w gazecie Reporter i zachęcają do jej kupna.",
+   "tags": [
+    "reporter",
+    "gazeta",
+    "reklama",
+    "ogłoszenie"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Narodowa kwarantanna i życzenia burmistrza",
+   "summary_1_sentence": "Komentują ogłoszenie narodowej kwarantanny oraz reklamę z życzeniami burmistrza Ropczyc i horoskop z gazety.",
+   "tags": [
+    "kwarantanna",
+    "burmistrz",
+    "ropczyce",
+    "horoskop"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Kawały",
+   "summary_1_sentence": "Czytają kilka krótkich dowcipów, w tym o studencie i abonamencie semestralnym.",
+   "tags": [
+    "dowcipy",
+    "humor",
+    "studenci"
+   ]
+  },
+  {
+   "start_seconds": 385,
+   "title": "Najman kontra Stanowski",
+   "summary_1_sentence": "Opisują aferę związaną z propozycją walki w Częstochowie i oglądają relację, czy Stanowski się pojawił.",
+   "tags": [
+    "najman",
+    "stanowski",
+    "walka",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 762,
+   "title": "Zapowiedź sylwestrowego tygodnia",
+   "summary_1_sentence": "Życzą dobrych świąt i zapowiadają tydzień noworoczny z podsumowaniami i przeglądem memów.",
+   "tags": [
+    "sylwester",
+    "zapowiedź",
+    "memy",
+    "2021"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin Najman",
+  "Krzysztof Stanowski",
+  "Bolesław Bujak"
+ ],
+ "running_jokes": [
+  "Reklama gazety Reporter",
+  "Burmistrz Ropczyc kupujący reklamy",
+  "Doniczka jako naczynie na rośliny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 165,
+   "text": "Życzę wam zdrowia, ale też i mocnych nerwów."
+  },
+  {
+   "start_seconds": 762,
+   "text": "Mam nadzieję że wasze święta upłynęły dobrze."
+  }
+ ]
+}

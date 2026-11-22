@@ -1,0 +1,63 @@
+{
+ "id": "iKSivwLswyc",
+ "title": "Kręcimy teledysk telefonem",
+ "date": "2014-12-02",
+ "duration": 148,
+ "summary": "Krótki odcinek specjalny: zespół Clean Bandit zaprosił prowadzących do konkursu na teledysk nagrany telefonem Lumia 930 we współpracy z Microsoftem. Szukają pomysłów od widzów, a czas do rozpoczęcia zdjęć mija 8 grudnia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zaproszenie od Clean Bandit",
+   "summary_1_sentence": "Prowadzący pokazują wiadomość od zespołu z prośbą o nagranie klipu.",
+   "tags": [
+    "clean bandit",
+    "zaproszenie",
+    "wyzwanie"
+   ]
+  },
+  {
+   "start_seconds": 37,
+   "title": "Telefon i wybór Polski",
+   "summary_1_sentence": "Żartobliwa opowieść o poranku telefonu od zespołu i wyborze polskich YouTuberów.",
+   "tags": [
+    "clean bandit",
+    "polska",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Szczegóły konkursu",
+   "summary_1_sentence": "Teledysk powstaje na Lumii 930, jest akcja z Microsoftem i nagroda w postaci wyjazdu do Azji.",
+   "tags": [
+    "lumia 930",
+    "microsoft",
+    "teledysk",
+    "nagroda"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Poprzednie teledyski",
+   "summary_1_sentence": "Przypomnienie, że prowadzący nakręcili już klipy do Dżentelmenów.",
+   "tags": [
+    "dżentelmeni",
+    "teledysk",
+    "wardęga"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Clean Bandit",
+  "Wardęga"
+ ],
+ "running_jokes": [
+  "Prowadzący nigdy nic nie wygrali"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 114,
+   "text": "My nigdy nic w życiu nie wygraliśmy."
+  }
+ ]
+}

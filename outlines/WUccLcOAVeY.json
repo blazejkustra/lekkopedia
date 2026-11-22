@@ -1,0 +1,94 @@
+{
+ "id": "WUccLcOAVeY",
+ "title": "Paprykarz Szczeciński - LS #524",
+ "date": "2013-02-28",
+ "duration": 430,
+ "summary": "Prowadzący zaczynają od polis ubezpieczeniowych, w tym zakonnic ubezpieczonych od niepokalanego poczęcia i od wilkołaków czy kosmitów. Rozmowa szybko przechodzi do paprykarza szczecińskiego i osobistych opowieści Karola o koloniach i zgubieniu się w Bieszczadach.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Intro i polisy ubezpieczeniowe",
+   "summary_1_sentence": "Włodek zapowiada temat ubezpieczeń, w tym zakonnic ubezpieczonych od niepokalanego poczęcia.",
+   "tags": [
+    "ubezpieczenia",
+    "lloyd's",
+    "zakonnice",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Ubezpieczenie od wilkołaków i kosmitów",
+   "summary_1_sentence": "Ludzie wykupują polisy od wampirów, UFO i meteorytów, co prowadzi do żartów o apokalipsie.",
+   "tags": [
+    "wampiry",
+    "ufo",
+    "apokalipsa",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Paprykarz szczeciński w apokalipsie",
+   "summary_1_sentence": "Prowadzący wyobrażają sobie świat, w którym jedyne jedzenie to paprykarz szczeciński.",
+   "tags": [
+    "paprykarz",
+    "konserwy",
+    "skecz",
+    "jedzenie"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Kolonie i zielona noc",
+   "summary_1_sentence": "Karol opowiada o koloniach, gdzie kogoś wysmarowano paprykarzem szczecińskim.",
+   "tags": [
+    "kolonie",
+    "zielona noc",
+    "paprykarz",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Telefony do mamy z kolonii",
+   "summary_1_sentence": "Skecz z codziennym dzwonieniem do mamy mimo bliskiej odległości od domu.",
+   "tags": [
+    "mama",
+    "kolonie",
+    "skecz",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Zgubieni w Bieszczadach",
+   "summary_1_sentence": "Grupa chłopców zgubiła się w Polańczyku nad Zalewem Solińskim po wizycie u Słowaków.",
+   "tags": [
+    "bieszczady",
+    "zgubieni",
+    "słowacy",
+    "historia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ian Somerhalder"
+ ],
+ "running_jokes": [
+  "Paprykarz szczeciński jako broń i przysmak",
+  "Nie ufajcie Słowakom"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 8,
+   "text": "No co ja poradzę na to, że jestem głodny, co w Indiach nie mają jedzenia?"
+  },
+  {
+   "start_seconds": 398,
+   "text": "Nie gub się w lesie, a jak coś się dzieje, to krzyczcie pomocy."
+  }
+ ]
+}

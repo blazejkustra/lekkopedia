@@ -1,0 +1,91 @@
+{
+ "id": "eRLDfAZ2Unw",
+ "title": "Olsztyński Złodziej - LS #856",
+ "date": "2014-06-09",
+ "duration": 414,
+ "summary": "Prowadzący z zachrypniętymi głosami omawiają olsztyńskiego złodzieja, który ukradł towary warte 421,99 zł, czyli o złotówkę za dużo, by pozostać przy wykroczeniu. Rozmowa schodzi na sezon ogórkowy w mediach, kotlety sojowe i hot dogi ze stacji benzynowej. Na koniec przypominają o akcji i koszulkach.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Zachrypnięte głosy i temat odcinka",
+   "summary_1_sentence": "Wstęp, w którym prowadzący żartują ze swoich głosów i z odrzuconego tematu o biustach.",
+   "tags": [
+    "wstęp",
+    "głos",
+    "tfn"
+   ]
+  },
+  {
+   "start_seconds": 65,
+   "title": "Olsztyński złodziej",
+   "summary_1_sentence": "Mężczyzna ukradł towary za 421,99 zł, co przekracza próg wykroczenia o 1,99 zł i grozi mu do pięciu lat więzienia.",
+   "tags": [
+    "olsztyn",
+    "kradzież",
+    "prawo",
+    "wykroczenie"
+   ]
+  },
+  {
+   "start_seconds": 171,
+   "title": "Jazda samochodem i weekend",
+   "summary_1_sentence": "Żarty o weekendzie w Łodzi i Warszawie oraz o tym, że Karol jest najgorszym pasażerem.",
+   "tags": [
+    "samochód",
+    "Łódź",
+    "Warszawa"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Sezon ogórkowy i kotlety sojowe",
+   "summary_1_sentence": "Wyjaśnienie, dlaczego internet żyje takimi tematami, i dygresja o bułce tartej i kotletach sojowych.",
+   "tags": [
+    "sezon ogórkowy",
+    "media",
+    "kotlety sojowe"
+   ]
+  },
+  {
+   "start_seconds": 277,
+   "title": "Hot dogi ze stacji benzynowej",
+   "summary_1_sentence": "Spór o to, ile hot dogów ze stacji można zjeść i z jakim sosem.",
+   "tags": [
+    "hot dogi",
+    "jedzenie",
+    "stacja benzynowa"
+   ]
+  },
+  {
+   "start_seconds": 355,
+   "title": "Koszulki Radosława i akcja",
+   "summary_1_sentence": "Przypomnienie o koszulkach, wzmiance Tomasza Kammela o akcji i zbiórce na dom dziecka.",
+   "tags": [
+    "akcja",
+    "koszulki",
+    "dom dziecka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Tomasz Kammel",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Wszyscy o nim mówią",
+  "Chrypka i żaba w gardle",
+  "Hot dogi ze stacji jako zmielona buda z psa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 91,
+   "text": "Przyszła kryska na matyska, to jest odpowiednie stwierdzenie do tej sytuacji."
+  },
+  {
+   "start_seconds": 261,
+   "text": "Ja nigdy nie patrzę jak ty jesz."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "q8xaGv3XGhM",
+ "title": "Broda - LS #306",
+ "date": "2012-04-30",
+ "duration": 346,
+ "summary": "Włodek traci brodę, a Karol go goli, co prowadzi do skeczu o mafiozie z Kuby. Potem rozmawiają o burgerach z Heart Attack Grill, krokodylu wyłowionym w Polsce i fokarium na Helu. Odcinek kończy się grą w Cortesa i zapowiedzią kolejnych odcinków w długi weekend.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Golenie brody Włodka",
+   "summary_1_sentence": "Włodek ma zostać zgolony przez Karola, więc odcinek zaczyna się jak scena egzekucji.",
+   "tags": [
+    "broda",
+    "golenie",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Mafioso z Kuby",
+   "summary_1_sentence": "Po goleniu odgrywają skecz o mafiozie przewożącym kokainę z Kuby.",
+   "tags": [
+    "skecz",
+    "mafia",
+    "kokaina"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Heart Attack Grill",
+   "summary_1_sentence": "Opowiadają o amerykańskiej knajpie z burgerami bypass, karetką przed wejściem i darmowym jedzeniem dla otyłych.",
+   "tags": [
+    "usa",
+    "burgery",
+    "jedzenie",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 153,
+   "title": "Krokodyl w Polsce",
+   "summary_1_sentence": "Żartują z martwego krokodyla wyłowionego z Warty i teorii o jego pochodzeniu.",
+   "tags": [
+    "krokodyl",
+    "warta",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Fokarium na Helu",
+   "summary_1_sentence": "Wspominają fokarium na Helu i zdjęcie foki z monetami w żołądku.",
+   "tags": [
+    "hel",
+    "foki",
+    "monety"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Włodek jako Cortes",
+   "summary_1_sentence": "Dyskutują o wyglądzie Włodka po goleniu i o jego roli Cortesa z poprawianiem tytułów.",
+   "tags": [
+    "broda",
+    "cortes",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Zapowiedź na długi weekend",
+   "summary_1_sentence": "Zapowiadają odcinek na 1 maja i przypominają, gdzie oglądać program.",
+   "tags": [
+    "majówka",
+    "zapowiedź",
+    "iphone",
+    "android"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Cortes",
+  "Samson"
+ ],
+ "running_jokes": [
+  "Włodek jako Cortes",
+  "Android kontra iPhone",
+  "broda jako kara"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 102,
+   "text": "Jest hamburger, dla którego warto umrzeć. Zupełnie jak broda."
+  }
+ ]
+}

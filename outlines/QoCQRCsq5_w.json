@@ -1,0 +1,81 @@
+{
+ "id": "QoCQRCsq5_w",
+ "title": "Class Realm - LS #440",
+ "date": "2012-11-02",
+ "duration": 427,
+ "summary": "Prowadzący zaczynają od komentarzy widzów o sobie, a potem omawiają Class Realm, czyli lekcje zorganizowane jak gra RPG. Rozmawiają o czytelnictwie dzieci i zapowiadają temat obrony koniecznej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i początek odcinka",
+   "summary_1_sentence": "Włodek i Karol żartują z powitań, a Włodek przyjeżdża do Karola z rana.",
+   "tags": [
+    "intro",
+    "powitanie",
+    "żarty",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 65,
+   "title": "Komentarze o Karolu i filmik z budką",
+   "summary_1_sentence": "Rozmawiają o komentarzach widzów, w tym o filmiku z aplikacją Skype nagranym w budce telefonicznej dla Nokii.",
+   "tags": [
+    "komentarze",
+    "nokia",
+    "windows phone",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 169,
+   "title": "Class Realm, czyli szkoła jak gra RPG",
+   "summary_1_sentence": "Omawiają system, w którym uczniowie zdobywają punkty doświadczenia i poziomy za normalne zadania szkolne.",
+   "tags": [
+    "class realm",
+    "szkoła",
+    "rpg",
+    "nauczanie",
+    "gamifikacja"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Czytelnictwo i wiedza dzieci",
+   "summary_1_sentence": "Prowadzą dygresję o czytaniu Paulo Coelho i o dzieciach, które wierzą w zombie, oraz o tym, w jakiej szkole taka zabawa miałaby sens.",
+   "tags": [
+    "czytelnictwo",
+    "dzieci",
+    "halloween",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 326,
+   "title": "Dorosłość i rachunek za prąd",
+   "summary_1_sentence": "Zapowiadają temat obrony koniecznej i żartują o dorosłym życiu, podatkach oraz płaceniu za prąd.",
+   "tags": [
+    "dorosłość",
+    "prąd",
+    "podatki",
+    "obrona konieczna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paulo Coelho",
+  "pani Renata"
+ ],
+ "running_jokes": [
+  "prąd i rachunki za prąd",
+  "Włodek mieszka w internecie, a tam mieszka szatan"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 301,
+   "text": "Ja mieszkam w internecie, a to jest zarzewie szatana."
+  }
+ ]
+}

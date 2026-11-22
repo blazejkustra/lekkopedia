@@ -1,0 +1,81 @@
+{
+ "id": "bvkqOlUCjEc",
+ "title": "Wodzireje! - LS #592",
+ "date": "2013-06-04",
+ "duration": 404,
+ "summary": "Prowadzący komentują udział doktora Lwa-Starowicza w reklamie suplementu i dyskutują o etyce reklamy leków. Potem mowa o serwisie modowym Today wearing, zapowiadają występ na Juwenaliach w Łodzi i kończą śpiewaniem piosenki.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Lew-Starowicz reklamuje suplement",
+   "summary_1_sentence": "Lekarz reklamuje preparat na kontrolę wytrysku mimo zakazu Naczelnej Rady Lekarskiej.",
+   "tags": [
+    "reklama",
+    "zdrowie",
+    "Lew-Starowicz",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Czy kupujemy po reklamach",
+   "summary_1_sentence": "Włodek i Karol spierają się, czy ulegają reklamom, i żartują z ich zwodniczości.",
+   "tags": [
+    "reklama",
+    "konsumpcja",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Today wearing",
+   "summary_1_sentence": "Omówienie serwisu, w którym kobiety wrzucają zdjęcia swoich codziennych stylizacji.",
+   "tags": [
+    "moda",
+    "internet",
+    "Today wearing"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Juwenalia w Łodzi",
+   "summary_1_sentence": "Prowadzący zapowiadają, że 7 i 8 czerwca poprowadzą Juwenalia w Łodzi, i wymieniają zespoły.",
+   "tags": [
+    "Juwenalia",
+    "Łódź",
+    "koncerty",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Piosenka o pociągu",
+   "summary_1_sentence": "Odcinek kończy się wspólnym śpiewaniem i żartami o prowadzeniu wesel.",
+   "tags": [
+    "śpiew",
+    "humor",
+    "wesela"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Lew-Starowicz",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Tytus Hołdys"
+ ],
+ "running_jokes": [
+  "Pytanie, czemu lekarz nie może reklamować leków",
+  "Mieszkanie w kawalerce 27 metrów i oglądanie seriali"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 212,
+   "text": "Nigdy w życiu nie kupiłbym po reklamie."
+  },
+  {
+   "start_seconds": 304,
+   "text": "Same baby, ale życie dla ubierania się, nie wiem."
+  }
+ ]
+}

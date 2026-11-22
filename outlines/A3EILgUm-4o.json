@@ -1,0 +1,78 @@
+{
+ "id": "A3EILgUm-4o",
+ "title": "Szybciej niż Pendolino - LS #645",
+ "date": "2013-08-16",
+ "duration": 287,
+ "summary": "Prowadzący opowiadają o projekcie Hyperloop Elona Muska, który ma skrócić podróż z San Francisco do Los Angeles do pół godziny. Odcinek zaczyna się parodią newsów Mariusza Maksa Kolonki, a kończy żartami o lotach na Marsa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i parodia newsów",
+   "summary_1_sentence": "Szybka parodia amerykańskiej telewizji informacyjnej na wejście.",
+   "tags": [
+    "parodia",
+    "newsy",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 74,
+   "title": "Parodia Mariusza Maksa Kolonki",
+   "summary_1_sentence": "Włodek wciela się w komentatora z Ameryki, który wszystko wie o rządzeniu światem.",
+   "tags": [
+    "kolonko",
+    "parodia",
+    "ameryka"
+   ]
+  },
+  {
+   "start_seconds": 100,
+   "title": "Elon Musk i Hyperloop",
+   "summary_1_sentence": "Musk proponuje rurę z tubami, która pokona trasę w pół godziny za ułamek kosztu pociągu dużych prędkości.",
+   "tags": [
+    "elon musk",
+    "hyperloop",
+    "pociąg",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 203,
+   "title": "Hyperloop w Polsce",
+   "summary_1_sentence": "Prowadzący fantazjują o rurze Kraków Gdynia i wątpią, że projekt przejdzie w Stanach.",
+   "tags": [
+    "polska",
+    "kraków",
+    "gdynia",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 228,
+   "title": "Loty na Marsa",
+   "summary_1_sentence": "Rozmowa o programie lotów w jedną stronę na Marsa i o tym, kto by robił program Lekko Stronniczy.",
+   "tags": [
+    "mars",
+    "kosmos",
+    "program",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Elon Musk",
+  "Mariusz Max Kolonko",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Włodek jako Mariusz Max Kolonko",
+  "Elon Elon Elon"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 74,
+   "text": "Gdyby nie on, to bym nie wiedział, że ma rządzą światem."
+  }
+ ]
+}

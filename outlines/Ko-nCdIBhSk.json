@@ -1,0 +1,106 @@
+{
+ "id": "Ko-nCdIBhSk",
+ "title": "Jak się okazuje - LS #347",
+ "date": "2012-06-26",
+ "duration": 723,
+ "summary": "Odcinek zaczyna się żartami o nazwie TVN i grą w frazę \"jak się okazuje\", po czym prowadzący dyskutują o artykule, według którego single i pary bez ślubu bywają szczęśliwsze od małżonków. Dalej są wątki o zawieszeniu Figurskiego i Wojewódzkiego, o różnicy w podejściu do romantyzmu i o podsumowaniu akcji charytatywnej. Na koniec Karol zapowiada rubrykę z małą biblioteczką.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żarty o TVN i wstęp",
+   "summary_1_sentence": "Włodek dowiedział się, co oznacza nazwa TVN, a prowadzący witają widzów we wtorkowym odcinku.",
+   "tags": [
+    "tvn",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Jak się okazuje",
+   "summary_1_sentence": "Prowadzący wyśmiewają własne powiedzonko \"jak się okazuje\" i zdania typu \"najnowsze badania dowodzą\".",
+   "tags": [
+    "jak się okazuje",
+    "autoironia",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Singiel czy małżonek",
+   "summary_1_sentence": "Dyskusja o artykule \"Lepiej na kocią łapę\", według którego pary niesformalizowane są szczęśliwsze i bardziej pewne siebie.",
+   "tags": [
+    "związki",
+    "małżeństwo",
+    "singiel",
+    "artykuł"
+   ]
+  },
+  {
+   "start_seconds": 363,
+   "title": "Figurski i Wojewódzki zawieszeni",
+   "summary_1_sentence": "Prowadzący komentują zawieszenie audycji Figurskiego i Wojewódzkiego oraz wcześniejszą aferę z Colą Zero.",
+   "tags": [
+    "radio",
+    "wojewódzki",
+    "figurski",
+    "zawieszenie"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Romantyzm kontra cynizm",
+   "summary_1_sentence": "Karol i Włodek ustalają, że fundamentalnie różnią się w pojmowaniu związków i romantyczności.",
+   "tags": [
+    "romantyzm",
+    "związki",
+    "różnice",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 574,
+   "title": "Maska Ironmana i piwo LS",
+   "summary_1_sentence": "Maska Ironmana została wylicytowana za 570 zł na dom dziecka, a prowadzący przypominają o piwie 8 lipca i żartują o miastach.",
+   "tags": [
+    "akcja charytatywna",
+    "licytacja",
+    "piwo",
+    "dom dziecka"
+   ]
+  },
+  {
+   "start_seconds": 678,
+   "title": "Mała biblioteczka",
+   "summary_1_sentence": "Karol przedstawia książkę Tomka Michniewicza o podróży po Indiach w rubryce małej biblioteczki.",
+   "tags": [
+    "książki",
+    "biblioteczka",
+    "indie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Grażyna Żako",
+  "Kuba Wojewódzki",
+  "Figurski",
+  "Tomek Michniewicz"
+ ],
+ "running_jokes": [
+  "Fraza \"jak się okazuje\"",
+  "Wyliczanie miast, w których nie odbędzie się piwo LS",
+  "Włodek wybierający romantyczność do żartów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "We wtorkowym odcinku lekko stronniczo poruszymy kilka ważnych tematów, bo jak się okazuje, warto być singlem."
+  },
+  {
+   "start_seconds": 418,
+   "text": "To jest chyba nasza fundamentalna różnica w pojmowaniu związków."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "paDbDMlairc",
+ "title": "Apple to wolność. Apple to nadzieja - Lekko Stronniczy 1745",
+ "date": "2022-06-10",
+ "duration": 973,
+ "summary": "Piątkowy odcinek zaczyna się od kubka „Rób to co kochasz” i rozmowy o weekendzie, po czym wraca wątek Nutelli i maila o ciastku Marlenka. Karol podarował Włodkowi iMaca G4, więc rozmawiają o Apple, jailbreaku i pozwie, a potem o kanapie z gotówką i kulcie Jana Pawła II w Wadowicach. Na koniec czytają mail Szymona o pracy w branży gier.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kubek „Rób to co kochasz”",
+   "summary_1_sentence": "Włodek pokazuje kubek z napisem „Rób to co kochasz” i zaczyna piątkowy odcinek.",
+   "tags": [
+    "kubek",
+    "intro",
+    "piątek",
+    "motywacja"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Jak spędzają piątkowe wieczory",
+   "summary_1_sentence": "Rozmowa o tym, co prowadzący robią w piątek po pracy, w tym plac zabaw z dziećmi, gofry i lody.",
+   "tags": [
+    "piątek",
+    "weekend",
+    "dzieci",
+    "rutyna"
+   ]
+  },
+  {
+   "start_seconds": 118,
+   "title": "Nutella: domowa i rozwarstwiająca się",
+   "summary_1_sentence": "Wracają do tematu Nutelli, zastanawiając się, czy domowa wersja wygląda jak oryginał i co dzieje się z kremem w upale.",
+   "tags": [
+    "nutella",
+    "jedzenie",
+    "olej palmowy",
+    "przepis"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Marlenka i imieniny w Czechach",
+   "summary_1_sentence": "Czytają mail Sabiny o ciastku Marlenka (miodowniku) i o tym, że w Czechach imieniny bywają ważniejsze od urodzin.",
+   "tags": [
+    "marlenka",
+    "mail",
+    "czechy",
+    "imieniny"
+   ]
+  },
+  {
+   "start_seconds": 352,
+   "title": "iMac G4 od Karola",
+   "summary_1_sentence": "Karol podarował Włodkowi iMaca G4, więc omawiają wymianę ekranu, kontroler i przerobienie go na Maka z płytą M1.",
+   "tags": [
+    "imac g4",
+    "apple",
+    "mac",
+    "wwdc"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Jailbreak, pozew przeciw Apple i Giertych",
+   "summary_1_sentence": "Rozmowa o jailbreaku iPhone'a, pozwie przeciwko Apple, bezpieczeństwie telefonów i sprawie telefonu Romana Giertycha.",
+   "tags": [
+    "jailbreak",
+    "apple",
+    "pozew",
+    "giertych",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 611,
+   "title": "Kanapa z gotówką i znaleźne",
+   "summary_1_sentence": "Historia kobiety z Kalifornii, która znalazła w kupionej kanapie gotówkę i ją zwróciła, oraz porównanie z polskimi przepisami o znaleźnym.",
+   "tags": [
+    "kanapa",
+    "gotówka",
+    "znaleźne",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 689,
+   "title": "Wadowice i kult papieża",
+   "summary_1_sentence": "Włodek wspomina Wadowice, a razem rozmawiają o skali kultu Jana Pawła II w Polsce i o wizytach papieża.",
+   "tags": [
+    "wadowice",
+    "papież",
+    "kult",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 846,
+   "title": "Maile i pożegnanie na weekend",
+   "summary_1_sentence": "Czytają mail o punkcie widokowym oraz mail Szymona o grze, muzyce Włodka i pracy w branży game dev, po czym żegnają widzów.",
+   "tags": [
+    "maile",
+    "szymon",
+    "game dev",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sabina",
+  "Szymon",
+  "Roman Giertych",
+  "Yvonne Gonzalez Rogers",
+  "Jan Paweł II"
+ ],
+ "running_jokes": [
+  "Wadowice, moje miasto",
+  "Nutella",
+  "Klamra spinająca odcinek (od Wadowic po maila Szymona)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Rób to co kochasz."
+  },
+  {
+   "start_seconds": 716,
+   "text": "Wadowice, moje miasto."
+  },
+  {
+   "start_seconds": 926,
+   "text": "Nie no, kuźwa, zrobiliśmy taką klamrę."
+  }
+ ]
+}

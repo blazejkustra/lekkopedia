@@ -1,0 +1,104 @@
+{
+ "id": "mLuaW1NWhs4",
+ "title": "Nic nie robię - LS #129",
+ "date": "2011-08-25",
+ "duration": 378,
+ "summary": "Prowadzący komentują artykuł o dzieciach znanych ludzi, które rzekomo nic nie robią, i bronią ich przed uogólnieniami. W odcinku są też wspomnienia ze spotkania w Warszawie, skecz z policyjnym prezentem oraz rozmowa o tym, że oszczędzanie w złych miejscach się nie opłaca.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol opowiada o liceum",
+   "summary_1_sentence": "Scenka rekrutacyjna, w której Karol opowiada o swoich ocenach w liceum i studiach na UJ.",
+   "tags": [
+    "intro",
+    "skecz",
+    "liceum",
+    "uj"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Dzieci znanych ludzi",
+   "summary_1_sentence": "Dyskutują o artykule, w którym dzieci celebrytów oskarżane są o to, że nic nie robią, i o zazdrości Polaków.",
+   "tags": [
+    "celebryci",
+    "zazdrość",
+    "plotkarskie portale",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Grupa na Facebooku: lubię nic nie robić",
+   "summary_1_sentence": "Przedstawiają grupę dla tych, którzy lubią nic nie robić, jako polską naturę.",
+   "tags": [
+    "facebook",
+    "grupa na dziś",
+    "lenistwo",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Piwo w Warszawie i prestiż podcastu",
+   "summary_1_sentence": "Wspominają spotkanie z widzami i zachęcają niezdecydowanych, by przyszli na kolejne.",
+   "tags": [
+    "spotkanie",
+    "widzowie",
+    "podcast",
+    "piwo"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Policyjny prezent i oddawanie bielizny",
+   "summary_1_sentence": "Skecz z policjantami i dygresja o tym, że policjant po służbie oddaje całe wyposażenie, nawet bieliznę.",
+   "tags": [
+    "policja",
+    "skecz",
+    "prezent",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 312,
+   "title": "Oszczędzanie w durnych miejscach",
+   "summary_1_sentence": "Rozmawiają o tym, że tanie rzeczy bywają drogie, na przykład w przypadku dżinsów.",
+   "tags": [
+    "oszczędności",
+    "dżinsy",
+    "jakość",
+    "zakupy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Kępka",
+  "Żmijewski",
+  "Zenon",
+  "Blenda"
+ ],
+ "running_jokes": [
+  "Zenon w celi",
+  "Pani Kasia obierająca ziemniaki",
+  "Dygresje o weekendzie w Warszawie",
+  "Grupa na Facebooku na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 183,
+   "text": "Jeśli jesteś do dupy, to i tak cię nie wezmą do telewizji."
+  },
+  {
+   "start_seconds": 286,
+   "text": "Jak nie posłuchasz Karola, to posłuchasz Zenona."
+  },
+  {
+   "start_seconds": 366,
+   "text": "Kocham was z każdym odcinkiem coraz bardziej."
+  }
+ ]
+}

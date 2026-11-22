@@ -1,0 +1,52 @@
+{
+ "id": "8zcMBLO_eO4",
+ "title": "Ukraina",
+ "date": "2022-02-24",
+ "duration": 96,
+ "summary": "Krótki odcinek nagrany w dniu rosyjskiej inwazji na Ukrainę. Prowadzący informują o atakach na kilka miast i o stanie wojennym ogłoszonym przez prezydenta Ukrainy, mówią o swoich więzach z krajem i zachęcają do wspierania organizacji niosących pomoc.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Atak Rosji na Ukrainę",
+   "summary_1_sentence": "Prowadzący informują o rosyjskim ataku i o ogłoszeniu stanu wojennego przez prezydenta Ukrainy.",
+   "tags": [
+    "inwazja",
+    "Ukraina",
+    "Rosja",
+    "stan wojenny"
+   ]
+  },
+  {
+   "start_seconds": 31,
+   "title": "Osobiste więzi z Ukrainą",
+   "summary_1_sentence": "Prowadzący mówią o rodzinie i bliskich w Ukrainie, wspierając ich sercem.",
+   "tags": [
+    "rodzina",
+    "Ukraina",
+    "wsparcie",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 59,
+   "title": "Apel o pomoc",
+   "summary_1_sentence": "Widzowie są zachęcani do wsparcia organizacji pomagających Ukrainie, a wcześniejszy odcinek jest dostępny jako niepubliczny.",
+   "tags": [
+    "pomoc",
+    "zbiórki",
+    "organizacje",
+    "odcinek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Wołodymyr Zełenski"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 85,
+   "text": "Zachęcam do wspierania organizacji, które udzielają pomocy Ukrainie."
+  }
+ ]
+}

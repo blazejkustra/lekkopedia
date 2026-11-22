@@ -1,0 +1,86 @@
+{
+ "id": "ZhnkE6DYYW4",
+ "title": "Wóda czyni cuda - LS #242",
+ "date": "2012-01-31",
+ "duration": 377,
+ "summary": "We wtorkowym odcinku prowadzący zachwalają zmrożoną wódkę i opowiadają o wiśniówce z baniem w krakowskim klubie. Dalej żartują o zdrowych przyjemnościach, wykładowcach zmuszających do kupna własnych książek i o Polakach wyjeżdżających za granicę.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Wstęp i piwo w Krakowie",
+   "summary_1_sentence": "Prowadzący opisują zmrożoną wódkę oraz promocję na piwo i wiśniówkę w krakowskim klubie.",
+   "tags": [
+    "wstęp",
+    "wódka",
+    "kraków",
+    "klub"
+   ]
+  },
+  {
+   "start_seconds": 84,
+   "title": "Przyjemności i zdrowie",
+   "summary_1_sentence": "Parodiują artykuły o zdrowiu, spierając się o seks, wino, wódkę i ostre przyprawy.",
+   "tags": [
+    "zdrowie",
+    "seks",
+    "wódka",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Wykładowcy i własne książki",
+   "summary_1_sentence": "Opowiadają o wykładowcach wymagających kupna ich podpisanych podręczników, żeby zyski trafiały na ich konto.",
+   "tags": [
+    "studia",
+    "wykładowca",
+    "podręcznik",
+    "uczelnia"
+   ]
+  },
+  {
+   "start_seconds": 241,
+   "title": "Wyjazdy z Polski i Bagiński",
+   "summary_1_sentence": "Rozmowa o Wiedźminie 2, o Bagińskim i o tym, czy najzdolniejsi wyjeżdżają z kraju za lepszymi zarobkami.",
+   "tags": [
+    "bagiński",
+    "wiedźmin",
+    "emigracja",
+    "drenaż mózgów"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Związki i wajcha",
+   "summary_1_sentence": "Żartobliwe apele do kobiet o racjonalne podejście i pseudonaukowe rozważania o prostocie mężczyzn.",
+   "tags": [
+    "związki",
+    "kobiety",
+    "mężczyźni",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tomasz Bagiński",
+  "Homer",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "seks jest niezdrowy i niehigieniczny, doktor ortodontyczny",
+  "pieniądze na kontach na Kajmanach",
+  "wódka jako lek na wszystko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 164,
+   "text": "Wódka dobrze zmrożona lepiej chroni organizm przed bakteriami, wirusami, grzybami i pierwotniakami."
+  },
+  {
+   "start_seconds": 304,
+   "text": "Faceci są prostymi mężczyznami, którymi steruje się jedną wajchą."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "FvWfCjIYKQ0",
+ "title": "Przyjaciele | KWTW BONUS",
+ "date": "2015-03-16",
+ "duration": 141,
+ "summary": "Bonusowy skecz, w którym Karol Paciorek i Włodek kłócą się o to, czy będą razem robić program. Pojawiają się pretensje o nagrody, trójkąt, zniszczone auto i umowę śmieciową. Skecz kończy się pojednaniem.",
+ "topics": [
+  {
+   "start_seconds": 13,
+   "title": "Kłótnia o wspólny program",
+   "summary_1_sentence": "Włodek ironizuje o pomysłach Karola, a obaj spierają się, czy nagrywać razem.",
+   "tags": [
+    "skecz",
+    "kłótnia",
+    "program",
+    "pranki"
+   ]
+  },
+  {
+   "start_seconds": 40,
+   "title": "Nagrody i dawne akcje",
+   "summary_1_sentence": "Spór o to, czyje są nagrody, oraz wspomnienie wspólnego udziału w trójkącie.",
+   "tags": [
+    "nagrody",
+    "wspomnienia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 66,
+   "title": "Porysowany maluch",
+   "summary_1_sentence": "Włodek wypomina Karolowi porysowany samochód i niezbyt dobre rozumienie filmów.",
+   "tags": [
+    "maluch",
+    "filmy",
+    "pretensje"
+   ]
+  },
+  {
+   "start_seconds": 92,
+   "title": "Pojednanie",
+   "summary_1_sentence": "Po prośbach Karola i kolejnych potyczkach obaj godzą się na koniec skeczu.",
+   "tags": [
+    "pojednanie",
+    "umowa",
+    "mikrofon"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek"
+ ],
+ "running_jokes": [
+  "Umowa śmieciowa Karola",
+  "Mów do mnie Włodek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 13,
+   "text": "Czy ja wyglądam na Włodka? Karol Paciorek będzie robił pranki na ulicy."
+  },
+  {
+   "start_seconds": 92,
+   "text": "Mów do mnie Włodek."
+  }
+ ]
+}

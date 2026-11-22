@@ -1,0 +1,115 @@
+{
+ "id": "SJ6taDdQjEI",
+ "title": "Były sobie święta",
+ "date": "2025-12-29",
+ "duration": 986,
+ "summary": "Ostatni poniedziałkowy odcinek roku 2025. Prowadzący żartują z siwych włosów, wspominają wigilijne rozmowy i wesele z toastami, a potem komentują aferę wokół gry Clair Obscur: Expedition 33 i AI oraz przecieki o składanym iPhonie. Na koniec puszczają singiel widza Karola Olszewskiego.",
+ "topics": [
+  {
+   "start_seconds": 16,
+   "title": "Ostatni odcinek w roku i siwe włosy",
+   "summary_1_sentence": "Prowadzący poprawiają ustawienie kamery i porównują, kto ma więcej siwych włosów.",
+   "tags": [
+    "początek",
+    "włosy",
+    "żarty",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 66,
+   "title": "Wigilia, życzenia i rozmowy przy stole",
+   "summary_1_sentence": "Rozmawiają o tym, czy przy wigilijnym stole padła polityka i jak trudno składać szczere życzenia wielu osobom naraz.",
+   "tags": [
+    "wigilia",
+    "życzenia",
+    "rodzina",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 118,
+   "title": "Czytanie Ewangelii z pamięci",
+   "summary_1_sentence": "Żartują o czytaniu fragmentu o narodzeniu Jezusa i o tym, czy ktoś coś od siebie dołożył.",
+   "tags": [
+    "ewangelia",
+    "lektor",
+    "święta",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Wesele z toastami",
+   "summary_1_sentence": "Karol opowiada o weselu ze zaplanowanymi toastami i zastanawia się, czy ta tradycja się sprawdza.",
+   "tags": [
+    "wesele",
+    "toasty",
+    "tradycja",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 302,
+   "title": "Clair Obscur i afera z AI",
+   "summary_1_sentence": "Włodek opowiada o odebraniu nagród grze Clair Obscur: Expedition 33 z powodu użycia AI i o sporze, jak AI w grach oceniać.",
+   "tags": [
+    "gry",
+    "ai",
+    "clair obscur",
+    "nagrody",
+    "npc"
+   ]
+  },
+  {
+   "start_seconds": 492,
+   "title": "Składany iPhone i telefon Iiko Mind One",
+   "summary_1_sentence": "Rozmawiają o wyciekłych plikach CAD składanego iPhone'a i o małym telefonie z klawiaturą, który Włodek proponuje Karolowi.",
+   "tags": [
+    "iphone",
+    "apple",
+    "składany telefon",
+    "przecieki",
+    "gadżety"
+   ]
+  },
+  {
+   "start_seconds": 778,
+   "title": "Karol Olszewski i singiel Po co ci lepiej",
+   "summary_1_sentence": "Widz Karol Olszewski, który wygrał karaoke na dawnym evencie, prosi o pokazanie swojego singla, więc prowadzący go puszczają i komentują.",
+   "tags": [
+    "muzyka",
+    "widz",
+    "singiel",
+    "karaoke",
+    "event"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek",
+  "Karol Olszewski",
+  "Ela Zapendowska"
+ ],
+ "running_jokes": [
+  "Włodek nie siwieje",
+  "Apple zrobi to dobrze dopiero wtedy, gdy Apple to zrobi",
+  "Radek i polskie gry wideo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 41,
+   "text": "To nie jest tak, że ja tobie wypominam, sam nie mając."
+  },
+  {
+   "start_seconds": 622,
+   "text": "Dopiero jak Apple zrobi."
+  },
+  {
+   "start_seconds": 936,
+   "text": "Po co ci lepiej?"
+  }
+ ]
+}

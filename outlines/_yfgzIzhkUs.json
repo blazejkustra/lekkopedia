@@ -1,0 +1,97 @@
+{
+ "id": "_yfgzIzhkUs",
+ "title": "Życie to nie bajka i nie drapie Cię po jajkach - LS #515",
+ "date": "2013-02-15",
+ "duration": 376,
+ "summary": "Piątkowy odcinek zaczyna się reportażem fikcyjnego korespondenta z Chicago o 73-latku, który obrabował bank, żeby wrócić do więzienia. Potem pojawia się cytat z polskiego filmu o życiu, które nie jest bajką, oraz zestawienie zarobków absolwentów polskich uczelni. Na końcu Włodek tłumaczy kwoty brutto i netto.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Powitanie i reporter z Chicago",
+   "summary_1_sentence": "Karol przedstawia fikcyjnego reportera Gustavo Almodovara, który ma opowiedzieć o sprawie z Chicago.",
+   "tags": [
+    "intro",
+    "reporter",
+    "chicago",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "73-latek wraca do więzienia",
+   "summary_1_sentence": "Starszy pan Walter obrabował bank, żeby spędzić ostatnie miesiące życia w więzieniu z opieką medyczną.",
+   "tags": [
+    "usa",
+    "więzienie",
+    "bank",
+    "73-latek"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Życie to nie bajka",
+   "summary_1_sentence": "Prowadzący wspominają słaby polski film z Michałem Milowiczem i hasło o bajce i drapaniu po jajkach.",
+   "tags": [
+    "film",
+    "polskie kino",
+    "milowicz",
+    "hasło"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Zarobki absolwentów uczelni",
+   "summary_1_sentence": "Najwięcej zarabiają absolwenci SGH i Politechniki Warszawskiej, a prowadzący szukają wyjaśnień.",
+   "tags": [
+    "zarobki",
+    "uczelnie",
+    "sgh",
+    "politechnika"
+   ]
+  },
+  {
+   "start_seconds": 271,
+   "title": "Wrocław jako kolonia",
+   "summary_1_sentence": "Żartobliwa teoria, że Wrocław to polska kolonia, do której wywozi się piękne kobiety.",
+   "tags": [
+    "wrocław",
+    "żart",
+    "kolonia",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 321,
+   "title": "Brutto i netto",
+   "summary_1_sentence": "Włodek tłumaczy na przykładzie różnicę między kwotą brutto i netto, a potem żartuje o PIT-ach.",
+   "tags": [
+    "brutto",
+    "netto",
+    "podatki",
+    "pit"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Gustavo Almodovar",
+  "Walter",
+  "Michał Milowicz"
+ ],
+ "running_jokes": [
+  "Życie to nie bajka i nie drapie cię po jajkach",
+  "Fikcyjny reporter Gustavo Almodovar",
+  "Absurdalne kolonie i magnaci"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 140,
+   "text": "Życie to nie bajka i nie drapie cię po jajkach."
+  },
+  {
+   "start_seconds": 321,
+   "text": "Widzicie, jakie duże jest wszystko z brutto, a jakie małe z netto."
+  }
+ ]
+}

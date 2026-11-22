@@ -1,0 +1,118 @@
+{
+ "id": "P6i9rdb9XDg",
+ "title": "Policja kontra Potocki: OSTATECZNE STARCIE - Lekko Stronniczy 1445",
+ "date": "2021-04-16",
+ "duration": 1054,
+ "summary": "Prowadzący oglądają film policjanta, który tłumaczy swoją interwencję wobec posiadacza dowodu suwerena II Rzeczypospolitej wydanego przez Jana Potockiego, i komentują sytuację. Później czytają maile widzów, między innymi o bankomacie, papudze i serdeczne podziękowania od Natalki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Krótki początek odcinka i powrót do tematu poznawania ludzi.",
+   "tags": [
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Dowód suwerena II RP",
+   "summary_1_sentence": "Przypomnienie wątku z dokumentami wydawanymi przez Jana Potockiego i pytanie, czy policja je respektuje.",
+   "tags": [
+    "potocki",
+    "dowód suwerena",
+    "ii rp"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Mail od Michała",
+   "summary_1_sentence": "Widz przesyła film z interwencją policji przy Pałacu Prezydenckim.",
+   "tags": [
+    "mail",
+    "policja",
+    "pałac prezydencki"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Odpowiedź policjanta na film",
+   "summary_1_sentence": "Policjant nagrał własną relację z interwencji i tłumaczy, dlaczego użył gazu wobec mężczyzny z dowodem suwerena.",
+   "tags": [
+    "policjant",
+    "interwencja",
+    "gaz"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Potocki o odszkodowaniach",
+   "summary_1_sentence": "Fragment, w którym posiadaczy dowodów zachęca się do odmawiania mandatów i składania wezwań do zapłaty.",
+   "tags": [
+    "potocki",
+    "mandaty",
+    "sąd"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Policjant o prawach i obowiązkach",
+   "summary_1_sentence": "Policjant podkreśla obowiązek wykonywania poleceń policji.",
+   "tags": [
+    "policja",
+    "prawo",
+    "obowiązki"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Autorytet policji",
+   "summary_1_sentence": "Prowadzący zauważają, że potrzeba tłumaczenia się pojedynczego policjanta świadczy o słabym autorytecie policji.",
+   "tags": [
+    "autorytet",
+    "policja",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 754,
+   "title": "Maile od widzów",
+   "summary_1_sentence": "Maile o bankomacie w okolicach Warszawy, papudze i pozdrowienia od Julki.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "papuga"
+   ]
+  },
+  {
+   "start_seconds": 897,
+   "title": "Mail od Natalki i zakończenie",
+   "summary_1_sentence": "Natalka dziękuje za program i żałuje, że nie zna nikogo, z kim mogłaby go oglądać, a odcinek kończy cytat Piotra Bucklego.",
+   "tags": [
+    "natalka",
+    "mail",
+    "podziękowania",
+    "komunikacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jan Potocki",
+  "Andrzej Duda",
+  "Zbigniew Stonoga",
+  "Zbigniew Ziobro",
+  "Piotr Bucki",
+  "Michał",
+  "Natalka",
+  "Julka"
+ ],
+ "running_jokes": [
+  "Dowód suwerena II Rzeczypospolitej",
+  "Hrabia Potocki jako prezydent II RP"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 397,
+   "text": "Ty jako obywatel oprócz tego, że masz swoje prawa, masz także obowiązki."
+  }
+ ]
+}

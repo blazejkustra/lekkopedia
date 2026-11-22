@@ -1,0 +1,101 @@
+{
+ "id": "eic59ixkeqA",
+ "title": "Czerwony Przycisk - LS #414",
+ "date": "2012-09-27",
+ "duration": 400,
+ "summary": "Prowadzący polecają film „Jesteś Bogiem” i żartują o statystykach śmiechu, a potem o powrocie Megauploadu Kima Dotcoma i fikcyjnej książce „Kot Leonarda da Vinci”. W dalszej części wspominają studenckie kserówki, kpią z Mitta Romneya i jego komentarza o oknach w samolotach, a na koniec wymyślają, jak wygląda czerwony guzik Obamy.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Polecenie filmu „Jesteś Bogiem”",
+   "summary_1_sentence": "Prowadzący polecają recenzję filmu na stronie Karola i zachęcają do pójścia do kina, bo film okazuje się wielkim hitem.",
+   "tags": [
+    "film",
+    "kino",
+    "jesteś bogiem",
+    "polecenie"
+   ]
+  },
+  {
+   "start_seconds": 29,
+   "title": "Wielkie otwarcia polskiego kina i ile się śmiejemy",
+   "summary_1_sentence": "Rozmowa o polskich hitach kinowych i o statystyce, według której ludzie śmieją się dziś znacznie mniej niż w latach 50., oraz o tym, jak coś takiego w ogóle zmierzyć.",
+   "tags": [
+    "śmiech",
+    "statystyki",
+    "konsumpcjonizm",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Kim Dotcom i powrót Megauploadu",
+   "summary_1_sentence": "Omówienie zapowiedzi nowego serwisu Kima Dotcoma, a przy okazji żart o parodii „Kodu Leonarda da Vinci” jako „Kota Leonarda da Vinci”.",
+   "tags": [
+    "kim dotcom",
+    "megaupload",
+    "internet",
+    "kod leonarda"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Chwila prawdy: biblioteka i kserówki",
+   "summary_1_sentence": "Karol przyznaje, że na dwóch kierunkach studiów był w bibliotece tylko dwa razy, a materiały zawsze ksero od kumpli.",
+   "tags": [
+    "studia",
+    "biblioteka",
+    "kserówki",
+    "chwila prawdy"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Mitt Romney, jego żona i okna w samolotach",
+   "summary_1_sentence": "Parodia wypowiedzi Romneya o awaryjnym lądowaniu samolotu, w której kandydat narzeka, że okna w samolotach się nie otwierają.",
+   "tags": [
+    "mitt romney",
+    "usa",
+    "polityka",
+    "samolot",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Obama i czerwony guzik",
+   "summary_1_sentence": "Prowadzący zastanawiają się, ile zarabia Obama, i wymyślają skecz o czerwonym guziku, którym prezydent zabija nudę.",
+   "tags": [
+    "obama",
+    "prezydent",
+    "czerwony guzik",
+    "skecz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kim Dotcom",
+  "Dan Brown",
+  "Leonardo da Vinci",
+  "Mitt Romney",
+  "Barack Obama",
+  "Jan Parandowski"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 161,
+   "text": "Dwa kierunki, pięć lat studiów, byłem naprawdę dwa razy w bibliotece."
+  },
+  {
+   "start_seconds": 188,
+   "text": "Cokolwiek czynisz, czynisz to dla siebie, nigdy nie ładuj całego ładunku do jednego statku."
+  },
+  {
+   "start_seconds": 266,
+   "text": "Ameryka, otwierajmy te okna."
+  }
+ ]
+}

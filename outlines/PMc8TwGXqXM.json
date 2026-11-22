@@ -1,0 +1,118 @@
+{
+ "id": "PMc8TwGXqXM",
+ "title": "Rodacy Kamraci ZDELEGALIZOWANI",
+ "date": "2024-12-06",
+ "duration": 844,
+ "summary": "Prowadzący testują funkcję rozszerzania wideo z użyciem AI w betcie Adobe Premiere i oceniają efekty na własnych nagraniach. Między testami komentują zdelegalizowanie partii Wojciecha Olszańskiego i innych ugrupowań, mail o bluzie Włodka oraz 20-lecie serialu Dr House.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "AI w Adobe Premiere",
+   "summary_1_sentence": "Włodek zapowiada zabawę z funkcją przedłużania klipów AI, ale okazuje się, że nie ma jej w zwykłej wersji i trzeba ściągnąć betę.",
+   "tags": [
+    "adobe premiere",
+    "ai",
+    "montaż",
+    "beta"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "Rodacy Kamraci zdelegalizowani",
+   "summary_1_sentence": "Komentują wykreślenie z ewidencji partii Wojciecha Olszańskiego i kilku innych ugrupowań, w tym partii związanych z Dziamborem, Kołodziejczakiem i Marianną Schreiber.",
+   "tags": [
+    "olszański",
+    "rodacy kamraci",
+    "partie",
+    "schreiber",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Test rozszerzania wideo",
+   "summary_1_sentence": "Testują generowanie dodatkowych klatek na własnych nagraniach i oceniają, że efekt jest niezły, ale ograniczony i słaby przy małej liczbie klatek.",
+   "tags": [
+    "test",
+    "ai",
+    "wideo",
+    "beta",
+    "efekty"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Hobby skateboarding",
+   "summary_1_sentence": "Pokazują wideo z hobby skateboardingiem, kolejną odmianą po hobby horsingu.",
+   "tags": [
+    "hobby",
+    "skateboarding",
+    "wideo",
+    "telegram"
+   ]
+  },
+  {
+   "start_seconds": 582,
+   "title": "Mail Nikodema o bluzie",
+   "summary_1_sentence": "Widz pyta o granatową bluzę Włodka, a okazuje się, że to czarna bluza firmowa od We Are Gamers, której nie da się kupić.",
+   "tags": [
+    "bluza",
+    "mail",
+    "we are gamers",
+    "fashion"
+   ]
+  },
+  {
+   "start_seconds": 716,
+   "title": "20 lat Dr. House",
+   "summary_1_sentence": "Włodek wspomina rocznicę premiery Dr. House i żartuje o ulubionym serialu.",
+   "tags": [
+    "dr house",
+    "serial",
+    "rocznica",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Żabki, prezes i abonament Wyborczej",
+   "summary_1_sentence": "Kończą wzmianką o zapasach napoju w Żabkach, zatrzymaniu prezesa dewelopera i abonamencie na Wyborczą.",
+   "tags": [
+    "żabka",
+    "deweloper",
+    "wyborcza",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Wojciech Olszański",
+  "Artur Dziambor",
+  "Michał Kołodziejczak",
+  "Marianna Schreiber",
+  "Łukasz Schreiber",
+  "Przemysław Czarnecki",
+  "Nikodem",
+  "Włodek Markowicz",
+  "Mati"
+ ],
+ "running_jokes": [
+  "„Mam dość” w kontekście Marianny Schreiber",
+  "„Nie do kupienia, przyjacielu” o bluzie",
+  "Zapisywanie plików jako „Final Final”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Panie producencie, mogę ściągnąć betę na szybko?"
+  },
+  {
+   "start_seconds": 265,
+   "text": "Jeżeli ktokolwiek w tym związku powiedział „mam dość”, to chyba był to Łukasz Schreiber."
+  },
+  {
+   "start_seconds": 659,
+   "text": "To nie jest bluza do kupienia, przyjacielu."
+  }
+ ]
+}

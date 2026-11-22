@@ -1,0 +1,73 @@
+{
+ "id": "GiomhEGXodA",
+ "title": "Wyznanie - LS #231",
+ "date": "2012-01-16",
+ "duration": 317,
+ "summary": "Prowadzący żartują z szału na utwór Gotye feat. Kimbra na Facebooku i opowiadają o wizycie w kinie na Dziewczynie z tatuażem. W drugiej części komentują akcję Bartka Topy z fundacją Synapsis.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Gotye feat. Kimbra na Facebooku",
+   "summary_1_sentence": "Żarty o modzie na wrzucanie i hejtowanie piosenki Gotye feat. Kimbra na Facebooku.",
+   "tags": [
+    "gotye",
+    "kimbra",
+    "facebook",
+    "hejt"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Dziewczyna z tatuażem",
+   "summary_1_sentence": "Karol i Włodek byli osobno z partnerkami na filmie Finchera i przestrzegają młodszych widzów, że film jest od lat 18.",
+   "tags": [
+    "film",
+    "dziewczyna z tatuażem",
+    "larsson",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Bartek Topa i fundacja Synapsis",
+   "summary_1_sentence": "Aktor udawał pijanego w mediach, a okazało się, że była to kampania fundacji o autyzmie, co wywołało komentarze o wielkim szacunku.",
+   "tags": [
+    "bartek topa",
+    "synapsis",
+    "autyzm",
+    "kampania",
+    "plotkarskie media"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Plotki o Karolu i zakończenie",
+   "summary_1_sentence": "Karol żartuje, że komentujący mają rację, że jest gejem, a potem prowadzący żegnają się z widzami.",
+   "tags": [
+    "żarty",
+    "zakończenie",
+    "facebook"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bartek Topa",
+  "Stieg Larsson",
+  "Gotye",
+  "Kimbra",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "wielki szacun dla Bartka Topy",
+  "Gotye feat. Kimbra na wallu",
+  "Karol jako gej z ustawionym małżeństwem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 165,
+   "text": "Wielki szacun dla Bartka Topy."
+  }
+ ]
+}

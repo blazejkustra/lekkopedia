@@ -1,0 +1,127 @@
+{
+ "id": "VWOx2GG5cNg",
+ "title": "W tym kraju to dopiero jest łamana wolność słowa - Lekko Stronniczy 1809",
+ "date": "2022-09-08",
+ "duration": 1062,
+ "summary": "Prowadzący zaczynają od klapsa filmowego i rozmowy o formie Leonardo DiCaprio, po czym komentują nagrania o rozwoju osobistym i lektora czytającego tekst Lady Gagi. Dalej jest aplikacja BeReal, burzenie hotelu w Albanii, woda z basenu w Zielonej Górze i mail o maturze z polskiego. Na końcu Włodek radzi widzowi w wyborze telewizora.",
+ "topics": [
+  {
+   "start_seconds": 51,
+   "title": "Forma Leonarda DiCaprio",
+   "summary_1_sentence": "Rozmowa o tym, że DiCaprio poza planem zdjęciowym nie dba o sylwetkę tak jak inni aktorzy.",
+   "tags": [
+    "dicaprio",
+    "aktorzy",
+    "sylwetka",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Rozwój osobisty i „wreszcie mądre” komentarze",
+   "summary_1_sentence": "Prowadzący oglądają nagranie o zrozumieniu siebie i zastanawiają się nad winą rodziców za nasze zachowanie.",
+   "tags": [
+    "youtube",
+    "rozwój osobisty",
+    "rodzice",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Lektor i instrukcja odkurzacza",
+   "summary_1_sentence": "Lady Gaga czytana przez lektora zmienia się w instrukcję odkurzacza, a Karol zachwyca się głosem Tomasza Knapika.",
+   "tags": [
+    "lektor",
+    "lady gaga",
+    "knapik",
+    "odkurzacz"
+   ]
+  },
+  {
+   "start_seconds": 382,
+   "title": "BeReal",
+   "summary_1_sentence": "Omawiają nową aplikację do robienia jednego zdjęcia dziennie i zastanawiają się, czy pokazuje prawdziwe życie, czy samą nudę.",
+   "tags": [
+    "bereal",
+    "aplikacje",
+    "zdjęcia",
+    "instagram"
+   ]
+  },
+  {
+   "start_seconds": 584,
+   "title": "Albania burzy hotel w odwecie za krytykę",
+   "summary_1_sentence": "Rząd miał nakazać rozbiórkę hotelu należącego do grupy medialnej, która krytykowała władze.",
+   "tags": [
+    "albania",
+    "hotel",
+    "wolność słowa",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 717,
+   "title": "Woda z basenu na ulice Zielonej Góry",
+   "summary_1_sentence": "Miasto myje ulice wodą spuszczoną z basenu, a prowadzący liczą, ile jej jest w basenie olimpijskim.",
+   "tags": [
+    "zielona góra",
+    "woda",
+    "basen",
+    "susza"
+   ]
+  },
+  {
+   "start_seconds": 797,
+   "title": "Mail o maturze z polskiego",
+   "summary_1_sentence": "Słuchaczka polonistka tłumaczy, jak wygląda ocena wypracowań na maturze i czym różnią się kryteria od dawnego klucza.",
+   "tags": [
+    "matura",
+    "język polski",
+    "mail od widza",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 907,
+   "title": "Jaki telewizor do 5000 zł",
+   "summary_1_sentence": "Włodek porównuje OLED i QLED i radzi, że do niezbyt nasłonecznionego pokoju lepszy będzie OLED.",
+   "tags": [
+    "telewizory",
+    "oled",
+    "qled",
+    "zakupy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Leonardo DiCaprio",
+  "Kamila Morrone",
+  "Krzysztof Gonciarz",
+  "Tomasz Knapik",
+  "Lady Gaga",
+  "Dawid",
+  "Mateusz",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Czytanie komentarzy pod filmem „wreszcie ktoś mądry”",
+  "Włodek mylący się w czytaniu na głos",
+  "Zapowiedź „jutro będzie futro”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 349,
+   "text": "Tomasz Knapik, to był najlepszy głos lektorski w Polsce."
+  },
+  {
+   "start_seconds": 692,
+   "text": "To jest dopiero wolne słowo, tak działa wolny rynek."
+  },
+  {
+   "start_seconds": 1030,
+   "text": "Jutro będzie futro."
+  }
+ ]
+}

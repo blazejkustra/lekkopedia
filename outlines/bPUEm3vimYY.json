@@ -1,0 +1,117 @@
+{
+ "id": "bPUEm3vimYY",
+ "title": "To jest naprawdę solidny szczupak",
+ "date": "2026-05-27",
+ "duration": 938,
+ "summary": "Odcinek zaczyna się od ostrego starcia młodej działaczki lewicy z Adrianem Zandbergiem i żartów o tym, czy prowadzący są dla kogoś przykładem. Potem prowadzą wątek wędkarskiej afery wokół rekordowego szczupaka Wojciecha Sobierajskiego. Na koniec spierają się o ogromny hotel Gołębiewski w Pobierowie.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Koszula jak u Mazurka",
+   "summary_1_sentence": "Krótki żart o koszuli z krótkimi rękawami, którą Karol porównuje do stylu Roberta Mazurka.",
+   "tags": [
+    "wstęp",
+    "koszula",
+    "mazurek",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Zandberg w programie Młodzież kontra",
+   "summary_1_sentence": "Prowadzący oglądają, jak młoda działaczka zarzuca Zandbergowi wulgaryzację debaty i nazywanie ministra Kulaska bezobjawowym.",
+   "tags": [
+    "zandberg",
+    "lewica",
+    "młodzież kontra",
+    "debata"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Czy jesteśmy przykładem i trumna folkowa",
+   "summary_1_sentence": "Pytanie, czy Lekkostronniczy są wzorem dla kogokolwiek, kończy się żartami o folkowych gadżetach i trumnie w stylu łowickim.",
+   "tags": [
+    "folk",
+    "trumna",
+    "łowicka",
+    "przykład"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Pogrzeby i legacy",
+   "summary_1_sentence": "Rozmowa o tym, czy liczy się, ile osób przyjdzie na nasz pogrzeb, i o miejscu pod wierzbą.",
+   "tags": [
+    "pogrzeb",
+    "legacy",
+    "cmentarz",
+    "życie"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Afera z rekordowym szczupakiem",
+   "summary_1_sentence": "Wojciech Sobierajski pochwalił się szczupakiem z Soliny, ale wędkarze zauważyli identyczne umaszczenie jak u ryby z Żarnowca.",
+   "tags": [
+    "szczupak",
+    "wędkarstwo",
+    "sobierajski",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 510,
+   "title": "Hotel Gołębiewski w Pobierowie",
+   "summary_1_sentence": "Karol krytykuje gigantyczny hotel na 1100 pokoi, a Włodek broni jego prawa do istnienia.",
+   "tags": [
+    "hotel",
+    "gołębiewski",
+    "pobierowo",
+    "krajobraz"
+   ]
+  },
+  {
+   "start_seconds": 850,
+   "title": "Eskapizm i zakończenie",
+   "summary_1_sentence": "Prowadzący pytają widzów, czy pojechaliby do Gołębiewskiego, i żegnają się żartem o sponsorowanym odcinku.",
+   "tags": [
+    "eskapizm",
+    "widzowie",
+    "zakończenie",
+    "hotel"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Robert Mazurek",
+  "Adrian Zandberg",
+  "Marcin Kulasek",
+  "Wojciech Sobierajski",
+  "Marian Polawczyk",
+  "Szymon Przybylski",
+  "Tadeusz Gołębiewski"
+ ],
+ "running_jokes": [
+  "Kupowanie 10 kg karpia za każdą większą kwotę",
+  "Folkowe gadżety (ręczniczek, kubek, termos, trumna)",
+  "Trudne się wylosowało",
+  "Szczupak jako król wód"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 164,
+   "text": "Nie mam jeszcze co prawda trumny folkowej, no dlaczego nie?"
+  },
+  {
+   "start_seconds": 405,
+   "text": "To śmierdzi rybą, która, jak wiemy, psuje się od głowy."
+  },
+  {
+   "start_seconds": 431,
+   "text": "Szczupak jest król wód, tak jak lew jest król dżungli."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "-PtJTPvS1jQ",
+ "title": "Open AI: SORA, czyli koniec youtuberów jest bliski",
+ "date": "2024-02-19",
+ "duration": 863,
+ "summary": "Włodek i Karol omawiają Sorę, nowy model OpenAI do generowania wideo z tekstu, porównują go z wcześniejszymi narzędziami i zastanawiają się nad deepfake'ami. Odcinek ma też wątki o oszustwach z wizerunkiem celebrytów, siwym włosie Karola i wywiadzie Tuckera Carlsona w moskiewskim metrze.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Marzenia i Kanał Zero",
+   "summary_1_sentence": "Karol opowiada o marzeniu zagrania w telewizyjnej reklamie i o występie w Kanale Zero.",
+   "tags": [
+    "wstęp",
+    "kanał zero",
+    "marzenia",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 84,
+   "title": "Sora od OpenAI",
+   "summary_1_sentence": "Prowadzący przedstawiają nowy model wideo OpenAI i jego możliwości generowania filmów z tekstu.",
+   "tags": [
+    "sora",
+    "openai",
+    "ai",
+    "wideo"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Sora na tle starszych modeli",
+   "summary_1_sentence": "Rozmowa o tym, że Sora wygląda dużo lepiej niż Runway i wcześniejsze generatory z dziwnymi palcami.",
+   "tags": [
+    "runway",
+    "jakość",
+    "porównanie",
+    "generatory"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Skąd dane i podobieństwo do gier",
+   "summary_1_sentence": "Zastanawiają się, czy model miesza materiały z banków wideo, i porównują efekty z grami takimi jak GTA 5.",
+   "tags": [
+    "dane",
+    "banki wideo",
+    "gry",
+    "gta"
+   ]
+  },
+  {
+   "start_seconds": 401,
+   "title": "Kreatywny klip ze starych modeli AI",
+   "summary_1_sentence": "Karol wskazuje teledysk, w którym artyści wykorzystali dziwactwa starych modeli jako estetykę grozy.",
+   "tags": [
+    "klip",
+    "ai",
+    "creepy",
+    "estetyka"
+   ]
+  },
+  {
+   "start_seconds": 480,
+   "title": "Deepfake i zastrzeganie wizerunku",
+   "summary_1_sentence": "Prowadzący obawiają się fałszywych reklam z wizerunkami znanych osób, jak w oszustwie z raperem Kizo.",
+   "tags": [
+    "deepfake",
+    "oszustwo",
+    "wizerunek",
+    "kizo"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Dziesięć milionów i siwy włos",
+   "summary_1_sentence": "Żartują o celu rozdania milionów złotych i o pierwszym siwym włosie Karola.",
+   "tags": [
+    "żarty",
+    "siwy włos",
+    "pieniądze",
+    "piramida"
+   ]
+  },
+  {
+   "start_seconds": 635,
+   "title": "Carlson w moskiewskim metrze",
+   "summary_1_sentence": "Prowadzący krytykują materiał Tuckera Carlsona o Moskwie jako anegdotyczny dowód i śmieją się z wózków na pieniążki.",
+   "tags": [
+    "tucker carlson",
+    "moskwa",
+    "metro",
+    "propaganda"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tucker Carlson",
+  "Aleksiej Nawalny",
+  "Mateusz Morawiecki",
+  "Kizo",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Creepy",
+  "It's happening",
+  "Jak pływają z delfinami na desce",
+  "Cel rozdania 10 milionów w 30 dni"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 214,
+   "text": "To wygląda totalnie jak film."
+  },
+  {
+   "start_seconds": 480,
+   "text": "Już chyba czas, żebyście zastrzegli sobie wizerunki."
+  },
+  {
+   "start_seconds": 609,
+   "text": "Mam pierwsze siwe włosy, ziomek. It's happening."
+  }
+ ]
+}

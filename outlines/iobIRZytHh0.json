@@ -1,0 +1,116 @@
+{
+ "id": "iobIRZytHh0",
+ "title": "Pijemy z Najmanem - Lekko Stronniczy 1882",
+ "date": "2022-12-20",
+ "duration": 968,
+ "summary": "Luźny odcinek z Olą w roli gościa: przeróbki muzyczne, rozmowa o filmiku o fizyce z Andrzejem Draganem, ławka ogrodzona bez furtki na wrocławskim osiedlu oraz mail Doroty o kasynie. Prowadzący żartują i gubią wątki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i parodia muzyczna",
+   "summary_1_sentence": "Odcinek zaczyna się chaotycznie, od żartów, parodii piosenki i zmiany nastroju.",
+   "tags": [
+    "wstęp",
+    "muzyka",
+    "parodia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Przeróbki muzyczne",
+   "summary_1_sentence": "Rozmowa o przeróbkach znanych kawałków i o tym, kto powinien ich się czepiać.",
+   "tags": [
+    "muzyka",
+    "przeróbki",
+    "david guetta",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Ola wraca do ekipy",
+   "summary_1_sentence": "Prowadzący witają Olę, żartują o jej pracy i pokazują wymianę wiadomości.",
+   "tags": [
+    "ola",
+    "praca",
+    "montaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Film o fizyce i Andrzej Dragan",
+   "summary_1_sentence": "Dyskusja o tym, czy popularny filmik o fizyce ma sens, i o świecie kwantowym.",
+   "tags": [
+    "fizyka",
+    "andrzej dragan",
+    "kwantowa",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 512,
+   "title": "Ławka na ogrodzonym skwerku",
+   "summary_1_sentence": "Artykuł o ławce bez furtki w osiedlowym ogrodzeniu i wyjaśnienie dewelopera o niedokończonej strefie zabaw.",
+   "tags": [
+    "deweloper",
+    "ławka",
+    "wrocław",
+    "osiedle"
+   ]
+  },
+  {
+   "start_seconds": 722,
+   "title": "Mail Doroty o pracy w kasynie",
+   "summary_1_sentence": "Dorota opowiada, co jej teść znajduje i oddaje do ochrony podczas sprzątania warszawskiego kasyna.",
+   "tags": [
+    "kasyno",
+    "maile",
+    "praca",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 853,
+   "title": "Atmosfera kasyna i zakończenie",
+   "summary_1_sentence": "Prowadzący zastanawiają się, jak wyglądają kasyna, wspominają samochód do wygrania i żegnają widzów.",
+   "tags": [
+    "kasyno",
+    "toyota",
+    "dług",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Marcin",
+  "Andrzej Dragan",
+  "David Guetta",
+  "Keanu Reeves",
+  "Stanisław Bareja",
+  "Dorota"
+ ],
+ "running_jokes": [
+  "Ola ma dług do spłacenia",
+  "ławka bez furtki jako dzieło godne Barei",
+  "prośby, żeby widzowie się nie zmieniali"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 618,
+   "text": "Bareja by tego lepiej nie wymyślił."
+  },
+  {
+   "start_seconds": 696,
+   "text": "Nie ufaj nigdy dewelopera, nigdy."
+  },
+  {
+   "start_seconds": 801,
+   "text": "Wszędzie są kamery i ochrona dojdzie do tego, kto zgubił co i kiedy."
+  }
+ ]
+}

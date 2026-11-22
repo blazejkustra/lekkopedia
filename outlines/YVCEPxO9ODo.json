@@ -1,0 +1,134 @@
+{
+ "id": "YVCEPxO9ODo",
+ "title": "MISTRZ SZACHÓW",
+ "date": "2024-12-20",
+ "duration": 920,
+ "summary": "Karol i Włodek zaczynają od rozmowy o Kubricku, kręceniu „Oczu szeroko zamkniętych” i anegdotach z planu. Potem komentują rekord Guinnessa w szachach podwodnych i rekord w biegu z wózkiem. Na końcu czytają mail ministranta o liczeniu wiernych w kościele i doradzają widzowi w wyborze monitora.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Kubrick i „Oczy szeroko zamknięte”",
+   "summary_1_sentence": "Prowadzący dyskutują o teoriach spiskowych wokół montażu filmu po śmierci Kubricka, o jego pracy na planie i o anegdocie z wymianą aktora.",
+   "tags": [
+    "kubrick",
+    "film",
+    "montaż",
+    "tom cruise",
+    "anegdoty"
+   ]
+  },
+  {
+   "start_seconds": 199,
+   "title": "Rear projection i dziwne ujęcia",
+   "summary_1_sentence": "Żartują z tłumaczenia słowa projection i zastanawiają się, czy sztuczne tło w filmie było zamierzone.",
+   "tags": [
+    "rear projection",
+    "green screen",
+    "film",
+    "kubrick"
+   ]
+  },
+  {
+   "start_seconds": 277,
+   "title": "Serial „Dzień Szakala” na Sky",
+   "summary_1_sentence": "Karol pyta Włodka o serial „The Day of the Jackal” i okazuje się, że Włodek ma pomylone odcinki i wątek szakala.",
+   "tags": [
+    "serial",
+    "sky",
+    "szakal",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 305,
+   "title": "Rekord w szachach podwodnych",
+   "summary_1_sentence": "Omawiają wyczyn Michała Mazurkiewicza z Poznania, który pod wodą grał z 16 przeciwnikami naraz, i wymyślają własne wersje rekordów.",
+   "tags": [
+    "szachy",
+    "rekord guinnessa",
+    "poznań",
+    "magnus carlsen",
+    "wyczyn"
+   ]
+  },
+  {
+   "start_seconds": 515,
+   "title": "Rekord w biegu z wózkiem",
+   "summary_1_sentence": "Szef wydziału sportu włoskiej miejscowości przebiegł 100 km z wózkiem dziecięcym w 8 godzin i minutę, a Karol uważa wynik za niewystarczający.",
+   "tags": [
+    "rekord",
+    "bieganie",
+    "włochy",
+    "wózek"
+   ]
+  },
+  {
+   "start_seconds": 567,
+   "title": "Mail ministranta o liczeniu katolików",
+   "summary_1_sentence": "Czytają mail Jeremiasza o tym, jak w parafiach naprawdę liczy się wiernych, i komentują wiarygodność tych statystyk.",
+   "tags": [
+    "kościół",
+    "statystyki",
+    "mail od widza",
+    "ministrant"
+   ]
+  },
+  {
+   "start_seconds": 723,
+   "title": "Religia w liceum i wspomnienia",
+   "summary_1_sentence": "Karol i Włodek wspominają, kiedy przestali chodzić na lekcje religii i jak to wyglądało w ich szkołach.",
+   "tags": [
+    "religia",
+    "szkoła",
+    "wspomnienia",
+    "liceum"
+   ]
+  },
+  {
+   "start_seconds": 834,
+   "title": "Jaki monitor kupić",
+   "summary_1_sentence": "Doradzają widzowi wybór między LG a Asusem ProArt i odsyłają go do filmów kanału Stilgara.",
+   "tags": [
+    "monitor",
+    "sprzęt",
+    "rekomendacja",
+    "mail od widza"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stanley Kubrick",
+  "Quentin Tarantino",
+  "Joe Rogan",
+  "Tom Cruise",
+  "Nicole Kidman",
+  "Sydney Pollack",
+  "Harvey Keitel",
+  "Michał Mazurkiewicz",
+  "Magnus Carlsen",
+  "Michael Jordan",
+  "Jeremiasz",
+  "Stilgar",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Włodek jako perfekcjonista, a Karol jako ten, któremu brakuje jednej minuty",
+  "„Prosiłbym szybciej, bo mamy mało czasu na program”",
+  "Mati zasługuje na szacunek",
+  "Końcowa formułka „lekko stronniczy” porównana do pacierza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 464,
+   "text": "Powinien grać w rosyjską ruletkę z szachami, czyli ma jeden ruch."
+  },
+  {
+   "start_seconds": 515,
+   "text": "Szef wydziału do spraw sportu, czyli lead by example."
+  },
+  {
+   "start_seconds": 910,
+   "text": "Na końcu lekko i tylko stronnicze zostało, żeby był cały pacierz."
+  }
+ ]
+}

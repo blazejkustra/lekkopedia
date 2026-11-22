@@ -1,0 +1,71 @@
+{
+ "id": "QlT4Pg3xCRM",
+ "title": "USA PARANO",
+ "date": "2016-02-16",
+ "duration": 243,
+ "summary": "Krótki, słabo zapisany odcinek z podróży po Stanach Zjednoczonych, z widokami, zwiedzaniem i żartami. Z napisów wynika, że padają wzmianki o restauracji z zabawną pomyłką w nazwie i o Natalii Siwiec.",
+ "topics": [
+  {
+   "start_seconds": 20,
+   "title": "Zwiedzanie w Ameryce",
+   "summary_1_sentence": "Początek podróży bez spania, z hasłem o zwiedzaniu i wejściu w nieznane.",
+   "tags": [
+    "usa",
+    "podróż",
+    "zwiedzanie",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Czy warto, ale widok",
+   "summary_1_sentence": "Autor mówi, że odpowiedź na pytanie, czy warto, brzmi nie, ale widok wszystko rekompensuje.",
+   "tags": [
+    "widok",
+    "atrakcja",
+    "ocena",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Selfie życia i restauracja z błędem w nazwie",
+   "summary_1_sentence": "Żart o selfie życia i o restauracji, której nazwa wzięła się z pomyłki założycieli.",
+   "tags": [
+    "selfie",
+    "restauracja",
+    "pomyłka",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Obok Natalii Siwiec",
+   "summary_1_sentence": "Autor wymyśla żart o siedzeniu obok Natalii Siwiec i oczekuje reakcji rozmówcy.",
+   "tags": [
+    "natalia siwiec",
+    "żart",
+    "reakcja",
+    "usa"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Natalia Siwiec"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 103,
+   "text": "Gdyby mnie ktoś zapytał, czy warto, odpowiadam nie, ale widok rekompensuje wszystko."
+  },
+  {
+   "start_seconds": 147,
+   "text": "To jest selfie życia."
+  },
+  {
+   "start_seconds": 208,
+   "text": "Jest to dość zabawne siedzieć obok Natalii Siwiec."
+  }
+ ]
+}

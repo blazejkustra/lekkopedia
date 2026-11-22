@@ -1,0 +1,104 @@
+{
+ "id": "5WMnDJvGrWw",
+ "title": "Janusz Kowalski tańczy jak w lustrach",
+ "date": "2025-04-01",
+ "duration": 868,
+ "summary": "Prowadzący zaczynają od wzajemnych komplementów i żartów o kominku, a potem próbują odnaleźć maila o tańczącym Januszu Kowalskim w klubie Lustro, którego rzekomo nie ma. Później omawiają kradzież złotego sedesu z pałacu Blenheim i dzieło Cattelana „Ameryka”, a na końcu islandzką minister, która ustąpiła po ujawnieniu dawnego związku z 15-latkiem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Komplementy i kominek",
+   "summary_1_sentence": "Karol i Włodek żartobliwie prawią sobie komplementy i podejrzewają się o ukryte intencje.",
+   "tags": [
+    "wstęp",
+    "komplementy",
+    "kominek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Tańczący Janusz Kowalski i znikający mail",
+   "summary_1_sentence": "Szukają maila, w którym ktoś pisał o tańcu Janusza Kowalskiego w klubie Lustro, i zaczynają wątpić, czy kiedykolwiek przyszedł.",
+   "tags": [
+    "janusz kowalski",
+    "klub lustro",
+    "maile",
+    "spisek"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Kradzież złotego sedesu",
+   "summary_1_sentence": "Omawiają skazanie mężczyzn za kradzież złotego sedesu z domu urodzenia Churchilla, wartego około 4,75 mln funtów.",
+   "tags": [
+    "złoty sedes",
+    "churchill",
+    "kradzież",
+    "wyrok"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "„Ameryka” Cattelana",
+   "summary_1_sentence": "Dowiadują się z czata GPT, że sedes był dziełem Maurizia Cattelana z 2016 roku, które można było używać w muzeum Guggenheima.",
+   "tags": [
+    "cattelan",
+    "sztuka",
+    "guggenheim",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 600,
+   "title": "Dymisja islandzkiej minister",
+   "summary_1_sentence": "Relacjonują doniesienia o rezygnacji islandzkiej minister spraw dzieci po ujawnieniu związku sprzed 35 lat z 15-letnim uczestnikiem obozu.",
+   "tags": [
+    "islandia",
+    "dymisja",
+    "afera",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 780,
+   "title": "Wiek przyzwolenia i relacje zależności",
+   "summary_1_sentence": "Rozmawiają o różnicy wieku i wyjątkach dotyczących mentorów oraz opiekunów w prawie, także w Polsce.",
+   "tags": [
+    "prawo",
+    "wiek przyzwolenia",
+    "mentorzy",
+    "islandia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Janusz Kowalski",
+  "Winston Churchill",
+  "Maurizio Cattelan",
+  "Michael Jones",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Mail o tańczącym Januszu Kowalskim, którego nikt nie może znaleźć",
+  "Żart o kominku",
+  "Zapowiedź „morning routine” w łóżku następnego dnia",
+  "Złoty sedes jako „incepcja w incepcji”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 250,
+   "text": "Mail, którego nie było, to jest najlepsza rzecz w ogóle, to jest taki spisek."
+  },
+  {
+   "start_seconds": 506,
+   "text": "Ej, no nie mów, że nie chciałbyś postawić dwójki na 18-karatowym klopie ze złota."
+  },
+  {
+   "start_seconds": 560,
+   "text": "Ej, rzeczywistość wyprzedza wszystkie memy."
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "Q80vs8_sw4I",
+ "title": "Zakaz handlu w Krakowie - LS #669",
+ "date": "2013-09-19",
+ "duration": 268,
+ "summary": "Prowadzący omawiają pomysł krakowskich radnych na ograniczenie handlu w niedziele i święta. Zestawiają argumenty o prawach pracowników, umowach śmieciowych i wolności wyboru oraz komentarz do głosowania radnych z PiS.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kraków i jego przyszłość",
+   "summary_1_sentence": "Wprowadzenie do tematu po wczorajszym odcinku o Rusinku, zapowiedź rozmowy o decyzjach radnych.",
+   "tags": [
+    "kraków",
+    "intro",
+    "radni"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Pomysł ograniczenia handlu",
+   "summary_1_sentence": "Karol opisuje projekt ograniczenia handlu w Wigilię, Wielki Piątek i niedziele w Krakowie.",
+   "tags": [
+    "handel",
+    "niedziela",
+    "kraków",
+    "radni"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Argument pracowników",
+   "summary_1_sentence": "Zwolennicy podkreślają, że pracownicy galerii nie mają wyższych stawek w niedziele i dostaliby wolny czas.",
+   "tags": [
+    "pracownicy",
+    "galerie",
+    "niemcy",
+    "wolne niedziele"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Co z pensjami",
+   "summary_1_sentence": "Włodek pyta, który pracodawca zapłaci tyle samo mimo mniejszej liczby dni pracy.",
+   "tags": [
+    "pensje",
+    "pracodawcy",
+    "ekonomia"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Umowy śmieciowe i supermarkety",
+   "summary_1_sentence": "Prowadzący porównują sytuację z umowami śmieciowymi i dyskutują, komu zakaz naprawdę pomaga.",
+   "tags": [
+    "umowy śmieciowe",
+    "supermarkety",
+    "zus"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Wolność wyboru",
+   "summary_1_sentence": "Włodek przedstawia się jako lewicowy liberał i broni prawa ludzi do wyboru, czy chcą pracować.",
+   "tags": [
+    "liberalizm",
+    "wolność",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Katolicki kraj",
+   "summary_1_sentence": "Argument, że w większościowo katolickiej Polsce niedziela jest dniem świętym.",
+   "tags": [
+    "katolicyzm",
+    "niedziela",
+    "polska"
+   ]
+  },
+  {
+   "start_seconds": 209,
+   "title": "Radny z PiS",
+   "summary_1_sentence": "Parodia głosowania na radnego, który przegłosował niepracujące niedziele.",
+   "tags": [
+    "pis",
+    "radni",
+    "głosowanie",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Michał Rusinek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Żarty o botoksie i jadzie kiełbasianym",
+  "Czerwony długopis do zaznaczania radnych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Ten pomysł jest dla ludzi, którzy pracują na tych biednych kasach."
+  },
+  {
+   "start_seconds": 209,
+   "text": "Wreszcie ktoś powiedział, że w niedzielę nie można pracować."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "bGiIyBiU0TA",
+ "title": "Europol - LS #510",
+ "date": "2013-02-08",
+ "duration": 363,
+ "summary": "Piątkowy odcinek zaczyna się rymowanką i przechodzi do wspomnień o egzaminach, ściągach i mini Szpaku. Prowadzący dyskutują, dlaczego dziś łatwiej zdać, i o tym, że studia stały się zwykłym etapem edukacji. Na końcu żartują z nazwy Europol i nowych przepisów o ściganiu dłużników.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Rymowanki na weekend",
+   "summary_1_sentence": "Prowadzący zaczynają rymowanym wstępem o piątku i imprezie.",
+   "tags": [
+    "piątek",
+    "rymy",
+    "weekend",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Egzaminatorzy pomagają zdać",
+   "summary_1_sentence": "Artykuł o tym, że egzaminatorom zależy na zdawalności, więc dopisują punkty i zadają łatwe pytania.",
+   "tags": [
+    "egzaminy",
+    "sesja",
+    "studia",
+    "zdawalność"
+   ]
+  },
+  {
+   "start_seconds": 102,
+   "title": "Wspomnienia z egzaminów i mini Szpak",
+   "summary_1_sentence": "Prowadzący wspominają ściągi, egzamin pisemny i kieszonkową wersję książki profesora Szpaka.",
+   "tags": [
+    "studia",
+    "ściągi",
+    "szpak",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Studia jako kolejny etap",
+   "summary_1_sentence": "Dyskusja o tym, że studia przestały być elitarne i czym kończą się dla studentów.",
+   "tags": [
+    "studia",
+    "edukacja",
+    "magister",
+    "praca"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Europol i ściganie dłużników",
+   "summary_1_sentence": "Kraje UE ułatwią ściganie dłużników, a prowadzący żartują, że Europol brzmi jak firma sprzedająca palety.",
+   "tags": [
+    "europol",
+    "dłużnicy",
+    "unia europejska",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Szpak"
+ ],
+ "running_jokes": [
+  "Europol jako firma sprzedająca palety, meble i farby",
+  "Efekty specjalne Karola: lewa ręka jako Earthquake"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 287,
+   "text": "Europol brzmi trochę wieśniacko, jakby palety sprzedawali."
+  },
+  {
+   "start_seconds": 207,
+   "text": "Studia przestały być elitarnym gronem, to jest po prostu kolejny etap edukacji."
+  }
+ ]
+}

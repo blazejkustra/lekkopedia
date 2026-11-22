@@ -1,0 +1,109 @@
+{
+ "id": "28FSs7nJ7ro",
+ "title": "Oskary - LS #261",
+ "date": "2012-02-27",
+ "duration": 416,
+ "summary": "Po rocznicowym tygodniu prowadzący wracają z odcinkiem o Oskarach: polskie Stowarzyszenie Twórców Ludowych rozdaje nagrody „Oskary” na cześć Oskara Kolberga, a Akademia Filmowa żąda zaprzestania. Potem opowiadają o rekordowym skoku na banki z fikcyjnymi euro wrzuconymi do wrzutni nocnej i o innych przekrętach. Odcinek zamyka polecenie filmu Gorączka.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Intro i profile na Facebooku",
+   "summary_1_sentence": "Włodek i Karol przedstawiają się i zapowiadają odcinek.",
+   "tags": [
+    "intro",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Aplikacja na iPada 2.0",
+   "summary_1_sentence": "Żartują o rozwoju aplikacji programu na kolejne platformy, w tym Windows Phone i Symbian.",
+   "tags": [
+    "aplikacja",
+    "ipad",
+    "technologia",
+    "windows phone"
+   ]
+  },
+  {
+   "start_seconds": 58,
+   "title": "Grupa i pani Kasia",
+   "summary_1_sentence": "Grupa na Facebooku o wolno idących ludziach i klasyczne wejście pani Kasi.",
+   "tags": [
+    "facebook",
+    "pani kasia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Ludowe Oskary",
+   "summary_1_sentence": "Akademia Filmowa oskarża polskie Oskary ludowe o rozwadnianie marki i plagiat.",
+   "tags": [
+    "oskary",
+    "kolberg",
+    "akademia",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Telefon z Academy Awards",
+   "summary_1_sentence": "Włodek odgrywa rozmowę z przedstawicielem Akademii i rozwadnia prawdziwego rzemieślnika ludowego.",
+   "tags": [
+    "parodia",
+    "telefon",
+    "akademia"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Skok na banki z fikcyjnymi euro",
+   "summary_1_sentence": "Oszust założył fikcyjną firmę i wrzucił do wrzutni nocnej wydrukowane banknoty euro warte półtora miliona.",
+   "tags": [
+    "oszustwo",
+    "bank",
+    "euro",
+    "wrzutnia nocna"
+   ]
+  },
+  {
+   "start_seconds": 319,
+   "title": "Inne przekręty i Gorączka",
+   "summary_1_sentence": "Opisują dwa inne oszustwa, w tym przebranie za konwojenta, i polecają film Gorączka.",
+   "tags": [
+    "przekręty",
+    "konwój",
+    "gorączka",
+    "film"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "pani Kasia",
+  "Oskar Kolberg",
+  "Kevin Spacey"
+ ],
+ "running_jokes": [
+  "Pani Kasia i grupa na Facebooku",
+  "Nowy rok programu",
+  "Włodek jako przedstawiciel twórców pisanek",
+  "Rozwadnianie mleka i bimbru"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 189,
+   "text": "Czy pan zdaje sobie sprawę, że rozwadnia pan naszą markę i podczepia się pod renomę?"
+  },
+  {
+   "start_seconds": 215,
+   "text": "Mamy nowego Mistrza Polski w okradaniu banków."
+  },
+  {
+   "start_seconds": 371,
+   "text": "To nie jest życie, to jest gra."
+  }
+ ]
+}

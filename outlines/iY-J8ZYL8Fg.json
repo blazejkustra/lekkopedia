@@ -1,0 +1,95 @@
+{
+ "id": "iY-J8ZYL8Fg",
+ "title": "Pierogi a Maroko - LS #457",
+ "date": "2012-11-27",
+ "duration": 488,
+ "summary": "Odcinek zaczyna się od historii hakera, który włamał się na skrzynki mailowe gwiazd Hollywood. Dalej prowadzący komentują konfetti ze zmielonych tajnych dokumentów na paradzie w Nowym Jorku, pierogi i higienę, a na koniec dopadają ich zagadka z wyrazem Maroko.",
+ "topics": [
+  {
+   "start_seconds": 19,
+   "title": "Haker gwiazd Hollywood",
+   "summary_1_sentence": "Opowieść o amatorze, który zgadywał loginy i odpowiedzi na pytania zabezpieczające, by dostać się do poczty aktorek, i dostał za to wyrok.",
+   "tags": [
+    "haker",
+    "hollywood",
+    "prywatność",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 152,
+   "title": "Aparat Canon 5D",
+   "summary_1_sentence": "Krótka dygresja o aparacie 5D i fotografii.",
+   "tags": [
+    "fotografia",
+    "aparat",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 179,
+   "title": "Konfetti z tajnych dokumentów",
+   "summary_1_sentence": "Podczas amerykańskiej parady konfetti zrobiono z pociętych tajnych dokumentów miasta, które dało się odczytać.",
+   "tags": [
+    "ameryka",
+    "konfetti",
+    "dokumenty",
+    "parada"
+   ]
+  },
+  {
+   "start_seconds": 284,
+   "title": "Pierogi od mamy",
+   "summary_1_sentence": "Rozmowa o pierogach, ich cenach w Krakowie i klasie społecznej jedzących je ludzi.",
+   "tags": [
+    "pierogi",
+    "jedzenie",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 361,
+   "title": "Gość z Indii, który się nie myje",
+   "summary_1_sentence": "Historia mężczyzny, który od dekad nie myje się, czekając na syna po radzie kapłana.",
+   "tags": [
+    "indie",
+    "higiena",
+    "absurdy"
+   ]
+  },
+  {
+   "start_seconds": 440,
+   "title": "Zagadka z Maroko",
+   "summary_1_sentence": "Prowadzący próbują przypomnieć sobie słowo, które często przekręcali, i okazuje się nim Maroko.",
+   "tags": [
+    "maroko",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Christopher Chaney",
+  "Scarlett Johansson",
+  "Mila Kunis",
+  "Ali Larter",
+  "Christina Aguilera",
+  "Justin Timberlake",
+  "Bill Clinton",
+  "Monika Lewinsky",
+  "Janusz Rewiński"
+ ],
+ "running_jokes": [
+  "Pierogi przywożone od mamy",
+  "Fałszywe pytanie o cenzurę na końcu",
+  "Dopowiadanie sobie zdań nawzajem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Monika Lewinsky, bardzo dobrze znana, rymuje się z Janusz Rewiński."
+  }
+ ]
+}

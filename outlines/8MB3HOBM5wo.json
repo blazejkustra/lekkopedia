@@ -1,0 +1,125 @@
+{
+ "id": "8MB3HOBM5wo",
+ "title": "Wyniki wyborów połówkowych w USA",
+ "date": "2026-11-10",
+ "duration": 939,
+ "summary": "Odcinek zaczyna się od krótkich żartów o wydarzeniach pod Trybunałem Konstytucyjnym, a potem przechodzi do wyborów połówkowych w USA i fenomenu streamu Steve'a Kornackiego. Dalej Karol opowiada o tym, jak jechał na urodziny pod protestami, prowadzący omawiają niemieckie dane o słowie „proszę”, historię starszej pani w warzywniaku i maile widzów o koncercie Fontaines D.C. oraz serialu.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Orędzie Stanowskiego i rozruchy pod Trybunałem",
+   "summary_1_sentence": "Prowadzący żartują z polskich tematów dnia, a Karol woli mówić o czymś innym.",
+   "tags": [
+    "polityka",
+    "stanowski",
+    "trybunał",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Wybory połówkowe w USA i Steve Kornacki",
+   "summary_1_sentence": "Karol opowiada o zwycięstwie demokratów i o tym, jak Steve Kornacki z NBC stał się hitem dzięki wielogodzinnemu streamowi z mapami.",
+   "tags": [
+    "usa",
+    "midterms",
+    "kornacki",
+    "nbc",
+    "stream"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Jak działają wybory połówkowe",
+   "summary_1_sentence": "Wyjaśnienie, jak wybierana jest Izba Reprezentantów i co trzeba wiedzieć o Senacie.",
+   "tags": [
+    "izba reprezentantów",
+    "senat",
+    "wybory",
+    "teksas"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Karol, urodziny i protest pod Trybunałem",
+   "summary_1_sentence": "Opowieść o tym, jak Karol jechał na imprezę w czasie protestów, namawiał gości na marsz pod Trybunał i rozmawiał z taksówkarzem.",
+   "tags": [
+    "trybunał",
+    "protest",
+    "uber",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 419,
+   "title": "Niemieckie dane o słowie „proszę”",
+   "summary_1_sentence": "Rozmowa o badaniu pokazującym, że młodzi rzadziej używają „proszę” i inaczej formułują prośby.",
+   "tags": [
+    "język",
+    "grzeczność",
+    "pokolenia",
+    "niemcy"
+   ]
+  },
+  {
+   "start_seconds": 552,
+   "title": "Starsza pani i rogale świętomarcińskie",
+   "summary_1_sentence": "Karol opowiada o kolejce w warzywniaku, w której starsza klientka wybierała rogale, i o tym, jak sama się podsumowała na koniec.",
+   "tags": [
+    "rogale",
+    "warzywniak",
+    "anegdota",
+    "starsi ludzie",
+    "rukola"
+   ]
+  },
+  {
+   "start_seconds": 757,
+   "title": "Maile widzów o koncercie Fontaines D.C.",
+   "summary_1_sentence": "Widzowie pytają o koncert Fontaines D.C. w Atlas Arenie, a Karol opisuje swoje wrażenia i problemy z nagłośnieniem.",
+   "tags": [
+    "koncert",
+    "fontaines d.c.",
+    "łódź",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 860,
+   "title": "Drugi sezon serialu i zakaz spoilerów",
+   "summary_1_sentence": "Prowadzący dyskutują o drugim sezonie serialu, a Mati denerwuje się możliwością spoilerów.",
+   "tags": [
+    "serial",
+    "spoilery",
+    "ocena",
+    "mati"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Stanowski",
+  "Steve Kornacki",
+  "Karolina",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Pomysł, żeby każdy wziął butelkę wina i poszedł pod Trybunał",
+  "Włodek nie wie, jak wygląda rukola, a kojarzy ją z kanapką w maku",
+  "Mati denerwuje się o spoilery",
+  "Kornacki 10 godzin na antenie z przerwą na siku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 235,
+   "text": "Kornacki wspaniały. Koszulka, krawacik, podwinięte rękawy, New Balance na stopach i 10 godzin streamował."
+  },
+  {
+   "start_seconds": 287,
+   "text": "Wziąć każdy po butelkę wina za pazuchę i iść pod trybunał, bo jesteśmy blisko, dwa przystanki tramwaju."
+  },
+  {
+   "start_seconds": 654,
+   "text": "Nie wiedziałem jak wygląda rukola."
+  }
+ ]
+}

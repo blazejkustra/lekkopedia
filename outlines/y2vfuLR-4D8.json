@@ -1,0 +1,98 @@
+{
+ "id": "y2vfuLR-4D8",
+ "title": "Polskie Radio - LS #486",
+ "date": "2013-01-07",
+ "duration": 422,
+ "summary": "Dzień jednego tematu poświęcony nowej ustawie, która wymusza 33 procent polskiej muzyki w radiu. Prowadzący omawiają reakcje stacji, absurdy związane z polskim tekstem i angielskim śpiewaniem, a na wstępie komentują szkołę dla prostytutek w Hiszpanii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Skecz z policjantem i powitanie",
+   "summary_1_sentence": "Odcinek zaczyna się skeczem z przesłuchaniem nietrzeźwego, potem prowadzący witają widzów po weekendzie.",
+   "tags": [
+    "intro",
+    "skecz",
+    "weekend"
+   ]
+  },
+  {
+   "start_seconds": 33,
+   "title": "Zasady dnia jednego tematu",
+   "summary_1_sentence": "Prowadzący ustalają, że przy jednym temacie nie blokują sobie drogi do dygresji.",
+   "tags": [
+    "dzień jednego tematu",
+    "dygresje",
+    "zasady"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Szkoła dla prostytutek w Hiszpanii",
+   "summary_1_sentence": "W hiszpańskiej szkole dla prostytutek uczy się klasycznej kamasutry, co prowadzi do żartów o legalności prostytucji.",
+   "tags": [
+    "hiszpania",
+    "prostytucja",
+    "kamasutra"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Ustawa o 33 procentach polskiej muzyki",
+   "summary_1_sentence": "Od 1 stycznia w radiach ma być 33 procent polskiej muzyki, a oburzone są głównie stacje prywatne.",
+   "tags": [
+    "radio",
+    "ustawa",
+    "polska muzyka"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Planeta FM i polski tekst",
+   "summary_1_sentence": "Okazuje się, że liczy się tylko muzyka z polskim tekstem, więc nawet Leszek Możdżer czy Myslovitz po angielsku nie łapią się do kwoty.",
+   "tags": [
+    "planeta fm",
+    "możdżer",
+    "myslovitz",
+    "tekst"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Polski rynek muzyczny i zagraniczni artyści",
+   "summary_1_sentence": "Prowadzący żartują, że zagraniczne gwiazdy mogłyby nagrywać po polsku, żeby trafić do radia.",
+   "tags": [
+    "rynek muzyczny",
+    "złota płyta",
+    "u2",
+    "joe cocker"
+   ]
+  },
+  {
+   "start_seconds": 379,
+   "title": "Melodyjność języka angielskiego",
+   "summary_1_sentence": "Rozmowa o tym, że angielski brzmi bardziej melodyjnie niż inne języki, na koniec z żartem o piosence Chinki.",
+   "tags": [
+    "język angielski",
+    "muzyka",
+    "melodyjność"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Leszek Możdżer",
+  "Myslovitz",
+  "Calvin Harris",
+  "Joe Cocker",
+  "U2"
+ ],
+ "running_jokes": [
+  "Hipster w rękawiczkach bez końcówek, któremu nie zależy na graniu w radiu",
+  "Skecz z policjantem w intro"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 70,
+   "text": "Ja jestem asertywny. Ja po prostu nie odmawiam. Z szacunku."
+  }
+ ]
+}

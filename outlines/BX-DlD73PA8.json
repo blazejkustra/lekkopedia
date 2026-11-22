@@ -1,0 +1,43 @@
+{
+ "id": "BX-DlD73PA8",
+ "title": "1 Listopada - LS #439",
+ "date": "2012-11-01",
+ "duration": 123,
+ "summary": "Krótki, poważniejszy odcinek wyemitowany 1 listopada zamiast zwykłego programu. Prowadzący polecają obejrzenie ostatniego wykładu Randy'ego Pauscha o spełnianiu marzeń z dzieciństwa.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Odcinek na 1 listopada",
+   "summary_1_sentence": "Prowadzący zapowiadają, że zamiast normalnego odcinka proponują coś innego, a pełna wersja jest niepubliczna na YouTubie.",
+   "tags": [
+    "1 listopada",
+    "zapowiedź",
+    "lekkostronniczy tv",
+    "odcinek specjalny"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Ostatni wykład Randy'ego Pauscha",
+   "summary_1_sentence": "Polecają wykład człowieka chorego na raka trzustki o spełnianiu marzeń z dzieciństwa, z polskimi napisami i linkiem w opisie.",
+   "tags": [
+    "randy pausch",
+    "wykład",
+    "marzenia",
+    "śmierć"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Randy Pausch",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 53,
+   "text": "Zamiast oglądać dzisiaj telewizję i zajmować się pierdołami, dużo lepiej obejrzeć ten wykład."
+  }
+ ]
+}

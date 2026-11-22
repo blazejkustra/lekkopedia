@@ -1,0 +1,104 @@
+{
+ "id": "08keK9J-oqc",
+ "title": "Najlepsze miejsce do ukrywania się przed organami ścigania",
+ "date": "2026-03-05",
+ "duration": 802,
+ "summary": "Odcinek zaczyna się od zatrzymania mężczyzny, którego zdradziły stopy wystające spod łóżka, a potem prowadzący wspominają zespół Desynthetic i jego wywiad. Dalej komentują wybory w Korei Północnej, amerykański szrot typu pick and pull, kina samochodowe i film Projekt Hail Mary.",
+ "topics": [
+  {
+   "start_seconds": 35,
+   "title": "Zatrzymany pod łóżkiem",
+   "summary_1_sentence": "Policjanci z warszawskiej Woli zatrzymali dłużnika alimentacyjnego, którego zdradziły stopy wystające spod łóżka.",
+   "tags": [
+    "policja",
+    "wola",
+    "alimenty",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 138,
+   "title": "Desynthetic i Człowiek widmo",
+   "summary_1_sentence": "Skojarzenie z niewidocznością prowadzi do wspomnień o zespole Desynthetic i oglądania jego wywiadu o absurd undergroundzie.",
+   "tags": [
+    "desynthetic",
+    "muzyka",
+    "wywiad",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Kim Dzong Un znowu wybrany",
+   "summary_1_sentence": "Żartują o kolejnym wyborze Kim Dzong Una i jego poparciu w Korei Północnej.",
+   "tags": [
+    "korea północna",
+    "geopolityka",
+    "wybory",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 510,
+   "title": "Szrot pick and pull",
+   "summary_1_sentence": "Włodek opowiada o amerykańskim szrocie, gdzie za wejściówkę bierze się części samemu, i porównują go z polskimi.",
+   "tags": [
+    "szrot",
+    "usa",
+    "części",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 614,
+   "title": "Kina samochodowe",
+   "summary_1_sentence": "Zastanawiają się, czemu w Europie nie przyjęły się kina samochodowe, i oglądają ofertę z Warszawy.",
+   "tags": [
+    "kino samochodowe",
+    "warszawa",
+    "filmy",
+    "auta"
+   ]
+  },
+  {
+   "start_seconds": 746,
+   "title": "Projekt Hail Mary",
+   "summary_1_sentence": "Włodek mówi o filmie z Ryanem Goslingiem na podstawie książki autora Marsjanina i o swoich obawach.",
+   "tags": [
+    "film",
+    "gosling",
+    "andy weir",
+    "książka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kim Dzong Un",
+  "Władimir Putin",
+  "Elżbieta Zapendowska",
+  "Desynthetic",
+  "Ryan Gosling",
+  "Andy Weir"
+ ],
+ "running_jokes": [
+  "Jak cię złapią za nogę, mów, że to nie twoja noga",
+  "Polskie media milczą",
+  "Wszystko w Warszawie ma swój odpowiednik"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 75,
+   "text": "Jak cię złapią na kradzieży za rękę, mów, że to nie twoja ręka."
+  },
+  {
+   "start_seconds": 345,
+   "text": "Kim Jong Un znowu został wybrany na przewodniczącego w Korei Północnej i w ogóle media milczą."
+  },
+  {
+   "start_seconds": 316,
+   "text": "Absurd underground. Kocham, że typ ma rozkminione."
+  }
+ ]
+}

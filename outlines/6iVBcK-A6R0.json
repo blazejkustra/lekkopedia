@@ -1,0 +1,85 @@
+{
+ "id": "6iVBcK-A6R0",
+ "title": "24 grudnia - LS #998",
+ "date": "2014-12-24",
+ "duration": 574,
+ "summary": "Wigilijny odcinek LS zaczyna się od improwizowanej piosenki. Potem prowadzący dyskutują o pracy w Wigilię i apelują o uprzejmość wobec sprzedawców, a na końcu zapowiadają odcinek 999 i nagranie 3 stycznia.",
+ "topics": [
+  {
+   "start_seconds": 14,
+   "title": "Piosenka wigilijna",
+   "summary_1_sentence": "Improwizowana piosenka o tęsknocie i powrocie na święta.",
+   "tags": [
+    "piosenka",
+    "wigilia",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Komentarz do piosenki",
+   "summary_1_sentence": "Prowadzący żartują z błędów w tekście i porównują się do Radiohead.",
+   "tags": [
+    "piosenka",
+    "radiohead",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Wigilia i mówiące zwierzęta",
+   "summary_1_sentence": "Żarty o tradycji, że w Wigilię zwierzęta przemawiają ludzkim głosem.",
+   "tags": [
+    "wigilia",
+    "zwierzęta",
+    "tradycja"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Praca w Wigilię",
+   "summary_1_sentence": "Dyskusja o zakupach w Wigilię i pracownikach handlu.",
+   "tags": [
+    "praca",
+    "sklepy",
+    "wigilia"
+   ]
+  },
+  {
+   "start_seconds": 478,
+   "title": "Bądźmy mili dla sprzedawców",
+   "summary_1_sentence": "Apel o uprzejmość wobec pracowników sklepów przed świętami.",
+   "tags": [
+    "uprzejmość",
+    "sklepy",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 529,
+   "title": "Zapowiedź odcinków",
+   "summary_1_sentence": "Zapowiedź odcinka 999 w pierwszy dzień świąt i wydarzenia w Chwili 3 stycznia.",
+   "tags": [
+    "zapowiedź",
+    "999",
+    "chwila"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radiohead",
+  "Lemon"
+ ],
+ "running_jokes": [
+  "Zwierzęta mówią ludzkim głosem w Wigilię",
+  "Improwizowane piosenki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 503,
+   "text": "Jeżeli powiemy coś ludzkim głosem raz na jakiś czas, to myślę, że nas nie zabraknie."
+  }
+ ]
+}

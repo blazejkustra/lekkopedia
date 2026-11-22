@@ -1,0 +1,151 @@
+{
+ "id": "waO9YBWg57A",
+ "title": "DEWELOPERUCH - WIELKIE STARCIE",
+ "date": "2026-03-03",
+ "duration": 1291,
+ "summary": "Karol i Włodek zaczynają od żartów o lobby deweloperskim i etycznych pytań (dylemat wagonika, piractwo), po czym przechodzą do głównego tematu: strony z jawnymi cenami mieszkań. Spierają się o to, czy mieszkanie jest prawem, czy towarem, o czynsze, kredyty i rolę rządu. Na koniec czytają pierwsze maile z niepopularnymi opiniami (dżem na kanapce, rachunek na pierwszej randce).",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Lobby, wagonik i piractwo",
+   "summary_1_sentence": "Żartobliwe wprowadzenie z pytaniami etycznymi: dylemat wagonika i oglądanie filmu (Marty Supreme) z torrenta zamiast w kinie.",
+   "tags": [
+    "etyka",
+    "piractwo",
+    "kino",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Czy deweloperzy mają duszę i jawność cen",
+   "summary_1_sentence": "Rozmowa o tym, jak deweloperzy zareagowali na obowiązek publikowania cen mieszkań i czy ich opinia powinna mieć znaczenie.",
+   "tags": [
+    "deweloperzy",
+    "ceny mieszkań",
+    "prawo",
+    "jawność"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Spór o to, kto jest w błędzie",
+   "summary_1_sentence": "Prowadzący sprawdzają, w czym się nie zgadzają w ocenie strony z cenami transakcyjnymi i czy wątpliwości Włodka są błędem.",
+   "tags": [
+    "spór",
+    "strona deweloperów",
+    "ceny transakcyjne",
+    "opinie"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Mieszkanie prawem, nie towarem",
+   "summary_1_sentence": "Dyskusja o haśle z maili słuchaczy, o roszczeniowości i o tym, czy dach nad głową jest podstawową potrzebą, którą państwo powinno zabezpieczać.",
+   "tags": [
+    "mieszkalnictwo",
+    "prawa",
+    "kapitalizm",
+    "państwo"
+   ]
+  },
+  {
+   "start_seconds": 421,
+   "title": "Czynsze i koszt życia w dużym mieście",
+   "summary_1_sentence": "Karol opisuje, jak dynamicznie rosnące czynsze w Warszawie pochłaniają pensję i podkopują poczucie stabilności.",
+   "tags": [
+    "czynsze",
+    "Warszawa",
+    "pensje",
+    "najem"
+   ]
+  },
+  {
+   "start_seconds": 550,
+   "title": "Poglądy z wiekiem i mieszkanie jako inwestycja",
+   "summary_1_sentence": "Żarty o tym, kto stał się bardziej lewicowy, a kto kapitalistyczny, oraz rozmowa o mieszkaniu jako towarze inwestycyjnym i spekulacyjnym (wątek Leśnodorskiego).",
+   "tags": [
+    "lewica",
+    "inwestycje",
+    "spekulacja",
+    "Leśnodorski"
+   ]
+  },
+  {
+   "start_seconds": 734,
+   "title": "Rola rządu i bezpieczny kredyt",
+   "summary_1_sentence": "Rozmowa o tym, jak państwo powinno reagować na dysproporcje na rynku, i o tym, że kredyt 2% mógł jeszcze nakręcić ceny.",
+   "tags": [
+    "rząd",
+    "bezpieczny kredyt",
+    "podatki",
+    "lobby"
+   ]
+  },
+  {
+   "start_seconds": 835,
+   "title": "Opcje zakupu i bańka, w której żyjemy",
+   "summary_1_sentence": "Włodek przyznaje, że nie zdawał sobie sprawy z skali wzrostu czynszów, a Karol tłumaczy, że każdy żyje w swojej bańce, także w kwestii cen biletów do kina.",
+   "tags": [
+    "bańka",
+    "Kraków",
+    "czynsze",
+    "kino"
+   ]
+  },
+  {
+   "start_seconds": 991,
+   "title": "Własne mieszkanie i zdolność kredytowa",
+   "summary_1_sentence": "Krytyka porównań z mieszkaniem w pięć osób w jednym pokoju oraz rozmowa o zdolności kredytowej i wkładzie własnym.",
+   "tags": [
+    "kredyt",
+    "wkład własny",
+    "rodzina",
+    "dorosłość"
+   ]
+  },
+  {
+   "start_seconds": 1093,
+   "title": "Niepopularne opinie: dżem i randka",
+   "summary_1_sentence": "Pierwsze maile z niepopularnymi opiniami, w tym o dzieleniu rachunku po połowie na pierwszej randce.",
+   "tags": [
+    "niepopularne opinie",
+    "randki",
+    "maile",
+    "rachunek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Radek",
+  "Kamil",
+  "Monika",
+  "Bogusław Leśnodorski",
+  "Tomasz",
+  "Basia",
+  "Sławek"
+ ],
+ "running_jokes": [
+  "Basia, słuchaj kochana, dzwoń do Sławka",
+  "Niech żyje wolna Polska przed komuną",
+  "Włodek porwany przez lobby",
+  "Brak odniesień do Alfy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 9,
+   "text": "Jak widzicie, Włodek Markowicz został porwany przez lobby."
+  },
+  {
+   "start_seconds": 217,
+   "text": "Czemu nie można mieć innego zdania od kogoś? Czemu wszyscy się muszą zgadzać ze wszystkimi?"
+  },
+  {
+   "start_seconds": 941,
+   "text": "Kiedy stać ci na to, żeby pójść do kina, to nie myślisz o tym, że bilet kosztuje 50 zł."
+  }
+ ]
+}

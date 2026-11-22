@@ -1,0 +1,128 @@
+{
+ "id": "5jqtmjlvm7Y",
+ "title": "Nowa płyta Kendricka Lamara - Lekko Stronniczy 1733",
+ "date": "2022-05-25",
+ "duration": 929,
+ "summary": "Odcinek zaczyna się od rozmowy o deepfake'ach z teledysku Kendricka Lamara i o tym, czy prowadzący sami mogliby kiedyś stać się awatarami. Potem pojawiają się wątki o tożsamości, o tym, jak ludzie podpisują kontakty w telefonie, o aplikacji randkowej dla posiadaczy NFT, o bilecie lotniczym pana Sławomira oraz o Lechu Wałęsie w Stanach. Na koniec Karol opowiada o mailu o Nirvanie i swojej pierwszej płycie CD.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Awatary i sztuczna inteligencja",
+   "summary_1_sentence": "Prowadzący żartują, że są tylko hologramami, a w przyszłości ich awatary będą mówić to, co kiedyś nagrali.",
+   "tags": [
+    "awatary",
+    "sztuczna inteligencja",
+    "humor",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "Deepfake w teledysku Kendricka Lamara",
+   "summary_1_sentence": "Omówienie wideo Kendricka Lamara z użyciem deepfake'ów i dyskusja o jakości oraz zgodzie osób, których twarze wykorzystano.",
+   "tags": [
+    "kendrick lamar",
+    "deepfake",
+    "teledysk",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 217,
+   "title": "Kim jesteś bez wspomagaczy",
+   "summary_1_sentence": "Rozmowa o tym, kim jest człowiek po odebraniu mu wyglądu, pieniędzy i statusu.",
+   "tags": [
+    "tożsamość",
+    "psychologia",
+    "rozmowa",
+    "status"
+   ]
+  },
+  {
+   "start_seconds": 329,
+   "title": "Jak podpisujecie kontakty w telefonie",
+   "summary_1_sentence": "Prowadzący porównują, jak wpisują w telefonie partnerki, rodzinę i ekipę remontową.",
+   "tags": [
+    "telefon",
+    "kontakty",
+    "związki",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 511,
+   "title": "Tinder dla posiadaczy NFT",
+   "summary_1_sentence": "Aplikacja randkowa dla właścicieli tokenów NFT nie wystartowała, bo zapisali się prawie wyłącznie mężczyźni.",
+   "tags": [
+    "nft",
+    "aplikacje",
+    "krypto",
+    "randki"
+   ]
+  },
+  {
+   "start_seconds": 614,
+   "title": "Bilet lotniczy pana Sławomira i wolny rynek",
+   "summary_1_sentence": "Pan Sławomir nie dostał zwrotu pieniędzy za bilet po zmianie daty lotu, co prowadzi do żartów o wolnym rynku i regulaminach.",
+   "tags": [
+    "wolny rynek",
+    "linie lotnicze",
+    "regulamin",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 695,
+   "title": "Lech Wałęsa w Stanach",
+   "summary_1_sentence": "Wałęsa złapał gumę w Connecticut, a potem pojawił się na meczu w koszulce zespołu, co prowadzący komentują z uznaniem.",
+   "tags": [
+    "lech wałęsa",
+    "usa",
+    "wiadomości",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 800,
+   "title": "Mail o Nirvanie i pierwsza płyta CD",
+   "summary_1_sentence": "Po mailu od słuchaczki Karol opowiada o swoim zamiłowaniu do Nirvany i o pierwszej płycie CD kupionej bez odtwarzacza.",
+   "tags": [
+    "nirvana",
+    "muzyka",
+    "maile",
+    "wspomnienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kendrick Lamar",
+  "Iga Świątek",
+  "Lech Wałęsa",
+  "Hulk Hogan",
+  "Dolph Lundgren",
+  "Robert Więckiewicz",
+  "Agnieszka Grochowska",
+  "Phil Collins",
+  "Sławomir",
+  "Sara",
+  "Karolina",
+  "Monika"
+ ],
+ "running_jokes": [
+  "wpisywanie partnerki w telefonie jako imię i nazwisko",
+  "NFT jako temat, do którego wracają rzadko",
+  "Lech Wałęsa jako bohater filmu z Dolphem Lundgrenem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 29,
+   "text": "Włodek, my jesteśmy tylko avatarami."
+  },
+  {
+   "start_seconds": 851,
+   "text": "Kupiłem sobie płytę CD, nie mając jeszcze odtwarzacza CD."
+  }
+ ]
+}

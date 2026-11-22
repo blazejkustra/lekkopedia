@@ -1,0 +1,79 @@
+{
+ "id": "4K8Eo6pkyXg",
+ "title": "Patrzcie co ja mam! - LS #372",
+ "date": "2012-07-31",
+ "duration": 432,
+ "summary": "Karol prezentuje aparat Minolta kupiony na Allegro, po czym prowadzący rozmawiają o odejściu redaktora naczelnego Playboya i etykiecie używania telefonów. Dłuższy wątek dotyczy zdjęcia kobiety w bikini na Facebooku i sporu o akceptację otyłości, a na końcu Karol robi analogowe zdjęcie do wygrania.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Minolta z Allegro",
+   "summary_1_sentence": "Karol pokazuje aparat analogowy kupiony za 350 zł po remoncie i opowiada o pierwszym filmie.",
+   "tags": [
+    "minolta",
+    "aparat",
+    "allegro",
+    "analog"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Playboy po Marcinie Mellerze",
+   "summary_1_sentence": "Rozmowa o odejściu Marcina Mellera z Playboya, poprzedniku Tomaszu Raczku i spadku sprzedaży prasy drukowanej.",
+   "tags": [
+    "playboy",
+    "meller",
+    "prasa",
+    "sprzedaż"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Magazyny dla mężczyzn i telefony",
+   "summary_1_sentence": "Wywiad o dobrych manierach przy telefonie przechodzi w rozmowę o dzwonkach i kładzeniu smartfona na stole.",
+   "tags": [
+    "telefon",
+    "etykieta",
+    "dzwonek",
+    "smartfon"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Zdjęcie w bikini i otyłość",
+   "summary_1_sentence": "Karol komentuje zdjęcie kobiety plus size na plaży i twierdzi, że otyłości nie należy traktować jako normy.",
+   "tags": [
+    "otyłość",
+    "bikini",
+    "facebook",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 393,
+   "title": "Analogowe zdjęcie do wygrania",
+   "summary_1_sentence": "Karol robi Włodkowi jedno zdjęcie Minoltą, które będzie nagrodą dla widzów.",
+   "tags": [
+    "zdjęcie",
+    "konkurs",
+    "minolta",
+    "analog"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcin Meller",
+  "Tomasz Raczek"
+ ],
+ "running_jokes": [
+  "Karol jako fotograf z aparatem analogowym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Kupiłem ją za 350 zł w stanie po remoncie."
+  }
+ ]
+}

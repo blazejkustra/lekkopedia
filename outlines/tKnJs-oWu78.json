@@ -1,0 +1,128 @@
+{
+ "id": "tKnJs-oWu78",
+ "title": "ZAMKNIĘCI w najcichszym miejscu świata PO CIEMKU - Lekko Stronniczy 1730",
+ "date": "2022-05-20",
+ "duration": 1128,
+ "summary": "Prowadzący odwiedzają komorę bezechową na AGH razem z Bartkiem, akustykiem i doktorantem. Dowiadują się, jak zbudowano pomieszczenie i do czego służy, po czym Karol spędza kilka minut w całkowitej ciszy i ciemności, a po powrocie opowiada o swoich wrażeniach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wejście do komory bezechowej",
+   "summary_1_sentence": "Prowadzący pokazują wnętrze i mikrofony oraz opisują, jak cicho jest w środku.",
+   "tags": [
+    "komora bezechowa",
+    "agh",
+    "cisza",
+    "mikrofony"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Poznajemy Bartka i komorę",
+   "summary_1_sentence": "Bartek tłumaczy, czym się zajmuje na AGH, i opowiada o przeznaczeniu komory.",
+   "tags": [
+    "agh",
+    "bartek",
+    "akustyka",
+    "komora"
+   ]
+  },
+  {
+   "start_seconds": 162,
+   "title": "Jak zbudowana jest komora",
+   "summary_1_sentence": "Omówienie wełny szklanej w trójkątnych klinach, odizolowania od budynku i wibroizolatorów.",
+   "tags": [
+    "konstrukcja",
+    "wibroizolacja",
+    "wełna",
+    "akustyka"
+   ]
+  },
+  {
+   "start_seconds": 269,
+   "title": "Dzień otwarty i Noc Naukowców",
+   "summary_1_sentence": "Bartek zaprasza widzów na wydarzenia, podczas których można zobaczyć komorę.",
+   "tags": [
+    "agh",
+    "dzień otwarty",
+    "noc naukowców",
+    "zaproszenie"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Pomiary, głośniki i modele w skali",
+   "summary_1_sentence": "Wyjaśnienie, po co mierzy się moc źródeł dźwięku, jak działają głośniki wszechkierunkowe i modele w skali.",
+   "tags": [
+    "pomiary",
+    "głośniki",
+    "akustyka",
+    "modele"
+   ]
+  },
+  {
+   "start_seconds": 534,
+   "title": "Historie z komory: mucha i studentka",
+   "summary_1_sentence": "Bartek opowiada o musze, która opóźniła pomiary, i o studentce spędzającej godziny w ciszy.",
+   "tags": [
+    "anegdoty",
+    "mucha",
+    "studenci",
+    "komora"
+   ]
+  },
+  {
+   "start_seconds": 639,
+   "title": "Karol w ciemności i ciszy",
+   "summary_1_sentence": "Karol zostaje sam w komorze po wyłączeniu światła.",
+   "tags": [
+    "eksperyment",
+    "ciemność",
+    "cisza",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 772,
+   "title": "Wrażenia po eksperymencie",
+   "summary_1_sentence": "Karol opisuje głęboki relaks i porównuje go do kilku godzin odpoczynku.",
+   "tags": [
+    "relaks",
+    "wrażenia",
+    "cisza",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 982,
+   "title": "Podsumowanie i zachęta do podsyłania miejsc",
+   "summary_1_sentence": "Prowadzący dziękują AGH i proszą widzów o pomysły na inne ciekawe miejsca do odwiedzenia.",
+   "tags": [
+    "podsumowanie",
+    "agh",
+    "pomysły",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bartek"
+ ],
+ "running_jokes": [
+  "lapsusy naukowe prowadzących",
+  "mucha w komorze bezechowej",
+  "Lexus jako symbol ciszy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 534,
+   "text": "Wpadła mucha do komory bezechowej i przez dwa dni nie można było mierzyć."
+  },
+  {
+   "start_seconds": 929,
+   "text": "Większy odpoczynek przez te pięć minut niż po dwutygodniowym urlopie z dziećmi."
+  }
+ ]
+}

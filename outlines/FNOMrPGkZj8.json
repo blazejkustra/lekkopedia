@@ -1,0 +1,87 @@
+{
+ "id": "FNOMrPGkZj8",
+ "title": "Zaczęło się! AI zastępuje ludzi - Analiza Lekko Stronniczy",
+ "date": "2026-02-02",
+ "duration": 956,
+ "summary": "Włodek nadal choruje, a prowadzący omawiają sprzedaż wizerunku przez Khaby'ego Lame'a firmie z Hongkongu oraz portal Moltbook, na którym rozmawiają ze sobą agenty AI. Pod koniec poruszają temat terapii na raka trzustki u myszy i śledztwa Głównego Inspektoratu Farmaceutycznego w sprawie piosenki Taco Hemingwaya.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Choroba Włodka",
+   "summary_1_sentence": "Włodek opowiada o grypie i o tym, jak spędza czas w chorobie.",
+   "tags": [
+    "choroba",
+    "grypa",
+    "gry",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Khaby Lame sprzedaje wizerunek",
+   "summary_1_sentence": "Omawiają sprzedaż praw do wizerunku Khaby'ego Lame'a firmie z Hongkongu i plany stworzenia jego awatara AI.",
+   "tags": [
+    "khaby lame",
+    "ai",
+    "wizerunek",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 303,
+   "title": "Moltbook i OpenClaw",
+   "summary_1_sentence": "Rozmawiają o portalu Moltbook, na którym rozmawiają ze sobą agenty AI, oraz o narzędziu OpenClaw.",
+   "tags": [
+    "moltbook",
+    "openclaw",
+    "agenty ai",
+    "reddit"
+   ]
+  },
+  {
+   "start_seconds": 610,
+   "title": "Terapia na raka u myszy",
+   "summary_1_sentence": "Karol opisuje kierowany przez hiszpańskiego naukowca przełom w terapii najbardziej agresywnej postaci raka trzustki u myszy.",
+   "tags": [
+    "rak",
+    "terapia",
+    "myszy",
+    "badania"
+   ]
+  },
+  {
+   "start_seconds": 792,
+   "title": "Taco Hemingway i apteka",
+   "summary_1_sentence": "Omawiają postępowanie Głównego Inspektoratu Farmaceutycznego w sprawie piosenki Taco Hemingwaya o leku z kodeiną.",
+   "tags": [
+    "taco hemingway",
+    "gif",
+    "piosenka",
+    "leki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Khaby Lame",
+  "MrBeast",
+  "Radek Kotarski",
+  "Dawid Podsiadło",
+  "Mariano Barbacid",
+  "Steve Jobs",
+  "Taco Hemingway",
+  "Kaktus"
+ ],
+ "running_jokes": [
+  "Steve Jobs umarł na raka trzustki, powtarzane przez Włodka z ponurym humorem",
+  "Włodek jako ten, który nic nie rozumie z tematów o AI",
+  "Wzajemne przekomarzanie się, kto kogo oskarża o śmiech z cudzej śmierci"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 740,
+   "text": "Steve Jobs na to umarł."
+  }
+ ]
+}

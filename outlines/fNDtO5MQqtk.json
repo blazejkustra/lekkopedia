@@ -1,0 +1,82 @@
+{
+ "id": "fNDtO5MQqtk",
+ "title": "Kanary - LS #217",
+ "date": "2011-12-27",
+ "duration": 315,
+ "summary": "Prowadzący zaczynają od grupy o strachu przed kanarami i dzielą się trikami rozpoznawania kontrolerów. Następnie omawiają ACTA i inwigilację w sieci oraz film, w którym biuro podróży wkleiło twarz Miedwiediewa do reklamy, i odpowiadają na mail o muzyce w audycji.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Pani Kasia i powitanie",
+   "summary_1_sentence": "Żarty o pani Kasi, która ociera się piersiami o twarz prowadzącego.",
+   "tags": [
+    "intro",
+    "pani kasia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 33,
+   "title": "Triki na rozpoznanie kanara",
+   "summary_1_sentence": "Włodek tłumaczy, jak po zachowaniu i ubiorze rozpoznać kontrolera biletów w autobusie.",
+   "tags": [
+    "kanar",
+    "komunikacja miejska",
+    "triki",
+    "bilety"
+   ]
+  },
+  {
+   "start_seconds": 125,
+   "title": "ACTA i inwigilacja w internecie",
+   "summary_1_sentence": "Rozmowa o umowie ACTA, śledzeniu adresów IP i o tym, jak łatwo sprawdzić, co ktoś ściąga z torrentów.",
+   "tags": [
+    "acta",
+    "piractwo",
+    "ip",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Miedwiediew i biuro podróży",
+   "summary_1_sentence": "Biuro podróży wykorzystało głowę Miedwiediewa w reklamie, a prowadzący żartują o próbach kontaktu i o reakcji w Polsce.",
+   "tags": [
+    "miedwiediew",
+    "rosja",
+    "biuro podróży",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Mail o muzyce w audycji",
+   "summary_1_sentence": "Widz pyta, czy w audycji radiowej muszą puszczać piosenki z jego MP3, a prowadzący zapowiadają czwartkową audycję o 18:30.",
+   "tags": [
+    "audycja",
+    "muzyka",
+    "mail",
+    "sylwester"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Dmitrij Miedwiediew",
+  "Bronisław Komorowski",
+  "Kuba"
+ ],
+ "running_jokes": [
+  "Pani Kasia przeszkadza",
+  "Kanary w autobusie",
+  "Audycja radiowa w czwartek o 18:30"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 70,
+   "text": "Kanar nigdy nie wygląda na modela."
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "50O7oMUjRpc",
+ "title": "Podróbki - LS #128",
+ "date": "2011-08-24",
+ "duration": 432,
+ "summary": "Odcinek o podróbkach: od chińskich wersji McDonald's po czapki z ośmioma szwami i słuchawki z Allegro. Prowadzący rozmawiają też o zawodzie rodzica, konkursie niemrugania, osiedlowych sklepach kontra Biedronka i kończą żartami o żelkach.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Podróbki znanych marek",
+   "summary_1_sentence": "Omawiają chińskie podróbki McDonald's czy Adidasa i skecz o naprawianiu czegoś bez faktury.",
+   "tags": [
+    "podróbki",
+    "marki",
+    "chiny",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 86,
+   "title": "Podrabiane czapki z daszkiem",
+   "summary_1_sentence": "Wspominają czapki z amerykańskich drużyn, w których liczyło się, czy ma się właściwą liczbę szwów.",
+   "tags": [
+    "moda",
+    "czapki",
+    "wspomnienia",
+    "prestiż"
+   ]
+  },
+  {
+   "start_seconds": 150,
+   "title": "Zawód rodzica",
+   "summary_1_sentence": "Scenka rodzinna o tym, jak trudny jest zawód rodzica i jak wygląda rozmowa z nastolatkiem.",
+   "tags": [
+    "rodzina",
+    "skecz",
+    "dzieci",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 200,
+   "title": "Słuchawki z Allegro i podróbki Dr. Dre",
+   "summary_1_sentence": "Ostrzegają przed oszustwami przy kupowaniu słuchawek na Allegro, zwłaszcza Monster Beats Dr. Dre.",
+   "tags": [
+    "allegro",
+    "słuchawki",
+    "oszustwa",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 252,
+   "title": "Konkurs niemrugania i tacka na pieniądze",
+   "summary_1_sentence": "Robią staring contest, a potem narzekają na kasjerki, które kładą resztę na tackę.",
+   "tags": [
+    "konkurs",
+    "kasjerki",
+    "zakupy",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 307,
+   "title": "Biedronka kontra osiedlowy sklepik",
+   "summary_1_sentence": "Rozmawiają o tym, czy Biedronka jako sklep osiedlowy zastąpi małe sklepiki, i pytają widzów, gdzie wolą kupować.",
+   "tags": [
+    "biedronka",
+    "sklepy",
+    "zakupy",
+    "pytanie do widzów"
+   ]
+  },
+  {
+   "start_seconds": 384,
+   "title": "Żelki z marketu i zakończenie",
+   "summary_1_sentence": "Wracają do żelków kupionych w dużym markecie i kończą odcinek ogłoszeniem o źle zaparkowanym samochodzie.",
+   "tags": [
+    "żelki",
+    "zakończenie",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Dr. Dre"
+ ],
+ "running_jokes": [
+  "Naprawa bez faktury",
+  "Żelki jako motyw odcinka",
+  "Pani Kasia pojawiająca się na wezwanie",
+  "Parodie rozmów rodzica z dzieckiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 359,
+   "text": "Piwo taniej niż woda, czekajcie, piwo taniej niż woda?"
+  },
+  {
+   "start_seconds": 90,
+   "text": "Tak się rozpoczynały pierwsze zagrywki o prestiż."
+  },
+  {
+   "start_seconds": 281,
+   "text": "Nienawidzę, kiedy kasjerka daje mi resztę na tackę, podczas kiedy ja wyciągam rękę."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "kPLzdOF_rAA",
+ "title": "Prawo jazdy - LS #276",
+ "date": "2012-03-19",
+ "duration": 344,
+ "summary": "Prowadzący rozmawiają o pani Kasi i jej chłopaku, a potem o sposobie na odzyskanie prawa jazdy przez przeprowadzkę do sąsiedniego powiatu. W drugiej części opowiadają o króliczku bez uszu, którego nadepnął kamerzysta.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Grupa przed panią Kasią",
+   "summary_1_sentence": "Żartują z nietypowej kolejności elementów odcinka w poniedziałek.",
+   "tags": [
+    "intro",
+    "poniedziałek",
+    "grupa",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Pani Kasia i jej chłopak",
+   "summary_1_sentence": "Karol opowiada, że pani Kasia musiała tłumaczyć się chłopakowi z wyjścia od niego.",
+   "tags": [
+    "pani Kasia",
+    "chłopak",
+    "łóżko",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Prawo jazdy w sąsiednim powiecie",
+   "summary_1_sentence": "Opisują lukę w systemie, która pozwala wyrobić nowe prawo jazdy po zameldowaniu w innym powiecie.",
+   "tags": [
+    "prawo jazdy",
+    "powiat",
+    "zabierzów",
+    "kierowcy"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Skecz z policjantem",
+   "summary_1_sentence": "Odgrywają zatrzymanie do kontroli, w którym kierowca powołuje się na sąsiedni powiat.",
+   "tags": [
+    "skecz",
+    "policja",
+    "kontrola",
+    "władza"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Króliczek bez uszu",
+   "summary_1_sentence": "Opowiadają o niemieckim króliczku bez uszu, którego nadepnął kamerzysta.",
+   "tags": [
+    "króliczek",
+    "niemcy",
+    "kamerzysta",
+    "zoo"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Groteska i ironia",
+   "summary_1_sentence": "Kończą żartami o ironii, groteskach i chudości Włodka.",
+   "tags": [
+    "ironia",
+    "groteska",
+    "chudość",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Kasia (pani Kasia)"
+ ],
+ "running_jokes": [
+  "Pani Kasia i jej chłopak",
+  "Suche fakty bez żartów w programie z żartami",
+  "Wyrabianie praw jazdy w sąsiednich powiatach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 77,
+   "text": "Wystarczy tylko pojechać do sąsiedniego powiatu."
+  },
+  {
+   "start_seconds": 286,
+   "text": "W tym programie są same fakty, suche fakty, zero żartów."
+  }
+ ]
+}

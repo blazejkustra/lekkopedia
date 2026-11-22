@@ -1,0 +1,71 @@
+{
+ "id": "pTedZlJhokk",
+ "title": "Cztery G - Znak // Lekko Stronnicza Akcja 2014",
+ "date": "2014-05-31",
+ "duration": 273,
+ "summary": "Specjalny materiał z początku Lekko Stronniczej Akcji 2014: teledysk do piosenki \"Znak\" zespołu 4G, poprzedzony krótką scenką. Potem prowadzący z prezesem Kapsel.pl zapowiadają zbiórkę dla domu dziecka w Pawlikowicach, sprzedaż koszulek i finałowy live show.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Scenka przed nagraniem",
+   "summary_1_sentence": "Karol i Włodek czekają na ekipę, nie są ubrani i nie wiedzą, czy kręcą.",
+   "tags": [
+    "scenka",
+    "przygotowania",
+    "humor",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Piosenka \"Znak\"",
+   "summary_1_sentence": "Rapowany utwór zachęca do wspierania domu dziecka pod Krakowem i kupowania koszulek.",
+   "tags": [
+    "teledysk",
+    "znak",
+    "4g",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Start akcji i koszulki Kapsel",
+   "summary_1_sentence": "Od 1 czerwca do 1 lipca można wpłacać pieniądze lub kupować koszulki na akcja.pl, a cały dochód idzie na dom dziecka w Pawlikowicach.",
+   "tags": [
+    "akcja",
+    "koszulki",
+    "kapsel",
+    "pawlikowice"
+   ]
+  },
+  {
+   "start_seconds": 218,
+   "title": "Finał na żywo",
+   "summary_1_sentence": "Na zakończenie akcji zaplanowano live show, w którym wykonają piosenkę bez playbacku.",
+   "tags": [
+    "finał",
+    "live show",
+    "koncert",
+    "bang"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Wieczne pomyłki w ubraniach",
+  "Dziś w klubie będzie bang"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 218,
+   "text": "Dziś w klubie będzie bang, ale bang będzie przez cały miesiąc."
+  },
+  {
+   "start_seconds": 193,
+   "text": "Cały dochód z koszulek idzie na dom dziecka."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "dgUPotbiD8w",
+ "title": "Mój Kalendarz - LS #216",
+ "date": "2011-12-26",
+ "duration": 381,
+ "summary": "Odcinek z drugiego dnia świąt, w którym prowadzący dedykują grupę montażyście Jureczkowi. Omawiają aplikację Mój Kalendarz na Facebooku i jej zbieranie danych, komentują reklamę e-papierosów z Olafem Lubaszenką i prostują spór o kolejki po PS3 i Xboxa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Drugi dzień świąt",
+   "summary_1_sentence": "Prowadzący witają widzów w drugi dzień świąt i żartują z czapki oraz pani Kasi pod pierzyną.",
+   "tags": [
+    "intro",
+    "święta",
+    "pani kasia"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "Grupa dla Jureczka",
+   "summary_1_sentence": "Grupa na Facebooku dedykowana montażyście Jurkowi, który narzuca w biurze swoją muzykę.",
+   "tags": [
+    "facebook",
+    "jureczko",
+    "muzyka",
+    "montaż"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Aplikacja Mój Kalendarz",
+   "summary_1_sentence": "Aplikacja przypominająca o urodzinach znajomych pobiera ogromną ilość danych użytkowników, co prowadzący komentują z niepokojem.",
+   "tags": [
+    "facebook",
+    "mój kalendarz",
+    "dane",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Olaf Lubaszenko i reklama e-papierosów",
+   "summary_1_sentence": "Prowadzący krytykują kiczowatą reklamę e-papierosów z hasłem, że palić trzeba umieć.",
+   "tags": [
+    "reklama",
+    "lubaszenko",
+    "e-papierosy",
+    "kicz"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Sprostowanie o PS3 i Xboxie",
+   "summary_1_sentence": "Widzowie proszą o wyjaśnienie wcześniejszych słów o kolejkach po PS3 i Xboxa, a prowadzący wymieniają Forzę 4 na gwiazdkę.",
+   "tags": [
+    "xbox",
+    "ps3",
+    "gry",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Jureczko",
+  "Olaf Lubaszenko",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Pani Kasia pod pierzyną",
+  "Xbox kontra PS3",
+  "Jureczko i jego muzyka w biurze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 212,
+   "text": "Palić to trzeba umieć."
+  }
+ ]
+}

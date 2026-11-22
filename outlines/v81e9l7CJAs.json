@@ -1,0 +1,92 @@
+{
+ "id": "v81e9l7CJAs",
+ "title": "MacGyver - LS #211",
+ "date": "2011-12-19",
+ "duration": 339,
+ "summary": "Odcinek zaczyna się żartami z głosu i grupą na Facebooku o panice po zgubieniu telefonu. Dalej są badania Uniwersytetu Wrocławskiego o zapachach, wspomnienia o MacGyverze i Stevenie Seagalu oraz mail o tym, dlaczego program jest w czwartki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Głos i dźwięki",
+   "summary_1_sentence": "Prowadzący żartują o głosie, strunach głosowych i naśladowaniu dźwięków.",
+   "tags": [
+    "intro",
+    "głos",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Grupa o panice po zgubieniu telefonu",
+   "summary_1_sentence": "Żarty o uczuciu paniki, gdy nie ma się telefonu w kieszeni, a potem okazuje się, że leży na stoliku.",
+   "tags": [
+    "telefon",
+    "facebook",
+    "panika",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Badania Uniwersytetu Wrocławskiego o zapachu",
+   "summary_1_sentence": "Naukowcy podzielili mężczyzn na typy i badali, jak oceniamy ludzi po zapachu, co prowadzący kwitują skeczem z rektorem.",
+   "tags": [
+    "uniwersytet wrocławski",
+    "zapach",
+    "badania",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "MacGyver",
+   "summary_1_sentence": "Wspomnienia o serialu MacGyver i zdjęcie aktora przy zepsutym aucie, które prowadzący komentują z ironią.",
+   "tags": [
+    "macgyver",
+    "serial",
+    "telewizja",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Steven Seagal",
+   "summary_1_sentence": "Żarty o minach Stevena Seagala i o wiadomości, że jego żona jest w czwartej ciąży.",
+   "tags": [
+    "steven seagal",
+    "filmy",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Dlaczego program jest w czwartki",
+   "summary_1_sentence": "Widz pyta o czwartkowe audycje, a prowadzący tłumaczą to tradycją króla Poniatowskiego i niechęcią do pracy w inne dni.",
+   "tags": [
+    "radio",
+    "czwartek",
+    "mail",
+    "tradycja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "MacGyver",
+  "Steven Seagal",
+  "król Stanisław August Poniatowski"
+ ],
+ "running_jokes": [
+  "Uniwersytet Wrocławski bada dziwne rzeczy",
+  "Fikcyjny rektor Zdzisław Zdzis",
+  "Tradycja czwartkowych obiadów króla Poniatowskiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 292,
+   "text": "Środa jest taka z dupy, bo to środek tygodnia."
+  }
+ ]
+}

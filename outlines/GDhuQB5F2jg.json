@@ -1,0 +1,138 @@
+{
+ "id": "GDhuQB5F2jg",
+ "title": "Janusz Palikot: \"Jestem niewinny\"",
+ "date": "2025-02-03",
+ "duration": 940,
+ "summary": "Odcinek zaczyna się od żartów o chorobie prowadzących i omówienia wyjścia Janusza Palikota z aresztu oraz jego opisu warunków w celi. Po zapowiedzi czwartkowego live'a z Just Join IT Włodek tłumaczy, czym jest chiński model DeepSeek R1, a prowadzący kłócą się o jego znaczenie dla branży AI.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Choroba prowadzących",
+   "summary_1_sentence": "Karol i Włodek porównują objawy, mierzą temperaturę i żartują o piciu w tygodniu.",
+   "tags": [
+    "choroba",
+    "gorączka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 85,
+   "title": "Janusz Palikot opuszcza areszt",
+   "summary_1_sentence": "Omawiają zarzuty o niekorzystne rozporządzanie mieniem, kaucję w wysokości dwóch milionów złotych i żartują o zbieraniu takiej kwoty.",
+   "tags": [
+    "palikot",
+    "areszt",
+    "kaucja",
+    "skarbiec"
+   ]
+  },
+  {
+   "start_seconds": 215,
+   "title": "Palikot o warunkach w areszcie",
+   "summary_1_sentence": "Oglądają wypowiedź Palikota o zimnej wodzie, celi z XIX wieku i wsparciu najbliższych oraz komentują ją z dystansem.",
+   "tags": [
+    "palikot",
+    "więzienie",
+    "warunki",
+    "wolność"
+   ]
+  },
+  {
+   "start_seconds": 401,
+   "title": "Zapowiedź live'a Just Join IT",
+   "summary_1_sentence": "Prowadzący zapraszają na czwartkowy live o pracy w IT z ekspertami i zapowiadają wydarzenie w siedzibie firmy na Marszałkowskiej.",
+   "tags": [
+    "just join it",
+    "live",
+    "it",
+    "praca",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Lokalny DeepSeek i modele destylowane",
+   "summary_1_sentence": "Włodek pyta Karola, czy uruchomił DeepSeek R1 lokalnie, i tłumaczy różnice między wersjami modelu.",
+   "tags": [
+    "deepseek",
+    "ai",
+    "ollama",
+    "modele",
+    "open source"
+   ]
+  },
+  {
+   "start_seconds": 608,
+   "title": "Demokratyzacja AI i koszt modelu",
+   "summary_1_sentence": "Karol tłumaczy, że chiński model o podobnych możliwościach kosztował około 6 mln dolarów i można go uruchomić na zwykłym komputerze.",
+   "tags": [
+    "deepseek",
+    "demokratyzacja ai",
+    "koszty",
+    "open source"
+   ]
+  },
+  {
+   "start_seconds": 738,
+   "title": "Czy DeepSeek skopiował OpenAI",
+   "summary_1_sentence": "Rozważają oskarżenie OpenAI o destylację i pytają, dlaczego amerykańskie firmy nie zrobiły tego taniej.",
+   "tags": [
+    "openai",
+    "destylacja",
+    "deepseek",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 790,
+   "title": "Stargate i chińska operacja psychologiczna",
+   "summary_1_sentence": "Prowadzący spekulują, czy spadek akcji Nvidii i projekt Stargate za 500 mld dolarów miały związek z premierą DeepSeeka.",
+   "tags": [
+    "stargate",
+    "trump",
+    "nvidia",
+    "giełda",
+    "geopolityka"
+   ]
+  },
+  {
+   "start_seconds": 842,
+   "title": "Prywatność i znaczenie DeepSeeka",
+   "summary_1_sentence": "Włodek i Karol spierają się, czy ważniejsza jest jakość modelu, czy to, co jego premiera mówi o potrzebie ogromnej mocy obliczeniowej.",
+   "tags": [
+    "prywatność",
+    "chiny",
+    "ai",
+    "spór"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Janusz Palikot",
+  "Jacek Sasin",
+  "Natasza",
+  "Petros Psyllos",
+  "Dawid Myśliwiec",
+  "Artur Kurasiński",
+  "Donald Trump"
+ ],
+ "running_jokes": [
+  "pomysły na zebranie milionowej kaucji od znajomych i rodziny",
+  "żarty o destylacie i rektyfikacie przy omawianiu modeli destylowanych",
+  "Sasin jako miara pieniędzy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 111,
+   "text": "Jeden Sasin, przypominam, to 70 baniek."
+  },
+  {
+   "start_seconds": 530,
+   "text": "Ja z Januszem Palikotem głównie połączyłem destylat i rektyfikat."
+  },
+  {
+   "start_seconds": 608,
+   "text": "To jest pewnego rodzaju taka demokratyzacja AI na świecie."
+  }
+ ]
+}

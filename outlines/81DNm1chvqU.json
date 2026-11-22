@@ -1,0 +1,140 @@
+{
+ "id": "81DNm1chvqU",
+ "title": "Instrukcja prania spodni i pościeli",
+ "date": "2026-06-02",
+ "duration": 1054,
+ "summary": "Włodek obchodzi 37. urodziny i opowiada o porannym Monsterze w pociągu, po czym Karol puszcza utwór z \"mango musztarda\". Główna część to maile widzów o tym, jak często prać dżinsy i pościel, zestawione z odpowiedziami Claude'a i badaniami, a na końcu prowadzący żartują o spowiedzi i zapowiadają odcinek z Olą.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Urodziny Włodka i Monster w pociągu",
+   "summary_1_sentence": "Włodek opowiada, że w pierwszej klasie zamówił za dużo jedzenia i wypił Monstera Strawberry Ultra Dreams.",
+   "tags": [
+    "urodziny",
+    "monster",
+    "pociąg",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 167,
+   "title": "Utwór z mango musztardą",
+   "summary_1_sentence": "Karol każe Włodkowi zamknąć oczy i puszcza utwór, który obaj komentują, a top komentarz pod teledyskiem rozśmiesza Karola.",
+   "tags": [
+    "muzyka",
+    "żart",
+    "mango musztarda",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 221,
+   "title": "Zapowiedź tematu o praniu",
+   "summary_1_sentence": "Karol tłumaczy, że po poprzednim odcinku o praniu jeansów dostał dużo maili, i zaczyna je czytać.",
+   "tags": [
+    "pranie",
+    "dżinsy",
+    "maile widzów",
+    "claude"
+   ]
+  },
+  {
+   "start_seconds": 274,
+   "title": "Studencka pościel w kratkę",
+   "summary_1_sentence": "Widz opisuje, jak przez całe studia nie prał jednego kompletu pościeli, a prowadzący wspominają własne dojazdy z brudnym praniem do domu.",
+   "tags": [
+    "pościel",
+    "studia",
+    "pranie",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 453,
+   "title": "Dżinsy w mailach i według Claude'a",
+   "summary_1_sentence": "Czytają o częstotliwości prania dżinsów oraz badaniu z Alberty, według którego nieprane spodnie po wielu miesiącach miały mało bakterii.",
+   "tags": [
+    "dżinsy",
+    "badania",
+    "claude",
+    "higiena"
+   ]
+  },
+  {
+   "start_seconds": 579,
+   "title": "Temperatura prania",
+   "summary_1_sentence": "Karol tłumaczy, że do wielu ubrań wystarczy zimna woda, co oszczędza pieniądze i mniej niszczy ubrania.",
+   "tags": [
+    "pranie",
+    "temperatura",
+    "oszczędność",
+    "poradnik"
+   ]
+  },
+  {
+   "start_seconds": 658,
+   "title": "Jak często prać pościel",
+   "summary_1_sentence": "Z wyjaśnień Claude'a wynika, że pościel należy zmieniać raz w tygodniu, bo gromadzi martwy naskórek i bakterie.",
+   "tags": [
+    "pościel",
+    "bakterie",
+    "zdrowie",
+    "standard"
+   ]
+  },
+  {
+   "start_seconds": 738,
+   "title": "Kolejne maile widzów",
+   "summary_1_sentence": "Czytają anegdoty o nieprzepranej pościeli byłego, o praniu spodni raz na dwa miesiące i o studenckim życiu Kacpra.",
+   "tags": [
+    "maile widzów",
+    "pranie",
+    "anegdoty",
+    "relacje"
+   ]
+  },
+  {
+   "start_seconds": 919,
+   "title": "Ola, Zielona Góra i grzech",
+   "summary_1_sentence": "Włodek zdradza, że był u Oli w Zielonej Górze, a po żarcie \"stul ryj\" Karol żartobliwie przekonuje go, że ma grzech.",
+   "tags": [
+    "ola",
+    "zielona góra",
+    "grzech",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Nina",
+  "Ola",
+  "Karolina",
+  "Magda",
+  "Gabriela",
+  "Kacper"
+ ],
+ "running_jokes": [
+  "Włodek, który zapomniał, że jest bogaty",
+  "67 i do pieca, mango musztarda",
+  "Cliffhanger z TikTokiem na jutro",
+  "Rodzice się nie kłócą, są tylko żarty",
+  "Uwaga montażowa, żeby Mati nie pokazywał danych widzów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 34,
+   "text": "Pan zapomniał, że pan jest bogaty."
+  },
+  {
+   "start_seconds": 710,
+   "text": "Wymaz z niepranej poszewki miał o 17000 więcej kolonii bakterii niż próbka z deski sedesowej."
+  },
+  {
+   "start_seconds": 1000,
+   "text": "Rodzice się nie kłócą. Są tylko żarty."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "3rK3-9BXxfc",
+ "title": "Te produkty podrożeją - LS #728",
+ "date": "2013-12-11",
+ "duration": 280,
+ "summary": "Odcinek zaczyna się od Włodka, który kupił Forda Fiestę, a potem prowadzący omawiają produkty, które mogą zdrożeć lub zniknąć: czekoladę, boczek, hel, tekilę, wino i ser kozi. Pojawia się też żart o spiskowych teoriach i apel do widzów o protest przeciwko opłatom za oglądanie Polimatów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowy samochód Włodka",
+   "summary_1_sentence": "Włodek kupił Fiestę po nieudanej historii z Seicento i naprawia silnik.",
+   "tags": [
+    "samochód",
+    "ford fiesta",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Czekolada i boczek",
+   "summary_1_sentence": "Czekolada może zdrożeć przez wyższe płace w Afryce, a boczek przez spadek podaży wieprzowiny.",
+   "tags": [
+    "czekolada",
+    "boczek",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Spiskowe teorie i NWO",
+   "summary_1_sentence": "Żartobliwa parodia spiskowych teorii o kontroli świata i pozdrowienia dla widzów o New World Order.",
+   "tags": [
+    "spisek",
+    "nwo",
+    "satyra"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Hel zdrożeje 10 000 razy",
+   "summary_1_sentence": "Rozmowa o sprzedaży amerykańskiej rezerwy helu i skutkach dla baloników.",
+   "tags": [
+    "hel",
+    "balony",
+    "usa",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Sardynki, tekila i wino",
+   "summary_1_sentence": "Dyskusja o produktach zagrożonych brakiem, w tym agawie, sardynkach i winie.",
+   "tags": [
+    "tekila",
+    "wino",
+    "sardynki",
+    "agawa"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Ser kozi i opłaty na YouTube",
+   "summary_1_sentence": "Ser kozi może zdrożeć po epidemii gorączki Q, a widzów proszą o protest przeciw płatnym odcinkom Polimatów.",
+   "tags": [
+    "ser kozi",
+    "polimaty",
+    "youtube",
+    "protest"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski"
+ ],
+ "running_jokes": [
+  "Włodek i jego auto po wypadku",
+  "Hel za 300 zł za balonik"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 128,
+   "text": "Mamo, kup mi ten balonik z myszką Miki. Patrz, jak on wisi."
+  },
+  {
+   "start_seconds": 233,
+   "text": "Jeśli wspólnie zaatakujemy facebook.com/polimaty i napiszemy, że nie chcemy opłat, Radek się opanuje."
+  }
+ ]
+}

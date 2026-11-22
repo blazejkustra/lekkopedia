@@ -1,0 +1,148 @@
+{
+ "id": "-5DKA2oai8w",
+ "title": "Radio Kraków zwalnia ludzi i zatrudnia AI",
+ "date": "2024-10-28",
+ "duration": 858,
+ "summary": "Prowadzący omawiają aferę wokół Radia Kraków (Off Radio Kraków), które zwolniło dziennikarzy i zapowiedziało wirtualnych prowadzących wygenerowanych przez AI, a także sztuczny wywiad z Wisławą Szymborską. Dyskutują, czy AI może zastąpić pracowników i czy potrzebne są regulacje. Na koniec mówią o zastąpieniu głosu Jarka w Google Maps, o AI zarabiającym na memach i kryptowalucie oraz o wygranej Justyny w programie Siły Specjalne.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Niewyspany po zmianie czasu",
+   "summary_1_sentence": "Włodek żartuje o zmianie czasu i o telefonie, który przestawia się sam.",
+   "tags": [
+    "zmiana czasu",
+    "apple watch",
+    "żarty",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 65,
+   "title": "Radio Kraków zwalnia ludzi i zatrudnia AI",
+   "summary_1_sentence": "Off Radio Kraków zwolniło dziennikarzy i zapowiedziało wirtualnych prowadzących, którzy nie istnieją.",
+   "tags": [
+    "radio kraków",
+    "ai",
+    "zwolnienia",
+    "media",
+    "afera"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Sztuczny wywiad z Szymborską",
+   "summary_1_sentence": "Stacja opublikowała wywiad z wygenerowanym głosem zmarłej noblistki, co prowadzący uznają za mocno kontrowersyjne.",
+   "tags": [
+    "szymborska",
+    "deepfake",
+    "ai",
+    "wywiad",
+    "etyka"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Czy AI zastąpi dziennikarzy i czy trzeba to regulować",
+   "summary_1_sentence": "Włodek i Karol spierają się o to, czy zastępowalność przez AI mówi coś o pracy i czy można to zatrzymać regulacjami.",
+   "tags": [
+    "ai",
+    "rynek pracy",
+    "regulacje",
+    "prasa drukarska",
+    "call center"
+   ]
+  },
+  {
+   "start_seconds": 388,
+   "title": "Reklamowanie fałszywego wywiadu i zwolnienia",
+   "summary_1_sentence": "Prowadzący krytykują reklamowanie wywiadu ze zmarłą poetką i podkreślają zbieżność zwolnień z uruchomieniem AI.",
+   "tags": [
+    "szymborska",
+    "reklama",
+    "zwolnienia",
+    "fejk",
+    "dziennikarze"
+   ]
+  },
+  {
+   "start_seconds": 445,
+   "title": "Tłumaczenia szefa Radia Kraków",
+   "summary_1_sentence": "Redaktor naczelny Marcin Pulit tłumaczy decyzje brakiem funduszy i wzrostem słuchalności, a prowadzący nie dają się przekonać.",
+   "tags": [
+    "marcin pulit",
+    "słuchalność",
+    "off radio kraków",
+    "tłumaczenia",
+    "piłsudski"
+   ]
+  },
+  {
+   "start_seconds": 601,
+   "title": "Google Maps żegna głos Jarka",
+   "summary_1_sentence": "Google zastąpiło sztuczną inteligencją polski głos w mapach, a Jarek Juszkiewicz nagrał pożegnalny film.",
+   "tags": [
+    "google maps",
+    "jarek juszkiewicz",
+    "ai",
+    "lektor",
+    "nostalgia"
+   ]
+  },
+  {
+   "start_seconds": 681,
+   "title": "AI, które zarabia na memach i kryptowalucie",
+   "summary_1_sentence": "Karol opowiada o modelu językowym, który sam wymyśla memy na Twitterze, wypuścił własną monetę i zebrał ponad milion dolarów.",
+   "tags": [
+    "ai",
+    "memecoin",
+    "krypto",
+    "twitter",
+    "llm"
+   ]
+  },
+  {
+   "start_seconds": 776,
+   "title": "Justyna wygrywa Siły Specjalne",
+   "summary_1_sentence": "Prowadzący gratulują Justynie, szwagierce Karola, zwycięstwa w programie Siły Specjalne Polska.",
+   "tags": [
+    "siły specjalne",
+    "justyna",
+    "telewizja",
+    "rodzina",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz Demski",
+  "Wisława Szymborska",
+  "Michał Rusinek",
+  "Marcin Pulit",
+  "Józef Piłsudski",
+  "Stanisław Lem",
+  "Jarek Juszkiewicz",
+  "Justyna",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Narzekanie na niewyspanie po zmianie czasu",
+  "Kpiny z wirtualnych prowadzących, którzy nie istnieją",
+  "Włodek: Maciek chce iść do domu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 311,
+   "text": "Jeśli AI jest w stanie cię zastąpić, to co to mówi o twojej pracy?"
+  },
+  {
+   "start_seconds": 388,
+   "text": "Nie można tak reklamować audycji, kiedy Wisława Szymborska zmarła 15 lat temu."
+  },
+  {
+   "start_seconds": 601,
+   "text": "Dziękuję wam za miliony kilometrów, które przejechaliśmy razem."
+  }
+ ]
+}

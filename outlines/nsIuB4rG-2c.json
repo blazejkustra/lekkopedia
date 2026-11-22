@@ -1,0 +1,140 @@
+{
+ "id": "nsIuB4rG-2c",
+ "title": "Olga Tokarczuk o AI",
+ "date": "2026-05-26",
+ "duration": 958,
+ "summary": "Odcinek zaczyna się od Realu Madryt, Mourinho i Lewandowskiego, a potem przechodzi do tematu sztucznej inteligencji. Prowadzący omawiają felieton Richarda Dawkinsa o świadomości AI i słowa Olgi Tokarczuk o używaniu AI przy pisaniu. Dotykają też Remigiusza Mroza i starego wywiadu z noblistką, w którym mówiła, że literatura nie jest dla idiotów.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Real Madryt, Mourinho i Lewandowski",
+   "summary_1_sentence": "Włodek pokazuje koszulkę Realu i komentuje powrót Mourinho oraz możliwy transfer Lewandowskiego do Al Hilal.",
+   "tags": [
+    "piłka",
+    "real madryt",
+    "mourinho",
+    "lewandowski"
+   ]
+  },
+  {
+   "start_seconds": 87,
+   "title": "Starsi i nowe technologie",
+   "summary_1_sentence": "Wstęp o osobach znanych, które odstają od młodszych pokoleń w korzystaniu z AI, z Richardem Dawkinsem w roli głównej.",
+   "tags": [
+    "ai",
+    "dawkins",
+    "wiek",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Świadomość AI i zwierząt",
+   "summary_1_sentence": "Dyskusja o tym, czy LLM mogą być świadome, i czy zwierzęta są samoświadome.",
+   "tags": [
+    "świadomość",
+    "llm",
+    "zwierzęta",
+    "filozofia"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Syndrom noblisty",
+   "summary_1_sentence": "Autorytet w jednej dziedzinie zaczyna wypowiadać się na każdy temat, także poza swoją specjalizacją.",
+   "tags": [
+    "noblista",
+    "autorytet",
+    "dawkins",
+    "komentarz"
+   ]
+  },
+  {
+   "start_seconds": 376,
+   "title": "Olga Tokarczuk i AI",
+   "summary_1_sentence": "Prowadzący analizują wypowiedź noblistki z Impactu o używaniu AI, między innymi do podpowiedzi piosenek na dancing w książce.",
+   "tags": [
+    "tokarczuk",
+    "ai",
+    "impact",
+    "literatura"
+   ]
+  },
+  {
+   "start_seconds": 562,
+   "title": "Remigiusz Mróz",
+   "summary_1_sentence": "Żartobliwa analiza płodności pisarskiej Mroza i plotek o ghostwriterach.",
+   "tags": [
+    "mróz",
+    "pisarz",
+    "ghostwriterzy",
+    "książki"
+   ]
+  },
+  {
+   "start_seconds": 638,
+   "title": "Literatura nie jest dla idiotów",
+   "summary_1_sentence": "Odtwarzają stary wywiad Tokarczuk i zastanawiają się, jak kompetencje czytelnicze mają się rozwijać.",
+   "tags": [
+    "tokarczuk",
+    "wywiad",
+    "czytelnicy",
+    "elitarność"
+   ]
+  },
+  {
+   "start_seconds": 821,
+   "title": "Dragan i AI w twórczości",
+   "summary_1_sentence": "Wpis Andrzeja Dragana skłania do zastanowienia się, czym różni się korzystanie z AI w nauce od korzystania w sztuce.",
+   "tags": [
+    "dragan",
+    "ai",
+    "kreatywność",
+    "nobel"
+   ]
+  },
+  {
+   "start_seconds": 926,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Pożegnanie i żarty o prośbie o rozwinięcie myśli.",
+   "tags": [
+    "zakończenie",
+    "patroni",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jose Mourinho",
+  "Robert Lewandowski",
+  "Olga Tokarczuk",
+  "Richard Dawkins",
+  "Jordan Peterson",
+  "Sławomir Sierakowski",
+  "Patryk Gałązka",
+  "Remigiusz Mróz",
+  "Andrzej Dragan"
+ ],
+ "running_jokes": [
+  "Kochany, rozwiń tę myśl",
+  "Za duże pieniądze można kupić 10 kg karpia",
+  "Trudne się wylosowało",
+  "Jeden rabin powie tak, a inny powie nie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 61,
+   "text": "Poznaje się dorosłych ludzi po tym, że dowożą to, do czego się zobowiązują."
+  },
+  {
+   "start_seconds": 613,
+   "text": "Liczba jego publikacji wzrasta jak awaryjność BMW po przekroczeniu 200 000 km."
+  },
+  {
+   "start_seconds": 717,
+   "text": "Literatura nie jest dla idiotów."
+  }
+ ]
+}

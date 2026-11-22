@@ -1,0 +1,106 @@
+{
+ "id": "ekXjnXFsehI",
+ "title": "Aplikacja na Androida! - LS #411",
+ "date": "2012-09-24",
+ "duration": 480,
+ "summary": "Odcinek świętujący pojawienie się aplikacji programu na Androida w Google Play. Prowadzący porównują zarobki prezydentów i premierów (z Urugwajem José Mujiki jako przykładem), rozmawiają o snach, perfumach Lady Gagi i planują 500. odcinek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Aplikacja na Androida",
+   "summary_1_sentence": "Zapowiedź aplikacji programu w Google Play i prośba, żeby nie dawać jednej gwiazdki przy problemach.",
+   "tags": [
+    "android",
+    "aplikacja",
+    "google play",
+    "maciej"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Wesele i oczepiny",
+   "summary_1_sentence": "Karol opowiada o weselu i łapaniu bukietu.",
+   "tags": [
+    "wesele",
+    "oczepiny",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Ile zarabia prezydent",
+   "summary_1_sentence": "Porównanie pensji polskiego prezydenta i premiera oraz zabawa w rządowy dialog.",
+   "tags": [
+    "zarobki",
+    "komorowski",
+    "tusk",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Prezydent Urugwaju",
+   "summary_1_sentence": "Opowieść o prezydencie Urugwaju, który oddaje większość pensji i mieszka na farmie.",
+   "tags": [
+    "urugwaj",
+    "mujica",
+    "prezydent",
+    "pensja"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Sny i pozycje do spania",
+   "summary_1_sentence": "Losowy fakt o snach osób śpiących na brzuchu i rozmowa o snach o spadaniu.",
+   "tags": [
+    "sny",
+    "spanie",
+    "random",
+    "psychologia"
+   ]
+  },
+  {
+   "start_seconds": 341,
+   "title": "Perfumy Lady Gagi",
+   "summary_1_sentence": "Wątek o szybko sprzedających się perfumach Lady Gagi produkowanych przez tanią firmę.",
+   "tags": [
+    "lady gaga",
+    "perfumy",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 419,
+   "title": "Plany na 500. odcinek",
+   "summary_1_sentence": "Planują gwiazdy i muzyków na jubileuszowy odcinek.",
+   "tags": [
+    "500 odcinek",
+    "plany",
+    "jubileusz",
+    "goście"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Bronisław Komorowski",
+  "Donald Tusk",
+  "José Mujica",
+  "Lady Gaga",
+  "Łukasz Jakubiak",
+  "Kuba Badach",
+  "Ryszard Rynkowski"
+ ],
+ "running_jokes": [
+  "Rich Kids of Instagram",
+  "losowy fakt na dziś",
+  "żarty o wodzie za 15 zł"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 184,
+   "text": "Prezydent Urugwaju mieszka na farmie i mu to nie przeszkadza w ogóle."
+  }
+ ]
+}

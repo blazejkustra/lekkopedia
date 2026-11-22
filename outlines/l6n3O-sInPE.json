@@ -1,0 +1,125 @@
+{
+ "id": "l6n3O-sInPE",
+ "title": "Kupił Karolowi Życzenia w TV Trwam - Lekko Stronniczy 1912",
+ "date": "2023-01-31",
+ "duration": 952,
+ "summary": "Karol i Włodek zaczynają od kombuchy kupionej przez Jurka, wracają do ulubionych tekstów z Fame MMA i omawiają zamówione życzenia w TV Trwam na 12 lutego. Potem rozmawiają o pracy kenijskich moderatorów szkolących ChatGPT, o sztucznej inteligencji w medycynie, a na koniec o robotach dowożących jedzenie w Tallinie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kombucha od Jurka",
+   "summary_1_sentence": "Karol opowiada o kombuchy, którą dostał od Jurka, i o tym, że zaskakująco dobrze smakuje.",
+   "tags": [
+    "kombucha",
+    "napoje",
+    "jurek",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Ulubiony tekst z Fame MMA i La Luna",
+   "summary_1_sentence": "Prowadzący wspominają aferę z peruczkami La Luny, przeróbkami zdjęć celebrytek i tekstem o Kylie Jenner.",
+   "tags": [
+    "fame mma",
+    "la luna",
+    "internet",
+    "afera",
+    "memy"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Życzenia w TV Trwam",
+   "summary_1_sentence": "Ustalają, że życzenia dla Karola zostaną odczytane 12 lutego o 16:10 w Koncercie Życzeń i redagują ich treść.",
+   "tags": [
+    "tv trwam",
+    "koncert życzeń",
+    "życzenia",
+    "urodziny"
+   ]
+  },
+  {
+   "start_seconds": 428,
+   "title": "ChatGPT i praca Kenijczyków",
+   "summary_1_sentence": "Omawiają informację, że model był szkolony przez pracowników z Kenii za około dwa dolary za godzinę, oglądających drastyczne treści.",
+   "tags": [
+    "chatgpt",
+    "openai",
+    "kenia",
+    "etyka",
+    "moderacja"
+   ]
+  },
+  {
+   "start_seconds": 587,
+   "title": "Sztuczna inteligencja w medycynie",
+   "summary_1_sentence": "Zastanawiają się, czy półautomatyczny system mógłby wspierać lekarzy, i przywołują scentralizowane dane medyczne w Izraelu.",
+   "tags": [
+    "ai",
+    "medycyna",
+    "izrael",
+    "dane medyczne"
+   ]
+  },
+  {
+   "start_seconds": 691,
+   "title": "Anegdota o wizycie u lekarza",
+   "summary_1_sentence": "Rozmowa schodzi na żartobliwą opowieść o sprawdzaniu znamion i NFZ.",
+   "tags": [
+    "lekarz",
+    "nfz",
+    "anegdota",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 800,
+   "title": "Roboty dowożące jedzenie w Tallinie",
+   "summary_1_sentence": "Czytają relację o autonomicznych robotach rozwożących jedzenie po Tallinie i o próbie zablokowania takiego robota.",
+   "tags": [
+    "tallin",
+    "roboty",
+    "technologia",
+    "estonia"
+   ]
+  },
+  {
+   "start_seconds": 907,
+   "title": "Cyfrowe przystanki i zakończenie",
+   "summary_1_sentence": "Krótko o multimedialnych przystankach z ładowarkami USB i mapą autobusów, po czym odcinek się kończy.",
+   "tags": [
+    "przystanki",
+    "komunikacja",
+    "technologia",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jurek",
+  "La Luna",
+  "Sylwester Wardęga",
+  "Kylie Jenner",
+  "David Beckham",
+  "Szymon",
+  "Wódeczek"
+ ],
+ "running_jokes": [
+  "Koncert Życzeń w TV Trwam i życzenia dla Karola",
+  "Kylie Jenner oryginalnie taka, jaka jest na zdjęciu",
+  "Save the date: 12 lutego, 16:10"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 186,
+   "text": "Kylie jest u mnie oryginalnie taka, jaka jest na zdjęciu."
+  },
+  {
+   "start_seconds": 373,
+   "text": "Podsumowując po prostu: jesteś super, nigdy się nie zmieniaj."
+  }
+ ]
+}

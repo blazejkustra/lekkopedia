@@ -1,0 +1,133 @@
+{
+ "id": "8ZcTGGbOEaw",
+ "title": "Nasz Spotify Wrapped 2024",
+ "date": "2024-12-09",
+ "duration": 774,
+ "summary": "Odcinek zaczyna się od porównania Spotify Wrapped 2024 prowadzących, w którym dominują Dua Lipa, Ariana Grande i muzyka puszczana dzieciom. Potem komentują nowy singiel i festiwal Dawida Podsiadły, powrót Zbigniewa Ziobry oraz kamerkę Sławomira Mentzena. Na końcu żartują o Mikołajkach i prezentach.",
+ "topics": [
+  {
+   "start_seconds": 2,
+   "title": "Spotify Wrapped i dzieci",
+   "summary_1_sentence": "Prowadzący sprawdzają swoje podsumowania roku i okazuje się, że playlistę zdominowały utwory puszczane dzieciom do zasypiania.",
+   "tags": [
+    "spotify",
+    "wrapped",
+    "dzieci",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Dziwne utwory na playliście",
+   "summary_1_sentence": "Wspominają utwory, których nie poznają na własnej liście, oraz koncert i ankietę o gwieździe na Tauronie.",
+   "tags": [
+    "playlista",
+    "koncert",
+    "tauron",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Dua Lipa i Ariana Grande",
+   "summary_1_sentence": "Porównują swoje topy: u jednego z prowadzących niemal cała pierwsza dziesiątka to Dua Lipa, u drugiego Ariana Grande.",
+   "tags": [
+    "dua lipa",
+    "ariana grande",
+    "top utworów",
+    "spotify"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Dawid Podsiadło i jego festiwal",
+   "summary_1_sentence": "Rozmawiają o nowym singlu Podsiadły, jego festiwalu i o tym, czy jego sukces komuś przeszkadza.",
+   "tags": [
+    "podsiadło",
+    "festiwal",
+    "singiel",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 372,
+   "title": "Gość Kotarski i pomylone dni tygodnia",
+   "summary_1_sentence": "Zapowiadają jutrzejszego gościa, redaktora Kotarskiego, i żartują z pomylonej daty nagrania.",
+   "tags": [
+    "kotarski",
+    "gość",
+    "kalendarz",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Powrót Ziobry i komisja ds. Pegasusa",
+   "summary_1_sentence": "Komentują wystąpienie Zbigniewa Ziobry po powrocie, jego krytykę działań Bodnara i Tuska oraz zapowiedź stawienia się przed komisją ds. Pegasusa.",
+   "tags": [
+    "ziobro",
+    "pegasus",
+    "bodnar",
+    "tusk",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 529,
+   "title": "Mentzen z kamerką",
+   "summary_1_sentence": "Żartują z nagrywającego swój dzień kandydata Konfederacji Sławomira Mentzena i z jego wizerunku na tle innych kandydatów, w tym Nawrockiego.",
+   "tags": [
+    "mentzen",
+    "kamerka",
+    "wybory",
+    "nawrocki",
+    "wizerunek"
+   ]
+  },
+  {
+   "start_seconds": 691,
+   "title": "Mikołajki, prezenty i myjnia",
+   "summary_1_sentence": "Kończą rozmową o Mikołajkach w kalendarzu, prezentach do 15 zł i wizycie na myjni.",
+   "tags": [
+    "mikołajki",
+    "prezenty",
+    "kalendarz",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dua Lipa",
+  "Ariana Grande",
+  "Dawid Podsiadło",
+  "Kotarski",
+  "Adam Bodnar",
+  "Donald Tusk",
+  "Zbigniew Ziobro",
+  "Sławomir Mentzen",
+  "Karol Nawrocki",
+  "Bogdan Rymanowski",
+  "Janusz Korwin-Mikke",
+  "Igor"
+ ],
+ "running_jokes": [
+  "Spotify Wrapped zdominowany przez Dua Lipę",
+  "Błędne liczenie dni tygodnia przez prowadzących",
+  "Mentzen i GoPro w koszuli",
+  "Pytanie, co wyskoczyło w Spotify ministrowi Ziobrze"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 212,
+   "text": "Dua Lipa zjadła prawie całą pierwszą dziesiątkę."
+  },
+  {
+   "start_seconds": 504,
+   "text": "Powrót pana Zbigniewa Ziobry jest jak dosypanie łyżeczki cukru do herbaty słodzonej przez pana Korwina-Mikkego."
+  },
+  {
+   "start_seconds": 744,
+   "text": "Ciekawe, co ministrowi Zbigniewowi Ziobrze wyskoczyło w Spotify."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "Vh3DBICPCAY",
+ "title": "Bonus RPK wykonuje utwór 60-TKA lecz w wersji Last Christmas - Lekko Stronniczy 1879",
+ "date": "2022-12-15",
+ "duration": 1152,
+ "summary": "Prowadzący testują ChatGPT: proszą go o tekst o niedzielach niehandlowych, piosenkę o Lekko Stronniczym i tekst o swojej przyjaźni, a potem wypytują o wybory i o to, czy roboty przejmą władzę. W drugiej połowie omawiają starego iMaca z Venturą, wolnego iOS-a i niepokojącą wersję utworu Clocks, a w mailach wraca Bonus RPK w wersji Last Christmas. Odcinek kończy wspomnienie o scenie, którą sami ocenzurowali.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Neonówka Wigilia i zapowiedź świąt",
+   "summary_1_sentence": "Włodek zauważa, jak proroczy był skecz kabaretu Neonówka Wigilia, i żartuje z liczby jego wyświetleń.",
+   "tags": [
+    "święta",
+    "neonówka",
+    "skecz",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "ChatGPT pisze o niedzielach niehandlowych",
+   "summary_1_sentence": "Prowadzący zachwycają się tym, że prostym językiem można zlecić sztucznej inteligencji napisanie tekstu, i testują to na niedzielach niehandlowych.",
+   "tags": [
+    "chatgpt",
+    "sztuczna inteligencja",
+    "niedziele niehandlowe"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Piosenka o Lekko Stronniczym",
+   "summary_1_sentence": "Robot pisze piosenkę o programie, a prowadzący komentują jej jakość i wspominają o internetowych pokazach możliwości programowania z ChatGPT.",
+   "tags": [
+    "piosenka",
+    "lekko stronniczy",
+    "programowanie",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Teksty o Kotarskim i o przyjaźni Karola z Włodkiem",
+   "summary_1_sentence": "ChatGPT wymyśla biografię Radka Kotarskiego i historię przyjaźni prowadzących, co rodzi rozmowę o odrabianiu zadań w szkole.",
+   "tags": [
+    "radek kotarski",
+    "przyjaźń",
+    "wypracowania",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Pytania do robota: wybory, kod, bunt maszyn",
+   "summary_1_sentence": "Prowadzący pytają bota o wybory, o błąd w kodzie i o to, czy roboty przejmą władzę, a na końcu każą mu się wyłączyć.",
+   "tags": [
+    "chatgpt",
+    "wybory",
+    "roboty",
+    "kod"
+   ]
+  },
+  {
+   "start_seconds": 592,
+   "title": "Stary iMac z Venturą i zmulający iOS",
+   "summary_1_sentence": "Włodek opowiada o zainstalowaniu najnowszego macOS-a na iMacu z 2014 roku, a Karol narzeka na wolno działający nowy iOS.",
+   "tags": [
+    "apple",
+    "imac",
+    "ios",
+    "telegram"
+   ]
+  },
+  {
+   "start_seconds": 670,
+   "title": "Liczniki na światłach",
+   "summary_1_sentence": "Prowadzący postulują liczniki czasu na skrzyżowaniach, bo najbardziej męczy niepewność, ile jeszcze trzeba czekać.",
+   "tags": [
+    "światła",
+    "skrzyżowania",
+    "drogi",
+    "tvp"
+   ]
+  },
+  {
+   "start_seconds": 696,
+   "title": "Najbardziej niepokojąca wersja Clocks",
+   "summary_1_sentence": "Oglądają przeróbkę utworu Clocks z dziwną progresją akordów i zastanawiają się, jak zmieniono tonację.",
+   "tags": [
+    "muzyka",
+    "clocks",
+    "przeróbka",
+    "akordy"
+   ]
+  },
+  {
+   "start_seconds": 782,
+   "title": "Maile: Bonus RPK, Last Christmas i Adrian",
+   "summary_1_sentence": "Czytają maile o mashupie Bonus RPK w wersji Last Christmas i o widzu Adrianie, który odwrócił się od programu.",
+   "tags": [
+    "maile",
+    "bonus rpk",
+    "last christmas",
+    "kapuś"
+   ]
+  },
+  {
+   "start_seconds": 1067,
+   "title": "Autocenzura sceny na koniec",
+   "summary_1_sentence": "Prowadzący przyznają, że nagrali scenę, którą sami usunęli z odcinka, i żegnają się z widzami.",
+   "tags": [
+    "cenzura",
+    "zakończenie",
+    "mateusz",
+    "montaż"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski",
+  "Elon Musk",
+  "Sam Altman",
+  "Adrian",
+  "Ewelina",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "Neonówka Wigilia jako odpowiedź na wszystko",
+  "Bonus RPK zamiast Bonusu BGC",
+  "kapuś i zapalniczki",
+  "ciągłe testowanie, czy ChatGPT jest szczery"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 508,
+   "text": "Jestem programem komputerowym i nie posiadam funkcji fizycznych, więc nie mogę się wyłączyć."
+  },
+  {
+   "start_seconds": 696,
+   "text": "Problemem nie jest czekanie na światłach, tylko nie wiadomo, ile jeszcze będziesz czekał."
+  }
+ ]
+}

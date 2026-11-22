@@ -1,0 +1,108 @@
+{
+ "id": "ocR5JpLntmo",
+ "title": "Nowy Ład? Znamy szczegóły. Będziemy na siebie donosić - Lekko Stronniczy 1424",
+ "date": "2021-03-18",
+ "duration": 1430,
+ "summary": "Odcinek zaczyna się od zachęty do rejestracji w bazie dawców szpiku DKMS, potem prowadzący komentują historię o jednej gwiazdce wystawionej dostawcy po zamówieniu z McDonalda. Dalej omawiają pierwsze doniesienia o Nowym Ładzie, w tym uprawnienia ZUS do pytania sąsiadów, oraz nagranie policyjnej interwencji.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "DKMS i zostanie dawcą",
+   "summary_1_sentence": "Prowadzący zachęcają do zamówienia pakietu na dkms.pl i zapisania się do bazy dawców szpiku.",
+   "tags": [
+    "dkms",
+    "szpik",
+    "akcja",
+    "imponderabilia"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Podsiadło i bluzy",
+   "summary_1_sentence": "Żarty o oglądalności i Dawidzie Podsiadle oraz o tym, że Włodek i Karol mają takie same bluzy w różnych kolorach.",
+   "tags": [
+    "podsiadło",
+    "oglądalność",
+    "bluzy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Telefon w sprawie zamówienia z McDonalda",
+   "summary_1_sentence": "Rozmowa z konsultantem po zgłoszeniu problemu z zamówieniem i darmową dostawą oraz komentarze o jednej gwiazdce.",
+   "tags": [
+    "mcdonalds",
+    "dostawa",
+    "gwiazdka",
+    "rozmowa"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Nowy Ład i ZUS",
+   "summary_1_sentence": "Omówienie wstępnych informacji o Nowym Ładzie i pomysłu, by ZUS mógł pytać sąsiadów o zwolnienia lekarskie.",
+   "tags": [
+    "nowy ład",
+    "zus",
+    "donosicielstwo",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 1003,
+   "title": "Live z Paradise",
+   "summary_1_sentence": "Zapowiedź 24-godzinnego livestreamu związanego z Hotel Paradise i wiadomości od widzów o serialu.",
+   "tags": [
+    "hotel paradise",
+    "live",
+    "zapowiedź",
+    "maurycy"
+   ]
+  },
+  {
+   "start_seconds": 1107,
+   "title": "Nagranie z interwencji policji",
+   "summary_1_sentence": "Oglądają nagranie z kamerki samochodowej, na którym policjant strzela do uciekającego auta.",
+   "tags": [
+    "policja",
+    "nagranie",
+    "strzelanina",
+    "kamerka"
+   ]
+  },
+  {
+   "start_seconds": 1400,
+   "title": "Zakończenie z lekcją",
+   "summary_1_sentence": "Ironiczna puenta o docenianiu pracy dostawców i pożegnanie.",
+   "tags": [
+    "zakończenie",
+    "dostawcy",
+    "ironia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Janusz Korwin-Mikke",
+  "Dawid Podsiadło",
+  "Kuba Wojewódzki",
+  "Maurycy"
+ ],
+ "running_jokes": [
+  "jedna gwiazdka za brak kodu na dostawę",
+  "Dawid Podsiadło jako rywal",
+  "konfident plus"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 741,
+   "text": "Teraz będzie problem: konfident plus."
+  },
+  {
+   "start_seconds": 1400,
+   "text": "Nie możesz wystawiać jednej gwiazdki na pięć tylko dlatego, że jesteś głodny."
+  }
+ ]
+}

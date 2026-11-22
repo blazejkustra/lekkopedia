@@ -1,0 +1,125 @@
+{
+ "id": "xLscYcuM-io",
+ "title": "Spisek Azbestowy",
+ "date": "2024-07-17",
+ "duration": 841,
+ "summary": "Środowy odcinek z magazynu Morele: najpierw o markach własnych sklepu i wspomnienia Karola o netpunktach. Potem prowadzący żartują z „spisku azbestowego” w powiecie nowosądeckim, rozmawiają o grze Thorgal i o House Flipperze, a na końcu porównują Claude'a z ChatGPT na podstawie maila widza.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Magazyn i marki własne Morele",
+   "summary_1_sentence": "Prowadzący pokazują magazyn, fotele gamingowe i wymieniają marki należące do Morele.",
+   "tags": [
+    "morele",
+    "magazyn",
+    "marki własne",
+    "sens7"
+   ]
+  },
+  {
+   "start_seconds": 113,
+   "title": "Netpunkty i początki Morele",
+   "summary_1_sentence": "Karol wspomina netpunkty w Krakowie i zamawianie komponentów do komputera.",
+   "tags": [
+    "netpunkty",
+    "kraków",
+    "wspomnienia",
+    "komputery"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Gra Thorgal",
+   "summary_1_sentence": "Rozmowa o grze na podstawie komiksu Thorgal i o tym, jak prowadzący czytali komiksy.",
+   "tags": [
+    "thorgal",
+    "gra",
+    "komiks",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Spisek azbestowy",
+   "summary_1_sentence": "Żartobliwa teoria spiskowa o bezpłatnym usuwaniu azbestu w powiecie nowosądeckim i planach zbierania azbestu.",
+   "tags": [
+    "azbest",
+    "nowy sącz",
+    "spisek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 458,
+   "title": "Azbestowy parking na Błoniach",
+   "summary_1_sentence": "Prowadzący wymyślają azbestowy parking wielopoziomowy na krakowskich Błoniach.",
+   "tags": [
+    "błonia",
+    "parking",
+    "kraków",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 485,
+   "title": "Beton w Chinach",
+   "summary_1_sentence": "Oglądają materiał o dzieciach w Chinach, które pracują z betonem, i żartują z przedszkolnej zabawy.",
+   "tags": [
+    "chiny",
+    "beton",
+    "dzieci",
+    "materiał"
+   ]
+  },
+  {
+   "start_seconds": 538,
+   "title": "House Flipper",
+   "summary_1_sentence": "Rozmowa o grze House Flipper i o tym, czym różni się flipper od inwestora.",
+   "tags": [
+    "house flipper",
+    "gra",
+    "mieszkania",
+    "flipperzy"
+   ]
+  },
+  {
+   "start_seconds": 616,
+   "title": "Claude kontra ChatGPT",
+   "summary_1_sentence": "Karol pokazuje Claude'a, a potem czytają mail widza Marcela z porównaniem rzetelności obu modeli.",
+   "tags": [
+    "claude",
+    "chatgpt",
+    "ai",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jureczek",
+  "Kazimierz Wielki",
+  "Emil (widz)",
+  "Marcel (widz)"
+ ],
+ "running_jokes": [
+  "Azbest jako najlepszy materiał w historii ludzkości",
+  "Rząd światowy i jaszczury",
+  "Sprzedaż słomy",
+  "Flipper jako zawód wyższy niż youtuber"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 352,
+   "text": "Azbest to najlepszy materiał, jaki powstał w historii ludzkości."
+  },
+  {
+   "start_seconds": 590,
+   "text": "Król Kazimierz Wielki był pierwszym flipperem."
+  },
+  {
+   "start_seconds": 776,
+   "text": "Jak były drukowane encyklopedie, to były w nich błędy."
+  }
+ ]
+}

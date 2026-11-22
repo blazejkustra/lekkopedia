@@ -1,0 +1,86 @@
+{
+ "id": "tOhaDEL5uZo",
+ "title": "Wróciliśmy do siebie - Lekko Stronniczy #1226",
+ "date": "2020-06-15",
+ "duration": 676,
+ "summary": "Odcinek o testach na koronawirusa, kibicowaniu bez kibiców na trybunach i polityce. Prowadzący opowiadają o meczach, a główną historią jest kibic oglądający mecz z podnośnika w Płocku oraz miłość do Śląska Wrocław.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Test na koronawirusa",
+   "summary_1_sentence": "Rozmawiają o testach wykonywanych za pieniądze i o odruchach wymiotnych przy badaniu.",
+   "tags": [
+    "test",
+    "koronawirus",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Polityka i prezydent",
+   "summary_1_sentence": "Komentują poparcie dla prezydenta Andrzeja Dudy i PiS.",
+   "tags": [
+    "polityka",
+    "duda",
+    "pis"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Mecze piłkarskie",
+   "summary_1_sentence": "Wspominają atmosferę na meczach i reprezentację z Lewandowskim.",
+   "tags": [
+    "mecz",
+    "piłka nożna",
+    "lewandowski",
+    "atmosfera"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Mecz z podnośnika w Płocku",
+   "summary_1_sentence": "Pewien mężczyzna wypożyczył sprzęt, by obejrzeć mecz bez biletu.",
+   "tags": [
+    "płock",
+    "mecz",
+    "bilet",
+    "podnośnik"
+   ]
+  },
+  {
+   "start_seconds": 480,
+   "title": "Śląsk Wrocław",
+   "summary_1_sentence": "Opowieść o kibicu i założycielu grupy fanów Śląska, którego szukają inni kibice.",
+   "tags": [
+    "śląsk wrocław",
+    "kibic",
+    "miłość",
+    "klub"
+   ]
+  },
+  {
+   "start_seconds": 635,
+   "title": "Pozdrowienia i zakończenie",
+   "summary_1_sentence": "Pozdrawiają prezydenta i żegnają się z widzami.",
+   "tags": [
+    "zakończenie",
+    "duda",
+    "pozdrowienia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Andrzej Duda",
+  "Robert Lewandowski"
+ ],
+ "running_jokes": [
+  "Mecz bez biletu z wysokości",
+  "Zdarta płyta \"legalnie\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 451,
+   "text": "Można oglądać mecz, nie posiadając na to biletu."
+  }
+ ]
+}

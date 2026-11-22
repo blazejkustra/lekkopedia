@@ -1,0 +1,147 @@
+{
+ "id": "uc2VrFNFkj8",
+ "title": "Jaki będzie rok 2025",
+ "date": "2025-01-01",
+ "duration": 771,
+ "summary": "Noworoczny odcinek na luzie: prowadzący wspominają nocną wyprawę po chleb do piekarni, planują czytanie książek w nowym roku i odczytują maile widzów. Sporo miejsca zajmuje mail z niemieckiej telewizji RBB o Górnośląsko-Zagłębiowskiej Metropolii oraz żarty o Śląsku, a na koniec Hot Take o wzroście i wadze.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Piekarnia i maile od widzów",
+   "summary_1_sentence": "Początek odcinka z anegdotą o chlebie z zeszłego roku i zachętą do pisania maili na adres programu.",
+   "tags": [
+    "nowy rok",
+    "piekarnia",
+    "maile",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 83,
+   "title": "Ile książek w 2025",
+   "summary_1_sentence": "Rozmowa o noworocznym postanowieniu czytania, od klasyki po lżejszą literaturę na rozruch.",
+   "tags": [
+    "książki",
+    "postanowienia",
+    "czytanie",
+    "klasyka"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Zdjęcie z Dawidem Myśliwcem",
+   "summary_1_sentence": "Prowadzący pokazują zdjęcie z wydarzenia z Dawidem Myśliwcem i wspominają jego stand-up.",
+   "tags": [
+    "youtube",
+    "stand-up",
+    "event",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Piosenka usypiająca dziecko",
+   "summary_1_sentence": "Widz dziękuje Włodkowi za piosenkę, przy której jego córka zasypia, co skłania do żartów o jej nudności.",
+   "tags": [
+    "piosenka",
+    "Włodek",
+    "sen",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Mail z niemieckiej telewizji RBB",
+   "summary_1_sentence": "Dziennikarz Beniamin Vogel prosi o zgodę na użycie fragmentu filmu o Górnośląsko-Zagłębiowskiej Metropolii, a prowadzący żartują o Niemcach i Tusku.",
+   "tags": [
+    "rbb",
+    "gzm",
+    "niemcy",
+    "tusk",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 325,
+   "title": "Śląsk, Katowice i Bytom",
+   "summary_1_sentence": "Żartobliwe spory o to, czy Śląsk jest fajny, oraz wizje przyszłości Bytomia i Zagłębia.",
+   "tags": [
+    "śląsk",
+    "katowice",
+    "bytom",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Dzień na polskiej wsi w 1979",
+   "summary_1_sentence": "Oglądanie archiwalnego filmu o wsi i wspominanie wozów, koni oraz dawnych kiosków z okienkiem.",
+   "tags": [
+    "wieś",
+    "prl",
+    "kiosk",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 482,
+   "title": "Pokolenie rodziców i lajki",
+   "summary_1_sentence": "Żartobliwe porównanie zmartwień rodziców z dzisiejszym liczeniem lajków pod postami.",
+   "tags": [
+    "rodzice",
+    "lajki",
+    "pokolenia",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 569,
+   "title": "Punkty karne i światła",
+   "summary_1_sentence": "Rozmowa o kasowaniu punktów karnych oraz o mandacie za jazdę na światłach dziennych w śnieżną pogodę.",
+   "tags": [
+    "punkty karne",
+    "mandat",
+    "światła",
+    "kierowcy"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Hot Take o wzroście i wadze",
+   "summary_1_sentence": "Omówienie nagrania z TikToka, w którym pytanie o wzrost faceta jest zbijane tezą o ocenianiu po wadze.",
+   "tags": [
+    "hot take",
+    "tiktok",
+    "wzrost",
+    "randki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Dawid Myśliwiec",
+  "Beniamin Vogel",
+  "Donald Tusk",
+  "Tomasz",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Donald Tusk jako ten, który poleca udostępnienie filmu, i oskarżenia o ruskiego agenta",
+  "Niemcy chcą zabrać fragment Polski",
+  "Włodek jako gwiazda piosenki usypiającej",
+  "Holy Motors jako polecenie filmowe"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 269,
+   "text": "Moim zdaniem Niemcy chcą nam zabrać fragment Polski."
+  },
+  {
+   "start_seconds": 508,
+   "text": "Nasi rodzice na przykład nie musieli sprawdzać, ile mają lajków pod postami."
+  },
+  {
+   "start_seconds": 67,
+   "text": "Pan powiedział, że chleb jest, ale tylko z zeszłego roku."
+  }
+ ]
+}

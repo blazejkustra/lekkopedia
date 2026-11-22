@@ -1,0 +1,95 @@
+{
+ "id": "sReRRMizTo0",
+ "title": "Prywatne fotki - LS #846",
+ "date": "2014-05-26",
+ "duration": 367,
+ "summary": "Poniedziałkowy przegląd wiadomości: Dzień Matki, wybory do Parlamentu Europejskiego z sukcesem Korwina, referendum w Krakowie i sprawa sądu z Koblencji o kasowanie prywatnych zdjęć po rozstaniu. Włodek i Karol dygresyjnie opowiadają o wydarzeniu w autobusie w Gdańsku. Na koniec zapowiadają niedzielny odcinek nagrany w domu dziecka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dzień Matki i powitanie",
+   "summary_1_sentence": "Odcinek zaczyna się od życzeń dla mam i żartów z niewdzięcznych dzieci.",
+   "tags": [
+    "dzień matki",
+    "życzenia",
+    "humor",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Wybory i referendum w Krakowie",
+   "summary_1_sentence": "Korwin w Parlamencie Europejskim, brak igrzysk w Krakowie i pytania referendalne o ścieżki rowerowe i metro.",
+   "tags": [
+    "wybory",
+    "korwin",
+    "kraków",
+    "referendum"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Sąd w Koblencji i prywatne zdjęcia",
+   "summary_1_sentence": "Sąd nakazał mężczyźnie skasować pikantne zdjęcia byłej dziewczyny, co prowadzi do dyskusji o prawie do takich fotografii.",
+   "tags": [
+    "koblencja",
+    "zdjęcia",
+    "prywatność",
+    "sąd"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Autobus w Gdańsku",
+   "summary_1_sentence": "Karol opowiada o biznesmenie w autobusie lotniskowym, który przez telefon mówił czułości do partnerki.",
+   "tags": [
+    "gdańsk",
+    "autobus",
+    "anegdota",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Nie róbcie takich fot",
+   "summary_1_sentence": "Prowadzący radzą, żeby po pijanemu i w upale nie robić zdjęć, które mogą później wrócić jako problem.",
+   "tags": [
+    "rada",
+    "alkohol",
+    "zdjęcia",
+    "rozstanie"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Zapowiedź odcinka w domu dziecka",
+   "summary_1_sentence": "W niedzielę pojawi się specjalny, śmieszny odcinek o Lekko Stronniczej Akcji nagrany w domu dziecka.",
+   "tags": [
+    "akcja",
+    "dom dziecka",
+    "zapowiedź",
+    "niedziela"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Janusz Korwin-Mikke",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Radosław Kotarski, z którym zawsze muszą pracować",
+  "Amortyzacja paneli podłogowych z poprzedniego tygodnia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 213,
+   "text": "Uwaga, słuchajcie, po prostu nie robić takich fot, to jest proste."
+  },
+  {
+   "start_seconds": 317,
+   "text": "Będzie dodatkowy odcinek w niedzielę i nagramy go w domu dziecka."
+  }
+ ]
+}

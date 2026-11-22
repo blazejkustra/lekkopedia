@@ -1,0 +1,149 @@
+{
+ "id": "oooRWwFiwfQ",
+ "title": "Rodzicu! Sprawdź czy Twoje dziecko używa takich znaków - Lekko Stronniczy 1889",
+ "date": "2022-12-29",
+ "duration": 1073,
+ "summary": "Karol prowadzi odcinek z Włodkiem i zapowiada podsumowanie roku. Rozmawiają o TikToku jako aplikacji szpiegowskiej, o zakazach w USA i na Tajwanie oraz o podejrzeniu podsłuchiwania przez telefon. Potem czytają policyjny poradnik o emotikonach używanych przez nastolatków, żartują z fałszywej awarii strony i wspominają dyskusję o drzwiach z Titanica.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i żarty o wierze",
+   "summary_1_sentence": "Karol zaczyna odcinek poważnym wstępem o wierze, który szybko obraca się w żart.",
+   "tags": [
+    "wstęp",
+    "wiara",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Podsumowanie roku i pączek",
+   "summary_1_sentence": "Zapowiadają podsumowanie roku następnego dnia i żartują z pączka zjedzonego w przerwie.",
+   "tags": [
+    "podsumowanie",
+    "pączek",
+    "backstage"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "TikTok jako aplikacja szpiegowska",
+   "summary_1_sentence": "Omawiają obawy o szpiegowanie dla Chin i historię o kadyrowcach, którzy sami zdradzili swoje pozycje filmikami.",
+   "tags": [
+    "TikTok",
+    "szpiegostwo",
+    "Chiny",
+    "Ukraina"
+   ]
+  },
+  {
+   "start_seconds": 230,
+   "title": "OSINT i Bellingcat",
+   "summary_1_sentence": "Wspominają prezentacje o wydobywaniu informacji ze zdjęć w sieci i organizację Bellingcat.",
+   "tags": [
+    "OSINT",
+    "Bellingcat",
+    "wojna",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 334,
+   "title": "Zakazy TikToka w USA i na Tajwanie",
+   "summary_1_sentence": "Czytają komentarz rzecznika TikToka do zakazu na urządzeniach rządowych i wspominają o zakazie na Tajwanie.",
+   "tags": [
+    "TikTok",
+    "zakaz",
+    "USA",
+    "Tajwan"
+   ]
+  },
+  {
+   "start_seconds": 386,
+   "title": "Montaż i podsłuchiwanie przez telefon",
+   "summary_1_sentence": "Pytają Mateusza o czas montażu, a Włodek opowiada o reklamie Thermomixa po rozmowie ze znajomymi.",
+   "tags": [
+    "montaż",
+    "podsłuch",
+    "Thermomix",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 518,
+   "title": "Śnieżkomat",
+   "summary_1_sentence": "Karol pokazuje na kamerze kulomat ze Śnieżką, wokół którego krąży żart odcinka.",
+   "tags": [
+    "Śnieżkomat",
+    "gadżet",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 572,
+   "title": "Emotikony szyfrem nastolatków",
+   "summary_1_sentence": "Czytają policyjny poradnik o emoji, których młodzi używają jako kodu, i żartują o skrótach w wiadomościach.",
+   "tags": [
+    "emotikony",
+    "policja",
+    "nastolatki",
+    "język"
+   ]
+  },
+  {
+   "start_seconds": 730,
+   "title": "Awaria Niebezpiecznika i telefon dla dziecka",
+   "summary_1_sentence": "Żartują z niedziałającej strony i rozmawiają o tym, kiedy dziecko powinno dostać pierwszy smartfon.",
+   "tags": [
+    "Niebezpiecznik",
+    "hakowanie",
+    "dzieci",
+    "telefon"
+   ]
+  },
+  {
+   "start_seconds": 920,
+   "title": "Titanic i drzwi Jamesa Camerona",
+   "summary_1_sentence": "Omawiają badanie Camerona sprawdzające, czy Jack i Rose zmieściliby się na drzwiach, oraz wątpliwości co do jego wyników.",
+   "tags": [
+    "Titanic",
+    "Cameron",
+    "drzwi",
+    "internet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor",
+  "Mateusz",
+  "Nina",
+  "Jakub Górnicki",
+  "Radosław Fogiel",
+  "Tomek",
+  "James Cameron",
+  "Leonardo DiCaprio",
+  "Kate Winslet"
+ ],
+ "running_jokes": [
+  "Śnieżkomat",
+  "Krótkie pytanie i krótka odpowiedź",
+  "Rzekome zhakowanie strony wirusem",
+  "Jutro ostatni odcinek w tym roku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 572,
+   "text": "Nie napiszę kocham ciebie, tylko KC, a ty pomyślisz o historii partii komunistycznej."
+  },
+  {
+   "start_seconds": 756,
+   "text": "Sprawdzanie telefonu może zniszczyć zaufanie między rodzicem a dzieckiem."
+  },
+  {
+   "start_seconds": 880,
+   "text": "Jutro zarzucimy was bomerskim tekstem."
+  }
+ ]
+}

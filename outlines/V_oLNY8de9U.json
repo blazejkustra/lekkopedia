@@ -1,0 +1,94 @@
+{
+ "id": "V_oLNY8de9U",
+ "title": "Rekin gryzie kabel - LS #914",
+ "date": "2014-08-28",
+ "duration": 297,
+ "summary": "Prowadzący opowiadają o tym, że rekiny przegryzają podmorskie kable internetowe Google, który zamierza osłonić je kevlarem. Wspominają szkolną broszurę o zagrożeniach z gier komputerowych i pierwsze komputery bez myszki. Polecają też stronę z darmowymi starymi grami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Żartobliwy początek o tym, co jest fajne, i przejście do tematu kabli w oceanie.",
+   "tags": [
+    "wstęp",
+    "internet",
+    "kable",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Rekiny gryzą kable",
+   "summary_1_sentence": "Parodia reportażu o rekinach przegryzających światłowody Google.",
+   "tags": [
+    "rekiny",
+    "google",
+    "światłowody",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Kevlar i pole magnetyczne",
+   "summary_1_sentence": "Wyjaśnienie, że rekiny gryzą kable przez pole magnetyczne, i zapowiedź kevlaru.",
+   "tags": [
+    "kevlar",
+    "światłowody",
+    "rekiny",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Pocztówki i broszura o grach",
+   "summary_1_sentence": "Wspomnienie broszury ostrzegającej przed grami takimi jak Doom i Wolfenstein.",
+   "tags": [
+    "wspomnienia",
+    "gry",
+    "broszura",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Pierwsze komputery",
+   "summary_1_sentence": "Wspomnienia o odbieraniu klawiatury, komputerze bez myszki i programie imitującym wieżę.",
+   "tags": [
+    "komputery",
+    "wspomnienia",
+    "dos",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Strona ze starymi grami",
+   "summary_1_sentence": "Polecenie strony z grami na stare konsole i końcowe pożegnanie.",
+   "tags": [
+    "retro",
+    "gry",
+    "konsole",
+    "polecenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Gustaw"
+ ],
+ "running_jokes": [
+  "Parodia reportażu z miejsca zdarzenia",
+  "Szkolne ostrzeżenia przed grami komputerowymi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Wiecie co jest fajne? To, że o 18 jest kolejny odcinek."
+  },
+  {
+   "start_seconds": 207,
+   "text": "Mój pierwszy komp nie miał myszki. Był na dosie, Norton Commander."
+  }
+ ]
+}

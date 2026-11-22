@@ -1,0 +1,80 @@
+{
+ "id": "PnvPBSO1t1o",
+ "title": "Ile zarabiają programiści? - Lekko Stronniczy #1059",
+ "date": "2019-10-24",
+ "duration": 527,
+ "summary": "Prowadzący reagują na artykuł o zarobkach programistów i ofertę pracy z Głównego Urzędu Statystycznego. Rozmawiają o stawkach, szkoleniach IT i pracy dla idei, a kończą żartami o komputerach i frytkach.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Oferta pracy z urzędu",
+   "summary_1_sentence": "Żartobliwa analiza ogłoszenia o pracę dla programisty z urzędu statystycznego.",
+   "tags": [
+    "oferta pracy",
+    "urząd",
+    "programista",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Wymagania i umiejętności",
+   "summary_1_sentence": "Prowadzący sprawdzają, jakie umiejętności i benefity wymieniano w ogłoszeniu.",
+   "tags": [
+    "urlop",
+    "umiejętności",
+    "etat"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Ile naprawdę zarabia junior",
+   "summary_1_sentence": "Dyskusja o stawce około 4500 zł brutto i o przekonaniu, że programiści zarabiają zbyt dużo.",
+   "tags": [
+    "zarobki",
+    "junior",
+    "rynek"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Kursy IT",
+   "summary_1_sentence": "Rozmowa o szkoleniach z pracy w IT i o tym, że po kursie nadal trzeba się dużo uczyć.",
+   "tags": [
+    "kursy",
+    "szkolenia",
+    "it"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Praca dla idei",
+   "summary_1_sentence": "Żart o ofercie dla kandydata, który chce pracować w instytucji państwowej z miłości do kraju.",
+   "tags": [
+    "państwo",
+    "idea",
+    "pensja"
+   ]
+  },
+  {
+   "start_seconds": 355,
+   "title": "Praca z komputerem i frytki",
+   "summary_1_sentence": "Luźne żarty o pracy w sklepie i o frytkach w zamówieniach.",
+   "tags": [
+    "sklep",
+    "komputer",
+    "frytki"
+   ]
+  }
+ ],
+ "people_mentioned": [],
+ "running_jokes": [
+  "Komentarze o Windowsie kontra macbooki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 165,
+   "text": "4500 zł brutto to jest możliwa stawka w tej branży, ale dla juniora."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "bjVwH8gQuHw",
+ "title": "Nju dżerzi ursynów - LS #461",
+ "date": "2012-12-03",
+ "duration": 355,
+ "summary": "Prowadzący zaczynają od śniegu i odśnieżania aut, potem omawiają, jak studenci wystrollowali TVN i jak Jarosław Kuźniar się na to obraził. Główna część to artykuł o tym, jak ludzie wyobrażali sobie technologię przyszłości, i okładki New Yorkera o telefonach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Śnieg i odśnieżanie",
+   "summary_1_sentence": "Żartobliwa rozmowa o odśnieżaniu auta i tym, kto z kim jedzie.",
+   "tags": [
+    "śnieg",
+    "samochód",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Losowy fakt i TVN strollowany",
+   "summary_1_sentence": "Studenci w studiu TVN24 podali się za Amerykanów przez Skype'a i wystrollowali stację.",
+   "tags": [
+    "tvn",
+    "troll",
+    "studenci",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Kuźniar się obraził",
+   "summary_1_sentence": "Parodia reakcji Jarosława Kuźniara na żarty z siebie i na zakłamanie TVN.",
+   "tags": [
+    "kuźniar",
+    "tvn",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Technologia przyszłości",
+   "summary_1_sentence": "Rozmowa o artykule o dawnych wizjach przyszłości i o tym, że technologia będzie coraz mniej widoczna.",
+   "tags": [
+    "technologia",
+    "przyszłość",
+    "jetsonowie",
+    "kubrick"
+   ]
+  },
+  {
+   "start_seconds": 264,
+   "title": "Okładki New Yorkera",
+   "summary_1_sentence": "Okładki pokazujące rodziny wpatrzone w telefony i refleksja o czasie pochłanianym przez internet.",
+   "tags": [
+    "new yorker",
+    "telefony",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 314,
+   "title": "Świąteczna czołówka",
+   "summary_1_sentence": "Przypomnienie, że od 6 grudnia będzie świąteczna czołówka, i pożegnanie w czapce.",
+   "tags": [
+    "czołówka",
+    "święta",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jarosław Kuźniar",
+  "Stanley Kubrick",
+  "Barack Obama"
+ ],
+ "running_jokes": [
+  "Blog Włodka z 300 unikalnymi użytkownikami na kwartał",
+  "Zakłamany TVN",
+  "Odpytywanie z treści artykułu jak w szkole"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 82,
+   "text": "Jestem Jarosław Kuźniar i tylko moje żarty są zabawne."
+  }
+ ]
+}

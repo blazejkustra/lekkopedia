@@ -1,0 +1,122 @@
+{
+ "id": "8L0mhbdoY2s",
+ "title": "Wyprowadzka z Warszawy",
+ "date": "2024-11-28",
+ "duration": 959,
+ "summary": "Włodek i Karol zaczynają od strajku włoskich kobiet z Bari, które robią tradycyjny makaron, i od wspomnień o wiśniowiczu na koniec kolacji. Potem komentują nieudany napad na kantor, plan połączenia aglomeracji górnośląskiej w jedno miasto większe od Warszawy i teorie spiskowe o Nowym Porządku Świata. Odcinek kończy się odpowiedzią na maila widza Łukasza o Grahamie Hancocku i sporem o to, ile warte są teorie alternatywne wobec konsensusu naukowego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Strajk makaroniarek w Bari",
+   "summary_1_sentence": "Kobiety z Bari zamknęły stragany w proteście przeciw oskarżeniom, że sprzedają fabryczny makaron jako ręcznie robiony.",
+   "tags": [
+    "włochy",
+    "jedzenie",
+    "makaron",
+    "strajk",
+    "bari"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Wiśniowicz i limoncello",
+   "summary_1_sentence": "Prowadzący wspominają mocne trunki serwowane przez restauracje na koniec wieczoru i rozważają, czy limoncello jest dobre.",
+   "tags": [
+    "alkohol",
+    "limoncello",
+    "restauracja",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 245,
+   "title": "Nieudany napad na kantor i filmy akcji",
+   "summary_1_sentence": "Dwóch sprawców uderzało młotkami w pancerną szybę kantoru, a rozmowa przechodzi na ulubione filmy akcji i rewatche.",
+   "tags": [
+    "kantor",
+    "napad",
+    "film",
+    "rewatch",
+    "policja"
+   ]
+  },
+  {
+   "start_seconds": 375,
+   "title": "Nowe miasto większe od Warszawy",
+   "summary_1_sentence": "Pomysł połączenia gmin metropolii górnośląsko-zagłębiowskiej w jedno miasto z 2,1 mln mieszkańców rozbawia Włodka i drażni Karola.",
+   "tags": [
+    "katowice",
+    "gzm",
+    "warszawa",
+    "metropolia",
+    "samorząd"
+   ]
+  },
+  {
+   "start_seconds": 452,
+   "title": "Nowy Porządek Świata",
+   "summary_1_sentence": "Włodek prosi AI o przekonanie go do teorii spiskowych, a Karol żartuje, że jest opłacany przez grupę Bilderberg.",
+   "tags": [
+    "teorie spiskowe",
+    "nwo",
+    "bilderberg",
+    "ai",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Mail o Grahamie Hancocku",
+   "summary_1_sentence": "Łukasz broni Hancocka przed krytyką z poprzedniego maila, a prowadzący dyskutują o scjentyzmie, konsensusie naukowym i piramidach.",
+   "tags": [
+    "hancock",
+    "piramidy",
+    "nauka",
+    "maile",
+    "konsensus"
+   ]
+  },
+  {
+   "start_seconds": 846,
+   "title": "Czy Hancock pisze dla pieniędzy",
+   "summary_1_sentence": "Karol i Włodek spierają się o motywacje autora, o Atlantydę i o to, czy teorie alternatywne to dobra fikcja.",
+   "tags": [
+    "atlantyda",
+    "książki",
+    "cynizm",
+    "fikcja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Marcin Krupa",
+  "Charles Schwab",
+  "Graham Hancock",
+  "Joe Rogan",
+  "Łukasz",
+  "Weronika",
+  "Morfeusz"
+ ],
+ "running_jokes": [
+  "Warszawa jako Default City, która traci magię",
+  "Karol opłacany przez grupę Bilderberg",
+  "żarty o jedzeniu i Włodku jedzącym w trakcie nagrania",
+  "bądźcie lekko"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Wiśniowicz jak Kat na koksie."
+  },
+  {
+   "start_seconds": 558,
+   "text": "Jestem tak opłacony przez grupę Bilderberg, że szczerze mi to wszystko jedno."
+  },
+  {
+   "start_seconds": 926,
+   "text": "Ja naprawdę lubię te teorie, tylko traktuję je jako radosną fikcję."
+  }
+ ]
+}

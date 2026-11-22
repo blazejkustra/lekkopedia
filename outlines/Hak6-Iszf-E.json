@@ -1,0 +1,110 @@
+{
+ "id": "Hak6-Iszf-E",
+ "title": "Kto jest najprzystojniejszym facetem?",
+ "date": "2025-11-13",
+ "duration": 894,
+ "summary": "Prowadzący zaczynają od nawiązania do wczorajszej ostrej dyskusji o pani Cichosz i testują perfumy Wolf Brothers oraz rozmawiają o innych zapachach. Potem żartują o przystojności, wzrokowcach i roli głosu oraz zapachu w atrakcyjności. W dalszej części ostrzegają przed brudnymi ekspresami do kawy i omawiają współpracę Apple z Google nad Siri oraz korzystanie z AI.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wstęp po wczorajszym odcinku",
+   "summary_1_sentence": "Nawiązanie do ostrej wczorajszej dyskusji o pani Cichosz i żarty, że nie wiadomo, jakie prowadzący mają poglądy.",
+   "tags": [
+    "wstęp",
+    "cichosz",
+    "poglądy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 40,
+   "title": "Perfumy Wolf Brothers i inne zapachy",
+   "summary_1_sentence": "Testują perfumy od Łukasza z Wolf Brothers, rozmawiają o zapachach reagujących z ciałem i polecają Profundum Marter.",
+   "tags": [
+    "perfumy",
+    "wolf brothers",
+    "profundum",
+    "zapachy",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 272,
+   "title": "Przystojność, wzrok i głos",
+   "summary_1_sentence": "Rozmowa o Jonathanie Baileyu, o tym, czy mężczyźni są wzrokowcami, oraz jak ważny dla kobiet jest ton głosu i zapach.",
+   "tags": [
+    "przystojność",
+    "jonathan bailey",
+    "głos",
+    "zapach",
+    "relacje"
+   ]
+  },
+  {
+   "start_seconds": 510,
+   "title": "Brudny ekspres do kawy",
+   "summary_1_sentence": "Karol pokazuje nagranie z rozebranego ekspresu pełnego robaków i apeluje o czyszczenie sprzętu.",
+   "tags": [
+    "ekspres do kawy",
+    "higiena",
+    "trigger warning",
+    "melitta"
+   ]
+  },
+  {
+   "start_seconds": 647,
+   "title": "Klip z wywiadem o idealnym facecie",
+   "summary_1_sentence": "Oglądają nagranie z TikToka o oczekiwaniach wobec mężczyzn i żartują z wypowiedzi bohatera klipu.",
+   "tags": [
+    "tiktok",
+    "wywiad",
+    "związki",
+    "memy"
+   ]
+  },
+  {
+   "start_seconds": 724,
+   "title": "Apple, Google i AI",
+   "summary_1_sentence": "Omawiają deal Apple z Google na model Gemini dla Siri oraz własne doświadczenia z używaniem różnych modeli AI.",
+   "tags": [
+    "apple",
+    "google",
+    "gemini",
+    "ai",
+    "siri"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Łukasz",
+  "Jonathan Bailey",
+  "Austin Butler",
+  "Joanna Senyszyn",
+  "Wojciech Smarzowski",
+  "Monika",
+  "Karolina",
+  "Cichosz"
+ ],
+ "running_jokes": [
+  "Nie wiadomo, jakie prowadzący mają poglądy",
+  "Panie, ale to nie jest koncert życzeń",
+  "Trigger watching",
+  "Placement, za który nie dostaliśmy ani grosza"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 40,
+   "text": "Kochani, będziemy się psikać."
+  },
+  {
+   "start_seconds": 194,
+   "text": "Nuty zapachowe: czarny pieprz, drzazgi, gwoździe, dym, czarna skóra."
+  },
+  {
+   "start_seconds": 804,
+   "text": "Różne modele do różnych rzeczy, ale nie wiem, które do czego."
+  }
+ ]
+}

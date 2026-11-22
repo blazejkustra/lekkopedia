@@ -1,0 +1,128 @@
+{
+ "id": "0aMO5hQRkVk",
+ "title": "Lekko Stronnicze BINGO",
+ "date": "2024-06-14",
+ "duration": 956,
+ "summary": "Piątkowy odcinek stylizowany jest na Lekko Stronnicze Bingo, w którym prowadzący odhaczają własne nawyki, jak dygresje i pomyłki montażysty. Karol opowiada o utraconej słuchawce AirPods Max w Nowym Jorku, po czym omawiają powołania do wojska, studia psychologiczne i stronę z podróbkami mebli. Pojawia się też reklama aplikacji BookBeat z poleceniami książek.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Lekko Stronnicze Bingo",
+   "summary_1_sentence": "Prowadzący odhaczają pozycje z bingo, takie jak poprawianie mikrofonu, dygresje i przekręcanie wyrazów.",
+   "tags": [
+    "bingo",
+    "dygresje",
+    "format",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 136,
+   "title": "Dziękujemy montażystom",
+   "summary_1_sentence": "Włodek i Karol dziękują Maćkowi, Radkowi i Matiemu za montaż, żartując z piątków z Maćkiem.",
+   "tags": [
+    "montaż",
+    "maciek",
+    "dziękujemy",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 162,
+   "title": "AirPods Max i Apple Store w Nowym Jorku",
+   "summary_1_sentence": "Karol zgubił jedną słuchawkę z pary i odkrywa, że w Apple Store nie da się kupić pojedynczej, tylko online.",
+   "tags": [
+    "apple",
+    "słuchawki",
+    "nowy jork",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Zwiększony limit powołań do wojska",
+   "summary_1_sentence": "MON podnosi limit powołań do zasadniczej służby, a prowadzący żartują, czy ich też mogą powołać.",
+   "tags": [
+    "wojsko",
+    "mon",
+    "powołania",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 358,
+   "title": "BookBeat i polecane książki",
+   "summary_1_sentence": "Reklama aplikacji z audiobookami, a prowadzący polecają książkę Hemingwaya i Czerwony głód Anne Applebaum.",
+   "tags": [
+    "bookbeat",
+    "audiobooki",
+    "hemingway",
+    "applebaum"
+   ]
+  },
+  {
+   "start_seconds": 495,
+   "title": "Psychologia i jakość kształcenia",
+   "summary_1_sentence": "Dyskusja o wzroście liczby studentów psychologii, negatywnych opiniach PKA i krótkim epizodzie studiów Włodka.",
+   "tags": [
+    "psychologia",
+    "studia",
+    "pka",
+    "terapia"
+   ]
+  },
+  {
+   "start_seconds": 677,
+   "title": "Strona z podróbkami mebli",
+   "summary_1_sentence": "Omawiają popularną stronę z tanimi odpowiednikami znanych mebli projektantów i problem z prawami autorskimi.",
+   "tags": [
+    "dupe",
+    "podróbki",
+    "meble",
+    "design"
+   ]
+  },
+  {
+   "start_seconds": 771,
+   "title": "Pulp Fiction i piractwo",
+   "summary_1_sentence": "Żartują, co czuje Tarantino, gdy ktoś ściąga jego film z sieci, i zachwalają Blu-ray.",
+   "tags": [
+    "tarantino",
+    "piractwo",
+    "blu-ray",
+    "film"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Maciek",
+  "Radek",
+  "Mati",
+  "Ernest Hemingway",
+  "Anne Applebaum",
+  "Quentin Tarantino",
+  "Max Kolonko"
+ ],
+ "running_jokes": [
+  "Piątek z Maćkiem",
+  "Dotykanie się Włodka z Karolem, gdy będą w jednym studiu",
+  "Zakończenie w stylu Maxa Kolonki z Bostonu",
+  "Dygresje jako znak firmowy programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 32,
+   "text": "Ten program się składa z dygresji, jakbyśmy nie robili dygresji, to byście już nas dawno nie oglądali."
+  },
+  {
+   "start_seconds": 136,
+   "text": "Piątek z Maćkiem to jest to."
+  },
+  {
+   "start_seconds": 771,
+   "text": "Dokładnie tak jak Quentin Tarantino, kiedy ktoś ściąga Pulp Fiction z internetu."
+  }
+ ]
+}

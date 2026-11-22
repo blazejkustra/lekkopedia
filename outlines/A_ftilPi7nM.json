@@ -1,0 +1,101 @@
+{
+ "id": "A_ftilPi7nM",
+ "title": "Czy to naprawdę leczy? 🥁 Kilka słów o tym co robi Tamara Gonzalez Perea - Lekko Stronniczy 1793",
+ "date": "2022-08-17",
+ "duration": 866,
+ "summary": "Prowadzący zaczynają od piosenki z serialu Czterej pancerni i pies, potem rozmawiają o remoncie kuchni, filmach z YouTube i samochodzie marki Lucid. W drugiej części komentują program, w którym Tamara Gonzalez Perea grała na bębnie dla widzów, i wypowiedź Krzysztofa Zanussiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czterej pancerni i Błachowicz",
+   "summary_1_sentence": "Komentują piosenkę z Czterech pancernych, której autorką jest Agnieszka Osiecka, i jej związek z wejściem Jana Błachowicza.",
+   "tags": [
+    "osiecka",
+    "błachowicz",
+    "piosenka",
+    "serial",
+    "mma"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Remont kuchni i krzywa ściana",
+   "summary_1_sentence": "Karol opowiada o problemie z wnęką pod meble na wymiar, ponieważ ekipa nie wyrównała ściany.",
+   "tags": [
+    "remont",
+    "kuchnia",
+    "meble",
+    "ekipa",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Peterson, Proxima Centauri i zdjęcia",
+   "summary_1_sentence": "Rozmawiają o filmie krytykującym Jordana Petersona i o rzekomym zdjęciu Proximy Centauri.",
+   "tags": [
+    "peterson",
+    "youtube",
+    "kosmos",
+    "fake news",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Lucid i samochody elektryczne",
+   "summary_1_sentence": "Omawiają nową firmę Lucid, założoną przez byłych pracowników Lotusa, i jej luksusowe auto.",
+   "tags": [
+    "lucid",
+    "elektryki",
+    "samochody",
+    "tesla",
+    "musk"
+   ]
+  },
+  {
+   "start_seconds": 395,
+   "title": "Telewizja miejska w Ropczycach",
+   "summary_1_sentence": "Oglądają lokalny serwis informacyjny z Ropczyc o atrakcjach dla dzieci i młodzieży.",
+   "tags": [
+    "ropczyce",
+    "telewizja",
+    "lokalne",
+    "kultura",
+    "wakacje"
+   ]
+  },
+  {
+   "start_seconds": 511,
+   "title": "Tamara Gonzalez Perea w TVP",
+   "summary_1_sentence": "Komentują program TVP z udziałem Tamary Gonzalez Perea i wypowiedź Krzysztofa Zanussiego o alternatywnej medycynie.",
+   "tags": [
+    "tamara gonzalez perea",
+    "tvp",
+    "zanussi",
+    "bęben",
+    "medycyna"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Agnieszka Osiecka",
+  "Jan Błachowicz",
+  "Jordan Peterson",
+  "Elon Musk",
+  "Krzysztof Zanussi",
+  "Tamara Gonzalez Perea",
+  "Józef Mehoffer",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Żarty z mowy Krzysztofa Zanussiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 728,
+   "text": "Alternatywna medycyna to sfera, do której jako racjonalista serca nie mam."
+  }
+ ]
+}

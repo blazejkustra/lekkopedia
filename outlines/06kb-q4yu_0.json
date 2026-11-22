@@ -1,0 +1,128 @@
+{
+ "id": "06kb-q4yu_0",
+ "title": "Paweł Kukiz. Co się tam wydarzyło? - Lekko Stronniczy 1531",
+ "date": "2021-08-16",
+ "duration": 1008,
+ "summary": "Prowadzący zaczynają od żartów o festiwalu i stanie konta, po czym omawiają EuroJackpot i rozmowy o szczęściu. Główny wątek to głosowanie w Sejmie, reasumpcja, rola Pawła Kukiza i poprawki do ustawy medialnej dotyczącej TVN. Na koniec czytają mail o YouTuberze skazanym za udawanie ataku w metrze.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Festiwal i wstęp",
+   "summary_1_sentence": "Początek odcinka to opowieść o nocnych koncertach i zmęczeniu po festiwalu.",
+   "tags": [
+    "wstęp",
+    "festiwal",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 62,
+   "title": "Stan konta widzów",
+   "summary_1_sentence": "Pytają widzów o stan konta, żartują o kredycie i zastanawiają się nad kwotami.",
+   "tags": [
+    "pieniądze",
+    "konto",
+    "kredyt",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 114,
+   "title": "EuroJackpot i wygrana milionów",
+   "summary_1_sentence": "Omawiają wygraną w EuroJackpot w województwie śląskim i rozmawiają, czy pieniądze dają szczęście.",
+   "tags": [
+    "eurojackpot",
+    "wygrana",
+    "pieniądze",
+    "szczęście"
+   ]
+  },
+  {
+   "start_seconds": 355,
+   "title": "Kukiz i sprawa z taksówkarzem",
+   "summary_1_sentence": "Zaczynają rozmowę o Pawle Kukizie i o słowach, które padły o nim w mediach, w tym o wypowiedzi Radosława Sikorskiego.",
+   "tags": [
+    "kukiz",
+    "sikorski",
+    "polityka",
+    "media"
+   ]
+  },
+  {
+   "start_seconds": 434,
+   "title": "Głosowanie w Sejmie i reasumpcja",
+   "summary_1_sentence": "Opisują głosowanie nad wnioskiem o odroczenie obrad, decyzję marszałek Elżbiety Witek i kontrowersje wokół reasumpcji.",
+   "tags": [
+    "sejm",
+    "witek",
+    "reasumpcja",
+    "kosiniak-kamysz"
+   ]
+  },
+  {
+   "start_seconds": 673,
+   "title": "Poprawka do ustawy o TVN i Konfederacja",
+   "summary_1_sentence": "Rozmawiają o poprawkach do ustawy medialnej, o roli KRRiT i o stanowisku Konfederacji.",
+   "tags": [
+    "tvn",
+    "ustawa medialna",
+    "konfederacja",
+    "krrit"
+   ]
+  },
+  {
+   "start_seconds": 725,
+   "title": "Koalicja, Konfederacja i zmęczenie polityką",
+   "summary_1_sentence": "Wyrażają zmęczenie sceną polityczną, martwią się wzrostem Konfederacji i żartują o powrocie Donalda Tuska.",
+   "tags": [
+    "koalicja",
+    "konfederacja",
+    "tusk",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 860,
+   "title": "Mail o YouTuberze i symulowanym ataku",
+   "summary_1_sentence": "Czytają mail widza, który komentuje wyrok dla YouTubera za udawanie ataku w metrze i powołuje się na Kodeks karny.",
+   "tags": [
+    "maile",
+    "youtuber",
+    "metro",
+    "kodeks karny"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paweł Kukiz",
+  "Radosław Sikorski",
+  "Elżbieta Witek",
+  "Władysław Kosiniak-Kamysz",
+  "Jarosław Sachajko",
+  "Marek Suski",
+  "Jacek Kurski",
+  "Donald Tusk",
+  "Korwin"
+ ],
+ "running_jokes": [
+  "Powrót Donalda Tuska jako Aragorna na białym koniu",
+  "Zielona Wyspa za rządów Tuska",
+  "Żarty o stanie konta i kredycie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 300,
+   "text": "Oczywiście, że pieniądze dają szczęście, do pewnego momentu."
+  },
+  {
+   "start_seconds": 780,
+   "text": "Jestem zmęczony tym teatrem, taka jest prawda."
+  },
+  {
+   "start_seconds": 805,
+   "text": "Wróci Tusk i znowu będzie Zielona Wyspa."
+  }
+ ]
+}

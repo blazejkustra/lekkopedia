@@ -1,0 +1,103 @@
+{
+ "id": "ct9kvptyKWE",
+ "title": "Długootwarte Caprio - LS #106",
+ "date": "2011-07-24",
+ "duration": 341,
+ "summary": "Prowadzący narzekają na warszawski ZTM po liście czytelniczki do redakcji magazynu, przerywają odcinek reklamą wody Kropla Beskidu (Caprio) i dyskutują o chodzeniu nago po domu. Odcinek kończy krótki skecz o rozliczeniach z pracodawcą i prośba o filmiki od widzów.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "ZTM w Warszawie",
+   "summary_1_sentence": "Prowadzący komentują skargi na komunikację miejską z listu do redakcji pewnego magazynu.",
+   "tags": [
+    "ztm",
+    "warszawa",
+    "komunikacja",
+    "skargi"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Reklama Kropli Beskidu",
+   "summary_1_sentence": "Żartobliwa reklama wody Kropla Beskidu, nowego sponsora odcinka.",
+   "tags": [
+    "reklama",
+    "sponsor",
+    "woda",
+    "caprio"
+   ]
+  },
+  {
+   "start_seconds": 82,
+   "title": "Pani, autobus i mokra bluzka",
+   "summary_1_sentence": "Anegdota o kobiecie czekającej w deszczu na autobus i pretensjach do kierowcy, którą Karol rozwija o szczegóły wizualne.",
+   "tags": [
+    "autobus",
+    "anegdota",
+    "deszcz",
+    "kierowca"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Długo otwarte Caprio",
+   "summary_1_sentence": "Kolejny żart reklamowy o Caprio i prośba do widzów o opinie o komunikacji w ich miastach.",
+   "tags": [
+    "caprio",
+    "reklama",
+    "widzowie",
+    "komunikacja"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Chodzenie nago po domu",
+   "summary_1_sentence": "Dyskusja o tym, czy widzowie chodzą nago po domu i czy rodzina powinna widzieć się nago.",
+   "tags": [
+    "nagość",
+    "dom",
+    "rodzina",
+    "ankieta"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Prośba o filmiki i skecz o pracy",
+   "summary_1_sentence": "Prowadzący zachęcają do wysyłania nagrań, a odcinek zamyka krótki skecz o rozliczeniach z firmą.",
+   "tags": [
+    "widzowie",
+    "filmiki",
+    "skecz",
+    "praca"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Moniczka",
+  "Mieszko",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "Caprio, które długo stało otwarte",
+  "Pani Kasia na dziś",
+  "Grupa na Facebooku na dziś",
+  "Przerywanie odcinka reklamami wody"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "ZTM traktuje ludzi jak bydło, ścisk, opóźnienia i odliczone kwoty."
+  },
+  {
+   "start_seconds": 184,
+   "text": "Przecież to jest Caprio. Caprio nam dużo zapłaciło, długo stało otwarte."
+  },
+  {
+   "start_seconds": 214,
+   "text": "Czy lubicie chodzić nago po domu?"
+  }
+ ]
+}

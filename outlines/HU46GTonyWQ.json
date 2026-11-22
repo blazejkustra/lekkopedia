@@ -1,0 +1,89 @@
+{
+ "id": "HU46GTonyWQ",
+ "title": "Pascal kontra Okrasa - LS #383",
+ "date": "2012-08-15",
+ "duration": 370,
+ "summary": "W dzień pustych krakowskich ulic prowadzący komentują kradzież w domu Steve'a Jobsa i pomysł telewizyjnego show z wysłaniem człowieka na Marsa. Główne wątki to jednolite opakowania papierosów w Australii oraz reklamowanie przez Pascala i Okrasę produktów Lidla.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Puste ulice w Krakowie",
+   "summary_1_sentence": "Włodek dojechał do Karola w pięć minut dzięki pustym ulicom i żartują o zombie.",
+   "tags": [
+    "kraków",
+    "ulice",
+    "święto",
+    "zombie"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Dom Jobsa i Mars jako show",
+   "summary_1_sentence": "Złodzieja z domu Steve'a Jobsa złapano dzięki funkcji Find My iPad, a pomysł lotu na Marsa ma być sfinansowany telewizyjnym programem w stylu Hunger Games.",
+   "tags": [
+    "steve jobs",
+    "find my ipad",
+    "mars",
+    "hunger games"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Papierosy w jednym kolorze",
+   "summary_1_sentence": "Sąd w Australii zatwierdził jednolite szaro-oliwkowe opakowania papierosów bez logo, co prowadzący oceniają z różnych stron.",
+   "tags": [
+    "papierosy",
+    "australia",
+    "opakowania",
+    "marketing"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Pies w ciepłych wodach",
+   "summary_1_sentence": "Karol opowiada o właścicielu, który nosi psa z zapaleniem stawów do ciepłych wód, żeby mógł zasnąć.",
+   "tags": [
+    "pies",
+    "historia",
+    "zwierzęta",
+    "kontrowersja"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Pascal i Okrasa reklamują Lidla",
+   "summary_1_sentence": "Dyskutują o kampanii z udziałem kucharzy Pascala i Okrasy, jakości produktów z marketów oraz o Jamiem Oliverze.",
+   "tags": [
+    "lidl",
+    "okrasa",
+    "pascal",
+    "jamie oliver",
+    "gotowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Steve Jobs",
+  "Hermaszewski",
+  "Pascal",
+  "Okrasa",
+  "Jamie Oliver",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "zombie w Krakowie",
+  "kontrowersyjny i mocny temat Karola z wybuchami",
+  "gotowanie parówek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 56,
+   "text": "Wszyscy wiemy, że dom Steve'a Jobsa okradli, i gościa złapali przez Find My iPad."
+  },
+  {
+   "start_seconds": 314,
+   "text": "Będziesz gotował parówki."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "pOTXnZGXunI",
+ "title": "To musiało się w końcu wydarzyć",
+ "date": "2025-10-10",
+ "duration": 706,
+ "summary": "Piątkowy odcinek zaczyna się od żartów o romperze i telewizji regionalnej, po czym prowadzący komentują premierę pociągu Pesa Gama 3.0, luksusowy apartamentowiec Lewandowskiego, Grokipedię Elona Muska oraz nowych astronautów NASA. Na koniec pojawia się wątek urodzin Karola.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Romper i piątkowy start",
+   "summary_1_sentence": "Odcinek zaczyna się od żartów o piwie Romper i o tym, że program brzmi jak telewizja regionalna.",
+   "tags": [
+    "piwo",
+    "romper",
+    "telewizja regionalna",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 89,
+   "title": "Premiera pociągu Pesa Gama 3.0",
+   "summary_1_sentence": "Prowadzący oglądają i komentują pompatyczną prezentację nowego pociągu Pesy.",
+   "tags": [
+    "Pesa",
+    "pociąg",
+    "prezentacja",
+    "Polsat Plus"
+   ]
+  },
+  {
+   "start_seconds": 203,
+   "title": "Luksusowy apartamentowiec Lewandowskiego",
+   "summary_1_sentence": "Żarty z reklamy apartamentowca przy Chłodnej 35 i „malowanych ścian dla biedaków”.",
+   "tags": [
+    "Lewandowski",
+    "nieruchomości",
+    "luksus",
+    "Warszawa"
+   ]
+  },
+  {
+   "start_seconds": 309,
+   "title": "Grokipedia Elona Muska",
+   "summary_1_sentence": "Rozmowa o zapowiedzi konkurenta Wikipedii od xAI i wątpliwościach co do jego obiektywności.",
+   "tags": [
+    "Musk",
+    "Grokipedia",
+    "Wikipedia",
+    "AI",
+    "lewica"
+   ]
+  },
+  {
+   "start_seconds": 413,
+   "title": "NASA, astronauci i „studio”",
+   "summary_1_sentence": "Żarty ze spiskowej teorii o fałszowaniu lądowania na Księżycu i spekulacje, kto wyreżyseruje misję.",
+   "tags": [
+    "NASA",
+    "Księżyc",
+    "spisek",
+    "Nolan",
+    "Kubrick"
+   ]
+  },
+  {
+   "start_seconds": 542,
+   "title": "Odcinki po angielsku i urodziny Karola",
+   "summary_1_sentence": "Krótki wątek o dubbingu odcinków i lista prezentów, jakie Karol chciałby dostać na urodziny.",
+   "tags": [
+    "urodziny",
+    "prezenty",
+    "Blik",
+    "Porsche",
+    "dubbing"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Janek Śpiewak",
+  "Robert Lewandowski",
+  "Elon Musk",
+  "Denis Villeneuve",
+  "Christopher Nolan",
+  "Stanley Kubrick"
+ ],
+ "running_jokes": [
+  "Zapach przemocy domowej od Romper Extreme",
+  "Prezenty w Żabce u pani",
+  "Prezenty z Porsche Polska",
+  "Karol jako prowadzący telewizji regionalnej TVP Białystok"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 265,
+   "text": "W częściach wspólnych nie znajdzie się ani jedna malowana ściana jak w bloku dla biedaków."
+  },
+  {
+   "start_seconds": 505,
+   "text": "Nolan by chciał być nowym Kubrikiem, ale mu to nie wychodzi."
+  },
+  {
+   "start_seconds": 650,
+   "text": "Podaję kod do Blika, Bliczka przegarnę."
+  }
+ ]
+}

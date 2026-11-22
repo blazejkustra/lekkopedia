@@ -1,0 +1,147 @@
+{
+ "id": "gHV0E5JiqwY",
+ "title": "Dlaczego korporacje zabiły plazmy",
+ "date": "2025-10-27",
+ "duration": 1041,
+ "summary": "Włodek odwiedza Tomka (Stilgara) we Wrocławiu, gdzie zaczyna się tydzień technologiczny. Spierają się, czy plazma Pioneer Kuro jest najlepszym telewizorem, omawiają nowoczesne modele, zasadę działania plazm i powody, dla których zniknęły z rynku. Tomek pokazuje też sprzęt do kalibracji i tłumaczy podstawy pomiarów koloru.",
+ "topics": [
+  {
+   "start_seconds": 42,
+   "title": "Wrocław, Stilgar i brak plazmy",
+   "summary_1_sentence": "Włodek przedstawia gościa i tłumaczy, że nie przywiózł swojego Pioneera Kuro, bo jest zbyt ciężki i wymaga osobnego tunera.",
+   "tags": [
+    "stilgar",
+    "wrocław",
+    "pioneer kuro",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Czy plazma to najlepszy telewizor",
+   "summary_1_sentence": "Włodek broni plazmy, a Tomek przyznaje mu rację w kwestii ruchu, ale prostuje jego wiedzę o kolorach.",
+   "tags": [
+    "plazma",
+    "ruch",
+    "kolory",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 225,
+   "title": "Waga, szkło i wady Kuro",
+   "summary_1_sentence": "Włodek ocenia jakość po wadze, wspomina reakcję żony i przyznaje, że jego telewizor nie ma 4K ani HDR.",
+   "tags": [
+    "waga",
+    "szkło",
+    "kuro",
+    "wady"
+   ]
+  },
+  {
+   "start_seconds": 327,
+   "title": "Jaki telewizor dziś",
+   "summary_1_sentence": "Tomek wskazuje microLED Samsunga i Samsunga S95F jako rozsądny wybór oraz poleca kanał Wybierz TV.",
+   "tags": [
+    "samsung",
+    "sony bravia",
+    "microled",
+    "polecajki"
+   ]
+  },
+  {
+   "start_seconds": 429,
+   "title": "Spektroradiometr i kalibratory",
+   "summary_1_sentence": "Tomek pokazuje swój sprzęt pomiarowy i tłumaczy, dlaczego kalibrator trzeba skalibrować spektroradiometrem.",
+   "tags": [
+    "spektroradiometr",
+    "kalibracja",
+    "pomiary",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 533,
+   "title": "Jak działa plazma",
+   "summary_1_sentence": "Wyjaśnienie, jak gaz, światło UV i luminofor tworzą obraz w plazmie.",
+   "tags": [
+    "plazma",
+    "luminofor",
+    "uv",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Pobór prądu plazmy",
+   "summary_1_sentence": "Spór o to, ile prądu pobiera plazma, kończy się wnioskiem, że wynik zależy od jasności i treści obrazu.",
+   "tags": [
+    "pobór prądu",
+    "grzejnik",
+    "luminancja",
+    "nity"
+   ]
+  },
+  {
+   "start_seconds": 714,
+   "title": "Dlaczego plazmy upadły",
+   "summary_1_sentence": "Tomek wylicza problemy ze skalowaniem, jasnością, HDR, wypalaniem, ceną i regulacjami, a Włodek wraca do teorii spisku korporacji.",
+   "tags": [
+    "plazma",
+    "upadek",
+    "lcd",
+    "korporacje"
+   ]
+  },
+  {
+   "start_seconds": 818,
+   "title": "Kalibracja i kolory",
+   "summary_1_sentence": "Omówienie pracy kalibratora, ograniczeń prostej kalibracji oraz tego, czy jakość światła zmienia wygląd koloru.",
+   "tags": [
+    "kalibracja",
+    "kolory",
+    "gamut",
+    "temperatura barwowa"
+   ]
+  },
+  {
+   "start_seconds": 973,
+   "title": "Zapowiedź tygodnia technologicznego",
+   "summary_1_sentence": "Prowadzący zapowiadają kolejne tematy tygodnia i żartują z kawy robionej w niestandardowy sposób.",
+   "tags": [
+    "zapowiedź",
+    "tydzień technologiczny",
+    "kawa",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stilgar (Tomek)",
+  "Włodek Markowicz",
+  "Monika",
+  "Maciek (Wybierz TV)",
+  "Vincent Teoh (HDTVTest)"
+ ],
+ "running_jokes": [
+  "Pioneer Kuro jako najlepszy telewizor na świecie",
+  "Teoria spisku wielkich korporacji",
+  "Włodek „czasami wie, o czym mówi”",
+  "Przegląd od AI nazywany „przeglądem od jaj”",
+  "Nagrywanie ponad 30 minut mimo uwag montażysty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 276,
+   "text": "Weź go, może się zepsuje po drodze, nie trzeba będzie się nim zajmować."
+  },
+  {
+   "start_seconds": 480,
+   "text": "Kalibrujesz kalibrator i wtedy taki skalibrowany kalibrator możesz sobie."
+  },
+  {
+   "start_seconds": 714,
+   "text": "Nie dało się ich skalować. Nie poszły do 4K, nie mogły być jaśniejsze, wypalały się."
+  }
+ ]
+}

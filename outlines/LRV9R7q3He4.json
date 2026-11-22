@@ -1,0 +1,145 @@
+{
+ "id": "LRV9R7q3He4",
+ "title": "Zgadnij na ile $$$ chciał naciąć Włodka taksówkarz?",
+ "date": "2024-02-12",
+ "duration": 851,
+ "summary": "Włodek opowiada o wyprawie pociągiem z Krakowa do Warszawy: zamówiona taksówka nie przyjechała, pociąg uciekł mu sprzed nosa, a bilet przepadł. W Warszawie taksówkarz spod dworca policzył mu 64 zł za krótką trasę. Pod koniec prowadzący komentują nowe zakrętki na butelkach, zegarek oraz pastę do nadwrażliwych zębów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Podróż Pendolino i nieprzyjazd taksówki",
+   "summary_1_sentence": "Włodek opisuje poranek, w którym zamówiona taksówka nie pojawiła się na czas.",
+   "tags": [
+    "pendolino",
+    "taksówka",
+    "poranek",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Uber i bieg na pociąg",
+   "summary_1_sentence": "Po anulowaniu kursu Włodek zamawia Ubera i biegnie na peron, ale pociąg odjeżdża mu przed nosem.",
+   "tags": [
+    "uber",
+    "pociąg",
+    "peron",
+    "pech"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Czy pociąg powinien poczekać",
+   "summary_1_sentence": "Prowadzący spierają się, czy pociąg ma obowiązek opóźnić odjazd dla biegnącego pasażera.",
+   "tags": [
+    "pkp",
+    "opóźnienia",
+    "dyskusja",
+    "pociągi"
+   ]
+  },
+  {
+   "start_seconds": 267,
+   "title": "Mail do firmy taksówkowej",
+   "summary_1_sentence": "Włodek wysłał skargę do aplikacji taksówkowej, a stracony bilet kosztował go 169 zł.",
+   "tags": [
+    "skarga",
+    "bilet",
+    "freenow",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Taksówka spod dworca w Warszawie",
+   "summary_1_sentence": "Po przyjeździe Włodek wsiada do taksówki z postoju, a Karol twierdzi, że robi się to tylko aplikacją.",
+   "tags": [
+    "warszawa",
+    "dworzec",
+    "taksówka",
+    "apka"
+   ]
+  },
+  {
+   "start_seconds": 403,
+   "title": "Rachunek 64 zł",
+   "summary_1_sentence": "Kierowca żąda 64 zł za trasę, która zwykle kosztuje około 25 zł, więc Włodek oferuje 30 zł.",
+   "tags": [
+    "naciąganie",
+    "cena",
+    "taksometr",
+    "kurs"
+   ]
+  },
+  {
+   "start_seconds": 583,
+   "title": "Podsumowanie przygód",
+   "summary_1_sentence": "Karol dziwi się spokojowi Włodka po serii porannych niepowodzeń.",
+   "tags": [
+    "podsumowanie",
+    "spokój",
+    "komentarze",
+    "doświadczenie"
+   ]
+  },
+  {
+   "start_seconds": 664,
+   "title": "Nowe zakrętki i słomki",
+   "summary_1_sentence": "Rozmawiają o przymocowanych nakrętkach na butelkach i papierowych słomkach.",
+   "tags": [
+    "zakrętki",
+    "butelki",
+    "słomki",
+    "regulacje"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Zakupy na Allegro i sanki",
+   "summary_1_sentence": "Żartują o ciągłych zakupach Karola na Allegro, w tym o sankach na trzy osoby.",
+   "tags": [
+    "allegro",
+    "zakupy",
+    "sanki",
+    "zegarek"
+   ]
+  },
+  {
+   "start_seconds": 768,
+   "title": "Pasta na nadwrażliwość zębów",
+   "summary_1_sentence": "Komentują reklamę produktu na nadwrażliwe zęby, który wreszcie jest dostępny w Polsce.",
+   "tags": [
+    "reklama",
+    "zęby",
+    "produkt",
+    "polska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek",
+  "Kilian",
+  "Sławomir Mentzen"
+ ],
+ "running_jokes": [
+  "Zegarek Włodka głośno wibruje podczas nagrania",
+  "Karol ciągle kupuje coś na Allegro",
+  "Taksówkarze spod dworca jako mafia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 160,
+   "text": "Po prostu widzę pociąg i biegnę jak na filmach."
+  },
+  {
+   "start_seconds": 429,
+   "text": "Czy ja po angielsku z panem rozmawiałem?"
+  },
+  {
+   "start_seconds": 664,
+   "text": "Kupujcie butelki, póki jeszcze wolno, zróbcie zapas słomek."
+  }
+ ]
+}

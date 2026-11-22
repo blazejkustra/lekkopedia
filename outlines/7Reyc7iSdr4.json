@@ -1,0 +1,99 @@
+{
+ "id": "7Reyc7iSdr4",
+ "title": "Ciepły - LS #305",
+ "date": "2012-04-27",
+ "duration": 381,
+ "summary": "Odcinek piątkowy. Prowadzący rozmawiają o czerwonym winie jako diecie, o bieganiu i o mleku, a później o fight clubach w Polsce i o boksie. Kończy go scenka z dresiarzami zaczepiającymi Włodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp, jogging i polecenia",
+   "summary_1_sentence": "Karol wraca z joggingu, zapowiada grupę na Facebooku i kącik poleceń.",
+   "tags": [
+    "wstęp",
+    "jogging",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Czerwone wino jako dieta",
+   "summary_1_sentence": "Żartują, że wino odchudza, i porównują Francję z własnymi nawykami.",
+   "tags": [
+    "wino",
+    "dieta",
+    "francja"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Bieganie i kolana",
+   "summary_1_sentence": "Włodek narzeka, że bieganie nic mu nie daje, a Karol komentuje stan kolan.",
+   "tags": [
+    "bieganie",
+    "sport",
+    "kolana"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Wódka, mleko i koty",
+   "summary_1_sentence": "Zastanawiają się, czy wódka tuczy, i dlaczego nagle mleko ma szkodzić dorosłym i kotom.",
+   "tags": [
+    "wódka",
+    "mleko",
+    "koty",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Fight cluby w Polsce",
+   "summary_1_sentence": "Polecają film i opowiadają o podziemnych walkach, gdzie ludzie bez przerwy się biją.",
+   "tags": [
+    "fight club",
+    "boks",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Boks jako prymitywny sport",
+   "summary_1_sentence": "Dyskutują o prymitywności boksu i cytują Hemingwaya.",
+   "tags": [
+    "boks",
+    "hemingway",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Scenka z dresiarzami",
+   "summary_1_sentence": "Odgrywają zaczepkę dresiarzy wobec Włodka w parku.",
+   "tags": [
+    "skecz",
+    "dresiarze",
+    "przemoc"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Edward Norton",
+  "Brad Pitt",
+  "Ernest Hemingway",
+  "Kleopatra"
+ ],
+ "running_jokes": [
+  "puchar za suchar",
+  "kącik poleceń w piątek",
+  "Karol i jego waga"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 104,
+   "text": "Wiesz co siada? Gdzie muchy na gówno."
+  }
+ ]
+}

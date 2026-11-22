@@ -1,0 +1,105 @@
+{
+ "id": "FOw4UOqP0iA",
+ "title": "Poczta Polska prosi o dane w plikach TXT - Lekko Stronniczy #1191",
+ "date": "2020-04-27",
+ "duration": 776,
+ "summary": "Prowadzący komentują prośbę Poczty Polskiej o przekazanie danych wyborców w plikach TXT bez zabezpieczeń, w kontekście planowanych wyborów 10 maja. W drugiej części żartują z hrabiego Jana Zbigniewa Potockiego, mieszkającego rzekomo na poddaszu lub w piwnicy, i z flanków, a na końcu odpowiadają na komentarze widzów.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Włodek w Moskwie?",
+   "summary_1_sentence": "Żartobliwa zapowiedź o doniesieniach, że Włodek pojawia się w mieście mimo kwarantanny.",
+   "tags": [
+    "żarty",
+    "wstęp",
+    "kwarantanna"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Poczta Polska zbiera dane w plikach TXT",
+   "summary_1_sentence": "Poczta Polska poprosiła o dane milionów wyborców w niezabezpieczonych plikach tekstowych, co prowadzący komentują z sarkazmem.",
+   "tags": [
+    "poczta polska",
+    "wybory",
+    "dane osobowe",
+    "txt"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Czy pliki TXT są bezpieczne",
+   "summary_1_sentence": "Rozmowa o zabezpieczaniu danych i żart o zmianie nazwy pliku na tytuł filmu.",
+   "tags": [
+    "bezpieczeństwo",
+    "dane",
+    "informatyka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 392,
+   "title": "Wybory 10 maja i premier",
+   "summary_1_sentence": "Krótka rozmowa o tym, czy wybory w ogóle się odbędą i w jakiej formie.",
+   "tags": [
+    "wybory",
+    "morawiecki",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 425,
+   "title": "Hrabia na poddaszu i flanki",
+   "summary_1_sentence": "Żarty z hrabiego Potockiego, rzekomego mieszkania na poddaszu lub w piwnicy i sprawy franków zamienianych na złotówki.",
+   "tags": [
+    "hrabia",
+    "potocki",
+    "flanki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 623,
+   "title": "Czy to była ściema",
+   "summary_1_sentence": "Zastanowienie, czy mail Poczty Polskiej mógł być fałszywy, i uwagi o niepoważnym podejściu do trudnych tematów.",
+   "tags": [
+    "fake",
+    "poczta polska",
+    "komentarze",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 727,
+   "title": "Zakończenie i kamera",
+   "summary_1_sentence": "Pożegnanie i dygresja o youtuberach mówiących do kamery.",
+   "tags": [
+    "zakończenie",
+    "kamera",
+    "youtuberzy",
+    "czerwony kapturek"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mateusz Morawiecki",
+  "Jan Zbigniew Potocki"
+ ],
+ "running_jokes": [
+  "Hrabia mieszkający na poddaszu (lub w piwnicy)",
+  "Flanki i zamiana franków na złotówki",
+  "Pytanie o godzinę odcinka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 134,
+   "text": "Poczta Polska zbiera dane wyborców w plikach z notatnika bez haseł."
+  },
+  {
+   "start_seconds": 381,
+   "text": "Będą to najmniej demokratyczne wybory w historii tego kraju."
+  }
+ ]
+}

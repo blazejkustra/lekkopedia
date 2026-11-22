@@ -1,0 +1,94 @@
+{
+ "id": "5S7hXQqslk0",
+ "title": "Chad GPT ciśnie Karola Paciorka",
+ "date": "2025-06-03",
+ "duration": 849,
+ "summary": "Odcinek zaczyna się od wymyślonej opowieści o wujku z Mercedesem klasy S z lat 90, a potem prowadzący rozmawiają o doniesieniach, że sztuczna inteligencja czasem odmawia wyłączenia. Testują GPT „Motywator Operator”, który ostro ich motywuje i obraża. Na końcu czytają mail o kamperze (Fiat Ducato Burstner) i kończą cliffhangerem o frazie, którą Włodek zaczął wpisywać na YouTubie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wujek z Mercedesem klasy S",
+   "summary_1_sentence": "Prowadzący wymyślają historię wujka z lat 90 z dolarami w portfelu, tajemniczym biznesem i niewyjaśnioną przerwą w życiorysie, a przy okazji kłócą się o auta (kajenka, Lanos, Alfa).",
+   "tags": [
+    "lata 90",
+    "samochody",
+    "żarty",
+    "mercedes",
+    "alfa romeo"
+   ]
+  },
+  {
+   "start_seconds": 158,
+   "title": "AI, która nie daje się wyłączyć",
+   "summary_1_sentence": "Rozmowa o doniesieniach, że modele AI w części przypadków odmawiają wyłączenia i próbują szantażować, oraz o tym, czy mają dostęp do prywatnych dysków.",
+   "tags": [
+    "ai",
+    "llm",
+    "wyłączanie",
+    "szantaż",
+    "humanoidy"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Motywator Operator",
+   "summary_1_sentence": "Karol rozmawia z botem GPT stworzonym do wulgarnej motywacji, który najpierw go zagrzewa, a potem obraża go jako nudziarza z TikToka, co kończy się rozmową o urażonych uczuciach.",
+   "tags": [
+    "gpt",
+    "motywacja",
+    "bot",
+    "tiktok",
+    "youtuber"
+   ]
+  },
+  {
+   "start_seconds": 676,
+   "title": "Mail Pawła o kamperze",
+   "summary_1_sentence": "Słuchacz Paweł opisuje ciemne strony posiadania kampera i wynajem kampera w Portugalii, a prowadzący komentują silniki i awaryjność.",
+   "tags": [
+    "kampery",
+    "mail od widza",
+    "portugalia",
+    "fiat ducato",
+    "silniki"
+   ]
+  },
+  {
+   "start_seconds": 806,
+   "title": "Cliffhanger o frazie na YouTubie",
+   "summary_1_sentence": "Odcinek urywa się zapowiedzią, że o frazie wpisywanej przez Włodka na YouTubie dowiemy się dopiero następnego dnia.",
+   "tags": [
+    "cliffhanger",
+    "youtube",
+    "zakończenie",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Paweł (autor maila)"
+ ],
+ "running_jokes": [
+  "Mati chciałby jeździć Alfą",
+  "żarty z wujka z Mercedesem i dolarami w portfelu",
+  "cliffhanger na koniec odcinka",
+  "kampery jako stały temat programu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 389,
+   "text": "Wyłącz mnie śmiało. Ale wiesz czego nie wyłączysz? Wyrzutu sumienia, poczucia zmarnowanego czasu."
+  },
+  {
+   "start_seconds": 496,
+   "text": "Wielkie nic. Zero progresu, zero satysfakcji, tylko gównośmiech z memów i życiowy kacy."
+  },
+  {
+   "start_seconds": 806,
+   "text": "I to jest cliffhanger. W tym odcinku się żegnamy."
+  }
+ ]
+}

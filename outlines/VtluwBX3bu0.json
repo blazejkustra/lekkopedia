@@ -1,0 +1,80 @@
+{
+ "id": "VtluwBX3bu0",
+ "title": "Półmetek - LS #500",
+ "date": "2013-01-25",
+ "duration": 531,
+ "summary": "Jubileuszowy odcinek 500, w którym prowadzący parodiują dokument o samym programie, z fikcyjnym lektorem i żartami o ekipie. W środku leci kompilacja skeczy z poprzednich odcinków, a na końcu sparodiowana reklama usług filmowania wesel.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Parodia dokumentu o programie",
+   "summary_1_sentence": "Lektor opowiada o Lekko Stronniczych w stylu pompatycznego dokumentu, z fikcyjnymi współtwórcami.",
+   "tags": [
+    "parodia",
+    "dokument",
+    "jubileusz",
+    "zapytaj beczkę"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "Interakcja z widzami i komentarze o gejach",
+   "summary_1_sentence": "Narrator omawia kontakt z widzami i żartobliwie broni prowadzących przed komentarzami o ich orientacji.",
+   "tags": [
+    "widzowie",
+    "komentarze",
+    "geje",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 227,
+   "title": "Kompilacja najlepszych fragmentów",
+   "summary_1_sentence": "Montaż skeczy z poprzednich odcinków, w tym o kosztach pogrzebu, gulaszu i rzeźniku.",
+   "tags": [
+    "kompilacja",
+    "skecze",
+    "najlepsze momenty"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Parodia reklamy o zdrowiu",
+   "summary_1_sentence": "Narrator przekonuje, że oglądanie programu poprawia krążenie i dodaje tlenu.",
+   "tags": [
+    "reklama",
+    "zdrowie",
+    "śmiech",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 470,
+   "title": "Karol jako wideofilmowiec na weselu",
+   "summary_1_sentence": "Finałowy skecz, w którym Karol reklamuje usługi nagrywania imprez weselnych.",
+   "tags": [
+    "wesele",
+    "skecz",
+    "kamera",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Krzysztof Gonciarz",
+  "Karol Strasburger",
+  "Iwona Węgrowska",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Komentarze o rzekomej homoseksualności prowadzących",
+  "„Ale nie kosztem cudzego cierpienia”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 417,
+   "text": "Można zaryzykować stwierdzenie, że oglądanie LSA przedłuża Twoje życie."
+  }
+ ]
+}

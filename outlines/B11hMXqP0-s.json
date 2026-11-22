@@ -1,0 +1,118 @@
+{
+ "id": "B11hMXqP0-s",
+ "title": "Poradnik zakupowy dla UŻYWANYCH samochodów- Lekko Stronniczy #1294",
+ "date": "2020-09-17",
+ "duration": 986,
+ "summary": "Poradnik zakupu używanego samochodu zaczyna się od maila widzki Agaty. Prowadzący radzą, gdzie szukać wiedzy (fora, filmy), polecają płatne sprawdzenie auta przez mechanika i opowiadają o zakupach w Niemczech. Na końcu mówią o zbiórce na urodziny Karola.",
+ "topics": [
+  {
+   "start_seconds": 32,
+   "title": "Mail od Agaty",
+   "summary_1_sentence": "Widzka prosi o program dla młodych kierowców i pyta, jak zacząć zdobywać wiedzę o motoryzacji.",
+   "tags": [
+    "mail",
+    "agata",
+    "motoryzacja",
+    "początki"
+   ]
+  },
+  {
+   "start_seconds": 203,
+   "title": "Gdzie szukać wiedzy",
+   "summary_1_sentence": "Radzą korzystać z for internetowych, przypiętych wątków i filmów na YouTubie, ale z ostrożnością.",
+   "tags": [
+    "fora",
+    "youtube",
+    "wiedza",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 255,
+   "title": "Płatne sprawdzenie auta",
+   "summary_1_sentence": "Polecają firmy, których mechanik ogląda auto i przygotowuje raport przed zakupem.",
+   "tags": [
+    "mechanik",
+    "raport",
+    "sprawdzenie",
+    "zakup"
+   ]
+  },
+  {
+   "start_seconds": 386,
+   "title": "Emocje przy kupowaniu",
+   "summary_1_sentence": "Kupujący z emocji nie widzi wad, a mechanik z listą kontrolną je zauważa.",
+   "tags": [
+    "emocje",
+    "wady",
+    "mechanik",
+    "kupno"
+   ]
+  },
+  {
+   "start_seconds": 464,
+   "title": "Auta z Niemiec i baza ogłoszeń",
+   "summary_1_sentence": "Radzą porównywać ceny w niemieckich bazach ogłoszeń, pamiętając, że nie ma aut bez wad.",
+   "tags": [
+    "niemcy",
+    "ceny",
+    "import",
+    "ogłoszenia"
+   ]
+  },
+  {
+   "start_seconds": 567,
+   "title": "Auto z drugiej ręki i z salonu",
+   "summary_1_sentence": "Rozmawiają o tym, czy używane auto z salonu jest pewniejszym zakupem.",
+   "tags": [
+    "salon",
+    "toyota",
+    "przegląd",
+    "kupno"
+   ]
+  },
+  {
+   "start_seconds": 698,
+   "title": "Naprawy samemu i tutoriale",
+   "summary_1_sentence": "Opowiadają o naprawianiu auta według filmów instruktażowych i o potrzebnych narzędziach.",
+   "tags": [
+    "naprawy",
+    "tutoriale",
+    "narzędzia",
+    "olej"
+   ]
+  },
+  {
+   "start_seconds": 810,
+   "title": "Zbiórka na urodziny Karola",
+   "summary_1_sentence": "Omawiają zrzutkę założoną przez widza i wyliczają, ile wpłaciliby widzowie.",
+   "tags": [
+    "zbiórka",
+    "urodziny",
+    "porsche",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Agata",
+  "Marcin",
+  "Adam"
+ ],
+ "running_jokes": [
+  "Zbiórka urodzinowa Karola i zbieranie na Porsche",
+  "Prowadzący jako \"studnia bez dna\" dla widzów"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 282,
+   "text": "Ludzie bardzo się boją poświęcić 200 czy 300 złotych na sprawdzenie auta."
+  },
+  {
+   "start_seconds": 464,
+   "text": "Nie ma samochodów bez wad."
+  }
+ ]
+}

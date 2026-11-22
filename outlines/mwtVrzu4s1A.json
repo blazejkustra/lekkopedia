@@ -1,0 +1,91 @@
+{
+ "id": "mwtVrzu4s1A",
+ "title": "ACTA to ZŁO - LS #236",
+ "date": "2012-01-23",
+ "duration": 440,
+ "summary": "Odcinek w całości poświęcony umowie ACTA. Prowadzący tłumaczą, że umowa chroni interesy dużych koncernów rozrywkowych, a jej przyjęcie odbyło się bez publicznej dyskusji. Wskazują niebezpieczeństwa dla internautów i komentują protesty oraz zamknięcie Megaupload.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "ACTA, czyli komu to potrzebne",
+   "summary_1_sentence": "Prowadzący zaczynają od pytania, kto wymyślił ACTA i komu ta umowa służy.",
+   "tags": [
+    "acta",
+    "intro",
+    "komu to potrzebne"
+   ]
+  },
+  {
+   "start_seconds": 40,
+   "title": "Czym jest ACTA",
+   "summary_1_sentence": "To umowa mająca chronić interesy wytwórni i koncernów rozrywkowych, a wcześniej nie miała publicznej dyskusji.",
+   "tags": [
+    "acta",
+    "piractwo",
+    "koncerny",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Brak jawności i Żakowski",
+   "summary_1_sentence": "Powołują się na artykuł Jacka Żakowskiego, który nie dziwi się buntowi ludzi, skoro ustawa powstawała po cichu.",
+   "tags": [
+    "żakowski",
+    "jawność",
+    "parlament europejski",
+    "protesty"
+   ]
+  },
+  {
+   "start_seconds": 147,
+   "title": "Podpis premiera między rządami",
+   "summary_1_sentence": "Ustawa trafiła do premiera na podpis w okresie przejściowym między dwoma rządami.",
+   "tags": [
+    "premier",
+    "podpis",
+    "rząd",
+    "tryb obiegowy"
+   ]
+  },
+  {
+   "start_seconds": 226,
+   "title": "Protesty i hakerzy",
+   "summary_1_sentence": "Rozważają, czy ataki Anonymous są dobre, i uzasadniają bunt tym, że nikt nie rozmawiał z ludźmi.",
+   "tags": [
+    "anonymous",
+    "protest",
+    "hakerzy",
+    "rząd"
+   ]
+  },
+  {
+   "start_seconds": 302,
+   "title": "Operatorzy i Megaupload",
+   "summary_1_sentence": "Operatorzy internetowi mieliby kontrolować użytkowników, a wspominają zamknięcie Megaupload i Megavideo.",
+   "tags": [
+    "operatorzy",
+    "megaupload",
+    "kontrola",
+    "internet"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jacek Żakowski",
+  "pani Kasia"
+ ],
+ "running_jokes": [
+  "\"komu to potrzebne\"",
+  "zdjęcia poglądowe",
+  "pani Kasia na dziś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 40,
+   "text": "ACTA to jest zmowa i umowa."
+  }
+ ]
+}

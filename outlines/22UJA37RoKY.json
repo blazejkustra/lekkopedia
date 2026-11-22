@@ -1,0 +1,68 @@
+{
+ "id": "22UJA37RoKY",
+ "title": "Premier Norwegii w Taksówce - LS #644",
+ "date": "2013-08-15",
+ "duration": 250,
+ "summary": "Prowadzący omawiają kampanię reklamową premiera Norwegii Jensa Stoltenberga, który jeździł taksówką i rozmawiał z pasażerami. Dalej mowa o wyreżyserowanych pasażerach, norweskich wyborach i wyobrażaniu sobie podobnej akcji Tuska.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Premier Norwegii w taksówce",
+   "summary_1_sentence": "Stoltenberg w kampanii reelekcyjnej wsiada za kierownicę taksówki, by rozmawiać z pasażerami.",
+   "tags": [
+    "norwegia",
+    "stoltenberg",
+    "taksówka",
+    "kampania"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Poparcie w polityce",
+   "summary_1_sentence": "Dyskusja o procencie poparcia i o tym, kto naprawdę rządzi, gdy partia ma 25 procent.",
+   "tags": [
+    "poparcie",
+    "wybory",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Wyreżyserowani pasażerowie",
+   "summary_1_sentence": "Okazuje się, że pięciu z czternastu pasażerów było podstawionych przez agencję reklamową.",
+   "tags": [
+    "reklama",
+    "agencja",
+    "ustawka"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Tusk jako taksówkarz",
+   "summary_1_sentence": "Prowadzący wyobrażają sobie polską wersję akcji i scenę z kierowcą Tuskiem.",
+   "tags": [
+    "tusk",
+    "wybory",
+    "scenka",
+    "parodia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jens Stoltenberg",
+  "Donald Tusk",
+  "Jan Vincent-Rostowski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "kiełbasa wyborcza i zapach grilla",
+  "mówię ludziom, żeby byli lekko stronniczy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 183,
+   "text": "Chciałem tylko was uczulić na tę kiełbasę wyborczą, bo u nas już zaczyna śmierdzieć grillem."
+  }
+ ]
+}

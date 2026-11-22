@@ -1,0 +1,107 @@
+{
+ "id": "vVdV22o-jJw",
+ "title": "Polacy nie używają komputerów - LS #919",
+ "date": "2014-09-04",
+ "duration": 334,
+ "summary": "Prowadzący omawiają statystykę, że 36% Polaków nie korzysta z internetu, i porównują Polskę z innymi krajami Europy. Dyskutują o roli telewizji, związku internetu z liberalizmem i o komentatorze o pseudonimie Werner Heisenberg. Kończą żartami o wyborze banku i billboardzie Radka Kotarskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Polacy a internet",
+   "summary_1_sentence": "Omówienie danych, że 64% Polaków korzysta z internetu, na tle Litwy, Rumunii i sąsiadów.",
+   "tags": [
+    "internet",
+    "statystyki",
+    "polska",
+    "unia"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Osoby po 50 roku życia",
+   "summary_1_sentence": "Rozmowa o tym, że 78% osób po 50. roku życia w ogóle nie używa komputera.",
+   "tags": [
+    "starsi",
+    "komputery",
+    "wiek",
+    "austria"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Telewizja w Polsce",
+   "summary_1_sentence": "Refleksja, że telewizja trzyma się u nas dobrze, i podział na kraje bloku wschodniego i zachodniego.",
+   "tags": [
+    "telewizja",
+    "kraje",
+    "podział",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Internet i liberalizm",
+   "summary_1_sentence": "Teza, że im więcej ludzi korzysta z internetu, tym kraj jest bardziej tolerancyjny.",
+   "tags": [
+    "liberalizm",
+    "tolerancja",
+    "polska",
+    "społeczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 207,
+   "title": "Werner Heisenberg i papierosy",
+   "summary_1_sentence": "Żarty o komentatorze, który pod każdym odcinkiem pisze o papierosach.",
+   "tags": [
+    "komentarze",
+    "papierosy",
+    "widzowie",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 232,
+   "title": "Wybór konta w banku",
+   "summary_1_sentence": "Żartobliwa rozmowa o wyborze banku, który jest różowy i pełen korzyści.",
+   "tags": [
+    "bank",
+    "reklama",
+    "żarty",
+    "konto"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Radek na billboardzie",
+   "summary_1_sentence": "Komentarz do pojawienia się Radka Kotarskiego na billboardzie i żarty o czarnej propagandzie.",
+   "tags": [
+    "radek",
+    "billboard",
+    "telewizja",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Radek Kotarski",
+  "Werner Heisenberg"
+ ],
+ "running_jokes": [
+  "Komentarze o papierosach od Wernera Heisenberga",
+  "Radek Kotarski i telewizja",
+  "Reklama banku z różowym logo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Jeśli dociągniesz do tysiąca, będziesz legendą."
+  },
+  {
+   "start_seconds": 289,
+   "text": "To jest właśnie czarna propaganda lekko stronniczych."
+  }
+ ]
+}

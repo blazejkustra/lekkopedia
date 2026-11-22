@@ -1,0 +1,119 @@
+{
+ "id": "BALMfeIcbf4",
+ "title": "Mały Książe Wielkiej Gry",
+ "date": "2024-01-09",
+ "duration": 775,
+ "summary": "Odcinek zaczyna się od żartów z ubioru Włodka, a potem głównym tematem jest Tetris: level 29, mistrzostwa i to, że nastolatek doprowadził do zawieszenia gry. Dalej mowa o Myszce Miki i utworze Love Me Do w domenie publicznej oraz o maili o chłodzeniu PS4 pastą i termopadami.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Strój Włodka",
+   "summary_1_sentence": "Karol żartuje z bojówek, klapek i zielonych skarpet Adidasa, w których przyszedł Włodek.",
+   "tags": [
+    "ubiór",
+    "bojówki",
+    "klapki",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Wstęp do Tetrisa",
+   "summary_1_sentence": "Rozmawiają o zasadach gry i wspominają film Tetris, który Włodek obejrzał.",
+   "tags": [
+    "tetris",
+    "gra",
+    "film",
+    "klocki"
+   ]
+  },
+  {
+   "start_seconds": 175,
+   "title": "NES, Pegasus i historia Tetrisa",
+   "summary_1_sentence": "Omawiają subkulturę grającą na oryginalnych NES-ach i historię importu rosyjskiej gry.",
+   "tags": [
+    "nes",
+    "pegasus",
+    "nintendo",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 229,
+   "title": "Level 29 i mistrzostwa",
+   "summary_1_sentence": "Tłumaczą, dlaczego level 29 uważano za koniec gry i jak gracze nauczyli się szybszego klikania.",
+   "tags": [
+    "level 29",
+    "mistrzostwa",
+    "pad",
+    "technika"
+   ]
+  },
+  {
+   "start_seconds": 335,
+   "title": "Pokonanie Tetrisa przez 13-latka",
+   "summary_1_sentence": "Opowiadają, jak nastolatek doprowadził do crashu gry z powodu braku pamięci RAM.",
+   "tags": [
+    "crash",
+    "ram",
+    "nastolatek",
+    "rekord"
+   ]
+  },
+  {
+   "start_seconds": 517,
+   "title": "Myszka Miki w domenie publicznej",
+   "summary_1_sentence": "Wyjaśniają, że do domeny publicznej trafiła pierwsza wersja Myszki Miki z kreskówki Steamboat Willie, podobnie jak Love Me Do Beatlesów.",
+   "tags": [
+    "myszka miki",
+    "domena publiczna",
+    "beatlesi",
+    "prawa autorskie"
+   ]
+  },
+  {
+   "start_seconds": 651,
+   "title": "Chłodzenie PS4 i maile",
+   "summary_1_sentence": "Czytają mail o paście PTM 7950, a Włodek tłumaczy, jak wymieniał pastę i smarował ją jak chleb.",
+   "tags": [
+    "ps4",
+    "pasta",
+    "termopady",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 753,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Zapraszają graczy z Małopolski do kontaktu i żegnają się do jutra.",
+   "tags": [
+    "zakończenie",
+    "tetris",
+    "maile"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jurek",
+  "Artur",
+  "The Beatles"
+ ],
+ "running_jokes": [
+  "spadają w dół",
+  "Smaruj chleb",
+  "Ja też nie wiem",
+  "Włodek mistrz mowy polskiej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 87,
+   "text": "Niesamowita sprawa, spadają w dół."
+  },
+  {
+   "start_seconds": 460,
+   "text": "Koleś grał w rękawiczce."
+  }
+ ]
+}

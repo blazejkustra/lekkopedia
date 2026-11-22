@@ -1,0 +1,130 @@
+{
+ "id": "ZHTuXHxdg88",
+ "title": "Włodek wszedł w uniwersum o którym nie ma pojęcia",
+ "date": "2026-04-08",
+ "duration": 828,
+ "summary": "Odcinek zaczyna się od maili o Oli i programie „Wybacz mi”, a potem wraca do marki Folkstar i wiadomości od byłej pracownicy. Prowadzący omawiają też podejrzaną grę na giełdzie przed tweetem Trumpa, akcję Kit Kat z kradzioną ciężarówką, prima aprilis, fikcyjną „straż obywatelską” balkonów i polecają podcast Imponderabilia z Antonim Orłosiem.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Maile o montażystach i programie „Wybacz mi”",
+   "summary_1_sentence": "Prowadzący czytają wiadomości widzów o Oli, odcinkach „Wybacz mi” i haśle „do widzenia Sonara”.",
+   "tags": [
+    "maile",
+    "ola",
+    "wybacz mi",
+    "montaż",
+    "do widzenia"
+   ]
+  },
+  {
+   "start_seconds": 193,
+   "title": "Wiadomość od byłej pracownicy Folkstar",
+   "summary_1_sentence": "Czytają maila od osoby, która pracowała w Folkstar, o wspólnych kolekcjach, strojach sklepowych i chińskiej produkcji.",
+   "tags": [
+    "folkstar",
+    "mail",
+    "marka",
+    "uniwersum"
+   ]
+  },
+  {
+   "start_seconds": 322,
+   "title": "Insider trading przed tweetem Trumpa",
+   "summary_1_sentence": "Omawiają nagły spadek ceny ropy po tweecie Donalda Trumpa i podejrzany ruch na giełdzie 15 minut wcześniej.",
+   "tags": [
+    "trump",
+    "ropa",
+    "giełda",
+    "insider trading",
+    "tweet"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Ciężarówka Kit Kat i akcja marketingowa",
+   "summary_1_sentence": "Kradziona ciężarówka Kit Katów została odzyskana, a Nestlé wykorzystało to w akcji z numerami partii, co prowadzi do narzekań na prima aprilis.",
+   "tags": [
+    "kitkat",
+    "nestlé",
+    "marketing",
+    "prima aprilis",
+    "kradzież"
+   ]
+  },
+  {
+   "start_seconds": 525,
+   "title": "Maile widzów i Folkstar do kompletu",
+   "summary_1_sentence": "Czytają maile o początkach oglądania LS-a oraz dyskutują o kompletowaniu wszystkiego w jednym stylu.",
+   "tags": [
+    "maile",
+    "komplet",
+    "folkstar",
+    "kicz",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Straż obywatelska balkonów",
+   "summary_1_sentence": "Prowadzący czytają post o „straży obywatelskiej” kontrolującej balkony na osiedlu i zastanawiają się, czy to żart.",
+   "tags": [
+    "balkony",
+    "osiedle",
+    "post",
+    "facebook",
+    "straż obywatelska"
+   ]
+  },
+  {
+   "start_seconds": 737,
+   "title": "Polecenie podcastu Imponderabilia",
+   "summary_1_sentence": "Karol poleca odcinek Imponderabiliów z Antonim Orłosiem o pracy w klubie, a potem odcinek kończy się podziękowaniami.",
+   "tags": [
+    "imponderabilia",
+    "antoni orłoś",
+    "polecajka",
+    "podcast",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Aleksandra",
+  "Igor Herbut",
+  "Makłowicz",
+  "Marek Grechuta",
+  "Donald Trump",
+  "Radek",
+  "Martin Stankiewicz",
+  "Dakan",
+  "Wojciech Fibak",
+  "Antoni Orłoś",
+  "Mati",
+  "Grzegorz Jankowski"
+ ],
+ "running_jokes": [
+  "„Nie mogę w to uwierzyć. Naprawdę” z Grzegorzem Jankowskim",
+  "„Do widzenia Sonara”",
+  "Igor Herbut śpiewający cudze piosenki",
+  "Włodek w „uniwersum” Folkstar",
+  "„Za dużo chciałbyś wiedzieć”"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 279,
+   "text": "No jasne, że chińska. Czego się spodziewałeś?"
+  },
+  {
+   "start_seconds": 501,
+   "text": "Jak ja nie znoszę 1 kwietnia."
+  },
+  {
+   "start_seconds": 2011,
+   "text": "Estetyka osiedla to sprawa wspólna, powtarzam, wspólna."
+  }
+ ]
+}

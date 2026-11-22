@@ -1,0 +1,94 @@
+{
+ "id": "ZnAHbXaxucU",
+ "title": "Absurd jak z \"Nic Śmiesznego\" - Lekko Stronniczy 1413",
+ "date": "2021-03-03",
+ "duration": 838,
+ "summary": "Prowadzący zaczynają od krakowskich koszy na śmieci z artykułu o urzędniczym absurdzie, a potem przechodzą do awarii Czajki i pożaru archiwum w Krakowie. Końcówka to żarty z nazwiska Oskara Czechowicza Czechowskiego i zapowiedź odcinka o Hotelu Paradise.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Powitanie widzów i zapowiedź tematu z artykułu o absurdzie w Krakowie.",
+   "tags": [
+    "wstęp",
+    "Kraków",
+    "absurd"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Kosze na śmieci w Krakowie",
+   "summary_1_sentence": "W parku na Prądniku Czerwonym stanęło 35 koszy na śmieci, a prowadzący komentują ich cenę i wygląd.",
+   "tags": [
+    "Kraków",
+    "kosze",
+    "park",
+    "urzędnicy"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "Awaria Czajki i Trzaskowski",
+   "summary_1_sentence": "Żarty o awarii oczyszczalni ścieków Czajka i o tym, czym powinien zajmować się prezydent Warszawy.",
+   "tags": [
+    "Czajka",
+    "Warszawa",
+    "Trzaskowski",
+    "awaria"
+   ]
+  },
+  {
+   "start_seconds": 316,
+   "title": "Pożar archiwum w Krakowie",
+   "summary_1_sentence": "Prowadzący żartują, że nowoczesne archiwum mogło zostać zbudowane po to, by się spaliło.",
+   "tags": [
+    "archiwum",
+    "pożar",
+    "Kraków",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 612,
+   "title": "Oskar Czechowicz Czechowski",
+   "summary_1_sentence": "Mail o nazwiskach przeradza się w rapową improwizację o Oskarze Czechowiczu Czechowskim.",
+   "tags": [
+    "nazwiska",
+    "rap",
+    "improwizacja",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 799,
+   "title": "Zapowiedź Hotelu Paradise",
+   "summary_1_sentence": "Na koniec Karol zapowiada jutrzejszy odcinek poświęcony Hotelowi Paradise.",
+   "tags": [
+    "zapowiedź",
+    "Hotel Paradise",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał Trzaskowski",
+  "Mark Twain",
+  "Oskar Czechowicz Czechowski"
+ ],
+ "running_jokes": [
+  "rapowa improwizacja o Oskarze Czechowiczu Czechowskim",
+  "żarty o celowo spalonym archiwum"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 612,
+   "text": "To nie jest żaden wstyd czegoś nie wiedzieć, gorzej jest jak myślisz, że wszystko wiesz."
+  },
+  {
+   "start_seconds": 717,
+   "text": "Jestem Oskar Czechowicz Czechowski."
+  }
+ ]
+}

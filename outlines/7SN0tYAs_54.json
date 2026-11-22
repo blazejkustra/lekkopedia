@@ -1,0 +1,85 @@
+{
+ "id": "7SN0tYAs_54",
+ "title": "Kulinarne przygody Włodka w Norwegii",
+ "date": "2026-03-12",
+ "duration": 888,
+ "summary": "Włodek opowiada Karolowi o Wielkiej Niezgodności, czyli brakującym miliardzie lat w zapisie geologicznym Ziemi, a prowadzący snują hipotezy o obcych i Atlantydzie. Potem oceniają film Marty Supreme z Timothée Chalametem i Włodek opisuje kolację w Norwegii z głową dorsza. Na koniec czytają niepopularną opinię o organach skazanych na dożywocie.",
+ "topics": [
+  {
+   "start_seconds": 36,
+   "title": "Wielka Niezgodność geologiczna",
+   "summary_1_sentence": "Włodek opowiada o brakującym miliardzie lat w warstwach skał, odkrytym w Wielkim Kanionie przez Johna Wesleya Powella.",
+   "tags": [
+    "geologia",
+    "wielki kanion",
+    "ziemia",
+    "hipotezy"
+   ]
+  },
+  {
+   "start_seconds": 381,
+   "title": "Film Marty Supreme",
+   "summary_1_sentence": "Rozmowa o filmie z Timothée Chalametem: casting, rola Bob Dylana i oceny prowadzących.",
+   "tags": [
+    "film",
+    "marty supreme",
+    "chalamet",
+    "recenzja"
+   ]
+  },
+  {
+   "start_seconds": 545,
+   "title": "Dorsz w Norwegii",
+   "summary_1_sentence": "Włodek opowiada o daniu z rozłożonej głowy dorsza zjedzonym w restauracji w Norwegii.",
+   "tags": [
+    "norwegia",
+    "dorsz",
+    "jedzenie",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 674,
+   "title": "Niepopularna opinia o organach skazanych",
+   "summary_1_sentence": "Mail Zuzi z pomysłem, by skazani na dożywocie byli dawcami organów, i dyskusja o etyce takiego rozwiązania.",
+   "tags": [
+    "niepopularne opinie",
+    "organy",
+    "więzienie",
+    "etyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "John Wesley Powell",
+  "Timothée Chalamet",
+  "Bob Dylan",
+  "Michał Oleszczyk",
+  "Steve Carell",
+  "Donald Trump",
+  "Monika",
+  "Zuzia"
+ ],
+ "running_jokes": [
+  "hot take",
+  "'easy'",
+  "teorie o obcych i Atlantydzie",
+  "ostatnie odcinki Lekko Stronniczego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 195,
+   "text": "Miliard lat jest nieobejmowalny przez w ogóle ludzki umysł."
+  },
+  {
+   "start_seconds": 248,
+   "text": "Ziemia ma 4,5 miliarda lat. Nie mamy zapisu geologicznego z 1 miliarda."
+  },
+  {
+   "start_seconds": 275,
+   "text": "Czyli jednak kochani obcy."
+  }
+ ]
+}

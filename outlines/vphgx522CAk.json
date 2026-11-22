@@ -1,0 +1,107 @@
+{
+ "id": "vphgx522CAk",
+ "title": "Jetpack k*wa! - LS #531",
+ "date": "2013-03-11",
+ "duration": 392,
+ "summary": "Włodek prowadzi odcinek bez Karola, który wraca dopiero w czwartek, i opowiada o grafenie, który może posłużyć do budowy superszybko ładujących się baterii i kondensatorów. Prowadzący zastanawiają się nad telefonami z przezroczystym ekranem i nad tym, jak mało pomysłowe są dziś gadżety filmowych szpiegów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i oczekiwanie na Karola",
+   "summary_1_sentence": "Włodek żartuje z koszuli z cyckami i zapowiada, że w czwartek Karol wróci i zmieni się w nowego Karola.",
+   "tags": [
+    "wstęp",
+    "karol",
+    "żarty",
+    "powrót"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Grafen jako superkondensator",
+   "summary_1_sentence": "Włodek opowiada o grafenie, z którego powstał dysk będący super pojemnościkiem do magazynowania energii.",
+   "tags": [
+    "grafen",
+    "technologia",
+    "nauka",
+    "kondensator"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Szybkie ładowanie telefonów i samochodów",
+   "summary_1_sentence": "Wynalazcy widzą zastosowania grafenu w telefonach ładowanych przez minutę i w samochodach elektrycznych ładowanych jak tankowanie.",
+   "tags": [
+    "baterie",
+    "samochody elektryczne",
+    "ropa",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Baterie w laptopach i grafen w Dolinie Krzemowej",
+   "summary_1_sentence": "Rozmowa o czasie pracy laptopów, o dofinansowaniu badań nad grafenem przez Parlament Europejski i o tym, że baterie są dziś największym problemem sprzętu.",
+   "tags": [
+    "laptopy",
+    "baterie",
+    "parlament europejski",
+    "dolina krzemowa"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Ergonomia sprzętu i ładowanie iPada",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy cieńszy sprzęt jest wygodniejszy, i narzekają na wielogodzinne ładowanie nowego iPada.",
+   "tags": [
+    "ipad",
+    "ergonomia",
+    "ładowanie",
+    "smartfony"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Po co przezroczysty smartfon",
+   "summary_1_sentence": "Włodek i Karol (w wersji z rozmowy) nie potrafią wskazać sensu przezroczystych i giętkich telefonów, a jedyny pomysł to monitory w samochodach i billboardy.",
+   "tags": [
+    "smartfony",
+    "przezroczysty ekran",
+    "giętki ekran",
+    "patenty"
+   ]
+  },
+  {
+   "start_seconds": 335,
+   "title": "Gadżety Bonda",
+   "summary_1_sentence": "Współcześni filmowi agenci mają tylko pistolet i smartfona, a prowadzący wolą mini-rakiety, kastaniety i jetpacki.",
+   "tags": [
+    "james bond",
+    "filmy",
+    "gadżety",
+    "jetpack"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "James Bond",
+  "Hermes"
+ ],
+ "running_jokes": [
+  "Przemiana Karola po powrocie z Indii",
+  "Festyn z panną w stroju ludowym i okrzykami hopa, hopa",
+  "Pytanie do Włodka Markowicza o sens wynalazków i odpowiedź, że nie ma zielonego pojęcia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 259,
+   "text": "Proszę powiedzieć po cholerę nam przezroczysty smartfon?"
+  },
+  {
+   "start_seconds": 363,
+   "text": "Czemu nie może latać jak Hermes? Na przykład nie mogą mu domontować skrzydełek i fru fru."
+  }
+ ]
+}

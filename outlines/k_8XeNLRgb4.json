@@ -1,0 +1,94 @@
+{
+ "id": "k_8XeNLRgb4",
+ "title": "Leonardo Messi - LS #599",
+ "date": "2013-06-13",
+ "duration": 465,
+ "summary": "Ostatni odcinek przed 600., w którym prowadzący komentują oszustwa podatkowe Lionela Messiego i polskie egzaminy z informatyki pisane bez komputera. Prowadzą też ironiczną parodię obrońców tego systemu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wigilia odcinka 600",
+   "summary_1_sentence": "Prowadzący zapowiadają jutrzejszy odcinek i wybieranie pytań widzów.",
+   "tags": [
+    "wstęp",
+    "pytania",
+    "odcinek 600"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Messi i podatki",
+   "summary_1_sentence": "Messi miał uniknąć podatków na około cztery miliony euro, a prowadzący żartują o roli jego ojca.",
+   "tags": [
+    "Messi",
+    "piłka nożna",
+    "podatki",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Egzamin z informatyki bez komputera",
+   "summary_1_sentence": "Uczniowie piszą egzamin z informatyki na kartce, co prowadzący krytykują jako absurd.",
+   "tags": [
+    "szkoła",
+    "informatyka",
+    "egzamin",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Wspomnienia z DOS-a i matury",
+   "summary_1_sentence": "Żartobliwe wspominanie nauki starych programów i sposobu sprawdzania zadań maturalnych.",
+   "tags": [
+    "DOS",
+    "matura",
+    "komputery",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Parodia rady rodziców",
+   "summary_1_sentence": "Scenka, w której prowadzący gratulują ministrowi braku reform i uczą komputera na karteczkach.",
+   "tags": [
+    "parodia",
+    "szkoła",
+    "rada rodziców",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Pożegnanie z żartami o Radiu Wolna Europa i zapowiedź jutrzejszych odpowiedzi na pytania.",
+   "tags": [
+    "zakończenie",
+    "pytania",
+    "humor"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Lionel Messi",
+  "Cristiano Ronaldo",
+  "Gordon Gekko",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Przejęzyczenia typu Leonardo Messi",
+  "Żywe Białoruś"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 190,
+   "text": "Wymień osiem elementów budowy edytora tekstu."
+  },
+  {
+   "start_seconds": 385,
+   "text": "Tu jest komputer, możecie sobie obejrzeć, tu macie karteczki."
+  }
+ ]
+}

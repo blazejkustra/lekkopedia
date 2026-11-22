@@ -1,0 +1,128 @@
+{
+ "id": "QsU1imtiNUo",
+ "title": "Zapadł wyrok w sprawie AdBlocka, czy jego używanie nadal jest legalne? - Lekko Stronniczy 1668",
+ "date": "2022-02-23",
+ "duration": 1028,
+ "summary": "Prowadzący zaczynają od seriali i gier symulacyjnych, a potem rozmawiają o rosyjskiej kulturze, o ochroniarzu, który dorysował oczy postaciom na obrazie, i o rosyjskiej klasyce filmowej i literackiej. Druga część to news o odnalezionej sztucznej szczęce, wspomnienie o Elvisie i długa dyskusja o legalności AdBlocka z mailem widza.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Seriale i listy dialogowe",
+   "summary_1_sentence": "Luźna rozmowa o serialu Rick i Morty i o osobie odpowiedzialnej za listy dialogowe.",
+   "tags": [
+    "seriale",
+    "Rick i Morty",
+    "wstęp",
+    "dialogi"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Symulatory",
+   "summary_1_sentence": "Prowadzący dziwią się popularności symulatorów ciężarówek i samolotów.",
+   "tags": [
+    "gry",
+    "symulatory",
+    "Flight Simulator",
+    "Truck Simulator"
+   ]
+  },
+  {
+   "start_seconds": 140,
+   "title": "Rosyjska literatura i kultura",
+   "summary_1_sentence": "Rozmowa o dobrym wizerunku Rosji w literaturze i o autorach takich jak Nabokov.",
+   "tags": [
+    "Rosja",
+    "literatura",
+    "Nabokov",
+    "wizerunek"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Ochroniarz dorysował oczy obrazowi",
+   "summary_1_sentence": "Pierwszego dnia pracy ochroniarz galerii dorysował oczy postaciom na abstrakcyjnym obrazie.",
+   "tags": [
+    "sztuka",
+    "galeria",
+    "ochroniarz",
+    "newsy"
+   ]
+  },
+  {
+   "start_seconds": 300,
+   "title": "Rosyjskie filmy i książki",
+   "summary_1_sentence": "Prowadzący polecają Dwanaście krzeseł i rozmawiają o Tarkowskim oraz filmie Stalker.",
+   "tags": [
+    "film",
+    "Dwanaście krzeseł",
+    "Tarkowski",
+    "Stalker"
+   ]
+  },
+  {
+   "start_seconds": 406,
+   "title": "Sztuczna szczęka wróciła do właściciela",
+   "summary_1_sentence": "Mężczyzna po 15 latach odzyskał szczękę zgubioną po imprezie w Hiszpanii.",
+   "tags": [
+    "newsy",
+    "szczęka",
+    "Hiszpania",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 484,
+   "title": "Elvis Presley",
+   "summary_1_sentence": "Wspomnienie trudnych momentów z końca życia Elvisa i jego załamania na scenie.",
+   "tags": [
+    "Elvis",
+    "muzyka",
+    "koncert",
+    "biografia"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Legalność AdBlocka",
+   "summary_1_sentence": "Odpowiedź na mail Konrada o tym, czy używanie AdBlocka jest w porządku, i dyskusja o modelu reklamowym YouTube.",
+   "tags": [
+    "AdBlock",
+    "reklamy",
+    "YouTube",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Fiodor Dostojewski",
+  "Nabokov",
+  "Hemingway",
+  "Turgieniew",
+  "Kuprin",
+  "Gogol",
+  "Czechow",
+  "Puszkin",
+  "Tarkowski",
+  "Żuławski",
+  "Elvis Presley",
+  "Paul Bishop",
+  "Dawid Myśliwiec",
+  "Konrad",
+  "Natalia"
+ ],
+ "running_jokes": [
+  "Opiniotwórczy portal donald.pl jako źródło newsów",
+  "Żarty o Hero of the Day"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 603,
+   "text": "Zadziwia mnie, że twórca internetowy, który zarabia z reklam na YouTube, ma sam AdBlocka."
+  },
+  {
+   "start_seconds": 940,
+   "text": "Jeżeli ktoś świadomie wybiera oglądanie YouTube bez AdBlocka, to wie, że to mała cegiełka z jego strony."
+  }
+ ]
+}

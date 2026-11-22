@@ -1,0 +1,130 @@
+{
+ "id": "1arst3OZj2s",
+ "title": "Kryminalne zagadki Ropczyc",
+ "date": "2025-10-01",
+ "duration": 932,
+ "summary": "Odcinek zaczyna się od przekomarzania o uporze i zasadach ograniczania TikToka. Główne wątki to aresztowanie kardiologa z Ropczyc oskarżonego o przyjmowanie łapówek, sondaż CBOS o zadowoleniu Polaków z życia oraz wizyty Nawrockiego i Sikorskiego w USA. Na koniec prowadzący wspominają dawne teksty z LSA i strzelanie na wyjeździe.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Kto jest bardziej uparty",
+   "summary_1_sentence": "Włodek przekonuje, że Karol jest bardziej uparty, i żartobliwie szuka przyczyn w dzieciństwie i starszym bracie.",
+   "tags": [
+    "żarty",
+    "upór",
+    "dzieciństwo",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 69,
+   "title": "Screen time i żelazna zasada",
+   "summary_1_sentence": "Włodek chwali się ograniczeniem TikToka i nową zasadą, o której nie chce jeszcze mówić.",
+   "tags": [
+    "tiktok",
+    "screen time",
+    "nawyki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 121,
+   "title": "Kardiolog z Ropczyc aresztowany",
+   "summary_1_sentence": "68-letni lekarz usłyszał ponad 500 zarzutów korupcyjnych za łapówki od pacjentów, a prowadzący komentują sprawę z lokalnej perspektywy.",
+   "tags": [
+    "ropczyce",
+    "korupcja",
+    "lekarz",
+    "łapówki",
+    "aresztowanie"
+   ]
+  },
+  {
+   "start_seconds": 354,
+   "title": "Załatwianie w kolejce i Sędziszów",
+   "summary_1_sentence": "Rozmowa o wpuszczaniu poza kolejką, o braku szpitala w Ropczycach i o tym, że Sędziszów ma fajniejszą nazwę.",
+   "tags": [
+    "ropczyce",
+    "sędziszów",
+    "służba zdrowia",
+    "kolejki"
+   ]
+  },
+  {
+   "start_seconds": 461,
+   "title": "Poziom zadowolenia Polaków",
+   "summary_1_sentence": "Wyniki badania CBOS pokazują wzrost zadowolenia z życia, co prowadzi do rozmowy o narzekaniu jako sposobie budowania więzi.",
+   "tags": [
+    "cbos",
+    "sondaż",
+    "polacy",
+    "narzekanie",
+    "zadowolenie"
+   ]
+  },
+  {
+   "start_seconds": 614,
+   "title": "Czy pieniądze dają szczęście",
+   "summary_1_sentence": "Prowadzący spierają się, czy pieniądze są niezbędne do szczęścia, czy tylko rozwiązują wiele problemów.",
+   "tags": [
+    "pieniądze",
+    "szczęście",
+    "dochody",
+    "filozofia"
+   ]
+  },
+  {
+   "start_seconds": 716,
+   "title": "Nawrocki i Sikorski w USA",
+   "summary_1_sentence": "Komentarz Adama Traczyka o sukcesach wizyt obu polityków i uwaga, że łączy ich niechęć do Rosji.",
+   "tags": [
+    "polityka",
+    "nawrocki",
+    "sikorski",
+    "usa",
+    "rosja"
+   ]
+  },
+  {
+   "start_seconds": 770,
+   "title": "Strzelanie i teksty z dawnych LSów",
+   "summary_1_sentence": "Włodek wspomina strzelanie na wyjeździe i stary tekst o strzelaniu do Niemców, co kończy się żartami o Alzheimerze i cytatach z LSA.",
+   "tags": [
+    "wspomnienia",
+    "strzelanie",
+    "lsa",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karolina",
+  "Jurek",
+  "Adam Traczyk",
+  "Karol Nawrocki",
+  "Radosław Sikorski",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "afery w Ropczycach i ich „krystaliczność”",
+  "Sędziszów jako fajniejsza miejscowość",
+  "niedokończona żelazna zasada Włodka",
+  "żart „Czy często się pan uśmiecha?”",
+  "cytaty z dawnych odcinków LSA na starość"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 328,
+   "text": "Brałem pieniądze pod stołem oraz drogie alkohole."
+  },
+  {
+   "start_seconds": 630,
+   "text": "Pieniądze szczęścia nie dają, brak pieniędzy szczęście odbiera."
+  },
+  {
+   "start_seconds": 770,
+   "text": "Możemy się wszyscy bardzo nie lubić, ale ruskich nie lubimy bardziej."
+  }
+ ]
+}

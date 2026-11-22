@@ -1,0 +1,130 @@
+{
+ "id": "NPGEduJflvw",
+ "title": "Wielki test słuchawek planarnych",
+ "date": "2025-10-29",
+ "duration": 845,
+ "summary": "Gościnny Tomek (Stilgar) pokazuje własnoręcznie zaprojektowaną, wydrukowaną w 3D ultralekką myszkę i opowiada, skąd wziął ten pomysł. Prowadzący komentują też kamerę z kryptograficznym dowodem autentyczności zdjęć, a potem testują słuchawki planarne. Pod koniec Tomek opowiada o swoim niedosłuchu i o tym, jak dobiera aparaty słuchowe.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wielki kubek na herbatę",
+   "summary_1_sentence": "Odcinek zaczyna się od zachwytu nad ogromnym kubkiem Tomka.",
+   "tags": [
+    "kubek",
+    "herbata",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 34,
+   "title": "Myszka z drukarki 3D",
+   "summary_1_sentence": "Tomek pokazuje swoją ultralekką myszkę i tłumaczy, że zaczęło się od żartu na Reddicie, a potem wywiązuje się dygresja o Wykopie.",
+   "tags": [
+    "myszka",
+    "druk 3D",
+    "open source",
+    "wykop"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Kolejne wersje myszki i waga",
+   "summary_1_sentence": "Tomek porównuje cztery wersje swojej myszki, mierzy je na precyzyjnej wadze i wybiera najlepszą.",
+   "tags": [
+    "myszka",
+    "waga",
+    "prototypy",
+    "gramy"
+   ]
+  },
+  {
+   "start_seconds": 265,
+   "title": "Zero Mouse i myszki za tysiąc złotych",
+   "summary_1_sentence": "Rozmowa o firmie robiącej lekkie myszki dla graczy i o tym, ile ludzie są gotowi za nie zapłacić.",
+   "tags": [
+    "zero mouse",
+    "gracze",
+    "ceny",
+    "sprzęt"
+   ]
+  },
+  {
+   "start_seconds": 318,
+   "title": "Kamera, która dowodzi prawdziwości zdjęć",
+   "summary_1_sentence": "Prowadzący komentują kamerę z weryfikacją zero knowledge proof i zastanawiają się, kto miałby z niej korzystać.",
+   "tags": [
+    "kamera",
+    "sora 2",
+    "autentyczność",
+    "nft"
+   ]
+  },
+  {
+   "start_seconds": 426,
+   "title": "Czym są słuchawki planarne",
+   "summary_1_sentence": "Tomek próbuje wytłumaczyć zasadę działania słuchawek planarnych, a prowadzący zaczynają je testować.",
+   "tags": [
+    "słuchawki",
+    "planarne",
+    "audio",
+    "test"
+   ]
+  },
+  {
+   "start_seconds": 503,
+   "title": "Komfort, Sennheisery i subiektywność dźwięku",
+   "summary_1_sentence": "Porównanie wygody i brzmienia kilku par słuchawek oraz dyskusja o tym, jak bardzo preferencje i budowa głowy wpływają na odbiór dźwięku.",
+   "tags": [
+    "słuchawki",
+    "sennheiser",
+    "komfort",
+    "preferencje"
+   ]
+  },
+  {
+   "start_seconds": 633,
+   "title": "Niedosłuch i aparaty słuchowe",
+   "summary_1_sentence": "Tomek opowiada o swoim niedosłuchu, cenach aparatów słuchowych i o tym, jak sam je dostosowuje.",
+   "tags": [
+    "niedosłuch",
+    "aparaty słuchowe",
+    "airpods",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 788,
+   "title": "Zakończenie i podpuszczanie o Pioniera",
+   "summary_1_sentence": "Na koniec prowadzący żartują o zakupie Pioniera Kuro i zapowiadają kolejne odcinki tygodnia.",
+   "tags": [
+    "pioneer kuro",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Stilgar (Tomek)",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "„Halo, policja” przy wadze „dla dealerów” i przy szarej strefie aparatów słuchowych",
+  "Wykop i niechęć do niego",
+  "Pioneer Kuro i namawianie do jego sprzedaży",
+  "„To nie są tanie rzeczy” w końcówce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 239,
+   "text": "Nie, nie, ja takich rzeczy nie robię. Ja tylko głupie myszki robię."
+  },
+  {
+   "start_seconds": 318,
+   "text": "Kiedyś było lepiej, teraz nie ma."
+  },
+  {
+   "start_seconds": 711,
+   "text": "Najtańszy aparat słuchowy tej marki, które ja noszę, to kosztuje 4500 zł za jeden."
+  }
+ ]
+}

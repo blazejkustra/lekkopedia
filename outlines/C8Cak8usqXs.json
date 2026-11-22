@@ -1,0 +1,134 @@
+{
+ "id": "C8Cak8usqXs",
+ "title": "Zaufaj mi, jestem kłamcą | KWTW",
+ "date": "2015-04-01",
+ "duration": 662,
+ "summary": "Karol Paciorek opowiada, jak powstają newsy i jak są kształtowane, od mitu o paniki po Wojnie światów po współczesny clickbait. Pokazuje, jak tabloidy i telewizje ustalają hierarchię wiadomości, i wspomina manipulację CNN na tle zielonego ekranu.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Wstęp: plotka zamienia się w fakt",
+   "summary_1_sentence": "Paciorek zapowiada odcinek o newsach i o tym, jak historia ich tworzenia zmieniła się z czasem.",
+   "tags": [
+    "newsy",
+    "wstęp",
+    "royal baby",
+    "plotka"
+   ]
+  },
+  {
+   "start_seconds": 63,
+   "title": "Jak powstają wiadomości w telewizji",
+   "summary_1_sentence": "W idealnym świecie dziennikarze ustalają rano najważniejsze informacje, ale wcale nie o tym decyduje obiektywna ważność.",
+   "tags": [
+    "newsroom",
+    "telewizja",
+    "depesze",
+    "czas antenowy"
+   ]
+  },
+  {
+   "start_seconds": 166,
+   "title": "Mit paniki po Wojnie światów",
+   "summary_1_sentence": "Panika po audycji Orsona Wellesa z 1938 roku została wymyślona przez wydawców gazet, którzy tracili reklamodawców na rzecz radia.",
+   "tags": [
+    "orson welles",
+    "wojna światów",
+    "mit",
+    "gazety"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Nowy news: puenta w tytule",
+   "summary_1_sentence": "Wiadomość jest skrojona tak, żeby całą puentę dało się poznać po tytule, co ma zwiększać oglądalność.",
+   "tags": [
+    "news",
+    "tytuł",
+    "ratingi",
+    "kontrowersja"
+   ]
+  },
+  {
+   "start_seconds": 347,
+   "title": "Clickbait i krowa prezydenta",
+   "summary_1_sentence": "Clickbait nie jest nowy, bo już w 1912 roku Washington Post opublikował wywiad z krową prezydenta o imieniu Pauline Wayne.",
+   "tags": [
+    "clickbait",
+    "washington post",
+    "pauline wayne",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 398,
+   "title": "Książki o kreowaniu newsów i tabloidy",
+   "summary_1_sentence": "Paciorek poleca książkę \"Zaufaj mi, jestem kłamcą\" i wskazuje, że Fakt i Super Express sprzedają tyle, co wszystkie inne dzienniki razem.",
+   "tags": [
+    "książki",
+    "tabloidy",
+    "fakt",
+    "super express",
+    "sprzedaż"
+   ]
+  },
+  {
+   "start_seconds": 451,
+   "title": "Wymodelowany serwis informacyjny",
+   "summary_1_sentence": "Paciorek parodiuje serwis, w którym stłuczka celebrytki wypiera ważne wydarzenia ze świata.",
+   "tags": [
+    "parodia",
+    "serwis informacyjny",
+    "celebryci",
+    "krym"
+   ]
+  },
+  {
+   "start_seconds": 535,
+   "title": "CNN i zakrzywianie rzeczywistości",
+   "summary_1_sentence": "CNN pokazywało relacje z frontu z korespondentami stojącymi na tle ekranu, nawet na łódce, która nigdy nie dotknęła wody.",
+   "tags": [
+    "cnn",
+    "korespondenci",
+    "zatoka perska",
+    "ukraina"
+   ]
+  },
+  {
+   "start_seconds": 614,
+   "title": "Zakończenie i prośba o newsy",
+   "summary_1_sentence": "Paciorek zapowiada powrót do tematu i prosi widzów o przesyłanie informacji z lokalnych serwisów.",
+   "tags": [
+    "zakończenie",
+    "research",
+    "kontakt",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Jolanta Pieńkowska",
+  "Kate Middleton",
+  "książę William",
+  "Orson Welles",
+  "Jarosław Kuźniar",
+  "Pauline Wayne",
+  "Justin Bieber"
+ ],
+ "running_jokes": [
+  "Różowa koszula Paciorka w środę",
+  "Powtarzany w nieskończoność klip A child's Happiness is priceless jako ilustracja manipulacji",
+  "Mapa Krymu na Morzu Czerwonym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 321,
+   "text": "Lepiej jest być pierwszym w publikowaniu informacji, nawet niekoniecznie sprawdzonej, bo sprostowanie to kolejny news."
+  },
+  {
+   "start_seconds": 586,
+   "text": "Szkoda tylko, że widać w tym przekazie, że łódka chyba nigdy nie dotknęła wody."
+  }
+ ]
+}

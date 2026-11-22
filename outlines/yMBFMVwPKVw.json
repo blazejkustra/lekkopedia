@@ -1,0 +1,119 @@
+{
+ "id": "yMBFMVwPKVw",
+ "title": "OSIĄGNĄĆ SZCZĘŚCIE - Lekko Stronniczy 1812",
+ "date": "2022-09-13",
+ "duration": 961,
+ "summary": "W odcinku 1812 Włodek opowiada o zakupie nowego telewizora, czyli białego Pioneera Kuro z limitowanej serii, który znalazł na niemieckim portalu z ogłoszeniami. Prowadzący żartują z jego kolejnej zmiany sprzętu, a Włodek relacjonuje dostawę, pierwsze uruchomienie i kalibrację przez port serwisowy. Odcinek kończy się reklamą innego telewizora na sprzedaż.",
+ "topics": [
+  {
+   "start_seconds": 26,
+   "title": "Nowy telewizor i telewizor na sprzedaż",
+   "summary_1_sentence": "Odcinek zaczyna się od żartów o kolejnym telewizorze Włodka oraz ogłoszenia o sprzedaży jego Panasonica z fakturą.",
+   "tags": [
+    "telewizor",
+    "panasonic",
+    "sprzedaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Pioneer Kuro zamiast OLED-a",
+   "summary_1_sentence": "Włodek tłumaczy, że po zakupie OLED-a zatęsknił za plazmą Pioneer Kuro i postanowił kupić model z limitowanej serii.",
+   "tags": [
+    "pioneer kuro",
+    "plazma",
+    "oled",
+    "limitowana seria"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Polowanie na ogłoszenie",
+   "summary_1_sentence": "Opowiada, jak zauważył ogłoszenie białego Kuro za około 200 euro i obawiał się, że jest nieaktualne.",
+   "tags": [
+    "ogłoszenie",
+    "ebay kleinanzeigen",
+    "cena",
+    "kupno"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Dostawa i rozpakowanie",
+   "summary_1_sentence": "Włodek opowiada o kierowcy z papierosem, który przywiózł telewizor, oraz o ostrożnym rozpakowaniu i pierwszym włączeniu.",
+   "tags": [
+    "dostawa",
+    "rozpakowanie",
+    "pierwsze włączenie"
+   ]
+  },
+  {
+   "start_seconds": 480,
+   "title": "Pierwsze wrażenia i filtr anti-glare",
+   "summary_1_sentence": "Omawiają jakość obrazu, czerń i filtr przeciwodblaskowy, który wyróżnia limitowaną serię.",
+   "tags": [
+    "obraz",
+    "czerń",
+    "anti-glare",
+    "wrażenia"
+   ]
+  },
+  {
+   "start_seconds": 619,
+   "title": "Kalibracja przez RS232",
+   "summary_1_sentence": "Włodek opisuje podłączenie przez RS232, wejście w tryb serwisowy i ustawianie napięć oraz bieli.",
+   "tags": [
+    "kalibracja",
+    "rs232",
+    "tryb serwisowy",
+    "napięcia"
+   ]
+  },
+  {
+   "start_seconds": 781,
+   "title": "Różnice względem poprzedniego modelu",
+   "summary_1_sentence": "Rozmawiają o niewielkich różnicach między poprzednim a nowym telewizorem i o zadowoleniu Włodka z zakupu.",
+   "tags": [
+    "porównanie",
+    "plazma",
+    "zadowolenie",
+    "czerń"
+   ]
+  },
+  {
+   "start_seconds": 886,
+   "title": "Złoty Graal i podsumowanie",
+   "summary_1_sentence": "Żartują, że szukanie ideału i ciągłe dłubanie przy napięciach to definicja złotego Graala, po czym zachęcają do kupna telewizora na sprzedaż.",
+   "tags": [
+    "złoty graal",
+    "dłubanie",
+    "podsumowanie",
+    "sprzedaż"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Włodek ciągle kupuje i zmienia telewizory",
+  "Wieczne dłubanie przy napięciach w poszukiwaniu złotego Graala",
+  "Sprzedaż Panasonica z fakturą"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 886,
+   "text": "To jest definicja złotego Graala: nie ma tylko szukać, tylko dłubać i zmieniać napięcie."
+  },
+  {
+   "start_seconds": 243,
+   "text": "Najgorsze było to, że zauważyłem, że on to wystawił pierwszego września."
+  },
+  {
+   "start_seconds": 540,
+   "text": "Ten już bardziej przypomina te nowe telewizory."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "P7PP1nReQgg",
+ "title": "Makabryczny wypadek pod Bytomiem! Zobacz! - LS #652",
+ "date": "2013-08-27",
+ "duration": 256,
+ "summary": "Karol i Włodek omawiają fałszywe linki typu \"makabryczny wypadek pod Bytomiem\", które na Facebooku wyłudzają numery telefonu i zapisują na płatne SMS-y. Tłumaczą, dlaczego nie warto w nie klikać, i dają rady, jak bezpiecznie korzystać z internetu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i folia na ekranie",
+   "summary_1_sentence": "Krótka rozmowa o folii na ekranie telefonu i żart o prezerwatywach.",
+   "tags": [
+    "wstęp",
+    "folia",
+    "telefon",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Facebook i różni użytkownicy",
+   "summary_1_sentence": "Wprowadzenie do tematu kontrowersji wokół Facebooka i tego, że do różnych ludzi trafiają różne przekazy.",
+   "tags": [
+    "facebook",
+    "użytkownicy",
+    "internet",
+    "wprowadzenie"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Link o makabrycznym wypadku",
+   "summary_1_sentence": "Prowadzący zastanawiają się, kto klika w linki typu \"makabryczny wypadek pod Bytomiem\" z elektronicznym zniczem.",
+   "tags": [
+    "clickbait",
+    "wypadek",
+    "bytom",
+    "spam"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Jak działa spam",
+   "summary_1_sentence": "Po kliknięciu otwiera się nowa strona, która prosi o dane i numer komórkowy, co powinno zapalić czerwoną lampkę.",
+   "tags": [
+    "spam",
+    "dane",
+    "numer telefonu",
+    "ostrzeżenie"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Płatne SMS-y",
+   "summary_1_sentence": "Wpisując numer telefonu, użytkownik zgadza się na SMS-y po 3 zł plus VAT za sztukę, a kodu i tak nie dostaje.",
+   "tags": [
+    "sms",
+    "oszustwo",
+    "konsumenci",
+    "uokik"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Zasady bezpiecznego korzystania z internetu",
+   "summary_1_sentence": "Rady: nie podawać danych bez potrzeby, podawać nieprawdziwe dane i używać tymczasowych adresów mailowych.",
+   "tags": [
+    "bezpieczeństwo",
+    "dane",
+    "mail",
+    "porady"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariusz",
+  "Donald Tusk",
+  "Kasia"
+ ],
+ "running_jokes": [
+  "Donald Tusk jako przykład osoby, która mogłaby dać się nabrać"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 155,
+   "text": "Wysyłacie zgodę na robienie z siebie frajera."
+  },
+  {
+   "start_seconds": 181,
+   "text": "Jeśli nie wiecie, po co to jest, nie podawajcie."
+  }
+ ]
+}

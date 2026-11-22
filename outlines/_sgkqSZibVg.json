@@ -1,0 +1,139 @@
+{
+ "id": "_sgkqSZibVg",
+ "title": "Hotel Gołębiewski w Pobierowie [CAŁA PRAWDA]",
+ "date": "2026-06-15",
+ "duration": 926,
+ "summary": "Odcinek zaczyna się od pochwały montażysty Radka, który wystąpił w materiale Filipa Heisera o bieganiu. Prowadzący omawiają mundial, finał Roland Garros i konferencję WWDC. Większą część zajmują follow-upy o hotelu Gołębiewski w Pobierowie i rozmowa o samowoli budowlanej oraz dowodach na nią.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Wstęp i montażysta Radek",
+   "summary_1_sentence": "Prowadzący przypominają, że program współtworzą montażyści, i zapowiadają historię Radka.",
+   "tags": [
+    "wstęp",
+    "montażysta",
+    "radek",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Filip Heiser na Polach Mokotowskich",
+   "summary_1_sentence": "Oglądają materiał reportera Polsatu, który pyta biegaczy o stosunek do biegania, a trafia na Radka.",
+   "tags": [
+    "pulsat",
+    "filip heiser",
+    "bieganie",
+    "sondy uliczne"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Mundial",
+   "summary_1_sentence": "Szybkie typowanie wyników meczów i rozmowa o tym, ile spotkań prowadzący zamierzają obejrzeć.",
+   "tags": [
+    "mundial",
+    "piłka nożna",
+    "typowanie",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 348,
+   "title": "Roland Garros i Maja",
+   "summary_1_sentence": "Karol tłumaczy, że śledził finał Roland Garros, i chwali grę Mai.",
+   "tags": [
+    "tenis",
+    "roland garros",
+    "maja",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 373,
+   "title": "WWDC i nowe systemy Apple",
+   "summary_1_sentence": "Krótkie omówienie konferencji Apple, lokalnych modeli AI w iPhonie i nowej nazwy systemu.",
+   "tags": [
+    "apple",
+    "wwdc",
+    "ai",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 478,
+   "title": "Mail o zgodzie na budowę hotelu Gołębiewski",
+   "summary_1_sentence": "Widzka Zuzanna opisuje, jak według niej Gołębiewski stawiał gminy przed faktem dokonanym.",
+   "tags": [
+    "gołębiewski",
+    "pobierowo",
+    "pozwolenie na budowę",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 555,
+   "title": "Fakty o Pobierowie i spór o dowody",
+   "summary_1_sentence": "Prowadzący porównują zapowiedź inwestycji z obecną wielkością hotelu i spierają się o to, co da się udowodnić.",
+   "tags": [
+    "gołębiewski",
+    "dowody",
+    "inwestycje",
+    "spór"
+   ]
+  },
+  {
+   "start_seconds": 709,
+   "title": "Karpacz i inne hotele",
+   "summary_1_sentence": "Przykład hotelu w Karpaczu, który urósł ponad pozwolenie, i pytanie, czy to częsta praktyka.",
+   "tags": [
+    "karpacz",
+    "hotele",
+    "samowola budowlana",
+    "praktyki"
+   ]
+  },
+  {
+   "start_seconds": 841,
+   "title": "Nadzór i legalizacja samowoli",
+   "summary_1_sentence": "Rozmowa o karach za legalizację samowoli budowlanej i o tym, czy komuś podoba się taki styl biznesu.",
+   "tags": [
+    "nadzór",
+    "kary",
+    "legalizacja",
+    "biznes"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek",
+  "Filip Heiser",
+  "Edward Miszczak",
+  "Paulina Mikuła",
+  "Zuzanna",
+  "Tadeusz Gołębiewski",
+  "Brad Pitt",
+  "Maja"
+ ],
+ "running_jokes": [
+  "Montażysta każdego dnia jest współautorem żartów",
+  "Wybuchający kamper Włodka",
+  "Pytanie, czy to będzie hejt na hotel Gołębiewski"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 568,
+   "text": "Jestem po stronie nierzucania oskarżeniami bezpodstawnymi."
+  },
+  {
+   "start_seconds": 788,
+   "text": "Ja węszę, ale przynajmniej nie stawiam dwa razy wyższego hotelu."
+  },
+  {
+   "start_seconds": 820,
+   "text": "Mniej słów, mniej głupstw."
+  }
+ ]
+}

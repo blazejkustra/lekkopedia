@@ -1,0 +1,103 @@
+{
+ "id": "s25gYd4v4FI",
+ "title": "Historia Sukcesu - Lekko Stronniczy 1932",
+ "date": "2023-02-28",
+ "duration": 915,
+ "summary": "Odcinek nagrywany w samochodzie z powodu remontu w studiu. Prowadzący testują audio w aucie, żartują o cenach mieszkań na Złotej 44 i komentują krowę wożoną w bagażniku, kradzież kostki brukowej na Śląsku oraz historię o płaceniu wykonawcom.",
+ "topics": [
+  {
+   "start_seconds": 51,
+   "title": "Remont w studiu i basen",
+   "summary_1_sentence": "Wyjaśniają, dlaczego nagrywają w samochodzie, i opowiadają o remoncie oraz rozmowie z budowlańcami.",
+   "tags": [
+    "remont",
+    "studio",
+    "samochód",
+    "basen"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Audio w aucie i przebieg",
+   "summary_1_sentence": "Komentują jakość nagłośnienia w samochodzie i przebieg 138 tysięcy kilometrów.",
+   "tags": [
+    "audio",
+    "samochód",
+    "przebieg",
+    "głośniki"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Parodia eksperta i ceny na Złotej 44",
+   "summary_1_sentence": "Po żartach o ekspercie od BMW rozmawiają o cenach mieszkań w wieżowcu Złota 44 w Warszawie.",
+   "tags": [
+    "złota 44",
+    "mieszkania",
+    "warszawa",
+    "ceny",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 462,
+   "title": "Krowa w bagażniku",
+   "summary_1_sentence": "Komentują zdjęcie krowy upchniętej w bagażniku osobówki na drodze wojewódzkiej.",
+   "tags": [
+    "krowa",
+    "bagażnik",
+    "jasło",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 604,
+   "title": "Kradzież kostki brukowej w Miedarach",
+   "summary_1_sentence": "Omawiają historię mężczyzny, który przez lata wynosił po jednej kostce spod dworca, i porównują to do filmów o ucieczkach z więzienia.",
+   "tags": [
+    "kradzież",
+    "miedary",
+    "pkp",
+    "kostka brukowa",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 761,
+   "title": "Cwaniactwo wobec wykonawców",
+   "summary_1_sentence": "Opowiadają o człowieku, który przy budowie domu nie płacił wykonawcom ostatniej raty, i wspominają scenę z filmu Crash.",
+   "tags": [
+    "budowa",
+    "cwaniactwo",
+    "zaliczki",
+    "crash"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rafał Zaorski",
+  "Karolina",
+  "Marcin",
+  "Dominika"
+ ],
+ "running_jokes": [
+  "Karol jako ekspert w BMW",
+  "nagrywanie odcinków w aucie z powodu remontu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 349,
+   "text": "Nie musisz być obrzydliwie bogaty, żeby mieć takie mieszkanie."
+  },
+  {
+   "start_seconds": 488,
+   "text": "Jak masz gospodarstwo i takie jedno auto, to co masz zrobić?"
+  },
+  {
+   "start_seconds": 656,
+   "text": "Granit i piaskowiec to są dwa różne kamienie."
+  }
+ ]
+}

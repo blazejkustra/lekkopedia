@@ -1,0 +1,104 @@
+{
+ "id": "O1gWaGKrNLI",
+ "title": "OBOWIĄZEK WZYWA",
+ "date": "2016-09-09",
+ "duration": 253,
+ "summary": "Paciorek jedzie do Los Angeles na zaproszenie Activision, żeby zobaczyć mistrzostwa świata Call of Duty XP 2016 i premierę Infinite Warfare. Opowiada o graczach, paintballu, panelach z twórcami i o militarnej oprawie finału.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Nie jestem graczem",
+   "summary_1_sentence": "Zaproszenie od Activision na premierę nowego Call of Duty, mimo że autor sam siebie nie uważa za gracza.",
+   "tags": [
+    "call of duty",
+    "activision",
+    "wstęp",
+    "los angeles"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Mistrzostwa świata Call of Duty XP",
+   "summary_1_sentence": "Opis turnieju najlepszych graczy z całego świata i uwaga o słabej polskiej lidze na PlayStation 4.",
+   "tags": [
+    "mistrzostwa",
+    "esport",
+    "playstation 4",
+    "gracze"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Gracze a przemoc",
+   "summary_1_sentence": "Zaskakuje, że dla graczy wojna w grze jest tylko zdobywaniem punktów, co osłabia argument o wpływie gier na agresję.",
+   "tags": [
+    "przemoc",
+    "gry",
+    "gracze",
+    "wojna"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Paintball i Infinite Warfare",
+   "summary_1_sentence": "Autor testuje multiplayer Infinite Warfare i strzela w paintballa, gdzie szybko zostaje trafiony.",
+   "tags": [
+    "paintball",
+    "infinite warfare",
+    "multiplayer",
+    "rozrywka"
+   ]
+  },
+  {
+   "start_seconds": 165,
+   "title": "Atrakcje eventu",
+   "summary_1_sentence": "Przegląd stref z zombie, Modern Warfare Remastered, Black Ops 3 i tyrolką.",
+   "tags": [
+    "atrakcje",
+    "kolejki",
+    "black ops 3",
+    "event"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Panel z ludźmi z NASA",
+   "summary_1_sentence": "Autor idzie na panel z osobami z NASA, które współtworzyły część gry rozgrywającą się w kosmosie.",
+   "tags": [
+    "nasa",
+    "panel",
+    "kosmos",
+    "twórcy gry"
+   ]
+  },
+  {
+   "start_seconds": 223,
+   "title": "Finał i żołnierze",
+   "summary_1_sentence": "Na finale obecni są żołnierze, a całość wygląda jak hołd dla US Army i propaganda sukcesu.",
+   "tags": [
+    "finał",
+    "żołnierze",
+    "us army",
+    "propaganda"
+   ]
+  }
+ ],
+ "people_mentioned": [],
+ "running_jokes": [
+  "Ale ja nie jestem graczem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 10,
+   "text": "Ale ja nie jestem graczem. Tak zabrzmiała moja odpowiedź na zaproszenie Activision."
+  },
+  {
+   "start_seconds": 77,
+   "text": "Nie wydaje mi się, żeby ci chudzi gracze w słuchawkach mieli jakąkolwiek dozę przemocy w sobie."
+  },
+  {
+   "start_seconds": 165,
+   "text": "Dostałem raz kulką, musiałem zejść, bo jeśli raz się zostaje trafionym, to się umiera."
+  }
+ ]
+}

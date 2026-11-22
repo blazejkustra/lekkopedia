@@ -1,0 +1,127 @@
+{
+ "id": "44i9rghckRk",
+ "title": "Metal Blues - LS #417",
+ "date": "2012-10-02",
+ "duration": 469,
+ "summary": "Odcinek z gościnnym udziałem Karoliny w koszulce Manchesteru United, pełen żartów o małżeństwie, delfinach i bogatych dzieciach Instagramu. Główny wątek to lista najgłupszych mandatów oraz pytanie, dlaczego policja bywa przeciwnikiem obywateli, a dalej metki w koszulkach i pytanie do lekarzy.",
+ "topics": [
+  {
+   "start_seconds": 10,
+   "title": "Powitanie i produkty z Biedronki",
+   "summary_1_sentence": "Krótki początek odcinka z poprawianiem wymowy słowa „Biedronka”.",
+   "tags": [
+    "intro",
+    "biedronka",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Po co facetowi żona",
+   "summary_1_sentence": "Żarty o gościnnej Karolinie w koszulce Manchesteru United i o dwóch powodach, dla których warto mieć żonę.",
+   "tags": [
+    "karolina",
+    "żona",
+    "manchester united",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Delfiny i przyjemność",
+   "summary_1_sentence": "Fakt o delfinach uprawiających seks dla przyjemności i skecz o tym, jak mama delfin nakrywa małego delfina.",
+   "tags": [
+    "delfiny",
+    "fakt",
+    "skecz",
+    "bogate dzieci"
+   ]
+  },
+  {
+   "start_seconds": 112,
+   "title": "Jak wygląda pokój delfina",
+   "summary_1_sentence": "Wspólne wymyślanie wyposażenia pokoju nastoletniego delfina, od plakatów Biebera po DVD z Nemo.",
+   "tags": [
+    "delfiny",
+    "pokój",
+    "bieber",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 137,
+   "title": "Najgłupsze mandaty",
+   "summary_1_sentence": "Przegląd absurdalnych mandatów: za wywrotkę na rowerze, parkowanie niepełnosprawnego, hałas w nieistniejącej strefie ciszy i brak numerka na drzwiach.",
+   "tags": [
+    "mandaty",
+    "policja",
+    "absurd",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Dlaczego policja szkodzi zamiast pomagać",
+   "summary_1_sentence": "Rozmowa o limitach mandatów i parodia komendanta, który rozlicza policjantów z liczby wlepionych kar.",
+   "tags": [
+    "policja",
+    "mandaty",
+    "limity",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Metki w koszulkach i Majorka",
+   "summary_1_sentence": "Temat podrzucony przez widza z Majorki o metkach, które gryzą, i skecz o psychologu oraz depresji z tego powodu.",
+   "tags": [
+    "metki",
+    "majorka",
+    "widz",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 371,
+   "title": "Pytanie do lekarzy o piersi pacjentek",
+   "summary_1_sentence": "Pytanie na dziś do widzów lekarzy, czy podniecają ich piersi pacjentek, z prośbą o odpowiedzi w komentarzach.",
+   "tags": [
+    "pytanie",
+    "lekarze",
+    "komentarze"
+   ]
+  },
+  {
+   "start_seconds": 452,
+   "title": "Nowa seria dla Nokii i urodziny Stinga",
+   "summary_1_sentence": "Ogłoszenie nowej serii dla użytkowników telefonów z Windows oraz życzenia dla Stinga z okazji urodzin.",
+   "tags": [
+    "nokia",
+    "windows",
+    "sting",
+    "ogłoszenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Karolina",
+  "Justin Bieber",
+  "Sting"
+ ],
+ "running_jokes": [
+  "bogate dzieci Instagramu",
+  "Biedronka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 35,
+   "text": "Po co facetowi żona: żeby miał co jeść, a drugi powód, żeby nie musiał płacić za seks."
+  },
+  {
+   "start_seconds": 163,
+   "text": "Im lepsze masz auto, tym bardziej cię wali, gdzie zaparkujesz."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A7MJ5GoT-xA",
+ "title": "Anomia - LS #624",
+ "date": "2013-07-18",
+ "duration": 425,
+ "summary": "Odcinek poświęcony oszustwom w pracy: prowadzący omawiają anomię pracowniczą w Polsce i w USA oraz sprytne fałszywe opłaty za wywóz śmieci. Pojawia się też porównanie Clash of Clans do tamagotchi i zapowiedź spotkania w Krakowie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp o spisku i okładce",
+   "summary_1_sentence": "Żartobliwe otwarcie odcinka z drobnymi docinkami o okładce Przekroju.",
+   "tags": [
+    "intro",
+    "przekrój",
+    "żarty",
+    "prowadzący"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Czym jest anomia pracownicza",
+   "summary_1_sentence": "Prowadzący wprowadzają temat strat, jakie pracodawcy ponoszą przez drobne oszustwa pracowników.",
+   "tags": [
+    "anomia",
+    "praca",
+    "straty",
+    "oszustwa"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Przegląd oszustw w pracy",
+   "summary_1_sentence": "Załatwianie prywatnych spraw w czasie pracy, jazda służbowym autem i wydłużanie przerw.",
+   "tags": [
+    "praca",
+    "szef",
+    "samochód firmowy",
+    "przerwy"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Znaleziona dycha",
+   "summary_1_sentence": "Skecz o tym, jak Włodek znalazł banknot dziesięciozłotowy i oddaje go prawowitemu właścicielowi.",
+   "tags": [
+    "skecz",
+    "banknot",
+    "dycha",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Oszuści podszywający się pod Select",
+   "summary_1_sentence": "Fałszywi pracownicy firmy zbierającej odpady wyłudzali od ludzi opłaty administracyjne.",
+   "tags": [
+    "select",
+    "śmieci",
+    "oszustwo",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 363,
+   "title": "Clash of Clans jak tamagotchi",
+   "summary_1_sentence": "Porównanie popularnej gry mobilnej do tamagotchi z lat 90.",
+   "tags": [
+    "tamagotchi",
+    "clash of clans",
+    "gry",
+    "lata 90"
+   ]
+  },
+  {
+   "start_seconds": 389,
+   "title": "Spotkanie w Krakowie",
+   "summary_1_sentence": "Zaproszenie na piątek 26 lipca do House of Beer i żarty o prywatnym samochodzie.",
+   "tags": [
+    "kraków",
+    "house of beer",
+    "zaproszenie",
+    "samochód"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mariusz Max Kolonko",
+  "Rysiu"
+ ],
+ "running_jokes": [
+  "Włodek i jego znaleziona dycha",
+  "Czytanie o kawie jako przykład głupoty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 389,
+   "text": "26 lipca w piątek, w Krakowie w House of Beer, o godzinie 20:00."
+  }
+ ]
+}

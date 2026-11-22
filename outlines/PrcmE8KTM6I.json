@@ -1,0 +1,120 @@
+{
+ "id": "PrcmE8KTM6I",
+ "title": "Brałeś? - LS #608",
+ "date": "2013-06-26",
+ "duration": 426,
+ "summary": "Środowy odcinek o aplikacji studentów Politechniki Gdańskiej, która ma wykrywać narkotyki na podstawie analizy oka, oraz o akcji Facebooka zachęcającej do zostania dawcą organów. Prowadzący żartują też o kamerkach zaklejanych przez Prism, polecają serial Luther, odgrywają skecz o sprzedaży MLM i zapraszają na koncert do klubu Barometr.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp",
+   "summary_1_sentence": "Początek odcinka w żartobliwej, patriotycznej konwencji.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "środa"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Prism i zaklejone kamerki",
+   "summary_1_sentence": "Rozmawiają o inwigilacji i o tym, że zaklejają kamerki w laptopie, tablecie i telefonie.",
+   "tags": [
+    "prism",
+    "prywatność",
+    "kamerki",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 81,
+   "title": "Aplikacja wykrywająca narkotyki",
+   "summary_1_sentence": "Komentują wynalazek studentów Politechniki Gdańskiej, który po zbliżeniu oka do kamery ma rozpoznawać, czy ktoś brał.",
+   "tags": [
+    "aplikacja",
+    "narkotyki",
+    "politechnika gdańska",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 187,
+   "title": "Czy oddałbyś organ",
+   "summary_1_sentence": "Żartują o oddawaniu organów, w tym przeszczepie penisa, i chwalą przeszczepy jako zdrowe rozwiązanie.",
+   "tags": [
+    "organy",
+    "przeszczepy",
+    "zdrowie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 213,
+   "title": "Facebook i dawcy organów",
+   "summary_1_sentence": "Chwalą akcję Facebooka, która zwiększyła liczbę dawców, i chcieliby takiej w Polsce.",
+   "tags": [
+    "facebook",
+    "dawcy organów",
+    "akcja",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Luther i serialowe rady",
+   "summary_1_sentence": "Po raz kolejny namawiają widzów, żeby wreszcie obejrzeli Luthera.",
+   "tags": [
+    "luther",
+    "seriale",
+    "polecenia"
+   ]
+  },
+  {
+   "start_seconds": 292,
+   "title": "Skecz o sprzedaży MLM",
+   "summary_1_sentence": "Odgrywają przymilny skecz sprzedawcy ściereczek i kosmetyków w systemie MLM.",
+   "tags": [
+    "mlm",
+    "skecz",
+    "sprzedaż",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Koncert w Barometrze i zakończenie",
+   "summary_1_sentence": "Przypominają o koncercie z 10 zł z wejściówki na dom dziecka i żegnają się.",
+   "tags": [
+    "koncert",
+    "barometr",
+    "dom dziecka",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Rocky Balboa"
+ ],
+ "running_jokes": [
+  "Obejrzyjcie Luthera",
+  "System MLM i ściereczki za 2000 zł",
+  "Zaklejanie kamerek taśmą",
+  "Przeszczep penisa"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 120,
+   "text": "Po co ja mam mieć aplikację, która mi powie, czy ja brałem narkotyki?"
+  },
+  {
+   "start_seconds": 187,
+   "text": "Ja nie widzę problemu, wszystkie organy łącznie z penisem."
+  },
+  {
+   "start_seconds": 268,
+   "text": "Ile razy będziemy jeszcze mówić, żebyście obejrzeli Luthera?"
+  }
+ ]
+}

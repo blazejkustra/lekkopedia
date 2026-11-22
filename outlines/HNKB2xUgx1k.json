@@ -1,0 +1,107 @@
+{
+ "id": "HNKB2xUgx1k",
+ "title": "Krakowscy Artyści - LS #331",
+ "date": "2012-06-04",
+ "duration": 491,
+ "summary": "Włodek tajemniczo odmawia ujawnienia, nad czym pracuje z gitarą, a Karol próbuje się tego dowiedzieć przez cały odcinek. Prowadzący omawiają też protest krakowskich grajków przeciwko licencjom na występy uliczne, film Avengers wysłany na stację kosmiczną oraz muzykę Marcina Rozynka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Tajemnica Włodka z gitarą",
+   "summary_1_sentence": "Karol męczy Włodka, żeby zdradził, nad czym pracuje z gitarą, a Włodek odmawia.",
+   "tags": [
+    "gitara",
+    "tajemnica",
+    "piosenka",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Hiphopowe oblicze i bazylia",
+   "summary_1_sentence": "Zapowiedź akcji hiphopowej, a potem historia o Włodku jedzącym dekorację z talerza w Warszawie.",
+   "tags": [
+    "hip-hop",
+    "bazylia",
+    "warszawa",
+    "facebook",
+    "śniadanie"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Krakowscy artyści i licencje na ulicy",
+   "summary_1_sentence": "Rozmowa o proteście artystów ulicznych przeciwko komisji decydującej o tym, kto może grać w Krakowie.",
+   "tags": [
+    "kraków",
+    "artyści",
+    "licencje",
+    "protest",
+    "biurokracja"
+   ]
+  },
+  {
+   "start_seconds": 296,
+   "title": "Czy YouTube to ulica",
+   "summary_1_sentence": "Prowadzący porównują YouTube do ulicy, na której każdy może tworzyć, i bronią swobody artystów, wspominając Van Gogha.",
+   "tags": [
+    "youtube",
+    "van gogh",
+    "cenzura",
+    "twórcy"
+   ]
+  },
+  {
+   "start_seconds": 343,
+   "title": "Avengers w kosmosie",
+   "summary_1_sentence": "Film Avengers został wysłany do stacji kosmicznej, a prowadzący żartują o innych filmach, które mogłyby tam trafić.",
+   "tags": [
+    "avengers",
+    "nasa",
+    "kosmos",
+    "filmy",
+    "apollo 13"
+   ]
+  },
+  {
+   "start_seconds": 400,
+   "title": "Marcin Rozynek i zakończenie",
+   "summary_1_sentence": "Karol dzieli się miłością do Marcina Rozynka, a Włodek dalej nie chce zdradzić sekretu.",
+   "tags": [
+    "marcin rozynek",
+    "muzyka",
+    "zakończenie",
+    "tajemnica"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Krzysztof Ibisz",
+  "Dawid Podsiadło",
+  "Kuba Wojewódzki",
+  "Vincent van Gogh",
+  "Marcin Rozynek"
+ ],
+ "running_jokes": [
+  "tajemnica Włodka z gitarą",
+  "Marcin Rozynek The Greatest Hits",
+  "Włodek jedzący dekorację z talerza",
+  "Karol kończy LSA definitywnie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 296,
+   "text": "YouTube to jest właśnie taka ulica, każdy tam może coś robić."
+  },
+  {
+   "start_seconds": 330,
+   "text": "Nigdy nie wchodź do tego katalogu, który masz na pulpicie."
+  },
+  {
+   "start_seconds": 452,
+   "text": "Ja kończę LSA definitywnie."
+  }
+ ]
+}

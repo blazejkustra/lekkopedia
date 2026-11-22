@@ -1,0 +1,96 @@
+{
+ "id": "GXGFII_9n2c",
+ "title": "Jak nas podsłuchują? - LS #901",
+ "date": "2014-08-11",
+ "duration": 278,
+ "summary": "Odcinek o badaniu, w którym z nagrań wideo odtwarzano dźwięk na podstawie drgań paczki chipsów. Prowadzący żartują z konsekwencji dla prywatności, a potem opowiadają o kocie z urządzeniem skanującym sieci WiFi i o tym, jak Google zbiera hasła przez Androida.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Czapka z ośmioma szwami i 901. odcinek",
+   "summary_1_sentence": "Włodek sprawdza oryginalność czapki i prowadzący witają się w 901. odcinku.",
+   "tags": [
+    "czapka",
+    "wstęp",
+    "901 odcinek"
+   ]
+  },
+  {
+   "start_seconds": 35,
+   "title": "Dźwięk odczytany z paczki chipsów",
+   "summary_1_sentence": "Naukowcy odtworzyli dźwięk z mikrodrgań przedmiotów w nagraniu wideo, a prowadzący wyobrażają sobie podsłuch przez okno.",
+   "tags": [
+    "podsłuch",
+    "chipsy",
+    "wideo",
+    "nauka"
+   ]
+  },
+  {
+   "start_seconds": 143,
+   "title": "Niskie częstotliwości i zastosowania",
+   "summary_1_sentence": "Prowadzący zauważają, że metoda działa przy niskich częstotliwościach, i zastanawiają się nad jej dostępnością.",
+   "tags": [
+    "dźwięk",
+    "technologia",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 169,
+   "title": "Kot skanujący sieci WiFi",
+   "summary_1_sentence": "Gość przypiął kotu urządzenie wykrywające niezabezpieczone sieci WiFi na osiedlu.",
+   "tags": [
+    "kot",
+    "wifi",
+    "bezpieczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 194,
+   "title": "Google, Street View i hasła z Androida",
+   "summary_1_sentence": "Prowadzący tłumaczą, że Google zna hasła do sieci dzięki telefonom z Androidem i samochodom Street View.",
+   "tags": [
+    "google",
+    "android",
+    "hasła",
+    "street view"
+   ]
+  },
+  {
+   "start_seconds": 246,
+   "title": "Zakończenie i zapowiedź kolejnego odcinka",
+   "summary_1_sentence": "Żartobliwa rada, by schować kwiatek, chipsy i skarpetki, żeby nikt nas nie podsłuchał.",
+   "tags": [
+    "zakończenie",
+    "żarty",
+    "podsłuch"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Władimir Putin",
+  "Barack Obama",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Czapka z ośmioma szwami",
+  "Karol szeleszczący paczką chipsów",
+  "Hasło Polska dla Polaków"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 44,
+   "text": "To, że Karol rusza tą paczką chipsów, to wszystko przenosi się na jakiś tam dźwięk."
+  },
+  {
+   "start_seconds": 215,
+   "text": "Moje hasło to 1320 podkreślnik wykrzyknik procent Polska dla Polaków."
+  },
+  {
+   "start_seconds": 246,
+   "text": "Schowaj kwiatek, schowaj chipsy, folię aluminiową, może nawet skarpetki."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "T38Ot00Iq7Y",
+ "title": "Gryz szefa McDonalda",
+ "date": "2026-03-11",
+ "duration": 842,
+ "summary": "Odcinek zaczyna się od żartów o widzu, który obiecał wyłączać program po anglicyzmach, a potem prowadzący analizują wideo CEO McDonald's, Chrisa Kempczinskiego, gryzącego nowego burgera. Dalej rozmawiają o filmiku AI z product placementem w serialach, niepopularnej opinii o psychologach dla piłkarzy i raporcie UEFA. Kończą dyskusją o stukaniu w stół i filtrze dźwięku.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Widz, który wyłączył odcinek",
+   "summary_1_sentence": "Prowadzący żartują, że po pierwszym anglicyzmie mogą już swobodnie mówić po angielsku.",
+   "tags": [
+    "anglicyzmy",
+    "widzowie",
+    "wstęp",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "CEO McDonald's i burger",
+   "summary_1_sentence": "Analiza wideo, w którym Chris Kempczinski gryzie nową kanapkę, i dyskusja o tym, czy wygląda przekonująco.",
+   "tags": [
+    "mcdonald's",
+    "ceo",
+    "wideo",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "AI i product placement w serialach",
+   "summary_1_sentence": "Rozmowa o wideo pokazującym, jak platformy mogłyby wstawiać reklamy w seriale za pomocą AI, oraz o przyszłości zaufania do obrazu.",
+   "tags": [
+    "ai",
+    "seriale",
+    "reklama",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 608,
+   "title": "Psychologowie dla piłkarzy i raport UEFA",
+   "summary_1_sentence": "Mail Marty o terapii dla reprezentacji prowadzi do tematu finansów polskich klubów w raporcie UEFA.",
+   "tags": [
+    "piłka nożna",
+    "terapia",
+    "uefa",
+    "kluby",
+    "niepopularne opinie"
+   ]
+  },
+  {
+   "start_seconds": 762,
+   "title": "Stukanie w stół i filtr",
+   "summary_1_sentence": "Widzowie proszą, by nie stukać w stół, więc prowadzący testują filtr i żartują z reakcji.",
+   "tags": [
+    "dźwięk",
+    "stół",
+    "widzowie",
+    "filtr"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Chris Kempczinski",
+  "Mark Zuckerberg",
+  "Dariusz Szpakowski",
+  "Jacek Gmoch",
+  "Wojciech Fibak",
+  "Marta"
+ ],
+ "running_jokes": [
+  "anglicyzmy i widz, który zniknął",
+  "'holy cow' o burgerze",
+  "iPhone Wojciecha Fibaka",
+  "stukanie w stół"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 86,
+   "text": "No po pierwsze jego vibe jest taki jak Mark Zuckerberg pijący wodę na przesłuchaniu."
+  },
+  {
+   "start_seconds": 421,
+   "text": "Zawsze jest 1000 powodów, żeby czegoś nie robić."
+  },
+  {
+   "start_seconds": 629,
+   "text": "Zamiast zmieniać trenerów, lepiej zmienić psychologów."
+  }
+ ]
+}

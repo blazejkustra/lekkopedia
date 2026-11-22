@@ -1,0 +1,88 @@
+{
+ "id": "n3kRCvODJDI",
+ "title": "Od latania możesz umrzeć! - LS #714",
+ "date": "2013-11-21",
+ "duration": 261,
+ "summary": "Prowadzący omawiają promieniowanie kosmiczne, na które narażone są osoby często latające nad biegunami, w tym załogi samolotów. Wyjaśniają, dlaczego trasy prowadzą przez okolice biegunów, i apelują o ostrzeżenia dla pasażerów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i pytanie o Cezara",
+   "summary_1_sentence": "Zaczynają od quizowego pytania i zapowiadają poważny temat o lotach.",
+   "tags": [
+    "intro",
+    "quiz",
+    "latanie"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Temat od Radka Kotarskiego",
+   "summary_1_sentence": "Żartują, że Radek wysłał im temat, bo nie chciało mu się robić o nim Polimatów.",
+   "tags": [
+    "radek kotarski",
+    "polimaty",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Loty nad biegunami",
+   "summary_1_sentence": "Wyjaśniają, że pole magnetyczne przy biegunach przyciąga promieniowanie kosmiczne, a trasy polarne oszczędzają paliwo.",
+   "tags": [
+    "promieniowanie",
+    "bieguny",
+    "loty",
+    "fizyka"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Stewardesy i emerytury",
+   "summary_1_sentence": "Przytaczają relację znajomej stewardesy o krótszej karierze załóg przez promieniowanie.",
+   "tags": [
+    "stewardesy",
+    "praca",
+    "emerytura",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 190,
+   "title": "Burze słoneczne i dawki",
+   "summary_1_sentence": "Omawiają ryzyko podczas burz słonecznych i podają jednostki dawek promieniowania.",
+   "tags": [
+    "burze słoneczne",
+    "dawki",
+    "sievert",
+    "rem"
+   ]
+  },
+  {
+   "start_seconds": 240,
+   "title": "Statystyki promieniowania",
+   "summary_1_sentence": "Podają, że przeciętny człowiek jest narażony na około 250 milirema rocznie.",
+   "tags": [
+    "statystyki",
+    "promieniowanie",
+    "zdrowie",
+    "rentgen"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski",
+  "Juliusz Cezar"
+ ],
+ "running_jokes": [
+  "Polimaty, których Radek nie chciał robić"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 143,
+   "text": "Chciałbym, żeby oni mi napisali na kartce: wsiadasz do samolotu, może cię to narazić na promieniowanie."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "fuk6aUXKv6Y",
+ "title": "To NIE JEST odcinek dla mieszczuchów - Lekko Stronniczy 1516",
+ "date": "2021-07-26",
+ "duration": 1050,
+ "summary": "Odcinek nagrany w sadzie jako nowy format rolniczy: upadek Ursusa, ryż z kosmosu, rabunki wśród pszczół, ogłoszenia o ciągnikach John Deere i ceny żywca. Na koniec wspominają zbiór jabłek, bieg do leśnego cmentarza z I wojny i ochronę sadu przed złodziejami.",
+ "topics": [
+  {
+   "start_seconds": 28,
+   "title": "Format agrobiznes i traktor T25",
+   "summary_1_sentence": "Zapowiadają nowy rolniczy format odcinka i żartują ze starego traktora T25 Władimirec.",
+   "tags": [
+    "agrobiznes",
+    "traktor",
+    "t25",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Upadek Ursusa",
+   "summary_1_sentence": "Omawiają upadłość polskiego producenta ciągników i pytają, jak do niej doszło.",
+   "tags": [
+    "ursus",
+    "upadłość",
+    "traktory",
+    "przemysł"
+   ]
+  },
+  {
+   "start_seconds": 239,
+   "title": "Ryż z kosmosu",
+   "summary_1_sentence": "Komentują materiał o chińskim ryżu, który poleciał w kosmos, a potem został zasadzony na polach doświadczalnych.",
+   "tags": [
+    "chiny",
+    "ryż",
+    "kosmos",
+    "rolnictwo"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Politycy PSL o upadku Ursusa",
+   "summary_1_sentence": "Czytają, że politycy PSL pytają, co zrobiło ministerstwo, by nie dopuścić do upadku firmy, i tłumaczą sobie, co znaczy upadłość spółki.",
+   "tags": [
+    "psl",
+    "ursus",
+    "polityka",
+    "upadłość"
+   ]
+  },
+  {
+   "start_seconds": 399,
+   "title": "Rabunki w rodzinach pszczelich",
+   "summary_1_sentence": "Czytają o napadach jednych pszczół na ule innych i o tym, jak się przed nimi zabezpieczać.",
+   "tags": [
+    "pszczoły",
+    "pszczelarstwo",
+    "natura"
+   ]
+  },
+  {
+   "start_seconds": 556,
+   "title": "Ogłoszenia i ceny rolnicze",
+   "summary_1_sentence": "Przeglądają reklamy kontekstowe i ogłoszenia o ciągnikach John Deere oraz ceny żywca i porównują klasy mięsa do mercedesów.",
+   "tags": [
+    "john deere",
+    "ogłoszenia",
+    "ceny",
+    "żywiec"
+   ]
+  },
+  {
+   "start_seconds": 716,
+   "title": "Jabłka, sok i cukier",
+   "summary_1_sentence": "Opowiadają o zbieraniu jabłek w dzieciństwie, oddawaniu ich do tłoczni oraz przyswajalności witamin i cukrów w soku.",
+   "tags": [
+    "jabłka",
+    "sad",
+    "sok",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 849,
+   "title": "Cmentarz w lesie i ochrona sadu",
+   "summary_1_sentence": "Jeden z prowadzących opowiada o biegu do leśnego cmentarza z I wojny światowej, po czym żartują o ochronie sadu przed intruzami.",
+   "tags": [
+    "cmentarz",
+    "wieś",
+    "bieganie",
+    "sad"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz",
+  "David Attenborough",
+  "Martyna",
+  "Przemek"
+ ],
+ "running_jokes": [
+  "Władimirec T25",
+  "Kultura pracy silnika jak zegarek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 106,
+   "text": "Kulturę pracy silnika, to jak zegarek chodzi."
+  }
+ ]
+}

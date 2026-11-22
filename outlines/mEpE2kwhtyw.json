@@ -1,0 +1,85 @@
+{
+ "id": "mEpE2kwhtyw",
+ "title": "Podatek od smartphonów - LS #889",
+ "date": "2014-07-24",
+ "duration": 325,
+ "summary": "Prowadzący komentują pomysł opłat od telefonów i tabletów na rzecz ZAiKS, porównując go do abonamentu RTV. Rozmawiają też o skutkach internetu dla twórców i o podejściu do żartów, a dalej o tygodniu obrabiania Radka, który jest w termach na Węgrzech.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Opłata od smartfonów dla ZAiKS",
+   "summary_1_sentence": "Prowadzący tłumaczą ideę opodatkowania telefonów i tabletów jako rekompensaty dla artystów za kopiowanie muzyki.",
+   "tags": [
+    "zaiks",
+    "prawa autorskie",
+    "podatek",
+    "smartfony"
+   ]
+  },
+  {
+   "start_seconds": 95,
+   "title": "Porównanie do abonamentu RTV",
+   "summary_1_sentence": "Prowadzący zauważają, że opłata ma podobną logikę jak abonament RTV, i bronią artystów przed demonizowaniem ZAiKS.",
+   "tags": [
+    "abonament",
+    "rtv",
+    "artyści"
+   ]
+  },
+  {
+   "start_seconds": 134,
+   "title": "Internet a prawa autorskie",
+   "summary_1_sentence": "Rozmowa o tym, ile problemów internet przyniósł prasie, muzyce i filmom, z żartem o projekcie CIA.",
+   "tags": [
+    "internet",
+    "media",
+    "cia"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Edukacyjność programu",
+   "summary_1_sentence": "Włodek mówi, że program ma walor edukacyjny, bo widzowie doszukują się prawdy w żartach.",
+   "tags": [
+    "program",
+    "żarty",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Radek w termach",
+   "summary_1_sentence": "Prowadzący obrabiają Radkowi dupę i opisują termy oraz baseny z bąbelkami.",
+   "tags": [
+    "radek",
+    "termy",
+    "wakacje"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karolina",
+  "Radek",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Tydzień obrabiania dupy Radkowi",
+  "Jądra Radka pieszczone przez bąbelki w termach",
+  "Jestem kotem, nie dogadasz się ze mną"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 134,
+   "text": "Może wyłączmy internet i wracamy do tego, co mówimy od zawsze: to jest projekt CIA."
+  },
+  {
+   "start_seconds": 197,
+   "text": "Ludzie oglądają program, widzą ten żart i doszukują się prawdy w nim."
+  },
+  {
+   "start_seconds": 289,
+   "text": "Jestem kotem, nie dogadasz się ze mną."
+  }
+ ]
+}

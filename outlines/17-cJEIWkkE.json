@@ -1,0 +1,108 @@
+{
+ "id": "17-cJEIWkkE",
+ "title": "Reprezentacja powinna grać za darmo",
+ "date": "2024-11-01",
+ "duration": 941,
+ "summary": "Prowadzący zaczynają od maili widzów o botoksie, po czym dyskutują, czy reprezentanci Polski powinni dostawać pieniądze za grę w kadrze, powołując się na przykład Chorwacji. W drugiej części komentują wywiad z mieszkańcem o wypadku tira z piwem, partacką robotę fachowców i bezsensowne telefony o dofinansowaniu.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Botoks i maile od widzów",
+   "summary_1_sentence": "Czytają opinie widzów o botoksie, od zwolenniczek zabiegu po osoby powołujące się na badania o obniżonej emocjonalności.",
+   "tags": [
+    "botoks",
+    "maile widzów",
+    "uroda",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 127,
+   "title": "Wideo o podróżniku w czasie",
+   "summary_1_sentence": "Karol pokazuje materiał z podróżnikiem w czasie i poleca autora oryginalnego contentu.",
+   "tags": [
+    "wideo",
+    "podróżnik w czasie",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 227,
+   "title": "Czy reprezentanci powinni dostawać pieniądze",
+   "summary_1_sentence": "Włodek chwali chorwacki model, w którym piłkarze nie biorą pieniędzy za kadrę, a Karol zastanawia się nad symboliczną stawką.",
+   "tags": [
+    "piłka nożna",
+    "reprezentacja",
+    "chorwacja",
+    "pieniądze",
+    "lewandowski"
+   ]
+  },
+  {
+   "start_seconds": 410,
+   "title": "Wywiad po wypadku tira z piwem",
+   "summary_1_sentence": "Oglądają reportaż z miejsca wypadku, w którym rozmówcy komentują rozbite piwo i własne dorabianie do renty.",
+   "tags": [
+    "wypadek",
+    "piwo",
+    "reportaż",
+    "wywiad uliczny"
+   ]
+  },
+  {
+   "start_seconds": 595,
+   "title": "Partacka robota fachowców przy remoncie",
+   "summary_1_sentence": "Śmieją się z nagrania, w którym właściciel wykłóca się z ekipą remontową o krzywo położone płytki.",
+   "tags": [
+    "remont",
+    "fachowcy",
+    "płytki",
+    "nagranie"
+   ]
+  },
+  {
+   "start_seconds": 776,
+   "title": "Telefony o dofinansowaniu",
+   "summary_1_sentence": "Omawiają rozmowę telefoniczną o dofinansowaniu do domu i przestrzegają przed zbieraniem danych przez telemarketerów.",
+   "tags": [
+    "telefony",
+    "dofinansowanie",
+    "oszustwo",
+    "porady"
+   ]
+  },
+  {
+   "start_seconds": 855,
+   "title": "Uber i promocje w aplikacji",
+   "summary_1_sentence": "Na koniec żartują z powiadomień Ubera zachęcających do przejazdu i kończą odcinek.",
+   "tags": [
+    "uber",
+    "aplikacje",
+    "promocje",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Lewandowski",
+  "Pan Jan",
+  "Adaś",
+  "Zdzich"
+ ],
+ "running_jokes": [
+  "Dycha za mecz",
+  "Czy ty normalny czy walnięty",
+  "Elektryk wysokich napięć dorabiający do renty",
+  "Pan od flag"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 332,
+   "text": "Grasz z orzełkiem, jesteś dumnym reprezentantem i zarabiasz w swoim klubie."
+  },
+  {
+   "start_seconds": 750,
+   "text": "Sorry, czasem trzeba zrobić overtime, dorabiam do renty, bo cienka renta."
+  }
+ ]
+}

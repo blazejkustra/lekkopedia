@@ -1,0 +1,96 @@
+{
+ "id": "0f4cfKH12hU",
+ "title": "Lichwiarze - LS #206",
+ "date": "2011-12-12",
+ "duration": 354,
+ "summary": "Przedświąteczny odcinek, w którym prowadzący komentują lichwiarzy i firmy pożyczkowe, a potem aferę z jedną modelką w kampanii H&M. Ogłaszają też zwycięzców konkursu świątecznego i odpowiadają na mail z prośbą o pomysły na prezent dla faceta. Całość kończy się kolędami.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i kolęda",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek kolędą i witają panią Kasię.",
+   "tags": [
+    "intro",
+    "kolęda",
+    "pani kasia",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Grupa na Facebooku i pani Kasia",
+   "summary_1_sentence": "Żarty o tym, że pani Kasia musi być młoda, oraz grupa o wąchaniu szklanki przed nalaniem napoju.",
+   "tags": [
+    "facebook",
+    "pani kasia",
+    "studenci",
+    "wiek"
+   ]
+  },
+  {
+   "start_seconds": 56,
+   "title": "Lichwiarze i Provident",
+   "summary_1_sentence": "Rozmowa o lichwie, drobnym druczku w umowach i firmach pożyczkowych oraz o wyroku sądu w sprawie zbyt wysokich odsetek.",
+   "tags": [
+    "lichwa",
+    "pożyczki",
+    "umowy",
+    "provident",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "H&M i jedno ciało modelki",
+   "summary_1_sentence": "Sklep H&M w Skandynawii użył jednego ciała modelki do zdjęć z twarzami różnych dziewczyn, a prowadzący żartują z Photoshopa.",
+   "tags": [
+    "h&m",
+    "modelki",
+    "photoshop",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Konkurs świąteczny i filmiki widzów",
+   "summary_1_sentence": "Prowadzący zapowiadają konkurs z Photoshopem, rozdają trzy egzemplarze książki i dziękują za nadesłane filmiki.",
+   "tags": [
+    "konkurs",
+    "książki",
+    "widzowie",
+    "filmiki"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Mail o prezentach dla facetów",
+   "summary_1_sentence": "Widzka pyta o pomysły na prezent dla mężczyzny, a prowadzący wymieniają własne życzenia, między innymi Forzę 4 i Porsche.",
+   "tags": [
+    "prezenty",
+    "mail",
+    "xbox",
+    "porsche"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Lilit"
+ ],
+ "running_jokes": [
+  "Pani Kasia zawsze młoda, bo musi mieć wiek prowadzących",
+  "Marzenie o Porsche"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 83,
+   "text": "Czytajcie całe umowy, jeżeli podpisujecie cokolwiek, co jest warte więcej niż 3 złote."
+  },
+  {
+   "start_seconds": 264,
+   "text": "Ja bym chciał Forzę 4 na Xboxa."
+  }
+ ]
+}

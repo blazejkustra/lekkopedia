@@ -1,0 +1,74 @@
+{
+ "id": "6zvCBQJG7to",
+ "title": "Państwo Prawa - LS #573",
+ "date": "2013-05-08",
+ "duration": 400,
+ "summary": "Prowadzący zaczynają od reakcji widzów na ich przesiadkę z Maca na Windowsa i od żartów o stronie Karoliwod.pl. Główne tematy to eskortowani kibice w pociągu TLK, którzy zajęli miejsca pasażerów, oraz Wrocławianin oskarżony o kradzież batoników z Biedronki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Hejt za Windowsa i Karoliwod.pl",
+   "summary_1_sentence": "Wracają do tematu Windowsa i żartują o reklamie na stronie Karoliwod.pl.",
+   "tags": [
+    "windows",
+    "apple",
+    "hejt",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Arka Gdynia i GKS Tychy w pociągu",
+   "summary_1_sentence": "Opowiadają, jak policja usunęła pasażerów z trzech wagonów, żeby kibice mogli jechać z eskortą.",
+   "tags": [
+    "kibice",
+    "pociąg",
+    "policja",
+    "tlk",
+    "pkp"
+   ]
+  },
+  {
+   "start_seconds": 191,
+   "title": "Państwo prawa i prawa pasażera",
+   "summary_1_sentence": "Pytają, dlaczego ludzie z biletami i miejscówkami musieli stać, i porównują sytuację do Hiszpanii.",
+   "tags": [
+    "prawa pasażera",
+    "państwo prawa",
+    "bilet",
+    "mecz"
+   ]
+  },
+  {
+   "start_seconds": 273,
+   "title": "Batoniki z Biedronki",
+   "summary_1_sentence": "Omawiają historię 21-latka z Wrocławia, któremu za kradzież batoników i złamanie nosa ochroniarzowi grozi do 10 lat więzienia.",
+   "tags": [
+    "wrocław",
+    "biedronka",
+    "kradzież",
+    "prawo",
+    "kinder bueno"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Karoliwod.pl i naga dupa Włodka",
+  "Dwa batoniki Kinder Bueno za 9 zł",
+  "Śmieszny dworzec, śmieszne prawo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 191,
+   "text": "Czy to jest państwo prawa?"
+  },
+  {
+   "start_seconds": 335,
+   "text": "Za te dwa batoniki grozi mu do 10 lat więzienia."
+  }
+ ]
+}

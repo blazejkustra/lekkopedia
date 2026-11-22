@@ -1,0 +1,133 @@
+{
+ "id": "9r7W9qzr5c8",
+ "title": "To istnieje! Można kupić farbę do trawy - Lekko Stronniczy 1815",
+ "date": "2022-09-16",
+ "duration": 1003,
+ "summary": "Prowadzący otwierają paczkę od widzów z listą zespołów zakazanych w radiowęźle liceum i wspominają szkolne anegdoty. Dalej mówią o paczkomatach na Ursynowie, o odejściu Jacka Kurskiego z TVP i odwołanym koncercie disco polo na Przekopie Mierzei Wiślanej. Pokazują też reklamę farby do trawy i czytają maile widzów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Paczka od widzów z listą zakazanych zespołów",
+   "summary_1_sentence": "Włodek i Karol czytają kartkę od widzów z alfabetyczną listą zespołów zakazanych w radiowęźle liceum i komentują dobór wykonawców.",
+   "tags": [
+    "paczka",
+    "lista zespołów",
+    "liceum",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Szkolna anegdota o księdzu i zdjęciu",
+   "summary_1_sentence": "Wspominają wycieczkę z księdzem, na której jedna wygłupiająca się przy zdjęciu mina wywołała oburzenie.",
+   "tags": [
+    "szkoła",
+    "ksiądz",
+    "wspomnienia",
+    "zdjęcie"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Tajemnicza paczka z maską",
+   "summary_1_sentence": "Prowadzący rozpakowują paczkę z maską i balonami, która przyszła od zespołu promującego nowy album.",
+   "tags": [
+    "paczka",
+    "maska",
+    "album",
+    "balony"
+   ]
+  },
+  {
+   "start_seconds": 244,
+   "title": "Paczkomaty na Ursynowie",
+   "summary_1_sentence": "Rozmowa o skardze mieszkańców na hałas z paczkomatu pod oknami i o tym, jak zachowują się jego użytkownicy.",
+   "tags": [
+    "paczkomat",
+    "ursynów",
+    "hałas",
+    "mieszkańcy"
+   ]
+  },
+  {
+   "start_seconds": 431,
+   "title": "Parkowanie na awaryjnych i Wisłostrada",
+   "summary_1_sentence": "Prowadzący narzekają na kierowców parkujących na awaryjnych i dziwią się nazwie warszawskiej ulicy.",
+   "tags": [
+    "parkowanie",
+    "samochody",
+    "warszawa",
+    "wisłostrada"
+   ]
+  },
+  {
+   "start_seconds": 536,
+   "title": "Odejście Kurskiego i koncert disco polo",
+   "summary_1_sentence": "Komentarz do odwołania Jacka Kurskiego, zapowiedzi nowego prezesa TVP i odwołanego koncertu z okazji Przekopu Mierzei Wiślanej.",
+   "tags": [
+    "kurski",
+    "tvp",
+    "disco polo",
+    "przekop"
+   ]
+  },
+  {
+   "start_seconds": 694,
+   "title": "Malowanie trawy na zielono",
+   "summary_1_sentence": "Prowadzący wspominają polityków z wypożyczonym sprzętem na zdjęciach i oglądają materiał o farbie do trawy, którą można pomalować trawnik.",
+   "tags": [
+    "farba do trawy",
+    "morawiecki",
+    "trawa",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 852,
+   "title": "Maile od widzów i incydent koło zegarmistrza",
+   "summary_1_sentence": "Czytają maila Dominiki o zepsutym telewizorze LG oraz maila Macieja o mężczyźnie załatwiającym się pod zakładem zegarmistrza.",
+   "tags": [
+    "maile",
+    "lg",
+    "zegarmistrz",
+    "incydent"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tadeusz Mazowiecki",
+  "Rafał Trzaskowski",
+  "Jacek Kurski",
+  "Mateusz Matyszkowicz",
+  "Zenek Martyniuk",
+  "Jan Pietrzak",
+  "Ryszard Rynkowski",
+  "Mateusz Morawiecki",
+  "Przemysław Czarnek",
+  "Norbert",
+  "Dominika",
+  "Maciej",
+  "Kubuś Puchatek"
+ ],
+ "running_jokes": [
+  "Kubuś Puchatek ma zawsze rację",
+  "Incydent kołowy",
+  "Horror na Ursynowie z trzaskaniem drzwiczkami paczkomatu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 244,
+   "text": "Horror na Ursynowie, ludzie nie zdają sobie sprawy."
+  },
+  {
+   "start_seconds": 722,
+   "text": "To malowanie trawy na zielono to faktycznie się wydarzyło."
+  },
+  {
+   "start_seconds": 958,
+   "text": "Kubuś Puchatek ma zawsze rację."
+  }
+ ]
+}

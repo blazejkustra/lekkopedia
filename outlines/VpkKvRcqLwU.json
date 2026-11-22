@@ -1,0 +1,80 @@
+{
+ "id": "VpkKvRcqLwU",
+ "title": "Ślimaki Ejpyl - LS #625",
+ "date": "2013-07-19",
+ "duration": 385,
+ "summary": "Odcinek nagrany w mieszkaniu Włodka zaczyna się od zapowiedzi o Apple i pozwie Chrisa Seviera, który obwinia firmę o dostęp do pornografii. Potem prowadzący żartują z japońskich maseczek ze ślimaków i zapraszają na event w Poznaniu.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek w mieszkaniu Włodka",
+   "summary_1_sentence": "Prowadzący tłumaczą, że nagrywają w mieszkaniu Włodka, bo to ten sam set co w programie Dwa w Jednym.",
+   "tags": [
+    "intro",
+    "mieszkanie",
+    "dwa w jednym",
+    "orange"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Pozew przeciw Apple",
+   "summary_1_sentence": "Amerykanin pozwał Apple za nieograniczony dostęp do pornografii, który podobno zniszczył jego małżeństwo.",
+   "tags": [
+    "apple",
+    "pozew",
+    "pornografia",
+    "chris sevier"
+   ]
+  },
+  {
+   "start_seconds": 177,
+   "title": "Rezygnacja z produktów Apple",
+   "summary_1_sentence": "Żartobliwa deklaracja Karola o wyrzeczeniu się Apple i przejściu na Linuxa.",
+   "tags": [
+    "apple",
+    "linux",
+    "żarty",
+    "deklaracja"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Maseczki ze ślimaków",
+   "summary_1_sentence": "W Japonii kobiety kładą sobie ślimaki na twarz, bo śluz zawiera kwas hialuronowy.",
+   "tags": [
+    "ślimaki",
+    "japonia",
+    "kosmetyki",
+    "kwas hialuronowy"
+   ]
+  },
+  {
+   "start_seconds": 317,
+   "title": "Event w Poznaniu i pożegnanie",
+   "summary_1_sentence": "Zaproszenie na piwny event dla dorosłych w Poznaniu oraz żart o ślimaku na czole.",
+   "tags": [
+    "poznań",
+    "event",
+    "piwo",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Chris Sevier",
+  "Steve Jobs"
+ ],
+ "running_jokes": [
+  "Liczenie cegiełek na ścianie w mieszkaniu Włodka",
+  "Test dorosłości jako warunek wejścia na piwny event"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 262,
+   "text": "W Japonii kobiety, żeby się odmłodzić, kładą sobie na twarzy ślimaki."
+  }
+ ]
+}

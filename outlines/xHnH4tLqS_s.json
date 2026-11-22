@@ -1,0 +1,77 @@
+{
+ "id": "xHnH4tLqS_s",
+ "title": "JADR - LS #488",
+ "date": "2013-01-09",
+ "duration": 324,
+ "summary": "Odcinek nagrany przed śniadaniem, w którym prowadzący opowiadają o tajemniczym SMS-ie „jadr”, drogim popcornie w kinach i wstrzymanej reklamie Heyah z Leninem. Potem zachwycają się Lexusem LFA w Krakowie i żartują o wyglądzie dysków SSD.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "SMS „jadr” i nagrywanie bez śniadania",
+   "summary_1_sentence": "Karol opowiada, jak rano dostał od Włodka SMS-a „jadr” i jak ten wpadł do niego na nagranie.",
+   "tags": [
+    "intro",
+    "sms",
+    "włodek",
+    "śniadanie"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "Drogi popcorn w kinach",
+   "summary_1_sentence": "Prowadzący liczą, ile kosztuje popcorn w kinie w porównaniu z cenami ziarenek w sklepie.",
+   "tags": [
+    "popcorn",
+    "kino",
+    "ceny"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Reklama Heyah z Leninem",
+   "summary_1_sentence": "Reklama z Leninem wychodzącym z oka została wstrzymana, a prowadzący zastanawiają się, jak agencja mogła liczyć na pozytywny odbiór.",
+   "tags": [
+    "reklama",
+    "heyah",
+    "lenin",
+    "agencja"
+   ]
+  },
+  {
+   "start_seconds": 160,
+   "title": "Lexus LFA w Krakowie",
+   "summary_1_sentence": "Omawiają auto za dwa miliony złotych, V10 i ryk silnika dostrojony przez Yamahę, żartując o krakowskich korkach.",
+   "tags": [
+    "lexus",
+    "samochody",
+    "kraków",
+    "yamaha"
+   ]
+  },
+  {
+   "start_seconds": 235,
+   "title": "Wygląd dysku SSD",
+   "summary_1_sentence": "Włodek przyznaje, że przy wyborze dysku liczy się dla niego estetyka, co kończy się rozmową o zarobkach youtuberów.",
+   "tags": [
+    "ssd",
+    "komputery",
+    "estetyka",
+    "youtube"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Lenin",
+  "Jurek"
+ ],
+ "running_jokes": [
+  "Jurek, który montuje odcinek",
+  "Włodek ceniący wygląd ponad funkcjonalność"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 212,
+   "text": "Pomyśl o ile szybciej stoisz w korku."
+  }
+ ]
+}

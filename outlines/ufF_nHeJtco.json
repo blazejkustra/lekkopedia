@@ -1,0 +1,94 @@
+{
+ "id": "ufF_nHeJtco",
+ "title": "Będziemy płacić za YouTube! - LS #504",
+ "date": "2013-01-31",
+ "duration": 447,
+ "summary": "Odcinek rozpoczyna się od parodii reklamy fast foodu i dyskusji o planowanych opłatach za YouTube. Dalej pojawiają się proszek w listach do krakowskiej poczty, tankowanie w obwodzie kaliningradzkim i nielegalna stacja paliw w Elblągu. Na marginesie prowadzący opowiadają o starym laptopie i swoich samochodach.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Reklama jedzenia",
+   "summary_1_sentence": "Prowadzący zaczynają od recytowania składników z reklamy kanapki.",
+   "tags": [
+    "reklama",
+    "jedzenie",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 52,
+   "title": "YouTube będzie płatny",
+   "summary_1_sentence": "Rozmowa o planach opłat za YouTube od jednego do pięciu dolarów miesięcznie i o tym, jak to zmieniłoby jego widownię.",
+   "tags": [
+    "youtube",
+    "opłaty",
+    "twórcy",
+    "trolle"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Proszek w listach do Krakowa",
+   "summary_1_sentence": "Do krakowskiej poczty przyszło 18 listów z białym proszkiem, a prowadzący zakładają, że to żart.",
+   "tags": [
+    "kraków",
+    "poczta",
+    "żart",
+    "proszek"
+   ]
+  },
+  {
+   "start_seconds": 309,
+   "title": "Tania benzyna z Rosji",
+   "summary_1_sentence": "Polacy z okolic obwodu kaliningradzkiego jeżdżą po paliwo za około 3 zł, co kończy się żartami o Passacie.",
+   "tags": [
+    "benzyna",
+    "rosja",
+    "samochody",
+    "passat"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Laptop z 1993 roku",
+   "summary_1_sentence": "Opis starego Lenovo, w którym klawiatura wykracza poza obudowę.",
+   "tags": [
+    "laptop",
+    "lenovo",
+    "technologia",
+    "gadżet"
+   ]
+  },
+  {
+   "start_seconds": 387,
+   "title": "Stacja paliw w Elblągu",
+   "summary_1_sentence": "Nielegalna stacja paliw w Elblągu miała 6000 litrów oleju napędowego od mieszkańców.",
+   "tags": [
+    "elbląg",
+    "paliwo",
+    "nielegalne",
+    "stacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Carly Rae Jepsen"
+ ],
+ "running_jokes": [
+  "Reklamowe wyliczanie składników kanapki",
+  "Nie wyglądam na mieszczucha z benzyniakiem",
+  "Passat 92 z dieslem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 52,
+   "text": "Płacić pieniądze, żeby pozwolili ci marnować czas."
+  },
+  {
+   "start_seconds": 309,
+   "text": "Drodzy państwo, to nie była benzyna po 3 zł za litr, to była ropa."
+  }
+ ]
+}

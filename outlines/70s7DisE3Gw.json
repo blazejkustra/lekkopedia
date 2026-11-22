@@ -1,0 +1,67 @@
+{
+ "id": "70s7DisE3Gw",
+ "title": "20mln kamer w Chinach - LS #705",
+ "date": "2013-11-08",
+ "duration": 255,
+ "summary": "Piątkowy odcinek z poważnym tematem: w Chinach zamontowano 20 milionów kamer, ale smog uniemożliwia im obserwowanie ludzi. Włodek czyta książkę Kominka o tym, że twórcy internetowi powinni dodawać własną opinię do newsów, i komentuje ją ironicznie.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Piątek",
+   "summary_1_sentence": "Włodek żartuje, że piątek to piąty dzień tygodnia.",
+   "tags": [
+    "piątek",
+    "intro",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "20 milionów kamer w Chinach",
+   "summary_1_sentence": "Zanieczyszczenia powietrza utrudniają chińskim kamerom śledzenie ludzi, więc sprowadzono naukowców.",
+   "tags": [
+    "chiny",
+    "kamery",
+    "smog",
+    "inwigilacja"
+   ]
+  },
+  {
+   "start_seconds": 110,
+   "title": "Książka Kominka",
+   "summary_1_sentence": "Włodek czyta książkę najpopularniejszego blogera i drwi z zasady, że newsa trzeba uzupełnić opinią.",
+   "tags": [
+    "kominek",
+    "blogosfera",
+    "książka",
+    "dziennikarstwo"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Reklamy z Adamczykiem",
+   "summary_1_sentence": "Krótka rozmowa o reklamach Eurobanku i o tym, że jedna dobra reklama nie zmaże złej.",
+   "tags": [
+    "reklama",
+    "eurobank",
+    "adamczyk"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kominek",
+  "Adamczyk"
+ ],
+ "running_jokes": [
+  "pięć gwiazdek Włodka za jego komentarz",
+  "wymuszone kliknięcia w piątek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 161,
+   "text": "Gratulujemy Chinom zbudowania 20 milionów kamer tylko po to, żeby nic nie było w nich widać."
+  }
+ ]
+}

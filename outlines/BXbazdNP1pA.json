@@ -1,0 +1,88 @@
+{
+ "id": "BXbazdNP1pA",
+ "title": "Jarosław Kaczyński, Tik-Tok i zwierzęta - Lekko Stronniczy #1293",
+ "date": "2020-09-16",
+ "duration": 653,
+ "summary": "Prowadzący polecają kanał o dźwięku i muzyce w filmach, a potem omawiają działanie algorytmów w social mediach, w tym TikToka. Główny wątek to nowelizacja ustawy o prawach zwierząt, zakaz hodowli na futra i psy trzymane na łańcuchach. Odcinek kończy mail widzki Wiktorii o oglądaniu LS przy jedzeniu.",
+ "topics": [
+  {
+   "start_seconds": 30,
+   "title": "Kanał o dźwięku w filmach",
+   "summary_1_sentence": "Polecają kanał o muzyce i dźwięku w filmach, między innymi o nagrywaniu wokali na planie.",
+   "tags": [
+    "dźwięk",
+    "muzyka",
+    "film",
+    "polecajka"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Algorytmy i TikTok",
+   "summary_1_sentence": "Tłumaczą, jak platformy uczą się preferencji użytkownika, a TikTok robi to najszybciej przez krótkie filmy.",
+   "tags": [
+    "algorytmy",
+    "tiktok",
+    "social media",
+    "youtube"
+   ]
+  },
+  {
+   "start_seconds": 186,
+   "title": "Ustawa o prawach zwierząt",
+   "summary_1_sentence": "Omawiają projekt nowelizacji ustawy i poparcie Michała Moskala z Forum Młodych PiS.",
+   "tags": [
+    "ustawa",
+    "zwierzęta",
+    "pis",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 286,
+   "title": "Futra, cyrki i dobrostan",
+   "summary_1_sentence": "Rozmawiają o zakazie hodowli zwierząt na futra, kontroli warunków i ograniczeniach dla cyrków.",
+   "tags": [
+    "futra",
+    "dobrostan",
+    "cyrki",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 311,
+   "title": "Psy na łańcuchach",
+   "summary_1_sentence": "Wskazują, że na wsiach nadal trzyma się psy na łańcuchach i w bardzo małych kojcach.",
+   "tags": [
+    "psy",
+    "łańcuchy",
+    "wieś",
+    "zwierzęta"
+   ]
+  },
+  {
+   "start_seconds": 490,
+   "title": "Mail od Wiktorii",
+   "summary_1_sentence": "Widzka opisuje, jak jej brat zaczął włączać odcinki LS przy posiłkach.",
+   "tags": [
+    "mail",
+    "widzowie",
+    "wiktoria",
+    "odcinki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jarosław Kaczyński",
+  "Michał Moskal",
+  "Russell Crowe",
+  "Wiktoria"
+ ],
+ "running_jokes": [],
+ "quotes": [
+  {
+   "start_seconds": 311,
+   "text": "Nadal na wsiach jest tak, że psy są trzymane na łańcuchach."
+  }
+ ]
+}

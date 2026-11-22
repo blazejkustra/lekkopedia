@@ -1,0 +1,89 @@
+{
+ "id": "X7ec5SQiEDM",
+ "title": "Grzegorz Turnau - LS #190",
+ "date": "2011-11-18",
+ "duration": 341,
+ "summary": "Piątkowy odcinek zaczyna się od żartów o Grzegorzu Turnau i Krzysztofie Globiszu czytającym w tramwajach. Prowadzący omawiają wysyłanie upomnień o abonament przez KRRiT, brak limitów na badania PET w Małopolsce i kolejki do prywatnej diagnostyki, a na końcu odpowiadają na mail o pomysłach na studia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Intro i grupa na Facebooku",
+   "summary_1_sentence": "Powitanie, pani Kasia i grupa na Facebooku o tym, że rano trzeba wstać, plus żarty o Turnau i Globiszu w tramwajach.",
+   "tags": [
+    "intro",
+    "turnau",
+    "pani kasia",
+    "facebook"
+   ]
+  },
+  {
+   "start_seconds": 55,
+   "title": "KRRiT i zaległy abonament",
+   "summary_1_sentence": "Krajowa Rada wysłała 150 upomnień o zapłatę za ostatnie pięć lat, a prowadzący żartują o przechowywaniu paragonów i kontrolerach.",
+   "tags": [
+    "krrit",
+    "abonament",
+    "telewizja",
+    "kontrola"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Skany PET w Małopolsce",
+   "summary_1_sentence": "W małopolskim NFZ zostało tylko siedem refundowanych skanów PET, co prowadzi do dyskusji o składkach i o tym, dokąd idą pieniądze.",
+   "tags": [
+    "nfz",
+    "pet",
+    "zdrowie",
+    "składki"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Kolejki i prywatyzacja badań",
+   "summary_1_sentence": "Karol opowiada o cenniku prywatnego rezonansu i zastanawia się, czy sprywatyzowanie ochrony zdrowia byłoby dobrym pomysłem.",
+   "tags": [
+    "rezonans",
+    "kolejki",
+    "prywatyzacja",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Co robić na studiach",
+   "summary_1_sentence": "Czytają mail od Dobrochny, Jagody i Magdy, które szukają ostatniego punktu na liście rzeczy do zrobienia na studiach, i zapraszają na program na Orange.pl.",
+   "tags": [
+    "maile",
+    "studia",
+    "używki",
+    "orange"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Grzegorz Turnau",
+  "Krzysztof Globisz",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Dobrochna",
+  "Jagoda",
+  "Magda"
+ ],
+ "running_jokes": [
+  "Proszę pana",
+  "pani Kasia",
+  "reklama programu na Orange.pl",
+  "komentarze na genitaliach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 273,
+   "text": "Takie różne używki, takie które mogą wam uszkodzić mózg."
+  },
+  {
+   "start_seconds": 82,
+   "text": "Przez 5 lat trzeba trzymać paragony, muszą być chronologicznie upięte i ponumerowane."
+  }
+ ]
+}

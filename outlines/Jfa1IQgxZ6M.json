@@ -1,0 +1,106 @@
+{
+ "id": "Jfa1IQgxZ6M",
+ "title": "Taylor Swift w Polsce",
+ "date": "2024-08-01",
+ "duration": 832,
+ "summary": "W dzień koncertu Taylor Swift w Warszawie prowadzący komentują rocznicę Powstania i wracają do dyskusji o granicach żartów po ceremonii olimpijskiej. Omawiają egzaminatora z Ciechanowa oblewającego 97 procent kursantów, pomysł Rafała Brzoski na uzbrojenie pracowników, a na końcu mail od widza i opóźniony pociąg.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Taylor Swift w Warszawie",
+   "summary_1_sentence": "Witają widzów w dniu pierwszego z trzech koncertów Taylor Swift i żartują o słuchaniu LSA zamiast koncertu.",
+   "tags": [
+    "taylor swift",
+    "koncert",
+    "warszawa",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 80,
+   "title": "Ostatnia wieczerza i granice żartów",
+   "summary_1_sentence": "Wracają do afery po ceremonii olimpijskiej i dyskutują, z czego wolno się śmiać i gdzie kończy się szacunek.",
+   "tags": [
+    "olimpiada",
+    "humor",
+    "religia",
+    "szacunek"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Egzaminator z Ciechanowa",
+   "summary_1_sentence": "Omawiają egzaminatora Krzysztofa Piecha, który oblewa około 97 procent kursantów, i opinie z Google.",
+   "tags": [
+    "ciechanów",
+    "egzamin",
+    "prawo jazdy",
+    "quebonafide"
+   ]
+  },
+  {
+   "start_seconds": 496,
+   "title": "Rafał Brzoska i uzbrojenie pracowników",
+   "summary_1_sentence": "Komentują pomysł szkolenia i uzbrojenia pracowników firm oraz żartują o kurierach z karabinkami.",
+   "tags": [
+    "brzoska",
+    "inpost",
+    "broń",
+    "wojna"
+   ]
+  },
+  {
+   "start_seconds": 677,
+   "title": "Gorączka i maile od widzów",
+   "summary_1_sentence": "Wspominają filmy, w tym Gorączkę, po czym czytają maila od widza o spotkaniu Włodka w pociągu.",
+   "tags": [
+    "filmy",
+    "maile",
+    "widzowie",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 780,
+   "title": "Opóźniony pociąg PKP",
+   "summary_1_sentence": "Opowiadają o pociągu, który według PKP już przejechał, mimo że stali na peronie.",
+   "tags": [
+    "pkp",
+    "pociąg",
+    "podróże",
+    "reklamacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Taylor Swift",
+  "Quebonafide",
+  "Krzysztof Piech",
+  "Radosław Baszkiewicz",
+  "Rafał Brzoska",
+  "Donald Trump",
+  "Jakub"
+ ],
+ "running_jokes": [
+  "Quebonafide z Ciechanowa",
+  "Loro Piana jako argument",
+  "Włodek i Karol mają różne zdania o humorze",
+  "Żarty z PKP"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 131,
+   "text": "Ja uważam generalnie, że ze wszystkiego się należy śmiać."
+  },
+  {
+   "start_seconds": 314,
+   "text": "Nadgorliwość gorsza od faszyzmu."
+  },
+  {
+   "start_seconds": 600,
+   "text": "Poproszę PIN do paczki. Nie mam pinu. Proszę mi dać paczkę."
+  }
+ ]
+}

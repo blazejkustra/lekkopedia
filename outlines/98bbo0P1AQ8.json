@@ -1,0 +1,97 @@
+{
+ "id": "98bbo0P1AQ8",
+ "title": "Hip Hop - LS #177",
+ "date": "2011-11-01",
+ "duration": 483,
+ "summary": "Odcinek zaczyna się parodią wiadomości, a potem przechodzi do rapowanej zabawy w hiphopowców i żartów z Facebooka w pracy. Dalej parodia TV Wodzisław z lokalnymi wiadomościami i sportem. Na koniec prowadzący omawiają nową ustawę o umowach studentów z uczelniami i ukrytych opłatach.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Parodia wiadomości",
+   "summary_1_sentence": "Lekko stronniczy zapowiadany jest jako program w TVP1 po Piotrze Kraśce na Pustyni Kalahari.",
+   "tags": [
+    "parodia",
+    "wiadomości",
+    "telewizja",
+    "Kraśko"
+   ]
+  },
+  {
+   "start_seconds": 57,
+   "title": "Hip hopowcy",
+   "summary_1_sentence": "Program o subkulturze hiphopowców z rapowaną wstawką o blokach i szacunku.",
+   "tags": [
+    "hip hop",
+    "rap",
+    "subkultura",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 145,
+   "title": "Pani Kasia i strzelanie kośćmi",
+   "summary_1_sentence": "Grupa na Facebooku o strzelaniu w stawach i rosyjski prezenter, który nie wytrzymał na wizji.",
+   "tags": [
+    "pani kasia",
+    "facebook",
+    "rosyjska telewizja",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 224,
+   "title": "TV Wodzisław",
+   "summary_1_sentence": "Parodia lokalnej telewizji z apelem do władz Wodzisławia i sportem.",
+   "tags": [
+    "TV Wodzisław",
+    "parodia",
+    "lokalne wiadomości",
+    "pingpong"
+   ]
+  },
+  {
+   "start_seconds": 356,
+   "title": "Umowy studentów z uczelniami",
+   "summary_1_sentence": "Nowa ustawa ma pokazywać studentom z góry opłaty, np. za powtarzanie roku.",
+   "tags": [
+    "studia",
+    "ustawa",
+    "opłaty",
+    "uczelnie"
+   ]
+  },
+  {
+   "start_seconds": 435,
+   "title": "Zakończenie i zapowiedzi",
+   "summary_1_sentence": "Informacje o braku działania fejsa i zapowiedzi materiałów na Polsce dokumentalnej.",
+   "tags": [
+    "zakończenie",
+    "Polska dokumentalna",
+    "facebook",
+    "zapowiedź"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Piotr Kraśko",
+  "Barack Obama",
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Bartek"
+ ],
+ "running_jokes": [
+  "TV Wodzisław",
+  "Pani Kasia i grupa na Facebooku na dziś",
+  "Parodie programów telewizyjnych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 224,
+   "text": "Panie burmistrzu, prezydencie, nie wiem, kto tam jest we władzach, załóżcie se TV Wodzisław."
+  },
+  {
+   "start_seconds": 356,
+   "text": "Drodzy studenci, przygotujcie się i sprawdzajcie na stronach waszych uczelni, za co będziecie musieli zapłacić."
+  }
+ ]
+}

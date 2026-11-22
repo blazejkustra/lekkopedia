@@ -1,0 +1,140 @@
+{
+ "id": "GitmoTKbwqw",
+ "title": "Włodek w Leżajsku z Gwiazdami: Mazurek, Szustak, Kawalec, Mroczek, Daniec - Lekko Stronniczy 1941",
+ "date": "2023-03-13",
+ "duration": 973,
+ "summary": "Włodek jest gościem wydarzenia „Życie z pasją” w Leżajsku i nagrywa odcinek z towarzyszącym mu Karolem. Rozmawiają o rynku w Leżajsku, o wypowiedzi Jacka Majchrowskiego o drzewach na krakowskim rynku oraz o Macieju Stuhrze na gali Orłów. Odcinek zawiera też parodię wywiadu z gwiazdą internetu i opowieść o obawach przed spotkaniem z małą publicznością.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Rozgrzewka i wprowadzenie w Leżajsku",
+   "summary_1_sentence": "Włodek rozgrzewa salę stand-upem i opowiada, jak trafił do Leżajska na wydarzenie „Życie z pasją”.",
+   "tags": [
+    "leżajsk",
+    "stand-up",
+    "życie z pasją",
+    "intro"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Poprzedni goście i frekwencja",
+   "summary_1_sentence": "Wymieniają poprzednich gości wydarzenia, Roberta Mazurka, Jacka Kawalca i Adama Szustaka, a Włodek obawia się, że przyjdzie tylko 60 osób.",
+   "tags": [
+    "goście",
+    "frekwencja",
+    "sala",
+    "trema"
+   ]
+  },
+  {
+   "start_seconds": 174,
+   "title": "Rynek w Leżajsku przed i po",
+   "summary_1_sentence": "Prowadzący porównują zdjęcia rynku w Leżajsku sprzed i po przebudowie za 10 milionów złotych.",
+   "tags": [
+    "leżajsk",
+    "rynek",
+    "beton",
+    "przebudowa"
+   ]
+  },
+  {
+   "start_seconds": 251,
+   "title": "Majchrowski i drzewa na krakowskim rynku",
+   "summary_1_sentence": "Komentują wypowiedź prezydenta Krakowa o zwycięskim projekcie budżetu obywatelskiego, żartują z jego frazy „tego typu” i dyskutują o zabetonowanych rynkach.",
+   "tags": [
+    "jacek majchrowski",
+    "kraków",
+    "drzewa",
+    "budżet obywatelski",
+    "rynek"
+   ]
+  },
+  {
+   "start_seconds": 568,
+   "title": "Przygotowanie do spotkania z publicznością",
+   "summary_1_sentence": "Włodek tłumaczy, że spotkanie ma być rozmową opartą na pytaniach z sali, a nie przygotowanym wystąpieniem.",
+   "tags": [
+    "spotkanie",
+    "pytania",
+    "improwizacja",
+    "przygotowanie"
+   ]
+  },
+  {
+   "start_seconds": 632,
+   "title": "Parodia wywiadu „Ciekawy człowiek w Leżajsku”",
+   "summary_1_sentence": "Odgrywają wywiad prowadzony na zaproszenie czterech emerytek z internetowym gościem o nowych mediach i Minecrafcie.",
+   "tags": [
+    "parodia",
+    "wywiad",
+    "emerytki",
+    "minecraft",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 742,
+   "title": "Maciej Stuhr na gali Orłów",
+   "summary_1_sentence": "Rozmawiają o żarcie Macieja Stuhra o ojcu na gali Orłów i o tym, czy powinien był go zrobić.",
+   "tags": [
+    "maciej stuhr",
+    "orły",
+    "gala",
+    "kontrowersje"
+   ]
+  },
+  {
+   "start_seconds": 820,
+   "title": "Obawy przed pytaniami",
+   "summary_1_sentence": "Włodek mówi, że boi się nie pytań, lecz swojej skłonności do gadania, i żartuje o pytaniach o związek z Moniką.",
+   "tags": [
+    "pytania",
+    "jordan peterson",
+    "monika",
+    "trema"
+   ]
+  },
+  {
+   "start_seconds": 901,
+   "title": "Lekcja życia z małej widowni",
+   "summary_1_sentence": "Uspokajają się, że spotkanie z 60 osobami też ma sens, i wspominają Blog Forum Gdańsk, na którym zawsze grali dla pełnych sal.",
+   "tags": [
+    "event",
+    "mała widownia",
+    "blog forum gdańsk",
+    "podsumowanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Robert Mazurek",
+  "Jacek Kawalec",
+  "Adam Szustak",
+  "Jacek Majchrowski",
+  "Maciej Stuhr",
+  "Jordan Peterson",
+  "Monika"
+ ],
+ "running_jokes": [
+  "Fraza „tego typu” przy omawianiu wypowiedzi Majchrowskiego i żart o mechaniku",
+  "Obawa, że na spotkaniu będzie tylko 60 osób",
+  "Włodek jako internetowy propagator religii w parodii wywiadu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 283,
+   "text": "Jeśli ktoś chce wszędzie drzewa, to niech się wyprowadzi do Puszczy Niepołomickiej."
+  },
+  {
+   "start_seconds": 360,
+   "text": "Jak się chce, to się da, jak się nie chce, to się nic nie da."
+  },
+  {
+   "start_seconds": 820,
+   "text": "Ja się nie obawiam żadnych pytań, ja się obawiam tego, że ja na nie odpowiem."
+  }
+ ]
+}

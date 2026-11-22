@@ -1,0 +1,88 @@
+{
+ "id": "NLFvp2FZHoM",
+ "title": "Jaka to melodia? - LS #548",
+ "date": "2013-04-03",
+ "duration": 415,
+ "summary": "Prowadzący żartobliwie zapowiadają program w stylu telewizyjnym i omawiają australijskiego milionera budującego własny Jurassic Park oraz ślub Seana Parkera. Żartują też z teleturnieju Jaka to melodia, wymyślając, jak sami by w nim wystąpili.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Konwencjonalne powitanie",
+   "summary_1_sentence": "Włodek i Karol przedrzeźniają telewizyjne wstępy, wymieniając prowadzących i godzinę nadawania.",
+   "tags": [
+    "intro",
+    "parodia",
+    "telewizja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Australijski Jurassic Park",
+   "summary_1_sentence": "Australijczyk buduje park z ruszającymi się dinozaurami z Chin, a Karol liczył, że będą chodzić.",
+   "tags": [
+    "jurassic park",
+    "dinozaury",
+    "australia",
+    "chiny"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Park miniatur",
+   "summary_1_sentence": "Rozmowa o parku miniatur pod Krakowem kończy się dowcipami o rozmiarach.",
+   "tags": [
+    "park miniatur",
+    "kraków",
+    "żarty",
+    "wieża eiffla"
+   ]
+  },
+  {
+   "start_seconds": 242,
+   "title": "Ślub Seana Parkera",
+   "summary_1_sentence": "Współzałożyciel Facebooka organizuje średniowieczny ślub, a prowadzący żartują, jak podałby to Maciej Orłoś.",
+   "tags": [
+    "sean parker",
+    "ślub",
+    "facebook",
+    "maciej orłoś"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Jaka to melodia",
+   "summary_1_sentence": "Karol opowiada o odcinku Jakiej to melodii z Alibabkami i wspólnie wymyślają, jak sami zagraliby w programie.",
+   "tags": [
+    "jaka to melodia",
+    "teleturniej",
+    "alibabki",
+    "janowski"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Sean Parker",
+  "Maciej Orłoś",
+  "Aleksandra Lenas",
+  "Janowski",
+  "Halina Frąckowiak"
+ ],
+ "running_jokes": [
+  "Dinozaury z małymi rączkami",
+  "Nik tego nie ogląda",
+  "Parodia Teleexpressu"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Pamiętajcie, że abstrakcja jest domeną ludzi inteligentnych, tak samo jak ironia."
+  },
+  {
+   "start_seconds": 120,
+   "text": "Dinozaury będą miały małe rączki."
+  }
+ ]
+}

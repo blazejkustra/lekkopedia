@@ -1,0 +1,127 @@
+{
+ "id": "B8zGcLjTkjE",
+ "title": "Marszałek Hołownia vs duet Szymon Hołownia Marcin Prokop",
+ "date": "2023-12-08",
+ "duration": 857,
+ "summary": "Odcinek nagrywany po awarii karty pamięci, więc prowadzący odtwarzają Mikołajki. Komentują wycofanie przez Nową Zelandię zakazu sprzedaży papierosów, nagrywają szkolne powitanie szachowego mistrza świata juniorów i parodiują przemowę do niego. Wśród tematów są też reklamy i taniec do dzwonków telefonów.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Awaria nagrania i Mikołajki",
+   "summary_1_sentence": "Prowadzący przyznają, że poprzednie nagranie padło, i żartują z Mikołajek oraz Mikołaja pod poduszką.",
+   "tags": [
+    "awaria",
+    "Mikołajki",
+    "żarty",
+    "powtórka"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Hołownia i Prokop oraz Nowa Zelandia",
+   "summary_1_sentence": "Żart o Hołowni jako marszałku, a potem wiadomość o wycofaniu przez Nową Zelandię zakazu sprzedaży papierosów kolejnym pokoleniom.",
+   "tags": [
+    "Hołownia",
+    "Nowa Zelandia",
+    "papierosy",
+    "Maorysi"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Szachowy mistrz z Zabrza",
+   "summary_1_sentence": "Licealista z Zabrza zdobywa mistrzostwo świata juniorów, a prowadzący komentują szkolne powitanie i badanie o źródłach informacji.",
+   "tags": [
+    "szachy",
+    "Zabrze",
+    "telewizja",
+    "badanie"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Szkolne sukcesy i strona gminy",
+   "summary_1_sentence": "Karol wspomina wygraną w konkursie literackim, a strona gminy Trzciana z jego wynikiem zwraca błąd 404.",
+   "tags": [
+    "szkoła",
+    "konkurs",
+    "Trzciana",
+    "404"
+   ]
+  },
+  {
+   "start_seconds": 370,
+   "title": "Reklama i przemowa do mistrza",
+   "summary_1_sentence": "Po reklamie banku Włodek wygłasza wzruszająco-absurdalną przemowę do młodego szachisty.",
+   "tags": [
+    "reklama",
+    "przemowa",
+    "szachy",
+    "parodia"
+   ]
+  },
+  {
+   "start_seconds": 556,
+   "title": "Pytania o prezydenta i polityków",
+   "summary_1_sentence": "Rozmowa o minister kultury, wieku kandydata na prezydenta, kadencji i pierwszym niekomunistycznym premierze.",
+   "tags": [
+    "prezydent",
+    "polityka",
+    "Olszewski",
+    "quiz"
+   ]
+  },
+  {
+   "start_seconds": 662,
+   "title": "Piotrowscy tańczą do dzwonków",
+   "summary_1_sentence": "Prowadzący oglądają filmiki pary tancerzy układających choreografie do dzwonków telefonów i czołówek programów.",
+   "tags": [
+    "taniec",
+    "dzwonki",
+    "Piotrowscy",
+    "trend"
+   ]
+  },
+  {
+   "start_seconds": 770,
+   "title": "Chłop wynosi zakupy za jednym razem",
+   "summary_1_sentence": "Karol i Włodek dyskutują o męskich zasadach noszenia zakupów i śmieci w jednym kursie oraz o marudzeniu.",
+   "tags": [
+    "zakupy",
+    "kartony",
+    "męskość",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Szymon Hołownia",
+  "Marcin Prokop",
+  "Tomasz Rożek",
+  "Jan Olszewski",
+  "Tadeusz Mazowiecki",
+  "Piotrowscy"
+ ],
+ "running_jokes": [
+  "chłop nie nosi zakupów na dwa razy",
+  "gmina Trzciana i strona 404",
+  "Włodek jako obleśny stary z Mikołajem pod poduszką"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 154,
+   "text": "Wsadzanie na piedestał ludzi, których warto naśladować, jest dobre dla społeczeństwa."
+  },
+  {
+   "start_seconds": 450,
+   "text": "Ucałuj chleb i pomyśl, skąd przyszedłeś."
+  },
+  {
+   "start_seconds": 797,
+   "text": "Chłop nie bierze zakupów z auta na dwa razy, tylko frajer."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "lRMca8hPODc",
+ "title": "Śmierć Włodka - LS #958",
+ "date": "2014-10-29",
+ "duration": 379,
+ "summary": "Prowadzący ogłaszają obniżkę ceny własnej książki, a potem omawiają dostarczanie zamówień z McDonalda ferrari i lamborghini w Australii oraz inne wiralowe reklamy. Odcinek kończy się żartem o sfingowanej śmierci Włodka jako sposobie na sprzedaż książki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Książka okazała się klapą",
+   "summary_1_sentence": "Żartują, że sprzedaż nie przekroczyła 10 sztuk, i obniżają cenę, dodając książkę do papieru toaletowego.",
+   "tags": [
+    "książka",
+    "promocja",
+    "cena",
+    "klapa"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "McDonald's dowozi Ferrari i Lamborghini",
+   "summary_1_sentence": "Omawiają australijską akcję w Melbourne, w której zamówienia za co najmniej 25 dolarów rozwożą luksusowe samochody.",
+   "tags": [
+    "mcdonald's",
+    "ferrari",
+    "melbourne",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Wiralowa ściema z psem",
+   "summary_1_sentence": "Przytaczają filmik linii lotniczej z beagle'em oddającym pasażerce zapomnianą książkę jako przykład wiralowej bzdury.",
+   "tags": [
+    "viral",
+    "reklama",
+    "pies",
+    "linie lotnicze"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Dlaczego hamburgery nie pleśnieją",
+   "summary_1_sentence": "Rozmawiają o artykule wyjaśniającym, że domowe hamburgery też nie pleśnieją, oraz o sałatkach zjedzonych w Macu.",
+   "tags": [
+    "hamburger",
+    "pleśń",
+    "fast food",
+    "sałatka"
+   ]
+  },
+  {
+   "start_seconds": 260,
+   "title": "Sfingowana śmierć Włodka",
+   "summary_1_sentence": "Wymyślają, że śmierć Włodka tuż przed premierą książki wywindowałaby sprzedaż, i planują pozory jego obecności.",
+   "tags": [
+    "śmierć",
+    "książka",
+    "sprzedaż",
+    "satyra"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Obniżanie ceny książki z 3690 zł do 360 zł",
+  "Książka jako podkładka pod krótką nogę stołu",
+  "Sfingowana śmierć Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Kupicie sześciopak papieru toaletowego, gratis nasza książka."
+  },
+  {
+   "start_seconds": 260,
+   "text": "Włodek Markowicz zginął tuż przed premierą książki, chłopie, opływa się w złocie."
+  },
+  {
+   "start_seconds": 342,
+   "text": "Tytuł odcinka to będzie: śmierć Włodka Markowicza."
+  }
+ ]
+}

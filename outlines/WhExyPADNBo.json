@@ -1,0 +1,125 @@
+{
+ "id": "WhExyPADNBo",
+ "title": "Ekrany zamiast przycisków? BLEH, jesteśmy na nie. 0/10 - Lekko Stronniczy 1800",
+ "date": "2022-08-26",
+ "duration": 1063,
+ "summary": "Odcinek otwiera parodia przesłuchania na nowego Włodka, a potem prowadzący omawiają badanie, według którego fizyczne przyciski w samochodach są bezpieczniejsze od ekranów dotykowych. W dalszej części padają tematy Elona Muska, filmu 2001: Odyseja kosmiczna, klimatyzacji w Hiszpanii oraz mail ze spotkania słuchaczy na Polandrocku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Przesłuchanie na nowego Włodka",
+   "summary_1_sentence": "Karol prowadzi żartobliwe casting i testy kamerowe na następcę Włodka.",
+   "tags": [
+    "casting",
+    "żart",
+    "włodek",
+    "test kamerowy"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Przyciski kontra ekrany dotykowe w autach",
+   "summary_1_sentence": "Omawiają badanie, w którym obsługa fizycznych przycisków zajmowała kierowcom znacznie mniej czasu niż ekranu, oraz wrażenia z jazdy autem z wielkim ekranem.",
+   "tags": [
+    "motoryzacja",
+    "ekrany",
+    "przyciski",
+    "bezpieczeństwo",
+    "badanie"
+   ]
+  },
+  {
+   "start_seconds": 474,
+   "title": "Elon Musk i energia atomowa",
+   "summary_1_sentence": "Zastanawiają się nad rozliczaniem Muska z obietnic i nad tym, dlaczego energia jądrowa budzi tyle oporu.",
+   "tags": [
+    "musk",
+    "energia jądrowa",
+    "przepowiednie",
+    "twitter"
+   ]
+  },
+  {
+   "start_seconds": 639,
+   "title": "Top 100 filmów Michała Oleszczuka",
+   "summary_1_sentence": "Polecają listę stu filmów prowadzoną przez Michała Oleszczuka, zawierającą wiele mało znanych tytułów.",
+   "tags": [
+    "filmy",
+    "polecajka",
+    "oleszczuk",
+    "podcast"
+   ]
+  },
+  {
+   "start_seconds": 692,
+   "title": "2001: Odyseja kosmiczna",
+   "summary_1_sentence": "Ciekawostki o filmie Kubricka, w tym o makietach, projektach firm technologicznych i product placemencie.",
+   "tags": [
+    "kubrick",
+    "film",
+    "efekty",
+    "product placement"
+   ]
+  },
+  {
+   "start_seconds": 772,
+   "title": "Zakaz klimatyzacji w Hiszpanii",
+   "summary_1_sentence": "Hiszpania zakazuje ustawiania klimatyzacji poniżej 27 stopni w budynkach publicznych, co prowadzi do porównań z USA i Europą.",
+   "tags": [
+    "hiszpania",
+    "klimatyzacja",
+    "energia",
+    "usa"
+   ]
+  },
+  {
+   "start_seconds": 854,
+   "title": "Klima w USA i wspomnienie o Patrycji Markowskiej",
+   "summary_1_sentence": "Narzekają na skoki temperatury w Stanach i opowiadają o wyłączaniu klimy na czas nagrania z gościem.",
+   "tags": [
+    "klimatyzacja",
+    "usa",
+    "nagranie",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 933,
+   "title": "Mail ze spotkania na Polandrocku",
+   "summary_1_sentence": "Słuchaczka opisuje, jak z przyjaciółką spotkały innych fanów programu pod dużą sceną na festiwalu.",
+   "tags": [
+    "polandrock",
+    "festiwal",
+    "mail",
+    "słuchacze"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Elon Musk",
+  "Krystian Łukasik",
+  "Michał Oleszczuk",
+  "Stanley Kubrick",
+  "Patrycja Markowska"
+ ],
+ "running_jokes": [
+  "Szukanie nowego Włodka i testy kamerowe",
+  "Ocena 0/10 dla ekranów w autach"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 133,
+   "text": "Badanie pokazuje, że jak w aucie są przyciski, a nie ekran dotykowy, to jest bezpieczniej."
+  },
+  {
+   "start_seconds": 447,
+   "text": "Ekrany teraz są super tanie w produkcji."
+  },
+  {
+   "start_seconds": 1010,
+   "text": "Dziękujemy wszystkim, którzy postanowili się na festiwalach zgromadzić."
+  }
+ ]
+}

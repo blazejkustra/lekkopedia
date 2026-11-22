@@ -1,0 +1,81 @@
+{
+ "id": "yekF103oTLw",
+ "title": "Obowiązkowy Abonament RTV - LS #636",
+ "date": "2013-08-05",
+ "duration": 254,
+ "summary": "Po powrocie ze Szczecina prowadzący komentują propozycję zastąpienia abonamentu RTV powszechną opłatą od gospodarstw domowych. Żartują z finansów TVP, polskich polityków i pomysłu dobrowolnych wpłat.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wyjazd do Szczecina i lotnisko",
+   "summary_1_sentence": "Opowieść o porannej wyprawie, odległym lotnisku w Goleniowie i wodzie w kolanie Włodka.",
+   "tags": [
+    "szczecin",
+    "lotnisko",
+    "podróż"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Włoska telewizja i polska grafika",
+   "summary_1_sentence": "Porównanie grafiki w niemieckim programie informacyjnym z polskimi politykami.",
+   "tags": [
+    "telewizja",
+    "grafika",
+    "włochy",
+    "niemcy"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Propozycja opłaty od gospodarstw domowych",
+   "summary_1_sentence": "Rozmowa o planie zastąpienia abonamentu opłatą od każdego, kto mógłby odbierać sygnał.",
+   "tags": [
+    "abonament",
+    "rtv",
+    "rostowski",
+    "opłata"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Straty TVP",
+   "summary_1_sentence": "Ironiczna scena o telewizji potrzebującej 400 mln zł rocznie na pokrycie strat.",
+   "tags": [
+    "tvp",
+    "straty",
+    "finanse",
+    "ironia"
+   ]
+  },
+  {
+   "start_seconds": 181,
+   "title": "Dobrowolny fundusz i emeryci",
+   "summary_1_sentence": "Prowadzący dyskutują o obywatelskim funduszu i płaceniu proporcjonalnie do czasu oglądania.",
+   "tags": [
+    "fundusz",
+    "emeryci",
+    "opłaty",
+    "telewizja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jan Vincent-Rostowski",
+  "Tomasz Lis",
+  "Beata Tadla",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "woda z kolana Włodka",
+  "gospodarstwo domowe ze świniami i borówkami",
+  "portfel z 22 zł i 48 gr"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 155,
+   "text": "Gdyby się określili, że potrzebujemy 400 milionów złotych rocznie, to będziemy robić fajne programy."
+  }
+ ]
+}

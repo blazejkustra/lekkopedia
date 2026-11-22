@@ -1,0 +1,110 @@
+{
+ "id": "4ref91ylctQ",
+ "title": "Prawie jak prawnik - LS #952",
+ "date": "2014-10-21",
+ "duration": 492,
+ "summary": "Punktem wyjścia jest historia warszawskiego oszusta, który ponad rok udawał adwokata przed sądami. Prowadzący odgrywają rozprawę sądową ze swoim pierwszym klientem, dyskutują o wykonywaniu zawodu bez tytułu, porównują to do znachorów i zapowiadają premierę książki.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Fałszywy adwokat z Warszawy",
+   "summary_1_sentence": "Wstęp do historii człowieka, który rok udawał adwokata, i nawiązanie do serialu Suits.",
+   "tags": [
+    "adwokat",
+    "oszust",
+    "suits",
+    "warszawa"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Dlaczego nikt go nie sprawdził",
+   "summary_1_sentence": "Zauważają, że w zawodzie zaufania społecznego nikt nie żąda legitymacji i że toga wystarcza.",
+   "tags": [
+    "toga",
+    "zaufanie",
+    "sąd",
+    "legitymacja"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Włodek jako adwokat w Bochni",
+   "summary_1_sentence": "Wyobrażają sobie karierę Włodka w bocheńskim sądzie i jego sławną sprawę z kioskiem.",
+   "tags": [
+    "bochnia",
+    "kariera",
+    "kiosk",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Scenka sądowa i przesłuchanie świadka",
+   "summary_1_sentence": "Odgrywają rozprawę, w której adwokat przesłuchuje świadka od odległości mierzonej zdrowaśkami po okulary z 18 dioptriami.",
+   "tags": [
+    "rozprawa",
+    "scenka",
+    "świadek",
+    "dioptrie"
+   ]
+  },
+  {
+   "start_seconds": 293,
+   "title": "Ułaskawienie fałszywego adwokata",
+   "summary_1_sentence": "Debatują, czy ktoś, kto dobrze wykonywał zawód, powinien zostać ułaskawiony.",
+   "tags": [
+    "ułaskawienie",
+    "zawód",
+    "adwokat",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Lekarze, znachorzy i prawo do pracy",
+   "summary_1_sentence": "Porównują nieuprawnionych adwokatów do znachorów i dyskutują, czy ktoś bez tytułu może wykonywać zawód.",
+   "tags": [
+    "znachor",
+    "lekarz",
+    "tytuł",
+    "medycyna"
+   ]
+  },
+  {
+   "start_seconds": 423,
+   "title": "Belgia i premiera książki",
+   "summary_1_sentence": "Włodek opowiada o tabletkach z apteki w Belgii, a prowadzący przypominają o premierze książki 6 listopada.",
+   "tags": [
+    "belgia",
+    "tabletki",
+    "książka",
+    "premiera"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radosław Kotarski"
+ ],
+ "running_jokes": [
+  "Bochnia jako miejsce wszystkich spraw sądowych",
+  "Pan Zdzisław i napad na kiosk ruchu",
+  "Wielokrotne pogwałcenie ciszy nocnej"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Toga nikogo nie czyni adwokatem."
+  },
+  {
+   "start_seconds": 354,
+   "text": "Czy powinniśmy w takim razie przyznawać im tytuły lekarzy?"
+  },
+  {
+   "start_seconds": 471,
+   "text": "Premiera naszej książki 6 listopada, jakbyście jeszcze nie wiedzieli."
+  }
+ ]
+}

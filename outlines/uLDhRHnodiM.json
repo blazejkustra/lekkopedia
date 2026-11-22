@@ -1,0 +1,109 @@
+{
+ "id": "uLDhRHnodiM",
+ "title": "Do znudzenia! - LS #354",
+ "date": "2012-07-05",
+ "duration": 350,
+ "summary": "Odcinek zaczyna się parodią programu \"Poprzeszkadzaj Karolowi\" i relacją z Openera. Prowadzący opowiadają o argentyńskiej książce, której druk znika po dwóch miesiącach, i o optymizmie kontra kwestionowaniu. Kończą historią o jeżu zostawionym pod opieką Włodka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Poprzeszkadzaj Karolowi",
+   "summary_1_sentence": "Włodek żartuje, że prowadzi nowy program polegający na przeszkadzaniu Karolowi.",
+   "tags": [
+    "parodia",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Opener",
+   "summary_1_sentence": "Rozmowa o koncertach, atmosferze festiwalu i rozwodnionym piwie Heinekena.",
+   "tags": [
+    "opener",
+    "koncerty",
+    "heineken",
+    "festiwal"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Znikająca książka z Argentyny",
+   "summary_1_sentence": "Zbiór opowiadań argentyńskich autorów sprzedawany w woreczku znika po dwóch miesiącach od rozpakowania.",
+   "tags": [
+    "książki",
+    "argentyna",
+    "czytelnictwo",
+    "news"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Znikające zupy",
+   "summary_1_sentence": "Skojarzenia ze starym żartem o ludziach znikających przy zupie.",
+   "tags": [
+    "żarty",
+    "zupy",
+    "skojarzenia",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Optymista i kwestionista",
+   "summary_1_sentence": "Prowadzący opisują siebie jako optymistę i kwestionistę oraz żartują o tym, gdzie spotykają się na osi.",
+   "tags": [
+    "optymizm",
+    "kwestionowanie",
+    "matematyka",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 285,
+   "title": "Powiedzmy sobie szczerze",
+   "summary_1_sentence": "Żarty o frazie \"powiedzmy sobie szczerze\" i o tym, kto jest najbardziej szczery w programie.",
+   "tags": [
+    "powiedzonka",
+    "szczerość",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Jeż pod opieką",
+   "summary_1_sentence": "Karol zostawił jeża pod opieką Włodka, a rozmowa zamienia się w żart o telefonie z mamą.",
+   "tags": [
+    "jeż",
+    "opieka",
+    "wyjazd",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Jamie Woon",
+  "Bon Iver",
+  "Radiohead",
+  "Coldplay",
+  "Prince",
+  "James Joyce"
+ ],
+ "running_jokes": [
+  "\"Do znudzenia\"",
+  "\"Powiedzmy sobie szczerze\"",
+  "Jeż Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 285,
+   "text": "Powiedzmy sobie szczerze, że jutro jest piątek."
+  },
+  {
+   "start_seconds": 310,
+   "text": "Ja podczas wyjazdu do Gdańska dałem pod opiekę jeża Włodkowi."
+  }
+ ]
+}

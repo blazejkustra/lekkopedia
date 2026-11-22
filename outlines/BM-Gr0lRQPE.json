@@ -1,0 +1,82 @@
+{
+ "id": "BM-Gr0lRQPE",
+ "title": "Kredyt na sedes - LS #591",
+ "date": "2013-06-03",
+ "duration": 496,
+ "summary": "Pierwszy odcinek w nowym studiu: prowadzący komentują oszustwo z podpisaniem umowy kredytowej na sedes w Poznaniu i badania lodu z fastfoodów. Na koniec polecają kanał Polimaty TV i przypominają o akcji charytatywnej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Nowe studio",
+   "summary_1_sentence": "Włodek narzeka na wystrój i lampy w nowym studiu, a Karol się z niego śmieje.",
+   "tags": [
+    "studio",
+    "wstęp",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Kredyt na sedes",
+   "summary_1_sentence": "Oszuści podszywali się pod pracowników administracji i wyłudzali podpisy na umowach kredytowych na toalety.",
+   "tags": [
+    "oszustwo",
+    "kredyt",
+    "Poznań",
+    "wiadomości"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Hipsterska koszulka Karola",
+   "summary_1_sentence": "Włodek i Karol komentują koszulkę z paskami i haczykiem do powieszenia.",
+   "tags": [
+    "koszulka",
+    "humor",
+    "moda"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Bakterie w lodzie z fastfoodów",
+   "summary_1_sentence": "Badanie wody i lodu w sieciach restauracji, gdzie Burger King nie zaliczył testu w 37 stopniach.",
+   "tags": [
+    "badania",
+    "fast food",
+    "higiena",
+    "bakterie"
+   ]
+  },
+  {
+   "start_seconds": 391,
+   "title": "Polimaty TV i akcja charytatywna",
+   "summary_1_sentence": "Polecenie kanału Radosława Kotarskiego i zachęta do wpłat oraz zakupu koszulek.",
+   "tags": [
+    "Polimaty",
+    "akcja",
+    "koszulki",
+    "polecenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radosław Kotarski",
+  "Tytus Hołdys"
+ ],
+ "running_jokes": [
+  "Świeżo wyciskane szczury",
+  "Kierowanie krytyków do kominka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Ludzie nie czytają umów, ja też nie jestem zaskoczony."
+  },
+  {
+   "start_seconds": 366,
+   "text": "Najlepsze jest to, że w wielu z tych restauracji można pić wodę z kibla."
+  }
+ ]
+}

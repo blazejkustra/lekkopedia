@@ -1,0 +1,153 @@
+{
+ "id": "QAxGOCWQyfQ",
+ "title": "Jak Włodek spędził wakacje?",
+ "date": "2026-09-02",
+ "duration": 904,
+ "summary": "Włodek i Karol wracają po wakacyjnej przerwie i opowiadają o swoich wakacjach. Włodek mówi o nowym psie rasy whippet (Luna), czterodniowej wizycie w Pittsburghu z meczem baseballu, wyjeździe do Legolandu w Danii i spaniu w samochodzie. Na koniec rozmawiają o telefonie z klawiaturą (Minimal Phone, Clicks), Palmie i rozmowie Włodka z Krzysztofem Majem.",
+ "topics": [
+  {
+   "start_seconds": 8,
+   "title": "Powitanie i pies Luna",
+   "summary_1_sentence": "Prowadzący witają widzów, a Karol opowiada o nowym psie rasy whippet i o tym, skąd imię Luna.",
+   "tags": [
+    "powitanie",
+    "pies",
+    "whippet",
+    "luna",
+    "imię"
+   ]
+  },
+  {
+   "start_seconds": 119,
+   "title": "Pittsburgh i trawniczki",
+   "summary_1_sentence": "Włodek opowiada o czterodniowej wizycie w USA i o tym, dlaczego amerykańskie trawniki są tak idealnie przystrzyżone.",
+   "tags": [
+    "usa",
+    "pittsburgh",
+    "trawniki",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Mecz baseballu",
+   "summary_1_sentence": "Włodek był pierwszy raz na meczu baseballu, który okazał się rodzinnym piknikiem, i porównuje to z polskimi stadionami.",
+   "tags": [
+    "baseball",
+    "usa",
+    "stadion",
+    "atmosfera",
+    "piłka nożna"
+   ]
+  },
+  {
+   "start_seconds": 250,
+   "title": "Lot i Wi-Fi w samolocie",
+   "summary_1_sentence": "Rozmowa o przesiadkach przez Amsterdam i Detroit oraz o tym, czy Wi-Fi w samolocie jest dobrodziejstwem.",
+   "tags": [
+    "samolot",
+    "wifi",
+    "podróże",
+    "amsterdam",
+    "detroit"
+   ]
+  },
+  {
+   "start_seconds": 328,
+   "title": "Legoland i Lego House",
+   "summary_1_sentence": "Karol opowiada o wyjeździe do Legolandu, porównuje park z Lego House i ocenia go jako gorszy od Disneylandu.",
+   "tags": [
+    "legoland",
+    "lego house",
+    "wakacje",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 380,
+   "title": "Riviera Camp i spanie w samochodzie",
+   "summary_1_sentence": "Rozmowa o kempingu pod Tarnowem oraz o trzech nocach w samochodzie z podnoszonym dachem i podróży z psem.",
+   "tags": [
+    "kemping",
+    "samochód",
+    "riviera camp",
+    "podróż z psem",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Szkolenie i rasa psa",
+   "summary_1_sentence": "Rozmowa o przywoływaniu, gwizdku i o tym, że charty trudno nauczyć przywołania, bo gonią za zdobyczą.",
+   "tags": [
+    "pies",
+    "szkolenie",
+    "charty",
+    "przywołanie",
+    "behawiorystka"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Czyj jest pies",
+   "summary_1_sentence": "Żartobliwa dyskusja o tym, czy Luna jest bardziej psem Moniki czy Karola, i czy suczki wybierają facetów.",
+   "tags": [
+    "pies",
+    "luna",
+    "rodzina",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 625,
+   "title": "Telefon z klawiaturą",
+   "summary_1_sentence": "Włodek opowiada o zamówionym telefonie z klawiaturą z odległym terminem dostawy, a Karol pokazuje swojego Palma i dyskutuje, czy taki telefon pomaga odstawić ekran.",
+   "tags": [
+    "telefon",
+    "klawiatura",
+    "minimal phone",
+    "palma",
+    "uzależnienie"
+   ]
+  },
+  {
+   "start_seconds": 766,
+   "title": "Krzysztof Maj i zakończenie",
+   "summary_1_sentence": "Włodek opowiada o nagraniu z Krzysztofem Majem, dyskutują o iPhonie 18 i żegnają się, zapowiadając kolejny odcinek.",
+   "tags": [
+    "krzysztof maj",
+    "rozmowa",
+    "iphone",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Monika",
+  "Krzysztof Maj",
+  "Gary Vaynerchuk",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Pies jako koń wyścigowy dla biedoty",
+  "Czy pies jest bardziej Moniki czy Karola",
+  "Kupowanie telefonów, które przyjdą później w tym roku",
+  "Żarty z wyglądu telefonu Palma, który ma wyglądać jak telefon z Lidla"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 42,
+   "text": "Jest to wipet hard angielski. To jest koń wyścigowy dla biedoty."
+  },
+  {
+   "start_seconds": 720,
+   "text": "To wygląda jak telefon z Lidla."
+  },
+  {
+   "start_seconds": 420,
+   "text": "Moim zdaniem mi się podobało wszystko."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "xDQcm1FNARk",
+ "title": "Hiszpania bez prądu. Co dalej?",
+ "date": "2025-05-06",
+ "duration": 1090,
+ "summary": "Prowadzący omawiają blackout w Hiszpanii i Portugalii oraz relacje osób, które zostały bez prądu, telefonów i gotówki. Z tego wychodzą rozmowy o lękach: jak pomogłoby dziecko bez telefonu, plecak ewakuacyjny, metro i nagły lot samolotem. Odcinek kończy się wzmianką o 86-letnim panu Józefie z Kalisza zdającym maturę.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i temat prądu",
+   "summary_1_sentence": "Żartują o charakterze programu i zapowiadają rozmowę o awarii zasilania.",
+   "tags": [
+    "intro",
+    "awaria prądu",
+    "program",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Blackout w Hiszpanii i Portugalii",
+   "summary_1_sentence": "Opowiadają, jak brak prądu sparaliżował płyty indukcyjne, bankomaty, stacje i telefony.",
+   "tags": [
+    "blackout",
+    "hiszpania",
+    "portugalia",
+    "awaria"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Co gdyby wyłączono prąd u nas",
+   "summary_1_sentence": "Rozważają, jak zmieniłyby się ich plany i jak poradziłoby sobie dziecko bez telefonu.",
+   "tags": [
+    "dzieci",
+    "telefon",
+    "plany",
+    "szkoła"
+   ]
+  },
+  {
+   "start_seconds": 468,
+   "title": "Plecak ewakuacyjny i powerbanki",
+   "summary_1_sentence": "Wspominają torby ewakuacyjne i trzymanie naładowanych powerbanków na wypadek wojny.",
+   "tags": [
+    "plecak ewakuacyjny",
+    "powerbank",
+    "wojna",
+    "przygotowanie"
+   ]
+  },
+  {
+   "start_seconds": 572,
+   "title": "Metro bez prądu i pomaganie obcym",
+   "summary_1_sentence": "Zastanawiają się, czy wynieśliby obcą osobę z metra, i rozważają zachowania ludzi w kryzysie.",
+   "tags": [
+    "metro",
+    "pomoc",
+    "kryzys",
+    "empatia"
+   ]
+  },
+  {
+   "start_seconds": 700,
+   "title": "Lawina, samolot i myśli o śmierci",
+   "summary_1_sentence": "Rozmawiają o tym, jak by się zachowali w filmie o lawinie i w spadającym samolocie.",
+   "tags": [
+    "samolot",
+    "strach",
+    "śmierć",
+    "film"
+   ]
+  },
+  {
+   "start_seconds": 908,
+   "title": "Eschatologia i kamica nerkowa",
+   "summary_1_sentence": "Karol i Włodek wspominają osobiste zdrowotne strachy oraz to, czy warto było cwaniakować w życiu.",
+   "tags": [
+    "śmierć",
+    "zdrowie",
+    "refleksja",
+    "kamica"
+   ]
+  },
+  {
+   "start_seconds": 1015,
+   "title": "Pan Józef Peruga zdaje maturę",
+   "summary_1_sentence": "Kończą wzmianką o 86-letnim Józefie Perudze z Kalisza, który po raz kolejny przystępuje do matury.",
+   "tags": [
+    "matura",
+    "kalisz",
+    "senior",
+    "wiadomości"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Cristiano Ronaldo",
+  "Józef Peruga",
+  "Nina",
+  "Agnieszka Chylińska",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Napiszcie mi w komentarzach",
+  "Powerbanki do rzucania w ruskich",
+  "Zagralibyśmy w Uno w spadającym samolocie",
+  "Radio Wolna Europa i Stalin nie żyje"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 468,
+   "text": "Ja tylko mówię, że przezorny zawsze ubezpieczony, prawda?"
+  },
+  {
+   "start_seconds": 494,
+   "text": "Powerbanki mam zawsze naładowane, żeby nimi rzucać w ruskich."
+  },
+  {
+   "start_seconds": 883,
+   "text": "Zagralibyśmy w Uno i pomagale."
+  }
+ ]
+}

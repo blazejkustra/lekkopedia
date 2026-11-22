@@ -1,0 +1,165 @@
+{
+ "id": "SFJlxlzX0b8",
+ "title": "O czym rozmawiać z ludźmi: Święta Wielkanocne Edition",
+ "date": "2025-04-21",
+ "duration": 842,
+ "summary": "Świąteczny odcinek, w którym prowadzący udają rozmowy przy rodzinnym stole: polityka, zasiłek pogrzebowy, wybory i komentarze o Impondera Bilia. Dyskutują też o Jezusie wygenerowanym przez AI, Całunie Turyńskim i relikwiach, opowiadają o podróżach oraz zmianie czasu, a na koniec czytają maile widzów o urządzeniu reklamowanym przez Cejrowskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i zapach Włodka",
+   "summary_1_sentence": "Odcinek zaczyna się od żartów i uwag o perfumach Włodka z homeoffice'u.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "perfumy",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Świąteczny stół i politykowanie",
+   "summary_1_sentence": "Symulują rozmowę przy stole o tym, na kogo głosować, i oceniają występ Karola Nawrockiego w wywiadzie.",
+   "tags": [
+    "święta",
+    "wybory",
+    "nawrocki",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Zasiłek pogrzebowy i Tusk o gospodarce",
+   "summary_1_sentence": "Komentują spór Szczerby z dziennikarką o zasiłek pogrzebowy oraz doniesienia o planach Tuska dotyczących gospodarki.",
+   "tags": [
+    "zasiłek pogrzebowy",
+    "szczerba",
+    "tusk",
+    "gospodarka"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Dylemat wyborczy i pusty głos",
+   "summary_1_sentence": "Rozmawiają o znajomym wyborcy PO, rozczarowaniu kandydatami i sensie oddania pustego głosu lub wyboru mniejszego zła.",
+   "tags": [
+    "wybory",
+    "pusty głos",
+    "hołownia",
+    "dylemat"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Impondera Bilia z Izą i komentarze",
+   "summary_1_sentence": "Żartują o odcinku Impondera Bilia z Izą i zaglądają do komentarzy pod nim.",
+   "tags": [
+    "imponderabilia",
+    "iza",
+    "komentarze",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 289,
+   "title": "Jezus z AI i Całun Turyński",
+   "summary_1_sentence": "Oglądają twarz Jezusa odtworzoną przez AI z Całunu Turyńskiego i dyskutują o datowaniu i autentyczności relikwii.",
+   "tags": [
+    "jezus",
+    "ai",
+    "całun turyński",
+    "wiara",
+    "midjourney"
+   ]
+  },
+  {
+   "start_seconds": 447,
+   "title": "Gwoździe z krzyża i relikwie",
+   "summary_1_sentence": "Żartują, że gwoździ z krzyża pańskiego jest na świecie ponad 150, choć człowiek ma tylko dwie ręce i dwie nogi.",
+   "tags": [
+    "relikwie",
+    "gwoździe",
+    "krzyż",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 501,
+   "title": "Chorwacja, Ryga i kościoły",
+   "summary_1_sentence": "Włodek opowiada o starożytnej bazylice w Poreču, chorwackiej mszy i wizycie w Rydze.",
+   "tags": [
+    "chorwacja",
+    "ryga",
+    "łotwa",
+    "podróże"
+   ]
+  },
+  {
+   "start_seconds": 635,
+   "title": "Zmiana czasu i strefy czasowe",
+   "summary_1_sentence": "Rozmawiają o absurdach zmiany czasu, o Brazylii i o pomyśle jednego czasu dla całego świata.",
+   "tags": [
+    "zmiana czasu",
+    "strefy",
+    "brazylia",
+    "tiktok"
+   ]
+  },
+  {
+   "start_seconds": 687,
+   "title": "Zegarki i asystent głosowy",
+   "summary_1_sentence": "Testują asystenta w zegarku, który nie radzi sobie z prostym działaniem na liczbach.",
+   "tags": [
+    "zegarek",
+    "asystent",
+    "technologia",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 740,
+   "title": "Mail o urządzeniu reklamowanym przez Cejrowskiego",
+   "summary_1_sentence": "Czytają mail widza, który wydał pieniądze na cudowne urządzenie i napój, i zauważają, że reklama trafia do ludzi już przekonanych.",
+   "tags": [
+    "cejrowski",
+    "pseudomedycyna",
+    "mail",
+    "reklama"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Nawrocki",
+  "Michał Szczerba",
+  "Donald Tusk",
+  "Szymon Hołownia",
+  "Włodzimierz Czarzasty",
+  "Mateusz Morawiecki",
+  "Aleksander Kwaśniewski",
+  "Jarosław Kaczyński",
+  "Wojciech Cejrowski",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Całun Turyński jest fałszywy",
+  "Za Kwaśniewskiego było najlepiej",
+  "Dasz mi sałatki ze śledzi?",
+  "Asystent w zegarku nie umie dzielić",
+  "Pachnie patologią"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Pachnie patologią."
+  },
+  {
+   "start_seconds": 447,
+   "text": "Wyniki datowania wskazały, że pochodzi z okresu 1260-1390. Brakuje ci 1200 lat jeszcze."
+  },
+  {
+   "start_seconds": 767,
+   "text": "Raczej produkt skierowany do ludzi, których już nie trzeba przekonywać o jego skuteczności."
+  }
+ ]
+}

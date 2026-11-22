@@ -1,0 +1,152 @@
+{
+ "id": "WmOY3OCnPfg",
+ "title": "Jak wypadł Kuba Wojewódzki w swoim własnym podcaście",
+ "date": "2026-03-30",
+ "duration": 976,
+ "summary": "Karol i Włodek komentują wywiad Kuby Wojewódzkiego z Krzysztofem Stanowskim, który obejrzeli niezależnie od siebie. Oceniają słabe przygotowanie Wojewódzkiego, pytanie o urodziny Roberta Mazurka i sprawność medialną Stanowskiego. Rozmowa schodzi też na Piotra Kędzierskiego, utratę wyczucia rynku przez Wojewódzkiego i sens elit.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Obaj obejrzeli ten sam wywiad",
+   "summary_1_sentence": "Prowadzący odkrywają, że bez konsultacji obejrzeli podcast Wojewódzkiego ze Stanowskim, i zapowiadają temat.",
+   "tags": [
+    "wojewódzki",
+    "stanowski",
+    "podcast",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 118,
+   "title": "Dwie szkoły prowadzenia rozmów",
+   "summary_1_sentence": "Karol uważa, że Stanowski rozegrał spotkanie koncertowo i szedł na nie z luzem, a Wojewódzki przyszedł źle przygotowany.",
+   "tags": [
+    "wywiad",
+    "stanowski",
+    "wojewódzki",
+    "przygotowanie"
+   ]
+  },
+  {
+   "start_seconds": 170,
+   "title": "Pytanie o urodziny Mazurka i anonimowy informator",
+   "summary_1_sentence": "Omawiają moment, w którym Wojewódzki pytał o kontakty Stanowskiego z PiS i finansowanie kanału, a okazało się, że nie ma żadnego nazwiska.",
+   "tags": [
+    "mazurek",
+    "pis",
+    "kanał zero",
+    "prowokacja"
+   ]
+  },
+  {
+   "start_seconds": 275,
+   "title": "Wojewódzki zmęczony i Katarzyna Grochola",
+   "summary_1_sentence": "Karol zauważa, że Wojewódzki w swoim programie wyglądał na zmęczonego, a główny żart z nieprzeczytanej książki Grocholi nie wystarczył na rozmowę.",
+   "tags": [
+    "grochola",
+    "wojewódzki",
+    "monolog",
+    "program"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Co by było, gdyby",
+   "summary_1_sentence": "Zastanawiają się, jak wyglądałby wywiad, gdyby Stanowski rzeczywiście był na urodzinach, i czy rzucanie oskarżeń to uczciwa forma wywiadu.",
+   "tags": [
+    "wywiad",
+    "dziennikarstwo",
+    "mazurek",
+    "prowokacja"
+   ]
+  },
+  {
+   "start_seconds": 508,
+   "title": "Stanowski w mediach i populizm",
+   "summary_1_sentence": "Uznają Stanowskiego za osobę najsprawniej wychodzącą z każdej medialnej sytuacji, choć jego własne słowa o populizmie brzmiały dla Karola stricte populistycznie.",
+   "tags": [
+    "stanowski",
+    "populizm",
+    "media",
+    "kamraci"
+   ]
+  },
+  {
+   "start_seconds": 640,
+   "title": "Kędzierski i przyszłość duetu",
+   "summary_1_sentence": "Rozmawiają o roli Piotra Kędzierskiego i zakładają, że prędzej czy później odejdzie z duetu z Wojewódzkim.",
+   "tags": [
+    "kędzierski",
+    "duet",
+    "wojewódzki",
+    "przyszłość"
+   ]
+  },
+  {
+   "start_seconds": 717,
+   "title": "Brak przygotowania i utrata rezonu",
+   "summary_1_sentence": "Karol i Włodek twierdzą, że Wojewódzki nie obejrzał kanału Zero i stracił wyczucie, czego dowodem ma być też wybór gości jak Natsu.",
+   "tags": [
+    "wojewódzki",
+    "przygotowanie",
+    "natsu",
+    "kanał zero"
+   ]
+  },
+  {
+   "start_seconds": 874,
+   "title": "Elity i antyelitarność",
+   "summary_1_sentence": "Wnioskują, że społeczeństwo potrzebuje elit, a problemem jest ich jakość, i żartują o tym, że Stanowski mieszka pod Warszawą.",
+   "tags": [
+    "elity",
+    "media",
+    "społeczeństwo",
+    "stanowski"
+   ]
+  },
+  {
+   "start_seconds": 927,
+   "title": "Zamknięcie tematu",
+   "summary_1_sentence": "Podsumowują, że temat debaty Wojewódzkiego i Kędzierskiego jest zamknięty, i dziękują patronom.",
+   "tags": [
+    "zakończenie",
+    "mazurek",
+    "patroni"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kuba Wojewódzki",
+  "Krzysztof Stanowski",
+  "Piotr Kędzierski",
+  "Katarzyna Grochola",
+  "Robert Mazurek",
+  "Grzegorz Jankowski",
+  "Natsu",
+  "Dubiel",
+  "Kamiński",
+  "Donald Tusk",
+  "Jarosław Kaczyński",
+  "Dawid H."
+ ],
+ "running_jokes": [
+  "Tekst o wspólnym obejrzeniu programu bez konsultacji jako wzorcowo działającym duetem",
+  "Wymiana 'Nie było jasne, że nagra' i 'Było totalnie jasne, że nagra'"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 89,
+   "text": "Nie znoszę kiedy mama i tata się kłócą."
+  },
+  {
+   "start_seconds": 170,
+   "text": "Ja mam wielkie szczęście, że zazwyczaj mnie atakują totalne cymbały."
+  },
+  {
+   "start_seconds": 768,
+   "text": "U Kuby Wojewódzkiego po prostu w najzwyklejszy pod słońcem przypadek utraty rezonu."
+  }
+ ]
+}

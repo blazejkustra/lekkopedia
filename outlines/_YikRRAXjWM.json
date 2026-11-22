@@ -1,0 +1,57 @@
+{
+ "id": "_YikRRAXjWM",
+ "title": "Lekko Stronniczy - Duch Świąt pochodzi z Małopolski!",
+ "date": "2013-12-16",
+ "duration": 123,
+ "summary": "Krótki materiał promocyjny, w którym prowadzący szukają w Krakowie i Małopolsce ducha świąt. Pojawiają się oscypki, Krupówki, hejnał i Rynek.",
+ "topics": [
+  {
+   "start_seconds": 3,
+   "title": "Poszukiwania ducha Małopolski",
+   "summary_1_sentence": "Prowadzący szukają ducha świąt wśród oscypków, kompotu i rynku.",
+   "tags": [
+    "małopolska",
+    "duch świąt",
+    "oscypek"
+   ]
+  },
+  {
+   "start_seconds": 30,
+   "title": "Krupówki i bukiecik",
+   "summary_1_sentence": "Żarty o turystach na Krupówkach i o zakupie kwiatków.",
+   "tags": [
+    "zakopane",
+    "krupówki",
+    "kwiaty"
+   ]
+  },
+  {
+   "start_seconds": 61,
+   "title": "Hejnał i rynek",
+   "summary_1_sentence": "Znajdują ducha na rynku przy Kościele Mariackim i kończą pociągiem do Krakowa.",
+   "tags": [
+    "hejnał",
+    "kościół mariacki",
+    "kraków"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Szukanie ducha Małopolski",
+  "Oscypek"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 3,
+   "text": "Całą noc szukałem ducha Małopolski."
+  },
+  {
+   "start_seconds": 118,
+   "text": "I to jest właśnie Małopolska."
+  }
+ ]
+}

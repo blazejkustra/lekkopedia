@@ -1,0 +1,138 @@
+{
+ "id": "oaAtK5M_Qbc",
+ "title": "Nasza RELACJA z Le Mans",
+ "date": "2026-06-23",
+ "duration": 836,
+ "summary": "Relacja z wyścigu 24h Le Mans, na który Włodek pojechał na zaproszenie BMW, a Karol dopytuje o szczegóły. Opowiadają o polskim zespole Inter Europol (turbopiekarzach), klasach samochodów, nowym BMW M3, przepustkach do stref i atmosferze porównywanej z F1.",
+ "topics": [
+  {
+   "start_seconds": 16,
+   "title": "Identyfikator z Le Mans",
+   "summary_1_sentence": "Żarty o plakietce, na której Lekko Stronniczy ma błędnie zapisaną wielkość liter.",
+   "tags": [
+    "identyfikator",
+    "le mans",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 73,
+   "title": "Zaproszenie od BMW i Volkswagen",
+   "summary_1_sentence": "Włodek tłumaczy, kto dostał zaproszenie od BMW, a Karol żartuje, że Volkswagen go nigdy nie zaprosi.",
+   "tags": [
+    "bmw",
+    "volkswagen",
+    "zaproszenie",
+    "dziennikarze"
+   ]
+  },
+  {
+   "start_seconds": 149,
+   "title": "Turbopiekarze z Inter Europol",
+   "summary_1_sentence": "Polski zespół Inter Europol wygrał Le Mans w klasie LMP2 po raz trzeci, a jego właściciel prowadzi sieć piekarni.",
+   "tags": [
+    "inter europol",
+    "lmp2",
+    "turbopiekarze",
+    "polski zespół"
+   ]
+  },
+  {
+   "start_seconds": 201,
+   "title": "Jak wygląda Le Mans",
+   "summary_1_sentence": "Włodek opisuje 24 godziny wyścigu, 400 tysięcy widzów, klimat na trawie i ludzi śpiących pod gołym niebem.",
+   "tags": [
+    "le mans",
+    "wyścig",
+    "atmosfera",
+    "francja"
+   ]
+  },
+  {
+   "start_seconds": 332,
+   "title": "Klasy samochodów: hypercar, LMP2, GT3",
+   "summary_1_sentence": "Objaśniają, że w jednym wyścigu rywalizują trzy klasy aut, od hypercarów po zmodyfikowane auta produkcyjne.",
+   "tags": [
+    "hypercar",
+    "gt3",
+    "ferrari",
+    "kubica"
+   ]
+  },
+  {
+   "start_seconds": 513,
+   "title": "Nowe BMW M3",
+   "summary_1_sentence": "Włodek ocenia prototyp nowej M3, a Karol krytycznie podchodzi do jej stylistyki.",
+   "tags": [
+    "bmw m3",
+    "elektryk",
+    "design",
+    "motoryzacja"
+   ]
+  },
+  {
+   "start_seconds": 592,
+   "title": "Przepustki, garaż BMW i szpiegostwo",
+   "summary_1_sentence": "Włodek tłumaczy, co oznaczały numery na jego identyfikatorze, i dlaczego w garażach nie wolno robić zdjęć.",
+   "tags": [
+    "vip",
+    "garaż",
+    "zdjęcia",
+    "corporate espionage"
+   ]
+  },
+  {
+   "start_seconds": 694,
+   "title": "Szampan i zdjęcie z Matim",
+   "summary_1_sentence": "Opowieść o szampanie po zwycięstwie, o tym, że Włodek nie pije, i o wspólnym zdjęciu z Matim.",
+   "tags": [
+    "szampan",
+    "mati",
+    "abstynencja",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 774,
+   "title": "Le Mans kontra F1",
+   "summary_1_sentence": "Włodek uważa, że atmosfera Le Mans jest bardziej piknikowa niż w F1, a na koniec zapowiada rapowy rewanż.",
+   "tags": [
+    "f1",
+    "le mans",
+    "atmosfera",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Hubert",
+  "Michał Marszał",
+  "Łukasz",
+  "Mateusz",
+  "Mati",
+  "Robert Kubica"
+ ],
+ "running_jokes": [
+  "Turbopiekarze",
+  "Volkswagen nigdy już Włodka nie zaprosi",
+  "Wielkość liter w nazwie Lekko Stronniczy na identyfikatorze",
+  "Corporate espionage",
+  "Wiesz, że ja też Rolexa mam, ale tylko w Ameryce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 16,
+   "text": "Człowieku, czy ty normalny czy walnięty?"
+  },
+  {
+   "start_seconds": 150,
+   "text": "Poznałem ich w ogóle, przesympatyczni ludzie, turbopiekarze."
+  },
+  {
+   "start_seconds": 774,
+   "text": "Tam się nie da nie być pasjonatem motoryzacji, bo przez 24 godziny na dobę ryczą auta."
+  }
+ ]
+}

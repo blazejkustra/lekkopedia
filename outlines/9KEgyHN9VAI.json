@@ -1,0 +1,44 @@
+{
+ "id": "9KEgyHN9VAI",
+ "title": "Zapraszamy na CoTakWczesnie.pl",
+ "date": "2013-03-28",
+ "duration": 66,
+ "summary": "Bardzo krótki odcinek, w którym Karol i Włodek zapraszają na swoją poranną audycję radiową Co Tak Wcześnie, nadawaną od poniedziałku do piątku w godzinach od 8 do 9. Podają adres strony, wspominają o aplikacjach i wymyślają żartobliwe hasła reklamowe.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zaproszenie na audycję Co Tak Wcześnie",
+   "summary_1_sentence": "Prowadzący zapraszają na audycję w godzinach 8 do 9, podają adres strony i wspominają o aplikacjach na różne platformy.",
+   "tags": [
+    "radio",
+    "zaproszenie",
+    "co tak wcześnie",
+    "aplikacje"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Aplikacje i hasła reklamowe",
+   "summary_1_sentence": "Wymieniają platformy, na których można słuchać audycji, i wymyślają śmieszne slogany ze śniadaniem.",
+   "tags": [
+    "aplikacje",
+    "slogany",
+    "żarty",
+    "śniadanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Slogany z jajkiem na bekonie i na twardo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 25,
+   "text": "Z nami jajko na bekonie nie jest takie złe."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "6QKAdy1ZQGM",
+ "title": "Ojciec Mateusz odchodzi - LS #710",
+ "date": "2013-11-15",
+ "duration": 253,
+ "summary": "Odcinek o odejściu Artura Żmijewskiego z roli Ojca Mateusza, w formie żartobliwego opłakiwania serialu. Prowadzący wymyślają pomysły na dalszy ciąg, od syna Mateusza po rosyjskie filmy, a na koniec żartują z wszechobecności Radka Kotarskiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Opłakiwanie Ojca Mateusza",
+   "summary_1_sentence": "Zaczynają od żartobliwej żałoby po bohaterze i uwag o jego reklamach Skoka z Zaczyka.",
+   "tags": [
+    "ojciec mateusz",
+    "serial",
+    "reklama",
+    "żałoba"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Historia księdza z Passatem",
+   "summary_1_sentence": "Karol opowiada o proboszczu ze swojej okolicy jeżdżącym nowym Passatem, a potem robią żart o Fakcie.",
+   "tags": [
+    "ksiądz",
+    "anegdota",
+    "fakt",
+    "samochód"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Pomysły na ciąg dalszy",
+   "summary_1_sentence": "Wymyślają sequele, w tym syna Mateusza, seminarium i duchy, jeśli aktor zechce zakończyć serial.",
+   "tags": [
+    "pomysły",
+    "sequel",
+    "żart",
+    "scenariusz"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Radek Kotarski wszędzie",
+   "summary_1_sentence": "Żartują, że obrońcy serialu powinni pisać do Radka Kotarskiego, który jest w każdej reklamie.",
+   "tags": [
+    "radek kotarski",
+    "babcie",
+    "reklamy",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 183,
+   "title": "Polskie filmy i Młodzi gniewni",
+   "summary_1_sentence": "Zastanawiają się, czy chcą oglądać aktora w filmach, i wspominają film Młodzi gniewni.",
+   "tags": [
+    "film",
+    "aktor",
+    "młodzi gniewni",
+    "rosja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Artur Żmijewski",
+  "Radek Kotarski",
+  "Mel Gibson"
+ ],
+ "running_jokes": [
+  "Radek Kotarski wszędzie w reklamach",
+  "ksiądz na rowerze kontra proboszcz w Passacie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 105,
+   "text": "Ojciec Mateusz: odrodzenie, syn z nieprawego łoża."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "BqjntHDQDoU",
+ "title": "Jak tańczy się disco polo?",
+ "date": "2026-03-17",
+ "duration": 887,
+ "summary": "Wtorkowy odcinek zaczyna się żartami o kondominium dezinformacyjnym i nazwisku Włodka, a potem Włodek zachwala Marcina Patrzałka, o którym kręci dokument niemiecka telewizja. Prowadzący oglądają fińskie wideo instruktażowe disco i próbują tańczyć. Dalej dużo miejsca zajmuje spór o felgi, opony i BMW kontra Alfa Romeo oraz prośba o historie starszych osób.",
+ "topics": [
+  {
+   "start_seconds": 12,
+   "title": "Wstęp i żarty o kondominium",
+   "summary_1_sentence": "Powitanie ze skeczem o kondominium dezinformacyjnym i dociekaniem, czy nazwisko Markowicz jest żydowskie.",
+   "tags": [
+    "wstęp",
+    "żart",
+    "nazwisko",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 94,
+   "title": "Marcin Patrzałek i niemiecka telewizja",
+   "summary_1_sentence": "Włodek opowiada o rozmowie z Marcinem Patrzałkiem, jego szybkiej karierze i niemieckiej ekipie kręcącej o nim dokument.",
+   "tags": [
+    "marcin patrzałek",
+    "gitara",
+    "dokument",
+    "kariera"
+   ]
+  },
+  {
+   "start_seconds": 304,
+   "title": "Instruktaż disco",
+   "summary_1_sentence": "Prowadzący oglądają fińskie wideo z maila uczące tańca disco i próbują powtarzać kroki.",
+   "tags": [
+    "disco",
+    "taniec",
+    "wideo",
+    "mail"
+   ]
+  },
+  {
+   "start_seconds": 469,
+   "title": "Felgi, opony i BMW",
+   "summary_1_sentence": "Spór o rozmiar kół: Karol broni dużych felg, Włodek wskazuje na wygodę, zasięg i opory toczenia.",
+   "tags": [
+    "felgi",
+    "opony",
+    "bmw",
+    "motoryzacja"
+   ]
+  },
+  {
+   "start_seconds": 706,
+   "title": "Familiada: jakie auto najczęściej się psuje",
+   "summary_1_sentence": "Zrzut ekranu z Familiady z Alfą Romeo na szczycie i BMW na drugim miejscu staje się pretekstem do żartów o markach.",
+   "tags": [
+    "alfa romeo",
+    "bmw",
+    "familiada",
+    "awaryjność"
+   ]
+  },
+  {
+   "start_seconds": 814,
+   "title": "Prośba o historie starszych osób",
+   "summary_1_sentence": "Włodek prosi o maile o starszych osobach z ciekawymi historiami do projektu, który ma w głowie.",
+   "tags": [
+    "prośba",
+    "seniorzy",
+    "projekt",
+    "mail"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Marcin Patrzałek",
+  "Jenson Button"
+ ],
+ "running_jokes": [
+  "pytanie 'czemu akurat niemiecka telewizja'",
+  "'ja tylko pytam' o nazwisko Markowicz",
+  "BMW kontra Alfa Romeo",
+  "szkoda Octavia"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 170,
+   "text": "Zadajmy te niewygodne pytania."
+  },
+  {
+   "start_seconds": 279,
+   "text": "Mówię po polsku, bo w moim sercu jest Polska."
+  },
+  {
+   "start_seconds": 469,
+   "text": "Ja tak tańczę w sumie, po trzech drinkach to jest mniej więcej mój tan."
+  }
+ ]
+}

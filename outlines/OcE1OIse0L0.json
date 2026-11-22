@@ -1,0 +1,74 @@
+{
+ "id": "OcE1OIse0L0",
+ "title": "Różnice - LS #648",
+ "date": "2013-08-21",
+ "duration": 257,
+ "summary": "W odcinku bez głównego tematu prowadzący porównują swoje osobowości, gusta i podejście do pracy oraz pieniędzy. Dyskutują też o tym, jak widzowie ich postrzegają, i zachęcają do komentarzy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź odcinka o różnicach",
+   "summary_1_sentence": "Prowadzący żartują o poważnym programie publicystycznym i o wnętrzu studia.",
+   "tags": [
+    "intro",
+    "żart",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Czym się różnimy",
+   "summary_1_sentence": "Pomysł na odcinek o ich gustach, filmach i stylach mówienia, w tym o mówieniu rzeczy oczywistych.",
+   "tags": [
+    "różnice",
+    "filmy",
+    "osobowość"
+   ]
+  },
+  {
+   "start_seconds": 79,
+   "title": "Przyszłość i marzenia",
+   "summary_1_sentence": "Rozmowa o karierze za 10 lat, wyższości private bankingu i zamiłowaniu Karola do stałości.",
+   "tags": [
+    "kariera",
+    "przyszłość",
+    "marzenia"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Widzowie przez ekran",
+   "summary_1_sentence": "Rozmowa o tym, jak widzowie zwracają się do prowadzących na mieście i jak ich naprawdę znają.",
+   "tags": [
+    "widzowie",
+    "ekran",
+    "fani"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Emocje i ból",
+   "summary_1_sentence": "Włodek mówi o swoich emocjach, a Karol zachowuje ból dla siebie, co ich różni.",
+   "tags": [
+    "emocje",
+    "terapia",
+    "różnice"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Larry King",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "szelki jak u Larry'ego Kinga",
+  "telefony Włodka zmieniają się z porami roku"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 184,
+   "text": "Prawdziwy Polak charakteryzuje się tym, że mówi wszędzie, co go boli."
+  }
+ ]
+}

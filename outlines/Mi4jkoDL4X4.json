@@ -1,0 +1,108 @@
+{
+ "id": "Mi4jkoDL4X4",
+ "title": "Mamy podglądacza. Nagrywa ludzi z okna - Lekko Stronniczy 1699",
+ "date": "2022-04-07",
+ "duration": 1030,
+ "summary": "Odcinek zaczyna się od żartów o podcaście, siłowni i kręceniu filmów w miejscach publicznych. Dalej pojawia się reklama kreatora stron, wideo o wycince drzew w Katowicach i maile od widzów, m.in. o Karolu porównanym do Jezusa oraz randce Sandry. Całość kończy się pożegnaniem.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Podcast i ksywy",
+   "summary_1_sentence": "Pytanie o wczorajszy podcastowy odcinek i żartobliwe ksywy prowadzących.",
+   "tags": [
+    "podcast",
+    "ksywy",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Siłownia i zasady grzeczności",
+   "summary_1_sentence": "Rozmowa o irytujących zachowaniach na siłowni i o udawaniu przyjaźni.",
+   "tags": [
+    "siłownia",
+    "zachowanie",
+    "grzeczność"
+   ]
+  },
+  {
+   "start_seconds": 270,
+   "title": "Prawo do kręcenia w miejscach publicznych",
+   "summary_1_sentence": "Dyskusja o tym, kiedy można filmować budynki, i opowieść o szpiegu w urzędzie.",
+   "tags": [
+    "filmowanie",
+    "prawo",
+    "szpieg",
+    "infrastruktura"
+   ]
+  },
+  {
+   "start_seconds": 479,
+   "title": "Reklama kreatora stron",
+   "summary_1_sentence": "Reklama kreatora stron internetowych z kodem „lekko stronniczy”.",
+   "tags": [
+    "reklama",
+    "strony www",
+    "hosting"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Wycinka drzewa w Katowicach",
+   "summary_1_sentence": "Komentarz do filmu pokazującego, jak ktoś niefachowo ścina drzewo i zrywa kable.",
+   "tags": [
+    "katowice",
+    "drzewo",
+    "film",
+    "wypadek"
+   ]
+  },
+  {
+   "start_seconds": 779,
+   "title": "Maile od widzów: Karol i Jezus",
+   "summary_1_sentence": "Czytanie maila o wykładowczyni porównującej język Jezusa do stylu Karola Paciorka.",
+   "tags": [
+    "mail od widza",
+    "jezus",
+    "imponderabilia",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 882,
+   "title": "Randka Sandry",
+   "summary_1_sentence": "Historia z maila o tym, że wspólne oglądanie odcinka zakończyło się udaną randką.",
+   "tags": [
+    "mail od widza",
+    "randka",
+    "sandra"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Sandra",
+  "Agata",
+  "Jezus"
+ ],
+ "running_jokes": [
+  "Ksywy raperskie",
+  "Karol jako Jezus Chrystus",
+  "Wpływ programu na ludzkie życie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 830,
+   "text": "W tobie też jest Boża cząstka, Karol."
+  },
+  {
+   "start_seconds": 28,
+   "text": "Karol Paciorek, jaką mógłbym mieć ksywę?"
+  },
+  {
+   "start_seconds": 935,
+   "text": "Czy ty wiedziałeś, jaki mamy wpływ w naszym programie na ludzi?"
+  }
+ ]
+}

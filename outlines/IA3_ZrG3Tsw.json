@@ -1,0 +1,129 @@
+{
+ "id": "IA3_ZrG3Tsw",
+ "title": "Ummmm - LS #127",
+ "date": "2011-08-22",
+ "duration": 439,
+ "summary": "Prowadzący wspominają intensywny weekend w Warszawie i komentują nowy tatuaż Czesława Mozila. Dalej rozmawiają o programie telewizyjnym z głosowaniem SMS-owym, hejterach, bokserze Mariuszu Wachu oraz o ludziach, którzy są dobrzy w swoim fachu, ale nie umieją o siebie zadbać.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Żart o reklamie i powrót z Warszawy",
+   "summary_1_sentence": "Prowadzący zaczynają odcinek żartem o rzekomym kontrakcie reklamowym i wspominają zmęczenie po stolicy.",
+   "tags": [
+    "intro",
+    "warszawa",
+    "reklama",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Tatuaż Czesława Mozila",
+   "summary_1_sentence": "Komentują zmianę wizerunku Czesława Mozila, który zrobił sobie tatuaż na szyi.",
+   "tags": [
+    "czesław mozil",
+    "tatuaż",
+    "muzyka",
+    "celebryci"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Znajomi znajomych Czesława z Krakowa",
+   "summary_1_sentence": "Włodek opowiada żartobliwie o łańcuchu koleżanek, przez które rzekomo zna Czesława.",
+   "tags": [
+    "kraków",
+    "czesław mozil",
+    "dygresja",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Ada Szulc i głosowanie SMS-owe",
+   "summary_1_sentence": "Włodek chwali się znajomością z Adą Szulc i tłumaczy, dlaczego wysłał SMS-a na Gienka i został wpisany do bazy danych.",
+   "tags": [
+    "telewizja",
+    "sms",
+    "ada szulc",
+    "show"
+   ]
+  },
+  {
+   "start_seconds": 210,
+   "title": "Angielskie wtręty i grupa na Facebooku",
+   "summary_1_sentence": "Żartują z mówienia po angielsku po powrocie do domu i z grupy o niezmieniającym się głosie przy zatkanym nosie.",
+   "tags": [
+    "facebook",
+    "grupa na dziś",
+    "angielski",
+    "humor"
+   ]
+  },
+  {
+   "start_seconds": 263,
+   "title": "Hejterzy, toast i bokser Mariusz Wach",
+   "summary_1_sentence": "Dziękują widzom za obronę przed hejtem i omawiają tabloidową historię boksera, od czego dochodzą do wahadła Foucaulta.",
+   "tags": [
+    "hejt",
+    "boks",
+    "mariusz wach",
+    "wahadło foucaulta"
+   ]
+  },
+  {
+   "start_seconds": 315,
+   "title": "Dobrzy w czymś, ale bez menedżera",
+   "summary_1_sentence": "Rozmawiają o tym, że ludzie utalentowani często nie umieją zadbać o własne interesy i potrzebują menedżera.",
+   "tags": [
+    "praca",
+    "talent",
+    "menedżer",
+    "przedsiębiorczość"
+   ]
+  },
+  {
+   "start_seconds": 367,
+   "title": "Godziwa płaca i Joker",
+   "summary_1_sentence": "Włodek obiecuje populistyczne hasła o godziwym wynagrodzeniu, a Karol przywołuje Jokera z Mrocznego rycerza i rozdaje radę o uścisku dłoni.",
+   "tags": [
+    "praca",
+    "joker",
+    "populizm",
+    "porady"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "pani Kasia",
+  "Czesław Mozil",
+  "Ada Szulc",
+  "Gienek",
+  "Mariusz Wach",
+  "Umberto Eco",
+  "Léon Foucault",
+  "Joker"
+ ],
+ "running_jokes": [
+  "Włodek i jego znajomość z celebrytami",
+  "SMS-y z szansą na wygranie BMW",
+  "Więcej kamery, więcej kadru",
+  "Populistyczne hasła Włodka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 315,
+   "text": "Włodek Markowicz, więcej kamery, więcej kadru."
+  },
+  {
+   "start_seconds": 238,
+   "text": "Strasznie mi się podoba, jak ktoś hejtuje nasze filmiki, a później ludzie, którzy nas oglądają, nas bronią."
+  },
+  {
+   "start_seconds": 367,
+   "text": "Walczę o to, żeby każdy miał godziwe wynagrodzenie dla swojej pracy."
+  }
+ ]
+}

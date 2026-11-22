@@ -1,0 +1,121 @@
+{
+ "id": "fhmwHRskKiI",
+ "title": "Polska Telewizja - LS #829",
+ "date": "2014-05-01",
+ "duration": 351,
+ "summary": "Odcinek z okazji 1 maja, w którym prowadzący komentują wypowiedzi prezesa TVP Juliusza Brauna o oglądalności i internecie. Następnie krytykują poziom polskiej telewizji i wspominają mecz piłkarski oraz wpadkę Bilguuna Ariunbaatara.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Dzień pracy i wstęp",
+   "summary_1_sentence": "Żarty na początek i pytanie, jak prowadzący obchodzą 1 maja.",
+   "tags": [
+    "1 maja",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Prezes TVP o Homeland",
+   "summary_1_sentence": "Prezes TVP dziwi się, że Homeland miał tylko 400 tys. widzów, mimo że ludzie ściągają seriale z internetu.",
+   "tags": [
+    "tvp",
+    "homeland",
+    "oglądalność",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 106,
+   "title": "Prywatne kanały i telewizja",
+   "summary_1_sentence": "Włodek żartuje, że jego telewizor służy za mebel, i omawiają, co oglądają.",
+   "tags": [
+    "telewizor",
+    "tvn",
+    "oglądanie",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 132,
+   "title": "Mecz piłkarski 4:0",
+   "summary_1_sentence": "Prowadzący komentują wczorajszy mecz z wynikiem 4:0 i grę Cristiano Ronaldo.",
+   "tags": [
+    "piłka nożna",
+    "ronaldo",
+    "mecz",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 184,
+   "title": "Przyszłość telewizji według prezesa",
+   "summary_1_sentence": "Prezes twierdzi, że tradycyjna telewizja będzie dominować przez 10 lat, a VOD to margines.",
+   "tags": [
+    "tvp",
+    "vod",
+    "prognozy",
+    "kolonko"
+   ]
+  },
+  {
+   "start_seconds": 211,
+   "title": "Krytyka polskiej telewizji",
+   "summary_1_sentence": "Prowadzący mówią, że serwisy i programy TVP są słabe, a oglądają je tylko z przyzwyczajenia.",
+   "tags": [
+    "krytyka",
+    "tvp",
+    "programy",
+    "kraśko"
+   ]
+  },
+  {
+   "start_seconds": 262,
+   "title": "Wpadka na motorowerze",
+   "summary_1_sentence": "Komentarz do sprawy Bilguuna Ariunbaatara złapanego po alkoholu na motorowerze.",
+   "tags": [
+    "motorower",
+    "alkohol",
+    "policja",
+    "wpadka"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Kleszcze i zakończenie",
+   "summary_1_sentence": "Zapowiedź odcinka Radka o kleszczach i uwagi, że kleszcze nie skaczą z drzew.",
+   "tags": [
+    "kleszcze",
+    "radek",
+    "zakończenie",
+    "majówka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Juliusz Braun",
+  "Mariusz Max Kolonko",
+  "Cristiano Ronaldo",
+  "Piotr Kraśko",
+  "Bilguun Ariunbaatar",
+  "Radek Kotarski"
+ ],
+ "running_jokes": [
+  "Żarty o współpracy z Mariuszem Kolonko",
+  "Piotr Kraśko wszędzie",
+  "Żarty o programie z Kammelem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 270,
+   "text": "Cała Polska Telewizja powinna zostać wsadzona do kosza i powinna zostać zrobiona nowa."
+  },
+  {
+   "start_seconds": 211,
+   "text": "Pan Brown jest pan odklejony od rzeczywistości."
+  }
+ ]
+}

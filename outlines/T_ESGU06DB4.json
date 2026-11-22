@@ -1,0 +1,148 @@
+{
+ "id": "T_ESGU06DB4",
+ "title": "Jak wykryć ukrytą kamerę?",
+ "date": "2024-07-19",
+ "duration": 852,
+ "summary": "Ostatni odcinek nagrywany w magazynie Morele w Sosnowcu. Prowadzący omawiają zakaz Airbnb w Barcelonie, kamery w wynajmowanych mieszkaniach, wyniki matur w Szkole w Chmurze, laptopy dla uczniów i zakaz telefonów we włoskich szkołach. Na końcu opowiadają o przerwie wakacyjnej w sierpniu i o komputerze montażysty Matiego.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pożegnanie z magazynem Morele",
+   "summary_1_sentence": "Karol i Włodek żegnają Sosnowiec i opowiadają o markach własnych Morele, na przykład fotelach i biurkach Sense7.",
+   "tags": [
+    "morele",
+    "sosnowiec",
+    "magazyn",
+    "sense7"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Wakacje i Barcelona kontra Airbnb",
+   "summary_1_sentence": "Barcelona rezygnuje z licencji na krótki najem, bo ceny mieszkań rosną, a mieszkańcy mają dość turystów.",
+   "tags": [
+    "barcelona",
+    "airbnb",
+    "turystyka",
+    "ceny mieszkań"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Ukryte kamerki w Airbnb",
+   "summary_1_sentence": "Opowieść o reportażu CNN i kamerze ukrytej w ładowarce USB.",
+   "tags": [
+    "airbnb",
+    "kamerki",
+    "prywatność",
+    "cnn"
+   ]
+  },
+  {
+   "start_seconds": 234,
+   "title": "Matury w Szkole w Chmurze",
+   "summary_1_sentence": "Dyskusja o niższym wyniku maturalnym uczniów Szkoły w Chmurze i o tym, czy to wina edukacji domowej.",
+   "tags": [
+    "matura",
+    "szkoła w chmurze",
+    "edukacja domowa",
+    "mazowsze"
+   ]
+  },
+  {
+   "start_seconds": 340,
+   "title": "Założyciel Chomikuj.pl",
+   "summary_1_sentence": "Okazuje się, że szkołę założył Mariusz Truszkowski, twórca Chomikuj.pl.",
+   "tags": [
+    "chomikuj",
+    "truszkowski",
+    "szkoła",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Laptopy dla ucznia",
+   "summary_1_sentence": "Państwo chce rozdać 15 tysięcy zalegających laptopów, a prowadzący sceptycznie oceniają taki pomysł.",
+   "tags": [
+    "laptopy",
+    "edukacja",
+    "ministerstwo",
+    "przetarg"
+   ]
+  },
+  {
+   "start_seconds": 526,
+   "title": "Zakaz telefonów we włoskich szkołach",
+   "summary_1_sentence": "Rozmowa o zakazie telefonów w szkołach, ściąganiu i rozpraszaniu uwagi.",
+   "tags": [
+    "włochy",
+    "szkoła",
+    "telefony",
+    "koncentracja"
+   ]
+  },
+  {
+   "start_seconds": 634,
+   "title": "Ebook na Chomiku i praca w magazynie",
+   "summary_1_sentence": "Żarty o ebooku Truszkowskiego na Chomiku i o pracowniku obsługującym magazynowy komputer.",
+   "tags": [
+    "chomikuj",
+    "ebook",
+    "magazyn",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 712,
+   "title": "Podsumowanie tygodnia z Morele",
+   "summary_1_sentence": "Podziękowania dla Morele, żart o Sosnowcu i zapowiedź sierpniowej przerwy.",
+   "tags": [
+    "morele",
+    "sosnowiec",
+    "podziękowania",
+    "przerwa"
+   ]
+  },
+  {
+   "start_seconds": 792,
+   "title": "Komputer montażysty Matiego",
+   "summary_1_sentence": "Montaż tygodnia w magazynie zniszczył komputer Matiego, który pokazuje nowy sprzęt na zdjęciu.",
+   "tags": [
+    "mati",
+    "montaż",
+    "komputer",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Robert Lewandowski",
+  "Przemek Staroń",
+  "Mariusz Truszkowski",
+  "Mateusz (montażysta Mati)",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Sierpniowa przerwa wakacyjna",
+  "Chomikuj i ebook Mariusza Truszkowskiego",
+  "Mati i zniszczony komputer",
+  "Kluczyk do Porsche w kształcie Porsche"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 340,
+   "text": "Mariusz Truszkowski jakiś czas temu założył Chomikuj. To nie jest opinia i to nie jest fake news."
+  },
+  {
+   "start_seconds": 712,
+   "text": "Gdybyśmy wszyscy płacili podatki, wygląda właśnie tak."
+  },
+  {
+   "start_seconds": 792,
+   "text": "Mati jest szczęśliwy, bo jest druga w nocy i może zasiąść spokojnie do montowania LSA."
+  }
+ ]
+}

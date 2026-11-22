@@ -1,0 +1,139 @@
+{
+ "id": "RHKiEdL4Cys",
+ "title": "Czy boimy się śmierci?",
+ "date": "2024-06-07",
+ "duration": 995,
+ "summary": "Luźna, filozoficzna rozmowa w 2200. odcinku o tym, czy cokolwiek w życiu ma znaczenie, czym jest posiadanie rzeczy i celowość zakupów. Z Karoliną dochodzą do lęku przed śmiercią, świata bez nas, narkozy i życia po śmierci. Na końcu zauważają, że to właśnie jubileuszowy odcinek.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Czy cokolwiek ma znaczenie?",
+   "summary_1_sentence": "Żartobliwy początek o odcinkach o umieraniu i pytanie, czy w życiu coś w ogóle ma znaczenie.",
+   "tags": [
+    "znaczenie",
+    "życie",
+    "żarty",
+    "filozofia"
+   ]
+  },
+  {
+   "start_seconds": 50,
+   "title": "Mieć czy nie mieć",
+   "summary_1_sentence": "Rozważania, czy posiadanie i brak posiadania to różne stany oraz czy odpowiedzialność za rzeczy zniewala.",
+   "tags": [
+    "posiadanie",
+    "odpowiedzialność",
+    "mieszkanie",
+    "filozofia"
+   ]
+  },
+  {
+   "start_seconds": 155,
+   "title": "Rzeczy a cel",
+   "summary_1_sentence": "Przedmioty ocenia się przez to, czemu służą, na przykładzie okularów i mieszkania.",
+   "tags": [
+    "cel",
+    "okulary",
+    "mieszkanie",
+    "wartość użytkowa"
+   ]
+  },
+  {
+   "start_seconds": 339,
+   "title": "Granica zbytku i auta dla podatków",
+   "summary_1_sentence": "Gdzie kończy się to, co potrzebne, i dlaczego przedsiębiorcy kupują nowe sprzęty, żeby płacić niższe podatki.",
+   "tags": [
+    "zbytek",
+    "auto",
+    "podatki",
+    "przedsiębiorcy"
+   ]
+  },
+  {
+   "start_seconds": 418,
+   "title": "Strach przed śmiercią",
+   "summary_1_sentence": "Karolina mówi, czego się boi, i pada pomysł z wyobrażeniem zdjęcia rodziny sprzed własnych narodzin.",
+   "tags": [
+    "śmierć",
+    "lęk",
+    "samotność",
+    "Karolina"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Świat bez nas",
+   "summary_1_sentence": "Rozmowa o tym, że najbardziej smuci myśl o bliskich beze mnie, i o egocentrycznej naiwności dzieci.",
+   "tags": [
+    "rodzina",
+    "świat bez ciebie",
+    "dzieci",
+    "emocje"
+   ]
+  },
+  {
+   "start_seconds": 690,
+   "title": "Narkoza i życie po śmierci",
+   "summary_1_sentence": "Porównanie śmierci do pełnej narkozy oraz spór o to, czy świadomość lub dusza istnieje bez ciała.",
+   "tags": [
+    "narkoza",
+    "dusza",
+    "świadomość",
+    "religia"
+   ]
+  },
+  {
+   "start_seconds": 822,
+   "title": "Pustka i pozytywny lęk",
+   "summary_1_sentence": "Czy pustka istnieje, i czy lęk przed śmiercią może mieć dobre strony.",
+   "tags": [
+    "pustka",
+    "lęk",
+    "fizyka",
+    "arystoteles"
+   ]
+  },
+  {
+   "start_seconds": 901,
+   "title": "Okazuje się, że to 2200. odcinek",
+   "summary_1_sentence": "Włodek odkrywa, że odcinek ma numer 2200, a Mati nie ma pojęcia, co zmontował, po czym śpiewają Sto lat.",
+   "tags": [
+    "jubileusz",
+    "2200 odcinek",
+    "mati",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karolina",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Igor",
+  "Nina",
+  "Monika",
+  "Jurek",
+  "Mati",
+  "Arystoteles"
+ ],
+ "running_jokes": [
+  "odcinki o umieraniu jako najlepsze",
+  "przypadkowy jubileuszowy 2200. odcinek",
+  "Mati nie wie, co zmontował",
+  "temat pożytków z okularów przeciwsłonecznych"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 415,
+   "text": "Widziałem zdjęcie swojej rodziny przed moimi narodzinami i nie ma mnie na tym zdjęciu."
+  },
+  {
+   "start_seconds": 612,
+   "text": "Jakim ja byłem promyczkiem radości, na pewno."
+  },
+  {
+   "start_seconds": 952,
+   "text": "Mati nie ma pojęcia, co właśnie zmontował."
+  }
+ ]
+}

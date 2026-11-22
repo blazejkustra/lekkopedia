@@ -1,0 +1,93 @@
+{
+ "id": "aJu24xCfDbA",
+ "title": "Produktywność - LS #739",
+ "date": "2013-12-26",
+ "duration": 253,
+ "summary": "Odcinek o narzędziu, które pozwala szefom śledzić aktywność pracowników przy komputerze, oraz o produktywności w pracy. Prowadzący dyskutują o przerwach, długich godzinach pracy Polaków i o tym, czy ktoś jest skowronkiem, czy sową. Na koniec zapowiadają ostatni konkurs na iPada.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Szef śledzi pracowników",
+   "summary_1_sentence": "Prowadzący omawiają program krakowskiej firmy, który pokazuje, na co pracownik naprawdę poświęca czas przy komputerze.",
+   "tags": [
+    "praca",
+    "monitoring",
+    "szef",
+    "komputer"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Czy takie narzędzie ma sens",
+   "summary_1_sentence": "Dyskusja o tym, że odpoczynek i fejsbuk mogą pomóc w pracy kreatywnej.",
+   "tags": [
+    "odpoczynek",
+    "inspiracja",
+    "facebook",
+    "korporacje"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Przepracowani Polacy",
+   "summary_1_sentence": "Polacy pracują najwięcej godzin w Europie, ale liczy się efektywność, a nie samo siedzenie w pracy.",
+   "tags": [
+    "efektywność",
+    "godziny pracy",
+    "polacy",
+    "deadline"
+   ]
+  },
+  {
+   "start_seconds": 157,
+   "title": "Biuro a studio",
+   "summary_1_sentence": "Wspomnienie dwóch lat pracy w biurze i sprawdzanie, czy lepiej pracuje się rano, czy wieczorem.",
+   "tags": [
+    "biuro",
+    "skowronek",
+    "sowa",
+    "studia"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Aplikacje blokujące Facebooka",
+   "summary_1_sentence": "Prowadzący nie rozumieją narzędzi, które mają blokować dostęp do portali i kontrolować własne nawyki.",
+   "tags": [
+    "aplikacje",
+    "facebook",
+    "samokontrola",
+    "nawyki"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Ostatni konkurs na iPada",
+   "summary_1_sentence": "Przypomnienie o jutrzejszym końcu konkursu i życzenia na sylwestra.",
+   "tags": [
+    "konkurs",
+    "ipad",
+    "sylwester",
+    "życzenia"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Kotarski",
+  "Adam Małysz"
+ ],
+ "running_jokes": [
+  "Radek Kotarski, który widział trochę świata",
+  "Kto kogo rucha w łańcuchu reklamowym"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 78,
+   "text": "My jesteśmy na końcu tego łańcucha."
+  },
+  {
+   "start_seconds": 208,
+   "text": "Czy ty jesteś małpą jakąś?"
+  }
+ ]
+}

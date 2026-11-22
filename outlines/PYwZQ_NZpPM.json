@@ -1,0 +1,87 @@
+{
+ "id": "PYwZQ_NZpPM",
+ "title": "PTSD - LS #477",
+ "date": "2012-12-25",
+ "duration": 290,
+ "summary": "Pierwszy dzień świąt zaczyna się od żartów o choince i kolejkach po darmowe drzewka, a potem przechodzi do historii listonosza z Chorzowa, który wyrzucił listy na śmietnik. Druga część to parodia badań o PTSD i pozdrowienia dla Polonii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Choinka i święta",
+   "summary_1_sentence": "Prowadzący pokazują swoje choinki i żartują z tych sztucznych.",
+   "tags": [
+    "choinka",
+    "święta",
+    "dekoracje",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Darmowe choinki we Wrocławiu",
+   "summary_1_sentence": "Rozmowa o ludziach stojących w kolejkach po darmowe drzewka i o paradoksie stania w kolejce dla oszczędności.",
+   "tags": [
+    "wrocław",
+    "kolejki",
+    "choinki",
+    "oszczędność"
+   ]
+  },
+  {
+   "start_seconds": 77,
+   "title": "Listonosz z Chorzowa",
+   "summary_1_sentence": "Parodia tłumaczeń listonosza, który porzucił 300 listów w lesie.",
+   "tags": [
+    "listonosz",
+    "chorzów",
+    "poczta",
+    "listy"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Badania o PTSD",
+   "summary_1_sentence": "Prowadzący omawiają badanie nad stresem pourazowym i jego powiązaniem z neurotyzmem.",
+   "tags": [
+    "ptsd",
+    "stres",
+    "badania",
+    "psychologia"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Pozdrowienia dla Polonii",
+   "summary_1_sentence": "Ironiczne życzenia dla Polaków za granicą o tym, jak bardzo zmieniła się Polska.",
+   "tags": [
+    "polonia",
+    "życzenia",
+    "ironia",
+    "polska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Ironiczne opisy idealnej Polski bez korupcji i z równymi drogami",
+  "Szakale krążące nocą koło śmietnika",
+  "Radom jako zagrożony stresem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 102,
+   "text": "Na pewno szakale, które tamtędy nocą krążą, te listy poroznosiły."
+  },
+  {
+   "start_seconds": 0,
+   "text": "Tak ma wyglądać choinka."
+  },
+  {
+   "start_seconds": 301,
+   "text": "Każdy po traumatycznym wydarzeniu powinien mieć jakąś traumę."
+  }
+ ]
+}

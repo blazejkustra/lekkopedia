@@ -1,0 +1,103 @@
+{
+ "id": "HtY3S31oC-w",
+ "title": "Chwila rozłąki dobrze nam zrobi - Lekko Stronniczy 1919",
+ "date": "2023-02-09",
+ "duration": 1073,
+ "summary": "Odcinek zaczyna się reklamą porannej kawy z Żabki za 3 zł i lotem Karola do Egiptu przez Ateny. Prowadzący żartują o piramidach, kosmitach i turystycznych naciągaczach, a potem omawiają polski jako język urzędowy w gminie w Brazylii i Polaków za granicą. W końcówce czytają maila widza o ChatGPT i wycieku z Google dotyczącym rzekomo świadomej sieci neuronowej LaMDA.",
+ "topics": [
+  {
+   "start_seconds": 59,
+   "title": "Jazda z kawkami w Żabce",
+   "summary_1_sentence": "Promocja na kawę za 3 zł w aplikacji Żabka i opowieść o tym, jak prowadzący lubią poranną kawę z Żabki.",
+   "tags": [
+    "żabka",
+    "kawa",
+    "promocja",
+    "reklama"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Lot Karola do Egiptu",
+   "summary_1_sentence": "Karol leci przez Ateny do Egiptu, a widzowie mogą śledzić jego lot na Flightradarze.",
+   "tags": [
+    "lot",
+    "egipt",
+    "ateny",
+    "flightradar"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Piramidy, kosmici i naciągacze",
+   "summary_1_sentence": "Żarty o piramidach budowanych przez kosmitów, o Sfinksie i turystycznych naciągaczach pod piramidami.",
+   "tags": [
+    "piramidy",
+    "kosmici",
+    "sfinks",
+    "turystyka",
+    "kair"
+   ]
+  },
+  {
+   "start_seconds": 475,
+   "title": "Polski językiem urzędowym w Brazylii",
+   "summary_1_sentence": "Omówienie gminy w Brazylii, w której polski jest językiem urzędowym, i historii polskiej emigracji.",
+   "tags": [
+    "brazylia",
+    "polonia",
+    "emigracja",
+    "język polski",
+    "historia"
+   ]
+  },
+  {
+   "start_seconds": 606,
+   "title": "Polski projektant w Salvadorze",
+   "summary_1_sentence": "Rozmowa o Arkadiusie, który porzucił świat mody i zamieszkał blisko natury w Brazylii.",
+   "tags": [
+    "arkadius",
+    "moda",
+    "brazylia",
+    "salvador"
+   ]
+  },
+  {
+   "start_seconds": 688,
+   "title": "Mail o ChatGPT i LaMDA",
+   "summary_1_sentence": "Widz Marcin opisuje ograniczenia ChatGPT po aktualizacji i wyciek rozmowy z LaMDA, a prowadzący komentują to sceptycznie.",
+   "tags": [
+    "chatgpt",
+    "lamda",
+    "google",
+    "sztuczna inteligencja",
+    "maile widzów"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ola",
+  "Marcin",
+  "Arkadius"
+ ],
+ "running_jokes": [
+  "Ola, montażystka, wierząca, że piramidy zbudowali kosmici",
+  "\"jazda z kawkami\" jako hasło reklamowe Żabki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 110,
+   "text": "Lubię sobie rano pójść po kawę z Żabki."
+  },
+  {
+   "start_seconds": 241,
+   "text": "Tak jak z Bogiem, trochę tak."
+  },
+  {
+   "start_seconds": 741,
+   "text": "To jest smutne, bo ograniczają te sieci neuronowe."
+  }
+ ]
+}

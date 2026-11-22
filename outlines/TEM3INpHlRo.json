@@ -1,0 +1,102 @@
+{
+ "id": "TEM3INpHlRo",
+ "title": "Dubstep Van Damme - LS #69",
+ "date": "2011-06-02",
+ "duration": 497,
+ "summary": "Czwartkowy odcinek o dziewczynie piszącej do chłopaka poznanego na Facebooku i o związkach na odległość. Dalej Polibuda, urzędnicy po wpadce z „spasioną świnią” i taniec Van Damme'a, a na końcu zapowiedź lekkostronniczej akcji charytatywnej.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i kradzież programu",
+   "summary_1_sentence": "Włodek żartuje, że Karol kradnie mu cały program i życie.",
+   "tags": [
+    "intro",
+    "żarty",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Mail o chłopaku z Facebooka",
+   "summary_1_sentence": "Widzka pyta, czy może napisać do chłopaka z fejsa i czy nie wyjdzie na łatwą.",
+   "tags": [
+    "facebook",
+    "podryw",
+    "mail od widza"
+   ]
+  },
+  {
+   "start_seconds": 135,
+   "title": "Związki na odległość",
+   "summary_1_sentence": "Prowadzący rozmawiają o precedensie, związkach z internetu i o tym, że związki na odległość trudniej przetrwać.",
+   "tags": [
+    "związki",
+    "odległość",
+    "precedens",
+    "sympatia"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Sesja i Polibuda",
+   "summary_1_sentence": "Pozdrowienia dla studentów, rekord Guinnessa w autobusie na Politechnice i sprostowanie o brzydkich dziewczynach.",
+   "tags": [
+    "polibuda",
+    "sesja",
+    "studenci",
+    "rekord"
+   ]
+  },
+  {
+   "start_seconds": 212,
+   "title": "Urzędnicy to święte krowy",
+   "summary_1_sentence": "Komentarz do artykułu o urzędniku, który nazwał petenta spasioną świnią, i o służbie publicznej.",
+   "tags": [
+    "urzędnicy",
+    "polska",
+    "tvn24"
+   ]
+  },
+  {
+   "start_seconds": 368,
+   "title": "Van Damme tańczy",
+   "summary_1_sentence": "Na rozluźnienie pokazany taniec Jean-Claude'a Van Damme'a.",
+   "tags": [
+    "van damme",
+    "taniec",
+    "muzyka"
+   ]
+  },
+  {
+   "start_seconds": 452,
+   "title": "Akcja lekkostronnicza",
+   "summary_1_sentence": "Zapowiedź akcji rozpoczętej 1 czerwca i zaproszenie do obejrzenia filmiku.",
+   "tags": [
+    "akcja",
+    "dzień dziecka",
+    "outro"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Pani Kasia",
+  "Agatka",
+  "Jean-Claude Van Damme"
+ ],
+ "running_jokes": [
+  "Słowo na dziś: precedens",
+  "Włodek kradnie Karolowi program"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 135,
+   "text": "Precedens. Trudne słowo na dziś. Niech to będzie zanotowane."
+  },
+  {
+   "start_seconds": 452,
+   "text": "Jean-Claude Van Damme, amant naszych czasów."
+  }
+ ]
+}

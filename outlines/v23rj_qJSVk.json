@@ -1,0 +1,103 @@
+{
+ "id": "v23rj_qJSVk",
+ "title": "Karol miał wypadek na rowerze - Lekko Stronniczy 1721",
+ "date": "2022-05-09",
+ "duration": 981,
+ "summary": "Karol opowiada o wypadku na rowerze, w którym kierowca wymusił pierwszeństwo na ścieżce rowerowej. Prowadzący omawiają mandat, rozmowę z taksówkarzem po motocyklowym wypadku, stres pourazowy, uratowany telefon i pierwsze bieganie Karola po upadku.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol po wypadku",
+   "summary_1_sentence": "Włodek wita poobijanego Karola i pyta, jak się czuje.",
+   "tags": [
+    "wypadek",
+    "wstęp",
+    "samopoczucie"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Wycieczka rowerowa nad Zalew Zegrzyński",
+   "summary_1_sentence": "Karol opisuje trasę przez Łomianki, bulwar nad Wisłą i dojazd nad Zegrze.",
+   "tags": [
+    "rower",
+    "trasa",
+    "zegrze",
+    "wisła"
+   ]
+  },
+  {
+   "start_seconds": 133,
+   "title": "Wypadek na ścieżce rowerowej",
+   "summary_1_sentence": "Samochód skręcający na posesję nie ustąpił Karolowi, który uderzył w niego bokiem i upadł na plecy.",
+   "tags": [
+    "wypadek",
+    "samochód",
+    "ścieżka rowerowa",
+    "kask"
+   ]
+  },
+  {
+   "start_seconds": 298,
+   "title": "Policja i mandat",
+   "summary_1_sentence": "Policjanci wystawili kierowcy mandat za wymuszenie pierwszeństwa, a Karol dostał numer polisy.",
+   "tags": [
+    "policja",
+    "mandat",
+    "polisa",
+    "alkomat"
+   ]
+  },
+  {
+   "start_seconds": 509,
+   "title": "Taksówkarz i wypadek na motocyklu",
+   "summary_1_sentence": "W drodze powrotnej taksówkarz opowiedział Karolowi o własnym ciężkim wypadku na motocyklu.",
+   "tags": [
+    "taksówkarz",
+    "motocykl",
+    "historia",
+    "wypadek"
+   ]
+  },
+  {
+   "start_seconds": 667,
+   "title": "Stres po wypadku i uratowany telefon",
+   "summary_1_sentence": "Rozmowa o tym, jak wypadek wraca wieczorem, oraz o tym, że iPhone w etui przetrwał upadek.",
+   "tags": [
+    "stres",
+    "iphone",
+    "etui",
+    "bieganie"
+   ]
+  },
+  {
+   "start_seconds": 794,
+   "title": "Pierwsze bieganie Karola",
+   "summary_1_sentence": "Karol opowiada o 15-minutowym biegu w dresach z dziurą i żartuje z własnej kondycji.",
+   "tags": [
+    "bieganie",
+    "kondycja",
+    "dresy",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "iPhone zawsze da się dodzwonić",
+  "Karol obolały i połamany"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 108,
+   "text": "Miałem dużo szczęścia, miałem kask na głowie."
+  },
+  {
+   "start_seconds": 718,
+   "text": "Z iPhone'a zawsze się da dodzwonić."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "EDBJJ2pBuCE",
+ "title": "Jesteś dobry z matematyki? | KWTW",
+ "date": "2015-03-18",
+ "duration": 596,
+ "summary": "Karol Paciorek zastanawia się, dlaczego uczniowie w Polsce unikają matematyki, mimo że polscy piętnastolatkowie wypadają w rankingu PISA bardzo dobrze. Porównuje metody nauczania w Singapurze, USA (Common Core) i Japonii, a po drodze opowiada o absurdalnych wzorach matematycznych. Kończy apelem, by wybierać kierunki związane z matematyką.",
+ "topics": [
+  {
+   "start_seconds": 20,
+   "title": "Polska i matematyka",
+   "summary_1_sentence": "Karol pyta, dlaczego uczniowie uciekają od matematyki, i wspomina wypowiedź Nicky Morgan o jej znaczeniu.",
+   "tags": [
+    "matematyka",
+    "szkoła",
+    "rynek pracy",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 126,
+   "title": "Ranking PISA",
+   "summary_1_sentence": "Polska zajmuje 13. miejsce w rankingu PISA, więc matematykę znamy lepiej, niż się wydaje.",
+   "tags": [
+    "pisa",
+    "ranking",
+    "polska",
+    "matematyka"
+   ]
+  },
+  {
+   "start_seconds": 152,
+   "title": "Japońska metoda kreseczek",
+   "summary_1_sentence": "Viralowa metoda mnożenia kreskami działa tylko dla liczb złożonych z małych cyfr.",
+   "tags": [
+    "japonia",
+    "mnożenie",
+    "youtube",
+    "metody nauczania"
+   ]
+  },
+  {
+   "start_seconds": 204,
+   "title": "Common Core w USA",
+   "summary_1_sentence": "Amerykański system każe rozkładać nawet proste działania, takie jak 5 + 8, na kolejne kroki.",
+   "tags": [
+    "usa",
+    "common core",
+    "edukacja",
+    "dodawanie"
+   ]
+  },
+  {
+   "start_seconds": 310,
+   "title": "Dziwne wzory matematyczne",
+   "summary_1_sentence": "Wzory na życie po śmierci, rytm hormonalny par i hipsterów oraz internetowe korepetycje jako ciekawostki.",
+   "tags": [
+    "wzory",
+    "ciekawostki",
+    "hormony",
+    "hipsterzy"
+   ]
+  },
+  {
+   "start_seconds": 439,
+   "title": "Singapur i nauka obrazkowa",
+   "summary_1_sentence": "Najlepsze wyniki Singapuru wynikają z nauki obrazkowej i powtarzania materiału do perfekcji.",
+   "tags": [
+    "singapur",
+    "nauka obrazkowa",
+    "powtarzanie",
+    "edukacja"
+   ]
+  },
+  {
+   "start_seconds": 517,
+   "title": "Apel o kierunki ścisłe",
+   "summary_1_sentence": "Karol zachęca maturzystów do wyboru studiów związanych z matematyką, bo dają lepsze szanse na pracę.",
+   "tags": [
+    "studia",
+    "praca",
+    "humaniści",
+    "apel"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Nicky Morgan"
+ ],
+ "running_jokes": [
+  "Matura to bzdura jako przykład pytań na wizji",
+  "Humaniści i bezrobotni pedagodzy",
+  "Karol w majtkach do marynarki w czołówce"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 490,
+   "text": "Jesteśmy z matematyki cholernie dobrzy, nawet biorąc pod uwagę kulejący system edukacji w Polsce."
+  },
+  {
+   "start_seconds": 537,
+   "text": "Nie zasilaj zastępów bezrobotnych pedagogów czy europeistów."
+  }
+ ]
+}

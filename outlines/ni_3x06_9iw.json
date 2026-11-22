@@ -1,0 +1,120 @@
+{
+ "id": "ni_3x06_9iw",
+ "title": "Zapomnij o BLIKU, kartę płatniczą zostaw w portfelu: nadchodzi czas płacenia OKIEM",
+ "date": "2024-06-20",
+ "duration": 899,
+ "summary": "Włodek i Karol komentarz zaczynają od płatności tęczówką, którą zapowiada Mastercard, i obaw o jej skuteczność oraz prywatność. Dalej są aplikacja Food Alert z wycofanymi produktami, polska maszyna do obierania cebuli, wiek wyborczy i wybory we Francji. Na koniec czytają maile od widzów, w tym o zbiórce na rehabilitację.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Płacenie okiem",
+   "summary_1_sentence": "Prowadzący omawiają płatności skanem tęczówki i wątpią, że technologia będzie działać bezbłędnie.",
+   "tags": [
+    "płatności",
+    "biometria",
+    "tęczówka",
+    "mastercard"
+   ]
+  },
+  {
+   "start_seconds": 163,
+   "title": "Empik, galerie i gang z Poznania",
+   "summary_1_sentence": "Nowy typ płatności ma trafić do salonów Empiku w galeriach handlowych, co prowadzi do dygresji o nastolatkach grasujących w poznańskiej galerii.",
+   "tags": [
+    "empik",
+    "galerie handlowe",
+    "poznań",
+    "przestępczość"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Dane biometryczne i kolejka do kasy",
+   "summary_1_sentence": "Włodek nie chce oddawać tęczówki firmom płatniczym ani stać w kolejce, gdy system zawiedzie, a Karol wspomina zakupy na zeszyt na wsi.",
+   "tags": [
+    "prywatność",
+    "biometria",
+    "kolejki",
+    "dzieciństwo"
+   ]
+  },
+  {
+   "start_seconds": 290,
+   "title": "Aplikacja Food Alert",
+   "summary_1_sentence": "Aplikacja powiadamia o wycofanych partiach produktów, od truskawek z WZW po burgery z wątpliwym składem, co zamienia się w serię żartów.",
+   "tags": [
+    "food alert",
+    "żywność",
+    "wycofania",
+    "truskawki",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 502,
+   "title": "Maszyna do obierania cebuli",
+   "summary_1_sentence": "Poznańscy naukowcy opracowali maszynę do obierania cebuli, a prowadzący zastanawiają się, kto taką kupiłby do domu.",
+   "tags": [
+    "cebula",
+    "wynalazek",
+    "poznań",
+    "technologia"
+   ]
+  },
+  {
+   "start_seconds": 582,
+   "title": "Wiek wyborczy i wybory we Francji",
+   "summary_1_sentence": "Rozmowa o obniżeniu wieku głosowania do 16 lat, przedterminowych wyborach we Francji i jakości wywiadów politycznych.",
+   "tags": [
+    "wybory",
+    "wiek wyborczy",
+    "francja",
+    "wywiady",
+    "polityka"
+   ]
+  },
+  {
+   "start_seconds": 739,
+   "title": "Maile od widzów i zbiórka",
+   "summary_1_sentence": "Prowadzący pokazują nagranie z rejwów od widzów oraz apelują o wsparcie zbiórki na rehabilitację brata jednej z widzek.",
+   "tags": [
+    "maile",
+    "widzowie",
+    "zbiórka",
+    "rejwy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Ewa Szmyt",
+  "Marcin Giełzak",
+  "Robert Mazurek",
+  "Lech Kaczyński",
+  "Emmanuel Macron",
+  "Marine Le Pen",
+  "Wojciechowski",
+  "Beata"
+ ],
+ "running_jokes": [
+  "Wszystkie odcinki zaczynają się podobnie, więc nowy widz ma usiąść spokojnie i kliknąć subskrybuj",
+  "Burger z 98 procentami mięsa, a resztą jest uran i pluton",
+  "Cukier w cukrze posypany cukrem",
+  "Zakupy na zeszyt na wsi"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 214,
+   "text": "Wydaje mi się że ludzie nie będą chcieli oddawać swoich tęczówek w posiadanie w jakiejś bazie danych firm płatniczych."
+  },
+  {
+   "start_seconds": 240,
+   "text": "Ja nie chciałbym być tą osobą w kolejce, której to nie działa."
+  },
+  {
+   "start_seconds": 397,
+   "text": "Nasze burgery wołowe zawierają 98 procent mięsa, tylko 2 procent stanowią inne substancje takie jak uranium, plutonium."
+  }
+ ]
+}

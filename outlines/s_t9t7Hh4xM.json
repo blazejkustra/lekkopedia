@@ -1,0 +1,141 @@
+{
+ "id": "s_t9t7Hh4xM",
+ "title": "Nowy prowadzący.",
+ "date": "2023-10-02",
+ "duration": 764,
+ "summary": "Karol jest chory na covid i łączy się z Warszawy, a Włodek Markowicz nagrywa w Lublinie z Dawidem Myśliwcem. Rozmawiają o tym, jak godnie zastąpić Karola, o komentowaniu sportu i emisji głosu, o ciastach (kosmici w Meksyku, Marlenka), kaloriach i NBA. W drugiej części omawiają maile widzów o triathlonie i aferze dopingowej Roberta Karasia.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Karol z covidem i nowy prowadzący",
+   "summary_1_sentence": "Karol zgłasza się z Warszawy z ciężkim covidem, a Włodek zaprasza do Lublina Dawida Myśliwca.",
+   "tags": [
+    "karol",
+    "covid",
+    "dawid",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 53,
+   "title": "Choroba a forma sportowców",
+   "summary_1_sentence": "Rozważają, czy najwyższa forma sportowa może zwiększać podatność na infekcje.",
+   "tags": [
+    "immunologia",
+    "sport",
+    "choroba",
+    "lublin"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Jak godnie zastąpić Karola",
+   "summary_1_sentence": "Rozmawiają o śmiechu Karola i o roli Dawida jako protezy Karola w programie.",
+   "tags": [
+    "karol",
+    "dawid",
+    "śmiech",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 162,
+   "title": "Komentowanie sportu i emisja głosu",
+   "summary_1_sentence": "Dawid opowiada o doświadczeniu komentatorskim i pokazuje, jak praca przeponą zmienia brzmienie głosu.",
+   "tags": [
+    "komentowanie",
+    "głos",
+    "przepona",
+    "sport"
+   ]
+  },
+  {
+   "start_seconds": 266,
+   "title": "Doktorat Dawida i kosmici w Meksyku",
+   "summary_1_sentence": "Żartują z nieodebranego doktoratu, a potem wracają do kosmitów z Meksyku i do ciasta w kształcie kosmity.",
+   "tags": [
+    "doktorat",
+    "kosmici",
+    "meksyk",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 345,
+   "title": "Ciasto Marlenka i kalorie",
+   "summary_1_sentence": "Omawiają ormiańskie ciasto Marlenka, zawartość cukru i kalorii oraz koncepcję ujemnych kalorii.",
+   "tags": [
+    "marlenka",
+    "kalorie",
+    "jedzenie",
+    "cukier"
+   ]
+  },
+  {
+   "start_seconds": 480,
+   "title": "NBA dawniej i dziś",
+   "summary_1_sentence": "Wspominają Charlesa Barkleya i Dennisa Rodmana oraz porównują atletyzm koszykarzy z lat 90. i obecnych.",
+   "tags": [
+    "nba",
+    "koszykówka",
+    "barkley",
+    "rodman"
+   ]
+  },
+  {
+   "start_seconds": 558,
+   "title": "Maile o triathlonie",
+   "summary_1_sentence": "Czytają maile widzów o ultratriathlonie i dyskutują, czy to jeszcze sport, czy raczej hobby.",
+   "tags": [
+    "triathlon",
+    "maile",
+    "sport",
+    "hobby"
+   ]
+  },
+  {
+   "start_seconds": 610,
+   "title": "Rola sportu i afera dopingowa Karasia",
+   "summary_1_sentence": "Zastanawiają się, jaką funkcję pełni sport, a potem streszczają sprawę dopingu Roberta Karasia.",
+   "tags": [
+    "sport",
+    "doping",
+    "robert karaś",
+    "rywalizacja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Dawid Myśliwiec",
+  "Mateusz Grzesiak",
+  "Piotr Żyła",
+  "Charles Barkley",
+  "Dennis Rodman",
+  "Michael Jordan",
+  "Scottie Pippen",
+  "Robert Karaś",
+  "Marcel",
+  "Jakub"
+ ],
+ "running_jokes": [
+  "Dawid jako proteza Karola",
+  "Doktorat Dawida, którego nie odebrał",
+  "Karol z najcięższym covidem w historii"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Mam najcięższy covid, jaki miałem w historii."
+  },
+  {
+   "start_seconds": 266,
+   "text": "Nie odebrałem papierów, nie wiem czy to się liczy."
+  },
+  {
+   "start_seconds": 505,
+   "text": "Biegają tak sprawnie jak jelenie, skaczą tak sprawnie jak jelenie i myślą jak jelenie."
+  }
+ ]
+}

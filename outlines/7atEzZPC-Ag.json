@@ -1,0 +1,85 @@
+{
+ "id": "7atEzZPC-Ag",
+ "title": "Książka Lekko Stronniczy - Jeszcze Więcej w księgarniach",
+ "date": "2014-11-06",
+ "duration": 275,
+ "summary": "Odcinek promuje książkę \"Lekko Stronniczy: Jeszcze Więcej\", nagrany w mieszkaniu, w którym powstał pierwszy odcinek programu. Prowadzący opowiadają o jej strukturze, czytają fragmenty felietonów o sobie nawzajem, podają, gdzie kupić, i ogłaszają konkurs.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Mieszkanie z pierwszego odcinka",
+   "summary_1_sentence": "Wracają do miejsca, w którym nagrywali początki programu.",
+   "tags": [
+    "mieszkanie",
+    "pierwszy odcinek",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Dlaczego książka",
+   "summary_1_sentence": "Tłumaczą, że książka podsumowuje program i zawiera rzeczy, których nie mówili wcześniej.",
+   "tags": [
+    "książka",
+    "podsumowanie",
+    "jeszcze więcej"
+   ]
+  },
+  {
+   "start_seconds": 54,
+   "title": "Szczegóły i struktura",
+   "summary_1_sentence": "Podają liczbę stron i opisują dwie części: dialogi oraz felietony.",
+   "tags": [
+    "316 stron",
+    "dialogi",
+    "felietony"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Felietony o sobie",
+   "summary_1_sentence": "Czytają fragmenty tekstów, które napisali o sobie nawzajem.",
+   "tags": [
+    "felietony",
+    "karol",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Gdzie kupić",
+   "summary_1_sentence": "Podają, że książka kosztuje 36,90 zł i jest w Empiku, internecie oraz jako ebook.",
+   "tags": [
+    "empik",
+    "woblink",
+    "cena",
+    "sprzedaż"
+   ]
+  },
+  {
+   "start_seconds": 233,
+   "title": "Konkurs z okularami",
+   "summary_1_sentence": "Ogłaszają konkurs, w którym trzeba wskazać odcinek z pierwszym pojawieniem się okularów Karola.",
+   "tags": [
+    "konkurs",
+    "okulary",
+    "nagrody",
+    "książki"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "okulary Karola",
+  "choinka na balkonie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 208,
+   "text": "Książka kosztuje 36,90 i można ją kupić w każdej dobrej księgarni, mam nadzieję że i złej."
+  }
+ ]
+}

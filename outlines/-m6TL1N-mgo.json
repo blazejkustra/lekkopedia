@@ -1,0 +1,72 @@
+{
+ "id": "-m6TL1N-mgo",
+ "title": "Lekko Stronniczy - Zakończenie Akcji Charytatywnej!",
+ "date": "2011-07-05",
+ "duration": 121,
+ "summary": "Film podsumowujący akcję charytatywną na rzecz domu dziecka w Krakowie. Prowadzący dziękują widzom za wpłaty (ponad 3700 zł) i pokazują fanty od sponsorów: zestawy szkolne, plecaki i laptopa.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Podziękowania za zbiórkę",
+   "summary_1_sentence": "Prowadzący dziękują za ponad 3700 zł wpłacone na konto domu dziecka w Krakowie.",
+   "tags": [
+    "akcja charytatywna",
+    "podziękowania",
+    "dom dziecka",
+    "zbiórka"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Fanty od sponsorów",
+   "summary_1_sentence": "Pokazują zestawy szkolne, plecaki, piórniki i laptopa, na którym dzieci mają zainstalować Minecrafta.",
+   "tags": [
+    "fanty",
+    "sponsorzy",
+    "plecaki",
+    "laptop",
+    "minecraft"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Kąpiel w kulkach i podziękowania",
+   "summary_1_sentence": "Żartują, że najprzyjemniejsza była kąpiel w basenie z kulkami, i dziękują Agacie za wylicytowanie plakatu.",
+   "tags": [
+    "kulki",
+    "Agata",
+    "plakat",
+    "licytacja"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Zaskoczenie wynikiem",
+   "summary_1_sentence": "Karol przyznaje, że liczył na kilkaset złotych, a zebrano 3700.",
+   "tags": [
+    "wynik",
+    "zaskoczenie",
+    "wsparcie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Agata"
+ ],
+ "running_jokes": [
+  "Mały Włodzio chce się kąpać w kulkach",
+  "Lekko zajebiści widzowie"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 0,
+   "text": "Dziękujemy wszystkim, którzy płacili, zebraliśmy ponad 3700 zł od was."
+  },
+  {
+   "start_seconds": 103,
+   "text": "Liczyłem na jakieś kilka stów, a okazało się, że jest 3700."
+  }
+ ]
+}

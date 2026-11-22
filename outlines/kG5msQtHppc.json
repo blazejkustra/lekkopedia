@@ -1,0 +1,88 @@
+{
+ "id": "kG5msQtHppc",
+ "title": "Skala oprocentowania dywidend oraz wypłaty kapitału zakładowego - LS #367",
+ "date": "2012-07-24",
+ "duration": 491,
+ "summary": "Odcinek pełen parodii: najpierw program o sowach, potem skecze o freelancerach i mechaniku, a na końcu udawany reportaż giełdowy z Włodkiem w roli eksperta. Karol wygłasza kwestie pełne finansowego żargonu, a hasło skala oprocentowania dywidend staje się puentą.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Parodia programu o sowach",
+   "summary_1_sentence": "Włodek otwiera odcinek jako prowadzący program ornitologiczny.",
+   "tags": [
+    "parodia",
+    "sowy",
+    "start"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Program rozrywkowy",
+   "summary_1_sentence": "Żartobliwe zapowiedzi programu rozrywkowego w stylu telewizyjnych prowadzących.",
+   "tags": [
+    "parodia",
+    "rozrywka",
+    "telewizja"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Sąsiad i remont",
+   "summary_1_sentence": "Wątek wiercenia u sąsiada i planów radiowych prowadzących.",
+   "tags": [
+    "sąsiad",
+    "remont",
+    "radio"
+   ]
+  },
+  {
+   "start_seconds": 104,
+   "title": "Niepłacenie freelancerom",
+   "summary_1_sentence": "Skecz o firmach, które zamawiają logo i strony, a nie chcą płacić grafikom i programistom.",
+   "tags": [
+    "freelancer",
+    "grafik",
+    "wynagrodzenie",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 208,
+   "title": "Rachunek u mechanika",
+   "summary_1_sentence": "Skecz o rachunku z absurdalnymi pozycjami, jak alternator, katalizator i defibrylator.",
+   "tags": [
+    "mechanik",
+    "rachunek",
+    "skecz"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Giełda i NewConnect",
+   "summary_1_sentence": "Parodia serwisu finansowego z ekspertem Włodkiem i Karolem o NewConnect, dywidendach i Rostowskim.",
+   "tags": [
+    "giełda",
+    "newconnect",
+    "parodia",
+    "rostowski"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Tomasz Kammel",
+  "Jacek Rostowski",
+  "Jarosław Kuźniar"
+ ],
+ "running_jokes": [
+  "Skala oprocentowania dywidend oraz wypłaty kapitału zakładowego",
+  "Włodek w roli giełdowego eksperta"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 466,
+   "text": "skala oprocentowania dywidend oraz wypłatu kapitału zakładowego"
+  }
+ ]
+}

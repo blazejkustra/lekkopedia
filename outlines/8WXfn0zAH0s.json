@@ -1,0 +1,168 @@
+{
+ "id": "8WXfn0zAH0s",
+ "title": "ZACZĘŁO SIĘ! Bunt maszyn już tu jest",
+ "date": "2026-09-16",
+ "duration": 877,
+ "summary": "Prowadzący komentują wiralowe nagranie rowerzysty ze Szczytna, zapowiedź wspólnego występu Teda i Peji oraz protest robotów przed Ministerstwem Cyfryzacji. Wracają do dawnego łańcuszka o Facebooku, rozmawiają o grzechu ekologicznym i żartują z wykresów wpłat w TV Republika.",
+ "topics": [
+  {
+   "start_seconds": 33,
+   "title": "Rowerzysta ze Szczytna",
+   "summary_1_sentence": "Prowadzący oglądają nagranie niebezpiecznie jadącego rowerzysty i narzekają na zachowanie rowerzystów oraz hulajnogarzy.",
+   "tags": [
+    "rowerzysta",
+    "szczytno",
+    "nagranie",
+    "ruch drogowy"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Ted i Peja na jednej scenie",
+   "summary_1_sentence": "Old School Festiwal zapowiada Teda i Peję na tej samej scenie, co prowadzący traktują jako chwyt marketingowy.",
+   "tags": [
+    "hip-hop",
+    "ted",
+    "peja",
+    "festiwal",
+    "old school"
+   ]
+  },
+  {
+   "start_seconds": 189,
+   "title": "Roboty protestują w Warszawie",
+   "summary_1_sentence": "Przed Ministerstwem Cyfryzacji roboty demonstrowały przeciwko przejęciu kontroli przez maszyny, a w fabrykach pracownicy noszą opaski z kamerami do uczenia robotów.",
+   "tags": [
+    "roboty",
+    "protest",
+    "warszawa",
+    "ai",
+    "fabryki"
+   ]
+  },
+  {
+   "start_seconds": 268,
+   "title": "Komentarze i profil o gandzi",
+   "summary_1_sentence": "Prowadzący żartują z profilu internauty z hasłami o legalizacji i z jego zdjęcia.",
+   "tags": [
+    "komentarze",
+    "żarty",
+    "internet",
+    "profil"
+   ]
+  },
+  {
+   "start_seconds": 297,
+   "title": "Łańcuszek o Facebooku i Marku Zuckerbergu",
+   "summary_1_sentence": "Czytają dawny łańcuszek z oświadczeniem zakazującym Facebookowi używania zdjęć i śmieją się z ludzi, którzy go wklejali.",
+   "tags": [
+    "facebook",
+    "łańcuszek",
+    "meta",
+    "zuckerberg",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 427,
+   "title": "Wulkan z popcornem i pies śpiewający Miamor",
+   "summary_1_sentence": "Szukają w sieci filmów, które znają z przesyłanych dalej rzeczy, jak wulkan z popcornem i pies śpiewający Miamor.",
+   "tags": [
+    "viral",
+    "popcorn",
+    "pies",
+    "youtube",
+    "ai slop"
+   ]
+  },
+  {
+   "start_seconds": 505,
+   "title": "Mama i rozmowy o grzechach",
+   "summary_1_sentence": "Żarty o rozmowie z mamą Włodka i o różańcu.",
+   "tags": [
+    "mama",
+    "różaniec",
+    "grzechy",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 556,
+   "title": "Grzech ekologiczny",
+   "summary_1_sentence": "Watykan określa niszczenie środowiska jako grzech, co prowadzi do żartów o paleniu opon w piecu i rozmowy o tym, że grzechy zwykle dobrze smakują.",
+   "tags": [
+    "papież",
+    "grzech",
+    "ekologia",
+    "watykan",
+    "kościół"
+   ]
+  },
+  {
+   "start_seconds": 634,
+   "title": "Koty oglądają Lekko Stronniczych",
+   "summary_1_sentence": "Rozmowa o telewizji dla zwierząt, podcaście z duchami zmarłych zwierząt u Filipa Chajzera i zdjęcie kotów od widzki Barbary.",
+   "tags": [
+    "koty",
+    "zwierzęta",
+    "chajzer",
+    "mail",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 711,
+   "title": "Wykresy wpłat w TV Republika",
+   "summary_1_sentence": "Prowadzący pokazują, jak w TV Republika namawia się widzów do wpłat, i porównują to ze swoim Patronite.",
+   "tags": [
+    "tv republika",
+    "kłeczek",
+    "patronite",
+    "wpłaty",
+    "wykres"
+   ]
+  },
+  {
+   "start_seconds": 787,
+   "title": "Zakończenie i ból gardła",
+   "summary_1_sentence": "Karol żali się na ból gardła, a Włodek proponuje lody i żegna widzów.",
+   "tags": [
+    "zakończenie",
+    "gardło",
+    "lody",
+    "podziękowania"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Ted",
+  "Peja",
+  "Mark Zuckerberg",
+  "Papież Franciszek",
+  "Filip Chajzer",
+  "Kłeczek",
+  "Grzegorz Jankowski",
+  "Barbara"
+ ],
+ "running_jokes": [
+  "Zielona linia wpłat w TV Republika",
+  "Żarty o gandzi i profilu internauty",
+  "Dawne łańcuszki z \"Nie zezwalam Facebookowi\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 401,
+   "text": "Kto nic nie robi, ten się zgodzi."
+  },
+  {
+   "start_seconds": 560,
+   "text": "Niszczenie środowiska to nowy grzech śmiertelny."
+  },
+  {
+   "start_seconds": 680,
+   "text": "Intuicja mojej grzesznej duszy mi to podpowiada."
+  }
+ ]
+}

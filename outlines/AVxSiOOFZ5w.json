@@ -1,0 +1,100 @@
+{
+ "id": "AVxSiOOFZ5w",
+ "title": "Sprawiedliwe wybory? STV | KWTW",
+ "date": "2015-08-05",
+ "duration": 408,
+ "summary": "Karol Paciorek tłumaczy system STV (pojedynczy głos przechodni) na przykładzie hipotetycznych wyborów do Sejmu z youtuberami. Pokazuje, jak działa karta z preferencjami, liczenie kwoty i przekazywanie nadwyżek głosów. Przekonuje, że system ten marnuje mniej głosów i jest sprawiedliwszy od obecnego, a na koniec zapowiada przerwę wakacyjną i nowy projekt.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Zapowiedź i karta z youtuberami",
+   "summary_1_sentence": "Paciorek pokazuje przykładową kartę wyborczą z youtuberami i zapowiada omówienie systemu STV.",
+   "tags": [
+    "stv",
+    "wybory",
+    "youtuberzy",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Jak wygląda głosowanie w STV",
+   "summary_1_sentence": "Wyborca numeruje kandydatów według preferencji niezależnie od partii.",
+   "tags": [
+    "głosowanie",
+    "preferencje",
+    "karta",
+    "kandydaci"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Kwota Droopa",
+   "summary_1_sentence": "Kwotę liczy się, dzieląc liczbę głosów przez liczbę mandatów powiększoną o jeden i dodając jedynkę.",
+   "tags": [
+    "kwota",
+    "mandaty",
+    "obliczenia",
+    "droop"
+   ]
+  },
+  {
+   "start_seconds": 131,
+   "title": "Przekazywanie głosów w przykładzie",
+   "summary_1_sentence": "Nadwyżka głosów Wardęgi i głosy najsłabszych kandydatów są rozdzielane według kolejnych preferencji, aż do wyłonienia posłów.",
+   "tags": [
+    "przykład",
+    "wardęga",
+    "przekazywanie głosów",
+    "wynik"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Zalety STV",
+   "summary_1_sentence": "Mniej głosów się marnuje, duże partie nie są faworyzowane, a charakter lokalny wyborów zostaje zachowany.",
+   "tags": [
+    "zalety",
+    "sprawiedliwość",
+    "partie",
+    "lokalność"
+   ]
+  },
+  {
+   "start_seconds": 338,
+   "title": "Warianty systemu i przerwa wakacyjna",
+   "summary_1_sentence": "Paciorek zaznacza, że pokazał wersję uproszczoną, i zapowiada krótką przerwę oraz nowy projekt na kanale.",
+   "tags": [
+    "warianty",
+    "linki",
+    "wakacje",
+    "nowy projekt"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Sylwester Wardęga",
+  "Marcin Stankiewicz",
+  "Radek Kotarski",
+  "Rojo",
+  "Robert Pasut"
+ ],
+ "running_jokes": [
+  "Hipotetyczne wybory do Sejmu z youtuberami jako kandydatami"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 261,
+   "text": "Większość głosów się nie marnuje, wyborcy głosują zależnie od swoich preferencji."
+  },
+  {
+   "start_seconds": 312,
+   "text": "Ponad 50 proc. wyborców w krajach z STV zaznacza jako kolejny wybór osoby z innej partii."
+  },
+  {
+   "start_seconds": 386,
+   "text": "Robię sobie krótkie wakacje i zaczynam nowy projekt, który też będzie na kanale."
+  }
+ ]
+}

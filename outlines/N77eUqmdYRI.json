@@ -1,0 +1,100 @@
+{
+ "id": "N77eUqmdYRI",
+ "title": "Czy da się oszukać czas?",
+ "date": "2026-01-02",
+ "duration": 899,
+ "summary": "Karol i Włodek omawiają blog osoby, która przez rok żyła w 28-godzinnej dobie, oraz przypadek mężczyzny, który żył normalnie mimo utraty większości mózgu. Potem żartują z ogłoszenia McLarena w Robczycach i czytają list widzki o resocjalizacji. Odcinek kończy się żartami o Alfie Romeo.",
+ "topics": [
+  {
+   "start_seconds": 11,
+   "title": "Wstęp i piwa w szafce",
+   "summary_1_sentence": "Luźne żarty o programie, który jakoby jest już tylko Karola, i o piwach w szafce.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "piwo",
+    "studio"
+   ]
+  },
+  {
+   "start_seconds": 64,
+   "title": "Doba trwająca 28 godzin",
+   "summary_1_sentence": "Karol streszcza wpis blogera, który przez rok żył w rytmie 28-godzinnym, a w weekendy wracał do normalnego czasu.",
+   "tags": [
+    "doba",
+    "rytm dobowy",
+    "blog",
+    "sen"
+   ]
+  },
+  {
+   "start_seconds": 481,
+   "title": "Człowiek bez większości mózgu",
+   "summary_1_sentence": "Opowieść o Francuzie z wodogłowiem, który mimo minimalnej ilości tkanki mózgowej pracował i miał rodzinę.",
+   "tags": [
+    "mózg",
+    "wodogłowie",
+    "ciekawostki",
+    "medycyna"
+   ]
+  },
+  {
+   "start_seconds": 561,
+   "title": "McLaren w Robczycach",
+   "summary_1_sentence": "Przeglądając ogłoszenia, znajdują McLarena z 2018 roku za około milion dwieście i żartują o pytaniach do sprzedających.",
+   "tags": [
+    "McLaren",
+    "ogłoszenia",
+    "OLX",
+    "samochody"
+   ]
+  },
+  {
+   "start_seconds": 691,
+   "title": "List widzki o resocjalizacji",
+   "summary_1_sentence": "Agata, studentka resocjalizacji z UJ, tłumaczy, dlaczego resocjalizacja bywa mało skuteczna i czym jest wyuczona bezradność.",
+   "tags": [
+    "resocjalizacja",
+    "więzienie",
+    "widzowie",
+    "wyuczona bezradność"
+   ]
+  },
+  {
+   "start_seconds": 822,
+   "title": "Alfa Romeo i pożegnanie",
+   "summary_1_sentence": "Karol kończy odcinek żartami o psującej się Alfie Romeo i pozdrawia Mateusza.",
+   "tags": [
+    "Alfa Romeo",
+    "żarty",
+    "zakończenie",
+    "Mateusz"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Agata",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "Alfa Romeo jest wiecznie u mechanika",
+  "Żarty o nieznośnych pytaniach kupujących na portalach ogłoszeniowych",
+  "Rozmowa o tym, kto wie, gdzie mieszka Mati"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 168,
+   "text": "Ten rytm, w którym my wszyscy pracujemy, nie dla wszystkich pasuje."
+  },
+  {
+   "start_seconds": 570,
+   "text": "Wodek sprzedaje McLarena, stary."
+  },
+  {
+   "start_seconds": 849,
+   "text": "Alfa Romeo jest wiecznie u mechanika."
+  }
+ ]
+}

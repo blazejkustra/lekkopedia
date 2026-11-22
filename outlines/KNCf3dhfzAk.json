@@ -1,0 +1,83 @@
+{
+ "id": "KNCf3dhfzAk",
+ "title": "Znajomi, przed którymi uciekasz - LS #801",
+ "date": "2014-03-24",
+ "duration": 282,
+ "summary": "Jubileuszowy odcinek 801 z toastem winem musującym. Prowadzący omawiają aplikację Cloak do unikania znajomych, a potem przechodzą do konferencji PiS, Kaczyńskiego i meczu Barcelony z Realem. Na koniec zachęcają do konkursu na Kindle'a.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Odcinek 801 i toast",
+   "summary_1_sentence": "Prowadzący witają widzów w nowej setce odcinków i otwierają wino musujące.",
+   "tags": [
+    "jubileusz",
+    "odcinek 801",
+    "wino",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 28,
+   "title": "Aplikacja Cloak",
+   "summary_1_sentence": "Omawiają aplikację na iOS, która na podstawie Instagrama i Foursquare ostrzega przed ludźmi, których nie chcemy spotkać.",
+   "tags": [
+    "cloak",
+    "aplikacje",
+    "ios",
+    "geotagowanie",
+    "znajomi"
+   ]
+  },
+  {
+   "start_seconds": 107,
+   "title": "Konferencja PiS",
+   "summary_1_sentence": "Włodek parodiuje konferencję PiS z klaskaniem publiczności i hasłami o układzie.",
+   "tags": [
+    "polityka",
+    "pis",
+    "parodia",
+    "kaczyński"
+   ]
+  },
+  {
+   "start_seconds": 185,
+   "title": "Piłka nożna i Barcelona",
+   "summary_1_sentence": "Rozmawiają o meczu Barcelona kontra Real i o tiki-taka.",
+   "tags": [
+    "piłka nożna",
+    "barcelona",
+    "real",
+    "fifa"
+   ]
+  },
+  {
+   "start_seconds": 238,
+   "title": "Konkurs Kindle i zakończenie",
+   "summary_1_sentence": "Zapraszają na Facebooka programu po filmik o tym, jak wygrać Kindle'a, i żartują z liczby odcinków.",
+   "tags": [
+    "konkurs",
+    "kindle",
+    "facebook",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Radosław Sikorski",
+  "Jarosław Kaczyński",
+  "Cristiano Ronaldo",
+  "Pierluigi Collina",
+  "Monika",
+  "Karolina"
+ ],
+ "running_jokes": [
+  "Włodek zatrzymał się na etapie FIFA 98",
+  "Parodia przemówienia z okrzykami \"brawo\""
+ ],
+ "quotes": [
+  {
+   "start_seconds": 211,
+   "text": "Włodek się zatrzymał na etapie FIFA 98 Road to World Cup, więc don't judge him."
+  }
+ ]
+}

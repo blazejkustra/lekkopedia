@@ -1,0 +1,83 @@
+{
+ "id": "IAjw5bceLLI",
+ "title": "Patrz policji na ręce! - LS #912",
+ "date": "2014-08-26",
+ "duration": 321,
+ "summary": "Prowadzący omawiają wprowadzenie kamerek w mundurach policjantów w Kalifornii i jego związek z wydarzeniami w Ferguson. Dyskutują o zaletach i wadach nagrywania, wspominają o kamerkach w samochodach i żartują o oglądaniu własnych tras. Na koniec Karol zostaje nazwany lewakiem po wcześniejszej dyskusji o Uberze.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Taniec Karola",
+   "summary_1_sentence": "Żartobliwy wstęp, w którym Karol zachwala swój styl tańca.",
+   "tags": [
+    "wstęp",
+    "taniec",
+    "żarty",
+    "karol"
+   ]
+  },
+  {
+   "start_seconds": 27,
+   "title": "Kamerki u policjantów",
+   "summary_1_sentence": "Omówienie wprowadzenia kamerek w mundurach policjantów w Kalifornii i spadku użycia siły oraz skarg.",
+   "tags": [
+    "policja",
+    "kamerki",
+    "kalifornia",
+    "ferguson"
+   ]
+  },
+  {
+   "start_seconds": 105,
+   "title": "Prywatność policjantów",
+   "summary_1_sentence": "Spór o to, czy ciągłe nagrywanie jest dobre, i o prywatność funkcjonariuszy na służbie.",
+   "tags": [
+    "prywatność",
+    "nadzór",
+    "policja",
+    "obowiązki"
+   ]
+  },
+  {
+   "start_seconds": 156,
+   "title": "Kamerki w samochodach",
+   "summary_1_sentence": "Pochwała kamerek samochodowych i żart o oglądaniu własnych tras z popcornem.",
+   "tags": [
+    "kamerki",
+    "samochody",
+    "żarty",
+    "garwolin"
+   ]
+  },
+  {
+   "start_seconds": 236,
+   "title": "Lewak czy nie",
+   "summary_1_sentence": "Prowadzący wracają do komentarzy o tym, że Włodek jest lewakiem, i tłumaczą swoje podejście do wolnego rynku.",
+   "tags": [
+    "lewak",
+    "wolny rynek",
+    "komentarze",
+    "konkurencja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Thomas Jefferson"
+ ],
+ "running_jokes": [
+  "Włodek jako lewak i marksista",
+  "Oglądanie własnej trasy z popcornem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 156,
+   "text": "Siadam sobie i oglądam całość, trzy godziny."
+  },
+  {
+   "start_seconds": 296,
+   "text": "To nie ma nic wspólnego z lewactwem, tylko ze zdrowym rozsądkiem."
+  }
+ ]
+}

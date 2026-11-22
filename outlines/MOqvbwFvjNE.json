@@ -1,0 +1,80 @@
+{
+ "id": "MOqvbwFvjNE",
+ "title": "Obora w Obornikach - LS #489",
+ "date": "2013-01-10",
+ "duration": 350,
+ "summary": "Czwartkowy odcinek z aukcją płyty zespołu Weekend dla WOŚP, historią mieszkańca Obornik demolującego samochody oraz sondażem o tym, czy świat idzie w złą stronę. Na koniec prowadzący wspominają dawne PKS-y i komunikację za darmo w Tallinie.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Płyta Weekendu z podpisami",
+   "summary_1_sentence": "Prowadzący zapowiadają aukcję płyty zespołu Weekend z ich podpisami na rzecz WOŚP.",
+   "tags": [
+    "weekend",
+    "wośp",
+    "aukcja",
+    "płyta"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Oborniki: wyrywanie lusterek",
+   "summary_1_sentence": "Mieszkaniec Obornik uszkodził 29 samochodów, wyrywając wycieraczki i lusterka.",
+   "tags": [
+    "oborniki",
+    "wandalizm",
+    "marcin p",
+    "lusterka"
+   ]
+  },
+  {
+   "start_seconds": 127,
+   "title": "Sondaż: świat idzie w złą stronę",
+   "summary_1_sentence": "Według sondażu TNS 54 procent Polaków uważa, że świat zmierza w złym kierunku, co prowadzi do żartów o reprezentatywnej grupie.",
+   "tags": [
+    "sondaż",
+    "tns",
+    "nastroje",
+    "polacy"
+   ]
+  },
+  {
+   "start_seconds": 230,
+   "title": "Wspomnienia z PKS i darmowa komunikacja w Tallinie",
+   "summary_1_sentence": "Dygresja o wynoszeniu cukru z firmy i o tym, że w Tallinie komunikacja miejska jest praktycznie darmowa.",
+   "tags": [
+    "pks",
+    "tallin",
+    "komunikacja",
+    "estonia"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Aukcja płyty i strona weekend.fm",
+   "summary_1_sentence": "Prowadzący polecają retrospekcyjną stronę zespołu i przypominają, że cena wywoławcza płyty to 100 złotych.",
+   "tags": [
+    "weekend",
+    "aukcja",
+    "strona internetowa",
+    "dla dzieci"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Marcin P.",
+  "Bronisław Komorowski",
+  "Radek Liszewski",
+  "Weekend"
+ ],
+ "running_jokes": [
+  "Rozbite lusterko i Kraków jako miasto wyrywaczy lusterek",
+  "Dopisek „na Woś” do aukcji płyty"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 153,
+   "text": "Nie wiem, w którą stronę idzie świat, wiem po prostu, że Bronisław Komorowski zgolił wąsy."
+  }
+ ]
+}

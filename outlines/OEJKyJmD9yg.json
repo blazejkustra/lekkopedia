@@ -1,0 +1,79 @@
+{
+ "id": "OEJKyJmD9yg",
+ "title": "Równouprawnienie w kinie - LS #706",
+ "date": "2013-11-11",
+ "duration": 260,
+ "summary": "Prowadzący omawiają test Bechdel stosowany w szwedzkich kinach oraz szwedzkie pomysły na imiona niewskazujące płci. Dyskutują też o badaniu, według którego kobiety zbyt często przepraszają, i pytają widzów o opinię.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i tapeta",
+   "summary_1_sentence": "Zaczynają od żartu o tapecie na komputerze i zapowiadają temat o kobietach w kinie.",
+   "tags": [
+    "intro",
+    "tapeta",
+    "żart"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Test Bechdel w szwedzkim kinie",
+   "summary_1_sentence": "Omawiają trzy pytania sprawdzające, czy film jest równy płciowo, i sieć kin, która tak oznacza filmy.",
+   "tags": [
+    "bechdel",
+    "szwecja",
+    "kino",
+    "równouprawnienie"
+   ]
+  },
+  {
+   "start_seconds": 128,
+   "title": "Imiona neutralne płciowo",
+   "summary_1_sentence": "Żartują ze szwedzkich imion, które nie wskazują płci, i zapowiadają zmianę nazwy Galaxusa.",
+   "tags": [
+    "szwecja",
+    "imiona",
+    "gender",
+    "galaxus"
+   ]
+  },
+  {
+   "start_seconds": 154,
+   "title": "Kobiety i przepraszanie",
+   "summary_1_sentence": "Komentują badanie, że kobiety na stanowiskach kierowniczych przepraszają częściej niż mężczyźni.",
+   "tags": [
+    "badania",
+    "praca",
+    "przepraszanie",
+    "społeczeństwo"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Czy test wpływa na sztukę",
+   "summary_1_sentence": "Pytają widzów o zdanie i bronią prawa sztuki do niepoprawności, odwołując się do Rubensa.",
+   "tags": [
+    "sztuka",
+    "rubens",
+    "komentarze",
+    "widzowie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Alison Bechdel",
+  "Rubens"
+ ],
+ "running_jokes": [
+  "zapowiedź zmienionej nazwy Galaxusa",
+  "monolog Karola w obronie kobiet"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 206,
+   "text": "To jest tak, jakbyś mówił, że obrazy Rubensa są dyskryminujące, bo są na nich grube kobiety."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "pVJNMWgv6Ic",
+ "title": "Wasze Tematy! - LS #342",
+ "date": "2012-06-19",
+ "duration": 420,
+ "summary": "Odcinek zbudowany z tematów podsuniętych przez widzów na Facebooku: od pomysłu na lekkostronnicze piwo w Krakowie, przez entropię i subkultury, po Starcrafta i granie w gry po dwudziestce. Włodek wspomina karierę w Quake'u, a na koniec prowadzący odgrywają scenkę z udziałem Smudy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Wstęp i brow coat",
+   "summary_1_sentence": "Żartobliwy początek odcinka od pytania, co to jest 'brow'.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "serial"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Tematy z Facebooka i piwo w Krakowie",
+   "summary_1_sentence": "Widzowie podsyłają tematy, a prowadzący pomyślą nad lekkostronniczym piwem w Krakowie.",
+   "tags": [
+    "facebook",
+    "widzowie",
+    "piwo",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Entropia, entalpia i subkultury",
+   "summary_1_sentence": "Pytanie o energię aktywacji przechodzi w rozmowę o tym, że subkultury kończą się w młodości.",
+   "tags": [
+    "entropia",
+    "subkultury",
+    "młodość",
+    "pytania"
+   ]
+  },
+  {
+   "start_seconds": 130,
+   "title": "Polak wygrywa w Starcrafcie 2",
+   "summary_1_sentence": "Polak wygrał 48 tysięcy zł na DreamHack Summer, co prowadzi do żartów o Azjatach i grach.",
+   "tags": [
+    "starcraft 2",
+    "dreamhack",
+    "e-sport",
+    "azja"
+   ]
+  },
+  {
+   "start_seconds": 182,
+   "title": "Gry po dwudziestce i Breivik",
+   "summary_1_sentence": "Dyskusja o wypowiedzi biegłej na temat dorosłych grających w gry i o tabloidowym przekręcaniu jej słów.",
+   "tags": [
+    "gry",
+    "breivik",
+    "psycholog",
+    "tabloidy"
+   ]
+  },
+  {
+   "start_seconds": 259,
+   "title": "Quake i klan Włodka",
+   "summary_1_sentence": "Włodek wspomina Quake'a, ligę klanową i grę w biurze, gdzie rozbijał kolegów.",
+   "tags": [
+    "quake",
+    "klan",
+    "gry",
+    "wspomnienia"
+   ]
+  },
+  {
+   "start_seconds": 362,
+   "title": "Pożegnanie i scenka ze Smudą",
+   "summary_1_sentence": "Pożegnanie widzów i scenka, w której 'pan jesień' udaje, że nigdy nie obiecał odejść.",
+   "tags": [
+    "smuda",
+    "parodia",
+    "zakończenie",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Anders Breivik",
+  "Franciszek Smuda"
+ ],
+ "running_jokes": [
+  "Pan Smuta i obietnica odejścia po przegranej",
+  "Jurek jako rywal Włodka w Quake'u",
+  "Bogowie wojny"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 130,
+   "text": "Szczerze nie widziałem nikogo, kto ma 25 lat i należy do jakiejś subkultury."
+  },
+  {
+   "start_seconds": 337,
+   "text": "Włodek rozjebawał wszystkich, Jurek czasem Włodka, a ja po pół godziny stwierdziłem, że idę do domu."
+  },
+  {
+   "start_seconds": 389,
+   "text": "Pan Smuda obiecał, że po przegranej odejdzie."
+  }
+ ]
+}

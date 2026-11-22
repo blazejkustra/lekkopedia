@@ -1,0 +1,108 @@
+{
+ "id": "PRAc9cIZNZg",
+ "title": "Historia o tym jak dzięki CHAT GPT możesz obejść paywall i czytać artykuły za darmo",
+ "date": "2024-01-04",
+ "duration": 736,
+ "summary": "Prowadzący omawiają pozew New York Timesa przeciwko Microsoftowi i OpenAI, a także test, w którym Bing z GPT pomaga ominąć paywall. Potem poruszają ugodę Google w sprawie trybu incognito, czytają mail od Kingi z portretem Włodka i proszą widzów o memy.",
+ "topics": [
+  {
+   "start_seconds": 5,
+   "title": "Pozew New York Timesa",
+   "summary_1_sentence": "Omawiają pozew gazety przeciwko Microsoftowi i ChatGPT za wypluwanie fragmentów ich artykułów.",
+   "tags": [
+    "new york times",
+    "chatgpt",
+    "microsoft",
+    "pozew"
+   ]
+  },
+  {
+   "start_seconds": 142,
+   "title": "Obejście paywalla przez Bing",
+   "summary_1_sentence": "Testują, czy Bing z GPT pokaże treść artykułu z Wyborczej, i dziwią się skutecznemu obejściu.",
+   "tags": [
+    "paywall",
+    "bing",
+    "gpt",
+    "wyborcza"
+   ]
+  },
+  {
+   "start_seconds": 305,
+   "title": "Etyka i przyznanie się bota",
+   "summary_1_sentence": "Pytają chatbota, czy to uczciwe, i komentują jego odpowiedzi o ominięciu paywalla.",
+   "tags": [
+    "etyka",
+    "chatbot",
+    "prawo autorskie",
+    "paywall"
+   ]
+  },
+  {
+   "start_seconds": 464,
+   "title": "Tryb incognito w Google",
+   "summary_1_sentence": "Przypominają zbiorowy pozew przeciwko Google za zbieranie danych w trybie prywatnym i zbliżającą się ugodę.",
+   "tags": [
+    "google",
+    "incognito",
+    "pozew",
+    "prywatność"
+   ]
+  },
+  {
+   "start_seconds": 541,
+   "title": "Mail od Kingi",
+   "summary_1_sentence": "Czytają mail o prezencie na 18 urodziny, czyli portrecie Włodka z fotobłysku, i komentują jego pozy na zdjęciu.",
+   "tags": [
+    "mail",
+    "kinga",
+    "zdjęcia",
+    "włodek"
+   ]
+  },
+  {
+   "start_seconds": 621,
+   "title": "Prośba o memy",
+   "summary_1_sentence": "Włodek prosi widzów o memy z templatek ze zdjęć Michała i chwali autora zdjęć.",
+   "tags": [
+    "memy",
+    "michał",
+    "templatki",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 701,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Żegnają się i powtarzają obietnicę przeglądu memów.",
+   "tags": [
+    "zakończenie",
+    "memy",
+    "obietnica"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Kinga",
+  "Anetka",
+  "Michał",
+  "Michael Jordan"
+ ],
+ "running_jokes": [
+  "templatki do memów z Włodkiem",
+  "Ja też nie wiem",
+  "przegląd memów w zamian za MMSy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 198,
+   "text": "Porąbane. Nie powinno tak być."
+  },
+  {
+   "start_seconds": 621,
+   "text": "Ja wam obiecuję przegląd memów, jak mi zrobicie dobre MMSy."
+  }
+ ]
+}

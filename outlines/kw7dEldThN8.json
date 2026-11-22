@@ -1,0 +1,82 @@
+{
+ "id": "kw7dEldThN8",
+ "title": "Ludzie z Łodzi będą oznaczani. Że są z Łodzi",
+ "date": "2024-11-05",
+ "duration": 844,
+ "summary": "Prowadzący pokazują diiramę z Władcy Pierścieni wykonaną przez widza Darka, po czym komentują akcję łódzkiej policji, która ma malować pieszych odblaskowym sprayem. Następnie żartują o odkopanym w Skierniewicach chodniku z lat 70. i 80. i o teoriach Grahama Hancocka.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Diorama od Darka",
+   "summary_1_sentence": "Karol pokazuje podarowaną przez widza Darka dioramę z podświetleniem i grawerem, którą prowadzący chwalą.",
+   "tags": [
+    "diorama",
+    "władca pierścieni",
+    "widzowie",
+    "prezent"
+   ]
+  },
+  {
+   "start_seconds": 159,
+   "title": "Łódź: odblaskowy spray dla pieszych",
+   "summary_1_sentence": "Policja w ramach akcji Malujemy bezpieczeństwo ma znakować pieszych odblaskową substancją, co prowadzący obracają w żart o ludziach z Łodzi.",
+   "tags": [
+    "łódź",
+    "policja",
+    "odblaski",
+    "bezpieczeństwo",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Odkopany chodnik w Skierniewicach",
+   "summary_1_sentence": "Prowadzący komentują odkrycie ponad pół kilometra zarośniętego chodnika i żartują o kataklizmie, który ominął tylko mieszkańców.",
+   "tags": [
+    "skierniewice",
+    "chodnik",
+    "infrastruktura",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 612,
+   "title": "Graham Hancock i Atlantyda",
+   "summary_1_sentence": "Karol z entuzjazmem opowiada o teoriach Hancocka dotyczących zaginionej cywilizacji i jego serialu na Netflixie.",
+   "tags": [
+    "graham hancock",
+    "atlantyda",
+    "netflix",
+    "teorie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Darek",
+  "Aneta Sobieraj",
+  "Arkadiusz Sylwestrzak",
+  "Tomasz Karolak",
+  "Graham Hancock",
+  "Joe Rogan"
+ ],
+ "running_jokes": [
+  "Czy ty normalny czy walnięty",
+  "Ludzie z Łodzi nie mają samochodów",
+  "Najpierw strzelaj, potem zwiedzaj",
+  "Zachwyt Karola Grahamem Hancockiem"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 159,
+   "text": "Będziemy normalnie szczepić ludzi na bycie z Łodzi."
+  },
+  {
+   "start_seconds": 506,
+   "text": "W Łodzi się psika najpierw, potem się pyta."
+  },
+  {
+   "start_seconds": 532,
+   "text": "Najpierw strzelaj, potem zwiedzaj."
+  }
+ ]
+}

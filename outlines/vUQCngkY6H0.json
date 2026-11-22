@@ -1,0 +1,127 @@
+{
+ "id": "vUQCngkY6H0",
+ "title": "Dlaczego to TYLE KOSZTUJE?",
+ "date": "2026-01-06",
+ "duration": 878,
+ "summary": "Prowadzący zaczynają od żartów o swetrze od teściowej, a potem przechodzą do maila o tajnych spotkaniach audiofilów w Krakowie. Oglądają film z odsłuchu płyt Crystal Disk na szkle i sprzętu Bricasty, liczą jego koszt (ponad 200 tysięcy zł bez kolumn) i kpią z komentarzy widzów. Na koniec żartują, że jeden z nich powinien zostać krakowskim wysłannikiem na takie spotkanie.",
+ "topics": [
+  {
+   "start_seconds": 9,
+   "title": "Sweterek i pozdrowienia dla teściowej",
+   "summary_1_sentence": "Włodek występuje w swetrze Karola i pozdrawia jego teściową, panią Małgorzatę.",
+   "tags": [
+    "sweter",
+    "żarty",
+    "teściowa",
+    "wstęp"
+   ]
+  },
+  {
+   "start_seconds": 74,
+   "title": "Mail o tajnych spotkaniach audiofilów",
+   "summary_1_sentence": "Widzowie przysłali nagranie ze spotkania Krakowskiego Towarzystwa Sanicznego, na którym słucha się płyt w ultrawysokiej jakości.",
+   "tags": [
+    "audiofile",
+    "Kraków",
+    "maile",
+    "widzowie"
+   ]
+  },
+  {
+   "start_seconds": 126,
+   "title": "Czym jest Crystal Disk",
+   "summary_1_sentence": "Prowadzący sprawdzają w sieci, że Crystal Disk to płyta CD na szklanym podłożu, i dyskutują, czy wersja cyfrowa może brzmieć inaczej.",
+   "tags": [
+    "crystal disk",
+    "płyty cd",
+    "szkło",
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 333,
+   "title": "Odtwarzacz Bricasty M19 i ceny sprzętu",
+   "summary_1_sentence": "Zaczynają szukać, ile kosztuje odtwarzacz Bricasty i reszta zestawu, i są zszokowani cenami.",
+   "tags": [
+    "bricasty",
+    "odtwarzacz",
+    "ceny",
+    "hi-end"
+   ]
+  },
+  {
+   "start_seconds": 488,
+   "title": "Zalety szkła i spór o sens",
+   "summary_1_sentence": "Czytają argumenty zwolenników szkła (brak dwójłomności, sztywność) i wątpią, że dane cyfrowe mogą brzmieć inaczej.",
+   "tags": [
+    "szkło",
+    "sygnał cyfrowy",
+    "wibracje",
+    "sceptycyzm"
+   ]
+  },
+  {
+   "start_seconds": 619,
+   "title": "Liczenie całego zestawu",
+   "summary_1_sentence": "Sumują koszt przedwzmacniacza, wzmacniacza i kolumn, dochodząc do około 300 tysięcy złotych.",
+   "tags": [
+    "koszt",
+    "wzmacniacz",
+    "kolumny",
+    "hi-end"
+   ]
+  },
+  {
+   "start_seconds": 746,
+   "title": "Hejt, recenzent i sprzęt z testów",
+   "summary_1_sentence": "Zastanawiają się, że część sprzętu to pewnie egzemplarze testowe z miesięcznika, i zauważają skalę hejtu w komentarzach.",
+   "tags": [
+    "komentarze",
+    "hejt",
+    "recenzent",
+    "hobby"
+   ]
+  },
+  {
+   "start_seconds": 823,
+   "title": "Krakowski wysłannik i zakończenie",
+   "summary_1_sentence": "Żartują, kto mógłby pójść na takie spotkanie w Krakowie, i żegnają się z widzami.",
+   "tags": [
+    "Kraków",
+    "żarty",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Małgorzata",
+  "Szymon",
+  "Jakub",
+  "Tomek",
+  "Jureczek",
+  "Miles Davis",
+  "Mariusz Max Kolonko",
+  "Mati"
+ ],
+ "running_jokes": [
+  "Sweterek od teściowej i pozdrowienia dla niej",
+  "Zachwyt i kpiny z ceny sprzętu audiofilskiego",
+  "Pytanie, czy to na pewno zera i jedynki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 203,
+   "text": "Jeśli to jest digital sygnał, jakie to ma znaczenie z czego to jest zrobione?"
+  },
+  {
+   "start_seconds": 509,
+   "text": "To jest trochę jak picie coli z puszki i ze szklanej butelki."
+  },
+  {
+   "start_seconds": 666,
+   "text": "To te płyty CD dla nich to jest stary, to jest nic. To jest jak splunąć."
+  }
+ ]
+}

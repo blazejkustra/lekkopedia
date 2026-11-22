@@ -1,0 +1,95 @@
+{
+ "id": "ZoB7po4yArg",
+ "title": "Millenialsi - LS #927",
+ "date": "2014-09-16",
+ "duration": 335,
+ "summary": "Prowadzący rozmawiają o milenialsach, ich nawykach zakupowych i podejściu do życia na podstawie artykułu. Dyskutują o zdrowej żywności, jajkach z chowu ekologicznego i stosunku pokolenia do banków oraz korporacji. Odcinek kończy zaproszenie do komentarzy.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Kim są milenialsi",
+   "summary_1_sentence": "Prowadzący tłumaczą, kim są milenialsi, i żartują z Homo varsoviensis oraz koszulki Karola.",
+   "tags": [
+    "milenialsi",
+    "pokolenie",
+    "definicja"
+   ]
+  },
+  {
+   "start_seconds": 51,
+   "title": "Artykuł o zakupach milenialsów",
+   "summary_1_sentence": "Omawiają artykuł o tym, na co pokolenie wydaje więcej pieniędzy, a na co mniej.",
+   "tags": [
+    "zakupy",
+    "artykuł",
+    "pokolenie",
+    "pieniądze"
+   ]
+  },
+  {
+   "start_seconds": 129,
+   "title": "Eko żywność i potencjał w Polsce",
+   "summary_1_sentence": "Prowadzący zastanawiają się, czy w Polsce sprawdziłaby się sieć sklepów ze zdrową żywnością taka jak Whole Foods.",
+   "tags": [
+    "eko",
+    "Whole Foods",
+    "targi",
+    "Polska"
+   ]
+  },
+  {
+   "start_seconds": 206,
+   "title": "Jajka ekologiczne",
+   "summary_1_sentence": "Karol tłumaczy, dlaczego w kwestii jajek zawsze wybiera chów ekologiczny, powołując się na filmiki z hodowli.",
+   "tags": [
+    "jajka",
+    "chów ekologiczny",
+    "filmiki",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 261,
+   "title": "Banki i korporacje",
+   "summary_1_sentence": "Rozmowa o wybiórczym lubieniu korporacji i niechęci do banków po kryzysie z 2007 roku.",
+   "tags": [
+    "banki",
+    "korporacje",
+    "kryzys",
+    "milenialsi"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Komentarze i heisenberg",
+   "summary_1_sentence": "Prowadzący pytają widzów o opinie i żartują z komentarza heisenberga o papierosach.",
+   "tags": [
+    "komentarze",
+    "heisenberg",
+    "papierosy",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Monika",
+  "Karolina",
+  "heisenberg"
+ ],
+ "running_jokes": [
+  "Iluminaci jako skrót dla trudnych definicji",
+  "Pytanie o papierosy i komentarz heisenberga"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Iluminaci rządzą światem. Wyjaśnione."
+  },
+  {
+   "start_seconds": 287,
+   "text": "Większość z was oglądających to milenialsi."
+  }
+ ]
+}

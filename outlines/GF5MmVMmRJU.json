@@ -1,0 +1,80 @@
+{
+ "id": "GF5MmVMmRJU",
+ "title": "Jednego z nas dopadł COVID - Lekko Stronniczy 1451",
+ "date": "2021-04-26",
+ "duration": 897,
+ "summary": "Prowadzący żartują o chorobie jednego z nich i o tym, co stałoby się z programem, gdyby ktoś odszedł. Potem opowiadają o dziwnej historii z autostrady, prostują pomyłkę o deweloperze i komentują oferty sprzedaży mieszkań z lokatorami oraz miejsc parkingowych jedno za drugim.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Choroba i wstęp",
+   "summary_1_sentence": "Prowadzący żartują o samopoczuciu chorego kolegi i o tym, kto przejąłby kanał.",
+   "tags": [
+    "covid",
+    "choroba",
+    "wstęp",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 164,
+   "title": "Dziwne zdarzenie przy autostradzie",
+   "summary_1_sentence": "Opowieść o tym, co prowadzący zobaczył z autostrady Poznań-Warszawa przy skraju lasu.",
+   "tags": [
+    "autostrada",
+    "historia",
+    "poznań"
+   ]
+  },
+  {
+   "start_seconds": 294,
+   "title": "Sprostowanie o deweloperze",
+   "summary_1_sentence": "Prowadzący prostują błąd: pomylili firmę Dom Development z inną firmą o podobnej nazwie.",
+   "tags": [
+    "sprostowanie",
+    "deweloper",
+    "osiedla"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Mieszkanie z trzema lokatorami",
+   "summary_1_sentence": "Krakowskie ogłoszenie sprzedaży mieszkania razem z lokatorami i służebnością po starszej kobiecie.",
+   "tags": [
+    "mieszkanie",
+    "kraków",
+    "lokatorzy",
+    "służebność"
+   ]
+  },
+  {
+   "start_seconds": 592,
+   "title": "Miejsca parkingowe jedno za drugim",
+   "summary_1_sentence": "Komentarz do krakowskiej inwestycji, w której trzeba blokować jedno miejsce, by wyjechać z drugiego, oraz do płatnych parkingów.",
+   "tags": [
+    "parkingi",
+    "deweloper",
+    "kraków"
+   ]
+  },
+  {
+   "start_seconds": 813,
+   "title": "Znaleziony portfel",
+   "summary_1_sentence": "Uczciwy znalazca oddał portfel z kilkoma tysiącami złotych na Podkarpaciu.",
+   "tags": [
+    "portfel",
+    "podkarpacie",
+    "policja"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Nietypowe historie z lasu",
+  "Wyścig o to, kto zastąpi prowadzącego"
+ ],
+ "quotes": []
+}

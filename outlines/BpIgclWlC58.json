@@ -1,0 +1,123 @@
+{
+ "id": "BpIgclWlC58",
+ "title": "Wiemy, kto zagra Tosię",
+ "date": "2026-09-07",
+ "duration": 994,
+ "summary": "Prowadzący omawiają aferę wokół obsady filmu \"Nigdy w życiu 2\": Joanna Jabłczyńska nagrała filmik o utracie roli Tosi, a producentka Katarzyna Grochola wydała oświadczenie z przeprosinami. Dyskutują o castingach, o tym, jak działa obsada w polskim kinie, oraz o menedżerze Patryku Wolskim. Wcześniej żartują z tuby mentosów w tle i z dziecka Karola idącego do czwartej klasy.",
+ "topics": [
+  {
+   "start_seconds": 7,
+   "title": "Intro, krem i tuba Mentosów",
+   "summary_1_sentence": "Żarty o kremie i o tubie mentosów, która przez tydzień stała na regale Włodka jak kryptoreklama.",
+   "tags": [
+    "intro",
+    "mentos",
+    "kryptoreklama",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 67,
+   "title": "Nina w czwartej klasie",
+   "summary_1_sentence": "Prowadzący zauważają, że Nina idzie do czwartej klasy, i wspominają, jak szybko mija czas.",
+   "tags": [
+    "nina",
+    "szkoła",
+    "czas",
+    "rodzina"
+   ]
+  },
+  {
+   "start_seconds": 120,
+   "title": "Oświadczenie w sprawie Grochola kontra Jabłczyńska",
+   "summary_1_sentence": "Odczytują oświadczenie z przeprosinami dla Katarzyny Grocholi i zastanawiają się, czy Dorota Szelągowska, jej córka, powinna zagrać Tosię.",
+   "tags": [
+    "grochola",
+    "jabłczyńska",
+    "oświadczenie",
+    "szelągowska",
+    "tosia"
+   ]
+  },
+  {
+   "start_seconds": 249,
+   "title": "Jak działa casting i obsada",
+   "summary_1_sentence": "Spierają się, czy casting był uczciwy, czy rola od początku była przeznaczona dla Agnieszki Żulewskiej, i analizują wypowiedzi reżyserki obsady.",
+   "tags": [
+    "casting",
+    "obsada",
+    "żulewska",
+    "drama"
+   ]
+  },
+  {
+   "start_seconds": 483,
+   "title": "Filmik Jabłczyńskiej i hipotetyczna analogia",
+   "summary_1_sentence": "Oglądają nagranie aktorki i Karol porównuje sytuację do powrotu Lekko Stronniczego w nowej obsadzie.",
+   "tags": [
+    "jabłczyńska",
+    "filmik",
+    "analogia",
+    "ls"
+   ]
+  },
+  {
+   "start_seconds": 749,
+   "title": "Filmografia Jabłczyńskiej i powrót starej obsady",
+   "summary_1_sentence": "Okazuje się, że Jabłczyńska zagrała w niewielu filmach, więc \"Nigdy w życiu\" było dla niej ważne, a prawie cała stara obsada wraca.",
+   "tags": [
+    "filmografia",
+    "nigdy w życiu",
+    "stara obsada",
+    "kariera"
+   ]
+  },
+  {
+   "start_seconds": 845,
+   "title": "Patryk Wolski, menedżer gwiazd",
+   "summary_1_sentence": "Odkrywają, że Patryk Wolski był menedżerem Joanny Jabłczyńskiej i żartują, że mogliby zadzwonić po insider info.",
+   "tags": [
+    "wolski",
+    "menedżer",
+    "insider info",
+    "jabłczyńska"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Joanna Jabłczyńska",
+  "Katarzyna Grochola",
+  "Dorota Szelągowska",
+  "Agnieszka Żulewska",
+  "Łukasz Skalik",
+  "Tomasz Fornal",
+  "Sylwia Kaczorek",
+  "Patryk Wolski",
+  "Nina",
+  "Krzysztof Walecki",
+  "Żmijewski",
+  "Frycz"
+ ],
+ "running_jokes": [
+  "Tuba mentosów jako kryptoreklama",
+  "\"Włącz nagranie ekranu\" jako najczęściej powtarzana fraza w LS",
+  "Pytanie, czy Karol zagrałby w nowym LS po odejściu z formatu",
+  "Patryk Wolski jako źródło insider info"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2,
+   "text": "Gdyby firma Jop chciała współpracować z Lekko Stronniczym, to właśnie Włodek został posmarowany kremkiem."
+  },
+  {
+   "start_seconds": 213,
+   "text": "Jestem ostatni, który będzie biczował kogoś za..."
+  },
+  {
+   "start_seconds": 964,
+   "text": "Myślę, że dla nas już nie liczy się, co jest prawdziwe. Byle by coś było."
+  }
+ ]
+}

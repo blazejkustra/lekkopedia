@@ -1,0 +1,45 @@
+{
+ "id": "lUJGIP89wqk",
+ "title": "Tomasz Lis na Żywo 24.04 TVP2 21:45 - Zapraszamy serdecznie",
+ "date": "2013-04-23",
+ "duration": 56,
+ "summary": "Krótka zapowiedź występu prowadzących w programie Tomasza Lisa w TVP2. Mają wystąpić jako eksperci w debacie o tym, czy Twitter zastąpi prawdziwe życie.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Zaproszenie do programu Tomasz Lis na żywo",
+   "summary_1_sentence": "Prowadzący zapowiadają udział w debacie o Twitterze w TVP2 następnego dnia wieczorem.",
+   "tags": [
+    "tvp2",
+    "tomasz lis",
+    "twitter",
+    "zapowiedź"
+   ]
+  },
+  {
+   "start_seconds": 26,
+   "title": "Kto jeszcze będzie w studiu",
+   "summary_1_sentence": "Zgadują, że w programie wystąpią też Niesiołowski i minister Sikorski jako aktywny użytkownik Twittera.",
+   "tags": [
+    "niesiołowski",
+    "sikorski",
+    "goście",
+    "politycy"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Tomasz Lis",
+  "Stefan Niesiołowski",
+  "Radosław Sikorski"
+ ],
+ "running_jokes": [
+  "Kto z młodych ogląda TVP2"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 26,
+   "text": "Mamy być w roli ekspertów."
+  }
+ ]
+}

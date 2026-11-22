@@ -1,0 +1,94 @@
+{
+ "id": "mA-B2YvXHGI",
+ "title": "Przerwa na papieroska - LS #756",
+ "date": "2014-01-20",
+ "duration": 282,
+ "summary": "Odcinek o pomyśle Urzędu Marszałkowskiego w Warszawie, by pracownicy deklarowali czas spędzany na przerwach na papierosa i go odpracowywali. Prowadzący opowiadają też o wizycie w Łodzi i o grze Ingress. Na koniec polecają ostatni odcinek dwa w jednym.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Powitanie i apel do widzów",
+   "summary_1_sentence": "Krótki wstęp z prośbą, by widzowie pisali, co u nich słychać.",
+   "tags": [
+    "wstęp",
+    "widzowie",
+    "komentarze",
+    "powitanie"
+   ]
+  },
+  {
+   "start_seconds": 25,
+   "title": "Przerwy na papierosa w urzędzie",
+   "summary_1_sentence": "Pracownicy urzędu mają deklarować czas spędzany na papierosie i odpracowywać go lub tracić pensję.",
+   "tags": [
+    "papierosy",
+    "urząd",
+    "praca",
+    "deklaracja"
+   ]
+  },
+  {
+   "start_seconds": 90,
+   "title": "Sprawiedliwość dla niepalących",
+   "summary_1_sentence": "Palący i niepalący różnie patrzą na przerwy, a zmiana kodeksu pracy ma wyrównać szanse.",
+   "tags": [
+    "sprawiedliwość",
+    "niepalący",
+    "kodeks pracy",
+    "przerwa"
+   ]
+  },
+  {
+   "start_seconds": 127,
+   "title": "Łódź i fabryki",
+   "summary_1_sentence": "Prowadzący opowiadają o urokach Łodzi, ceglanych fabrykach i mieszkaniach w lofcie.",
+   "tags": [
+    "łódź",
+    "fabryki",
+    "lofty",
+    "przewodnik"
+   ]
+  },
+  {
+   "start_seconds": 180,
+   "title": "Gra Ingress",
+   "summary_1_sentence": "Opis gry terenowej na Androida, w której zbiera się energię przy pomnikach, i pozdrowienia dla Politechniki Łódzkiej.",
+   "tags": [
+    "ingress",
+    "gra",
+    "android",
+    "politechnika"
+   ]
+  },
+  {
+   "start_seconds": 256,
+   "title": "Link do odcinka dwa w jednym",
+   "summary_1_sentence": "Ponowne polecenie piątkowego odcinka, którego link nie działał, i pożegnanie.",
+   "tags": [
+    "dwa w jednym",
+    "link",
+    "polecenie",
+    "pożegnanie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Jakub",
+  "Włodek Markowicz",
+  "Karol Paciorek"
+ ],
+ "running_jokes": [
+  "Sucharek o Łodzi",
+  "Element nowohucki"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 50,
+   "text": "Cztery papierosy w ciągu dnia to pół godziny."
+  },
+  {
+   "start_seconds": 154,
+   "text": "Łódź jest pięknym miastem."
+  }
+ ]
+}

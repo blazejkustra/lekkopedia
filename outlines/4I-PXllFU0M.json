@@ -1,0 +1,145 @@
+{
+ "id": "4I-PXllFU0M",
+ "title": "Lekko Stronniczy BENEFIS - Lekko Stronniczy 2002",
+ "date": "2023-09-05",
+ "duration": 1507,
+ "summary": "Benefis programu, nagrany na żywo przed publicznością, z reklamami sponsorów i luźnymi tematami. Prowadzący opowiadają o saudyjskiej pogodzie, teorii wózka w supermarkecie, wykradzionych nagraniach GTA 6 i o ślubie, którego udzielił Włodek. Na scenie pojawiają się też Radek Kotarski i Dawid Myśliwiec.",
+ "topics": [
+  {
+   "start_seconds": 6,
+   "title": "Wejście i otwarcie benefisu",
+   "summary_1_sentence": "Prowadzący wchodzą na scenę, żartują z listy gości i porównują frekwencję do koncertu Podsiadły na Narodowym.",
+   "tags": [
+    "benefis",
+    "wstęp",
+    "publiczność",
+    "podsiadło"
+   ]
+  },
+  {
+   "start_seconds": 221,
+   "title": "Pogoda w Arabii Saudyjskiej",
+   "summary_1_sentence": "Arabia Saudyjska znacjonalizowała prognozy pogody i grozi karami za podawanie innych danych.",
+   "tags": [
+    "arabia saudyjska",
+    "pogoda",
+    "influencerzy",
+    "kary"
+   ]
+  },
+  {
+   "start_seconds": 299,
+   "title": "Sponsor Cambly",
+   "summary_1_sentence": "Reklama platformy do nauki angielskiego z kodem zniżkowym i uwagi o tym, że nie da się przeskipować reklamy.",
+   "tags": [
+    "cambly",
+    "reklama",
+    "angielski",
+    "sponsor"
+   ]
+  },
+  {
+   "start_seconds": 378,
+   "title": "Teoria wózka w supermarkecie",
+   "summary_1_sentence": "Odstawienie wózka na miejsce ma być testem na to, czy jesteś dobrym człowiekiem, a prowadzący nie są co do tego zgodni.",
+   "tags": [
+    "wózek",
+    "supermarket",
+    "teoria",
+    "moralność"
+   ]
+  },
+  {
+   "start_seconds": 559,
+   "title": "Radek Kotarski i sponsor inFakt",
+   "summary_1_sentence": "Na scenę wchodzi Radek Kotarski, a prowadzący reklamują inFakt i żartują z papieskiego dowcipu w reklamie.",
+   "tags": [
+    "radek kotarski",
+    "infakt",
+    "reklama",
+    "podcast",
+    "gość"
+   ]
+  },
+  {
+   "start_seconds": 817,
+   "title": "GTA 6 i 18-latek włamywacz",
+   "summary_1_sentence": "Prowadzący komentują historię 18-latka, który z hotelu włamał się do Rockstara i wykradł nagrania z GTA 6.",
+   "tags": [
+    "gta 6",
+    "włamanie",
+    "rockstar",
+    "gry"
+   ]
+  },
+  {
+   "start_seconds": 896,
+   "title": "Ślub, którego udzielił Włodek",
+   "summary_1_sentence": "Włodek opowiada, że półtora tygodnia temu udzielił świeckiego ślubu w Siedlisku Polanka, z przysięgą napisaną przez młodą parę.",
+   "tags": [
+    "ślub",
+    "wesele",
+    "przysięga",
+    "polanka"
+   ]
+  },
+  {
+   "start_seconds": 1026,
+   "title": "Fresto Gentleman i cisza na evencie",
+   "summary_1_sentence": "Reklama zapachów do auta Fresto Gentleman oraz żarty o niezręcznej ciszy na żywo.",
+   "tags": [
+    "fresto",
+    "zapachy",
+    "reklama",
+    "cisza"
+   ]
+  },
+  {
+   "start_seconds": 1154,
+   "title": "Dawid Myśliwiec i gadzi mózg",
+   "summary_1_sentence": "Na scenie pojawia się Dawid Myśliwiec, a rozmowa schodzi na gadzi mózg i konflikt między frytkami a bieganiem.",
+   "tags": [
+    "dawid myśliwiec",
+    "gadzi mózg",
+    "frytki",
+    "gość"
+   ]
+  },
+  {
+   "start_seconds": 1437,
+   "title": "Pożegnanie widzów",
+   "summary_1_sentence": "Prowadzący odwracają kamerę, żegnają się z publicznością i robią sobie selfie.",
+   "tags": [
+    "pożegnanie",
+    "publiczność",
+    "selfie",
+    "finał"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Radek Kotarski",
+  "Dawid Myśliwiec",
+  "Dawid Podsiadło",
+  "Monika",
+  "Kamil",
+  "Ola"
+ ],
+ "running_jokes": [
+  "Radek Kotarski i przesadna grzeczność między podcasterami",
+  "Sceptycyzm co do merchu i przyszłych eventów",
+  "Krępująca cisza na żywo"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 455,
+   "text": "Jeżeli to robisz, to jesteś dobrym człowiekiem."
+  },
+  {
+   "start_seconds": 1412,
+   "text": "Można zjeść frytki i pobiegać, taki kompromis."
+  }
+ ]
+}
