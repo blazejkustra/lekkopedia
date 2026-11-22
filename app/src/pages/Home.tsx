@@ -25,7 +25,7 @@ function scheduleLabel(estimate: NextEpisodeEstimate) {
   const days = [...estimate.weekdays].sort((a, b) => a - b);
   const isWorkweek = days.join(",") === "1,2,3,4,5";
   const daysLabel = isWorkweek ? "pn–pt" : days.map((day) => SHORT_WEEKDAYS[day]).join(", ");
-  return `zwykle ${daysLabel}, ${estimate.typicalTime}`;
+  return `Zwykle ${daysLabel}, ${estimate.typicalTime}.`;
 }
 
 const DAY_MS = 86_400_000;
@@ -79,9 +79,9 @@ function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: nu
   }
   return (
     <div className="hero-next">
-      <p className="hero-headline">Jak Karol kliknie „Opublikuj”</p>
+      <p className="hero-headline">Kolejny odcinek za<span className="hero-star">*</span></p>
       {nextSlot(estimate, now) !== null && <Countdown target={nextSlot(estimate, now) ?? now} now={now} />}
-      <p className="hero-schedule">{scheduleLabel(estimate)}</p>
+      <p className="hero-schedule"><span className="hero-star">*</span>jak Karol kliknie „Opublikuj”. {scheduleLabel(estimate)}</p>
     </div>
   );
 }

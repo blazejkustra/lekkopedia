@@ -140,6 +140,7 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 
 .hero { display: grid; gap: 16px; padding: 4px 0 8px; min-height: 120px; }
 .hero-headline { font-size: 18px; font-weight: 600; margin: 0 0 8px; color: var(--text-soft); }
+.hero-star { color: var(--accent); font-weight: 700; }
 .countdown { display: flex; gap: 6px; margin: 0 0 8px; }
 .countdown-unit { display: flex; flex-direction: column; align-items: center; background: var(--panel); border-radius: 12px; padding: 10px 10px 6px; }
 .countdown-unit strong { font-family: var(--mono); font-size: 40px; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; width: 2ch; text-align: center; }
