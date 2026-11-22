@@ -2,6 +2,7 @@ import json
 import re
 import subprocess
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -9,6 +10,8 @@ from pathlib import Path
 BATCH_CHAR_BUDGET = 100_000
 PARALLEL_CALLS = 3
 MODEL = "sonnet"
+THROTTLE_MARKERS = ("usage limit", "rate limit", "rate_limit", "limit reached", "429")
+throttled = threading.Event()
 
 SYSTEM_PROMPT = (
     "Jesteś redaktorem fanowskiego archiwum polskiego programu internetowego "
@@ -95,6 +98,11 @@ def run_claude(prompt, workdir):
     return json.loads(completed.stdout), elapsed
 
 
+def is_throttled(response):
+    text = str(response.get("result", "")).lower()
+    return bool(response.get("is_error")) and any(marker in text for marker in THROTTLE_MARKERS)
+
+
 def extract_json_array(text):
     text = text.strip()
     fenced = re.search(r"```(?:json)?\s*(.*?)```", text, re.DOTALL)
@@ -156,14 +164,20 @@ def save_outlines(items, batch, titles, outlines_dir):
 def process_batch(batch, titles, paths):
     remaining = list(batch)
     for attempt in (1, 2):
+        if throttled.is_set():
+            return remaining
         prompt = build_prompt(remaining, titles, paths["transcripts"])
         response, elapsed, error = None, 0.0, None
         try:
             response, elapsed = run_claude(prompt, paths["workdir"])
+            if is_throttled(response):
+                throttled.set()
             items = extract_json_array(response["result"])
             saved = save_outlines(items, remaining, titles, paths["outlines"])
         except Exception as exc:
             saved, error = [], f"{type(exc).__name__}: {exc}"[:300]
+            if any(marker in error.lower() for marker in THROTTLE_MARKERS):
+                throttled.set()
         remaining = [vid for vid in remaining if vid not in saved]
         append_usage(paths, usage_record(batch, attempt, response, elapsed, not remaining, error))
         print(f"batch {batch[0]}..({len(batch)}) attempt {attempt}: saved {len(saved)}, left {len(remaining)}", flush=True)
@@ -172,12 +186,9 @@ def process_batch(batch, titles, paths):
     return remaining
 
 
-def merge_outlines(video_ids, outlines_dir, merged_path):
-    merged = []
-    for video_id in video_ids:
-        path = outlines_dir / f"{video_id}.json"
-        if path.exists():
-            merged.append(json.loads(path.read_text(encoding="utf-8")))
+def merge_outlines(outlines_dir, merged_path):
+    merged = [json.loads(path.read_text(encoding="utf-8")) for path in outlines_dir.glob("*.json")]
+    merged.sort(key=lambda outline: (outline["date"], outline["id"]))
     merged_path.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(merged)
 
@@ -200,8 +211,11 @@ def main():
     with ThreadPoolExecutor(max_workers=PARALLEL_CALLS) as pool:
         failures = list(pool.map(lambda batch: process_batch(batch, titles, paths), batches))
     failed = [vid for batch_failures in failures for vid in batch_failures]
-    count = merge_outlines(video_ids, paths["outlines"], root / "outlines.json")
+    count = merge_outlines(paths["outlines"], root / "outlines.json")
     print(f"merged {count} outlines, failed: {failed}")
+    if throttled.is_set():
+        (root / "meta" / "throttled").write_text(time.strftime("%Y-%m-%dT%H:%M:%S") + "\n")
+        print("stopped: claude calls throttled")
 
 
 if __name__ == "__main__":

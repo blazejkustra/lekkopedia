@@ -11,7 +11,7 @@ EPISODE_NUMBER = re.compile(r"\bLS\s*#\s*(\d+)", re.IGNORECASE)
 
 
 def pick_subtitle_file(subs_dir, video_id):
-    for suffix in ("pl-orig", "pl"):
+    for suffix in ("whisper", "pl-orig", "pl"):
         path = subs_dir / f"{video_id}.{suffix}.json3"
         if path.exists():
             return path

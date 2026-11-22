@@ -8,7 +8,7 @@ NOISE = re.compile(r"\[(muzyka|music|śmiech|oklaski|applause|laughter)\]", re.I
 
 
 def pick_subtitle_file(subs_dir, video_id):
-    for suffix in ("pl-orig", "pl"):
+    for suffix in ("whisper", "pl-orig", "pl"):
         path = subs_dir / f"{video_id}.{suffix}.json3"
         if path.exists():
             return path
