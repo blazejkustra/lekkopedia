@@ -1,0 +1,218 @@
+import json
+import re
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+from archive_index import Archive, fold
+
+TIER_FLOORS = [(31, 5), (16, 4), (8, 3), (4, 2), (2, 1)]
+MIN_EPISODES = {"joke": 2, "topic": 4}
+TOP_PHRASES = 30
+MIN_GAP_DAYS = 40
+GAPS_SINCE = "2017-06-01"
+
+
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", fold(text)).strip("-")
+
+
+def tier_of(episode_count):
+    return next(tier for floor, tier in TIER_FLOORS if episode_count >= floor)
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write(path, value):
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def keep_entry(entry, description, overrides):
+    if entry["name"] in overrides["drop"] or description.get("drop"):
+        return False
+    return not description.get("private") or entry["name"] in overrides["keep"]
+
+
+def lore_entries(lore_dir, kind, overrides):
+    built = read(lore_dir / f"{kind}s_built.json")
+    descriptions = read(lore_dir / f"{kind}s_descriptions.json")
+    entries = []
+    for entry in built:
+        description = descriptions.get(entry["name"], {})
+        if not keep_entry(entry, description, overrides):
+            continue
+        occurrences = entry["occurrences"]
+        count = entry["count"]
+        common = bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
+        if common:
+            occurrences = [o for o in occurrences if o["source"] == "outline"]
+            count = len(occurrences)
+        if len(occurrences) < MIN_EPISODES[kind]:
+            continue
+        entries.append({
+            "name": description.get("name") or entry["name"],
+            "aliases": [a for a in entry["aliases"] if a != entry["name"]],
+            "kind": kind,
+            "description": description.get("description") or "nie wiadomo",
+            "origin": description.get("origin") or "nie wiadomo",
+            "count": max(count, len(occurrences)),
+            "occurrences": occurrences,
+            "commonPhrase": common,
+        })
+    entries.sort(key=lambda e: (-len(e["occurrences"]), -e["count"], e["name"]))
+    return entries
+
+
+def unique_slug(name, kind, taken):
+    base = slugify(name) or "haslo"
+    slug = base if base not in taken else f"{base}-temat" if kind == "topic" else f"{base}-2"
+    while slug in taken:
+        slug += "-x"
+    taken.add(slug)
+    return slug
+
+
+def export_lore(archive, root):
+    lore_dir = root / "meta" / "lore"
+    overrides = read(lore_dir / "overrides.json")
+    taken = set()
+    entries, occurrences, phrase_sources = [], [], []
+    for kind in ("joke", "topic"):
+        for rank, entry in enumerate(lore_entries(lore_dir, kind, overrides), start=1):
+            slug = unique_slug(entry["name"], kind, taken)
+            entry["slug"] = slug
+            first = entry["occurrences"][0]
+            entries.append({
+                "slug": slug,
+                "name": entry["name"],
+                "aliases": entry["aliases"],
+                "kind": kind,
+                "description": entry["description"],
+                "origin": entry["origin"],
+                "tier": tier_of(len(entry["occurrences"])),
+                "count": entry["count"],
+                "episodeCount": len(entry["occurrences"]),
+                "rank": rank,
+                "first": {"episode": archive.ref(first["videoId"]), "startSeconds": first["startSeconds"]},
+            })
+            if kind == "joke" and not entry["commonPhrase"]:
+                phrase_sources.append(entry)
+            for occurrence in entry["occurrences"]:
+                occurrences.append({
+                    "entrySlug": slug,
+                    "videoId": occurrence["videoId"],
+                    "episode": archive.ref(occurrence["videoId"]),
+                    "date": archive.date(occurrence["videoId"]),
+                    "startSeconds": occurrence["startSeconds"],
+                    "text": occurrence["text"],
+                })
+    write(root / "data" / "lore.json", {"entries": entries, "occurrences": occurrences})
+    return entries, phrase_sources
+
+
+def hit_count(pair):
+    return sum(len(segments) for segments in pair[1].values())
+
+
+def best_phrase(archive, entry):
+    options = [alias for alias in [entry["name"], *entry["aliases"]] if len(alias.split()) >= 2]
+    scored = [(alias, archive.phrase_hits(alias)) for alias in options]
+    scored = [(alias, hits) for alias, hits in scored if hits]
+    if not scored:
+        return None
+    best = max(scored, key=hit_count)
+    named = next((pair for pair in scored if pair[0] == entry["name"]), None)
+    return named if named and hit_count(named) * 2 >= hit_count(best) else best
+
+
+def export_phrases(archive, root, lore):
+    rows = []
+    for entry in lore[: TOP_PHRASES * 2]:
+        found = best_phrase(archive, entry)
+        if not found:
+            continue
+        phrase, hits = found
+        by_year = Counter()
+        for video_id, segments in hits.items():
+            by_year[int(archive.date(video_id)[:4])] += len(segments)
+        rows.append({
+            "slug": entry["slug"],
+            "phrase": phrase,
+            "count": sum(by_year.values()),
+            "episodeCount": len(hits),
+            "byYear": [{"year": year, "count": count} for year, count in sorted(by_year.items())],
+        })
+    rows.sort(key=lambda row: -row["count"])
+    for rank, row in enumerate(rows[:TOP_PHRASES], start=1):
+        row["rank"] = rank
+    write(root / "data" / "phrases.json", rows[:TOP_PHRASES])
+    return rows[:TOP_PHRASES]
+
+
+def event(archive, day, kind, title, description, video_id=None, end=None, uncertain=False):
+    row = {"date": day, "kind": kind, "title": title, "description": description, "uncertain": uncertain}
+    if end:
+        row["endDate"] = end
+    if video_id:
+        row["episode"] = archive.ref(video_id)
+    return row
+
+
+def publication_gaps(archive):
+    dated = sorted((row["date"], video_id) for video_id, row in archive.episodes.items() if row.get("date"))
+    gaps = []
+    for (previous, previous_id), (current, current_id) in zip(dated, dated[1:]):
+        days = (date.fromisoformat(current) - date.fromisoformat(previous)).days
+        if days >= MIN_GAP_DAYS and previous >= GAPS_SINCE:
+            gaps.append((previous, current, days, current_id))
+    return gaps
+
+
+def export_timeline(archive, root):
+    events = [
+        event(archive, "2011-02-24", "start", "Pierwszy odcinek", "Na kanale ukazuje się LS #1 „Dzień Dobry”. Odcinki wychodzą niemal codziennie, a tytuły mają format „temat - LS #numer”.", "r-aZM7SceJw"),
+        event(archive, "2011-02-24", "era", "Era LS #1-#1000", "Pierwsza seria programu z numeracją od #1 do #1000.", end="2015-01-04"),
+        event(archive, "2013-01-25", "notable", "Odcinek #500", "Odcinek „Półmetek”, numer 500.", "VtluwBX3bu0"),
+        event(archive, "2014-12-18", "notable", "Wideo „Rather Be”", "Na kanale ukazuje się wideo „Lekko Stronniczy - Rather Be”, a dwa dni później materiał zza kulis.", "Tgo4TXOhQaE"),
+        event(archive, "2015-01-04", "notable", "Odcinek #1000", "„Ostatni odcinek”, numer 1000, kończy pierwszą erę programu.", "B2z2odlYaWg"),
+        event(archive, "2015-03-11", "era", "Kto Wie Ten Wie", "Na kanale ukazują się odcinki programu Karola Paciorka Kto Wie Ten Wie, od 2016 roku także seria wywiadów.", "Fw01FTXrRuc", end="2017-08-08"),
+        event(archive, "2015-03-11", "cast", "Karol Paciorek prowadzi kanał sam", "W tym okresie na kanale publikuje głównie Karol Paciorek. Wniosek z listy filmów.", end="2017-08-08", uncertain=True),
+        event(archive, "2018-03-15", "notable", "Film „KONIEC”", "Ostatni film przed powrotem programu. Prowadzący mówią w nim o kanale „Karol Paciorek, wcześniej Lekko Stronniczy”.", "90J45-RXfRY", uncertain=True),
+        event(archive, "2019-08-05", "notable", "Powrót: #1001 „Wrócili”", "Program wraca po ponad czterech latach, numeracja startuje od #1001.", "U4c04hdne5I"),
+        event(archive, "2019-08-05", "era", "Era „Lekko Stronniczy #numer”", "Tytuły mają format „temat - Lekko Stronniczy #numer”.", end="2023-06-02", uncertain=True),
+        event(archive, "2023-06-02", "notable", "Odcinek #2000", "Odcinek „KONIEC gościnnie” z udziałem m.in. Radka Kotarskiego, Dominika Bosa, Remigiusza Mroza i Dawida Myśliwca.", "Os6qZ9R9p00"),
+        event(archive, "2023-09-04", "era", "Tytuły bez numerów", "Od odcinka 2001 tytuły zwykle nie zawierają numeru odcinka.", "p2RsKiNYaAQ", uncertain=True),
+        event(archive, "2025-09-15", "notable", "Start profilu na Patronite", "Program zaczyna zbierać wsparcie widzów na Patronite.", uncertain=True),
+    ]
+    big_gaps = {"2017-08-08", "2018-03-15"}
+    for previous, current, days, video_id in publication_gaps(archive):
+        title = "Przerwa w publikacji" if previous in big_gaps else "Przerwa wakacyjna" if previous[5:7] in ("06", "07") else "Przerwa w publikacji"
+        events.append(event(archive, previous, "gap", title, f"{days} dni bez nowych odcinków.", video_id, end=current))
+    events.sort(key=lambda row: (row["date"], row["kind"] != "start"))
+    write(root / "data" / "timeline.json", events)
+    return events
+
+
+def export_quotes(root):
+    picked = read(root / "meta" / "quotes_picked.json")
+    quotes = [{"text": q["text"], "episode": q["episode"], "startSeconds": q["startSeconds"]} for q in picked]
+    write(root / "data" / "quotes.json", quotes)
+    return quotes
+
+
+def main():
+    root = Path(sys.argv[1])
+    archive = Archive(root)
+    lore, phrase_sources = export_lore(archive, root)
+    phrases = export_phrases(archive, root, phrase_sources)
+    timeline = export_timeline(archive, root)
+    quotes = export_quotes(root)
+    jokes = sum(1 for e in lore if e["kind"] == "joke")
+    print(f"lore {len(lore)} ({jokes} jokes), phrases {len(phrases)}, timeline {len(timeline)}, quotes {len(quotes)}")
+
+
+if __name__ == "__main__":
+    main()

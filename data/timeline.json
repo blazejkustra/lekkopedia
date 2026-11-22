@@ -1,0 +1,202 @@
+[
+ {
+  "date": "2011-02-24",
+  "kind": "start",
+  "title": "Pierwszy odcinek",
+  "description": "Na kanale ukazuje się LS #1 „Dzień Dobry”. Odcinki wychodzą niemal codziennie, a tytuły mają format „temat - LS #numer”.",
+  "uncertain": false,
+  "episode": {
+   "videoId": "r-aZM7SceJw",
+   "title": "Dzień Dobry - LS #1",
+   "number": 1,
+   "date": "2011-02-24"
+  }
+ },
+ {
+  "date": "2011-02-24",
+  "kind": "era",
+  "title": "Era LS #1-#1000",
+  "description": "Pierwsza seria programu z numeracją od #1 do #1000.",
+  "uncertain": false,
+  "endDate": "2015-01-04"
+ },
+ {
+  "date": "2013-01-25",
+  "kind": "notable",
+  "title": "Odcinek #500",
+  "description": "Odcinek „Półmetek”, numer 500.",
+  "uncertain": false,
+  "episode": {
+   "videoId": "VtluwBX3bu0",
+   "title": "Półmetek - LS #500",
+   "number": 500,
+   "date": "2013-01-25"
+  }
+ },
+ {
+  "date": "2014-12-18",
+  "kind": "notable",
+  "title": "Wideo „Rather Be”",
+  "description": "Na kanale ukazuje się wideo „Lekko Stronniczy - Rather Be”, a dwa dni później materiał zza kulis.",
+  "uncertain": false,
+  "episode": {
+   "videoId": "Tgo4TXOhQaE",
+   "title": "Lekko Stronniczy - Rather Be",
+   "date": "2014-12-18"
+  }
+ },
+ {
+  "date": "2015-01-04",
+  "kind": "notable",
+  "title": "Odcinek #1000",
+  "description": "„Ostatni odcinek”, numer 1000, kończy pierwszą erę programu.",
+  "uncertain": false,
+  "episode": {
+   "videoId": "B2z2odlYaWg",
+   "title": "Ostatni odcinek - LS #1000",
+   "number": 1000,
+   "date": "2015-01-04"
+  }
+ },
+ {
+  "date": "2015-03-11",
+  "kind": "era",
+  "title": "Kto Wie Ten Wie",
+  "description": "Na kanale ukazują się odcinki programu Karola Paciorka Kto Wie Ten Wie, od 2016 roku także seria wywiadów.",
+  "uncertain": false,
+  "endDate": "2017-08-08",
+  "episode": {
+   "videoId": "Fw01FTXrRuc",
+   "title": "Co to jest Uber? (i dlaczego przestałem go używać) | KWTW",
+   "date": "2015-07-29"
+  }
+ },
+ {
+  "date": "2015-03-11",
+  "kind": "cast",
+  "title": "Karol Paciorek prowadzi kanał sam",
+  "description": "W tym okresie na kanale publikuje głównie Karol Paciorek. Wniosek z listy filmów.",
+  "uncertain": true,
+  "endDate": "2017-08-08"
+ },
+ {
+  "date": "2017-08-08",
+  "kind": "gap",
+  "title": "Przerwa w publikacji",
+  "description": "219 dni bez nowych odcinków.",
+  "uncertain": false,
+  "endDate": "2018-03-15",
+  "episode": {
+   "videoId": "90J45-RXfRY",
+   "title": "KONIEC",
+   "date": "2018-03-15"
+  }
+ },
+ {
+  "date": "2018-03-15",
+  "kind": "notable",
+  "title": "Film „KONIEC”",
+  "description": "Ostatni film przed powrotem programu. Prowadzący mówią w nim o kanale „Karol Paciorek, wcześniej Lekko Stronniczy”.",
+  "uncertain": true,
+  "episode": {
+   "videoId": "90J45-RXfRY",
+   "title": "KONIEC",
+   "date": "2018-03-15"
+  }
+ },
+ {
+  "date": "2018-03-15",
+  "kind": "gap",
+  "title": "Przerwa w publikacji",
+  "description": "508 dni bez nowych odcinków.",
+  "uncertain": false,
+  "endDate": "2019-08-05",
+  "episode": {
+   "videoId": "U4c04hdne5I",
+   "title": "Lekko Stronniczy #1001 - Wrócili",
+   "number": 1001,
+   "date": "2019-08-05"
+  }
+ },
+ {
+  "date": "2019-08-05",
+  "kind": "notable",
+  "title": "Powrót: #1001 „Wrócili”",
+  "description": "Program wraca po ponad czterech latach, numeracja startuje od #1001.",
+  "uncertain": false,
+  "episode": {
+   "videoId": "U4c04hdne5I",
+   "title": "Lekko Stronniczy #1001 - Wrócili",
+   "number": 1001,
+   "date": "2019-08-05"
+  }
+ },
+ {
+  "date": "2019-08-05",
+  "kind": "era",
+  "title": "Era „Lekko Stronniczy #numer”",
+  "description": "Tytuły mają format „temat - Lekko Stronniczy #numer”.",
+  "uncertain": true,
+  "endDate": "2023-06-02"
+ },
+ {
+  "date": "2023-06-02",
+  "kind": "notable",
+  "title": "Odcinek #2000",
+  "description": "Odcinek „KONIEC gościnnie” z udziałem m.in. Radka Kotarskiego, Dominika Bosa, Remigiusza Mroza i Dawida Myśliwca.",
+  "uncertain": false,
+  "episode": {
+   "videoId": "Os6qZ9R9p00",
+   "title": "KONIEC gościnnie: Radek Kotarski, Dominik Bos, Remigiusz Mróz, Dawid Myśliwiec Lekko Stronniczy 2000",
+   "number": 2000,
+   "date": "2023-06-02"
+  }
+ },
+ {
+  "date": "2023-06-02",
+  "kind": "gap",
+  "title": "Przerwa wakacyjna",
+  "description": "94 dni bez nowych odcinków.",
+  "uncertain": false,
+  "endDate": "2023-09-04",
+  "episode": {
+   "videoId": "p2RsKiNYaAQ",
+   "title": "WRÓCILIŚMY - Lekko Stronniczy 2001",
+   "number": 2001,
+   "date": "2023-09-04"
+  }
+ },
+ {
+  "date": "2023-09-04",
+  "kind": "era",
+  "title": "Tytuły bez numerów",
+  "description": "Od odcinka 2001 tytuły zwykle nie zawierają numeru odcinka.",
+  "uncertain": true,
+  "episode": {
+   "videoId": "p2RsKiNYaAQ",
+   "title": "WRÓCILIŚMY - Lekko Stronniczy 2001",
+   "number": 2001,
+   "date": "2023-09-04"
+  }
+ },
+ {
+  "date": "2025-06-27",
+  "kind": "gap",
+  "title": "Przerwa wakacyjna",
+  "description": "66 dni bez nowych odcinków.",
+  "uncertain": false,
+  "endDate": "2025-09-01",
+  "episode": {
+   "videoId": "engvI1Z-t1g",
+   "title": "Wróciliśmy! Lekko Stronniczy MEGA BEST OF",
+   "date": "2025-09-01"
+  }
+ },
+ {
+  "date": "2025-09-15",
+  "kind": "notable",
+  "title": "Start profilu na Patronite",
+  "description": "Program zaczyna zbierać wsparcie widzów na Patronite.",
+  "uncertain": true
+ }
+]

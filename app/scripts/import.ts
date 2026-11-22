@@ -16,6 +16,9 @@ type EpisodeRow = {
   duration_seconds: number;
   has_subs: boolean;
   has_outline: boolean;
+  view_count: number | null;
+  published_at: number | null;
+  has_thumbnail: boolean;
 };
 
 type Outline = {
@@ -63,6 +66,9 @@ function episodeArgs(row: EpisodeRow, outline: Outline | null) {
     runningJokes: outline?.running_jokes ?? [],
     quotes: (outline?.quotes ?? []).map((quote) => ({ startSeconds: quote.start_seconds, text: quote.text })),
     hasTranscript: row.has_subs,
+    viewCount: row.view_count ?? undefined,
+    publishedAt: row.published_at ?? undefined,
+    hasThumbnail: row.has_thumbnail,
   };
 }
 

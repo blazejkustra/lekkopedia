@@ -18,6 +18,9 @@ const episodeInput = v.object({
   runningJokes: v.array(v.string()),
   quotes: v.array(quote),
   hasTranscript: v.boolean(),
+  viewCount: v.optional(v.number()),
+  publishedAt: v.optional(v.number()),
+  hasThumbnail: v.optional(v.boolean()),
 });
 
 const topicInput = v.object({
@@ -115,5 +118,38 @@ export const markTranscriptComplete = mutation({
   handler: async (ctx, { secret, episodeId, transcriptHash }) => {
     assertSecret(secret);
     await ctx.db.patch(episodeId, { transcriptHash });
+  },
+});
+
+const derivedTable = v.union(
+  v.literal("loreEntries"),
+  v.literal("loreOccurrences"),
+  v.literal("people"),
+  v.literal("personAppearances"),
+  v.literal("timelineEvents"),
+  v.literal("quotes"),
+  v.literal("phrases"),
+  v.literal("faq"),
+);
+
+export const clearTable = mutation({
+  args: { secret: v.string(), table: derivedTable },
+  handler: async (ctx, { secret, table }) => {
+    assertSecret(secret);
+    const batch = await ctx.db.query(table).take(DELETE_BATCH);
+    for (const row of batch) {
+      await ctx.db.delete(row._id);
+    }
+    return { deleted: batch.length };
+  },
+});
+
+export const insertRows = mutation({
+  args: { secret: v.string(), table: derivedTable, rows: v.array(v.any()) },
+  handler: async (ctx, { secret, table, rows }) => {
+    assertSecret(secret);
+    for (const row of rows) {
+      await ctx.db.insert(table, row);
+    }
   },
 });

@@ -7,7 +7,7 @@ TARGET_SECONDS = 20
 SOFT_MIN_SECONDS = 15
 PAUSE_SECONDS = 1.0
 NOISE = re.compile(r"\[(muzyka|music|śmiech|oklaski|applause|laughter)\]", re.IGNORECASE)
-EPISODE_NUMBER = re.compile(r"\bLS\s*#\s*(\d+)", re.IGNORECASE)
+EPISODE_NUMBER = re.compile(r"\b(?:LS|Lekko Stronniczy)\s*#?\s*(\d{1,4})\b(?![,.]\d)", re.IGNORECASE)
 
 
 def pick_subtitle_file(subs_dir, video_id):
@@ -104,9 +104,21 @@ def episode_number(*titles):
     return None
 
 
-def build_episode(row, polish, outline, has_subs):
+def parse_int(value):
+    return int(value) if value and value.isdigit() else None
+
+
+def view_stats(video_id, exact_stats, flat_views):
+    exact = exact_stats.get(video_id, {})
+    views = parse_int(exact.get("views")) or parse_int(flat_views.get(video_id, {}).get("views"))
+    timestamp = parse_int(exact.get("timestamp"))
+    return views, timestamp * 1000 if timestamp else None
+
+
+def build_episode(row, polish, outline, has_subs, stats, has_thumbnail):
     polish_title = polish.get("title") if polish else None
     title = (outline or {}).get("title") or polish_title
+    view_count, published_at = stats
     return {
         "id": row["id"],
         "number": episode_number(title, row["title"]),
@@ -116,6 +128,9 @@ def build_episode(row, polish, outline, has_subs):
         "duration_seconds": int(row["duration"]),
         "has_subs": has_subs,
         "has_outline": outline is not None,
+        "view_count": view_count,
+        "published_at": published_at,
+        "has_thumbnail": has_thumbnail,
     }
 
 
@@ -127,6 +142,16 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def write_game_pool(path, episodes):
+    pool = [
+        {"videoId": e["id"], "title": e["title"], "number": e["number"], "date": e["date"], "viewCount": e["view_count"]}
+        for e in episodes
+        if e["view_count"] is not None and e["date"]
+    ]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(pool, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def main():
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
     subs_dir = root / "subs"
@@ -136,6 +161,9 @@ def main():
     videos = read_pipe_file(root / "all_videos.txt", ["id", "duration", "title"])
     polish_titles = read_pipe_file(root / "meta" / "titles.txt", ["id", "date", "duration", "title"])
     outlines = load_outlines(root / "outlines")
+    exact_stats = read_pipe_file(root / "data" / "video_stats.txt", ["id", "views", "timestamp", "likes"])
+    flat_views = read_pipe_file(root / "meta" / "views_flat.txt", ["id", "views", "timestamp"])
+    thumbs_dir = root / "app" / "public" / "thumbs"
 
     episodes = []
     segment_count = 0
@@ -144,9 +172,12 @@ def main():
         if transcript:
             write_json(transcripts_dir / f"{video_id}.json", transcript)
             segment_count += len(transcript["segments"])
-        episodes.append(build_episode(row, polish_titles.get(video_id), outlines.get(video_id), transcript is not None))
+        stats = view_stats(video_id, exact_stats, flat_views)
+        has_thumbnail = (thumbs_dir / f"{video_id}-320.webp").exists()
+        episodes.append(build_episode(row, polish_titles.get(video_id), outlines.get(video_id), transcript is not None, stats, has_thumbnail))
 
     write_json(root / "data" / "episodes.json", episodes)
+    write_game_pool(root / "app" / "public" / "data" / "game-pool.json", episodes)
     with_subs = sum(1 for episode in episodes if episode["has_subs"])
     print(f"episodes {len(episodes)}, transcripts {with_subs}, segments {segment_count}")
 

@@ -1,0 +1,2693 @@
+{
+ "Maile od widzów": {
+  "id": 0,
+  "name": "Maile od widzów",
+  "description": "Prowadzący podają adres mailowy programu i zachęcają widzów do wysyłania pytań oraz zdjęć. Dowody pokazują tylko zapowiedzi adresu, bez konkretnego żartu.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #18 (2011-03-21), w którym podają nowy adres mailowy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Święta i Mikołaj": {
+  "id": 1,
+  "name": "Święta i Mikołaj",
+  "description": "Okazjonalne żarty przy świętach i Mikołajkach, na przykład o brzuchu urosłym po świętach. W odcinku mikołajkowym prowadzący rozdają przechodniom na Rynku czekoladopodobne Mikołaje.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #41 (2011-04-25), powitanie po świętach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Polska a Stany": {
+  "id": 2,
+  "name": "Polska a Stany",
+  "description": "Porównywanie polskich realiów z amerykańskimi, na przykład studiów. Dowody nie pokazują stałego żartu, tylko okazjonalne porównania.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #17 (2011-03-18), rozmowa o studiach w Polsce i w Stanach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Telewizja Polska": {
+  "id": 3,
+  "name": "Telewizja Polska",
+  "description": "Luźne komentarze o telewizji, takie jak materiał TVP Kraków o graczach oraz wzmianki o Fronda TV. Nie widać jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #62 (2011-05-24), przekomarzanie o prasie i Fronda TV.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Reklamy": {
+  "id": 4,
+  "name": "Reklamy",
+  "description": "Wzmianki o reklamach, na przykład o zarobkach z reklam PKO i skecz o reklamacji w biurze podróży. Brak powtarzalnego żartu w dowodach.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #63 (2011-05-24), rozmowa o zarobkach z reklam i ofercie banku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Pani Kasia": {
+  "id": 5,
+  "name": "Pani Kasia",
+  "description": "Powracająca postać, do której prowadzący zwracają się w odcinkach: dziękują jej za występ, każą sprawdzać, jak wygląda, i żartują z jej imienia. Imię jest skracane do samego \"K\" ze względów \"sądowych i prawnych\", a pani K występuje w białej pościeli.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #8 (2011-03-07), gdzie przedstawiają Panią Kasię i pytają, kim ona jest oraz czemu mają tylko jedno imię.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Grupa na Facebooku na dziś": {
+  "id": 6,
+  "name": "Grupa na Facebooku na dziś",
+  "description": "Powracający punkt odcinka: prowadzący polecają grupę na Facebooku z zabawnym hasłem, na przykład o trzech paskach (\"pasy mają łamać żebra\"). Zdarza się, że wracają do niej w środku innego tematu.",
+  "origin": "W LS #11 (2011-03-10) zachęcają do lajkowania ich strony na Facebooku, a sam segment z grupą pojawia się w dowodach w LS #15 (2011-03-16).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Alkohol": {
+  "id": 7,
+  "name": "Alkohol",
+  "description": "Ogólny temat alkoholu: żarty o piciu czystej wódki zamiast drinków, o whisky i kacu. Dowody nie pokazują jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #145 (2011-09-16), rozmowa o drinkach i wódce.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Wybory prezydenckie": {
+  "id": 8,
+  "name": "Wybory prezydenckie",
+  "description": "Dowody dotyczą ciszy wyborczej, spotów SLD i głosowania w konkursie, a nie konkretnego wątku o wyborach prezydenckich. Nie widać powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kraków": {
+  "id": 9,
+  "name": "Kraków",
+  "description": "Okazjonalne krakowskie tematy, na przykład koncert Maleńczuka czy podwyżka cen biletów. Brak jednego powracającego żartu w dowodach.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #8 (2011-03-07), żarty o Maleńczuku i Krakowie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Piwo": {
+  "id": 10,
+  "name": "Piwo",
+  "description": "Prowadzący krytykują popularne polskie marki piw, polecają małe browary i kilkukrotnie wspominają o wspólnym piwie z widzami w Krakowie.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #23 (2011-03-28), rozmowa o polskich piwach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Cukier i słodycze": {
+  "id": 11,
+  "name": "Cukier i słodycze",
+  "description": "Okazjonalne wątki o cukrze i czekoladzie, na przykład o drożejącym cukrze czy robakach w czekoladzie z Australii. Nie widać stałego żartu.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #14 (2011-03-15), rozmowa o cukrze po sześć złotych.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kościół i religia": {
+  "id": 12,
+  "name": "Kościół i religia",
+  "description": "Okazjonalne komentarze o Kościele, na przykład o sprzeciwie wobec koncertu Dody czy o Kościele jako państwie w państwie. Brak jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #10 (2011-03-09), temat Nowej Rudy i Akcji Katolickiej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Policja": {
+  "id": 13,
+  "name": "Policja",
+  "description": "Okazjonalne żarty o policji, na przykład o policjantach i pączkach oraz skecz o zgłoszeniu na komisariacie. Nie widać stałego wątku.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #55 (2011-05-12), żarty o policjantach i pączkach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Apple": {
+  "id": 14,
+  "name": "Apple",
+  "description": "Żarty o sprzęcie Apple, na przykład o premierze iPada 2, hipokryzji posiadacza iPhone'a 4 i zbieraniu owoców na iPady. Dowody nie pokazują stałego wątku.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #5 (2011-03-01), premiera iPada 2.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "McDonald's": {
+  "id": 15,
+  "name": "McDonald's",
+  "description": "Powracające żarty o McDonaldzie: o tym, czy jedzenie stamtąd jest niezdrowe, i o tym, dlaczego kanapki na zdjęciach wyglądają inaczej niż w rzeczywistości.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #178 (2011-11-02), w żartobliwej rozmowie o niezdrowym jedzeniu i używkach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "BMW": {
+  "id": 16,
+  "name": "BMW",
+  "description": "Wątek samochodowy, w którym wraca marka BMW: gratisowe BMW z kluczykami wyrzuconymi do kratki ściekowej oraz rozmowa o modelu i8.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #747 (2014-01-07), w opowieści Bogacza o kluczykach od gratisowego BMW wyrzuconych z zażenowania do kratki ściekowej.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mikrofon i dźwięk": {
+  "id": 17,
+  "name": "Mikrofon i dźwięk",
+  "description": "Luźne uwagi o głosie, naśladowaniu dźwięków i słyszeniu wysokich częstotliwości. Dowody nie pokazują jednego konkretnego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Rosja i Putin": {
+  "id": 18,
+  "name": "Rosja i Putin",
+  "description": "Okazjonalne wzmianki o Rosji: decyzja o rezygnacji ze zmiany czasu oraz żarty o rosyjskim powitaniu i wschodniej granicy. Wygląda na zwykły temat rozmów, a nie jeden powracający żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Hotele": {
+  "id": 19,
+  "name": "Hotele (Marriott)",
+  "description": "Żarty o hotelu Marriott w Warszawie, odgrywane w skeczach o snobistycznych gościach, bogatych ludziach bez gustu i ich wizji Europy.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #312 (2012-05-08), w skeczu o gościu hotelu Marriott i jego snobistycznej wizji Europy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Słuchawki i audiofile": {
+  "id": 20,
+  "name": "Słuchawki i audiofile",
+  "description": "Żarty o sprzęcie audio: o ciągłym sprawdzaniu, która słuchawka jest lewa, a która prawa, oraz o audiofilskich kablach kupowanych tanio i odsprzedawanych drogo, z efektem placebo.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #65 (2011-05-26), w punkcie Grupa na Facebooku na dziś o ciągłym sprawdzaniu lewego i prawego kanału w słuchawkach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sztuczna inteligencja": {
+  "id": 21,
+  "name": "Sztuczna inteligencja",
+  "description": "Ogólny temat AI, który pojawia się mimochodem, na przykład w żarcie o tym, że ładujemy dane, na których powstanie przyszła sztuczna inteligencja. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Telefony": {
+  "id": 22,
+  "name": "Telefony",
+  "description": "Rozproszone wzmianki o telefonach: scenka rozmowy z wróżbitą oraz opowieść Włodka o telefonie Jurka, który wpadł w pętlę restartów, bez podawania marki. Brak jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Facebook": {
+  "id": 23,
+  "name": "Facebook",
+  "description": "Facebook jako temat i miejsce społeczności programu: grupa fanów, nabór na prowadzącego oraz żart o przycisku zaczep. Wygląda na ogólny temat, a nie jeden konkretny żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Memy": {
+  "id": 24,
+  "name": "Mem na dziś",
+  "description": "Cykl pokazywania memów w programie, zapowiadany jako poniedziałkowy, z przykładami takimi jak kot biegnący po tęczy czy metalowiec ćwiczący wokal.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #61 (2011-05-23), w którym zapowiedziano poniedziałkowy cykl i pokazano mem z kotem biegnącym po tęczy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Dzień Dobry TVN": {
+  "id": 25,
+  "name": "Dzień Dobry TVN",
+  "description": "Wątek żartów o TVN i jego prowadzących, na przykład o Marcinie Prokopie występującym w każdym programie stacji. Dowody nie pokazują wprost samego programu Dzień Dobry TVN.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #55 (2011-05-12), w komentarzu o oburzeniu górników po materiale TVN.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Marihuana": {
+  "id": 26,
+  "name": "Marihuana",
+  "description": "Powracający temat komentowania marihuany: postawa Donalda Tuska, serial, w którym mama z córką kupują trawę ze zniżką dla seniorów, oraz uwaga, że palenie marihuany jest postrzegane jako bardzo zła rzecz.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #24 (2011-03-28), w krótkim komentarzu o postawie Donalda Tuska wobec marihuany.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ukraina": {
+  "id": 27,
+  "name": "Ukraina i Szewczenko",
+  "description": "Wątek z czasu piłkarskiego turnieju w czerwcu 2012: komentarz do dwóch goli Szewczenki i jego kolizji po meczu oraz deklaracje kibicowania Ukrainie z wyobrażonymi taktykami ukraińskich piłkarzy.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #338 (2012-06-13), w komentarzu do dwóch goli Szewczenki i kolizji, jaką miał po meczu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Podcasty": {
+  "id": 28,
+  "name": "Podcasty",
+  "description": "Ogólny temat podcastów: prowadzący tłumaczą w radiu, czym jest podcast, a widz pisze, że puszcza córce rozmowy Karola na dobranoc. Brak jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Internet": {
+  "id": 29,
+  "name": "Internet",
+  "description": "Ogólny temat internetu, widoczny w pożegnalnym odcinku o internetowych czasach oraz w parodii rozmowy z dawnym kolegą z liceum. Wygląda na zwykły temat, a nie konkretny żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Radek Kotarski": {
+  "id": 30,
+  "name": "Radek Kotarski",
+  "description": "Radek Kotarski to znajomy prowadzących, do którego dzwonią w trakcie odcinka, żeby zapytać go o zdanie na omawiany temat. Odbiera telefon i odpowiada, a prowadzący słuchają jego domysłów.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #647 z 2013-08-20, w którym prowadzący dzwonią do Radka z pytaniem o przyczyny istnienia rury między Kazachstanem a Kirgistanem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Studia": {
+  "id": 31,
+  "name": "Studia",
+  "description": "Ogólny temat powracający w rozmowach: wybór kierunku, matura, sesja, wspólne mieszkanie na studiach i wspomnienia z akademików. Dowody nie pokazują jednego konkretnego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Bieganie i maraton": {
+  "id": 32,
+  "name": "Bieganie i maraton",
+  "description": "Luźny temat biegania pojawiający się przy okazji maratonów w Warszawie i lekcji WF-u. Dowody nie pokazują stałego, powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Śmierć i nieśmiertelność": {
+  "id": 33,
+  "name": "Śmierć i nieśmiertelność",
+  "description": "Ogólny temat przy okazji nieśmiertelności, wampirów i opowieści o przeżyciach po śmierci. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Wakacje": {
+  "id": 34,
+  "name": "Wakacje",
+  "description": "Ogólny temat wakacji: żarty o krótkiej serii wakacyjnej oraz wspomnienia o wyjazdach do kurortów z rodakami. Dowody nie wskazują jednego konkretnego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Gry i Nintendo Switch": {
+  "id": 35,
+  "name": "Gry i Nintendo Switch",
+  "description": "Ogólny temat grania: FIFA, Mortal Kombat, GTA 5 oraz gry towarzyskie. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Moda i ubrania": {
+  "id": 36,
+  "name": "Moda i ubrania",
+  "description": "Ogólny temat ubrań i mody, na przykład przewiewnych sukienek w upał czy niewygodnych, drogich szpilek. Dowody nie pokazują stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Dzieci": {
+  "id": 37,
+  "name": "Dzieci",
+  "description": "Ogólny temat dzieci, pojawiający się w wątkach o lansie wśród dzieciaków i o tym, co dzieci mogą, a dorośli nie. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Fryzura Karola": {
+  "id": 38,
+  "name": "Fryzura Karola",
+  "description": "Powracające żarty z wyglądu i stylu Karola: jego ubioru oraz włosów, także tych widocznych spod koszulki. Włodek zastrzega, że takiego stylu nie popiera.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #7 z 2011-03-04, w którym Włodek zaprzecza, że popiera sposób ubierania się Karola w podcaście.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Makłowicz": {
+  "id": 39,
+  "name": "Makłowicz",
+  "description": "Karol żartobliwie wciela się w Roberta Makłowicza, na przykład na zakończenie odcinka, i w tej roli zapowiada kolejny odcinek.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Spanie": {
+  "id": 40,
+  "name": "Spanie",
+  "description": "Ogólny temat snu: zaburzenia rytmu dnia przy sesji oraz mówienie przez sen. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Pieniądze i szczęście": {
+  "id": 41,
+  "name": "Pieniądze i szczęście",
+  "description": "Ogólny temat pieniędzy: żartobliwe odpowiedzi o tym, skąd pieniądze na program, oraz dyskusja, że pieniądze szczęścia nie dają. Dowody nie pokazują stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Pizza": {
+  "id": 42,
+  "name": "Pizza",
+  "description": "Pizza pojawia się okazjonalnie jako temat, na przykład przy uznaniu jej za warzywo w amerykańskich szkołach i przy ciekawostce o pierwszych zakupach w sieci. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Hotel Paradise": {
+  "id": 43,
+  "name": "Hotel Paradise",
+  "description": "Karol ogląda program Hotel Paradise, w którym single mieszkają w hotelu na Bali i tworzą pary, a finałowa gra decyduje o podziale pieniędzy. Prowadzący komentują też, jakie relacje damsko-męskie program pokazuje.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #1312 z 2020-10-13, w którym pojawia się krótka dygresja o programie i relacjach damsko-męskich.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Parkowanie": {
+  "id": 44,
+  "name": "Parkowanie",
+  "description": "Ogólny temat parkowania: zdjęcie z parkingu, o którym prowadzący się tłumaczą, oraz brak miejsc parkingowych na Służewcu. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Audiobooki i BookBeat": {
+  "id": 45,
+  "name": "Audiobooki Ciekawych Historii i BookBeat",
+  "description": "Włodek poleca w programie audiobooki z kanału Ciekawe Historie, m.in. część o przyjacielu młodego Hitlera i volume 4 o pierwszych dniach wojny w Ukrainie. Odcinki mają charakter polecajki, a aliasy wskazują też na reklamę BookBeat.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS 1618 (2021-12-15), w którym Włodek mówi o audiobookach kanału Ciekawe Historie i o tym, że kupił pierwszą i drugą część.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Bogactwo": {
+  "id": 46,
+  "name": "Bogactwo",
+  "description": "Dowody pokazują tylko luźne wzmianki: skecz o dietach poselskich i bogactwie posła oraz żarty o bohaterze z Mody na sukces. Nie widać jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Nauczyciele": {
+  "id": 47,
+  "name": "Nauczyciele",
+  "description": "Hasło zbiera różne rozmowy o szkole: ulubionych nauczycieli, niewidomego nauczyciela i pedagogów szkolnych. Są to oddzielne tematy bez wspólnego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Taksówkarze": {
+  "id": 48,
+  "name": "Taksówkarze",
+  "description": "Pojawiają się przy okazji różnych tematów: ciężkiej pracy taksówkarzy i badań o mózgach londyńskich taksówkarzy. Dowody nie pokazują stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Ryby i wędkowanie": {
+  "id": 49,
+  "name": "Ryby i wędkowanie",
+  "description": "Pojedyncze dygresje: spór o sens wędkowania i wspomnienia o łapaniu raków i ryb gołymi rękami. Nie tworzą powracającego wątku.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Okulary": {
+  "id": 50,
+  "name": "Okulary Włodka",
+  "description": "Prowadzący żartują z okularów Włodka. W jednym odcinku Włodek siedzi w okularach zerówkach i rzekomo ukrywa tożsamość po mandacie za przekroczenie prędkości.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #34 (2011-04-13), gdzie na początku odcinka prowadzący żartują z okularów.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Książka Lekko Stronniczych": {
+  "id": 51,
+  "name": "Książka Lekko Stronniczych",
+  "description": "Dowody nie mówią nic konkretnego o książce programu. Dotyczą Legimi i polecania książek, więc nie widać tu powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Piłka nożna i mistrzostwa": {
+  "id": 52,
+  "name": "Piłka nożna i mistrzostwa",
+  "description": "Ogólny temat sportowy: prezentacja Euro 2012 z Platinim i piosenka Koko Koko Euro Spoko. Są to osobne komentarze, bez stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Samoloty": {
+  "id": 53,
+  "name": "Samoloty",
+  "description": "Luźne tematy o lotach: klaskanie po lądowaniu i weterani lotów patrzący z pogardą na nowicjuszy. Nie tworzą jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kamery": {
+  "id": 54,
+  "name": "Kamery",
+  "description": "Dwa niezwiązane tematy: kamery rozpoznające zachowania w Bytomiu oraz zaklejanie kamerek w laptopie, tablecie i telefonie z powodu inwigilacji.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Nowe studio": {
+  "id": 55,
+  "name": "Nowe studio",
+  "description": "Wątek przeprowadzki do nowego studia. Najpierw towarzyszą mu hałasy remontowe i wiertarki, potem Włodek narzeka na wystrój i lampy, a Karol się z niego śmieje.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #576 (2013-05-13), gdzie prowadzący prezentują nowe studio przy dźwiękach wiertarek.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Koncerty": {
+  "id": 56,
+  "name": "Koncert w Barometrze",
+  "description": "Ogłoszenia koncertu w klubie Barometr w Warszawie. Wstęp kosztuje 10 zł, które trafiają na dom dziecka, a prowadzący żartują, że mówią o tym, bo im zapłacono.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #606 (2013-06-24), w którym ogłaszają koncert charytatywny w klubie Barometr.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lody": {
+  "id": 57,
+  "name": "Lody",
+  "description": "W dowodach pojawia się lodowiec i człowiek siedzący w lodowatej wodzie, a nie lody jako deser. Brak powracającego żartu o degustacji lodów.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Papież": {
+  "id": 58,
+  "name": "Papież",
+  "description": "Pojedyncze wzmianki o papieżu Franciszku: poparcie związków partnerskich w Argentynie i jego nauczanie ekologiczne. Bez stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Rodzice": {
+  "id": 59,
+  "name": "Rodzice",
+  "description": "Ogólny temat: scenka o trudnym zawodzie rodzica oraz rozmowa o rodzicach, którzy nie umieją odmówić dzieciom. Nie widać powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kamper": {
+  "id": 60,
+  "name": "Kamper",
+  "description": "Wątek wakacji i wyjazdów kamperem. Włodek pyta o plusy i minusy ChatGPT, a Karol opowiada o swoich wyprawach, m.in. o awarii i panu Andrzeju.",
+  "origin": "Odcinek 1959 (2023-04-06): Włodek pyta ChatGPT o plusy i minusy życia w kamperze, a Karol opowiada o zeszłorocznym wyjeździe z awarią i panem Andrzejem. W odcinku 2009 Karol opisuje krótką wyprawę kamperem odebranym pod Olsztynem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Książka Wykluczeni i Remigiusz Mróz": {
+  "id": 61,
+  "name": "Książka Wykluczeni i Remigiusz Mróz",
+  "description": "Dowody dotyczą wyłącznie własnej książki prowadzących z 2014 roku, o której żartują, że sprzedaż nie przekroczyła 10 sztuk i że dodają ją do papieru toaletowego. Nie ma w nich śladu Wykluczonych ani Remigiusza Mroza.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Kuba Wojewódzki": {
+  "id": 62,
+  "name": "Kuba Wojewódzki",
+  "description": "Powracające żarty o Kubie Wojewódzkim, m.in. o emisji programu w jego czasie antenowym w TVN oraz o nim samym w rozmowach o inteligencji.",
+  "origin": "Odcinek Zmiany (2011-04-01): prowadzący ogłaszają, że program będzie nadawany w TVN w czasie antenowym Kuby Wojewódzkiego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zmiana czasu": {
+  "id": 63,
+  "name": "Zmiana czasu",
+  "description": "Luźny temat, który wraca w różnych kontekstach: narzekanie na zmianę czasu i podróże w czasie. Nie ma jednego powracającego żartu.",
+  "origin": "Odcinek LS #23 (2011-03-28): prowadzący witają widzów, narzekając na wczorajszą zmianę czasu i jej wpływ na samopoczucie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Tłusty Czwartek": {
+  "id": 64,
+  "name": "Tłusty Czwartek",
+  "description": "Sezonowy temat pączków i Tłustego Czwartku, wspomniany przy okazji grupy na Facebooku. Dowody nie pokazują konkretnego powracającego żartu.",
+  "origin": "Odcinek LS #30 (2011-04-07): prowadzący przedstawiają grupę o pączkach i podkreślają świąteczny charakter Tłustego Czwartku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Prawo jazdy": {
+  "id": 65,
+  "name": "Prawo jazdy",
+  "description": "Ogólny temat egzaminów i przepisów dotyczących prawa jazdy, bez wyraźnego powracającego żartu.",
+  "origin": "Odcinek LS #97 (2011-07-11): prowadzący wspominają, za którym razem zdali, i porównują egzaminy w Krakowie, Tarnowie i Nowym Sączu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Porsche": {
+  "id": 66,
+  "name": "Porsche",
+  "description": "Żarty o typowym właścicielu Porsche i o zaglądaniu do cudzych aut. Wątek wraca też przy statystykach o kierowcach Porsche.",
+  "origin": "Odcinek LS #662 (2013-09-10): Karol przyznaje się do zaglądania przez szybę do cudzych aut, co prowadzi do żartów o typowym właścicielu Porsche.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jajka": {
+  "id": 67,
+  "name": "Jajka",
+  "description": "Poboczne tematy związane z jajkami: wybór jajek z chowu ekologicznego i spór o podstawki na jajka. Dowody nie wskazują jednego powracającego żartu.",
+  "origin": "Odcinek LS #927 (2014-09-16): Karol tłumaczy, dlaczego w kwestii jajek zawsze wybiera chów ekologiczny, powołując się na filmiki z hodowli.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Stanowski": {
+  "id": 68,
+  "name": "Krzysztof Stanowski i Robert Mazurek",
+  "description": "Wątek dziennikarzy Krzysztofa Stanowskiego i Roberta Mazurka. Prowadzący komentują aferę Najman kontra Stanowski oraz wspólny i osobny występ duetu na kanale sportowym.",
+  "origin": "Odcinek #1366 (2020-12-28): opis afery wokół propozycji walki Najmana ze Stanowskim w Częstochowie i oglądanie relacji, czy Stanowski się pojawił.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wspomnienia ze szkoły": {
+  "id": 69,
+  "name": "Wspomnienia ze szkoły",
+  "description": "Ogólne wspominki szkolne: spóźnienia, worki na obuwie, palenie za szkołą i podrywanie karteczkami. Nie ma jednego powracającego żartu.",
+  "origin": "Odcinek LS #108 (2011-07-27): wspomnienia o spóźnianiu się do szkoły, workach na obuwie, identyfikatorach i paleniu za szkołą.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Koniec świata": {
+  "id": 70,
+  "name": "Koniec świata",
+  "description": "Żarty o końcu świata i zagładzie, z motywem, że w takiej sytuacji potrzebny jest Bruce Willis. Wątek wraca przy przesunięciu daty końca świata i przy asteroidzie.",
+  "origin": "Odcinek LS #19 (2011-03-22): komentują przesunięcie końca świata, powołując się na urodziny, wesela, Harry'ego Pottera i Bruce'a Willisa.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wywiady": {
+  "id": 71,
+  "name": "Wywiady",
+  "description": "Ogólny temat wywiadów, w tym zapowiedzi i parodie. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Zwiastun z 2011-07-04: prowadzący zachęcają do obejrzenia wywiadu z Wielkim Demotywatorem i obiecują rozwiązanie zagadki gawrona i sekretarzyka.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Akcja charytatywna": {
+  "id": 72,
+  "name": "Akcja charytatywna",
+  "description": "Wątek zbiórki charytatywnej prowadzonej przez program w 2011 roku, zakończonej filmikiem podsumowującym. Zebrano cztery tysiące złotych oraz dary od sponsorów.",
+  "origin": "Odcinek LS #92 (2011-07-05): zapowiedź filmiku kończącego akcję i informacja, że zebrano cztery tysiące złotych oraz dary od sponsorów.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kawa": {
+  "id": 73,
+  "name": "Kawa",
+  "description": "Poboczne rozmowy o piciu kawy, od polskich domowych zwyczajów po kawę z sieciówek i spory o jej cenę. Dowody nie pokazują jednego żartu.",
+  "origin": "Odcinek LS #135 (2011-09-02): wymieniają polskie domowe zwyczaje, od zdejmowania butów po picie herbaty z koszyczkiem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Krzesła": {
+  "id": 74,
+  "name": "Krzesła",
+  "description": "Żart o krześle jako najlepszej szafie na świecie, czyli wieszaniu ubrań na krześle zamiast w szafie. Później pojawia się też temat płonącego krzesła w windzie akademika.",
+  "origin": "Odcinek LS #144 (2011-09-15): grupa na Facebooku na dziś o krześle jako najlepszej szafie, a prowadzący żartują o wieszaniu ubrań na krześle.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Woda": {
+  "id": 75,
+  "name": "Woda",
+  "description": "Żarty o wodzie: drogie marki jak Evian i Fiji oraz butelki wody dla jeża. Pada też pytanie, czy jeż może pić wodę z kranu.",
+  "origin": "Pierwsze wystąpienie w LS #315 (2012-05-11), w rozmowie o piciu tylko wody Evian i Fiji oraz o zakupach u warzywniaka.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Instagram": {
+  "id": 76,
+  "name": "Instagram",
+  "description": "Instagram wraca jako temat newsowy: promocja Rich Kids of Instagram Poland i obawy, że serwis sprzeda zdjęcia użytkowników po zmianie regulaminu. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #399 (2012-09-06), gdzie prowadzący promują Rich Kids of Instagram Poland.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Wesela": {
+  "id": 77,
+  "name": "Wesela",
+  "description": "Wątek ślubu i wesela: żarty o palcu Włodka i obrączce, zaręczynach oraz rady weselne (trzymać się jednego alkoholu, tańczyć). Karol pokazuje, jak zachowują się pijani goście.",
+  "origin": "Pierwsze wystąpienie w LS #587 (2013-05-28), w którym Włodek przytrzasnął palec drzwiami, a prowadzący żartują o implantach, obrączkach i weselu.",
+  "commonPhrase": true,
+  "private": true,
+  "drop": false
+ },
+ "Lotto i loterie": {
+  "id": 78,
+  "name": "Lotto i loterie",
+  "description": "Żarty o grze w Lotto, zwłaszcza o Adamie Małyszu w reklamie Lotto i obietnicach rozdawania wygranej fanom. Prowadzący pytają widzów, czy grają, czy wyrzucają pieniądze w błoto.",
+  "origin": "Pierwsze wystąpienie w LS #14 (2011-03-15), gdzie pytają, co stało się z Adamem Małyszem, który po skokach pojawił się w reklamie Lotto.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Bluzy charytatywne": {
+  "id": 79,
+  "name": "Bluzy charytatywne",
+  "description": "Wątek bluz Karola: bluza z kapturem z kodem QR zrobiona na cele charytatywne oraz pomarańczowa bluza Nike, którą Karol chwali za trwałość. Włodek żartuje, że to reklama.",
+  "origin": "Pierwsze wystąpienie w LS #447 (2012-11-13), gdzie Karol prezentuje bluzę z kapturem z kodem QR wyprodukowaną na cel charytatywny.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pociągi i PKP": {
+  "id": 80,
+  "name": "Pociągi i PKP",
+  "description": "Prowadzący komentują PKP i podróże pociągiem: wyprzedane podwójnie miejsca, skecz przy okienku oraz badanie o wybieraniu miejsc, po którym przyznają, że sami rozkładają bagaże na wolnych fotelach.",
+  "origin": "Pierwsze wystąpienie w LS #110 (2011-07-28), w segmencie o buncie w PKP: pociąg z Krakowa do Kołobrzegu i sprzedaż dwa razy więcej biletów niż miejsc.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sąsiedzi": {
+  "id": 81,
+  "name": "Sąsiedzi",
+  "description": "Wątek hałaśliwych sąsiadów: opowieści o bloku, w którym słychać każdy dźwięk zza ściany, i skecz z sąsiadem proszącym o ciszę rodziców Mikołaja, którzy bronią wolności dziecka.",
+  "origin": "Pierwsze wystąpienie w LS #126 (2011-08-19), w opowieściach o życiu w bloku z lat 70., gdzie słychać kłótnie sąsiadów w kuchni obok.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Chiny": {
+  "id": 82,
+  "name": "Chiny",
+  "description": "Chiny jako temat żartów: kopiowanie samochodów, sprzęt made in China, chińskie serwisy randkowe i nadwyżka mężczyzn. Prowadzący żartują też o podcaście na chiński rynek.",
+  "origin": "Pierwsze wystąpienie w LS #451 (2012-11-19), w rozmowie o chińskich kopiach samochodów, odcinku Top Gear i stadionie Dziesięciolecia.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Harry Potter": {
+  "id": 83,
+  "name": "Harry Potter",
+  "description": "Włodek nie oglądał Harry'ego Pottera i dopytuje, jak się gra w quidditcha i jaka jest tam waluta. W jednym odcinku przyznaje, że wreszcie zaczął go oglądać.",
+  "origin": "Pierwsze wystąpienie w LS #45 (2011-04-29), gdzie Włodek przyznaje, że wreszcie ogląda Harry'ego Pottera.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rowery": {
+  "id": 84,
+  "name": "Rowery",
+  "description": "Rowery wracają w newsach i żartach: skradziony rower podróżnika, krakowska legenda o giełdzie rowerowej pod halą Targową i drewniany rower zbudowany przez piętnastolatka. Dowody nie pokazują jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #61 (2011-05-23), w komentarzu do kradzieży roweru gościowi, który przejechał świat w akcji charytatywnej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Horoskopy": {
+  "id": 85,
+  "name": "Horoskopy",
+  "description": "Spór o wiarę w horoskopy i znaki zodiaku, a także parodie horoskopów w wykonaniu Włodka, pełne energii, czarnych kamieni i medytacji.",
+  "origin": "Pierwsze wystąpienie w LS #82 (2011-06-21), gdzie Karol nazywa wróżby pierdołami, a Włodek czyta parodię horoskopu dla Karola.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wrocław": {
+  "id": 86,
+  "name": "Wrocław",
+  "description": "Wrocław pojawia się we wspomnieniach ze spotkania z widzami (prezenty, podziękowania) oraz w newsie o badaniu szkoły wyższej z Wrocławia na temat emotikonów. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #151 (2011-09-26), w relacji ze spotkania we Wrocławiu, gdzie dostali m.in. Hello Kitty i prezent małżeński dla Karola i Karoliny.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Nowy Jork": {
+  "id": 87,
+  "name": "Nowy Jork",
+  "description": "Nowy Jork służy jako sceneria parodii: dowóz akcesoriów rowerem w nocy oraz relacja na żywo z sylwestra z przypadkowym amerykańskim przechodniem.",
+  "origin": "Pierwsze wystąpienie w LS #247 (2012-02-07), w parodii rozmowy z firmą dowożącą w Nowym Jorku rowerem prezerwatywy, pejcze i kajdanki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Podatki": {
+  "id": 88,
+  "name": "Podatki",
+  "description": "Komentarze o podatkach: wypowiedź ministra finansów o nowym progu podatkowym oraz żartobliwe tłumaczenie, że państwo też musi zarabiać, z radą założenia działalności gospodarczej. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #623 (2013-07-17), w komentarzu do wypowiedzi ministra finansów Jana Vincenta-Rostowskiego o nowym progu podatkowym.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Młodzieżowe słowo roku": {
+  "id": 89,
+  "name": "Młodzieżowe słowo roku",
+  "description": "Wątek młodzieżowego slangu: wspominanie słówek z dzieciństwa, porównywanie ich z obecnymi i dygresje o młodzieżowych słowach roku.",
+  "origin": "Pierwsze wystąpienie w LS #635 (2013-08-02), w odcinku o młodzieżowych słówkach, w którym wspominają slang z dzieciństwa.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kradzieże": {
+  "id": 90,
+  "name": "Kradzieże",
+  "description": "Hasło obejmuje dwa niepowiązane tematy: historię złodzieja z Olsztyna, który ukradł towary za 421,99 zł i przekroczył próg wykroczenia o 1,99 zł, oraz rozmowę o frustracji przedsiębiorców wobec podatków i urzędów. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #856 z 2014-06-09, gdzie omawiają olsztyńskiego złodzieja.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Spotify": {
+  "id": 91,
+  "name": "Spotify",
+  "description": "Temat pojawia się przy okazji sporu Taylor Swift ze Spotify, sprawdzania liczby odtworzeń własnego charytatywnego singla oraz wzmianki o Spotify na Androidzie TV. Dowody pokazują zwykłe tematy odcinków, bez stałego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #971 z 2014-11-17 o Taylor Swift i Spotify.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Bitcoin": {
+  "id": 92,
+  "name": "Bitcoin",
+  "description": "Bitcoin wraca jako temat rozmów o osobach, które go miały, i o tłumaczeniu blockchaina. Karol przyznaje, że nie nadaje się do inwestowania z powodu stresu. Dowody nie pokazują wyraźnego powracającego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek #1002 z 2019-08-06, gdzie rozmawiają o osobach, które miały bitcoina.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Remigiusz Mróz": {
+  "id": 93,
+  "name": "Remigiusz Mróz",
+  "description": "Żart o pisarzu Remigiuszu Mrozie, który rzekomo ogląda każdy odcinek. Prowadzący próbują się do niego dodzwonić, a w kolejnym odcinku wraca wątek jego książek.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek 1562 z 2021-09-28, z żartem o oglądaniu każdego odcinka przez Mroza i próbą telefonu do niego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Alfa Romeo": {
+  "id": 94,
+  "name": "Alfa Romeo Matiego",
+  "description": "Wątek miłości Matiego do Alfy Romeo i dyskusji o tym, dlaczego fani wierzą w duszę auta mimo ciągłych napraw. Karol żartuje o psującej się Alfie i kończy odcinek pozdrowieniami dla Mateusza.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek z 2025-05-20 poświęcony miłości do Alfy Romeo. Dowody nie podają, skąd wziął się sam żart.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Szkoła w Robczycach": {
+  "id": 95,
+  "name": "Szkoła w Robczycach",
+  "description": "Dowody nie zawierają żadnej wzmianki o Robczycach ani o idealnej szkole. Pokazują jedynie rozmowę o szkole wymagającej odtwarzania wiedzy zamiast myślenia oraz początek roku szkolnego.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Laptopy": {
+  "id": 96,
+  "name": "Laptopy",
+  "description": "Pojawiają się rozmowa o ludziach siedzących w galerii handlowej z laptopami oraz skecz o sprzedawcy laptopów z rzekomo oryginalnym Windowsem. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #111 z 2011-07-31 o ludziach z laptopami w galerii.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Urodziny Karola": {
+  "id": 97,
+  "name": "Urodziny Karola",
+  "description": "Włodek składa Karolowi życzenia z okazji trzydziestych trzecich urodzin. W 2020 roku omawiają zrzutkę na urodziny Karola założoną przez widza i wyliczają, ile wpłaciliby widzowie.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek #1052 z 2019-10-15, w dniu urodzin Karola. Dowody nie mówią nic więcej o źródle wątku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Pornografia": {
+  "id": 98,
+  "name": "Pornografia",
+  "description": "Hasło dotyczy tematów odcinków: wniosku stowarzyszeń do prokuratury o ściganie erotycznych treści oraz losowego faktu o najniższej oglądalności stron pornograficznych w Święto Dziękczynienia. Dowody nie pokazują stałego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #64 z 2011-05-25 o wniosku do prokuratury.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Mateusz Grzesiak i montażysta Mateusz": {
+  "id": 99,
+  "name": "Mateusz Grzesiak i montażysta Mateusz",
+  "description": "Dowody nie wspominają ani o Mateuszu Grzesiaku, ani o montażyście. Dotyczą wyłącznie żartobliwego omawiania odejścia Ojca Mateusza z serialu i Artura Żmijewskiego w reklamach banku.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Gdańsk": {
+  "id": 100,
+  "name": "Gdańsk",
+  "description": "Prowadzący żartują po powrocie z Gdańska, że przejechali całą Polskę i nie widzieli morza, a Gdańsk sam jest morzem. W innym odcinku Karol zbiera się do wyjazdu do Gdańska.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #166 z 2011-10-17, po powrocie z Gdańska. Dowody nie podają, skąd wziął się sam wątek.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Tinder": {
+  "id": 101,
+  "name": "Tinder",
+  "description": "Tinder pojawia się jako temat: najpierw opis działania aplikacji do znajdowania osób w okolicy, potem opowieść o dziewczynie, której wiadomości zniknęły z obu urządzeń. Dowody nie pokazują powracającego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #876 z 2014-07-07, gdzie opisują działanie aplikacji.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Karta Zen": {
+  "id": 102,
+  "name": "Karta Zen",
+  "description": "Powracające reklamy karty i aplikacji Zen w odcinkach. Prowadzący wymieniają korzyści, takie jak przedłużona gwarancja, zwroty części płatności i pomoc w sporach ze sprzedawcami, oraz podają kod promocyjny dla widzów.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek #1343 z 2020-11-25, w dniu światowej premiery nowej karty i aplikacji Zen.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Burgery": {
+  "id": 103,
+  "name": "Burgery",
+  "description": "Dowody pokazują dwa osobne tematy: wykrycie DNA koni i świni w mrożonych burgerach z brytyjskich sieci oraz hamburgera kupionego w 1999 roku, który po latach nadal wygląda jak świeży. Nie widać jednego powracającego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #494 z 2013-01-17 o koninie w mrożonych burgerach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Samotność": {
+  "id": 104,
+  "name": "Samotność",
+  "description": "Pojawiają się żarty o fanpage'ach w stylu \"Jestem sam, ale daję sobie radę\" oraz rozmowa o samotnych nastolatkach szczerze wyznających myśli anonimowym ludziom w sieci. Dowody nie pokazują stałego żartu.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #540 z 2013-03-22 o stronach o samotności.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Przeprosiny": {
+  "id": 105,
+  "name": "Przeprosiny",
+  "description": "Włodek przeprasza Karola lub widzów, zwykle po niewybrednym żarcie. Przeprosiny pojawiają się jako krótki wtręt, na przykład przed powrotem do programu albo na zakończenie odcinka.",
+  "origin": "W odcinku LS #121 (2011) Włodek przeprasza Karola i widzów za wyrządzone szkody i przykrości, żeby Karol wrócił do prowadzenia programu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Ceny paliw": {
+  "id": 106,
+  "name": "Ceny paliw",
+  "description": "Przy okazji newsów o drożejącej benzynie prowadzący wracają do tematu cen paliw i dygresji o dawnych tanich czasach. Dowody nie pokazują stałego żartu, tylko luźne nawiązania do tematu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Pasażerowie samolotów": {
+  "id": 107,
+  "name": "Pasażerowie samolotów",
+  "description": "Hasło obejmuje newsy o pasażerach, na przykład o mężczyźnie, którego współpasażerowie powstrzymali przed otwarciem drzwi awaryjnych. Dowody nie pokazują powracającego żartu, a jeden z fragmentów dotyczy raczej pasażerów taksówki.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Billboardy": {
+  "id": 108,
+  "name": "Billboardy",
+  "description": "Prowadzący komentują newsy o reklamach wielkoformatowych: plany Kancelarii Prezydenta, by ograniczyć szpecące krajobraz reklamy, i zniknięcie billboardów w Pradze. To zwykły temat newsowy, a nie stały żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Montażyści": {
+  "id": 109,
+  "name": "Montażyści",
+  "description": "Wątek o tym, kto montuje który odcinek programu. Prowadzący podają podział na dni tygodnia (poniedziałki Kacper, wtorki Radek, środy Ola) i żartują z pomyłek, na przykład gdy Włodek pomylił, kto montuje dany odcinek.",
+  "origin": "W odcinku z 10 maja 2021 prowadzący wspominają, że widzowie na grupie proponowali podpisywanie montażystów, po czym dziękują im i podają, kto montuje w jakie dni.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rich Kids of Instagram": {
+  "id": 110,
+  "name": "Rich Kids of Instagram",
+  "description": "Prowadzący polecają stronę ze zdjęciami bogatych dzieciaków z Instagramu i śmieją się z ich fotografii. Dodają żartobliwy adres mailowy, na który bogate dzieciaki mogą pisać do programu.",
+  "origin": "W odcinku LS #397 (2012) prowadzący polecają stronę Rich Kids of Instagram i komentują jej zdjęcia, a w następnym tygodniu podają żartobliwy adres mailowy dla bogatych dzieciaków.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Obama": {
+  "id": 111,
+  "name": "Obama",
+  "description": "Barack Obama pojawia się w newsach i porównaniach, na przykład w prezencie od Tuska (iPad i kolekcjonerski Wiedźmin 2) oraz w rozmowie o oczekiwaniach wobec prezydentów. Dowody nie wskazują powracającego żartu, tylko wzmianki o osobie.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Ola od montażu": {
+  "id": 112,
+  "name": "Ola od montażu",
+  "description": "Prowadzący pozdrawiają Olę, a według podziału z 2021 roku Ola montuje odcinki w środy. Fragment z 2014 roku to prawdopodobnie fałszywe trafienie (w transkrypcji mowa o oliwie).",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Matura z matematyki": {
+  "id": 113,
+  "name": "Matura z matematyki",
+  "description": "W okresie matur prowadzący pytają widzów o wyniki z matmy i wspominają, że ich własna matura odbyła się bez obowiązkowej matematyki (pierwszy rocznik nowej matury). Komentują też, że dziś matma jest obowiązkowa.",
+  "origin": "W odcinku LS #49 (2011), w dniu matury z matematyki, prowadzący pytają widzów, jak poszła matma, i wspominają własny wybór poziomu na maturze.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Allegro": {
+  "id": 114,
+  "name": "Allegro",
+  "description": "Prowadzący wracają do oszustw i podróbek na Allegro: ostrzegają przed fałszywymi mailami z innym numerem konta i robią skecz o sprzedawcy słuchawek. To powtarzający się temat newsowy i skeczowy, a nie jeden konkretny żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Mark Zuckerberg": {
+  "id": 115,
+  "name": "Mark Zuckerberg",
+  "description": "Zuckerberg pojawia się w newsie o mężczyźnie, który zmienił imię i nazwisko na Mark Zuckerberg i sprzedawał lajki, oraz w skeczu o jego wizycie w Polsce z ministrem Boniem. Dowody pokazują dwie osobne wzmianki, bez wspólnego stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Coca-Cola": {
+  "id": 116,
+  "name": "Coca-Cola",
+  "description": "Coca-Cola pojawia się jako temat ciekawostek (zielony kolor, kokaina do 1903 roku, nieudana zmiana receptury) oraz jako nowy sponsor programu z przezroczystą colą, która wygląda jak woda. Dowody nie pokazują stałego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Dentysta": {
+  "id": 117,
+  "name": "Dentysta",
+  "description": "Dentysta pojawia się w luźnych wtrętach: news o liczbie stomatologów w Polsce i paragon z wczorajszej wizyty u dentysty. Dowody nie pokazują powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kanye West": {
+  "id": 118,
+  "name": "Kanye West",
+  "description": "Kanye West pojawia się jako rekomendacja płyty Yeezus na koniec odcinka oraz w rozmowie o modzie i trendach w wywiadzie z Gargamelem. Dowody to pojedyncze wzmianki bez wspólnego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Telewizor Pioneer Kuro": {
+  "id": 119,
+  "name": "Telewizor Pioneer Kuro",
+  "description": "Wątek o referencyjnych telewizorach plazmowych Pioneer Kuro. W 2021 roku prowadzący czytają list widzki o mężu zachwyconym kontrastem telewizora, a w 2024 Włodek rozważa zakup telewizora do biura i rozmowa schodzi na plazmy, poziom czerni i jego własnego Pioneera.",
+  "origin": "W odcinku LS 1569 (2021) prowadzący czytają list widzki o mężu zachwyconym telewizorem referencyjnym i dopytują o sprzęt.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Azbest": {
+  "id": 120,
+  "name": "Azbest",
+  "description": "Powracający wątek sporu o to, czy azbest jest szkodliwy, i żartobliwe pytania do widzów, czy chcą jego powrotu. Prowadzący przekonują, że groźny jest głównie pył z uszkodzonych płytek.",
+  "origin": "Pierwsze wystąpienie w odcinku z 20 maja 2024, gdzie prowadzący spierali się o rakotwórczość azbestu, a przerywał im hałas wiercenia.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pandemia": {
+  "id": 121,
+  "name": "Pandemia",
+  "description": "Ogólny temat życia w czasie pandemii: procedury po odbiór paczki z maseczką i rękawiczkami oraz drobne irytacje izolacji. Dowody nie wskazują na jeden powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku z 23 marca 2020, gdzie opisano wychodzenie po paczkę z maseczką, rękawiczkami i zmianą ubrań.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Inflacja": {
+  "id": 122,
+  "name": "Inflacja",
+  "description": "Zwykły temat rozmów o pieniądzach: wydatki rosną razem z zarobkami, a inflacja zmienia wartość świadczenia 500 plus. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku z 22 lipca 2016 (rozmowa o oszczędzaniu z Michałem Szafrańskim), gdzie mowa o rosnących wydatkach przy wyższych zarobkach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Piractwo": {
+  "id": 123,
+  "name": "Piractwo i Chomikuj",
+  "description": "Wątek wspomnień o internetowym piractwie: torrenty, Kazaa, eMule, nagrywanie płyt. Prowadzący wyliczają dawne serwisy i bronią Chomikuj.pl jako zwykłej usługi udostępniania miejsca w chmurze.",
+  "origin": "Pierwsze wystąpienie w odcinku z 20 listopada 2012, gdzie wyliczali nazwy piractwa internetowego (Zatoka Piratów, Kazaa, eMule, Chomikuj).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Google Maps": {
+  "id": 124,
+  "name": "Google Maps",
+  "description": "Temat newsowy wracający przy okazji funkcji i błędów Map Google, np. planów wnętrz budynków oraz nawigacji kierującej do zawracania w niedozwolonym miejscu. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku z 29 listopada 2012, gdzie omawiano nową funkcję pokazującą wnętrza budynków.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Chorwacja i kamper": {
+  "id": 125,
+  "name": "Chorwacja i kamper",
+  "description": "Wątek wakacyjnych wyjazdów do Chorwacji. Dowody mówią tylko o tym, że jeden z prowadzących jedzie na wakacje do Chorwacji, o kamperze nie ma w nich nic.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Opera": {
+  "id": 126,
+  "name": "Opera",
+  "description": "Wątek opery wracający w żartach: filmik od widzów pracujących w operze, widz śpiewający operowym głosem oraz żarty o Operze Narodowej i talent show.",
+  "origin": "Pierwsze wystąpienie w odcinku z 2 marca 2020, gdzie widzowie pracujący w operze przysłali mailem filmik.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pianino": {
+  "id": 127,
+  "name": "Pianino",
+  "description": "Żart o Włodku jako pianiście: miałby pracować w kawiarni o śmierci, grać Marsz Pogrzebowy przy podświetlonym pianinie, a także kupić własną knajpkę w Krakowie.",
+  "origin": "Pierwsze wystąpienie w odcinku z 12 marca 2013 (\"Śmierć\"), gdzie żartowali o zatrudnieniu Włodka jako pianisty w kawiarni śmierci.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Andrzej Duda i prezydent": {
+  "id": 128,
+  "name": "Andrzej Duda i prezydent",
+  "description": "Wątek wyborów prezydenckich w żartach: parodia kampanii Włodka jako Dymitra Samozwańca oraz hrabia Potocki startujący jako prezydent RP na uchodźstwie. Dowody nie zawierają żartu o samym Andrzeju Dudzie.",
+  "origin": "Pierwsze wystąpienie w odcinku z 26 września 2011, gdzie Włodek ogłosił parodię kampanii wyborczej jako Dymitr Samozwaniec.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Depresja": {
+  "id": 129,
+  "name": "Depresja",
+  "description": "Ogólny temat pojawiający się przy okazji artykułów: poradnik rozpoznawania depresji z Interii oraz praca po 11 godzin dziennie zwiększająca ryzyko. Prowadzący komentują to z dystansem.",
+  "origin": "Pierwsze wystąpienie w odcinku z 11 października 2011, gdzie krytykowali artykuł Interii o rozpoznawaniu depresji.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Małżeństwo": {
+  "id": 130,
+  "name": "Małżeństwo",
+  "description": "Ogólny temat żartów o małżeństwie, monogamii i teściowych. Dowody nie wskazują na stały powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku z 31 sierpnia 2011, gdzie przy okazji wątku o wodzie żartowali o kryzysie, związkach w Niemczech i teściowych.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Zima i śnieg": {
+  "id": 131,
+  "name": "Zima i śnieg",
+  "description": "Sezonowy temat: mity o zimie (dmuchanie w zmarznięte dłonie, odpalanie auta kilka razy dziennie) i żarty o odśnieżaniu samochodu.",
+  "origin": "Pierwsze wystąpienie w odcinku z 8 lutego 2012, gdzie obalali mity związane z zimą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Prywatność": {
+  "id": 132,
+  "name": "Prywatność",
+  "description": "Temat prywatności w sieci i w domu, głównie przy okazji monitoringu i domowych kamer. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku z 21 stycznia 2014, gdzie pytali, czy takie monitorowanie narusza prywatność i napędza konsumpcjonizm.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Wolność": {
+  "id": 133,
+  "name": "Wolność",
+  "description": "Ogólny temat wolności wyboru, np. Włodek jako lewicowy liberał broniący prawa ludzi do decydowania, czy chcą pracować, oraz rozmowa o granicach wolności w życiu codziennym.",
+  "origin": "Pierwsze wystąpienie w odcinku z 19 września 2013 o zakazie handlu w Krakowie, gdzie Włodek przedstawił się jako lewicowy liberał.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Prawa autorskie": {
+  "id": 134,
+  "name": "Prawa autorskie",
+  "description": "Temat praw autorskich w internecie: copyright trolling (pisma żądające 550 zł za rzekome nielegalne ściąganie) oraz problemy, jakie internet przyniósł prasie, muzyce i filmom.",
+  "origin": "Pierwsze wystąpienie w odcinku z 11 lipca 2014, gdzie omawiali copyright trolling i radzili nie płacić.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Choroba Włodka": {
+  "id": 135,
+  "name": "Choroba Włodka",
+  "description": "Wątek żartów o chorobach prowadzących, głównie o COVID-19. W odcinku 1451 prowadzący dopytują chorego kolegę o samopoczucie i żartują, kto przejąłby kanał.",
+  "origin": "Najwcześniejsze dowody (kwiecień 2020, odcinek #1186) dotyczą danych o COVID-19 w powiecie bocheńskim. Choroba jednego z prowadzących pojawia się w odcinku #1451 z 26.04.2021.",
+  "commonPhrase": false,
+  "private": true,
+  "drop": false
+ },
+ "Wiadomości lekko stronnicze": {
+  "id": 136,
+  "name": "Wiadomości lekko stronnicze",
+  "description": "Parodia serwisu informacyjnego, w której prowadzący udają prezenterów wiadomości i podają \"fakty\". W jednym z odcinków program zapowiadany jest jako emitowany w TVP1 po Piotrze Kraśce.",
+  "origin": "Odcinek LS #105 z 21.07.2011, w którym prowadzący parodiują wydanie \"Lekko stronnicze 24\" i zaczynają od faktów z gazetki.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Tygodnik Powszechny": {
+  "id": 137,
+  "name": "Podsumowanie roku",
+  "description": "Odcinki podsumowujące rok działalności programu, z dziękowaniem widzom i wspominaniem minionych miesięcy. Dowody nie zawierają nic o Tygodniku Powszechnym, więc to raczej format odcinka niż konkretny żart.",
+  "origin": "Odcinek LS #220 z 30.12.2011, w którym prowadzący zapowiadają odcinek podsumowujący rok 2011.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Psy": {
+  "id": 138,
+  "name": "Psy",
+  "description": "Luźne wzmianki o psach: szczekanie psów sąsiadów podczas nagrywania oraz ostrzeżenie przed kupowaniem chorych psów od nielegalnych sprzedawców na Krupówkach. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Odcinek LS #40 z 21.04.2011, w którym prowadzący obawiają się, że krzyk wywoła szczekanie psów mieszkających pod nimi.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Chleb": {
+  "id": 139,
+  "name": "Chleb",
+  "description": "Chleb pojawia się jako przykład w rozmowach: Włodek opowiada o chlebie z masłem przypominającym dzieciństwo u babci, a później używa taniego chleba, by tłumaczyć, dlaczego sama cena nie powinna regulować rynku.",
+  "origin": "Odcinek LS #54 z 12.05.2011, w którym Włodek opowiada o kupionym chlebie pasterskim z masłem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Ferrari": {
+  "id": 140,
+  "name": "Ferrari",
+  "description": "Wątek ze świata aut i celebrytów. Najpierw Wojewódzki kupuje Ferrari, później DJ przerabia swoje Ferrari w stylu Nyan Cata, nazywa je Purrari i dostaje pismo od prawników producenta.",
+  "origin": "Odcinek LS #119 z 10.08.2011, w którym prowadzący omawiają Ferrari kupione przez Wojewódzkiego po kontrakcie reklamowym.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mercedes": {
+  "id": 141,
+  "name": "Mercedes",
+  "description": "Mercedes pojawia się przy okazji różnych newsów: czternastolatek z bioniczną protezą, kandydatka, która porysowała Mercedesa, oraz porównanie z Lexusem LS. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Odcinek LS #124 z 17.08.2011, w którym omawiają chłopca piszącego do szefa Mercedesa w sprawie bionicznej ręki.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Lexus": {
+  "id": 142,
+  "name": "Lexus",
+  "description": "Wątek Lexusa: historia z salonem Lexusa i naprawą auta z OC sprawcy oraz Lexus LS 460 z 2007 roku, którym pochwaliła się para widzów, porównywany przez prowadzących z Mercedesem klasy S.",
+  "origin": "Odcinek #1280 z 28.08.2020, w którym pojawia się historia z salonem Lexusa i OC sprawcy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Włodek Markowicz jako temat": {
+  "id": 143,
+  "name": "Włodek Markowicz jako temat",
+  "description": "Prowadzący robią żarty z postaci Włodka. Pojawia się skecz z nerwowym posłem Markowiczem oraz żartobliwa opowieść Karola o Włodku jako szarmanckim uwodzicielu i zarazem potworze.",
+  "origin": "Odcinek LS #156 z 03.10.2011, ze skeczem, w którym poseł Markowicz denerwuje się pytaniem o obniżenie pensji.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Urodziny Włodka": {
+  "id": 144,
+  "name": "Urodziny Włodka",
+  "description": "Dowody są niespójne: w 2011 prowadzący wspominają, że urodziny Włodka się zbliżają, a w 2020 oglądają fragmenty cudzego przyjęcia urodzinowego. Nie widać stałego powracającego żartu.",
+  "origin": "Odcinek LS #72 z 07.06.2011, w którym wspominają, że urodziny Włodka zbliżają się wielkimi krokami.",
+  "commonPhrase": false,
+  "private": true,
+  "drop": true
+ },
+ "Blog Forum Gdańsk": {
+  "id": 145,
+  "name": "Blog Forum Gdańsk",
+  "description": "Wątek dorocznej imprezy blogerów w Gdańsku. Prowadzący wspominają wyjazd, mówią o pieniądzach w blogosferze i o dawnej wojnie blogera z dziennikarzem.",
+  "origin": "Odcinek LS #220 z 30.12.2011, w którym w podsumowaniu roku wspominają wyjazd do Gdańska i zapowiadają konkurs na tablet.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Marynarka Włodka": {
+  "id": 146,
+  "name": "Marynarka Włodka",
+  "description": "Żart o tym, że Włodek w marynarce wygląda bardziej wiarygodnie. Włodek nosi ją dla powagi, a Karol zapowiada planszę montażową.",
+  "origin": "Odcinek LS #716 z 25.11.2013, w którym na koniec komentują, że w marynarce Włodek wygląda wiarygodniej.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Konkurs na iPada": {
+  "id": 147,
+  "name": "Konkurs na iPada",
+  "description": "Zapowiedzi konkursu z nagrodą iPad (Air) ogłaszanego w odcinkach z listopada 2013, w tym piątkowym odcinku \"dwa w jednym\" z pytaniami konkursowymi.",
+  "origin": "Odcinek LS #716 z 25.11.2013, w którym zapowiadają piątkowy konkurs z iPadem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "500. odcinek": {
+  "id": 148,
+  "name": "500. odcinek",
+  "description": "Wątek przygotowań do jubileuszowego 500. odcinka. Prowadzący planują gwiazdy i muzyków oraz proszą widzów o pomysły.",
+  "origin": "Odcinek LS #411 z 24.09.2012, w którym planują gwiazdy i muzyków na jubileuszowy odcinek.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mars": {
+  "id": 149,
+  "name": "Mars",
+  "description": "Mars pojawia się w newsach: sonda z matrycą o dwóch megapikselach oraz holenderski plan wysłania człowieka na Marsa bez powrotu, przy czym Włodek żartuje, że poleciałby, ale bez Karola.",
+  "origin": "Odcinek LS #380 z 10.08.2012, w którym rozmawiają o niskiej rozdzielczości kamery sondy na Marsie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Dinozaury": {
+  "id": 150,
+  "name": "Dinozaury",
+  "description": "Powracający temat newsów o dinozaurach i ich klonowaniu. Prowadzący komentują doniesienia z rozbawieniem i sceptycyzmem, a Karol w jednym z odcinków nie wierzy w rzekomo sklonowanego apatozaura.",
+  "origin": "Pierwsze wystąpienie w odcinku #214 (2011-12-22), w którym biolodzy próbują zrobić z kurczaka dinozaura, a prowadzący zastanawiają się, po co.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Japonia": {
+  "id": 151,
+  "name": "Japonia",
+  "description": "Japonia pojawia się jako temat ciekawostek: hikikomori i japoński kolektywizm oraz badania o osobowości zależnej od języka. Dowody nie wskazują na konkretny powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku #150 (2011-09-23), w którym prowadzący wyjaśniają zjawisko hikikomori.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Indie": {
+  "id": 152,
+  "name": "Indie",
+  "description": "Indie przewijają się jako źródło pojedynczych anegdot: koszulka klubu krykietowego od sponsora i torebki z radioaktywnym kobaltem. Dowody nie wskazują na jeden powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku #162 (2011-10-11), w którym Karol chwali się koszulką klubu krykietowego z Indii od sponsora.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Trzaskowski": {
+  "id": 153,
+  "name": "Rafał Trzaskowski",
+  "description": "Prezydent Warszawy jest częstym obiektem żartów prowadzących. Wracają wątki jego zachowania przy awarii oczyszczalni Czajka oraz słynnego wpisu o nauce u Bronisława Geremka.",
+  "origin": "Pierwsze wystąpienie w odcinku 1413 (2021-03-03), w którym żartują o awarii Czajki i o tym, czym powinien zajmować się prezydent Warszawy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "ChatGPT": {
+  "id": 154,
+  "name": "ChatGPT",
+  "description": "Prowadzący regularnie wracają do ChatGPT: testują chatbota, pytają go o własny kanał i zachwycają się tym, że pamięta poprzednie odpowiedzi. Włodek poświęcił mu cały odcinek z ciekawostkami.",
+  "origin": "Pierwsze wystąpienie w odcinku 1884 (2022-12-22), w którym prowadzący testują chatbota i chwalą jego pamiętanie poprzednich odpowiedzi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Oscary": {
+  "id": 155,
+  "name": "Oscary",
+  "description": "Temat rozdań i nominacji do Oscarów, w tym nominacji Agnieszki Holland i braku nominacji dla Ryana Goslinga. Pojawia się też żart o polskich Oskarach ludowych oskarżanych o plagiat. Dowody nie wskazują na powracający żart poza samym tematem.",
+  "origin": "Pierwsze wystąpienie w odcinku #238 (2012-01-25), w którym omawiają nominacje i pytają, dlaczego Ryan Gosling ich nie dostał.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Igrzyska olimpijskie": {
+  "id": 156,
+  "name": "Igrzyska olimpijskie",
+  "description": "Olimpiada pojawia się jako luźny temat: wspomnienie starej gry komputerowej z bieganiem i zgadywanie liczby polskich reprezentantów oraz zwycięzcy klasyfikacji medalowej. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku #246 (2012-02-06), w którym wspominają starą grę Olympic Games i śmieją się z teorii o złym bieganiu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Fast foody": {
+  "id": 157,
+  "name": "Fast foody",
+  "description": "Temat badań o wpływie fast foodów i genów na złe nawyki oraz mutacje u nicieni. Dowody nie wskazują na jeden powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku #254 (2012-02-16), w którym komentują doniesienia o genach odpowiedzialnych za złe nawyki i żartują o Big Macu bez ogórka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Pytanie na śniadanie": {
+  "id": 158,
+  "name": "Pytanie na śniadanie",
+  "description": "Prowadzący żartują, że nie zostali prezenterami programu, bo przerywają sobie nawzajem. Wątek wraca w formie skeczu-parodii z profesorem i prezenterami kłócącymi się o marihuanę i abonament.",
+  "origin": "Pierwsze wystąpienie w odcinku #262 (2012-02-28), w którym żartują o castingach do Pytania na śniadanie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "TikTok": {
+  "id": 159,
+  "name": "TikTok",
+  "description": "Prowadzący opisują aplikację do krótkich filmików i dyskutują, czy komuś szkodzi. Później na prośbę widzów robią odcinek z oglądaniem zapisanych ulubionych TikToków Włodka.",
+  "origin": "Pierwsze wystąpienie w odcinku #1261 (2020-08-03), w którym opisują, czym jest TikTok, i omawiają próby jego zablokowania.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lego": {
+  "id": 160,
+  "name": "Lego",
+  "description": "Wątek klocków Lego: widz przysyła link do swojej serii na YouTube, w której prowadzący występują jako figurki. W parodii talk-show obaj żartują o układaniu klocków.",
+  "origin": "Pierwsze wystąpienie w odcinku #1181 (2020-04-13), w którym czytają list fana Lego z linkiem do serii z prowadzącymi jako figurkami.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Szczepionki": {
+  "id": 161,
+  "name": "Szczepionki",
+  "description": "Temat szczepień na koronawirusa: żarty z zapowiedzi Edyty Górniak o wyprowadzce w razie obowiązkowych szczepionek oraz rozmowa o celebrytach szczepiących się poza kolejnością. Dowody nie wskazują na jeden powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku #1341 (2020-11-23), w którym żartują z zapowiedzi Edyty Górniak dotyczącej szczepionek.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Igor": {
+  "id": 162,
+  "name": "Igor",
+  "description": "Wątek imienia Igor i osoby o tym imieniu, o której prowadzący mówią w kolejnych odcinkach. Dowody są skąpe i nie wyjaśniają, na czym dokładnie polega żart.",
+  "origin": "Pierwsze wystąpienie w odcinku 1444 (2021-04-15), w którym rozmawiają o mailu od Franciszka i o pochodzeniu imienia Igor.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wielki Post": {
+  "id": 163,
+  "name": "Wielki Post",
+  "description": "Temat postu i postanowień wielkopostnych, w tym artykuł o tym, jak młodzi ludzie chcą pościć. Dowody nie wskazują na powracający żart.",
+  "origin": "Pierwsze wystąpienie w odcinku #750 (2014-01-10), w którym pojawia się wątek poważnych tematów. Odcinek poświęcony Wielkiemu Postowi to #790 (2014-03-07).",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Lech Wałęsa": {
+  "id": 164,
+  "name": "Lech Wałęsa",
+  "description": "Prowadzący żartują z Lecha Wałęsy, między innymi z mówienia o sobie w trzeciej osobie w wywiadach. Dowody dotyczą głównie jednego odcinka.",
+  "origin": "Pierwsze wystąpienie w odcinku #1311 (2020-10-12) wskazane w dowodach. Treść wątku Wałęsy widoczna jest dopiero w odcinku 1425 (2021-03-19), w którym żartują z jego mówienia o sobie w trzeciej osobie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dawid Myśliwiec": {
+  "id": 165,
+  "name": "Dawid Myśliwiec",
+  "description": "Znajomy prowadzących z kanału \"Uwaga Naukowy Bełkot\", zapraszany, by poprawiał ich naukowe pomyłki. W odcinku o wodorze tłumaczył m.in. fuzję, spalanie wodoru i ogniwa paliwowe.",
+  "origin": "Odcinek #1315 z 16 października 2020: prowadzący zaprosili go, bo ich zdaniem za każdym razem, gdy poruszali tematy naukowe, wpadali na jakiegoś byka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Toalety": {
+  "id": 166,
+  "name": "Toalety",
+  "description": "Pojawiające się w różnych odcinkach żarty toaletowe: patent na toaletę pochyloną pod kątem 13 stopni oraz opowieść Karola o odgłosach z kempingowej toalety. Dowody nie pokazują jednego powracającego żartu, tylko luźny motyw tematyczny.",
+  "origin": "Odcinek #1104 z 26 grudnia 2019, w którym omawiali wynalazek pochylonej toalety, na której nie da się długo siedzieć.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Złość": {
+  "id": 167,
+  "name": "Złość",
+  "description": "Ogólny temat emocji. W jednym odcinku pytają, czy nauczyciele karzą klasę w przypływie złości, w innym mówią, że uświadomienie sobie wzburzenia pomaga je opanować.",
+  "origin": "Odcinek #1118 z 15 stycznia 2020, pytanie widza o nauczycielkę języka polskiego, która wystawiła oceny w przypływie złości.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Sukces": {
+  "id": 168,
+  "name": "Sukces",
+  "description": "Rozważania o tym, czym jest sukces: że projekt trzeba robić dla przyjemności, a nie po to, by podbić świat, oraz czy sukces mierzy się szczęściem, czy uznaniem innych. Dowody pokazują ogólny temat rozmów, nie konkretny żart.",
+  "origin": "Wywiad z Wielkim Demotywatorem z 12 lipca 2011, gdzie padła myśl, że super projektów nie robi się z założeniem podboju całego kraju.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Wiara i przepowiednie": {
+  "id": 169,
+  "name": "Wiara i przepowiednie",
+  "description": "Wątek sceptycznego podejścia do przepowiedni i końca świata. W 2020 tłumaczą, że ludzie wierzą w nie, bo zapamiętują trafienia i odrzucają pomyłki (przy okazji przepowiedni Jackowskiego).",
+  "origin": "Odcinek #61 z 23 maja 2011, gdzie wspominali przepowiednię o zawaleniu się Rzymu i końcu świata, który nie nastąpił.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Celebryci": {
+  "id": 170,
+  "name": "Celebryci",
+  "description": "Luźny temat sławy. W jednym odcinku Włodek zgaduje, kim jest Tatjana Okupnik, w innym uznają, że celebryta to po prostu ktoś znany, a nawet producent jelit może nim być.",
+  "origin": "Odcinek #398 z 5 września 2012, quiz z celebrytami na początku odcinka.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Muzyka dawniej i dziś": {
+  "id": 171,
+  "name": "Muzyka dawniej i dziś",
+  "description": "Powracające pytanie, czy dawna muzyka była lepsza. W 2011 chodziło o grupę na Facebooku z chęcią urodzenia się w latach 70., w 2019 o to, czy lata 80. i 90. dały bardziej niewinną muzykę.",
+  "origin": "Odcinek #118 z 10 sierpnia 2011, grupa na Facebooku o urodzeniu się w latach 70., żeby przeżyć powstawanie dobrej muzyki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Mechanik": {
+  "id": 172,
+  "name": "Mechanik",
+  "description": "Dwa odrębne motywy związane z mechanikami: identyfikator z Dnia mechanika pokazany na początku odcinka oraz skecz o rachunku z absurdalnymi pozycjami (alternator, katalizator, defibrylator).",
+  "origin": "Odcinek #70 z 3 czerwca 2011, w którym prowadzący pokazali identyfikator z Dnia mechanika.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kurczak": {
+  "id": 173,
+  "name": "Kurczak",
+  "description": "Kurczak pojawia się jako temat w różnych odcinkach: kłótnia o nazwę pasztetu z kurczakiem oraz sprawa hurtownika, który sprzedał 40 ton filetów nasączonych wodą. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Odcinek #293 z 11 kwietnia 2012, spór o to, czy pasztet nazywa się \"z kurczaka\", czy \"z kurczakiem\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Śmieci": {
+  "id": 174,
+  "name": "Śmieci",
+  "description": "Ogólny temat odpadów w różnych znaczeniach: umowy śmieciowe jako świadomy wybór freelancerów oraz anegdota o worku z ubraniami i kontenerze rozwalonym łomem.",
+  "origin": "Odcinek #429 z 18 października 2012, dyskusja o umowach śmieciowych.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Emerytura": {
+  "id": 175,
+  "name": "Emerytura",
+  "description": "Temat emerytur pojawia się w różnych kontekstach: plan Michała Szafrańskiego, by w wieku 50 lat nie musieć pracować zarobkowo, oraz historia kobiety uznanej przez system ZUS za zmarłą, której wstrzymano świadczenie.",
+  "origin": "Wywiad z Michałem Szafrańskim z 22 lipca 2016 o oszczędzaniu i wcześniejszej emeryturze.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Makijaż i kosmetyki": {
+  "id": 176,
+  "name": "Makijaż i kosmetyki",
+  "description": "Żarty o kosmetykach: dziwne składniki pochodzenia zwierzęcego i ludzkiego oraz zamiłowanie Włodka do oglądania vlogerek kosmetycznych i szafiarek, których sposób mówienia parodiuje.",
+  "origin": "Odcinek #285 z 30 marca 2012, żarty o składnikach kosmetyków.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Koszulki": {
+  "id": 177,
+  "name": "Koszulki",
+  "description": "W dwóch odcinkach z 2012 roku koszula gra epizodyczną rolę: Karol wytyka Włodkowi niewyprasowaną koszulę, a później Włodek zapowiada historię koszulki znalezionej w szafie. Dowody nie pokazują stałego żartu.",
+  "origin": "Odcinek #254 z 16 lutego 2012, gdzie Karol zwrócił Włodkowi uwagę, żeby wyprasował koszulę przed nagraniem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Kosmos": {
+  "id": 178,
+  "name": "Kosmos",
+  "description": "Pytania widzów i rozmowy o kosmosie: co jest poza jego granicą (porównane do wiary w płaską Ziemię) oraz ile planet może mieć warunki do życia jak Ziemia. Ogólny temat, bez wyraźnego powracającego żartu.",
+  "origin": "Odcinek #1019 z 29 sierpnia 2019, pytanie widza o to, co jest poza granicą kosmosu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "2000. odcinek": {
+  "id": 179,
+  "name": "2000. odcinek",
+  "description": "Wątek jubileuszowego, 2000. odcinka programu. Prowadzący żartują, że powinni się do niego przygotować, choć zawsze wszystko robili z marszu, a po nim zastanawiają się, czy potrzebna jest miesięczna przerwa.",
+  "origin": "Odcinek 1833 z 12 października 2022, w którym Karol i Włodek stwierdzili, że do 2000. odcinka zostało 167 odcinków i trzeba zacząć się przygotowywać.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Eurowizja": {
+  "id": 180,
+  "name": "Eurowizja",
+  "description": "Prowadzący traktują Eurowizję z przesadną powagą, jako najważniejszy konkurs w roku, ważniejszy niż konkurs na pomnik papieża. Wracają do niej przy okazji kolejnych edycji, żartując m.in. ze spisku jury i oglądając fragmenty występów.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #836 z 2014-05-12, w którym zapewniają, że Eurowizja jest dla nich ważniejsza niż konkurs na pomnik Jana Pawła II i żartują z \"wielkiego spisku jury\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Justin Bieber": {
+  "id": 181,
+  "name": "Justin Bieber",
+  "description": "Justin Bieber pojawia się jako obiekt żartów z plotek i internetowych newsów. Przykłady to aukcja kosmyka jego włosów i fałszywa plotka o chorobie oraz fanach golących głowy.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #4 z 2011-03-01, w którym śmieją się z aukcji kosmyka włosów Biebera za kilka tysięcy dolarów.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Playboy": {
+  "id": 182,
+  "name": "Playboy",
+  "description": "Żart o Playboyu, który rzekomo kupuje się dla wywiadów i komiksów, a naga kobieta na okładce tylko pomaga w sprzedaży. Włodek żartuje też o tym, że Karol publikował w wielu gazetach, ale w Playboyu nie.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #11 z 2011-03-10, w którym z udawaną powagą bronią redaktora naczelnego Playboya przed atakiem Stefana Niesiołowskiego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Edyta Górniak": {
+  "id": 183,
+  "name": "Edyta Górniak",
+  "description": "Edyta Górniak jest bohaterką żartów opartych na plotkach z Pudelka, np. że zapomniała o synu, oraz na jej poszukiwaniach menedżera. Prowadzący żartują też, że Pudelek to najwiarygodniejszy serwis.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #57 z 2011-05-16, w którym omawiają plotkę z Pudelka o tym, że Górniak zapomniała o synku.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Księżyc": {
+  "id": 184,
+  "name": "Księżyc",
+  "description": "Luźne wzmianki o Księżycu w niezwiązanych kontekstach: facebookowa grupa o majtkach w księżyce i napis widoczny z Księżyca jako pomysł na zaręczyny. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Asteroidy": {
+  "id": 185,
+  "name": "Asteroidy",
+  "description": "Prowadzą rozmowy o asteroidach przelatujących blisko Ziemi: czy NASA powinna informować o zagrożeniu i co by się stało po uderzeniu w miasto. Podchodzą do tematu z żartobliwą paniką.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #88 z 2011-06-29, w którym komentują asteroidę, która przeleciała w pobliżu Ziemi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "NASA": {
+  "id": 186,
+  "name": "NASA",
+  "description": "NASA występuje w żartach o marnowaniu pieniędzy na program kosmiczny oraz o ukrywaniu lepszych zdjęć z Marsa, na których rzekomo widać obcych lub predatorów za skałą.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #105 z 2011-07-21, w którym żartują z wiadomości, że USA wydaje za dużo na program kosmiczny.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Imponderabilia": {
+  "id": 187,
+  "name": "Imponderabilia",
+  "description": "Imponderabilia to audycja Wojciecha Manna z Trójki, o której prowadzący wspominają w dygresji o historii Trójki. Dowody nie pokazują powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Kickstarter": {
+  "id": 188,
+  "name": "Kickstarter",
+  "description": "Prowadzący komentują absurdalne zbiórki na Kickstarterze, np. na podstawkę pod stopy w toalecie, którą sami zastępują stosem książek, oraz zbiórkę na sałatkę. Zauważają też, że ludzie wpłacają dopiero wtedy, gdy projekt jest już viralem.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #496 z 2013-01-21, w którym omawiają kickstarterowy projekt podstawki pod nogi w toalecie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Biedronka": {
+  "id": 189,
+  "name": "Biedronka",
+  "description": "Biedronka wraca w żartach o historii 21-latka z Wrocławia, któremu za kradzież batoników i złamanie nosa ochroniarzowi groziło do 10 lat więzienia. Pojawia się też w dyskusji o tym, czy szarlotka z Biedronki jest dobra.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #573 z 2013-05-08, w którym omawiają sprawę batoników z Biedronki.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Black Friday": {
+  "id": 190,
+  "name": "Black Friday",
+  "description": "Prowadzący komentują czarny piątek i wyprzedaże, zwracając uwagę, że w Polsce takie obniżki to często wcześniej podniesione ceny. Radzą też sprawdzać promocje na sprzęt elektroniczny.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #195 z 2011-11-25, w którym rozmawiają o czarnym piątku i wyprzedażach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Nutella": {
+  "id": 191,
+  "name": "Nutella",
+  "description": "Prowadzący komentują cenę Nutelli (duży słoik dochodzi do 20 złotych). Wracają do tematu, zastanawiając się, czy domowa wersja wygląda jak oryginał i co dzieje się z kremem w upale.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #1215 z 2020-05-29, w którym komentują wysoką cenę dużego słoika Nutelli.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Netflix": {
+  "id": 192,
+  "name": "Netflix",
+  "description": "Netflix pojawia się w niezwiązanych ze sobą żartach: o ogłoszeniu o pracę dla wiedźminów, o dokumencie o kulcie i o zastanawiająco uczciwych praktykach platformy. Dowody nie pokazują jednego powracającego wątku.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Donald Trump": {
+  "id": 193,
+  "name": "Donald Trump",
+  "description": "Trump występuje w żartach z newsów, np. o czerwonym guziku w Gabinecie Owalnym, który miał przywoływać lokaja z napojem, i o fałszywych wyborach. Później pojawia się przy wizycie Andrzeja Dudy w USA i prezencie przypominającym złotą szczotkę do toalety.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #1389 z 2021-01-28, w którym omawiają czerwony guzik Trumpa w Gabinecie Owalnym.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Klan": {
+  "id": 194,
+  "name": "Klan",
+  "description": "Serial Klan jest przedmiotem żartów z długowieczności telewizyjnej telenoweli. Prowadzący omawiają jego historię, pamięć o dawnych postaciach i oglądają pierwszy odcinek.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS 1684 z 2022-03-17, w którym oglądają pierwszy odcinek Klanu i omawiają historię serialu emitowanego w TVP1 od 1997 roku.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Fame MMA": {
+  "id": 195,
+  "name": "Fame MMA",
+  "description": "Prowadzący komentują gale freak fightowe i ich poziom produkcji. Uważają, że Fame MMA opiera się na kontrowersji i „robieniu dymów”, a mniej na sporcie.",
+  "origin": "Pierwsze wystąpienie w odcinku z 2024-02-22: rozmowa o poziomie produkcji gal freak fightowych i o komentarzu Romana Koseckiego do udziału syna.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Sweter Włodka": {
+  "id": 196,
+  "name": "Sweter Włodka",
+  "description": "Prowadzący żartują ze swetra Włodka: wełna, wysoki kołnierz i zapięcie na suwak mają świadczyć o „dobrym ojcu rodziny”. Sweter ma być od Jurka albo bardzo drogi, a artykuł z portalu Sukces ogłosił sweter na suwak symbolem męskiej władzy i zamożności.",
+  "origin": "Odcinek 1903 z 2023-01-18: żarty ze swetra Włodka, który nosi trzeci dzień z rzędu, jako swetra dobrego ojca rodziny.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Batman": {
+  "id": 197,
+  "name": "Batman",
+  "description": "Batman pojawia się w odcinkach jako punkt odniesienia w pojedynczych żartach, na przykład o symetrii twarzy czy o Bogusiu z M3 jadącym lewym pasem po sprawiedliwość. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Odcinek z 2012-07-30: zapowiedź recenzji Batmana i rozmowa o asymetrii twarzy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Halloween": {
+  "id": 198,
+  "name": "Halloween",
+  "description": "Powracający temat Halloween w Polsce. Karol opowiada o telefonie z radia i swojej spokojnej odpowiedzi, że komuś może się podobać zabawa. Później prowadzący omawiają obywatelski projekt ustawy karzący za świętowanie Halloween.",
+  "origin": "Odcinek z 2014-12-04: anegdota o telefonie z radia z prośbą o wypowiedź na temat Halloween w Polsce i spokojnej, nieciekawej odpowiedzi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jezus": {
+  "id": 199,
+  "name": "Jezus",
+  "description": "Motyw Jezusa pojawiającego się w nietypowych miejscach i przedmiotach: na batonach od znajomych z Cypru oraz jako zaciek na bloku w Pajęcznie. Prowadzący próbują dostrzec twarz Chrystusa tam, gdzie jej nie widać.",
+  "origin": "Odcinek 931 z 2014-09-22: Włodek pokazuje prezent od Radka i Nataszy z Cypru, czyli baton z Jezusem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pszczoły": {
+  "id": 200,
+  "name": "Pszczoły",
+  "description": "Motyw pszczół: Karol z dziecięcą naiwnością dopytuje, co autor miał na myśli w piosence o Pszczółce Mai, która „bzyka tu i tam”. Później prowadzą dyskusję o filmie z pszczołami odkręcającymi nakrętkę i o tym, czy to inteligencja.",
+  "origin": "Odcinek 259 z 2012-02-23: żart o piosence o Pszczółce Mai z wykonaniem Wodeckiego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Banany": {
+  "id": 201,
+  "name": "Banany",
+  "description": "Banany pojawiają się w luźnych, niepowiązanych żartach, na przykład w zakończeniu odcinka czy w teorii, że kawałki owoców w jogurcie są z bawełny. Dowody nie pokazują jednego powracającego wątku.",
+  "origin": "Odcinek 183 z 2011-11-09: zakończenie o bananach i zapowiedź filmów na Polsce dokumentalnej.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Stres": {
+  "id": 202,
+  "name": "Stres",
+  "description": "Ogólny temat stresu i radzenia sobie z nim, między innymi porównanie kumulowania stresu do chomika gromadzącego jedzenie. Pojawia się też napięcie gościa przed kamerą. Dowody nie wskazują stałego żartu.",
+  "origin": "Odcinek 1023 z 2019-09-04: wstęp o stresie jak chomik w odcinku o radzeniu sobie ze stresem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Rozwody": {
+  "id": 203,
+  "name": "Rozwody",
+  "description": "Rozmowy o rozwodach i związkach przy okazji artykułów, na przykład o mężu z odszkodowaniem czy o terapii małżeńskiej kojarzonej w Polsce z końcem związku. Dowody pokazują zwykły temat, bez stałego żartu.",
+  "origin": "Odcinek 793 z 2014-03-12: rozmowa o rozwodzie męża, który dostał 1,6 miliona dolarów, i o tym, czemu artykuł jest na portalu żydowskim.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Lata 90.": {
+  "id": 204,
+  "name": "Lata 90.",
+  "description": "Nostalgiczne wspominanie lat 90.: zawodów, które dziś prawie nie istnieją (wypożyczalnie kaset wideo), oraz kolekcjonowania kinder niespodzianek, kart i puszek po piwie.",
+  "origin": "Odcinek 797 z 2014-03-18 „Magia lat 90”: wstęp o wymarzonych zawodach lat 90, na przykład własnej wypożyczalni kaset wideo.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Paczki od widzów": {
+  "id": 205,
+  "name": "Paczki od widzów",
+  "description": "Prowadzący pokazują prezenty i paczki od widzów, na przykład spersonalizowane skarpety z Mielca. Pudełka odbierają z zawartością ujawnianą później, co zamienia się w żart z cliffhangera.",
+  "origin": "Odcinek z 2023-01-04: widzowie z Mielca przysłali zdjęcie ze spersonalizowanymi skarpetami, a prowadzący pochwalili pomysł.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Merch Lekko Stronniczy": {
+  "id": 206,
+  "name": "Merch Lekko Stronniczy",
+  "description": "Żart, że koszulki Lekko Stronniczy to najlepszy szpan. Hasło dotyczy gadżetów z logo programu.",
+  "origin": "Odcinek 52 z 2011-05-10: zakończenie żartem, że najlepszym szpanem są koszulki Lekko Stronniczy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ceny mieszkań": {
+  "id": 207,
+  "name": "Ceny mieszkań",
+  "description": "Prowadzący komentują wysokie ceny mieszkań i ogłoszenia, a także wypowiedź wiceministra o inwestowaniu w mieszkania i oczekiwaniu, że ceny nie spadną.",
+  "origin": "Odcinek 1410 z 2021-02-26: Karol opowiada, że wkręcił się w oglądanie ogłoszeń mieszkaniowych, a Włodek dziwi się astronomicznym cenom za metr.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Samochody elektryczne": {
+  "id": 208,
+  "name": "Samochody elektryczne",
+  "description": "Pojawiają się żarty o rowerach elektrycznych i niechęci Karola do motoroweru oraz omówienie firmy Lucid i jej luksusowego auta. Dowody nie pokazują stałego żartu.",
+  "origin": "Odcinek 1709 z 2022-04-21: żarty o rowerach elektrycznych i motorowerach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Android kontra iOS": {
+  "id": 209,
+  "name": "Android kontra iOS",
+  "description": "Powracający spór o platformy: prowadzący w skeczu licytują się argumentami za Androidem i iOS-em, a Karol oskarża Włodka o branie pieniędzy od Apple'a.",
+  "origin": "Odcinek 299 z 2012-04-19: skecz Android vs iOS, z argumentami od wymiennej baterii po wygląd ikonek.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Google": {
+  "id": 210,
+  "name": "Google",
+  "description": "Wątek wraca w kilku odcinkach w różnych odsłonach: jako sprawdzanie podpowiedzi Google dla zapytań zaczynających się od „czy” oraz jako skecz osadzony w siedzibie Google. Dowody nie pokazują jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #275 z 2012 roku, w którym prowadzący sprawdzali, co ludzie wpisują w Google.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "MacBook": {
+  "id": 211,
+  "name": "MacBook",
+  "description": "MacBook pojawia się jako rekwizyt w żartach, na przykład przy zgadywaniu hasła do drogiego laptopa. Wraca też w opowieści Paciorka, że po kupnie MacBooka trafił na blog Pawła Nowaka i tak poznał Włodka Markowicza, z którym zaczął robić Lekko Stronniczego.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #871 z 2014 roku, w segmencie o haśle do MacBooka, w którym na scenie pojawia się kolega Tytus.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Anonimowość w internecie": {
+  "id": 212,
+  "name": "Anonimowość w internecie",
+  "description": "Prowadzący wracają do tematu anonimowości w sieci: omawiają porady, by nie podawać o sobie informacji, i wskazują ślady, po których można namierzyć nadawcę. W jednym z odcinków żartują też o prowadzeniu programu anonimowo.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #734 z 2013 roku, poświęcony błędom anonimowości.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Ateizm": {
+  "id": 213,
+  "name": "Ateizm",
+  "description": "Temat ateizmu pojawia się w żartobliwym wstępie o nieistnieniu Boga, z kolokwium z ateistycznych prawd. Wraca w omówieniu felietonu prof. Matczaka o świętach bez religii. Dowody nie wskazują na jeden powracający żart.",
+  "origin": "Pierwsze wystąpienie to odcinek nr 1503 z 2021 roku, w którym żartobliwy wstęp zapowiada odcinek o tym, że Bóg nie istnieje.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Marcin Prokop": {
+  "id": 214,
+  "name": "Marcin Prokop",
+  "description": "Marcin Prokop pojawia się jako gość specjalny, którego prowadzący żartobliwie przedstawiają, przeglądając jego zdjęcia i drogę zawodową od banku po konferansjerkę. Później wraca w komentarzu do poparcia, jakiego udzielił Hołowni w kampanii.",
+  "origin": "Pierwsze wystąpienie to odcinek nr 1570 z 2021 roku, w którym Marcin Prokop był gościem specjalnym.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Perfumy": {
+  "id": 215,
+  "name": "Perfumy",
+  "description": "Prowadzący rozmawiają o zapachach: o polskich perfumach dla dorosłych mężczyzn i o zapachach z dzieciństwa. Dzień później kontynuują żartami na starcie odcinka o perfumach i scenie z lepieniem garnków.",
+  "origin": "Pierwsze wystąpienie to odcinek nr 1582 z 2021 roku, w segmencie o perfumach dla dorosłych mężczyzn.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Siłownia": {
+  "id": 216,
+  "name": "Siłownia",
+  "description": "Włodek żartobliwie opisuje ludzi, dla których mięśnie i podnoszenie ciężarów są ważniejsze od intelektu. Później temat wraca przy rozmowie o zaległych treningach.",
+  "origin": "Pierwsze wystąpienie to odcinek nr 1620 z 2021 roku, w którym Włodek żartuje o ludziach szanujących siłownię i kulturę fizyczną.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Rekordy Guinnessa": {
+  "id": 217,
+  "name": "Rekordy Guinnessa",
+  "description": "Prowadzący zapowiadają bicie rekordu Guinnessa w liczbie osób w jednym autobusie na Politechnice Krakowskiej. Dzień później żartują o rekordzie w liczbie nagich kobiet w autobusie.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #66 z 2011 roku, w którym zapowiadają środowe bicie rekordu na Politechnice Krakowskiej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Mandaty": {
+  "id": 218,
+  "name": "Mandaty",
+  "description": "Mandaty pojawiają się w różnych kontekstach: w fantazji o dojeżdżaniu z Obornik do Krakowa i łapówce stu złotych w dowodzie rejestracyjnym oraz w wiadomości o 200 osobach ukaranych w świętokrzyskim za łamanie zakazu zgromadzeń. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #490 z 2013 roku, w którym prowadzący fantazjują o dojeżdżaniu z Obornik do Krakowa.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Familiada": {
+  "id": 219,
+  "name": "Familiada",
+  "description": "Prowadzący wracają do teleturnieju Familiada: wspominają wiralowy filmik, w którym wygrana skończyła się wpadką z sukienką, i parodiują absurdalne odpowiedzi na pytania o zwierzęta.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #149 z 2011 roku, ze wspomnieniem wiralowego filmiku z Familiady.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Zęby": {
+  "id": 220,
+  "name": "Zęby",
+  "description": "Zęby pojawiają się w osobnych wątkach: w omówieniu artykułu o dziesięciu złych nawykach niszczących zęby oraz w internetowej plotce o dentystce, która wyrwała zęby byłemu chłopakowi. Dowody nie wskazują na jeden stały żart.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #132 z 2011 roku, w którym omawiają artykuł o tym, co niszczy zęby.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Przeszczep włosów": {
+  "id": 221,
+  "name": "Przeszczep włosów",
+  "description": "Prowadzący wracają do łysienia i przeszczepów włosów: najpierw rozmawiają o przyczynach łysienia i przeszczepianiu włosów z tyłu głowy oraz z nóg. Później dzwonią do firmy po informacje o niechirurgicznych implantach i włosach słowiańskich Virgin.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #266 z 2012 roku, w którym rozmawiają o przyczynach łysienia i przeszczepach włosów.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Maski": {
+  "id": 222,
+  "name": "Maski",
+  "description": "Hasło łączy dwa niepowiązane konteksty: aukcję maski, z której dochód trafił do domu dziecka, oraz noszenie maseczek w Sejmie i postawę Konfederacji. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #345 z 2012 roku, w którym przypominają, że w poniedziałek kończy się aukcja maski.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Butelki": {
+  "id": 223,
+  "name": "Butelki",
+  "description": "Butelki pojawiają się w osobnych tematach: w dyskusji o reklamie Kropli Beskidu z gniecioną butelką i o wygodzie wyrzucania lekkich butelek oraz w wiadomości o studentach z Krakowa, którzy zrobili łódkę z plastikowych butelek i popłynęli Wisłą do Gdańska.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #352 z 2012 roku, w dyskusji o butelkach Kropli Beskidu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Bezdomni": {
+  "id": 224,
+  "name": "Bezdomni",
+  "description": "Bezdomni pojawiają się w wiadomościach: raz o bezdomnym, który znalazł w rzece sakiewkę z monetami wartą 70 tysięcy dolarów, a raz o podwojeniu liczby bezdomnych w Szwecji i plakatach fikcyjnego hotelu za 50 zł. Dowody nie pokazują jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #343 z 2012 roku, w którym omawiają bezdomnego z sakiewką.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Mleko": {
+  "id": 225,
+  "name": "Mleko",
+  "description": "Mleko wraca w luźno powiązanych żartach: o mleku dla niemowląt i jego reklamach oraz o mleku UHT jako rzekomej marce. Dowody pokazują dwa osobne wątki, bez jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #289 (2012-04-05), w segmencie o mleku dla niemowląt z żartami o gryzieniu matki i reklamowaniu mleka jako drugiego najlepszego.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Herbata": {
+  "id": 226,
+  "name": "Herbata granulowana",
+  "description": "Wspomnienia z dzieciństwa o jedzeniu granulowanej herbaty łyżkami, żartobliwie potraktowane jak temat grupy dyskusyjnej. Herbata wraca też w opisie typowego polskiego domu ze szklankami w koszyczkach.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #147 (2011-09-20), w segmencie o grupie poświęconej herbacie granulowanej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wojsko": {
+  "id": 227,
+  "name": "Wojsko",
+  "description": "Luźne wzmianki o wojsku i armii w różnych kontekstach: hołd dla żołnierzy na finale turnieju gry oraz gra stworzona, by zachęcać do służby. Dowody nie wskazują jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku z 2016-09-09 (Obowiązek wzywa), przy relacji z finału gry, na którym byli żołnierze, a całość wyglądała jak propaganda sukcesu US Army.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Burmistrz Ropczyc": {
+  "id": 228,
+  "name": "Burmistrz Ropczyc",
+  "description": "Żart o kandydowaniu Włodka Markowicza na burmistrza, z komentarzami o kolejnych kadencjach i kampanii wyborczej. Pojawia się przy okazji odcinków o lokalnej polityce.",
+  "origin": "Pierwsze wystąpienie w odcinku #1008 (2019-08-14) o Leszku Włodarskim z Łęcznej, gdzie prowadzący żartobliwie ogłaszają kampanię wyborczą Włodka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kłótnie prowadzących": {
+  "id": 229,
+  "name": "Kłótnie prowadzących",
+  "description": "Powracający zabieg, w którym Karol i Włodek odgrywają kłótnię. Odcinek potrafi zacząć się od zapewnień, że się nie kłócą, po czym wybucha awantura.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #304 (2012-04-26), gdzie Włodek oburza się zachowaniem Karola i kończy odcinek groźbą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dzień jednego tematu": {
+  "id": 230,
+  "name": "Dzień jednego tematu",
+  "description": "Pomysł prowadzących na dni poważnych i lekkich tematów w programie. Wybierają też dzień tygodnia, w którym miałby obowiązywać dzień jednego tematu.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #480 (2012-12-28), jako pomysł na wprowadzenie dni poważnych i lekkich tematów.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "TV Wodzisław": {
+  "id": 231,
+  "name": "TV Wodzisław",
+  "description": "Parodia lokalnej telewizji, w której prowadzący żegnają widzów jako ekipa ze studia w Wodzisławiu. W segmentach pojawiają się drużyna piłkarska, sport i apel do władz miasta.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #173 (2011-10-26), w zakończeniu programu utrzymanym w konwencji lokalnej telewizji.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Monetki": {
+  "id": 232,
+  "name": "Monetki",
+  "description": "Karol przedstawia Włodka jako człowieka łasego na monetki, który obiecuje je pomnożyć. Brzęk monetkami i dźwięk dzyń dzyń mają go ożywiać.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #324 (2012-05-24), gdzie Karol opisuje Włodka jako łasego na monetki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Starbucks": {
+  "id": 233,
+  "name": "Starbucks",
+  "description": "Powracający spór o to, czy kawa ze Starbucksa jest lepsza od innych sieciówek. Prowadzący uznają ją też za zbyt drogą i porównują z kawą z McDonald's, która bywa zbyt gorąca.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #111 (2011-07-31), w sporze o to, czy kawa ze Starbucksa jest lepsza niż w innych sieciówkach, np. Coffee Heaven.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Red Bull": {
+  "id": 234,
+  "name": "Red Bull",
+  "description": "Wzmianki o Red Bullu przy okazji newsów: żart, że po zamknięciu dopalaczy może zniknąć Red Bull, oraz komentarz do zamówienia 120 puszek przez urzędników. Dowody pokazują dwa niezwiązane wątki.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #14 (2011-03-15), w segmencie o dopalaczach i wcześniejszych zakazach sprzedaży Red Bulla w niektórych krajach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Pingwiny": {
+  "id": 235,
+  "name": "Pingwiny",
+  "description": "Absurdalne wątki z pingwinami: skecz o turyście narzekającym na brak pingwinów w Afryce oraz pytanie widza o wpływ zorzy polarnej na miesiączkowanie pingwinów, zakończone teorią o bogu pingwinów.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #105 (2011-07-21) Pingwiny w Afryce, w skeczu o turyście u kierownika biura podróży.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dzień Kobiet": {
+  "id": 236,
+  "name": "Dzień Kobiet",
+  "description": "Okolicznościowe wzmianki o Dniu Kobiet: prezent od prowadzących dla widzek i wspominanie święta dzień później. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #9 (2011-03-08), w którym prowadzący wręczają widzkom prezent z okazji święta.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Twitter": {
+  "id": 237,
+  "name": "Twitter",
+  "description": "Wzmianki o Twitterze: podawanie kontaktu do prowadzących oraz omawianie, jak politycy i Barack Obama korzystają z Twittera i jakie to niesie ryzyka. Dowody nie wskazują powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #40 (2011-04-21), przy pozdrowieniach dla widzów i podaniu kontaktu na Twitterze oraz mailu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Powrót Karola": {
+  "id": 238,
+  "name": "Powrót Karola",
+  "description": "Wątek powrotu Karola po jego nieobecności. Włodek opowiada, jak za niego prowadził fanpage, a później prowadzący żartują o sprawdzeniu, czy wróci prawdziwy Karol, a nie ktoś podstawiony.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #146 (2011-09-19), w którym Karol wraca po wyjeździe, a Włodek opowiada o prowadzeniu fanpage'a za niego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Casting": {
+  "id": 239,
+  "name": "Casting",
+  "description": "Powracająca scenka castingu na prowadzącego Lekko Stronniczego. Włodek z Ropczyc wielokrotnie próbuje się dostać, a w późniejszej wersji Karol gra kandydata z osiągnięciami z gminy Trzciana.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #141 (2011-09-12), w scence, w której Włodek z Ropczyc po raz kolejny przychodzi na casting.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Top Model": {
+  "id": 240,
+  "name": "Top Model",
+  "description": "Wątek kontrowersji wokół programu Top Model: skarga do KRRiT i dyskusja o upokarzających zadaniach stawianych uczestniczkom. Pojawiają się też żarty o zasadach programu i zakazie dzwonienia do domu.",
+  "origin": "Odcinek LS #153 (2011-09-27): omawiają skargę do KRRiT na program i związane z nim kontrowersje.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ernest Hemingway": {
+  "id": 241,
+  "name": "Ernest Hemingway",
+  "description": "Hemingway wraca jako książkowy rekwizyt: w skeczu z 2011 roku pada czułe, patetyczne wyznanie miłosne przy herbacie i tomie jego prozy. W 2020 roku prowadzący polecają jego cienką książkę Ruchome święto o latach w Paryżu i budowaniu własnego wizerunku.",
+  "origin": "Odcinek LS #171 (2011-10-24): końcówka odcinka to wyznanie miłosne przy herbacie i książce Hemingwaya.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Niemiecka telewizja RBB": {
+  "id": 242,
+  "name": "Niemiecka telewizja RBB",
+  "description": "Prowadzący pokazują fragment niemieckiej telewizji, która przedstawia chatroulette jako nowość, i komentują jego zawartość. Późniejsze dowody dotyczą innego tematu (paczki z Niemiec), więc powracającego żartu nie widać.",
+  "origin": "Odcinek LS #182 (2011-11-08): fragment niemieckiej telewizji o chatroulette.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Abonament RTV": {
+  "id": 243,
+  "name": "Abonament RTV",
+  "description": "Powracający temat obowiązkowego abonamentu radiowo-telewizyjnego. W 2011 roku rozmawiają o tym, że KRRiT może żądać opłaty także za komputer, i żartują o chowaniu sprzętu przed kontrolerami. W 2013 roku dotyczy to nawet osób z samym tabletem i telefonem.",
+  "origin": "Odcinek LS #201 (2011-12-05): rozmowa o abonamencie za komputer i KRRiT.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Aspiryna": {
+  "id": 244,
+  "name": "Aspiryna",
+  "description": "Wątek tabletek przeciwbólowych pojawia się w dwóch różnych kontekstach. W 2012 roku prowadzący narzekają na ból głowy i wspominają reklamę Alka-Seltzer z dwiema tabletkami. W 2013 roku omawiają fałszywą aspirynę z Chin znalezioną we francuskich portach.",
+  "origin": "Odcinek LS #271 (2012-03-12): początek odcinka, ból głowy i żarty o aspirynie, ibuprofenie i reklamie Alka-Seltzer.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Sposoby na kaca": {
+  "id": 245,
+  "name": "Sposoby na kaca",
+  "description": "Prowadzący proszą widzów o rady na kaca, a sami żartują o bananach, kurze i nawadnianiu. Temat wraca przy okazji odcinka o kacu.",
+  "origin": "Odcinek LS #430 (2012-10-19): prośba do widzów o metody na kaca w komentarzach na Facebooku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Bruce Springsteen": {
+  "id": 246,
+  "name": "Bruce Springsteen",
+  "description": "Springsteen pojawia się w kąciku poleceń: Karol poleca jego nową płytę oraz film powiązany ze znanym utworem artysty (Filadelfia). W 2014 roku wraca zapowiedź odcinka o płycie Springsteena.",
+  "origin": "Odcinek LS #280 (2012-03-23): piątkowy kącik poleceń z nową płytą Springsteena i filmem z nim związanym.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Oddawanie krwi": {
+  "id": 247,
+  "name": "Oddawanie krwi",
+  "description": "Wątek oddawania krwi i szpiku. W 2012 roku rozmawiają o mitach, czy oddawanie uzależnia i jakie daje korzyści. W 2015 roku Paciorek zachęca widzów, by zamówić zestaw i wpisać się do bazy dawców.",
+  "origin": "Odcinek LS #294 (2012-04-12): pierwszy temat to oddawanie krwi, stres z nim związany i mity.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Anglicy w Krakowie": {
+  "id": 248,
+  "name": "Anglicy w Krakowie",
+  "description": "Żarty z kibiców i piłkarzy przyjeżdżających do Krakowa na Euro 2012. Daily Star ostrzegał Anglików przed hejnałem, kleszczami i prostytutkami, a później prowadzący żartują także o Holendrach.",
+  "origin": "Odcinek LS #296 (2012-04-16): omówienie ostrzeżeń Daily Star dla angielskich piłkarzy jadących do Krakowa.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lekko Stronnicza Akcja": {
+  "id": 249,
+  "name": "Lekko Stronnicza Akcja",
+  "description": "Coroczna akcja charytatywna programu. W 2012 roku zapowiadają jej start o północy na stronie akcji i filmik. W 2013 roku zbierają na dom dziecka w Sieborowicach, a 100% pieniędzy za koszulki ma trafić do placówki.",
+  "origin": "Odcinek LS #329 (2012-05-31): zapowiedź startu Lekko Stronniczej Akcji o północy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Aukcja łapy Iron Mana": {
+  "id": 250,
+  "name": "Aukcja maski Iron Mana",
+  "description": "Maska Iron Mana, obecna w programie od samego początku, trafia na aukcję na Allegro. Dochód ma pójść na cel charytatywny, a prowadzący przypominają o licytacji w kolejnych odcinkach.",
+  "origin": "Odcinek LS #336 (2012-06-11): ogłoszenie, że maska Iron Mana idzie na aukcję.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Medytacja": {
+  "id": 251,
+  "name": "Medytacja",
+  "description": "Medytacja wraca w różnych żartach. W 2012 roku opowiadają o blogerze, który medytował przez 30 dni, i o tym, jak Karol zasnął na wykładzie o medytacji. W 2013 roku odcinek kończy się dziwnym rytuałem odpędzania zła z użyciem odświeżacza do klopa.",
+  "origin": "Odcinek LS #337 (2012-06-12): temat medytacji, bloger i zaśnięcie Karola na wykładzie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Delfiny": {
+  "id": 252,
+  "name": "Delfiny",
+  "description": "Ciekawostki o delfinach jako materiał do żartów: podobno mają imiona i mówią do siebie po imieniu, a także uprawiają seks dla przyjemności. Towarzyszy temu skecz o mamie delfinie, która nakrywa małego delfina.",
+  "origin": "Odcinek LS #339 (2012-06-14): dygresja o tym, że delfiny mają imiona i zwracają się do siebie po imieniu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Quake": {
+  "id": 253,
+  "name": "Quake",
+  "description": "Włodek wspomina grę Quake, ligę klanową i swój klan, a także granie w biurze, gdzie rozbijał kolegów.",
+  "origin": "Odcinek LS #342 (2012-06-19): Włodek opowiada o Quake'u i klanie w kontekście rozmowy o graczach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lotnisko Chopina": {
+  "id": 254,
+  "name": "Pasażerka na lotnisku Chopina",
+  "description": "Newsowa historia o pasażerce, która podczas kontroli na lotnisku Chopina oznajmiła, że ma bombę, i zaczęła tłumaczyć się wolnością słowa. Wcześniejszy dowód dotyczy innej historii z lotniska (Brytyjczyk John Falcon), więc powracającego żartu nie widać.",
+  "origin": "Odcinek LS #365 (2012-07-20) zawiera historię z lotniska o Johnie Falconie, ale wątek lotniska Chopina pojawia się dopiero w odcinku #1307 (2020-10-06).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Amber Gold": {
+  "id": 255,
+  "name": "Amber Gold",
+  "description": "Prowadzący wracają do afery Amber Gold, pytając widzów o znajomych poszkodowanych i o odzyskane pieniądze. W innym odcinku parodiują przesłuchanie w tej sprawie.",
+  "origin": "Pierwsze wystąpienie w LS #384 (2012-08-16), gdzie pytają widzów, czy znają poszkodowanych w aferze Amber Gold i czy ktoś odzyskał pieniądze.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "UFO": {
+  "id": 256,
+  "name": "UFO",
+  "description": "Żarty z niskiej jakości nagrań rzekomych sensacji (UFO, mamut idący przez rzekę, który okazuje się kropką w Photoshopie) oraz z kręgów zbożowych i słów, że tego nie mógł zrobić człowiek.",
+  "origin": "Pierwsze wystąpienie w LS #419 (2012-10-04), w żartach o filmikach o UFO i mamucie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jak Karol i Włodek się poznali": {
+  "id": 257,
+  "name": "Jak Karol i Włodek się poznali",
+  "description": "Wątek wspomnień o początkach znajomości prowadzących i powstaniu programu. Wracają do pierwszego spotkania w knajpie na Kazimierzu zimą 2009/2010.",
+  "origin": "Pierwsze wystąpienie w audycji Radiofonii z 15.10.2012 (nagranie z 2012-10-16): Karol został zaproszony do programu o fotografii, a po zakończeniu poprzednich formatów obaj postanowili robić codzienny program.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Włodek jak Lenin": {
+  "id": 258,
+  "name": "Włodek jak Lenin",
+  "description": "Porównywanie Włodka do Lenina. Zaczęło się od reklamy Heyah z Leninem wychodzącym z oka, a później od zdjęcia śpiącego lub leżącego Włodka, które skojarzyło się z Leninem w mauzoleum.",
+  "origin": "Pierwsze wystąpienie w LS #488 (2013-01-09), w rozmowie o wstrzymanej reklamie Heyah z Leninem wychodzącym z oka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Brazylia": {
+  "id": 259,
+  "name": "Brazylia",
+  "description": "Brazylia pojawia się przy różnych okazjach: brazylijskie mandaty za niewielką ilość promili i mecz Brazylia Chile z czterema zawałami na stadionie. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #503 (2013-01-30), w wątku o brazylijskich mandatach: za 0,3 promila grozi mandat do stukrotności pensji minimalnej.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Zakopane": {
+  "id": 260,
+  "name": "Zakopane",
+  "description": "Zakopane pojawia się jako tło różnych tematów: polska sieć KFS podobna do KFC na Krupówkach oraz ogłoszenie hotelu o odśnieżaniu parkingu w sylwestra. Dowody nie pokazują jednego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #593 (2013-06-05), w wątku o KFS w Zakopanem jako skrócie od kurczak, frytki, sałatka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "MLM": {
+  "id": 261,
+  "name": "MLM",
+  "description": "Prowadzący parodiują przymilnych sprzedawców systemów wielopoziomowych (ściereczki, kosmetyki, szampon) w skeczach z przekonywaniem do zakupu.",
+  "origin": "Pierwsze wystąpienie w LS #608 (2013-06-26), w skeczu o sprzedaży ściereczek i kosmetyków w systemie MLM.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wybuchające telefony": {
+  "id": 262,
+  "name": "Wybuchające telefony",
+  "description": "Temat niebezpiecznych telefonów: wybuchające i rażące prądem Samsungi i iPhone'y oraz nieodpowiedzialne korporacje. Późniejsze wystąpienie dotyczy zepsutego telefonu, więc nie jest to wyraźnie powracający żart.",
+  "origin": "Pierwsze wystąpienie w LS #628 (2013-07-24), w odcinku o trzech historiach z ostatnich 10 dni, w których telefon porażył użytkownika lub wybuchł w kieszeni.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Fałszywi policjanci": {
+  "id": 263,
+  "name": "Fałszywi policjanci",
+  "description": "Omawianie newsów o osobach podszywających się pod policjantów lub nadużywających munduru, m.in. przebierańcy z radiowozem i policjant z Bytowa wysyłający fałszywe mandaty. To kolejne newsy, a nie jeden żart.",
+  "origin": "Pierwsze wystąpienie w LS #1288 (2020-09-09), w sprawie osób przebranych za policjantów z radiowozem, które zatrzymywały kierowców.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Amazon": {
+  "id": 264,
+  "name": "Amazon",
+  "description": "Prowadzący udają oburzonych Polaków, którzy nienawidzą Amazona, a później tłumaczą, że to ogromna firma z własnymi urządzeniami, np. Kindle, a nie tylko sklep internetowy.",
+  "origin": "Pierwsze wystąpienie w LS #693 (2013-10-23), w żarcie o wielkim hejcie na Amazona.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zamek w Mosznej": {
+  "id": 265,
+  "name": "Zamek w Mosznej",
+  "description": "Wątek luksusowych miejsc, które można wynająć: najpierw pałacyki ZUS-u, później zachwyt nad pokojem w zamku w Mosznej koło Opola i plan noclegu tam.",
+  "origin": "Pierwsze wystąpienie w LS #746 (2014-01-06) pod nazwą Pałacyki ZUS-u: oddziały ZUS-u z marmurowymi schodami i pałacyk za 33 miliony miałyby sprawiać, że nie trzeba wyjeżdżać na wakacje.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Homeopatia": {
+  "id": 266,
+  "name": "Homeopatia",
+  "description": "Ironiczne omawianie homeopatii jako leków, które nic nie dają, z żartobliwym ogłoszeniem tygodnia homeopatów, w którym rzekomo szerzą świadomość zjawiska.",
+  "origin": "Pierwsze wystąpienie w LS #814 (2014-04-10), przy zapowiedzi tematu nauczania homeopatii na państwowej uczelni w Katowicach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Interstellar": {
+  "id": 267,
+  "name": "Interstellar",
+  "description": "Interstellar pojawia się w rozmowach o filmie i o muzyce Hansa Zimmera. To zwykłe opinie o filmie, a nie powracający żart.",
+  "origin": "Pierwsze wystąpienie w LS #967 (2014-11-11), w krótkiej wymianie zdań o filmie Interstellar na początku odcinka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Ferrero Rocher": {
+  "id": 268,
+  "name": "Ferrero Rocher",
+  "description": "Ferrero Rocher występuje jako symbol luksusu dawnych lat (reklama, bombonierki z alkoholem), a w innym odcinku Karol daje je Włodkowi i dziwi się, że ten nigdy ich nie jadł.",
+  "origin": "Pierwsze wystąpienie w LS z 2023-11-08, gdzie wspominają reklamę Ferrero Rocher i bombonierki z alkoholem jako symbol luksusu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Graham Hancock": {
+  "id": 269,
+  "name": "Graham Hancock",
+  "description": "Karol z entuzjazmem opowiada o teoriach Hancocka o zaginionej cywilizacji i jego serialu na Netflixie, a Włodek żartuje z tych teorii. Widzka w mailu krytykuje metody Hancocka i poleca kanał archeologa Milo Rossiego.",
+  "origin": "Pierwsze wystąpienie w odcinku z 2024-11-05, w którym Karol opowiada o teoriach Hancocka dotyczących zaginionej cywilizacji i Atlantydy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Taco Hemingway": {
+  "id": 270,
+  "name": "Taco Hemingway",
+  "description": "Powracający temat nowych produkcji rapera Taco Hemingwaya, które prowadzący komentują. Chodzi o jego film (z odniesieniem do krytycznego posta o filmie Selfmade) i nowy album, który Karol ocenia jako technicznie świetny, ale już mu obojętny.",
+  "origin": "Odcinek z 2025-09-05: Włodek tłumaczy, dlaczego polubił krytyczny post na Facebooku o nowym filmie Taco Hemingwaya.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "GTA 6": {
+  "id": 271,
+  "name": "GTA 6",
+  "description": "Wątek oczekiwania na premierę GTA 6, o którym prowadzący żartują, że wszyscy czekają. Wraca też w rozmowach o grafice w grach i o tym, jak premiera wpłynie na nagrania.",
+  "origin": "Odcinek z 2026-01-30: komentarz do historii o chorym krewnym dewelopera Ubisoftu, któremu miano pozwolić zagrać w GTA 6, oraz żart, że wszyscy czekają na tę grę.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lama Krystal": {
+  "id": 272,
+  "name": "Lama Krystal",
+  "description": "Lama zrobiona przez widzkę Olę i wysłana do programu, którą prowadzący nazwali Krystal. Ola żartuje, że lama nie gryzie, nie pluje i nie trzeba jej karmić.",
+  "origin": "Odcinek z 2024-09-09: prezentacja lamy wysłanej przez widzkę Olę. Wcześniejsza wzmianka z 2023 w dowodach nie dotyczy lamy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Reklama nauki angielskiego": {
+  "id": 273,
+  "name": "Reklama nauki angielskiego",
+  "description": "Powracające reklamy platformy Cambly do rozmów z native speakerami online. Prowadzący podają widzom kod rabatowy (g40LS na roczny plan).",
+  "origin": "Odcinek z 2022-10-03: pierwsza reklama platformy Cambly z kodem rabatowym dla widzów.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Stare reklamy": {
+  "id": 274,
+  "name": "Stare reklamy",
+  "description": "Cykliczne oglądanie starych polskich reklam, głównie z lat 80. i 90. Prowadzący śmieją się ze stylu ubrań, fryzur i ówczesnej estetyki.",
+  "origin": "Odcinek z 2013-06-19: oglądanie zabawnych reklam z lat 80. Odcinek z 2019-11-07 zapowiada analizę starych polskich reklam.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "GeoGuessr": {
+  "id": 275,
+  "name": "GeoGuessr",
+  "description": "Gra polegająca na zgadywaniu miejsca na mapie świata po zdjęciach z Google Maps. Wraca we wspomnieniach i przy opowieści Włodka o youtuberze GeoWizard, który po jednym kadrze rozpoznaje lokalizację.",
+  "origin": "Odcinek z 2020-04-06 (Adam Szustak OP kontra Karol Paciorek): pierwsza runda gry, w której wygrywa ten, kto wbije pinezkę najbliżej.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Disco polo": {
+  "id": 276,
+  "name": "Pogrzeby",
+  "description": "Żartobliwe rozmowy o tym, kto powinien być na czyim pogrzebie, jaka piosenka ma zagrać i czy z pogrzebu wolno się śmiać. Prowadzący żartują głównie o pogrzebie Włodka.",
+  "origin": "Odcinek z 2020-06-30 (Jak chciałbyś umrzeć?): żartobliwa rozmowa o tym, kto powinien być na czyim pogrzebie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ręka Boga": {
+  "id": 277,
+  "name": "Ręka Boga",
+  "description": "Dowody dotyczą rozmów o definicjach Boga i o argumencie \"Bóg tak chciał\", a nie konkretnego żartu o Ręce Boga Maradony.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "400 tysięcy subskrypcji": {
+  "id": 278,
+  "name": "400 tysięcy subskrypcji",
+  "description": "Wątek liczby subskrypcji kanału: najpierw żarty o 350 tysiącach, potem umowa z widzami. Po przekroczeniu 400 tysięcy subskrypcji Karol ma w nagrodę ściągnąć koszulkę.",
+  "origin": "Odcinek z 2020-07-08: żarty o 350 tysiącach subskrypcji. Umowa na 400 tysięcy pada w odcinku z 2021-03-02.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wielbłądy": {
+  "id": 279,
+  "name": "Wielbłądy",
+  "description": "Żart o udowadnianiu, że nie jest się wielbłądem, oraz oglądanie zdjęć wielbłądów. Wraca przy temacie saudyjskiego konkursu piękności wielbłądów, w którym zakazano botoksu i hormonów.",
+  "origin": "Odcinek z 2020-06-29: żarty z udowadniania, że nie są wielbłądami, i zdjęcia wielbłądów z wyszukiwarki.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pogrzeby": {
+  "id": 280,
+  "name": "Pogrzeby",
+  "description": "Dublet hasła o pogrzebach: żartobliwe rozmowy o tym, kto przyjdzie na pogrzeb i jaka piosenka ma na nim zagrać.",
+  "origin": "Odcinek z 2020-06-30 (Jak chciałbyś umrzeć?): rozmowa o tym, kto powinien być na czyim pogrzebie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ziemniaki": {
+  "id": 281,
+  "name": "Ziemniaki",
+  "description": "Dowody to dwie niezwiązane wzmianki: nagłówek o szybszym gotowaniu ziemniaków i historia o kłótni dwóch kobiet w sklepie o dotykanie ziemniaków. Nie widać z nich powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Szczęście": {
+  "id": 282,
+  "name": "Szczęście",
+  "description": "Ogólny temat rozmów o tym, czym jest szczęście, co nadaje życiu sens i jak coachowie narzucają własne definicje. Dowody nie pokazują konkretnego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Majonez": {
+  "id": 283,
+  "name": "Majonez",
+  "description": "Wątek porównywania majonezów: widzowie pytają o ulubiony, a prowadzący zestawiają kielecki i wegański. Wraca przy degustacji keczupów i majonezu, ocenianych jako festynowe i neutralne.",
+  "origin": "Odcinek z 2020-11-30: widzowie pytają, który majonez jest najlepszy, a prowadzący porównują kielecki i wegański.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rolnik szuka żony": {
+  "id": 284,
+  "name": "Rolnik szuka żony",
+  "description": "Program telewizyjny wracający w rozmowach o jego popularności i dystansie Karola do niego. Prowadzący dzielą widzów na Warszawkę, rolników i mieszkańców małych miast.",
+  "origin": "Odcinek z 2014-10-07: rozmowa o programie jako dowodzie, że Polska nie składa się tylko z Warszawy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lamborghini i Ferrari": {
+  "id": 285,
+  "name": "Lamborghini i Ferrari",
+  "description": "Wątek luksusowych samochodów w wiadomościach: McDonald's w Australii dowożące zamówienia Ferrari i Lamborghini oraz aukcja Lamborghini Aventador. To dwa osobne newsy, a nie stały żart.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #958 z 2014 roku, w którym omawiają akcję McDonald's w Melbourne: zamówienia za co najmniej 25 dolarów rozwożą luksusowe auta.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Sushi": {
+  "id": 286,
+  "name": "Body sushi",
+  "description": "Hasło dotyczy sushi. W odcinku z 2021 roku prowadzący opisują imprezę wójta gminy Żelazków podczas pandemii, z wódką, cateringiem i body sushi, rozpędzoną przez policję. Dowody nie pokazują stałego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Ekrany dotykowe w autach": {
+  "id": 287,
+  "name": "Ekrany dotykowe w autach",
+  "description": "Prowadzący kilkukrotnie wracają do tematu ekranów dotykowych w samochodach i są im przeciwni. Powołują się na badania, według których fizyczne przyciski są szybsze w obsłudze i bezpieczniejsze dla kierowcy.",
+  "origin": "Pierwsze wystąpienie to odcinek 1800 z 2022 roku, w którym omawiają badanie o czasie obsługi przycisków i ekranu oraz wrażenia z jazdy autem z wielkim ekranem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kanibalizm": {
+  "id": 288,
+  "name": "Kanibalizm",
+  "description": "Powracające żarty o jedzeniu ludzkiego mięsa, w tym o tym, jak smakowałby Włodek, oraz hipotetyczne rozważania o głodzie i etyce kanibalizmu.",
+  "origin": "Pierwsze wystąpienie to odcinek 1457 z 2021 roku, w którym rozmawiają o kanibalizmie w skrajnych sytuacjach, historycznych wyprawach i głodzie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ile to jest bilion": {
+  "id": 289,
+  "name": "Ile to jest bilion",
+  "description": "Wątek z odcinka o pierwszym bilionerze: pytanie do widzów, ile miejsca zajęłyby banknoty stu dolarowych składające się na bilion dolarów. W następnym odcinku wracają do tematu i do dyskusji o tym, że bardzo bogaci i bardzo biedni tracą poczucie cen.",
+  "origin": "Pierwsze wystąpienie to odcinek #1210 z 2020 roku o pierwszym bilionerze na świecie, w którym Karol prosi widzów o policzenie kubatury biliona dolarów w setkach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Apple TV": {
+  "id": 290,
+  "name": "Apple TV i akcesoria Apple",
+  "description": "Żarty o akcesoriach do sprzętu Apple: ściereczce Apple i jej kompatybilności z nowymi urządzeniami oraz silikonowym pilocie i dziwnych nakładkach do Apple TV. Dowody nie pokazują jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek z września 2024 o zalewie internetu przez A.I., w którym Włodek wspomina początki Public TV i pyta o ściereczkę Apple.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Matura": {
+  "id": 291,
+  "name": "Matura",
+  "description": "Ogólny temat matury: wspomnienia z dnia egzaminu, liczba maturzystów i spór o to, kto powinien sprawdzać prace. Dowody nie wskazują konkretnego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #572 z 2013 roku, w którym opowiadają o dniu matury i 370 tysiącach maturzystów w tym roku.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Współlokatorzy": {
+  "id": 292,
+  "name": "Współlokatorzy",
+  "description": "Rady dla studentów i maturzystów o mieszkaniu ze współlokatorami: ustalić od początku zasady dotyczące papieru toaletowego, sprzątania i kibla, bo przyjaźń nie gwarantuje udanego wspólnego mieszkania.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #415 z 2012 roku (Rok Akademicki), w którym radzą ustalić jasne zasady przy mieszkaniu z nowo poznaną osobą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Flipowanie mieszkań": {
+  "id": 293,
+  "name": "Flipowanie mieszkań",
+  "description": "Ironiczne komentarze o fliperach mieszkań: prowadzący z przekąsem bronią ich jako osób, które najwięcej ryzykują i obniżają koszty mieszkań, oraz opowiadają o znajomym, który ujawnił się jako fliper.",
+  "origin": "Pierwsze wystąpienie z dowodów dotyczące flipowania to odcinek z maja 2024 (Karol pokazuje swój dom). Wcześniejszy odcinek z 2016 roku mówi o kredycie na mieszkanie, ale nie o flipowaniu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Prezydent Krakowa": {
+  "id": 294,
+  "name": "Prezydent Krakowa",
+  "description": "Oglądanie i komentowanie materiałów o prezydentach miast: muzealnym gabinecie prezydenta Poznania oraz wywiadu z prezydentem Krakowa z pytaniami o bombki i choinkę. To osobne newsy, a nie stały żart.",
+  "origin": "Pierwsze wystąpienie to odcinek 1474 z 2021 roku o gabinecie Jacka Jaśkowiaka, prezydenta Poznania, i artykule o jego remoncie z 2015 roku.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Śpiew Karola": {
+  "id": 295,
+  "name": "Śpiew Karola",
+  "description": "Powracający żart o śpiewie Karola. Włodek ironicznie zapowiada go jako tenora światowej klasy i komentuje jego brzmienie, a w późniejszym odcinku mówi, że gdy Karol zaczyna śpiewać, chce uciec w Bieszczady.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #563 z 2013 roku, w którym Włodek zapowiada Karola jako światowej klasy tenora i komentuje jego brzmienie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rap": {
+  "id": 296,
+  "name": "Rap",
+  "description": "Rozmowy o rapie przy okazji innych tematów: porównanie bezpośredniego języka rapu z metaforycznymi tekstami rocka oraz rozmowa o raperach i płytach Metalliki. Dowody nie pokazują stałego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek #1121 z 2020 roku o Macie, w którym porównują język rapu z tekstami innych gatunków.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Dziewczyna z tatuażem": {
+  "id": 297,
+  "name": "Dziewczyna z tatuażem",
+  "description": "Rozmowy o filmie Finchera. Karol i Włodek byli na nim osobno z partnerkami, ostrzegają młodszych widzów, że jest od lat 18, a później wracają do niego przy typach na Oscary.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #231 z 2012 roku, w którym opowiadają o wczorajszym seansie w kinie i ostrzegają przed kategorią wiekową.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Czechy": {
+  "id": 298,
+  "name": "Czechy",
+  "description": "Wątki związane z Czechami: żartobliwy teleturniej o stolicy Czech oraz mail o ciastku Marlenka i o tym, że w Czechach imieniny bywają ważniejsze od urodzin. Dowody nie pokazują jednego stałego żartu.",
+  "origin": "Pierwsze wystąpienie to odcinek LS #896 z 2014 roku, w którym mówią o billboardach w Pradze i pytają o stolicę Czech.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ }
+}

@@ -8,6 +8,8 @@
     "convex": "convex dev",
     "build": "tsc -b && vite build",
     "import": "node scripts/import.ts",
+    "import:derived": "node scripts/import_derived.ts",
+    "vault": "node scripts/vault_admin.ts",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -12,3 +12,6 @@ meta/rest/
 meta/whisper2/
 meta/*.bak
 .wrangler/
+__pycache__/
+meta/lore/*_candidates.json
+meta/lore/*_built.json

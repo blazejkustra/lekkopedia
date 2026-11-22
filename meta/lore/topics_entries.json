@@ -1,0 +1,2930 @@
+[
+ {
+  "name": "Grupa na Facebooku na dziś",
+  "aliases": [
+   "Grupa na Facebooku",
+   "Grupy na Facebooku",
+   "Grupa na Facebooku na dziś"
+  ],
+  "groups": [
+   6,
+   469,
+   471
+  ]
+ },
+ {
+  "name": "Facebook",
+  "aliases": [
+   "Facebook i profile"
+  ],
+  "groups": [
+   26
+  ]
+ },
+ {
+  "name": "Pani Kasia",
+  "aliases": [
+   "Pani Kasia i maile",
+   "Odcinek bez pani Kasi",
+   "Pani Kasia"
+  ],
+  "groups": [
+   10,
+   44,
+   369
+  ]
+ },
+ {
+  "name": "McDonald's",
+  "aliases": [
+   "McDonald",
+   "Maki"
+  ],
+  "groups": [
+   16
+  ]
+ },
+ {
+  "name": "BMW",
+  "aliases": [
+   "BMW Włodka",
+   "BMW i kierowcy",
+   "BMW Karola",
+   "BMW E39",
+   "BMW"
+  ],
+  "groups": [
+   25,
+   615,
+   627
+  ]
+ },
+ {
+  "name": "Wybory prezydenckie",
+  "aliases": [
+   "Wybory prezydenckie",
+   "Głosowanie",
+   "Kandydaci na prezydenta"
+  ],
+  "groups": [
+   23,
+   50,
+   312
+  ]
+ },
+ {
+  "name": "Maile od widzów",
+  "aliases": [
+   "Listy od widzów",
+   "Maile widzów",
+   "Maile",
+   "Skrzynka mailowa",
+   "Maile od widzów"
+  ],
+  "groups": [
+   7,
+   31,
+   139,
+   140,
+   195,
+   323,
+   448,
+   472,
+   475
+  ]
+ },
+ {
+  "name": "Reklamy",
+  "aliases": [
+   "Parodie reklam",
+   "Reklama w programie",
+   "Telewizja i reklamy",
+   "Reklamy"
+  ],
+  "groups": [
+   13,
+   48,
+   275,
+   343
+  ]
+ },
+ {
+  "name": "Kraków",
+  "aliases": [
+   "Kraków i korki",
+   "Krakowskie tematy",
+   "Bilety MPK w Krakowie",
+   "Restauracje w Krakowie",
+   "Kraków"
+  ],
+  "groups": [
+   15,
+   376,
+   379
+  ]
+ },
+ {
+  "name": "Piwo",
+  "aliases": [
+   "Piwo LS",
+   "Piwo z widzami"
+  ],
+  "groups": [
+   45,
+   55,
+   117
+  ]
+ },
+ {
+  "name": "Telefony",
+  "aliases": [
+   "Telefon"
+  ],
+  "groups": [
+   24
+  ]
+ },
+ {
+  "name": "Rosja i Putin",
+  "aliases": [
+   "Putin",
+   "Rosja"
+  ],
+  "groups": [
+   49,
+   94
+  ]
+ },
+ {
+  "name": "Ukraina",
+  "aliases": [
+   "Ukraina i Szewczenko"
+  ],
+  "groups": [
+   33
+  ]
+ },
+ {
+  "name": "Podcasty",
+  "aliases": [
+   "Podcast Kotarskiego i Podsiadły"
+  ],
+  "groups": [
+   34
+  ]
+ },
+ {
+  "name": "Apple",
+  "aliases": [
+   "iPhone",
+   "iPad"
+  ],
+  "groups": [
+   40,
+   157,
+   239
+  ]
+ },
+ {
+  "name": "Mikrofon i dźwięk",
+  "aliases": [
+   "Jakość dźwięku",
+   "Mikrofony"
+  ],
+  "groups": [
+   42,
+   107
+  ]
+ },
+ {
+  "name": "Hotele",
+  "aliases": [
+   "Hotel w Warszawie",
+   "Hotel w Krakowie"
+  ],
+  "groups": [
+   43,
+   129
+  ]
+ },
+ {
+  "name": "Hotel Paradise",
+  "aliases": [
+   "Hotel Paradise Karola"
+  ],
+  "groups": [
+   64
+  ]
+ },
+ {
+  "name": "Fryzura Karola",
+  "aliases": [
+   "Włosy Karola",
+   "Styl Karola"
+  ],
+  "groups": [
+   145,
+   172
+  ]
+ },
+ {
+  "name": "Urodziny Karola",
+  "aliases": [
+   "Urodziny"
+  ],
+  "groups": [
+   168
+  ]
+ },
+ {
+  "name": "Alkohol",
+  "aliases": [
+   "Alkohol w Polsce",
+   "Zakaz sprzedaży alkoholu",
+   "Wódka i whisky",
+   "Picie",
+   "Alkohol",
+   "Alkohol i jazda samochodem",
+   "Ograniczenia sprzedaży alkoholu",
+   "Reklamy alkoholu",
+   "Alkohol i prawo"
+  ],
+  "groups": [
+   39,
+   201,
+   233,
+   266,
+   384,
+   523,
+   547,
+   633,
+   655
+  ]
+ },
+ {
+  "name": "Makłowicz",
+  "aliases": [
+   "Robert Makłowicz"
+  ],
+  "groups": [
+   52
+  ]
+ },
+ {
+  "name": "Cukier i słodycze",
+  "aliases": [
+   "Cukier",
+   "Słodycze",
+   "Czekolada i słodycze",
+   "Czekolada"
+  ],
+  "groups": [
+   65,
+   76,
+   236
+  ]
+ },
+ {
+  "name": "Samoloty",
+  "aliases": [
+   "Loty samolotem"
+  ],
+  "groups": [
+   69
+  ]
+ },
+ {
+  "name": "Telewizja Polska",
+  "aliases": [
+   "TVP",
+   "Telewizja w Polsce"
+  ],
+  "groups": [
+   9,
+   70,
+   93
+  ]
+ },
+ {
+  "name": "Dzień Dobry TVN",
+  "aliases": [
+   "Dzień Dobry TVN",
+   "Kotarski w Dzień Dobry TVN"
+  ],
+  "groups": [
+   88,
+   113
+  ]
+ },
+ {
+  "name": "Kuba Wojewódzki",
+  "aliases": [
+   "Kuba"
+  ],
+  "groups": [
+   85
+  ]
+ },
+ {
+  "name": "Kamery",
+  "aliases": [
+   "Kamerki",
+   "Kamery w samochodach"
+  ],
+  "groups": [
+   77
+  ]
+ },
+ {
+  "name": "Internet",
+  "aliases": [
+   "Stary internet"
+  ],
+  "groups": [
+   78,
+   175
+  ]
+ },
+ {
+  "name": "Nowe studio",
+  "aliases": [
+   "Studio"
+  ],
+  "groups": [
+   79
+  ]
+ },
+ {
+  "name": "Koncerty",
+  "aliases": [
+   "Koncert w Barometrze"
+  ],
+  "groups": [
+   80
+  ]
+ },
+ {
+  "name": "Lody",
+  "aliases": [
+   "Lody LS",
+   "Degustacja lodów"
+  ],
+  "groups": [
+   81
+  ]
+ },
+ {
+  "name": "Papież",
+  "aliases": [
+   "Papież Franciszek"
+  ],
+  "groups": [
+   82
+  ]
+ },
+ {
+  "name": "Zmiana czasu",
+  "aliases": [
+   "Czas"
+  ],
+  "groups": [
+   84
+  ]
+ },
+ {
+  "name": "Tłusty Czwartek",
+  "aliases": [
+   "Pączki"
+  ],
+  "groups": [
+   86
+  ]
+ },
+ {
+  "name": "Słuchawki i audiofile",
+  "aliases": [
+   "Słuchawki Beats",
+   "Audiofile",
+   "Sprzęt audio"
+  ],
+  "groups": [
+   89,
+   92,
+   457
+  ]
+ },
+ {
+  "name": "Prawo jazdy",
+  "aliases": [
+   "Egzamin na prawo jazdy"
+  ],
+  "groups": [
+   90
+  ]
+ },
+ {
+  "name": "Spanie",
+  "aliases": [
+   "Sen",
+   "Mówienie przez sen",
+   "Porady na dobry sen"
+  ],
+  "groups": [
+   91,
+   285
+  ]
+ },
+ {
+  "name": "Porsche",
+  "aliases": [
+   "Porsche 911"
+  ],
+  "groups": [
+   95
+  ]
+ },
+ {
+  "name": "Jajka",
+  "aliases": [
+   "Jajko"
+  ],
+  "groups": [
+   96
+  ]
+ },
+ {
+  "name": "Koniec świata",
+  "aliases": [
+   "Koniec świata 21 października"
+  ],
+  "groups": [
+   98
+  ]
+ },
+ {
+  "name": "Parkowanie",
+  "aliases": [
+   "Parkingi",
+   "Strefa płatnego parkowania",
+   "Parkowanie"
+  ],
+  "groups": [
+   100,
+   406
+  ]
+ },
+ {
+  "name": "Śmierć i nieśmiertelność",
+  "aliases": [
+   "Śmierć",
+   "Nieśmiertelność"
+  ],
+  "groups": [
+   101,
+   176
+  ]
+ },
+ {
+  "name": "Wywiady",
+  "aliases": [
+   "Wywiad",
+   "Autoryzacja"
+  ],
+  "groups": [
+   102
+  ]
+ },
+ {
+  "name": "Wakacje",
+  "aliases": [
+   "Przerwa wakacyjna"
+  ],
+  "groups": [
+   103,
+   170
+  ]
+ },
+ {
+  "name": "Akcja charytatywna",
+  "aliases": [
+   "Zbiórka charytatywna"
+  ],
+  "groups": [
+   104
+  ]
+ },
+ {
+  "name": "Kawa",
+  "aliases": [
+   "Ekspres do kawy"
+  ],
+  "groups": [
+   105
+  ]
+ },
+ {
+  "name": "Krzesła",
+  "aliases": [
+   "Krzesło"
+  ],
+  "groups": [
+   106
+  ]
+ },
+ {
+  "name": "Woda",
+  "aliases": [
+   "Droga woda"
+  ],
+  "groups": [
+   109
+  ]
+ },
+ {
+  "name": "Instagram",
+  "aliases": [
+   "Filtry na Instagramie"
+  ],
+  "groups": [
+   110
+  ]
+ },
+ {
+  "name": "Rich Kids of Instagram",
+  "aliases": [
+   "Rich Kids of Instagram Poland",
+   "Bogate dzieci"
+  ],
+  "groups": [
+   206
+  ]
+ },
+ {
+  "name": "Wesela",
+  "aliases": [
+   "Ślub i wesele"
+  ],
+  "groups": [
+   111
+  ]
+ },
+ {
+  "name": "Gry i Nintendo Switch",
+  "aliases": [
+   "Nintendo Switch",
+   "Granie w gry"
+  ],
+  "groups": [
+   112,
+   229
+  ]
+ },
+ {
+  "name": "Audiobooki i BookBeat",
+  "aliases": [
+   "BookBeat",
+   "Ciekawe Historie",
+   "Book Beat",
+   "Reklama BookBeat"
+  ],
+  "groups": [
+   115,
+   701
+  ]
+ },
+ {
+  "name": "Kościół i religia",
+  "aliases": [
+   "Kościół katolicki",
+   "Religia w szkole"
+  ],
+  "groups": [
+   36,
+   116,
+   180
+  ]
+ },
+ {
+  "name": "Harry Potter",
+  "aliases": [
+   "Serial Harry Potter"
+  ],
+  "groups": [
+   119
+  ]
+ },
+ {
+  "name": "Rowery",
+  "aliases": [
+   "Rowerzyści"
+  ],
+  "groups": [
+   120
+  ]
+ },
+ {
+  "name": "Moda i ubrania",
+  "aliases": [
+   "Markowe ubrania",
+   "Ubrania"
+  ],
+  "groups": [
+   121,
+   162
+  ]
+ },
+ {
+  "name": "Horoskopy",
+  "aliases": [
+   "Astrologia"
+  ],
+  "groups": [
+   122
+  ]
+ },
+ {
+  "name": "Wrocław",
+  "aliases": [
+   "Wrocław i Wrocławianie"
+  ],
+  "groups": [
+   125
+  ]
+ },
+ {
+  "name": "Nowy Jork",
+  "aliases": [
+   "New York"
+  ],
+  "groups": [
+   127
+  ]
+ },
+ {
+  "name": "Podatki",
+  "aliases": [
+   "Podatek"
+  ],
+  "groups": [
+   134
+  ]
+ },
+ {
+  "name": "Młodzieżowe słowo roku",
+  "aliases": [
+   "Słownik młodzieżowy"
+  ],
+  "groups": [
+   135
+  ]
+ },
+ {
+  "name": "Kradzieże",
+  "aliases": [
+   "Złodzieje"
+  ],
+  "groups": [
+   136
+  ]
+ },
+ {
+  "name": "Spotify",
+  "aliases": [
+   "Playlisty Spotify"
+  ],
+  "groups": [
+   137
+  ]
+ },
+ {
+  "name": "Bitcoin",
+  "aliases": [
+   "Bitcoiny"
+  ],
+  "groups": [
+   138
+  ]
+ },
+ {
+  "name": "Remigiusz Mróz",
+  "aliases": [
+   "Mróz"
+  ],
+  "groups": [
+   141
+  ]
+ },
+ {
+  "name": "Pieniądze i szczęście",
+  "aliases": [
+   "Pieniądze"
+  ],
+  "groups": [
+   142,
+   205
+  ]
+ },
+ {
+  "name": "Bogactwo",
+  "aliases": [
+   "Bogacze"
+  ],
+  "groups": [
+   61
+  ]
+ },
+ {
+  "name": "Pornografia",
+  "aliases": [
+   "Ustawa o pornografii"
+  ],
+  "groups": [
+   146
+  ]
+ },
+ {
+  "name": "Mateusz Grzesiak i montażysta Mateusz",
+  "aliases": [
+   "Mateusz"
+  ],
+  "groups": [
+   147
+  ]
+ },
+ {
+  "name": "Gdańsk",
+  "aliases": [
+   "Powrót z Gdańska"
+  ],
+  "groups": [
+   150
+  ]
+ },
+ {
+  "name": "Tinder",
+  "aliases": [
+   "Tinder i widzowie"
+  ],
+  "groups": [
+   166
+  ]
+ },
+ {
+  "name": "Karta Zen",
+  "aliases": [
+   "Reklama Zen"
+  ],
+  "groups": [
+   171
+  ]
+ },
+ {
+  "name": "Obama",
+  "aliases": [
+   "Barack Obama"
+  ],
+  "groups": [
+   174
+  ]
+ },
+ {
+  "name": "Ola od montażu",
+  "aliases": [
+   "Ola"
+  ],
+  "groups": [
+   177
+  ]
+ },
+ {
+  "name": "Matura z matematyki",
+  "aliases": [
+   "Matematyka"
+  ],
+  "groups": [
+   178
+  ]
+ },
+ {
+  "name": "Allegro",
+  "aliases": [
+   "Oszuści na Allegro"
+  ],
+  "groups": [
+   187
+  ]
+ },
+ {
+  "name": "Mark Zuckerberg",
+  "aliases": [
+   "Zuckerberg"
+  ],
+  "groups": [
+   197
+  ]
+ },
+ {
+  "name": "Coca-Cola",
+  "aliases": [
+   "Coca-Cola ciekawostki"
+  ],
+  "groups": [
+   196
+  ]
+ },
+ {
+  "name": "Święta i Mikołaj",
+  "aliases": [
+   "Życzenia świąteczne",
+   "Mikołaj",
+   "Święta",
+   "Świąteczny stół",
+   "Wigilia i święta"
+  ],
+  "groups": [
+   5,
+   160,
+   198,
+   570,
+   572,
+   658
+  ]
+ },
+ {
+  "name": "Nauczyciele",
+  "aliases": [
+   "Nauczyciel"
+  ],
+  "groups": [
+   56
+  ]
+ },
+ {
+  "name": "Dentysta",
+  "aliases": [
+   "Wizyta u dentysty"
+  ],
+  "groups": [
+   193
+  ]
+ },
+ {
+  "name": "Kanye West",
+  "aliases": [
+   "Yeezus"
+  ],
+  "groups": [
+   215
+  ]
+ },
+ {
+  "name": "Stanowski",
+  "aliases": [
+   "Krzysztof Stanowski",
+   "Stanowski",
+   "Mazurek",
+   "Mazurek i Stanowski"
+  ],
+  "groups": [
+   234,
+   693
+  ]
+ },
+ {
+  "name": "Telewizor Pioneer Kuro",
+  "aliases": [
+   "Pioneer Kuro"
+  ],
+  "groups": [
+   235
+  ]
+ },
+ {
+  "name": "Azbest",
+  "aliases": [
+   "Spisek azbestowy"
+  ],
+  "groups": [
+   238
+  ]
+ },
+ {
+  "name": "Pandemia",
+  "aliases": [
+   "Covid"
+  ],
+  "groups": [
+   231
+  ]
+ },
+ {
+  "name": "Inflacja",
+  "aliases": [
+   "Inflacja i 500 plus"
+  ],
+  "groups": [
+   226
+  ]
+ },
+ {
+  "name": "Pizza",
+  "aliases": [
+   "Pizza online"
+  ],
+  "groups": [
+   51
+  ]
+ },
+ {
+  "name": "Burgery",
+  "aliases": [
+   "Hamburgery"
+  ],
+  "groups": [
+   161
+  ]
+ },
+ {
+  "name": "Taksówkarze",
+  "aliases": [
+   "Taksówkarz",
+   "Taksówkarze",
+   "Taksówki w Warszawie"
+  ],
+  "groups": [
+   74,
+   549
+  ]
+ },
+ {
+  "name": "Ryby i wędkowanie",
+  "aliases": [
+   "Łowienie ryb"
+  ],
+  "groups": [
+   60
+  ]
+ },
+ {
+  "name": "Policja",
+  "aliases": [
+   "Policjanci",
+   "Skecze z policjantem",
+   "Kamerki u policjantów",
+   "Policja"
+  ],
+  "groups": [
+   18,
+   311
+  ]
+ },
+ {
+  "name": "Okulary",
+  "aliases": [
+   "Okulary Włodka"
+  ],
+  "groups": [
+   57
+  ]
+ },
+ {
+  "name": "Memy",
+  "aliases": [
+   "#memyls",
+   "Przegląd memów",
+   "Memy",
+   "Mem na dziś"
+  ],
+  "groups": [
+   58,
+   350,
+   482
+  ]
+ },
+ {
+  "name": "Piractwo",
+  "aliases": [
+   "Chomikuj"
+  ],
+  "groups": [
+   209
+  ]
+ },
+ {
+  "name": "Google Maps",
+  "aliases": [
+   "Mapy Google"
+  ],
+  "groups": [
+   211
+  ]
+ },
+ {
+  "name": "Chorwacja i kamper",
+  "aliases": [
+   "Wyjazd do Chorwacji"
+  ],
+  "groups": [
+   212
+  ]
+ },
+ {
+  "name": "Opera",
+  "aliases": [
+   "Opera Narodowa"
+  ],
+  "groups": [
+   230
+  ]
+ },
+ {
+  "name": "Pianino",
+  "aliases": [
+   "Włodek pianista"
+  ],
+  "groups": [
+   214
+  ]
+ },
+ {
+  "name": "Bieganie i maraton",
+  "aliases": [
+   "Maraton Karola",
+   "Bieganie",
+   "Maraton Warszawski",
+   "Maraton"
+  ],
+  "groups": [
+   165,
+   223,
+   421
+  ]
+ },
+ {
+  "name": "Polska a Stany",
+  "aliases": [
+   "Polska kontra Stany"
+  ],
+  "groups": [
+   3,
+   133
+  ]
+ },
+ {
+  "name": "Książka Lekko Stronniczych",
+  "aliases": [
+   "Promocja książki"
+  ],
+  "groups": [
+   63
+  ]
+ },
+ {
+  "name": "Andrzej Duda i prezydent",
+  "aliases": [
+   "Andrzej Duda",
+   "Prezydent"
+  ],
+  "groups": [
+   189
+  ]
+ },
+ {
+  "name": "Dzieci",
+  "aliases": [
+   "Wychowywanie dzieci"
+  ],
+  "groups": [
+   35
+  ]
+ },
+ {
+  "name": "Rodzice",
+  "aliases": [
+   "Zawód rodzica"
+  ],
+  "groups": [
+   73
+  ]
+ },
+ {
+  "name": "Depresja",
+  "aliases": [
+   "Depresja i styl życia"
+  ],
+  "groups": [
+   192
+  ]
+ },
+ {
+  "name": "Małżeństwo",
+  "aliases": [
+   "Małżeństwa"
+  ],
+  "groups": [
+   186
+  ]
+ },
+ {
+  "name": "Zima i śnieg",
+  "aliases": [
+   "Śnieżkomat"
+  ],
+  "groups": [
+   200
+  ]
+ },
+ {
+  "name": "Samotność",
+  "aliases": [
+   "Samotność i mózg"
+  ],
+  "groups": [
+   163
+  ]
+ },
+ {
+  "name": "Przeprosiny",
+  "aliases": [
+   "Przepraszanie"
+  ],
+  "groups": [
+   149
+  ]
+ },
+ {
+  "name": "Prywatność",
+  "aliases": [
+   "Prywatność w sieci"
+  ],
+  "groups": [
+   222
+  ]
+ },
+ {
+  "name": "Wolność",
+  "aliases": [
+   "Wolność wyboru"
+  ],
+  "groups": [
+   220
+  ]
+ },
+ {
+  "name": "Prawa autorskie",
+  "aliases": [
+   "Copyright"
+  ],
+  "groups": [
+   224
+  ]
+ },
+ {
+  "name": "Choroba Włodka",
+  "aliases": [
+   "Choroba prowadzących"
+  ],
+  "groups": [
+   232
+  ]
+ },
+ {
+  "name": "Psy",
+  "aliases": [
+   "Pies"
+  ],
+  "groups": [
+   248
+  ]
+ },
+ {
+  "name": "Wiadomości lekko stronnicze",
+  "aliases": [
+   "Parodia wiadomości"
+  ],
+  "groups": [
+   182
+  ]
+ },
+ {
+  "name": "Tygodnik Powszechny",
+  "aliases": [
+   "Podsumowanie roku"
+  ],
+  "groups": [
+   199
+  ]
+ },
+ {
+  "name": "Chleb",
+  "aliases": [
+   "Piekarnia",
+   "Chleb żytni"
+  ],
+  "groups": [
+   250
+  ]
+ },
+ {
+  "name": "Ferrari",
+  "aliases": [
+   "Purrari"
+  ],
+  "groups": [
+   263
+  ]
+ },
+ {
+  "name": "Mercedes",
+  "aliases": [
+   "Mercedes klasy S"
+  ],
+  "groups": [
+   265
+  ]
+ },
+ {
+  "name": "Lexus",
+  "aliases": [
+   "Lexus LS"
+  ],
+  "groups": [
+   320
+  ]
+ },
+ {
+  "name": "Radek Kotarski",
+  "aliases": [
+   "Kotarski",
+   "Radek Kotarski",
+   "Radosław Kotarski"
+  ],
+  "groups": [
+   219,
+   300,
+   302
+  ]
+ },
+ {
+  "name": "Włodek Markowicz jako temat",
+  "aliases": [
+   "Markowicz",
+   "Poseł Markowicz"
+  ],
+  "groups": [
+   268
+  ]
+ },
+ {
+  "name": "Urodziny Włodka",
+  "aliases": [
+   "Życzenia urodzinowe dla Włodka"
+  ],
+  "groups": [
+   257
+  ]
+ },
+ {
+  "name": "Blog Forum Gdańsk",
+  "aliases": [
+   "Blogerzy z Gdańska"
+  ],
+  "groups": [
+   272
+  ]
+ },
+ {
+  "name": "Marynarka Włodka",
+  "aliases": [
+   "Marynarka za 59 złotych"
+  ],
+  "groups": [
+   304
+  ]
+ },
+ {
+  "name": "Konkurs na iPada",
+  "aliases": [
+   "Konkurs z iPadem"
+  ],
+  "groups": [
+   303
+  ]
+ },
+ {
+  "name": "500. odcinek",
+  "aliases": [
+   "Odcinek 500"
+  ],
+  "groups": [
+   294
+  ]
+ },
+ {
+  "name": "2000. odcinek",
+  "aliases": [
+   "Odcinek 2000"
+  ],
+  "groups": [
+   458
+  ]
+ },
+ {
+  "name": "Mars",
+  "aliases": [
+   "Loty na Marsa",
+   "Misja na Marsa"
+  ],
+  "groups": [
+   291
+  ]
+ },
+ {
+  "name": "Dinozaury",
+  "aliases": [
+   "Klonowanie dinozaurów"
+  ],
+  "groups": [
+   271
+  ]
+ },
+ {
+  "name": "Japonia",
+  "aliases": [
+   "Wrażenia z Japonii"
+  ],
+  "groups": [
+   267
+  ]
+ },
+ {
+  "name": "Indie",
+  "aliases": [
+   "Rzeczy z Indii"
+  ],
+  "groups": [
+   269
+  ]
+ },
+ {
+  "name": "Trzaskowski",
+  "aliases": [
+   "Rafał Trzaskowski"
+  ],
+  "groups": [
+   327
+  ]
+ },
+ {
+  "name": "ChatGPT",
+  "aliases": [
+   "Czat GPT"
+  ],
+  "groups": [
+   331
+  ]
+ },
+ {
+  "name": "Sztuczna inteligencja",
+  "aliases": [
+   "AI",
+   "Generatory obrazów AI",
+   "Sztuczna inteligencja"
+  ],
+  "groups": [
+   169,
+   314,
+   332,
+   465
+  ]
+ },
+ {
+  "name": "Oscary",
+  "aliases": [
+   "Oskary"
+  ],
+  "groups": [
+   274
+  ]
+ },
+ {
+  "name": "Igrzyska olimpijskie",
+  "aliases": [
+   "Olimpiada"
+  ],
+  "groups": [
+   276
+  ]
+ },
+ {
+  "name": "Fast foody",
+  "aliases": [
+   "Fast food"
+  ],
+  "groups": [
+   279
+  ]
+ },
+ {
+  "name": "Pytanie na śniadanie",
+  "aliases": [
+   "Śniadaniówka"
+  ],
+  "groups": [
+   282
+  ]
+ },
+ {
+  "name": "TikTok",
+  "aliases": [
+   "Tiktoki"
+  ],
+  "groups": [
+   319
+  ]
+ },
+ {
+  "name": "Lego",
+  "aliases": [
+   "Klocki Lego"
+  ],
+  "groups": [
+   317
+  ]
+ },
+ {
+  "name": "Szczepionki",
+  "aliases": [
+   "Szczepienia"
+  ],
+  "groups": [
+   324
+  ]
+ },
+ {
+  "name": "Igor",
+  "aliases": [
+   "Dzwonienie do Igora"
+  ],
+  "groups": [
+   328
+  ]
+ },
+ {
+  "name": "Wielki Post",
+  "aliases": [
+   "Post"
+  ],
+  "groups": [
+   307
+  ]
+ },
+ {
+  "name": "Eurowizja",
+  "aliases": [
+   "Blanka na Eurowizji"
+  ],
+  "groups": [
+   422
+  ]
+ },
+ {
+  "name": "Piłka nożna i mistrzostwa",
+  "aliases": [
+   "Euro",
+   "Mundial",
+   "Ranking FIFA"
+  ],
+  "groups": [
+   335,
+   390,
+   460
+  ]
+ },
+ {
+  "name": "Justin Bieber",
+  "aliases": [
+   "Bieber"
+  ],
+  "groups": [
+   334
+  ]
+ },
+ {
+  "name": "Playboy",
+  "aliases": [
+   "Wywiady w Playboyu"
+  ],
+  "groups": [
+   337
+  ]
+ },
+ {
+  "name": "Lotto i loterie",
+  "aliases": [
+   "Lotto",
+   "Loterie"
+  ],
+  "groups": [
+   338,
+   360
+  ]
+ },
+ {
+  "name": "Edyta Górniak",
+  "aliases": [
+   "Górniak"
+  ],
+  "groups": [
+   342
+  ]
+ },
+ {
+  "name": "Księżyc",
+  "aliases": [
+   "Lądowanie na Księżycu"
+  ],
+  "groups": [
+   348
+  ]
+ },
+ {
+  "name": "Asteroidy",
+  "aliases": [
+   "Asteroida"
+  ],
+  "groups": [
+   349
+  ]
+ },
+ {
+  "name": "NASA",
+  "aliases": [
+   "Wydatki NASA"
+  ],
+  "groups": [
+   352
+  ]
+ },
+ {
+  "name": "Imponderabilia",
+  "aliases": [
+   "Kanał Imponderabilia"
+  ],
+  "groups": [
+   353
+  ]
+ },
+ {
+  "name": "Kickstarter",
+  "aliases": [
+   "Zbiórki na Kickstarterze"
+  ],
+  "groups": [
+   405
+  ]
+ },
+ {
+  "name": "Biedronka",
+  "aliases": [
+   "Produkty z Biedronki"
+  ],
+  "groups": [
+   407
+  ]
+ },
+ {
+  "name": "Starbucks",
+  "aliases": [
+   "Kawa ze Starbucksa"
+  ],
+  "groups": [
+   495
+  ]
+ },
+ {
+  "name": "Red Bull",
+  "aliases": [
+   "Energetyki"
+  ],
+  "groups": [
+   470
+  ]
+ },
+ {
+  "name": "Black Friday",
+  "aliases": [
+   "Czarny piątek"
+  ],
+  "groups": [
+   367
+  ]
+ },
+ {
+  "name": "Nutella",
+  "aliases": [
+   "Krem orzechowy"
+  ],
+  "groups": [
+   444
+  ]
+ },
+ {
+  "name": "Netflix",
+  "aliases": [
+   "Seriale Netflixa"
+  ],
+  "groups": [
+   438
+  ]
+ },
+ {
+  "name": "Donald Trump",
+  "aliases": [
+   "Trump"
+  ],
+  "groups": [
+   447
+  ]
+ },
+ {
+  "name": "Klan",
+  "aliases": [
+   "Serial Klan"
+  ],
+  "groups": [
+   454
+  ]
+ },
+ {
+  "name": "Fame MMA",
+  "aliases": [
+   "Freak fighty"
+  ],
+  "groups": [
+   464
+  ]
+ },
+ {
+  "name": "Alfa Romeo",
+  "aliases": [
+   "Alfa Romeo Matiego",
+   "Alfa Romeo"
+  ],
+  "groups": [
+   466,
+   708
+  ]
+ },
+ {
+  "name": "Bluzy charytatywne",
+  "aliases": [
+   "Bluza Karola",
+   "Licytacja bluzy"
+  ],
+  "groups": [
+   428,
+   399
+  ]
+ },
+ {
+  "name": "Sweter Włodka",
+  "aliases": [
+   "Sweter od teściowej"
+  ],
+  "groups": [
+   462
+  ]
+ },
+ {
+  "name": "Batman",
+  "aliases": [
+   "Nowy Batman"
+  ],
+  "groups": [
+   394
+  ]
+ },
+ {
+  "name": "Halloween",
+  "aliases": [
+   "Przebranie na Halloween"
+  ],
+  "groups": [
+   431
+  ]
+ },
+ {
+  "name": "Jezus",
+  "aliases": [
+   "Twarz Jezusa"
+  ],
+  "groups": [
+   430
+  ]
+ },
+ {
+  "name": "Pszczoły",
+  "aliases": [
+   "Pszczółka Maja"
+  ],
+  "groups": [
+   373
+  ]
+ },
+ {
+  "name": "Banany",
+  "aliases": [
+   "Akcja z bananami"
+  ],
+  "groups": [
+   366
+  ]
+ },
+ {
+  "name": "Pingwiny",
+  "aliases": [
+   "Pingwiny w Afryce"
+  ],
+  "groups": [
+   492
+  ]
+ },
+ {
+  "name": "Lech Wałęsa",
+  "aliases": [
+   "Wałęsa"
+  ],
+  "groups": [
+   321
+  ]
+ },
+ {
+  "name": "Dawid Myśliwiec",
+  "aliases": [
+   "Myśliwiec"
+  ],
+  "groups": [
+   322
+  ]
+ },
+ {
+  "name": "Pociągi i PKP",
+  "aliases": [
+   "PKP",
+   "Historie z pociągów"
+  ],
+  "groups": [
+   289,
+   493
+  ]
+ },
+ {
+  "name": "Studia",
+  "aliases": [
+   "Wspomnienia ze studiów",
+   "Wybór studiów",
+   "Studenci",
+   "Akademiki",
+   "Studia"
+  ],
+  "groups": [
+   151,
+   258,
+   351
+  ]
+ },
+ {
+  "name": "Wspomnienia ze szkoły",
+  "aliases": [
+   "Szkoła dawniej",
+   "Wspomnienia z liceum"
+  ],
+  "groups": [
+   262,
+   292
+  ]
+ },
+ {
+  "name": "Szkoła w Robczycach",
+  "aliases": [
+   "Idealna szkoła",
+   "Szkoła w Chmurze"
+  ],
+  "groups": [
+   488,
+   443
+  ]
+ },
+ {
+  "name": "Toalety",
+  "aliases": [
+   "Skibidi toilet"
+  ],
+  "groups": [
+   315
+  ]
+ },
+ {
+  "name": "Złość",
+  "aliases": [
+   "Opanowanie złości"
+  ],
+  "groups": [
+   316
+  ]
+ },
+ {
+  "name": "Stres",
+  "aliases": [
+   "Radzenie sobie ze stresem"
+  ],
+  "groups": [
+   435
+  ]
+ },
+ {
+  "name": "Rozwody",
+  "aliases": [
+   "Skala rozwodów"
+  ],
+  "groups": [
+   419
+  ]
+ },
+ {
+  "name": "Lata 90.",
+  "aliases": [
+   "Nostalgia za latami 90."
+  ],
+  "groups": [
+   420
+  ]
+ },
+ {
+  "name": "Sukces",
+  "aliases": [
+   "Czym jest sukces"
+  ],
+  "groups": [
+   260
+  ]
+ },
+ {
+  "name": "Wiara i przepowiednie",
+  "aliases": [
+   "Wiara w przepowiednie"
+  ],
+  "groups": [
+   252
+  ]
+ },
+ {
+  "name": "Celebryci",
+  "aliases": [
+   "Czym jest celebryta"
+  ],
+  "groups": [
+   293
+  ]
+ },
+ {
+  "name": "Muzyka dawniej i dziś",
+  "aliases": [
+   "Muzyka z lat 70."
+  ],
+  "groups": [
+   264
+  ]
+ },
+ {
+  "name": "Mechanik",
+  "aliases": [
+   "Rachunek u mechanika"
+  ],
+  "groups": [
+   256
+  ]
+ },
+ {
+  "name": "Kurczak",
+  "aliases": [
+   "Kurczaki"
+  ],
+  "groups": [
+   286
+  ]
+ },
+ {
+  "name": "Śmieci",
+  "aliases": [
+   "Odpady"
+  ],
+  "groups": [
+   297
+  ]
+ },
+ {
+  "name": "Sąsiedzi",
+  "aliases": [
+   "Donoszenie na sąsiada",
+   "Sąsiedzi i hałas",
+   "Hałaśliwi sąsiedzi"
+  ],
+  "groups": [
+   308,
+   501
+  ]
+ },
+ {
+  "name": "Paczki od widzów",
+  "aliases": [
+   "Paczki"
+  ],
+  "groups": [
+   461
+  ]
+ },
+ {
+  "name": "Merch Lekko Stronniczy",
+  "aliases": [
+   "Koszulki Lekko Stronniczy"
+  ],
+  "groups": [
+   341
+  ]
+ },
+ {
+  "name": "Emerytura",
+  "aliases": [
+   "Wcześniejsza emerytura"
+  ],
+  "groups": [
+   313
+  ]
+ },
+ {
+  "name": "Ceny mieszkań",
+  "aliases": [
+   "Jawność cen mieszkań"
+  ],
+  "groups": [
+   449
+  ]
+ },
+ {
+  "name": "Samochody elektryczne",
+  "aliases": [
+   "Elektryki"
+  ],
+  "groups": [
+   455
+  ]
+ },
+ {
+  "name": "Chiny",
+  "aliases": [
+   "Chińskie auta",
+   "Kariera w Chinach"
+  ],
+  "groups": [
+   400,
+   401
+  ]
+ },
+ {
+  "name": "Android kontra iOS",
+  "aliases": [
+   "Android vs iPhone"
+  ],
+  "groups": [
+   381
+  ]
+ },
+ {
+  "name": "Google",
+  "aliases": [
+   "Co wpisują w Google"
+  ],
+  "groups": [
+   380
+  ]
+ },
+ {
+  "name": "MacBook",
+  "aliases": [
+   "Mac"
+  ],
+  "groups": [
+   427
+  ]
+ },
+ {
+  "name": "Laptopy",
+  "aliases": [
+   "Wybór laptopa"
+  ],
+  "groups": [
+   354,
+   494
+  ]
+ },
+ {
+  "name": "Anonimowość w internecie",
+  "aliases": [
+   "Anonimowość"
+  ],
+  "groups": [
+   417
+  ]
+ },
+ {
+  "name": "Ateizm",
+  "aliases": [
+   "Ateiści"
+  ],
+  "groups": [
+   450
+  ]
+ },
+ {
+  "name": "Dzień Kobiet",
+  "aliases": [
+   "8 marca"
+  ],
+  "groups": [
+   468
+  ]
+ },
+ {
+  "name": "Marcin Prokop",
+  "aliases": [
+   "Prokop"
+  ],
+  "groups": [
+   451
+  ]
+ },
+ {
+  "name": "Perfumy",
+  "aliases": [
+   "Zapachy"
+  ],
+  "groups": [
+   452
+  ]
+ },
+ {
+  "name": "Siłownia",
+  "aliases": [
+   "Podnoszenie ciężarów"
+  ],
+  "groups": [
+   453
+  ]
+ },
+ {
+  "name": "Rekordy Guinnessa",
+  "aliases": [
+   "Rekord Guinnessa"
+  ],
+  "groups": [
+   346
+  ]
+ },
+ {
+  "name": "Mandaty",
+  "aliases": [
+   "Mandaty drogowe"
+  ],
+  "groups": [
+   404
+  ]
+ },
+ {
+  "name": "Familiada",
+  "aliases": [
+   "Teleturniej Familiada"
+  ],
+  "groups": [
+   359
+  ]
+ },
+ {
+  "name": "Zęby",
+  "aliases": [
+   "Wybielanie zębów"
+  ],
+  "groups": [
+   356
+  ]
+ },
+ {
+  "name": "Przeszczep włosów",
+  "aliases": [
+   "Łysienie"
+  ],
+  "groups": [
+   375
+  ]
+ },
+ {
+  "name": "Maski",
+  "aliases": [
+   "Maseczki"
+  ],
+  "groups": [
+   387
+  ]
+ },
+ {
+  "name": "Butelki",
+  "aliases": [
+   "Butelki Kropli Beskidu"
+  ],
+  "groups": [
+   391
+  ]
+ },
+ {
+  "name": "Bezdomni",
+  "aliases": [
+   "Bezdomny"
+  ],
+  "groups": [
+   386
+  ]
+ },
+ {
+  "name": "Mleko",
+  "aliases": [
+   "Mleko UHT"
+  ],
+  "groups": [
+   378
+  ]
+ },
+ {
+  "name": "Herbata",
+  "aliases": [
+   "Herbata granulowana"
+  ],
+  "groups": [
+   358
+  ]
+ },
+ {
+  "name": "Wojsko",
+  "aliases": [
+   "Obowiązkowa służba wojskowa"
+  ],
+  "groups": [
+   433
+  ]
+ },
+ {
+  "name": "Burmistrz Ropczyc",
+  "aliases": [
+   "Włodek na burmistrza"
+  ],
+  "groups": [
+   434
+  ]
+ },
+ {
+  "name": "Makijaż i kosmetyki",
+  "aliases": [
+   "Kosmetyki"
+  ],
+  "groups": [
+   284
+  ]
+ },
+ {
+  "name": "Twitter",
+  "aliases": [
+   "Politycy na Twitterze"
+  ],
+  "groups": [
+   478
+  ]
+ },
+ {
+  "name": "Kłótnie prowadzących",
+  "aliases": [
+   "Udawana kłótnia"
+  ],
+  "groups": [
+   382
+  ]
+ },
+ {
+  "name": "Dzień jednego tematu",
+  "aliases": [
+   "Zasady dnia jednego tematu"
+  ],
+  "groups": [
+   403
+  ]
+ },
+ {
+  "name": "TV Wodzisław",
+  "aliases": [
+   "Telewizja Wodzisław"
+  ],
+  "groups": [
+   365
+  ]
+ },
+ {
+  "name": "Monetki",
+  "aliases": [
+   "Moneta"
+  ],
+  "groups": [
+   385
+  ]
+ },
+ {
+  "name": "Koszulki",
+  "aliases": [
+   "Wyprasowana koszula",
+   "Kurczące się koszulki"
+  ],
+  "groups": [
+   277
+  ]
+ },
+ {
+  "name": "Powrót Karola",
+  "aliases": [
+   "Karol wraca",
+   "Powrót Karola z USA"
+  ],
+  "groups": [
+   506
+  ]
+ },
+ {
+  "name": "Casting",
+  "aliases": [
+   "Casting Włodka",
+   "Parodia castingu"
+  ],
+  "groups": [
+   503
+  ]
+ },
+ {
+  "name": "Top Model",
+  "aliases": [
+   "Kontrowersje wokół Top Model"
+  ],
+  "groups": [
+   509
+  ]
+ },
+ {
+  "name": "Ernest Hemingway",
+  "aliases": [
+   "Hemingway",
+   "Ruchome święto"
+  ],
+  "groups": [
+   510
+  ]
+ },
+ {
+  "name": "Niemiecka telewizja RBB",
+  "aliases": [
+   "Chatroulette w niemieckiej TV",
+   "Niemiecka telewizja"
+  ],
+  "groups": [
+   511
+  ]
+ },
+ {
+  "name": "Marihuana",
+  "aliases": [
+   "Legalizacja marihuany",
+   "Marihuana w Holandii",
+   "Marihuana i mózg",
+   "Marihuana"
+  ],
+  "groups": [
+   66,
+   513,
+   514
+  ]
+ },
+ {
+  "name": "Abonament RTV",
+  "aliases": [
+   "Koniec abonamentu RTV"
+  ],
+  "groups": [
+   518
+  ]
+ },
+ {
+  "name": "Aspiryna",
+  "aliases": [
+   "Fałszywa aspiryna z Chin"
+  ],
+  "groups": [
+   526
+  ]
+ },
+ {
+  "name": "Sposoby na kaca",
+  "aliases": [
+   "Metody na kaca",
+   "Kac"
+  ],
+  "groups": [
+   550
+  ]
+ },
+ {
+  "name": "Bruce Springsteen",
+  "aliases": [
+   "Springsteen",
+   "Kącik poleceń: Springsteen"
+  ],
+  "groups": [
+   529
+  ]
+ },
+ {
+  "name": "Oddawanie krwi",
+  "aliases": [
+   "Krew",
+   "Włodek oddał krew"
+  ],
+  "groups": [
+   533
+  ]
+ },
+ {
+  "name": "Anglicy w Krakowie",
+  "aliases": [
+   "Euro w Krakowie",
+   "Brytole w Krakowie"
+  ],
+  "groups": [
+   535
+  ]
+ },
+ {
+  "name": "Lekko Stronnicza Akcja",
+  "aliases": [
+   "Akcja LS",
+   "Koszulki akcji"
+  ],
+  "groups": [
+   541
+  ]
+ },
+ {
+  "name": "Aukcja łapy Iron Mana",
+  "aliases": [
+   "Maska Iron Mana",
+   "Aukcja charytatywna Iron Mana"
+  ],
+  "groups": [
+   543
+  ]
+ },
+ {
+  "name": "Medytacja",
+  "aliases": [
+   "Medytacja vipassana"
+  ],
+  "groups": [
+   544
+  ]
+ },
+ {
+  "name": "Delfiny",
+  "aliases": [
+   "Język delfinów",
+   "Zatoka delfinów"
+  ],
+  "groups": [
+   545
+  ]
+ },
+ {
+  "name": "Quake",
+  "aliases": [
+   "Klan Włodka w Quake",
+   "Turniej Quake"
+  ],
+  "groups": [
+   546
+  ]
+ },
+ {
+  "name": "Lotnisko Chopina",
+  "aliases": [
+   "Pasażerka na lotnisku Chopina"
+  ],
+  "groups": [
+   548
+  ]
+ },
+ {
+  "name": "Amber Gold",
+  "aliases": [
+   "Afera Amber Gold"
+  ],
+  "groups": [
+   552
+  ]
+ },
+ {
+  "name": "UFO",
+  "aliases": [
+   "Filmiki o UFO",
+   "Kręgi zbożowe"
+  ],
+  "groups": [
+   560
+  ]
+ },
+ {
+  "name": "Jak Karol i Włodek się poznali",
+  "aliases": [
+   "Pierwsze spotkanie Karola i Włodka"
+  ],
+  "groups": [
+   563
+  ]
+ },
+ {
+  "name": "Włodek jak Lenin",
+  "aliases": [
+   "Lenin",
+   "Reklama Heyah z Leninem"
+  ],
+  "groups": [
+   575
+  ]
+ },
+ {
+  "name": "Brazylia",
+  "aliases": [
+   "Anegdota z Brazylii",
+   "Brazylia po mundialu"
+  ],
+  "groups": [
+   578
+  ]
+ },
+ {
+  "name": "Ceny paliw",
+  "aliases": [
+   "Benzyna po 6 zł",
+   "Drogie paliwo"
+  ],
+  "groups": [
+   579,
+   654
+  ]
+ },
+ {
+  "name": "Zakopane",
+  "aliases": [
+   "Korki w Zakopanem",
+   "KFS w Zakopanem"
+  ],
+  "groups": [
+   596
+  ]
+ },
+ {
+  "name": "MLM",
+  "aliases": [
+   "Skecz o MLM",
+   "Sprzedaż w MLM"
+  ],
+  "groups": [
+   601
+  ]
+ },
+ {
+  "name": "Wybuchające telefony",
+  "aliases": [
+   "Wybuch telefonu"
+  ],
+  "groups": [
+   603
+  ]
+ },
+ {
+  "name": "Pasażerowie samolotów",
+  "aliases": [
+   "Drzwi samolotu",
+   "Pasażer i samolot"
+  ],
+  "groups": [
+   594,
+   604
+  ]
+ },
+ {
+  "name": "Fałszywi policjanci",
+  "aliases": [
+   "Oszustwa na policjanta"
+  ],
+  "groups": [
+   674
+  ]
+ },
+ {
+  "name": "Amazon",
+  "aliases": [
+   "Hejt na Amazona",
+   "Paczka Amazona"
+  ],
+  "groups": [
+   609
+  ]
+ },
+ {
+  "name": "Zamek w Mosznej",
+  "aliases": [
+   "Moszna",
+   "Pałacyki ZUS-u"
+  ],
+  "groups": [
+   614
+  ]
+ },
+ {
+  "name": "Homeopatia",
+  "aliases": [
+   "Tydzień homeopatii"
+  ],
+  "groups": [
+   619
+  ]
+ },
+ {
+  "name": "Interstellar",
+  "aliases": [
+   "Hans Zimmer i Interstellar"
+  ],
+  "groups": [
+   637
+  ]
+ },
+ {
+  "name": "Kamper",
+  "aliases": [
+   "Wyjazd kamperem",
+   "Wakacje kamperem",
+   "Camper van",
+   "Kemping",
+   "Kamper"
+  ],
+  "groups": [
+   463,
+   702,
+   703
+  ]
+ },
+ {
+  "name": "Ferrero Rocher",
+  "aliases": [
+   "Ferrero Rocher jako luksus"
+  ],
+  "groups": [
+   704
+  ]
+ },
+ {
+  "name": "Graham Hancock",
+  "aliases": [
+   "Hancock i Atlantyda"
+  ],
+  "groups": [
+   706
+  ]
+ },
+ {
+  "name": "Taco Hemingway",
+  "aliases": [
+   "Taco",
+   "Nowy album Taco"
+  ],
+  "groups": [
+   707
+  ]
+ },
+ {
+  "name": "GTA 6",
+  "aliases": [
+   "Premiera GTA 6"
+  ],
+  "groups": [
+   709
+  ]
+ },
+ {
+  "name": "Lama Krystal",
+  "aliases": [
+   "Lama Krystal od Oli"
+  ],
+  "groups": [
+   700
+  ]
+ },
+ {
+  "name": "Reklama nauki angielskiego",
+  "aliases": [
+   "Platforma do nauki angielskiego"
+  ],
+  "groups": [
+   697
+  ]
+ },
+ {
+  "name": "Stare reklamy",
+  "aliases": [
+   "Reklamy z lat 90.",
+   "Reklamy z lat 80."
+  ],
+  "groups": [
+   600
+  ]
+ },
+ {
+  "name": "Książka Wykluczeni i Remigiusz Mróz",
+  "aliases": [
+   "Książka Mroza",
+   "Wykluczeni",
+   "Telefon do Mroza"
+  ],
+  "groups": [
+   635,
+   645,
+   692
+  ]
+ },
+ {
+  "name": "Billboardy",
+  "aliases": [
+   "Billboardy w kampaniach"
+  ],
+  "groups": [
+   592,
+   630
+  ]
+ },
+ {
+  "name": "Montażyści",
+  "aliases": [
+   "Montażyści LS"
+  ],
+  "groups": [
+   685,
+   698
+  ]
+ },
+ {
+  "name": "GeoGuessr",
+  "aliases": [
+   "GeoWizard"
+  ],
+  "groups": [
+   662
+  ]
+ },
+ {
+  "name": "Disco polo",
+  "aliases": [
+   "Piętnowanie disco polo"
+  ],
+  "groups": [
+   659
+  ]
+ },
+ {
+  "name": "Ręka Boga",
+  "aliases": [
+   "Ręka Boga Maradony"
+  ],
+  "groups": [
+   669
+  ]
+ },
+ {
+  "name": "400 tysięcy subskrypcji",
+  "aliases": [
+   "Wyzwanie 400 tys. subskrypcji"
+  ],
+  "groups": [
+   670
+  ]
+ },
+ {
+  "name": "Wielbłądy",
+  "aliases": [
+   "Wielbłąd w Kielcach"
+  ],
+  "groups": [
+   667
+  ]
+ },
+ {
+  "name": "Pogrzeby",
+  "aliases": [
+   "Piosenki na pogrzeb",
+   "Mowa pogrzebowa"
+  ],
+  "groups": [
+   668
+  ]
+ },
+ {
+  "name": "Kosmos",
+  "aliases": [
+   "Życie w kosmosie",
+   "Promieniowanie w kosmosie"
+  ],
+  "groups": [
+   647,
+   691
+  ]
+ },
+ {
+  "name": "Ziemniaki",
+  "aliases": [
+   "Frytki i ziemniaki"
+  ],
+  "groups": [
+   648
+  ]
+ },
+ {
+  "name": "Szczęście",
+  "aliases": [
+   "Badania o szczęściu"
+  ],
+  "groups": [
+   649
+  ]
+ },
+ {
+  "name": "Majonez",
+  "aliases": [
+   "Który majonez najlepszy"
+  ],
+  "groups": [
+   679
+  ]
+ },
+ {
+  "name": "Rolnik szuka żony",
+  "aliases": [
+   "Doda szuka męża"
+  ],
+  "groups": [
+   634
+  ]
+ },
+ {
+  "name": "Lamborghini i Ferrari",
+  "aliases": [
+   "McDonald's dowozi Ferrari",
+   "Lamborghini Aventador"
+  ],
+  "groups": [
+   636
+  ]
+ },
+ {
+  "name": "Sushi",
+  "aliases": [
+   "Sushi z Figurskim",
+   "Body sushi"
+  ],
+  "groups": [
+   584
+  ]
+ },
+ {
+  "name": "Ekrany dotykowe w autach",
+  "aliases": [
+   "Przyciski kontra ekrany"
+  ],
+  "groups": [
+   696
+  ]
+ },
+ {
+  "name": "Kanibalizm",
+  "aliases": [
+   "Żarty o kanibalizmie"
+  ],
+  "groups": [
+   684
+  ]
+ },
+ {
+  "name": "Ile to jest bilion",
+  "aliases": [
+   "Bilion dolarów"
+  ],
+  "groups": [
+   664
+  ]
+ },
+ {
+  "name": "Apple TV",
+  "aliases": [
+   "Akcesoria do Apple TV"
+  ],
+  "groups": [
+   705
+  ]
+ },
+ {
+  "name": "Matura",
+  "aliases": [
+   "Zdawalność matur",
+   "Przeciek matury"
+  ],
+  "groups": [
+   589
+  ]
+ },
+ {
+  "name": "Współlokatorzy",
+  "aliases": [
+   "Mieszkanie ze współlokatorami"
+  ],
+  "groups": [
+   557
+  ]
+ },
+ {
+  "name": "Flipowanie mieszkań",
+  "aliases": [
+   "Fliperzy mieszkań"
+  ],
+  "groups": [
+   643
+  ]
+ },
+ {
+  "name": "Prezydent Krakowa",
+  "aliases": [
+   "Wywiad z prezydentem Krakowa"
+  ],
+  "groups": [
+   687
+  ]
+ },
+ {
+  "name": "Śpiew Karola",
+  "aliases": [
+   "Karol śpiewa",
+   "Urodzinowa piosenka dla Karola"
+  ],
+  "groups": [
+   588
+  ]
+ },
+ {
+  "name": "Rap",
+  "aliases": [
+   "Rap i Pezet",
+   "Rap i Metallica"
+  ],
+  "groups": [
+   660
+  ]
+ },
+ {
+  "name": "Dziewczyna z tatuażem",
+  "aliases": [
+   "Tatuaż"
+  ],
+  "groups": [
+   522
+  ]
+ },
+ {
+  "name": "Czechy",
+  "aliases": [
+   "Marlenka i imieniny w Czechach",
+   "Stolica Czech"
+  ],
+  "groups": [
+   631
+  ]
+ }
+]

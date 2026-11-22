@@ -1,0 +1,3215 @@
+{
+ "Pani Kasia": {
+  "id": 0,
+  "name": "Pani Kasia",
+  "description": "Stały bohater odcinków, zapowiadany w intro jako „pani Kasia na dziś” obok innych „bohaterów dnia”. Prowadzący traktują ją jak powracającą postać, pytają, kim właściwie jest, i żartują o różnych „paniach Kasiach”.",
+  "origin": "Wystąpiła już w intro LS #5 (2011-03-01), gdzie obok mistrza na dziś i Berlusconiego wymieniono „panią Kasię na dziś”. Wcześniejsze źródło nie jest znane.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Grupa na Facebooku na dziś": {
+  "id": 1,
+  "name": "Grupa na Facebooku na dziś",
+  "description": "Stały segment, w którym prowadzący polecają widzom wybraną grupę na Facebooku (np. „czytam prawicową publicystykę dla beki”, „Tkliwi nihiliści”) i komentują jej treści.",
+  "origin": "Pierwsze wystąpienie w dowodach to LS #3 (2011-02-25), gdzie ogłaszają „grupę na Facebooku na ten tydzień”, do której trzeba dołączyć.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ropczyce": {
+  "id": 2,
+  "name": "Ropczyce",
+  "description": "Powracający żart o miasteczku Ropczyce. Aliasy wskazują na motywy takie jak burmistrz, dworzec, krzywe boisko, zespół pieśni i tańca oraz „centrum świata”. Podane fragmenty transkrypcji nie pokazują samego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Bądźcie lekko stronniczy": {
+  "id": 3,
+  "name": "Bądźcie lekko stronniczy",
+  "description": "Hasło pożegnalne programu, którym prowadzący zachęcają widzów do bycia lekko stronniczymi. Pojawia się na końcu odcinków, także w formie krzyku wspólnie z Włodkiem.",
+  "origin": "Wczesne zakończenie hasłem „Ja jestem stronniczy” w LS #2 (2011-02-25). Wersja „bądźcie lekko stronniczy” jest w dowodach w LS #125.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Radek Kotarski": {
+  "id": 4,
+  "name": "Radek Kotarski",
+  "description": "Prowadzący żartują z Radosława Kotarskiego (Polimaty TV), któremu media przypięły łatkę „młodego naukowca”. Wyobrażają go sobie w fartuchu i okularach, przeprowadzającego absurdalne eksperymenty.",
+  "origin": "W LS #475 (2012-12-21) Karol zauważa, że gazeta.pl nazwała Kotarskiego „młodym naukowcem”, i zaczyna żartować z tego określenia.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Karol, weź to troszeczkę pod uwagę": {
+  "id": 5,
+  "name": "Karol, weź to troszeczkę pod uwagę",
+  "description": "Powracający zwrot, którym prowadzący zwracają sobie uwagę, zwykle gdy wchodzą sobie w słowo lub kłócą się o prowadzenie odcinka. Dowody pokazują tylko sceny z przerywaniem i rymowanką, w której Karol ma „odpocząć”.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Mati montażysta": {
+  "id": 6,
+  "name": "Mati montażysta",
+  "description": "Żart o montażyście programu, do którego prowadzący zwracają się w trakcie odcinka, proszą o wklejenie materiału lub o ratunek. Alias „Mateusz” w jednym z fragmentów dotyczy serialu „Ojciec Mateusz” i nie jest częścią żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Łapka w górę": {
+  "id": 7,
+  "name": "Łapka w górę",
+  "description": "Parodia youtube'owych próśb o łapkę w górę i subskrypcję. Prowadzący proszą widzów o łapki w górę lub w dół pod wypowiedziami, np. po rapie Karola („Subskrybuj za rap Karola”).",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to LS #37 (2011-04-18), gdzie Włodek mówi „bardzo proszę, łapki w górę” przy komentarzu o serialu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Nie bój się": {
+  "id": 8,
+  "name": "Nie bój się",
+  "description": "Powracający zwrot uspokajający, używany w skeczach. Przykładem jest scenka o Marianie z Warszawy, który mówi „Nie bój się, przecież to jest niemożliwe” samotnemu mężczyźnie w ciąży.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Proszę pana": {
+  "id": 9,
+  "name": "Proszę pana",
+  "description": "Prowadzący zwracają się do siebie sztywno i ironicznie („proszę pana”, „niech pan się wytłumaczy”), udając formalny lub dziennikarski ton, np. przedstawiając Karola jako znanego publicystę.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kamper Włodka": {
+  "id": 10,
+  "name": "Kamper Włodka",
+  "description": "Wątek o kamperze Włodka (aliasy wskazują m.in. na California T6 i kamperowy stolik). Fragment o „kempingu” w dowodach dotyczy Harolda Campinga i końca świata, a nie żartu o kamperze.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": true,
+  "drop": false
+ },
+ "Rączki jak z bursztynu": {
+  "id": 11,
+  "name": "Rączki jak z bursztynu",
+  "description": "Absurdalny, fizjologiczny żart o Włodku i bursztynie. W konspektach pojawia się jako „Włodek srający bursztynem”. Podane fragmenty transkrypcji nie pokazują samego dowcipu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Przekręcanie nazwiska Markowicz": {
+  "id": 12,
+  "name": "Przekręcanie nazwiska Markowicz",
+  "description": "Prowadzący przekręcają nazwisko Włodka na Markowiec, Makłowicz czy Arek Markowicz. Wyraźnym przykładem jest odcinek, w którym Karol zwraca się „panie Makłowicz” i żartuje o przyprawach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pan Andrzej": {
+  "id": 13,
+  "name": "Pan Andrzej",
+  "description": "Stały bohater odcinków, występujący obok Pani Kasi jako „pan Andrzej na dziś”. Prowadzący zwracają się do niego, żartują o jego wyglądzie i o tym, że jest „post weekendowy”.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to LS #6 (2011-03-03), gdzie „pan Andrzej na dziś” pojawia się w intro razem z panią Kasią i Lechem Wałęsą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Remigiusz Mróz": {
+  "id": 14,
+  "name": "Remigiusz Mróz",
+  "description": "Powracający wątek o pisarzu Remigiuszu Mrozie, z motywami czwartkowego czytania jego książek i „seryjnego mordercy”. Podane fragmenty transkrypcji dotyczą tylko słowa „mróz” (pogoda), więc samego żartu nie pokazują.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Chłopa nie ma": {
+  "id": 15,
+  "name": "Chłopa nie ma",
+  "description": "Powracający zwrot komentujący sytuację, w której ktoś zniknął lub się oddalił i nikt go nie szuka. W odcinku z 2024 roku padł przy nagraniu z wypadkiem, gdy kierowca odszedł z miejsca zdarzenia (\"szukać chłopa\", \"może leży gdzieś\"). Powiązana fraza \"gdzieś tam poniekąd\" pojawiła się już w 2013 roku w scence rozmowy kwalifikacyjnej.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ja też nie wiem, choć się domyślam": {
+  "id": 16,
+  "name": "Ja też nie wiem, choć się domyślam",
+  "description": "Odpowiedź na pytanie, w której prowadzący przyznaje, że nie zna odpowiedzi, ale ma na ten temat własne przypuszczenia. Używana jako żartobliwa, asekuracyjna riposta przy komentowaniu newsów i memów.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 1891 (2023-01-02), przy komentowaniu mema o spotykaniu Warszawiaków w lesie, w odpowiedzi na pytanie, czy białe ubrania to dobry wybór do lasu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Spór Warszawa kontra Kraków": {
+  "id": 17,
+  "name": "Spór Warszawa kontra Kraków",
+  "description": "Wątek żartobliwej rywalizacji między miastami, w tym wygłupy o wykluczaniu kolejnych miejsc z Polski. W dostępnych fragmentach pojawia się Warszawa jako miasto wykluczane z kraju, bez szczegółów samego sporu z Krakowem.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie przerywaj mi teraz": {
+  "id": 18,
+  "name": "Nie przerywaj mi teraz",
+  "description": "Prośba rzucana w trakcie opowiadania, gdy drugi prowadzący wchodzi w słowo, często z udawanym oburzeniem. Pojawia się zarówno przy zwykłych anegdotach, jak i w żartobliwych kłótniach prowadzących.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 126 (2011-08-19), w trakcie opowieści o hałaśliwych sąsiadach w bloku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Idziesz do piekła": {
+  "id": 19,
+  "name": "Idziesz do piekła",
+  "description": "Żartobliwa groźba kierowana do osób, a nawet przedmiotów, np. \"idziesz do pierdla, pakuj się\", \"idziesz na złom\". W odcinku z 2020 roku padła przy zdjęciu laptopa w kajdankach, użytym przez policję w sprawie nastolatka, którego zdradziły błędy ortograficzne.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 1320 (2020-10-23), przy newsie o uczniu z Mysłowic włamującym się do e-dziennika i zdjęciu laptopa w kajdankach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Random fact na dziś": {
+  "id": 20,
+  "name": "Random fact na dziś",
+  "description": "Rubryka Włodka, w której czyta on losowy, często absurdalny lub wulgarny fakt, opatrzony kolejnym numerem. Przykłady z dowodów: fakt o American Psycho i spłukiwaniu toalety oraz fakt o kanonie Mozarta z wulgarnym tytułem.",
+  "origin": "Odcinek 393 (2012-08-29): Włodek zapowiada nową rubrykę \"Random Fact na dziś\" i podaje pierwszy fakt o filmie American Psycho.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kryśka": {
+  "id": 21,
+  "name": "Kryśka",
+  "description": "Postać z odgrywanych przez prowadzących scenek, występująca w dialogach ze Staszkiem (\"Staszek, nie bij mnie już więcej\"). Pojawia się też w rodzinnych scenkach z mamą, tatą, Marcinkiem i Kamilkiem.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 9 (2011-03-08, Dzień Kobiet), w scence ze Staszkiem, a potem w odcinku 17 w scence z rodzinnego obiadu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Zdjęcie poglądowe": {
+  "id": 22,
+  "name": "Zdjęcie poglądowe",
+  "description": "Dopowiadanie \"zdjęcie poglądowe\" przy pokazywaniu obrazka, który ma tylko ilustrować temat i często jest żartobliwie nietrafiony. Występuje w odcinkach przy zdjęciach i rysunkach pokazywanych widzom.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 166 (2011-10-17), po powrocie z Gdańska, przy pokazywaniu obrazu rysowanego ołówkiem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Zapytaj lekko stronniczych": {
+  "id": 23,
+  "name": "Zapytaj lekko stronniczych",
+  "description": "Adres mailowy i rubryka, w której widzowie wysyłają pytania, a prowadzący odpowiadają na najciekawsze w odcinkach, także na Patreonie. Wiadomości od widzów są czytane w osobnej części odcinka.",
+  "origin": "Odcinek 1006 (2019-08-12): prowadzący ogłaszają mail \"zapytaj lekko stronniczych\" do zbierania pytań od widzów. Pierwsze czytane maile pojawiają się tydzień później w odcinku 1011.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Zgadzam się z przedmówcą": {
+  "id": 24,
+  "name": "Zgadzam się z przedmówcą",
+  "description": "Żart polegający na tym, że mówiący zgadza się z własną wypowiedzią (\"to jest moje zdanie i ja się z nim zgadzam\"), a drugi prowadzący to komentuje. Formuła parodiuje zebraniowy język zgody z przedmówcą.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 61 (2011-05-23), gdzie konspekt notuje powiedzenie \"ja się z nim zgadzam\". Wyraźnie słychać je w odcinku 64 (2011-05-25).",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Odcinek 2000": {
+  "id": 25,
+  "name": "Odcinek 2000",
+  "description": "Wątek odliczania do okrągłych odcinków programu i żartów o tym, co powiedzą w jubileuszowym odcinku. W 2012 roku mowa o tysięcznym odcinku i żarcie, że wtedy nie padnie \"widzimy się jutro\", a w 2014 roku prowadzący odliczają do tysięcznego.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 422 (2012-10-09), w żarcie przy pożegnaniu, że w tysięcznym odcinku nie powiedzą \"widzimy się jutro\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Alfa Romeo Matiego": {
+  "id": 26,
+  "name": "Alfa Romeo Matiego",
+  "description": "Cytat z klasyka internetu o wspaniałej Alfie Romeo, która służyła tydzień bez wizyty w warsztacie, aż \"zaświeciła się kontrolka\". Prowadzący cytują go przy oglądaniu mapy klasyków internetu i później w kolejnym odcinku.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 1535 (2021-08-20), przy oglądaniu mapy Polski z naniesionymi znanymi filmikami i memami, wśród których jest kontrolka w Alfie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "10 kg karpia": {
+  "id": 27,
+  "name": "10 kg karpia",
+  "description": "Powracający zwrot o 10 kg karpia. Dostępne fragmenty nie wyjaśniają, na czym polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wódeczek": {
+  "id": 28,
+  "name": "Wódeczek",
+  "description": "Zdrobnienie \"wódeczek\" używane żartobliwie jako nagroda lub wymówka, np. piątkowe odcinki są krótkie, bo prowadzący idą do wódki. W 2012 roku Karol używa go przy opowieści o swojej pracy nad stroną internetową.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach: odcinek 115 (2011-08-04), w zapowiedzi krótkiego piątkowego odcinka, bo prowadzący idą do wódki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Makłowicz": {
+  "id": 29,
+  "name": "Makłowicz",
+  "description": "Karol wciela się w rolę Roberta Makłowicza, zaczynając od charakterystycznego powitania \"witam bardzo serdecznie, nazywam się Robert Makłowicz\". Parodia pojawia się jako żartobliwa wstawka, np. przy omawianiu książki.",
+  "origin": "Najwcześniejszy dowód: odcinek 1070 (2019-11-08), gdzie Karol po omówieniu książki Gladwella wciela się w Roberta Makłowicza.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lama Krystal": {
+  "id": 30,
+  "name": "Lama Krystal",
+  "description": "Powracające żarty z Mateusza Borka i stylu wywiadów sportowych. W jednym odcinku prowadzący porównują do nich wywiad z mistrzostw w noszeniu żon (\"Oj przegraliście. Jak się czujecie jako wygrani?\"). W innym zaznaczają, że nie znają Borka osobiście.",
+  "origin": "Pierwsze wystąpienie w odcinku #1947 z 2023-03-21. Przy materiale z mistrzostw w noszeniu żon prowadzący wyobrażają sobie, jak Borek prowadziłby wywiad z Lewandowskim.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wszystko jest na żywo i nieudawane": {
+  "id": 31,
+  "name": "Wszystko jest na żywo i nieudawane",
+  "description": "Formułka z początku odcinków: prowadzący zapewniają, że wszystko dzieje się na żywo i nic nie jest udawane. Pojawia się w żartobliwych zapowiedziach i powitaniach.",
+  "origin": "Odcinek #34 \"Rozdziewiczalnia\" z 2011-04-13. W powitaniu Włodek i Karol mówią, że \"wszystko na żywo, nic nie jest udawane\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Starzy pierdziele": {
+  "id": 32,
+  "name": "Starzy pierdziele",
+  "description": "Żarty ze zdrobnienia \"Włodeczek\" oraz z wieku i starości prowadzących. Włodek bywa nazywany Włodeczkiem, który robi \"dzień dobry, tak jak lubicie\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Jezus w programie": {
+  "id": 33,
+  "name": "Jezus w programie",
+  "description": "Powracający motyw Jezusa w żartach i zapowiedziach odcinków. W konspektach z września 2014 pojawia się jako \"Jezus na dwóch batonach\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Rich Kids of Instagram": {
+  "id": 34,
+  "name": "Rich Kids of Instagram",
+  "description": "Prowadzący polecają stronę ze zdjęciami bogatych dzieciaków z Instagramu i śmieją się z ich zdjęć. Motyw wraca w kolejnych odcinkach jako hasło w konspekcie.",
+  "origin": "Odcinek #397 \"Bogate Dzieciaki\" z 2012-09-04. Przy okazji rozmowy o Instagramie i bogatych dzieciach Karol poleca stronę Rich Kids of Instagram.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mam to": {
+  "id": 35,
+  "name": "Mam to",
+  "description": "Zdarta płyta: fraza \"mam to\" (albo \"to zrobię\") powtarzana wielokrotnie w tle odcinka jako żart montażowy.",
+  "origin": "Odcinek #1227 z 2020-06-16, gdzie w tle zapętlone jest \"mam to\" jak zdarta płyta. Tydzień później podobnie zapętlone jest \"to zrobię\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Widzisz, widzisz": {
+  "id": 36,
+  "name": "Widzisz, widzisz",
+  "description": "Dwa powiązane z hasłem motywy: okrzyk \"A widzisz? Widzisz?\" po udowodnieniu swojej racji oraz hasło \"Jeśli nie wiesz co powiedzieć, pokaż cycki\" z grupy na Facebooku.",
+  "origin": "Odcinek #52 \"Bukszpan\" z 2011-05-10, w którym omawiają grupę na Facebooku z radą \"Jeśli nie wiesz co powiedzieć, pokaż cycki\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Telewizor Pioneer Kuro": {
+  "id": 37,
+  "name": "Telewizor Pioneer Kuro",
+  "description": "Karol dopytuje o telewizor Pioneer Kuro. Wątek wraca jako żart o sprzęcie audio-wideo i jego \"ambasadorach\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Czas pokaże": {
+  "id": 38,
+  "name": "Czas pokaże",
+  "description": "Fraza \"czas pokaże kto jest kim\" wtrącana przez Karola, zwykle jako pompatyczna puenta. Wraca w kolejnych odcinkach.",
+  "origin": "Odcinek #296 \"Czas pokaże\" z 2012-04-16. Włodek twierdzi, że wymyślił \"dzień dobry\", a Karol dodaje frazę \"czas pokaże kto jest kim\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sweter Włodka": {
+  "id": 39,
+  "name": "Sweter Włodka",
+  "description": "Żarty ze sweterka noszonego na gołe ciało, w tym o stylu metroseksualnym. Aliasy wskazują na szary sweter za 5 zł.",
+  "origin": "Odcinek #44 \"Metroseksualizm\" z 2011-04-27, na początku którego Włodek pyta Karola, czy ma sweterek na gołe ciało.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Koncert Życzeń w TV Trwam": {
+  "id": 40,
+  "name": "Koncert Życzeń w TV Trwam",
+  "description": "Odniesienie do audycji \"Koncert Życzeń\" jako obrazu programu z pozdrowieniami. Prowadzący najpierw unikają zamiany programu w Koncert Życzeń, potem parodiują nocną audycję z dedykacjami.",
+  "origin": "Odcinek #37 \"Na Zdarovie!\" z 2011-04-18. Prowadzący mówią, że przez falę próśb o pozdrowienia nie chcą zamienić programu w Koncert Życzeń.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Włodek fanboy Apple'a": {
+  "id": 41,
+  "name": "Włodek fanboy Apple'a",
+  "description": "Włodek jest przedstawiany jako zapalony użytkownik produktów Apple, a program żartuje z jego iPhone'a i sporu Android kontra iOS.",
+  "origin": "Odcinek #167 \"Bezeceństwo\" z 2011-10-18. Wstawka o Włodku i jego iPhonie 4S z funkcją Find My Friends.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kocha nasz kraj Polskę": {
+  "id": 42,
+  "name": "Kocha nasz kraj Polskę",
+  "description": "Fraza używana w komentarzach o patriotyzmie i polityce, na przykład o Jarosławie Kaczyńskim, który \"kocha nasz kraj Polskę\".",
+  "origin": "Odcinek z 2024-05-14 o maturzystach, w wątku o gotowości obrony ojczyzny.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Piąteczek": {
+  "id": 43,
+  "name": "Piąteczek",
+  "description": "Piątkowe zdrobnienie używane przy zakończeniu tygodnia i odcinka (\"jest piąteczek\"). Z hasłem wiąże się też motyw \"zagryzania szóstki\" z rad wróżbitów.",
+  "origin": "Odcinek #666 \"Opętanie Wróżbitów\" z 2013-09-16, gdzie wróżbici doradzają odpędzanie zła przez zagryzanie szóstki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Komu to potrzebne": {
+  "id": 44,
+  "name": "Komu to potrzebne",
+  "description": "Powtarzane pytanie \"a komu to potrzebne?\", zaczerpnięte z wypowiedzi dwóch pań o legalizacji marihuany, które stały się viralem na Facebooku. Prowadzący stosują je też do innych tematów, np. ACTA.",
+  "origin": "Odcinek #233 z 2012-01-18, w którym omawiają odpowiedź dwóch kobiet na pytanie o zalegalizowanie marihuany: \"w żadnym wypadku, a komu to potrzebne\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Hot dogi ze stacji": {
+  "id": 45,
+  "name": "Hot dogi ze stacji",
+  "description": "Powracający wątek jedzenia parówek i hot dogów. W pierwszym odcinku prowadzący wspominają studenckie czasy, kiedy jedli ogromne ilości parówek.",
+  "origin": "Odcinek LS #274 (15.03.2012): rozmowa o parówkach z czasów studenckich, w której pada pytanie, kto teraz ogląda program i je parówki. Dowody nie wyjaśniają wprost motywu hot dogów ze stacji.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Głupie prawa ze Stanów": {
+  "id": 46,
+  "name": "Głupie prawa ze Stanów",
+  "description": "Cykliczny punkt programu, w którym prowadzący czytają absurdalne prawa obowiązujące w USA. Aliasy sugerują, że pojawiał się regularnie we wtorki.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Maciej Gądek król memów": {
+  "id": 47,
+  "name": "Maciej Gądek, król memów",
+  "description": "Wątek przeglądów memów z grupy widzów, w którym pojawia się Maciej Gądek określany jako król memów. Dowody nie mówią, kim dokładnie jest i jaka jest jego rola w żarcie.",
+  "origin": "Pierwszy przegląd memów z grupy widzów odbył się w odcinku #1194 (30.04.2020), gdzie prowadzący zaproponowali oznaczanie memów hashtagiem. Skąd wziął się Maciej Gądek, dowody nie mówią.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Dziś sam jestem dziadkiem": {
+  "id": 48,
+  "name": "Dziś sam jestem dziadkiem",
+  "description": "Żartobliwe nazywanie siebie starym dziadem i cytowanie tej frazy jako języka osób z innej epoki. Pojawia się przy rozmowach o wieku, streamerach uznawanych za dziadków i starych relacjach.",
+  "origin": "Najwcześniejsze dowody pochodzą z marca 2024: 06.03 rozmowa o streamerach, którzy w branży uchodzą za dziadków, a 11.03 odcinek o Oppenheimerze, gdzie pada ta fraza i stwierdzenie, że są już starymi dziadami.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wszyscy umrzemy": {
+  "id": 49,
+  "name": "Wszyscy umrzemy",
+  "description": "Powracający żart o rychłej śmierci i końcu świata, wypowiadany z udawaną powagą. W późniejszych odcinkach dotyczy też Włodka, który ma być coraz bliżej śmierci.",
+  "origin": "Odcinek LS #158 (05.10.2011): żarty o dziurze ozonowej i końcu świata w 2012 roku, z tezą, że wszyscy poumierają za kilka miesięcy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Hotel Paradise": {
+  "id": 50,
+  "name": "Hotel Paradise",
+  "description": "Wątek reality show Hotel Paradise, który Karol bardzo lubi i który prowadzący namiętnie oglądają. Włodek narzekał potem na nudny finał, w którym wygrali ci, którzy mieli wygrać.",
+  "origin": "Odcinek #1333 (11.11.2020): prowadzący mówią, że oglądają Hotel Paradise, i opisują program jako coś w rodzaju Big Brothera na wielu poziomach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wiertarka sąsiada": {
+  "id": 51,
+  "name": "Wiertarka sąsiada",
+  "description": "Powracający wątek hałasu od sąsiadów: gra za ścianą, wiercenie i remonty, które przeszkadzają w nagrywaniu. Prowadzący reagują na to żartami, a raz nagrywali odcinek w ogrodzie.",
+  "origin": "Odcinek LS #237 (24.01.2012): sąsiad gra za ścianą, więc prowadzący odpowiadają własną piosenką. W LS #373 (01.08.2012) odcinek zaczyna się w ogrodzie z powodu remontu i wiercenia.",
+  "commonPhrase": true,
+  "private": true,
+  "drop": false
+ },
+ "Papa papa w napisach": {
+  "id": 52,
+  "name": "Papa papa w napisach",
+  "description": "Hasło wygląda na artefakt automatycznej transkrypcji, w której słowo „papa” zapętla się wiele razy. Dowody nie pokazują konkretnego żartu prowadzących.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Karolina": {
+  "id": 53,
+  "name": "Karolina",
+  "description": "Karolina to osoba obecna przy programie, ale prawie nigdy niewidoczna, więc prowadzący zrobili z niej mityczną postać. Zwykle słychać tylko jej głos lub jest wspominana przy wydarzeniach.",
+  "origin": "Odcinek LS #66 (30.05.2011): prowadzący witają Karolinę, której nigdy nie widać, i mówią, że zrobili z niej pewną mityczną postać.",
+  "commonPhrase": true,
+  "private": true,
+  "drop": false
+ },
+ "Kim jesteś? Jesteś zwycięzcą": {
+  "id": 54,
+  "name": "Kim jesteś? Jesteś zwycięzcą",
+  "description": "Krzyczane hasło motywacyjne rodem z MLM, powtarzane na przemian jako pytanie i odpowiedź. Prowadzący używają go parodystycznie, żeby zmotywować widzów do sukcesu.",
+  "origin": "Odcinek LS #667 (17.09.2013): początek odcinka o branży MLM, w którym prowadzący wykrzykują to hasło.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Dzień Dobry TVN": {
+  "id": 55,
+  "name": "Dzień Dobry TVN",
+  "description": "Wątek żartów z telewizji TVN i jej programów śniadaniowych, nazywanej przez prowadzących zakłamanym TVN. Jeden z odcinków dotyczy tego, jak TVN został strollowany przez studentów jedzących chleb z keczupem.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "O nie, jesteśmy zgubieni": {
+  "id": 56,
+  "name": "O nie, jesteśmy zgubieni",
+  "description": "Dramatyczna fraza rzucana z udawaną powagą w reakcji na kłopot lub absurdalną wiadomość. Dowody pokazują tylko odcinki o wózkach sklepowych z Biedronki i Lidla pod szkołą, w których prowadzący udają śledztwo.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Tysiąc odcinków": {
+  "id": 57,
+  "name": "Tysiąc odcinków",
+  "description": "Wątek dotyczący celu, jakim jest tysięczny odcinek programu. Karol ma nadzieję dotrwać do 1000 odcinków, ale obawia się chwili, gdy Włodek wymyśli takie wyzwanie.",
+  "origin": "Odcinek LS #150 (23.09.2011): jubileusz 150 odcinków i żart o zakończeniu podcastu, a w konspekcie cel tysiąca odcinków. Wątek wraca w LS #400 (07.09.2012).",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Bada OS": {
+  "id": 58,
+  "name": "Bada OS",
+  "description": "Żart o rozwoju aplikacji programu na kolejne, mało popularne platformy mobilne, takie jak Bada, Windows Phone, S40 i Symbian. Prowadzący żartują, że mają własny oddział deweloperski.",
+  "origin": "Odcinek LS #261 (27.02.2012): zapowiedź aplikacji na iPada w wersji 2.0 i planów rozwoju na platformy Bada, Windows Phone, S40 i Symbian.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "BMW Karola": {
+  "id": 59,
+  "name": "BMW Karola",
+  "description": "Wątek BMW z tylnym napędem i opinii o jego kierowcach. Prowadzący żartują o miłości Włodka do BMW mimo reputacji kierowców oraz o tym, czy wjechanie do rowu można nazwać poślizgiem kontrolowanym.",
+  "origin": "Odcinek LS #828 (30.04.2014): rozmowa o wyłudzeniu odszkodowania za BMW i o opinii kierowców tej marki w Polsce. Wątek rowu z tylnonapędowym BMW pochodzi z odcinka #1396 (08.02.2021).",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Podsiadło Kotarski Podcast": {
+  "id": 60,
+  "name": "Podsiadło Kotarski Podcast",
+  "description": "Powracający żart o konkurencyjnym, rzekomo lepszym podcaście, o którym prowadzący udają, że nic nie wiedzą. W odcinku 1401 pojawia się w skeczach telefonicznych na infolinii wsparcia, gdzie rozmówcy bronią Lekko Stronniczego przed tym podcastem.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Grzegorz Jankowski": {
+  "id": 61,
+  "name": "Grzegorz Jankowski",
+  "description": "Prowadzący kpią z wpisów Grzegorza Jankowskiego z Polsatu na Twitterze i nie mogą uwierzyć w ich ton, na przykład w post o piątku i niedzieli spędzanych w samotności. Wątek łączy się z hasłem Chałkoń, czyli obrazkiem konia z chałki wygenerowanym przez AI, który zebrał szczere gratulacje.",
+  "origin": "Pierwsze wystąpienie to odcinek z 31 stycznia 2025, w którym Karol przynosi temat Chałkonia, wygenerowanego przez AI konia, który dostał mnóstwo szczerych gratulacji.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Porsche Włodka": {
+  "id": 62,
+  "name": "Porsche Włodka",
+  "description": "Włodek marzy o Porsche i wraca do tego motywu w różnych odcinkach. W 2014 roku pojawia się też żart o króciutkich penisach kierowców Porsche.",
+  "origin": "Odcinek z 12 grudnia 2011, w którym przy mailu o prezentach dla facetów prowadzący wymieniają własne życzenia, a jednym z nich jest Porsche.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Thermomix": {
+  "id": 63,
+  "name": "Termofor (Thermomix)",
+  "description": "Włodek i Karol chwalą się kupionym termoforem jako małą rzeczą, która cieszy. Hasło występuje też w wariantach Thermomix i Termomix.",
+  "origin": "Odcinek z 25 stycznia 2023, w którym Włodek chwali się kupionym termoforem i mówi, że czekał z tym do odcinka, żeby mieć komu się pochwalić.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Mogli powiedzieć, że 500": {
+  "id": 64,
+  "name": "Mogli powiedzieć, że 500",
+  "description": "Fraza używana przy komentowaniu wieku, w której ktoś jest absurdalnie postarzany do 500 lat. Wraca żartobliwie, gdy prowadzący mówią o czyimś wieku, także o własnym.",
+  "origin": "Odcinek z 3 sierpnia 2022, w którym prowadzący dowiadują się, że raper Kizo ma 28 lat, i mówią, że mogli to powiedzieć, że 500.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Skarpetki do butów": {
+  "id": 65,
+  "name": "Skarpetki do butów",
+  "description": "Powracający motyw polskiego stereotypu, że Polak nosi skarpetki do sandałów. Prowadzący wracają do niego, żartując o białych i czerwonych skarpetkach oraz o Karolu w skarpetkach i sandałach.",
+  "origin": "Odcinek z 26 kwietnia 2011, w którym przy rozmowie o stereotypach o Polakach za granicą pada, że Polacy chodzą w sandałach i skarpetkach jednocześnie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sock it to me": {
+  "id": 66,
+  "name": "Sock it to me",
+  "description": "Angielska fraza powtarzana przez prowadzących wielokrotnie z rzędu jako muzyczno-żartobliwa wstawka. W odcinku 1117 służy jako przerywnik przed rozmową o wniosku do programu unijnego.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Radiohead i muzyka dla inteligentnych": {
+  "id": 67,
+  "name": "Radiohead i muzyka dla inteligentnych",
+  "description": "Żart oparty na artykule, według którego gust muzyczny zdradza inteligencję, a słuchanie Radiohead świadczy o wysokiej inteligencji, Beyoncé zaś o niskiej. Prowadzący kpią z muzyki Radiohead, porównując ją do odgłosów szwalni i jęków Thoma Yorke'a.",
+  "origin": "Odcinek z 23 lipca 2012, w którym omawiają artykuł twierdzący, że to, jakiej muzyki słuchasz, odzwierciedla twoją inteligencję.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sonia przerywa nagranie": {
+  "id": 68,
+  "name": "Sonia przerywa nagranie",
+  "description": "Pies Sonia pojawia się w trakcie nagrań, a prowadzący zwracają się do niej w trakcie odcinka. Mówią na przykład, że nie musi się przejmować, bo tylko nagrywają odcinek.",
+  "origin": "Odcinek z 28 sierpnia 2011, w którym w trakcie nagrania prowadzący zwracają się do Soni i uspokajają ją.",
+  "commonPhrase": false,
+  "private": true,
+  "drop": false
+ },
+ "Karol na ściance": {
+  "id": 69,
+  "name": "Karol na ściance",
+  "description": "Karol bywa nazywany królem ścianek polskiego YouTube'a lub Hall of Fame polskiego YouTube'a. Żart dotyczy jego obecności na eventach ze ściankami.",
+  "origin": "Najwcześniejszy dowód to skecz z 11 marca 2015, w którym Karol jest nazwany królem ścianek polskiego YouTube'a. Wcześniejsze wystąpienie z 2013 roku dotyczy dosłownie ścianki działowej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Błotko": {
+  "id": 70,
+  "name": "Błotko",
+  "description": "Powracający żart wokół Błotka i dźwięku \"ciap ciap\", który ma też swoją piosenkę. Prowadzący wplatają go w rozmowę jako nonsensowną wstawkę.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek z 11 kwietnia 2011, w którym po żarcie o prawie w New Jersey pada \"ciap, ciap\" wraz z pytaniem, co to znaczy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nintendo Switch": {
+  "id": 71,
+  "name": "Nintendo Switch",
+  "description": "Włodek chce kupić Nintendo Switch za około 1200 zł, a Karol dopytuje, czy naprawdę będzie grał. Wątek wraca w odcinku sylwestrowym jako jego główny cel na koniec roku.",
+  "origin": "Odcinek z 30 grudnia 2019, w którym Włodek deklaruje chęć zakupu konsoli za około 1200 zł.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Szok, rozpacz, niedowierzanie": {
+  "id": 72,
+  "name": "Szok, rozpacz, niedowierzanie",
+  "description": "Zestaw dramatycznych fraz używanych w parodii nagłego niepokoju, a także cytat z Bonda \"wstrząśnięta, niezmieszana\". Dowody pokazują raczej różne pojedyncze użycia niż jeden konkretny żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Na tym polega odpowiedzialność": {
+  "id": 73,
+  "name": "Na tym polega odpowiedzialność",
+  "description": "Ironiczna fraza padająca, gdy prowadzący tłumaczą zmęczenie po nocach i wstawanie na nagranie mimo braku snu.",
+  "origin": "Odcinek z 16 sierpnia 2021, w którym po nocnych festiwalowych koncertach prowadzący mówią, że na tym polega odpowiedzialność.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Opel Astra": {
+  "id": 74,
+  "name": "Opel Astra",
+  "description": "Luźno powracające wzmianki o Astrze. W 2019 roku prowadzący recytują ciąg nazw modeli Opla (Vectra, Corsa, Astra, Zafira).",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Fryzura Włodka": {
+  "id": 75,
+  "name": "Fryzura Włodka",
+  "description": "Żarty z wyglądu Włodka: ciągłe poprawianie włosów, fryzura widziana z przodu i z tyłu oraz niedbale rozpięta szara koszulka. Karol wylicza je jako powtarzalne maniery Włodka.",
+  "origin": "Odcinek #164 (2011-10-13): Karol wylicza powtarzalne zachowania Włodka, a Włodek przyznaje, że najbardziej prawdziwe jest poprawianie włosów.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rich Millionaire / bomboklat": {
+  "id": 76,
+  "name": "Kto bogatemu zabroni",
+  "description": "Zwrot komentujący zachowania bogatych, którzy robią, co chcą, np. kupują Ferrari mimo kryzysu albo łamią przepisy drogowe jeżdżąc drogimi autami. Aliasy Rich Millionaire i bomboklat nie mają potwierdzenia w dowodach.",
+  "origin": "Odcinek #267 (2012-03-07): komentarz o wyprzedanej na 2012 rok transzy Ferrari w jedynym polskim salonie. Tydzień później hasło stało się tytułem odcinka #270.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Azbest": {
+  "id": 77,
+  "name": "Azbest",
+  "description": "Słowo \"azbest\" wraca jako luźne wtrącenie, m.in. przy zrywaniu azbestu z dachu i w zdaniu \"i azbest\" przy mailu od widza. Dowody nie wyjaśniają, na czym dokładnie polega żart.",
+  "origin": "Odcinek #665 (2013-09-13): w konspekcie pojawia się wzmianka o zrywaniu azbestu z dachu 20 lat temu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jeden rabin powie tak, drugi powie nie": {
+  "id": 78,
+  "name": "Jeden rabin powie tak, drugi powie nie",
+  "description": "Formułka na pytania bez jednoznacznej odpowiedzi. Prowadzący żartobliwie dodają trzeciego rabina, czyli widzów, którzy w komentarzach mówią, jak jest naprawdę.",
+  "origin": "Odcinek #1010 (2019-08-16): pierwsze użycie w dowodach, przy temacie legalizacji marihuany w Luksemburgu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nutella": {
+  "id": 79,
+  "name": "Nutella",
+  "description": "Nutella pojawia się jako jedzenie w luźnych wątkach: \"Mac z nutellą przed kamerą\" i chleb z nutellą jako jedna z nielicznych rzeczy, które prowadzący umieją zrobić. Dowody nie pokazują wyraźnego, powracającego żartu.",
+  "origin": "Odcinek #92 (2011-07-05): wzmianka o Macu z nutellą przed kamerą, przy filmie o polskiej prezydencji.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Ja tylko pytam": {
+  "id": 80,
+  "name": "Ja tylko pytam",
+  "description": "Zwrot rzucany po podsunięciu insynuacji, np. że ktoś musi być winny, bo został zwolniony. Mówiący zasłania się tym, że tylko zadaje pytanie.",
+  "origin": "Odcinek #349 (2012-06-28): spór o to, kto ponosi winę za błędną flagę w dzienniku, grafik czy zlecający.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Maczeta": {
+  "id": 81,
+  "name": "Maczeta",
+  "description": "Maczeta jako rekwizyt w żartach o bójkach i chuliganach, np. \"w każdej krakowskiej bójce\" czy ustawki kiboli. Pojawia się też przy rozmowie o monitoringu rozpoznającym biegnącego z maczetą.",
+  "origin": "Odcinek #408 (2012-09-19): rozmowa o monitoringu i fundacji Panoptykon, z wizją ludzi biegnących z maczetami na rynku w Bytomiu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Korwin-Mikke": {
+  "id": 82,
+  "name": "Korwin-Mikke",
+  "description": "Dowody nie zawierają żadnej wzmianki o Korwin-Mikkem ani jego partii. Cytowane fragmenty dotyczą obietnic wyborczych Obamy i Cejrowskiego.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Boniek": {
+  "id": 83,
+  "name": "Boniek / Del Piero",
+  "description": "Nazwiska piłkarzy pojawiają się głównie jako wymieniane z nazwiska postacie, np. Del Piero w składzie we Fifie 98. Dowody nie pokazują stałego, powracającego żartu.",
+  "origin": "Odcinek #334 (2012-06-07): wzmianka o Del Piero w rozmowie o Włochach mieszkających w Gniewinie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "W głowach się poprzewracało": {
+  "id": 84,
+  "name": "W głowach się poprzewracało",
+  "description": "Zwrot o ludziach, którym przewróciło się w głowach, używany w skeczu o rzekomych nierobach potrzebujących siedmiu godzin snu, a potem jako komentarz w żarcie o Radomiu.",
+  "origin": "Odcinek z 2026-03-13: skecz parodiujący program ekonomiczny o stratach 9 mld zł z powodu złego snu Polaków.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Luna": {
+  "id": 85,
+  "name": "Luna",
+  "description": "Dowody nie potwierdzają psa Karola. Luna pojawia się tylko jako Kino Luna w Rzeszowie oraz La Luna z Fame MMA.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Piwo za 3 zł": {
+  "id": 86,
+  "name": "Piwo za 3 zł",
+  "description": "Wątek tanich piw: według konspektu Karol woli piwo za 3 zł. Dowody nie pokazują rozwinięcia tego żartu.",
+  "origin": "Odcinek #25 (2011-03-30): konspekt zawiera notatkę, że Karol woli piwo za 3 zł.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Konkurs na iPada": {
+  "id": 87,
+  "name": "Podpisany iPad",
+  "description": "Kultowy tekst z odcinka #557, który widzowie cytowali w szkołach razem z hasłem \"bronks\". Prowadzący wspominają go dzień później jako przeszły do historii.",
+  "origin": "Odcinek #557 (2013-04-16): w konspekcie widnieje \"Podpisany iPad\"; w odcinku #558 prowadzący mówią o nim jako o tekście z \"wczorajszego odcinka\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Maska Iron Mana": {
+  "id": 88,
+  "name": "Iron Man",
+  "description": "Dowody nie wspominają o masce Iron Mana. Iron Man pojawia się tylko w mailu od Joanny o filmie w telewizji, z uwagą o adresie amorki.pl.",
+  "origin": "Odcinek #193 (2011-11-23): mail od Joanny, że 25 listopada w telewizji będzie Iron Man.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Gaz gaz gaz": {
+  "id": 89,
+  "name": "Gaz gaz gaz",
+  "description": "Wielokrotne, ciągłe powtarzanie słowa \"gaz\" w odcinku o donoszeniu na sąsiadów. Dowody nie podają, do czego żart się odnosi.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mikrofon Włodka": {
+  "id": 90,
+  "name": "Mikrofon Włodka",
+  "description": "Powracający żart o mikrofonie Włodka. W 2012 roku Włodek jest przerywany mikrofonem, a w 2019 roku mikrofon zostaje żartobliwie zamocowany na skarpetce.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ręka mnie świerzbi": {
+  "id": 91,
+  "name": "Ręka mnie świerzbi",
+  "description": "Fraza \"ręka mnie swędzi (świerzbi), żeby panu przypierdolić\", rzucana jako żartobliwa groźba lub komentarz przy wyładowywaniu złości. W kolejnym odcinku wraca jako wtrącenie w rozmowie.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2022-11-24, w rozmowie o tym, dlaczego ludzie wrzeszczą w domu po złym dniu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Karol w Indiach": {
+  "id": 92,
+  "name": "Karol w Indiach",
+  "description": "Wątek wyjazdu Karola do Indii i tygodnia bez niego w programie. W dowodach widać pożegnanie Karola słowem \"Namaste\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lekko stronniczy na koniec": {
+  "id": 93,
+  "name": "Lekko stronniczy na koniec",
+  "description": "Pożegnalna formułka na końcu odcinka, w której Karol i Włodek zwracają się do widzów wariantami nazwy programu (\"drodzy lekko stronniczy, drodzy mocno stronniczy\") i kończą w tonie modlitwy. Wariacje nazwy pojawiają się też w mailu widza o kanale \"Ciężko Stronniczy\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Hakuna matata i Balenciaga": {
+  "id": 94,
+  "name": "Hakuna matata i Balenciaga",
+  "description": "Dwa hasła powtarzane jako gag. \"Hakuna matata\" jest powtarzane do końca odcinka, a \"Balenciaga\" pada w serii powtórzeń w odcinku z najlepszymi fragmentami.",
+  "origin": "Hakuna matata: odcinek KWTW z 2017-01-06, w którym wyjaśniono, że to prawdziwy zwrot suahili oznaczający brak problemu. Pochodzenie Balenciagi: nie wiadomo.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Radom": {
+  "id": 95,
+  "name": "Radom",
+  "description": "Radom jest przedstawiany jako ucieleśnienie absurdu i obiekt żartów. Tematy to pomnik Sashy Grey i miejska wigilia, na której ludzie rzucali się na darmowe jedzenie.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2012-08-14 o pomyśle postawienia pomnika Sashy Grey w Radomiu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Dinozaury z małymi rączkami": {
+  "id": 96,
+  "name": "Dinozaury z małymi rączkami",
+  "description": "Powracający żart o dinozaurach i ich małych rączkach. W dowodach dinozaury pojawiają się przy opowieści o filmie Drzewo życia.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2011-06-13, w którym prowadzący opowiadają o seansie Drzewa życia, gdzie pojawiają się dinozaury.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Idź się wyspowiadaj": {
+  "id": 97,
+  "name": "Idź się wyspowiadaj",
+  "description": "Riposta na kontrowersyjny lub słaby pomysł rozmówcy: \"idź się wyspowiadaj z tego pomysłu\". Wraca w kolejnych odcinkach jako komentarz do dyskusyjnych tez.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek \"Męskie problemy\" z 2023-10-12, jako reakcja na tezę o kryzysie imigracyjnym i przyroście naturalnym.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Jordan Peterson": {
+  "id": 98,
+  "name": "Jordan Peterson",
+  "description": "Żartobliwe powoływanie się na Jordana Petersona, w tym parodia jego myśli o tym, że kłamstwo wygina strukturę świata, oraz prostowanie się jak homar i ścielenie łóżka. Wraca też przy rozmowach o roli języka w konstruowaniu świata.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2021-04-28, w rozmowie o filmie Taty Maty \"Dlaczego kłamstwo jest złe\" i spojrzeniu Petersona na kłamstwo.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Prawda w TikToku zaklęta": {
+  "id": 99,
+  "name": "Prawda w TikToku zaklęta",
+  "description": "Powracająca fraza o prawdzie zaklętej w TikToku. W dowodach pojawia się obok wątków o TikToku i szarości życia oraz w odcinku z żartami o tiki-take.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mariusz Max Kolonko": {
+  "id": 100,
+  "name": "Mariusz Max Kolonko",
+  "description": "Włodek wciela się w Mariusza Maksa Kolonkę, parodiując jego styl i amerykańską telewizję informacyjną. Pojawiają się też żarty z jego uwag o polskim dziennikarstwie.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2013-08-02, w dyskusji o anglicyzmach i uwagach Kolonki o low content w polskim dziennikarstwie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Gała i Tibia": {
+  "id": 101,
+  "name": "Gała i Tibia",
+  "description": "Powracające nawiązania do gry Tibia, którą prowadzący porównują do Minecrafta. W odcinku obiecują wstawić fragment gry przy montażu.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2011-06-06 o Minecrafcie, w którym Karol i Włodek porównują go do Tibii.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Loro Piana": {
+  "id": 102,
+  "name": "Loro Piana",
+  "description": "Żart o luksusowej marce Loro Piana, której ubrania nie mają widocznego logo, ale kosztują krocie (płaszcz ok. 200 000 zł). Nazwa jest później wielokrotnie skandowana, a prowadzący żartują o butiku Loro Piana w Rzymie.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2023-10-25, w rozmowie o sprzedaży używanych ubrań na Vinted, w której padł przykład płaszcza Loro Piana.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lody Matcha i mleko w tubce": {
+  "id": 103,
+  "name": "Lody Matcha i mleko w tubce",
+  "description": "Wątek lodów programu i ich smaków, takich jak \"kultowe mleko w tubce\" czy żartobliwe \"lody o smaku Ropczyc\". Prowadzący degustują smaki i chwalą nienapowietrzoną konsystencję.",
+  "origin": "Pierwsze wystąpienie w dowodach: odcinek z 2020-10-23 z degustacją lodów, w którym pada smak \"mleko w tubce\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Robert Pasut": {
+  "id": 104,
+  "name": "Robert Pasut",
+  "description": "Postać Robert Pasut, żartobliwie przedstawiana jako najlepszy przyjaciel prowadzących. Pojawia się jako wybrany przyjaciel w parodii Milionerów oraz przy zakończeniu odcinka.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zupa pomidorowa": {
+  "id": 105,
+  "name": "Zupa pomidorowa",
+  "description": "Zupa pomidorowa wraca jako ulubiony przykład w pseudonaukowych wywodach (np. o zgryzie i podciśnieniu przy śmiechu). Pojawia się też jako metafora: \"jesteśmy zupą pomidorową, żeby nas wszyscy lubili\".",
+  "origin": "Pierwsze wystąpienie w LS #301 (2012-04-23): Włodek po podziękowaniach za warsztaty w Szczecinie mówi, że są zupą pomidorową, żeby wszyscy ich lubili.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Interstellar": {
+  "id": 106,
+  "name": "Interstellar",
+  "description": "Film Interstellar pojawia się jako temat luźnej wymiany zdań o jego ocenie oraz jako przykład dzieła, które może być dobre lub świetne, w rozmowie o tłumaczeniu się ze sztuki. Dowody nie pokazują konkretnego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w LS #967 (2014-11-11): wymiana zdań o opinii na temat filmu, w której pada, że to czuły punkt i zły film.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Rafał Trzaskowski": {
+  "id": 107,
+  "name": "Rafał Trzaskowski",
+  "description": "Rafał Trzaskowski bywa żartobliwie obarczany odpowiedzialnością za wszystko, np. za wstrzymany ruch w Warszawie. Pojawia się też w ironicznym wyborze osoby, która mówi najlepiej po angielsku.",
+  "origin": "Pierwsze wystąpienie w LS 1459 (2021-05-06): żarty o Trzaskowskim przy okazji wstrzymania ruchu w Warszawie dla przechodzących ptaków.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pan Artur Orzech": {
+  "id": 108,
+  "name": "Pan Artur",
+  "description": "Powracające żarty o \"panu Arturze\", który pojawia się w skeczach i w żartach o mailu do radia (\"Artur nasz ziom\"). W jednym ze skeczy policjant legitymuje Artura Gadowskiego.",
+  "origin": "Pierwsze wystąpienie w LS #284 (2012-03-29): krótki skecz z policjantem zatrzymującym Artura Gadowskiego.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Remont nowego studia": {
+  "id": 109,
+  "name": "Remont nowego studia",
+  "description": "Wątek nowego studia: hałasy remontowe i wiertarki podczas nagrywania oraz narzekania Włodka na wystrój i lampy z tyłu, z których Karol się śmieje.",
+  "origin": "Pierwsze wystąpienie w LS #576 (2013-05-13): prowadzący prezentują nowe studio, w którym towarzyszą im wiertarki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Dawid Myśliwiec": {
+  "id": 110,
+  "name": "Dawid Myśliwiec",
+  "description": "Wątek dotyczący filmików Dawida Myśliwca: prowadzący zastanawiają się, czy popisuje się wiedzą, czy po prostu dużo wie. Pojawia się też motyw \"pojedynku\" z nim.",
+  "origin": "Pierwsze wystąpienie w LS 1454 (2021-04-29): odcinek z recenzją filmików Dawida Myśliwca.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Odpowiedź to gówno": {
+  "id": 111,
+  "name": "Matura to bzdura",
+  "description": "Rymowany komentarz \"matura to bzdura\" rzucany przy okazji wiadomości o szkolnictwie, np. o zamykaniu prywatnych uczelni. Dowody nie pokazują użycia frazy \"odpowiedź to gówno\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Daj mi przeprosić": {
+  "id": 112,
+  "name": "Daj mi przeprosić",
+  "description": "Motyw przeprosin i wybaczania, np. \"ja ci wybaczam\" z omawianego filmiku, w którym młody biznesmen stoi przy aucie z przebitymi oponami i wybacza sprawcy. Wraca też w odcinku z przeprosinami dla Roba Gryna.",
+  "origin": "Pierwsze wystąpienie w LS #632 (2013-07-30): omówienie filmiku Kaszubskiego, który wybacza sprawcy przebicia opon.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wizja komunizmu": {
+  "id": 113,
+  "name": "Wizja komunizmu",
+  "description": "Powracający zwrot \"to jest wizja komunizmu niestety\", użyty jako ironiczny komentarz. Dowody nie wyjaśniają dokładnie, na czym polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Baba przychodzi do lekarza": {
+  "id": 114,
+  "name": "Baba przychodzi do lekarza",
+  "description": "Żart zaczynający się od \"przychodzi baba do lekarza\", rozwinięty o puentę, że lekarz też jest babą. Pojawia się też w mailach od widzów z takim żartem.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "TV Włodzisław": {
+  "id": 115,
+  "name": "TV Wodzisław",
+  "description": "Parodia lokalnej telewizji z Wodzisławia, z żartobliwymi pożegnaniami \"prosto ze studia w Wodzisławiu\" i materiałami na zakończenie programu. Występuje też w parodii wiadomości.",
+  "origin": "Pierwsze wystąpienie w LS #173 (2011-10-26): parodia lokalnej telewizji z drużyną piłkarską.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Illuminati": {
+  "id": 116,
+  "name": "Illuminati",
+  "description": "Żarty o iluminatach i spiskowych teoriach, m.in. o spisku żarówkowym, końcu świata i trójkątach.",
+  "origin": "Pierwsze wystąpienie w LS #748 (2014-01-08): żarty o Illuminati, spisku żarówkowym i zapowiedziach końca świata w filmach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Papierosy Heisenberga": {
+  "id": 117,
+  "name": "Papierosy Wernera Heisenberga",
+  "description": "Żarty o komentatorze podpisanym Werner Heisenberg, który pod każdym odcinkiem pisze o papierosach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ivan Komarenko": {
+  "id": 118,
+  "name": "Iwan Komarenko",
+  "description": "Komentowanie występu Iwana Komarenki na wrocławskim rynku podczas protestu antycovidowców. Nazwisko wraca później w żartach o \"amatorach i blogerach\".",
+  "origin": "Pierwsze wystąpienie w LS #1315 (2020-10-16): prowadzący komentują jego śpiewanie na proteście antycovidowców we Wrocławiu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wrocław nie jest częścią Polski": {
+  "id": 119,
+  "name": "Wrocław nie jest częścią Polski",
+  "description": "Żartobliwa teza, że Wrocław nie należy do Polski, w przeciwieństwie do Krakowa, Warszawy czy Lublina, podparta żartami o kradzionych kotkach i wsi Czułów.",
+  "origin": "Pierwsze wystąpienie w LS #96 (2011-07-10), tym samym odcinku, który nosi ten tytuł.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Gazeta Reporter": {
+  "id": 120,
+  "name": "Gazeta Reporter",
+  "description": "Włodek przedstawia się jako ważny dziennikarz polityczny i reporter, choć swoją wiedzę wyczytał tylko w gazetach. Pojawia się też żart o reporterze TVN z niedoskonałą dykcją.",
+  "origin": "Odcinek LS #257 (2012-02-21): Włodek ogłasza, że po lekturze gazet jest dziennikarzem politycznym i samozwańczym niezależnym komentatorem, ważniejszym od Stalina.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Paróweczki, kajzereczki i czteropak": {
+  "id": 121,
+  "name": "Paróweczki, kajzereczki i czteropak",
+  "description": "Powracające hasło, które w dowodach pojawia się razem z aliasem Trzy Cytryny Zbyszko, np. przy komentowaniu miejskiej wigilii w Radomiu. Z fragmentów nie wynika, na czym dokładnie polega sam żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wysłane z iPhone'a Wojciecha Fibaka": {
+  "id": 122,
+  "name": "Wysłane z iPhone'a Wojciecha Fibaka",
+  "description": "Prowadzący śmieją się z domyślnej stopki maila, która w wersji żartobliwej brzmi jakby urządzenie należało do Wojciecha Fibaka. Żart wraca przy mailach od widzów, np. w mailu Sylwii o romperach w Gdyni.",
+  "origin": "Odcinek z 2026-02-09 o polskich akcentach w aktach Epsteina: komentując maile, prowadzący żartują ze stopki domyślnej wiadomości na iPhonie i dopisują do niej Wojciecha Fibaka, zaznaczając, że Fibak żyje i nie ma z tą sprawą nic wspólnego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Sto lat": {
+  "id": 123,
+  "name": "Sto lat",
+  "description": "Śpiewanie Sto lat jako odruchowa reakcja na zaręczyny i inne okazje. Prowadzący wspólnie z publicznością śpiewają je też w odcinku o cytowaniu Felixa.",
+  "origin": "Odcinek LS #356 (2012-07-09), piwo w Krakowie: Włodek przychodzi z narzeczoną Moniką, a publiczność śpiewa zaręczonym Sto lat.",
+  "commonPhrase": true,
+  "private": true,
+  "drop": false
+ },
+ "Alleluja i do przodu": {
+  "id": 124,
+  "name": "Alleluja i do przodu",
+  "description": "Parodia kaznodziei lub ojca, którą prowadzący kończą odcinek. Wygłaszają przy tym życiowe prawdy i żegnają się słowami Alleluja i do przodu.",
+  "origin": "Odcinek LS #770 (2014-02-07): na zakończenie Karol i Włodek wcielają się w ojca przepowiadającego widzom przyszłe kłopoty z cenami i żegnają się tym zawołaniem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Odcinek 666": {
+  "id": 125,
+  "name": "Odcinek 666",
+  "description": "Zapowiedź, że 666. odcinek programu będzie poświęcony Szatanowi. Liczba 666 pojawia się wcześniej także jako numer telefonu w parodii telezakupów.",
+  "origin": "Najwcześniejszy ślad to LS #502 (2013-01-29), gdzie 666 występuje w numerze telefonu w parodii telezakupów. Wyraźna zapowiedź szatańskiego odcinka pada w LS #662 (2013-09-10).",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ludzie się nie zmieniają": {
+  "id": 126,
+  "name": "Ludzie się nie zmieniają",
+  "description": "Teza prowadzących, że charakter jest zakodowany w osobowości i można co najwyżej zmienić sposób jego okazywania. Wraca w sporze, czy człowiek może się naprawdę zmienić, czy tylko lepiej nad sobą panować.",
+  "origin": "Odcinek LS #495 (2013-01-18) o zazdrości w związkach: padają słowa People don't change i ludzie się nie zmieniają, a rozmowa dotyczy wpływu dzieciństwa i dawnych związków.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Panie, ale to nie jest koncert życzeń": {
+  "id": 127,
+  "name": "Panie, ale to nie jest koncert życzeń",
+  "description": "Riposta rzucana, gdy ktoś wyraża życzenie lub prosi o coś, np. o zostanie w Chinach czy o posiadanie menedżera.",
+  "origin": "Najwcześniejszy dowód to odcinek z 2025-06-19, w którym fraza pada w odpowiedzi na słowa, że ktoś nie chce zostawać w Chinach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Cukier puder jako kokaina": {
+  "id": 128,
+  "name": "Cukier puder jako kokaina",
+  "description": "Hasło oparte na słowach cukier puder, kreatyna i kokaina. W dowodach cukier puder pada jako dodatek do bubble tea, a kreatyna przy rozmowie o siłowni. Sam żart z porównaniem do kokainy nie jest w nich widoczny.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Znana postać, postać znana": {
+  "id": 129,
+  "name": "Znana postać, postać znana",
+  "description": "Patetyczne określenie wygłaszane z udawaną powagą, np. przy żartobliwym opłakiwaniu bohatera serialu. Pojawia się w odcinku o Ojcu Mateuszu.",
+  "origin": "Odcinek LS #710 (2013-11-15) o odejściu Ojca Mateusza: prowadzący zaczynają od parodii żałoby słowami o znanej postaci ojca Mateusza.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Fryzura Karola": {
+  "id": 130,
+  "name": "Fryzura Karola",
+  "description": "Żarty z włosów i fryzury Karola. Prowadzący komentują jego nową fryzurę i to, że odmładza, a pani Kasia okazuje się fryzjerką.",
+  "origin": "W dowodach najwcześniej pojawia się w LS #41 (2011-04-25) jako żart o włosach pod koszulką Karola, a rozwija w LS #76 (2011-06-13), gdzie Karol prezentuje nową fryzurę.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "ChatGPT jako trzeci prowadzący": {
+  "id": 131,
+  "name": "ChatGPT jako trzeci prowadzący",
+  "description": "Prowadzący zlecają ChatGPT napisanie scenariusza, tekstów i pomysłów na odcinki, testują jego szczerość i zachwycają się, że można z nim rozmawiać prostym językiem.",
+  "origin": "Odcinek LS #1879 (2022-12-15): prowadzący po raz pierwszy w dowodach testują ChatGPT, prosząc go o scenariusz programu rozrywkowego i tekst o niedzielach niehandlowych.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rysiu z Klanu": {
+  "id": 132,
+  "name": "Rysiu z Klanu",
+  "description": "Przykład aktora zaszufladkowanego przez jedną rolę. Prowadzący zestawiają go z sobą, gdy żartują o szufladkowaniu, np. przy Szymonie Hołowni i Mam Talent.",
+  "origin": "Odcinek LS #141 (2011-09-12): po informacji, że Hołownia rezygnuje z prowadzenia Mam Talent, żeby nie zostać zaszufladkowanym, Włodek porównuje to do Rysia z Klanu i Karola Paciorka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Moniczka": {
+  "id": 133,
+  "name": "Moniczka",
+  "description": "Wątek związany z Moniką, która pojawia się w programie gościnnie (Piąteczki z Moniką) i w żartach o zaręczynach.",
+  "origin": "Odcinek LS #101 (2011-07-17): Włodek i Karol witają Monikę, która gości w programie zamiast Karoliny.",
+  "commonPhrase": true,
+  "private": true,
+  "drop": false
+ },
+ "Uszy Włodka": {
+  "id": 134,
+  "name": "Uszy Włodka",
+  "description": "Żarty z dużych uszu Włodka. Pojawiają się w rozmowach o wyglądzie, np. o asymetrii twarzy, gdy ktoś wspomina o ludziach z za dużymi uszami.",
+  "origin": "Odcinek LS #371 (2012-07-30): w rozmowie o asymetrii twarzy pada uwaga o ludziach z za dużymi uszami.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Daniel Craig kończy odcinek": {
+  "id": 135,
+  "name": "Daniel Craig kończy odcinek",
+  "description": "Z aliasów wynika żart, w którym odcinek zamyka się Danielem Craigiem. Dowody pokazują tylko rozmowę o nim w odcinku 1571 (dokument o castingu na Bonda i nowy film), samego rytuału kończenia w nich nie widać.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dobrze czy niedobrze": {
+  "id": 136,
+  "name": "Dobrze czy niedobrze",
+  "description": "Powracające pytanie oceniające, czy coś jest dobre, czy złe. Pojawia się też w wariantach \"good deal\" i \"fajno kontra fajnie\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Hrabia Potocki": {
+  "id": 137,
+  "name": "Hrabia Potocki",
+  "description": "Wątek hrabiego, który w nagraniu ogłasza dekrety i oświadcza, że wybory 10 maja się nie odbędą. Prowadzący żartobliwie ogłaszają, że też je odwołują, i dopisują hrabiemu kolejne rzekome zapowiedzi.",
+  "origin": "Odcinek #1187 (2020-04-21), w którym hrabia Jan Zbigniew Potocki w nagraniu oświadcza, że wybory nie odbędą się 10 maja.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Hen w dal": {
+  "id": 138,
+  "name": "Hen w dal",
+  "description": "Fraza \"hen w dal\" powtarzana w pętli, gdy automatyczne napisy się zacinają. Wraca jako żart o zepsutej transkrypcji.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Fronda": {
+  "id": 139,
+  "name": "Fronda",
+  "description": "Żarty z Frondy (Fronda TV, Fronda.pl), prawicowej publicystyki i Terlikowskiego, który tam pisze. Prowadzący przekomarzają się też o czytaniu Gazety Polskiej i publikowaniu na Frondzie.",
+  "origin": "Odcinek LS #3 (2011-02-25), w którym polecają grupę na Facebooku \"czytam prawicową publicystykę dla beki\" i żartują z publicysty piszącego dla Frondy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Chopin ze Stalowej Woli": {
+  "id": 140,
+  "name": "Chopin ze Stalowej Woli",
+  "description": "Żart, że Chopin urodził się w Stalowej Woli, oraz późniejsze nazywanie Chopina \"ziomkiem\" Włodka. Wraca przy okazji smutnej, pogrzebowej muzyki.",
+  "origin": "Odcinek #1272 (2020-08-18), w którym przy newsie o gałęzi w Stalowej Woli prowadzący mówią, że to miejscowość, w której urodził się Chopin.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Clue": {
+  "id": 141,
+  "name": "Clue",
+  "description": "Słowo \"clue\" w znaczeniu sedna (np. clue dowcipu, clue zadania), używane przez prowadzących. Alias \"ulubione słowo Jakóbiaka\" sugeruje żart o nim, ale dowody tego nie wyjaśniają.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Terminator chroniący Jezusa": {
+  "id": 142,
+  "name": "Terminator chroniący Jezusa",
+  "description": "Hasło związane z Terminatorem i jego tłumaczeniem tytułu. W dowodach Terminator pojawia się tylko w rozmowie o jeździe (\"leci Terminator\") i jako przykład żeńskiej formy zawodu, która źle brzmi. Sedna żartu z Jezusem dowody nie pokazują.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dlaczego tak niekulturalny?": {
+  "id": 143,
+  "name": "Dlaczego tak niekulturalny?",
+  "description": "Pytanie rzucane z udawanym oburzeniem, gdy ktoś zachowuje się niekulturalnie. Pada w środku luźnej rozmowy, np. po słowach o paskudnych głośnikach lub w pytaniu skierowanym do Maćka.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Trololo": {
+  "id": 144,
+  "name": "Trololo",
+  "description": "Przezwisko \"Trololo\" pojawiające się w żartobliwych anegdotach, m.in. o Włodku, który nie interesuje się piłką nożną, tylko komputerami i internetem. Aliasy \"cichaj\" i \"buźku\" wskazują na powiązane zwroty.",
+  "origin": "Odcinek LS #139 (2011-09-08), w którym w anegdocie pod blokiem pada pytanie, komu kibicuje \"ten nasz Trololo\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Swój swego pozna": {
+  "id": 145,
+  "name": "Swój swego pozna",
+  "description": "Zwrot \"znajomy znajomego\" jako rzekome źródło opowiadanej historii. Dowody pokazują samo użycie, bez wyraźnego powracającego żartu.",
+  "origin": "Odcinek LS #774 (2014-02-13), w opowieści o placebo: \"moja koleżanka znajomy znajomego miał okropny ból głowy\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "5G": {
+  "id": 146,
+  "name": "5G",
+  "description": "Wątek teorii spiskowych o antenach 5G, w tym rzekomych zapowiedzi hrabiego o prezydencie, antenach i nowych dowodach. Prowadzący bywają w nim przedstawiani jako agenci uspokajający widzów.",
+  "origin": "Odcinek #1187 (2020-04-21), w segmencie o rzekomych zapowiedziach hrabiego dotyczących prezydenta Dudy, anten 5G i nowych dowodów osobistych.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Bąbelki opływające jądra Radka": {
+  "id": 147,
+  "name": "Bąbelki opływające jądra Radka",
+  "description": "Hasło o jądrach Radka, bąbelkach i Radku w termach. Dowody pokazują tylko odcinki z 2013 roku o atomowym klocku i wszystkim, co radioaktywne, a sens żartu z nich nie wynika.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Reptilianie": {
+  "id": 148,
+  "name": "Reptilianie",
+  "description": "Żart, że światem rządzą reptilianie (jaszczury) i ukryty rząd światowy. Wraca przy okazji rozmów o elitach, grupie Bilderberg i teoriach spiskowych.",
+  "origin": "Odcinek #1006 (2019-08-12), przy omawianiu pytania do Berniego Sandersa o świat rządzony przez obcych: \"mam wrażenie że reptilianie rządzą światem\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Imperium Rzymskie": {
+  "id": 149,
+  "name": "Imperium Rzymskie",
+  "description": "Odniesienia do Rzymu i Rzymian, np. wyobrażanie sobie archeologów odkopujących dzisiejsze budynki jak Pompeje. Wraca też wątek czasów Chrystusa.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Pachnie patologią": {
+  "id": 150,
+  "name": "Pachnie patologią",
+  "description": "Komentarz o intensywnym zapachu perfum Włodka, który przypominał zapach choinki samochodowej. Fraza wraca później jako cytat przy okazji Marcina Dańca.",
+  "origin": "Pierwsze wystąpienie w odcinku z 21.04.2025 (Święta Wielkanocne Edition), gdy prowadzący komentują perfumy Włodka z homeoffice'u.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Piosenka na stypę": {
+  "id": 151,
+  "name": "Piosenka na stypę",
+  "description": "Dowody nie pokazują konkretnego żartu. Aliasy trafiają na odcinek o żałobie Włodka z 2011 roku i na rozmowę o filmie \"Dziewczyna z tatuażem\" z 2012 roku, bez wyraźnego związku z piosenką na stypę.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Jest, jest, jest": {
+  "id": 152,
+  "name": "Jest, jest, jest",
+  "description": "Przerywnik powtarzany, gdy prowadzącemu brakuje pomysłu albo czegoś szuka. Powtórzone \"jest\" wypełnia pauzę.",
+  "origin": "Najwcześniejsze wystąpienie z 29.06.2012, gdy Włodek szuka w książce Rudolfa Otto pojęcia numinosum i mówi \"gdzieś tu jest jest jest jest\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Mateusz Grzesiak": {
+  "id": 153,
+  "name": "Mateusz Grzesiak",
+  "description": "Ironiczne odniesienia do Mateusza Grzesiaka, autora motywacyjnych filmów i wpisów o drodze do sukcesu. Prowadzący kpią z jego lektur oraz z przekonania, że pieniądze dają szczęście.",
+  "origin": "Pierwsze wystąpienie w odcinku z 3.12.2014, w którym prowadzący ironicznie polecają lektury z filmu Grzesiaka o drodze do sukcesu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dwa klocki": {
+  "id": 154,
+  "name": "Dwa klocki",
+  "description": "Potoczne określenie dwóch tysięcy złotych, używane jako odpowiedź na pytanie o zarobki lub cenę najmu.",
+  "origin": "Pierwsze wystąpienie w odcinku z 19.01.2012 w żarcie o wynajmie mieszkania kibicom na Euro 2012 \"za dwa klocki\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Poprzednia była lepsza": {
+  "id": 155,
+  "name": "Poprzednia była lepsza",
+  "description": "Wątek widzów narzekających, że kiedyś program był lepszy. Prowadzący czytają takie komentarze i żartują z nich, a czasem sami wspominają pierwszy rok programu.",
+  "origin": "Odcinek z 2.12.2020, w którym czytają komentarz widza twierdzącego, że kiedyś było lepiej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Be cringe, be free": {
+  "id": 156,
+  "name": "Be cringe, be free",
+  "description": "Powracające hasło-refren, w dowodach występujące jako \"jacy macie być\" w zakończeniach odcinków. Dowody nie pokazują, skąd wzięło się angielskie hasło.",
+  "origin": "Najwcześniejsze wystąpienie w odcinku z 24.10.2012, oznaczone w konspekcie jako refren \"jacy macie być\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ola z montażu": {
+  "id": 157,
+  "name": "Ola z montażu",
+  "description": "Ola decyduje, czy na koniec odcinka pojawi się deser. Prowadzący żartują, że od jej decyzji zależy ten element, i proszą ją o jego przywrócenie.",
+  "origin": "Pierwsze wystąpienie w odcinku z 24.11.2021, w którym zabrakło deseru na koniec i wszystko zależało od decyzji Oli.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Telewizor Włodka": {
+  "id": 158,
+  "name": "Telewizor Włodka",
+  "description": "Wątek kupowania telewizora, który wraca w żartach. W jednym odcinku jest to pomysł na wydanie zarobionych pieniędzy, w innym skecz o zakupie telewizora w Carrefourze, który kończy się zabójstwem.",
+  "origin": "Pierwsze wystąpienie w odcinku z 19.01.2012, w którym pada pomysł kupienia telewizora za pieniądze zarobione na wynajmie mieszkania.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Paczkomat jako plus mieszkania": {
+  "id": 159,
+  "name": "Paczkomat jako plus mieszkania",
+  "description": "Włodek jako największy plus nowego mieszkania wymienia paczkomat pod domem, a Karol drwi z jego drabiny potrzeb. W kolejnym odcinku dochodzi bliskość McDonalda.",
+  "origin": "Pierwsze wystąpienie w odcinku z 14.03.2022 o nowym mieszkaniu Włodka.",
+  "commonPhrase": false,
+  "private": true,
+  "drop": false
+ },
+ "Wodociągi Kieleckie": {
+  "id": 160,
+  "name": "Wodociągi Kieleckie",
+  "description": "Powracające odniesienie do Wodociągów Kieleckich: ironiczny tytuł odcinka o wzorowym usuwaniu awarii, przykład rzecznika firmy w dyskusji i wzmianka przy awarii liceum.",
+  "origin": "Odcinek z 3.02.2021 z ironicznym tytułem o Wodociągach Kieleckich, w którym rozmawiają też o roli rzecznika.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kłaniamy się aż po same kule": {
+  "id": 161,
+  "name": "Kłaniamy się aż po same kule",
+  "description": "Formuła pożegnania odcinka: \"kłaniamy się bardzo nisko\", w pełnej wersji rozszerzana o \"aż po same kule\".",
+  "origin": "Najwcześniejsze wystąpienie z 10.01.2025, gdy w zakończeniu odcinka z Madery mówią \"kłaniamy się bardzo nisko\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Montażysta Adam": {
+  "id": 162,
+  "name": "Montażysta Adam",
+  "description": "Żart o montażyście Adamie, który rzekomo montuje odcinki dżojstikiem, a w innym odcinku bywa pijany.",
+  "origin": "Pierwsze wystąpienie w odcinku z 7.10.2020 z żartem, że Adam montuje odcinki dżojstikiem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jezus Maria": {
+  "id": 163,
+  "name": "Jezus Maria",
+  "description": "Zwykłe wykrzyknięcie padające w rozmowie. Dowody nie pokazują wokół niego żadnego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Wyrób czekoladopodobny": {
+  "id": 164,
+  "name": "Wyrób czekoladopodobny",
+  "description": "Żarty o produktach tylko podobnych do czekolady, które prowadzący rozdawali w Mikołajki i sprawdzali u producenta w Sierpcu Wielkim.",
+  "origin": "Pierwsze wystąpienie w odcinku z 7.12.2011, w którym rozdają przechodniom na krakowskim Rynku czekoladopodobne Mikołaje.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Volkswagen": {
+  "id": 165,
+  "name": "Volkswagen",
+  "description": "Powracający motyw samochodów marki Volkswagen: Passat rocznik 92, Volkswagen California i niebieski Volkswagen. W odcinku z 2021 roku komentują historię czytelniczki, która znalazła identycznego niebieskiego Volkswagena Polo z takimi samymi tablicami rejestracyjnymi.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "iPhone Duo": {
+  "id": 166,
+  "name": "iPhone Duo",
+  "description": "Żart z domniemanego iPhone'a Duo. W odcinku z 15 września 2026 czytają wpis Grzegorza Marczaka na X, według którego Duo sprzeda się, bo zrobił go Apple. W październiku wracają do tematu, żartując, że razem zamówią iPhone Duo.",
+  "origin": "Odcinek \"iPhone Duo. Hit czy kit?\" z 15 września 2026, w którym czytają wpis Grzegorza Marczaka o iPhonie Duo.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Płaska Ziemia": {
+  "id": 167,
+  "name": "Płaska Ziemia",
+  "description": "Odwołania do płaskoziemców i płaskiej Ziemi. W odcinku z 2020 roku pojawiają się w opisie kanału na YouTube, którego autor jeździ na konwenty płaskoziemców.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Hej Mercedes": {
+  "id": 168,
+  "name": "Hej Mercedes",
+  "description": "Żart z komendy głosowej asystenta Mercedesa, używany jako zawołanie do asystenta lub AI. Pojawia się w zakończeniu odcinka (\"Hej Mercedes, znasz mnie?\") oraz przy pytaniu do ChatGPT o licencjat.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Uniwersytet Wrocławski": {
+  "id": 169,
+  "name": "Uniwersytet Wrocławski",
+  "description": "Uniwersytet Wrocławski przedstawiany jest jako uczelnia, która bada dziwne rzeczy i według prowadzących pasuje do każdej absurdalnej puenty. Towarzyszy temu skecz z rektorem uczelni.",
+  "origin": "Odcinek #211 z 19 grudnia 2011: artykuł o badaniach naukowców z Uniwersytetu Wrocławskiego nad zapachem mężczyzn i oceną ludzi po zapachu. Prowadzący skomentowali go uwagą, że uczelnia chyba nie ma lepszych rzeczy do roboty, i zagrali skecz z rektorem Zdzisławem Zdzisem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mortal Kombat Finish It": {
+  "id": 170,
+  "name": "Mortal Kombat Finish It",
+  "description": "Nawiązanie do gry Mortal Kombat i komendy \"Finish It\" (fatality), używane jako żart przy kończeniu tematu lub dobijaniu rozmówcy.",
+  "origin": "Odcinek #40 z 21 kwietnia 2011: prawo z Oklahomy zakazuje uczniom rzucania czarów na nauczycieli, co skojarzyło się prowadzącym z Avadą Kedavrą, Street Fighterem i Mortal Kombat (fatality).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Energy 2000": {
+  "id": 171,
+  "name": "Energy 2000",
+  "description": "Żarty o dyskotekach w małych miejscowościach i ich DJ-ach. Karol parodiuje DJ-a zapraszającego na parkiet i podnoszącego \"łapy w górę\", a zawód DJ-a uchodzi w rozmowie za najprostszy na świecie. Z hasłem wiążą się też \"foczki\", czyli widzowie.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Czerwony pasek w TVN": {
+  "id": 172,
+  "name": "Czerwony pasek w TVN",
+  "description": "Żart z pasków informacyjnych w telewizji. Prowadzący wołają \"dajcie żółty pasek\" albo wspominają \"żółty pasek, czarna czcionka\" jako znak pilnej wiadomości, na przykład w skeczu o upadku OLT Express.",
+  "origin": "Odcinek #329 z 31 maja 2012, w rozmowie o telewizji informacyjnej, w której padło \"no dajcie żółty pasek\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Obraz referencyjny": {
+  "id": 173,
+  "name": "Obraz referencyjny",
+  "description": "Fraza o referencyjnym obrazie, która zaczęła się od rozmowy o plazmach Pioneer Kuro, uchodzących za wzorcowe jakością obrazu. Później wraca przy innych tematach, na przykład w odcinku o filmie Radka Kotarskiego o Ferrari.",
+  "origin": "Odcinek #1305 z 2 października 2020, w rozmowie o legendarnych plazmach Pioneera i ich referencyjnym obrazie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wielbłądy": {
+  "id": 174,
+  "name": "Wielbłądy",
+  "description": "Powracający motyw wielbłądów. W odcinku urodzinowym Karola pojawia się w żartobliwych prezentach, wśród których jest książka o wielbłądach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wągrowiec": {
+  "id": 175,
+  "name": "Wągrowiec",
+  "description": "Wągrowiec jako miejsce, z którego prowadzący nagrywają odcinki, w jednym przypadku przez cały tydzień. Z hasłem wiąże się też przyśpiewka \"środa dzień loda\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jedźmy razem Prince Polo": {
+  "id": 176,
+  "name": "Jedźmy razem Prince Polo",
+  "description": "Żart z batonów Prince Polo. Po aferze dopingowej Roberta Karasia prowadzący deklarują, że będą robić suplementację na Prince Polo. Baton wraca też w rozmowie o polskich markach znanych na świecie i micie o jego popularności na Islandii.",
+  "origin": "Odcinek \"Nowy prowadzący.\" z 2 października 2023, przy streszczaniu afery dopingowej Roberta Karasia, w której padło \"suple na Prince Polo\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Turbo": {
+  "id": 177,
+  "name": "Turbo",
+  "description": "Żarty z \"turbo\": klawisza Turbo na obudowach starych komputerów oraz turbinek w samochodach, o których Włodek uczy mówić \"turbówka\". Aliasy \"turbolewaczka\" i \"turbosłowianie\" to warianty tego samego słowa.",
+  "origin": "Odcinek #123 z 17 sierpnia 2011: wspomnienia o klawiszu Turbo na obudowie starego komputera i graniu na nim.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Trudne się wylosowało": {
+  "id": 178,
+  "name": "Trudne się wylosowało",
+  "description": "Zwrot \"trudne się wylosowało\", który pojawia się w notatkach do odcinków. Z dowodów nie wynika, w jakiej sytuacji jest używany.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Departament dźwięków": {
+  "id": 179,
+  "name": "Departament dźwięków",
+  "description": "Fikcyjny dział programu, do którego prowadzący zwracają się o ocenę jakości dźwięku i autentyczności nagrań. Wraca w odcinku o różnicy między MP3 a WAV, w którym pojawiają się spiskowe teorie o ukrywaniu różnic w jakości dźwięku.",
+  "origin": "Odcinek #1276 z 24 sierpnia 2020, przy ocenie autentyczności nagrania partii Wolność i Postęp, kiedy prowadzący odwołali się do \"departamentu dźwięków Lekko Stronniczego\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Za wolność naszą i waszą": {
+  "id": 180,
+  "name": "Za wolność naszą i waszą",
+  "description": "Patetyczne hasło, którym prowadzący przedstawiają swoje działania jako walkę o wolność słowa, np. obronę odcinka 1444 w sprawach sądowych. Pojawia się też jako zapowiedź w czytanym peerelowskim poradniku o zarabianiu pieniędzy.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek z 24.09.2024, w którym opowiadają, jak zostali pozwani za odcinek 1444 i wygrali wszystkie rozprawy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "To jest moje miasto": {
+  "id": 181,
+  "name": "To jest moje miasto",
+  "description": "Cytat z serialu \"Moje miasto\", używany jako żartobliwa deklaracja przywiązania do miasta, m.in. w kontekście Kielc, Warszawy i Krakowa. Wraca później jako luźne nawiązanie w rozmowach.",
+  "origin": "Odcinek LS #214 z 22.12.2011, w którym przypominają serial Moje miasto i żartują o Kielcach i Warszawie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wojna z Radkiem Kotarskim": {
+  "id": 182,
+  "name": "Wojna z Radkiem Kotarskim",
+  "description": "Powracające żarty wokół youtubera Radka Kotarskiego, m.in. o przekręcaniu jego nazwiska i o tym, żeby nie otwierać mu drzwi. Później prowadzący polecają jego wystąpienie na festiwalu Rubikon jako dobrego znajomego.",
+  "origin": "Odcinek LS #687 z 15.10.2013, w którym proszą widzów o niekręcenie nazwiska Radosława Kotarskiego i nawiązują do poprzedniego odcinka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Tuba propagandowa": {
+  "id": 183,
+  "name": "Tuba propagandowa",
+  "description": "Prowadzący żartują, że są tubą propagandową (m.in. Platformy Obywatelskiej), a także oskarżają się nawzajem o branie łapówek od koncernów, np. producentów biurek. Żart służy do parodiowania teorii spiskowych.",
+  "origin": "Odcinek LS #425 z 12.10.2012, w którym w rozmowie o poglądach politycznych zastrzegają, że nie są jak TOK FM czy TVN24, po czym przyznają się do bycia tubą propagandową Platformy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Elektryk wysokich napięć": {
+  "id": 184,
+  "name": "Elektryk wysokich napięć",
+  "description": "Cytat z internetowej przeróbki z głosem AI, w której padają słowa \"jestem elektrykiem wysokich napięć\". Później wraca przy oglądaniu przeróbek polskich memów na Simsy i GTA.",
+  "origin": "Odcinek z 14.11.2023 (gość: Krzysztof Stanowski), w którym oglądają filmy AI z polskim dubbingiem i wskazują tę przeróbkę jako swoją ulubioną.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zlatan i pewność siebie": {
+  "id": 185,
+  "name": "Zlatan i pewność siebie",
+  "description": "Odniesienia do Zlatana Ibrahimovicia, m.in. w porównaniu \"umiesz czytać po angielsku tak jak Zlatan umie mówić po włosku\", które żartuje z jego pewności siebie.",
+  "origin": "Odcinek 1736 z 30.05.2022, w którym wracają do tematu piłkarskiego i zwycięstwa AC Milan, gdzie gra Zlatan Ibrahimović.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pani Białowąs": {
+  "id": 186,
+  "name": "Pani Białowąs",
+  "description": "Parodia postaci o filmoznawczym żargonie, która komentuje wszystko w stylu pseudointelektualnych wywodów (Hegel, Joyce, strumień świadomości). Prowadzący straszą nią siebie nawzajem w rozmowach o kulturze.",
+  "origin": "Odcinek LS #272 z 13.03.2012, w którym po cytacie Eldo z grupy na Facebooku zaczynają debatę o hip hopie w stylu pani Białowąs.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Włodek, zmontuj": {
+  "id": 187,
+  "name": "Włodek, zmontuj",
+  "description": "Hasło wypowiadane, gdy nagranie lub teledysk się nie udaje: Włodek ma to uratować montażem. Prowadzący traktują je jako wymówkę na każdą wpadkę przed kamerą.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #37 z 18.04.2011, w którym Karol prosi kogoś, kto umie montować, o zmontowanie materiału. Jako powiedzenie wyjaśniają je w odcinku LS #334 z 2012 roku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Alfunia": {
+  "id": 188,
+  "name": "Alfunia",
+  "description": "Żart o Alfie Romeo, która według prowadzących się nie psuje. Wraca przy rozmowach o autach i w czytanych mailach jako powtarzana formułka \"Alfunia się nie psuje\".",
+  "origin": "Odcinek z 03.06.2025, w którym wymyślają historię wujka z Mercedesem i kłócą się o auta (kajenka, Lanos, Alfa), a padają słowa \"Alfunia się nie psuje, jedzie\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Sierpniowa przerwa wakacyjna": {
+  "id": 189,
+  "name": "Sierpniowa przerwa wakacyjna",
+  "description": "Wzmianki o wakacyjnej przerwie w telewizji i w serialach. W jednym z odcinków prowadzący komentują, że widzowie zaniepokoili się zniknięciem Dzień Dobry TVN, choć była to tylko przerwa wakacyjna.",
+  "origin": "Odcinek LS #111 z 31.07.2011, w którym pytają widzów, jak się czują z przerwą wakacyjną i brakiem seriali.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Dawid Podsiadło na miniaturce": {
+  "id": 190,
+  "name": "Dawid Podsiadło na miniaturce",
+  "description": "Dawid Podsiadło pojawia się na miniaturce odcinka jako żart, który prowadzący tłumaczą nowym widzom. Wiąże się z wątkiem Radka Kotarskiego i z koncertem Podsiadły na Narodowym.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Szach mat ateiści": {
+  "id": 191,
+  "name": "Szach mat ateiści",
+  "description": "Żartobliwa puenta w stylu \"bo ateiści nie wierzą\", wtrącana jako triumfalna riposta po wywodzie lub opowieści.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Księżna Angelika": {
+  "id": 192,
+  "name": "Księżna Angelika",
+  "description": "Powracające hasło, które pojawia się w konspektach odcinków, m.in. w zestawieniu The Best Of #1300. Dowody nie wyjaśniają, na czym dokładnie polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wszystko przez Donalda Tuska": {
+  "id": 193,
+  "name": "Wszystko przez Donalda Tuska",
+  "description": "Hasło łączy dwa wątki: żart o Włodku jako domowym piracie drogowym, który jeździ szybciej, niż wolno, oraz wymienianie Donalda Tuska jako przykładu osoby, którą można nabrać. Dowody nie pokazują wyraźnie, że zwalają na Tuska wszystko.",
+  "origin": "Odcinek LS #598 z 12.06.2013, w którym Karol nazywa Włodka domowym piratem drogowym i rozmawiają o fotoradarach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Absurdalne taktyki meczowe": {
+  "id": 194,
+  "name": "Absurdalne taktyki meczowe",
+  "description": "Pomysły na absurdalną taktykę meczową, np. lob Szczęsnego na pustą bramkę, często zamykające odcinek w czasie Euro 2012. Żartują z gry polskich piłkarzy i komentarzy do meczów.",
+  "origin": "Odcinek LS #337 z 12.06.2012, w którym absurdalne taktyki meczowe kończą odcinek, w trakcie żartów o Smudzie i Błaszczykowskim.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Krótko, krótko, krótko": {
+  "id": 195,
+  "name": "Krótko, krótko, krótko",
+  "description": "Powtarzana formuła zapowiadająca szybkie pytanie i krótką odpowiedź. W 2020 roku Karol używa jej jako „krótkie pytanie, krótka odpowiedź”, a w 2013 roku fraza pojawia się jako osobna pozycja w konspekcie.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Śnieżkomat": {
+  "id": 196,
+  "name": "Śnieżkomat",
+  "description": "Dowody nie pokazują żartu o śnieżkomacie ani kulomacie. Widać tylko „zimną płytę” jako określenie wędlin i poczęstunku, raz w zaproszeniu na otwarcie, raz w opisie imprezy wójta.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Janusz Kowalski": {
+  "id": 197,
+  "name": "Janusz Kowalski",
+  "description": "Powracające żarty z posła Janusza Kowalskiego i jego wypowiedzi. Prowadzący cytują komentarze o nim (Belka, Giertych) i wplatają jego nazwisko w inne wątki.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek #1606 z 29 listopada 2021, poświęcony wypowiedziom posła Kowalskiego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rura musi biegać": {
+  "id": 198,
+  "name": "Rura musi biegać",
+  "description": "Żart o rozpowszechnionej radzie „zacznij biegać”, podawanej jako uniwersalne rozwiązanie. Prowadzący wyśmiewają modę na bieganie i hasło, że wystarczy wyjść z domu i biec.",
+  "origin": "Odcinek #954 z 23 października 2014 o modzie na bieganie, w którym padło „zacznij biegać” jako rada, jak wyglądać lepiej.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Steam Deck Włodka": {
+  "id": 199,
+  "name": "Steam Deck Włodka",
+  "description": "Wątek wokół Steam Decka Włodka, którego miał sprzedać. Przy premierze Steam Decka OLED Karol żartuje, że Włodek czeka na paczkę z nowym urządzeniem.",
+  "origin": "Odcinek z 16 listopada 2023, w którym rozmawiają o premierze Steam Decka OLED (512 GB za 2599 zł) i o sprzedaży starego Steam Decka przez Włodka.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jeż": {
+  "id": 200,
+  "name": "Jeż",
+  "description": "Włodek ma jeża i przedstawia go jako idealne zwierzę domowe: hipoalergiczne, kłujące tylko na początku. Karol żartuje, że jeż mógł pochodzić z przemytu albo z lasu.",
+  "origin": "Odcinek #155 z 30 września 2011, w którym dygresja o jeżu jako idealnym zwierzaku poprzedziła list do Prokopa.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Piwo LS": {
+  "id": 201,
+  "name": "Piwo LS",
+  "description": "Zaproszenia widzów na wspólne piwo z prowadzącymi w różnych miastach. Włodek zachęca do przyjścia, a Karol dopytuje o miasta, w których piwo się odbędzie.",
+  "origin": "Odcinek #148 z 21 września 2011, w którym Włodek zaprosił na piwo do Wrocławia (Siedem Kotów, 24 września).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Uprzejmie donoszę": {
+  "id": 202,
+  "name": "Uprzejmie donoszę",
+  "description": "Dawna formuła grzecznościowa, przywołana jako archaizm, a potem użyta w kontekście pana Romana z Łodzi. Pan Roman nagrywa i zgłasza osoby łamiące przepisy, a prowadzący oceniają, czy to czujność obywatelska czy donosicielstwo.",
+  "origin": "Odcinek #538 z 20 marca 2013, w którym rozmawiają o dawnych formułach grzecznościowych typu „uprzejmie donoszę”.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Mietek": {
+  "id": 203,
+  "name": "Mietek",
+  "description": "Dowody nie zawierają żadnej wzmianki o Mietku ani żartu z nim związanego. Fragmenty dotyczą słupa w Limanowej i parodii Viva Music Awards.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Hot take": {
+  "id": 204,
+  "name": "Hot take",
+  "description": "Określenie śmiałej, kontrowersyjnej opinii z internetu. Karol dopytuje, co to jest hot take, a Włodek przedstawia nagranie z TikToka o tym, że facetów ocenia się po wadze, a nie po wzroście.",
+  "origin": "Odcinek z 1 stycznia 2025 „Jaki będzie rok 2025”, w którym Karol pyta, czym jest hot take, a Włodek pokazuje nagranie z TikToka.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Folkstar": {
+  "id": 205,
+  "name": "Folkstar",
+  "description": "Polska marka odzieży w stylu ludowym, która wraca jako temat żartów o cenach i jakości. Prowadzący czytają też maila od byłej pracownicy o wspólnych kolekcjach, strojach sklepowych i chińskiej produkcji.",
+  "origin": "Odcinek #1888 z 28 grudnia 2022, w którym zgadują cenę stroju łowickiego ze strony folkstar.pl (około 5 tysięcy złotych).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Sześć tygodni": {
+  "id": 206,
+  "name": "Sześć tygodni",
+  "description": "Mem, według którego uszkadzanie mózgu trwa sześć tygodni, powtarzany przez prowadzących niemal w każdym zdaniu. Wiąże się z żartami o Robercie Rutkowskim i wraca w kolejnym odcinku jako odpowiedź na dowolny temat.",
+  "origin": "Odcinek z 14 października 2026 „Ile regenerują się komórki mózgu”, w którym żartują ze wspólnych znajomych z Facebooka i Roberta Rutkowskiego.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Stary, stary, stary": {
+  "id": 207,
+  "name": "Stary, stary, stary",
+  "description": "Dowody pokazują tylko zwykły zwrot „stary” powtórzony w zniekształconej transkrypcji. Nie widać konkretnego żartu ani wątku.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Instytut Brestologii": {
+  "id": 208,
+  "name": "Instytut Brestologii",
+  "description": "Żartobliwa instytucja, do której rzekomo trafia każda złotówka wpłacona przez widzów. Nazwa nawiązuje do badania piersi, a hasło wraca przy tematach golizny.",
+  "origin": "Odcinek z 9 września 2011 o tym, że w Lekko Stronniczym nie będzie reklam i widzowie mogą wesprzeć program. Prowadzący zapowiedzieli wtedy, że pieniądze pójdą do Instytutu Brestologii.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ciamkający czołg": {
+  "id": 209,
+  "name": "Ciamkający czołg",
+  "description": "Hasło z internetowego mema, które Karol przyniósł na koszulce. Wraca na początku odcinków jako żart o ciamkaniu, np. gdy Karol je w trakcie nagrania.",
+  "origin": "Odcinek z 9 października 2024, w którym Karol pokazuje koszulkę z memem „ciamkający czołg” z konta pyszne stopy.pl na Instagramie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie mogę uwierzyć, naprawdę": {
+  "id": 210,
+  "name": "Nie mogę uwierzyć, naprawdę",
+  "description": "Powtarzana przez prowadzących fraza wyrażająca niedowierzanie. Pada w odcinkach z marca 2026, m.in. przy rozmowie o dokumencie o Murdochach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "I wszystko jasne": {
+  "id": 211,
+  "name": "I wszystko jasne",
+  "description": "Fraza z viralowego filmu o pensjonacie Pod Lwem, którą prowadzący zaczęli powtarzać. Widzowie wracają do niej w mailach, np. w pozdrowieniach z Gran Canarii.",
+  "origin": "Pierwsze wystąpienie z 1 maja 2026: viralowy film z pensjonatu Pod Lwem w Krynicy Morskiej, w którym pada tekst o Pawle Roli, Grand Canaria Happy Life i Vanessie Roli zakończony słowami „i wszystko jasne”.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "No tak średnio bym powiedział": {
+  "id": 212,
+  "name": "No tak średnio bym powiedział",
+  "description": "Wymijająca odpowiedź w stylu „gdybym ja wiedział, to bym powiedział”, którą prowadzący wplatają w rozmowy i parodie wywiadów. Wraca m.in. w odcinku z 2026 roku.",
+  "origin": "Pierwsze wystąpienie z 12 września 2024: parodia wywiadu z Andrzejem Grabowskim, w której gość nie wie nic o swojej roli i odpowiada „gdybym ja wiedział, to bym powiedział”.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Prosiłbym szybciej": {
+  "id": 213,
+  "name": "Prosiłbym szybciej",
+  "description": "Prowadzący popędzają się nawzajem słowami „prosiłbym szybciej, bo mamy mało czasu na program”, zwykle gdy rozmowa się dłuży.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kammel i ten drugi": {
+  "id": 214,
+  "name": "Kammel i ten drugi",
+  "description": "Żartobliwe odwołanie do Tomasza Kammela jako prezentera, który wręcza nagrody lub prowadzi programy. Hasło wraca w różnych odcinkach z 2014 roku.",
+  "origin": "Pierwsze wystąpienie z 3 marca 2014: żart o Oscarach, w którym nagrodę pocieszenia, czyli koszyk wędlin, ma wręczać Leonardowi DiCaprio sam Tomasz Kammel.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Zegarek Włodka": {
+  "id": 215,
+  "name": "Zegarek Włodka",
+  "description": "Prowadzący żartują z nowego zegarka Włodka i z tego, że chętnie się nim chwali. Wątek wraca później jako „zajebisty zegarek Włodka”.",
+  "origin": "Pierwsze wystąpienie z 20 marca 2012 (LS #277): Włodek kupił zegarek trzy dni wcześniej, a Karol żartuje, że teraz może sprawdzać godzinę.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kuba Talar z Bacalar": {
+  "id": 216,
+  "name": "Kuba Talar z Bacalar",
+  "description": "Żart z dziwnego maila podpisanego „Ja jestem Kuba Talar”, w którego treści stoi „Ja jestem w Bacalar”. Prowadzący traktują go jak zaszyfrowaną wiadomość. W starszych odcinkach pojawia się też osobny wątek Kuby Wojewódzkiego.",
+  "origin": "Najstarsze wystąpienie aliasu to żarty o Kubie Wojewódzkim z 5 marca 2013. Sam mail Kuby Talara z Bacalar pojawia się 13 maja 2020 w odcinku #1203.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Tajne Archiwum Watykańskie": {
+  "id": 217,
+  "name": "Tajne Archiwum Watykańskie",
+  "description": "Prowadzący udają odkrywców akt o skradzionej tożsamości Polaków i odsyłają widzów do strony tajne archiwum watykańskie na wordpress.com. Wątek zaczął się od pomysłu na osobny odcinek.",
+  "origin": "Pierwsze wystąpienie z 8 sierpnia 2019 (LS #1004): wzmianka o archiwum watykańskim jako osobnym odcinku. Rozwinięte 12 września 2019 w odcinku #1029.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ile miejsca zajmuje bilion": {
+  "id": 218,
+  "name": "Ile miejsca zajmuje bilion",
+  "description": "Pytanie, ile miejsca zajęłyby banknoty o wartości biliona dolarów. Widzowie odpowiadali mailami, a jedna z odpowiedzi mówiła o rozłożonym boisku do piłki nożnej.",
+  "origin": "Pierwsze wystąpienie z 22 maja 2020 (LS #1210): odcinek o prognozie, że Jeff Bezos zostanie pierwszym bilionerem, z pytaniem do widzów o miejsce zajmowane przez bilion dolarów.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ale nie kosztem cudzego cierpienia": {
+  "id": 219,
+  "name": "Ale nie kosztem cudzego cierpienia",
+  "description": "Dopisek do deklaracji szczerości, który zaczął się od przejęzyczenia Włodka. Prowadzący wracają do niego jako do przerywnika.",
+  "origin": "Pierwsze wystąpienie z 16 stycznia 2013 (LS #493): po rozmowie o ślimakach Włodek przejęzycza się i mówi, że lepiej być szczerym, „ale nie czem czyjegoś cierpienia”, po czym poprawia się na „kosztem cudzego cierpienia”.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Płacę, to wymagam": {
+  "id": 220,
+  "name": "Płacę, to wymagam",
+  "description": "Hasło roszczeniowego klienta, który uważa, że zapłata uprawnia go do wszystkiego. Pada w skeczu, a później przy rozmowie o turystach na tanich wakacjach.",
+  "origin": "Pierwsze wystąpienie z 20 kwietnia 2012 (LS #300): skecz policyjny, w którym kierowca zatrzymany do kontroli mówi „Wymagam, proszę pana. Płacę, to wymagam, nie?”.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Reklama książki na końcu odcinka": {
+  "id": 221,
+  "name": "Reklama książki na końcu odcinka",
+  "description": "Powracający zwyczaj kończenia odcinków reklamą książki, z hasłami w rodzaju „kupcie książkę” i „ostatni raz reklamujemy książkę”. Przewija się też żart o podkładce pod stół.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kacper będzie wiedział": {
+  "id": 222,
+  "name": "Kacper będzie wiedział",
+  "description": "Żart o Kacprze jako osobie, która zna odpowiedź albo historię, której nie wolno opowiedzieć w odcinku. Wraca też w formie „wina Kacpra”.",
+  "origin": "Pierwsze wystąpienie z 23 września 2025: Włodek skarży się, że Kacper opowiedział mu „złoto”, którego nie da się powiedzieć w odcinku, a gdy prowadzący czegoś nie wiedzą, padają słowa „Kacper będzie wiedział”.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Igor śpi": {
+  "id": 223,
+  "name": "Igor śpi",
+  "description": "Prowadzący nagle zniżają głos, tłumacząc, że mówią ciszej, bo Igor śpi. Gag łączy się z hasłem „Co za noc, co za dzień”, wygłaszanym wbrew porze nagrania.",
+  "origin": "Najstarsze wystąpienie z 2 lutego 2021 (LS #1392): gag „Co za noc, co za dzień” po fakcie, choć nie było nocy, tylko dzień. Tekst „mówimy ciszej, bo Igor śpi” pada 11 października 2021 w odcinku #1571.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Langusta na palmie": {
+  "id": 224,
+  "name": "Langusta na palmie",
+  "description": "Prowadzący promują kanał i aplikację Langusta na palmie z medytacjami i treściami wielkopostnymi. Aplikację napisali widzowie programu, Bartek Stelmaszuk i Piotr Dębowski. Prowadzący zachęcają potem do oglądania kanału.",
+  "origin": "Pierwsze wystąpienie z 17 lutego 2021 (LS #1403): informacja o starcie Wielkiego Postu, kanale Langusta na palmie i aplikacji na iPhone'a i Androida stworzonej przez dwóch widzów.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kompleks Młyn": {
+  "id": 225,
+  "name": "Kompleks Młyn",
+  "description": "Archiwalny film korporacyjny przedsiębiorstwa zbożowo-młynarskiego z Wągrowca (2002 rok, hasło \"10 lat sukcesu i tradycji\", certyfikaty ISO, dyplomy, uściski dłoni), który prowadzący oglądają jako \"imprezę zakładową\". Karol przez cały tydzień czekał, żeby go pokazać Włodkowi.",
+  "origin": "Zapowiedź padła w odcinku z 27.02.2025 (\"hit zeszłego tygodnia\" z archiwum Wągrowiec). Film obejrzeli dzień później, 28.02.2025, po tym jak Karol trafił na niego z rekomendacji YouTube.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Imponderabilia": {
+  "id": 226,
+  "name": "Imponderabilia",
+  "description": "Hasło oparte na wyszukanych słowach: \"niemożebna niemożność\" (narzekanie Włodka, że \"nie może\" z kimś lub czymś) oraz \"imponderabilia\" wtrącane w odcinku z 2021 roku. Dowody nie wyjaśniają dokładnie, na czym polega żart.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #108 z 27.07.2011 (\"Niemożebna niemożność\"), gdzie Włodek narzeka, że nie może z ludźmi, którzy hejtują.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie powiem panu": {
+  "id": 227,
+  "name": "Nie powiem panu",
+  "description": "Fraza używana jako uchylenie się od odpowiedzi, np. na pytanie, co chciałoby się dostać w prezencie. Dowody nie pokazują, co dokładnie czyni z niej powracający żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Gitara Włodka": {
+  "id": 228,
+  "name": "Gitara Włodka",
+  "description": "Wątek tajemnicy Włodka z gitarą: Karol męczy go, żeby zdradził, co robi z gitarą, a Włodek odmawia odpowiedzi. W kolejnym odcinku pojawia się też motyw gitary spadającej na głowę po wierceniu.",
+  "origin": "Odcinek LS #331 z 4.06.2012, w którym Karol opowiada, że Włodek od rana nie chce mu powiedzieć, nad czym siedzi z gitarą przed komputerem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Szczury ze skrzydłami": {
+  "id": 229,
+  "name": "Szczury ze skrzydłami",
+  "description": "Powracający żart o szczurach, w tym o gołębiach jako \"szczurach ze skrzydłami\" i \"świeżo wyciskanych szczurach\". Dowody nie wyjaśniają dokładnie puenty.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Android rządzi": {
+  "id": 230,
+  "name": "Android rządzi",
+  "description": "Żart o rywalizacji Androida z produktami Apple: Android przedstawiany jako wróg (Włodkowi śni się Android w iPadzie) albo ironicznie jako ten, który \"zawsze rządzi\", np. przy zegarku z Androidem, na którym działa GTA.",
+  "origin": "Odcinek LS #387 z 21.08.2012, w którym Włodek opowiada sen o Androidzie w iPadzie, a prowadzący parodiują hejterów jadących po Androidzie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wstawajcie wcześniej": {
+  "id": 231,
+  "name": "Wstawajcie wcześniej",
+  "description": "Hasło-rada w stylu motywacyjnym: wstawajcie wcześniej i więcej pracujcie. Wraca przy okazji wczesnego wstawania na audycję oraz komentarzy o aktywności i pracy.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sushi z Figurskim": {
+  "id": 232,
+  "name": "Sushi z Figurskim",
+  "description": "Żart, w którym sushi z Figurskim funkcjonuje jako wyznacznik bogactwa i luksusu. W jednym z odcinków pojawia się wariant o sushi, które trzeba dowieźć ciepłe.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Maść na ból tyłka": {
+  "id": 233,
+  "name": "Maść na ból tyłka",
+  "description": "Hasło z grupy żartów o tym, jak zachowuje się \"prawdziwy facet\" (m.in. \"beczeć jak beksa\"). Dowody nie wyjaśniają dokładnie puenty maści.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Marynarka dla wiarygodności": {
+  "id": 234,
+  "name": "Marynarka dla wiarygodności",
+  "description": "Żart o Włodku, który zakłada marynarkę (czasem za dużą), żeby wypaść wiarygodnie. Dowody nie podają szczegółów sytuacji.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kuguar": {
+  "id": 235,
+  "name": "Kuguar",
+  "description": "Określenie dojrzałej kobiety w towarzystwie młodszego mężczyzny, a także żart o \"kuguarach i kurach domowych\" jako widowni telewizji, którą zachwyca się prezenterem pogody.",
+  "origin": "Odcinek LS #812 z 8.04.2014: przy zdjęciu pewnego pana z dojrzałą dziewczyną Karol stwierdza, że to \"już kuguar\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Niska oglądalność": {
+  "id": 236,
+  "name": "Niska oglądalność",
+  "description": "Autoironiczne żarty prowadzących o tym, że nikt ich nie ogląda i nikt nie zauważy braku odcinka.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek LS #872 z 1.07.2014, gdzie przy zapowiedzi przerwy na czas Openera pada uwaga, że nikt nie zauważy, że nie ma odcinka.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Andrzej Duda": {
+  "id": 237,
+  "name": "Andrzej Duda",
+  "description": "Andrzej Duda jako powracający bohater żartów: padał jako odpowiedź w rozmowie o piosenkach na ślubach, a w 2021 prowadzący kibicowali mu w slalomie w Zakopanem.",
+  "origin": "Odcinek #1267 z 11.08.2020 o zakazanych piosenkach na ślubach, w którym nazwisko prezydenta padało jako odpowiedź.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Bohater dnia": {
+  "id": 238,
+  "name": "Bohater dnia",
+  "description": "Stała rubryka, w której prowadzący dopowiadają \"na dziś\" przy bohaterach dnia, grupie na Facebooku czy pytaniu do widzów (np. \"mistrz na dziś\", \"grupa na Facebooku na dziś\"). Bohaterowie dnia potrafią też lądować na sobie nawzajem.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #4 z 1.03.2011, w którym rubryka \"na dziś\" jest już w użyciu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Gotye feat. Kimbra": {
+  "id": 239,
+  "name": "Gotye feat. Kimbra",
+  "description": "Żart o modzie na wrzucanie na Facebookowy wall piosenki Gotye feat. Kimbra (\"Piękny kawałek, chyba wrzucę na walla\") i o późniejszym hejtowaniu tego wrzucania. Następnego dnia prowadzący pytali widzów, kto całował się z dziewczyną przy tej piosence.",
+  "origin": "Odcinek LS #231 z 16.01.2012, w którym grupą na Facebooku \"na dziś\" był właśnie ten utwór, a prowadzący żartowali z masowego wrzucania go na walle.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Marriott": {
+  "id": 240,
+  "name": "Marriott",
+  "description": "Hotel Marriott przedstawiany ironicznie jako luksusowy hotel dla biednych. Prowadzący dworują z jakości hotelu, a w 2012 roku także z faktu, że Mitt Romney zasiadał w zarządzie korporacji Marriott.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #312 (Tanie hotele w Warszawie, 2012-05-08), gdzie Marriott pojawia się jako luksusowy hotel dla biednych, a Karol i Włodek odgrywają skecz o jego snobistycznym gościu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dziennik Ustaw": {
+  "id": 241,
+  "name": "Dziennik Ustaw",
+  "description": "Prowadzący dosłownie czytają lub przywołują zapisy z Dziennika Ustaw, zwykle w całej urzędowej okazałości (paragrafy, punkty, odnośniki). Bywa też wtrącany dla efektu podczas czytania innych list, np. porad z Facebooka.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #101 (GMO, 2011-07-17), przy omawianiu ustawy o GMO, gdy w konspekcie pojawia się cytat z Dziennika Ustaw z paragrafem, punktem i odnośnikiem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie zalegam": {
+  "id": 242,
+  "name": "Nie zalegam",
+  "description": "Fraza zaprzeczenia powtarzana jako żart: bohater skeczu o ZUS zapewnia, że nigdy nie zalega ze składkami, a w innym wystąpieniu autor oznajmia, że nie jest graczem. Dowody nie pozwalają stwierdzić, czy to jeden spójny żart, czy kilka podobnych zwrotów.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #746 (ZUS na YouTube, 2014-01-06), w skeczu z przedsiębiorcą, który mówi, że nigdy nie zalega ze składkami.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Czesanie się granatem": {
+  "id": 243,
+  "name": "Czesanie się granatem",
+  "description": "Absurdalny obraz czesania się granatem, wywołany żartami o zaczesanych włosach. Pojawia się jako luźna wstawka w rozmowie prowadzących.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #866 (Seksowny bandzior, 2014-06-23), w żartach o ładnie zaczesanych włosach, gdy Karol mówi, że zaczął się czesać granatem.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kod lekko": {
+  "id": 244,
+  "name": "Kod lekko",
+  "description": "Hasło z segmentów reklamowych programu, związane z kodem „lekko” i odesłaniem widzów do linku. W jednym z odcinków prowadzący żartują też z samego hasła o byciu lekko stronniczym.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek 1452 (2021-04-27), w reklamie lodów z konkursem na grupie na Facebooku i odesłaniem do linku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Tusk na białym koniu": {
+  "id": 245,
+  "name": "Tusk na białym koniu",
+  "description": "Powracający żart o powrocie Donalda Tuska do polskiej polityki, przedstawianym jak wjazd Aragorna na białym koniu.",
+  "origin": "Pierwsze wystąpienie w odcinku 1531 (Paweł Kukiz. Co się tam wydarzyło?, 2021-08-16), gdzie konspekt wspomina o powrocie Tuska jako Aragorna na białym koniu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dawid Podsiadło i Radek Kotarski": {
+  "id": 246,
+  "name": "Dawid Podsiadło i Radek Kotarski",
+  "description": "Prowadzący przedstawiają się jako Dawid Podsiadło i Radek Kotarski, zwykle we wstępie lub w pożegnaniu odcinka. W jednym z odcinków żartują przy tym, jak wyglądałyby wywiady na kanale Karola w takiej obsadzie.",
+  "origin": "Pierwsze wystąpienie w odcinku 1536 (Recenzja Kompasu Zdrowia, 2021-08-23), we wstępie, w którym Karol i Włodek udają Podsiadłę i Kotarskiego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Niewymuszone piękno": {
+  "id": 247,
+  "name": "Niewymuszone piękno",
+  "description": "Ironiczne określenie na amatorskie, kuriozalne lub nieświadomie śmieszne treści z internetu, szczególnie komentarze uznawane przez prowadzących za „złoto”. Hasło łączy się z cytatem „beauty is in the eye of the beholder”.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #519 (Bezrobotni, 2013-02-21), gdzie przy omawianiu sesji zdjęciowej pada „beauty is in the eye of the beholder”. Samo sformułowanie „niewymuszone piękno” widać w odcinku 1717 (2022-05-03).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Maraton Karola": {
+  "id": 248,
+  "name": "Maraton Karola",
+  "description": "Żarty z kondycji i biegania Karola. Karol po 15 minutach biegu wraca do furtki, a w późniejszym wątku zawyża swoje biegowe dystanse.",
+  "origin": "Pierwsze wystąpienie w odcinku 1721 (Karol miał wypadek na rowerze, 2022-05-09), w opowieści o pierwszym, 15-minutowym bieganiu w dresach z dziurą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Fotele w studiu": {
+  "id": 249,
+  "name": "Fotele w studiu",
+  "description": "Wątek foteli w studiu Lekko Stronniczego: Karol wymienił stare fotele na nowe, a prowadzący je testują i komentują. Później pojawia się żart o rozklejających się fotelach, które trzeba po prostu kopnąć.",
+  "origin": "Pierwsze wystąpienie w odcinku 1966 (2023-04-17), gdzie Karol mówi, że wymienił fotele na nowe, bo studio nie jest gamingowe.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wiedział albo nie wiedział": {
+  "id": 250,
+  "name": "Wiedział albo nie wiedział",
+  "description": "Powtarzana fraza o tym, czy ktoś coś wiedział. Pojawia się w przeróbce, w której imperator tłumaczy, że nie wiedział o Atrydach, oraz w rozmowie o tym, czy Rafał Trzaskowski wiedział o stawkach taksówkarzy.",
+  "origin": "Pierwsze wystąpienie w odcinku z 2024-04-02 (Jak politycy mówią po angielsku?), przy oglądaniu przeróbki, w której imperator nie wiedział o Atrydach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Spider's Web i Przemek Pająk": {
+  "id": 251,
+  "name": "Spider's Web i Przemek Pająk",
+  "description": "Żarty z nagłówków Spider's Web, w tym parodiowa fraza „tylko u nas na Spider's Web”. Postać Przemka Pająka ze Spider's Web pojawia się jako ktoś, kto mówi, co myśleć.",
+  "origin": "Pierwsze wystąpienie w odcinku z 2025-01-29 (Jak będzie wyglądał człowiek w przyszłości?), gdy prowadzący przeglądają tygodnik i dworują z nagłówków Spider's Web.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Czapka z folii aluminiowej": {
+  "id": 252,
+  "name": "Czapka z folii aluminiowej",
+  "description": "Żart o folii aluminiowej na głowie jako obronie przed podsłuchiwaniem i inwigilacją. Wraca w odcinkach o podsłuchach i prywatności.",
+  "origin": "Najwcześniejsze wystąpienie w dowodach to odcinek LS #901 (Jak nas podsłuchują?, 2014-08-11), gdzie folia aluminiowa pada przy rozmowie o odtwarzaniu dźwięku z drgań przedmiotów. W 2019 roku wraca jako folia na głowę.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Mały Książę": {
+  "id": 253,
+  "name": "Mały Książę",
+  "description": "Odniesienie do Małego Księcia, w tym do wątku oswajania („oswoiliśmy, więc odpowiadamy”). Dowody pokazują tylko pojedyncze nawiązania, bez wyraźnego powracającego żartu.",
+  "origin": "Pierwsze wystąpienie w odcinku KWTW o TTIP (2015-10-13), gdzie konspekt notuje odniesienie do Małego Księcia.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Polacy nie gęsi": {
+  "id": 254,
+  "name": "Polacy nie gęsi",
+  "description": "Przysłowie „Polacy nie gęsi, swój język mają” rozwijane w żart: prowadzący bawią się gęsim językiem i dodają, że gęsi też powinny mieć swój język.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #53 (Alkohol zabija!, 2011-05-12), we wstępie, w rymowance i żartach o gęsiach i polskim języku.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Obejrzyjcie Luthera": {
+  "id": 255,
+  "name": "Obejrzyjcie Luthera",
+  "description": "Karol poleca serial BBC „Luther” w kąciku poleceń, a Włodek przyznaje, że go nie widział. Hasło wraca później jako nawoływanie, żeby widzowie obejrzeli ten serial.",
+  "origin": "Pierwsze wystąpienie w kąciku poleceń w odcinku LS #270 z 9 marca 2012, gdzie Karol polecił serial z Idrisem Elbą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kłamiesz": {
+  "id": 256,
+  "name": "Kłamiesz",
+  "description": "Wielokrotnie powtarzane „kłamiesz” jako reakcja na wpadkę lub pomyłkę. W odcinku z 24 listopada 2023 padło po tym, jak prowadzący pomylili, czy poprzedni odcinek montował Mati, czy Maciek.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Ferrero Rocher sponsorem": {
+  "id": 257,
+  "name": "Ferrero Rocher sponsorem",
+  "description": "Dowody nie pokazują wyraźnego żartu. W jednym odcinku pada „nasz sponsor” przy okazji rozmowy o smartwatchach, w innym Ferrero Rocher pojawia się tylko jako porównanie przy rozmowie o cukierkach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Creed Reunion": {
+  "id": 258,
+  "name": "Creed Reunion",
+  "description": "Hasło widoczne w konspekcie odcinka nagrywanego w NOSPR. Dowody nie wyjaśniają, na czym polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Wow, an amazing": {
+  "id": 259,
+  "name": "Wow, an amazing",
+  "description": "Ironiczny okrzyk zachwytu po angielsku, użyty przy rozmowie o nowych iPhonach. Do tego hasła należy też zwrot „prawdziwa gratka”, czytany jako pompatyczny cytat z tekstu o otwarciu Vitkaca w Krakowie.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Pozdrawiamy Bora": {
+  "id": 260,
+  "name": "Pozdrawiamy Bora",
+  "description": "Pozdrowienia dla Bora i jego komodora, wstawiane w konspektach odcinków. Dowody nie mówią, kim jest Bor ani skąd komodor.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Żółw Igor": {
+  "id": 261,
+  "name": "Żółw Igor",
+  "description": "Domowy żółw Włodka, który pojawia się w odcinkach nagrywanych u prowadzących. W LS #25 ma lekką traumę po przewiezieniu do Włodka, a w LS #78 Włodek przedstawia go widzom w swoim mieszkaniu.",
+  "origin": "Pierwsze wystąpienie w LS #25 z 30 marca 2011, w żartach o handlu skorupami żółwi i o tym, że żółw jest u Włodka.",
+  "commonPhrase": false,
+  "private": true,
+  "drop": false
+ },
+ "Betoniarka Tompolu": {
+  "id": 262,
+  "name": "Betoniarka Tompolu",
+  "description": "Powracające hasło o betoniarce Tompolu (aliasy wspominają też gazony betonowe). Dowody nie wyjaśniają treści żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Masło jako sponsor": {
+  "id": 263,
+  "name": "Masło jako sponsor",
+  "description": "Żart o maśle jako sponsorze programu i o tym, że „tylko masło się liczy”. W odcinku z 19 października 2023 prowadzący spierają się o masło, margarynę i Masmix.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Zdzich": {
+  "id": 264,
+  "name": "Zdzich",
+  "description": "Postać Zdzicha, który „załatwia pieniążki” i udziela pożyczek. Wraca w żartach o pieniądzach i wzajemnych długach.",
+  "origin": "Pierwsze wystąpienie w konspekcie LS #287 z 3 kwietnia 2012, zatytułowanego „Zdzich, co załatwia pieniążki”.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Sydnejowo": {
+  "id": 265,
+  "name": "Sydnejowo",
+  "description": "Żartobliwa, spolszczona nazwa odległej zagranicznej metropolii. W 2021 roku mieszka tam Urszula, która przysłała zdjęcie Tesli, a w konspektach hasło służy do żartów o dalekim kraju.",
+  "origin": "Pierwsze wystąpienie w konspekcie LS #326 z 28 maja 2012, w którym Włodek występuje jako obcokrajowiec z odległego kraju.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pingwiny nieloty": {
+  "id": 266,
+  "name": "Pingwiny nieloty",
+  "description": "Powracające hasło o pingwinach nielotach i ich bogu (alias: pingwin z parasolem). Dowody nie wyjaśniają dokładnie, na czym polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zapętlone wtf w napisach": {
+  "id": 267,
+  "name": "Zapętlone wtf w napisach",
+  "description": "Żart z błędów automatycznych napisów, które w nieskończoność powtarzają „wtf” albo literę „p”.",
+  "origin": "Pierwsze wystąpienie w konspekcie LS #1124 z 23 stycznia 2020 („Przeciągnięte wtf w napisach”).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Książka za 3690 zł": {
+  "id": 268,
+  "name": "Książka za 3690 zł",
+  "description": "Żart o absurdalnej cenie 3690 zł za książkę prowadzących. Cenę „obniżają” do 360 zł, dorzucają książkę do papieru toaletowego i kpią z własnego chamskiego marketingu przy zaproszeniu na spotkanie w Matrasie.",
+  "origin": "Pierwsze wystąpienie w LS #958 z 29 października 2014, gdzie prowadzący ogłosili, że książka okazała się klapą i sprzedano mniej niż 10 sztuk.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pan Stanisław z Wrocławia": {
+  "id": 269,
+  "name": "Pan Stanisław z Wrocławia",
+  "description": "Postać pana Stanisława z Wrocławia, taksówkarza, wywoływana w konspekcie odcinka z 27 marca 2024. Dowody nie wyjaśniają treści żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Messiusz": {
+  "id": 270,
+  "name": "Messiusz",
+  "description": "Powracające hasło z odniesieniem do Mentzena jako mesjasza (\"Mentzen mesjasz\"). Dowody nie podają, na czym dokładnie polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Penis Napoleona": {
+  "id": 271,
+  "name": "Penis Napoleona",
+  "description": "Żart z ciekawostki o dalszych losach penisa Napoleona, którą prowadzący wracają w kolejnych odcinkach.",
+  "origin": "Hasło widnieje w konspekcie LS #419 (2012-10-04). W LS #420 (2012-10-05) Karol przygotował random fact o tym, co stało się dalej z penisem Napoleona.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mafia pomoże": {
+  "id": 272,
+  "name": "Mafia pomoże",
+  "description": "Hasło przewodnie udawanego rzecznika włoskiej mafii z odcinka #1183, która rzekomo dostarcza darmową żywność rodzinom na południu Włoch. Wątek łączy się też z żartem o schabowym w roli mafiosa.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jeżeli twoje dziecko to ma": {
+  "id": 273,
+  "name": "Jeżeli twoje dziecko to ma, to wiedz, że coś się dzieje",
+  "description": "Parodia ostrzegawczego filmiku o okultyzmie. Prowadzący wyliczają niewinne przedmioty i zachowania (laptopy, jogę, Photoshopa, występowanie przed kamerą) i kończą formułą \"wiedz, że coś się dzieje\".",
+  "origin": "Parodia filmiku o okultyzmie w LS #46 (2011-05-01), gdzie prowadzący po liście rzeczy uznanych za okultystyczne powtarzają tę formułę.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Karol nie umie pływać": {
+  "id": 274,
+  "name": "Karol nie umie pływać",
+  "description": "Żart, że Karol nie potrafi pływać ani łowić ryb. Dowody podają tylko hasło z konspektu i luźną wzmiankę o braku umiejętności pływania.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ludzie myślą": {
+  "id": 275,
+  "name": "Ludzie myślą",
+  "description": "Żartobliwe powtarzanie frazy \"ludzie myślą\" jako rzekomo bardzo odważnego stwierdzenia, którym prowadzący mówią widzom, co mają myśleć.",
+  "origin": "LS #697 (2013-10-29), gdzie prowadzący komentują frazę \"ludzie myślą\" jako odważne stwierdzenie i powtarzają ją kilka razy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wódka lekiem na wszystko": {
+  "id": 276,
+  "name": "Wódka lekiem na wszystko",
+  "description": "Żart o alkoholu jako cudownym remedium, które według prowadzących na wszystko pomaga i wydłuża życie.",
+  "origin": "Parodia reklamy w LS #238 (2012-01-25), w której preparat o nazwie \"alkohol\" miał podwajać długość życia, a wódka, whisky i piwa wystąpiły jako sponsorzy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Karol nigdy nie przeprasza": {
+  "id": 277,
+  "name": "Karol nigdy nie przeprasza",
+  "description": "Żart, że Karol nigdy niczego nie przyznaje i nie przeprasza za błędy. Karol deklaruje to wprost, mówiąc \"nigdy do niczego się nie przyznawaj\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Za Tuska było taniej": {
+  "id": 278,
+  "name": "Za Tuska było taniej",
+  "description": "Powracające wspominanie, że za Tuska było taniej. Dowody podają tylko hasło z konspektu, bez rozwinięcia żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Hołownia giga czad": {
+  "id": 279,
+  "name": "Hołownia giga czad",
+  "description": "Hasło łączy żart o Hołowni jako \"giga czadzie\" z rolą Włodka jako języczka u wagi, który raz staje lekko po stronie Włodka, raz po stronie Karola.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Czy może być coś piękniejszego?": {
+  "id": 280,
+  "name": "Czy może być coś piękniejszego?",
+  "description": "Retoryczne pytanie zadawane przy prezentowaniu czegoś, po którym prowadzący odpowiadają \"otóż może\" i pokazują kolejny przykład.",
+  "origin": "LS #1695 (2022-04-01), przy omawianiu filmu \"Złe mięso\" Xawerego Żuławskiego, gdy po pytaniu pada odpowiedź \"otóż może\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Złoto w komentarzach": {
+  "id": 281,
+  "name": "Złoto w komentarzach",
+  "description": "Prowadzący czytają komentarze pod filmami w internecie i nazywają je \"złotem\" oraz niewymuszonym pięknem. Zdarza się im też odczytywać komentarze w stylu \"wreszcie ktoś mądry\".",
+  "origin": "LS #1717 (2022-05-03), przy filmie z kanału o imprezach (Imprezy Elbląg) i komentarzach pod nim, które prowadzący uznali za złoto.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Pies Ramen": {
+  "id": 282,
+  "name": "Pies Ramen",
+  "description": "Pies o imieniu Ramen jest traktowany jako członek ekipy, a w konspekcie jako pasterz stada. W jednym z odcinków prowadzący mówią, że nie lubi być brany na ręce.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": true,
+  "drop": false
+ },
+ "Gdzie Coca-Cola": {
+  "id": 283,
+  "name": "Gdzie Coca-Cola",
+  "description": "Żart wokół sponsorskiej bluzy Coca-Coli, którą nosi Włodek. Prowadzący sugerują, że przez jej zakup spadły akcje firmy.",
+  "origin": "Odcinek z 2023-10-18 (\"Jak schudnąć bez ćwiczeń?\"), w którym Karol zwraca uwagę na bluzę Włodka z napisem Coca-Cola i żartuje o spadku akcji firmy.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Rozumiecie to?": {
+  "id": 284,
+  "name": "Rozumiecie to?",
+  "description": "Powtarzane z emfazą pytanie \"rozumiecie to?\", rzucane przy oglądaniu absurdalnych lub kuriozalnych materiałów.",
+  "origin": "Odcinek z 2023-12-01 (\"ZAŚMIEJESZ SIĘ = PRZEGRYWASZ\"), podczas oglądania zwiastuna gry Symulator Polski z lat 90.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Rolex tylko w Ameryce": {
+  "id": 285,
+  "name": "Rolex tylko w Ameryce",
+  "description": "Włodek chwali się Rolexem, który jest nieoryginalny albo działa tylko w Ameryce. Prowadzący wracają do żartu przy okazji tematów o pieniądzach i bogactwie.",
+  "origin": "Pierwsze wystąpienie w odcinku \"JAK NIE BYĆ BIEDNYM\" z 20.09.2024, w intro o bogactwie (konspekt: nieoryginalny Rolex, w transkrypcji padają słowa \"ja też mam\").",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Brak flagi w studiu": {
+  "id": 286,
+  "name": "Brak flagi w studiu",
+  "description": "Powracające pytanie, dlaczego w studiu nie ma żadnej flagi. Padało przy pokazywaniu nowego studia i w kolejnym odcinku (\"nadal nie ma tu żadnej flagi, dlaczego\").",
+  "origin": "Pierwsze wystąpienie w odcinku \"Szczęsny w BARCELONIE!\" z 30.09.2024, przy pokazywaniu zmian w nowym studiu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Czy ty normalny czy walnięty": {
+  "id": 287,
+  "name": "Czy ty normalny czy walnięty",
+  "description": "Retoryczne pytanie rzucane w stronę rozmówcy, np. jako żartobliwe zdziwienie. Padło m.in. przy dioramie podarowanej przez widza Darka.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Magiczna kula": {
+  "id": 288,
+  "name": "Magiczna kula",
+  "description": "Prowadzący zadają magicznej kuli pytania, na przykład o jakość odcinka, pracę Matiego czy wakacje Włodka, i traktują jej odpowiedzi jako wyrocznię, która \"zawsze prawdę powie\". W starszym wariancie (magiczna gąbka) polecają gąbkę czyszczącą ściany i buty.",
+  "origin": "Najwcześniej w dowodach: polecajka magicznej gąbki w odcinku o Temu i Allegro z 16.04.2025. Wersja z magiczną kulą pojawia się w odcinku z 24.03.2026.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "67 i do pieca, mango musztarda": {
+  "id": 289,
+  "name": "67 i do pieca, mango musztarda",
+  "description": "Hasło z utworu muzycznego, który Karol puszcza Włodkowi z zamkniętymi oczami. Obaj go komentują, a top komentarz pod teledyskiem rozśmiesza Karola.",
+  "origin": "Pierwsze wystąpienie w odcinku \"Instrukcja prania spodni i pościeli\" z 02.06.2026, gdzie Karol puszcza utwór Włodkowi i Matiemu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pomaganie jest trendy": {
+  "id": 290,
+  "name": "Pomaganie jest trendy",
+  "description": "Żartobliwa uwaga wiążąca Ibisza z modą na pomaganie. Padła przy rozmowie o wymuskanych \"lalusiach\" z telewizji (\"tych ibisów wszystkich\").",
+  "origin": "Hasło widnieje w konspekcie odcinka LS #41 z 25.04.2011, a w transkrypcji słychać je w odcinku o metroseksualizmie (LS #44) z 27.04.2011.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Rap Karola": {
+  "id": 291,
+  "name": "Rap Karola",
+  "description": "Karol rapuje własny, powtarzalny kawałek, a Włodek prosi widzów o łapkę w górę lub w dół. Rap wraca z tymi samymi wersami o imprezie, wódeczce i rowerze, a hasło \"subskrybuj za rap Karola\" służy jako zachęta do subskrypcji.",
+  "origin": "Pierwsze wystąpienie w odcinku \"Facet ma mieć jaja\" (LS #139) z 08.09.2011, gdzie Karol prezentuje swój rapowy kawałek.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Gawron i sekretarzyk": {
+  "id": 292,
+  "name": "Gawron i sekretarzyk",
+  "description": "Zagadka, co łączy gawrona z sekretarzykiem. Prowadzący obiecują rozwiązanie, a w wywiadzie Karol mówi, że to bardzo skomplikowana i długo tłumaczona łączność.",
+  "origin": "Pierwsze wystąpienie w zwiastunie wywiadu z Wielkim Demotywatorem z 04.07.2011, który obiecywał odpowiedź na to pytanie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kul chrześcijaństwo": {
+  "id": 293,
+  "name": "Kul chrześcijaństwo",
+  "description": "Żarty z chrześcijańskiego festiwalu i \"kul\" chrześcijańskich gadżetów, np. koszulki z napisem JC (Jesus Christ), o którą Karol i Włodek się przekomarzają.",
+  "origin": "Pierwsze wystąpienie w odcinku 1897 z 10.01.2023 (tytuł: Włodek i o. Adam Szustak na tej samej scenie), gdzie konspekt wspomina Włodka jako gwiazdę festiwalu chrześcijańskiego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie musisz nosić maski na twarzy": {
+  "id": 294,
+  "name": "Nie musisz nosić maski na twarzy",
+  "description": "Zdanie powtarzane z tonem jak z rządowego komunikatu, nawiązujące do czasów pandemii i maseczek.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Kamil Ślimak": {
+  "id": 295,
+  "name": "Kamil Ślimak",
+  "description": "Żart, że \"Kamil Ślimak\" czytany od tyłu daje to samo, czyli jest palindromem. Prowadzący wracają do niego, tłumacząc pojęcie palindromu.",
+  "origin": "Pierwsze wystąpienie w odcinku #1207 z 19.05.2020, gdzie widz w mailu napisał, że Kamil Ślimak jest palindromem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie czytasz, nie idę z tobą do łóżka": {
+  "id": 296,
+  "name": "Nie czytasz, nie idę z tobą do łóżka",
+  "description": "Nazwa grupy na Facebooku, której zwolennik eliminuje ze swojego życia kobiety niezainteresowane czytaniem. Prowadzący komentują ją żartobliwie, a hasło wraca później przy temacie czytania.",
+  "origin": "Pierwsze wystąpienie w odcinku \"Słodkie jeżyki\" (LS #212) z 20.12.2011, w rozmowie z panią Kasią, gdzie ktoś prezentuje tę grupę.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pioneer SX-1980": {
+  "id": 297,
+  "name": "Pioneer SX-1980",
+  "description": "Topowy model sprzętu audio, którego ogłoszenie prowadzący czytają na głos, żartując z ceny, wagi i opisu jako \"Świętego Graala\" audio.",
+  "origin": "Odcinek 1822 z 27.09.2022, w którym czytają ogłoszenie sprzedaży tego modelu. Wcześniejsze wystąpienie \"Świętego Graala\" z 29.08.2022 dotyczy gąski sosnowej, czyli innego tematu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Warszawski Inwestor": {
+  "id": 298,
+  "name": "Warszawski Inwestor",
+  "description": "Postać lub określenie inwestora z Warszawy, który mówi o sobie w trzeciej osobie. Pojawia się przy tematach o nieruchomościach i w przeglądzie memów.",
+  "origin": "Pierwsze wystąpienie w odcinku #1410 z 26.02.2021 o zostawaniu bogaczem na nieruchomościach (konspekt: Warszawski Inwestor mówi o sobie w trzeciej osobie).",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Moneyball": {
+  "id": 299,
+  "name": "Moneyball",
+  "description": "Żart, że Włodek bez końca ogląda film Moneyball (\"po raz siedemnasty\"), po tym jak wcześniej oglądał Social Network. Karol wraca do tego, porównując z entuzjazmem Włodka wobec innych filmów.",
+  "origin": "Pierwsze wystąpienie w odcinku o konferencji Apple i nowym studiu z 09.09.2024, gdzie Karol mówi, że Włodek nie ogląda już Social Network, tylko Moneyball.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Manager Kamil": {
+  "id": 300,
+  "name": "Manager Kamil",
+  "description": "Prowadzący odwołują się do \"naszego cudownego managera Kamila\" i zwracają się do niego z apelami, m.in. o wyjazd do Stanów.",
+  "origin": "Pierwsze wystąpienie to odcinek 1559 (23.09.2021), w rozmowie o planach na jubileuszowy 2000. odcinek, gdzie pada \"nasz cudowny manager Kamil\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Karol Paciorek spija wodę po pierogach": {
+  "id": 301,
+  "name": "Karol Paciorek spija wodę po pierogach",
+  "description": "Absurdalna obelga pod adresem Karola, pojawiająca się jako napis lub wstawka, np. razem z \"Karol Paciorek jest głupi\".",
+  "origin": "Pierwsze wystąpienie to odcinek 1708 (20.04.2022), w którym napis pojawia się podczas reportażu o fatalnej drodze powiatowej.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Tarnów trzyma fason": {
+  "id": 302,
+  "name": "Tarnów trzyma fason",
+  "description": "Powracająca fraza z konspektów, w jednym z odcinków powiązana z zwrotem \"dają czadu nadal\" z maili widzów.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Trytytki": {
+  "id": 303,
+  "name": "Trytytki",
+  "description": "Trytytki jako domowy sposób na wszystko. Prowadzący żartują, że bransoletę za 465 dolarów można zrobić z trytytki, a później, że nie można \"całe życie jechać na trytytkach\".",
+  "origin": "Pierwsze wystąpienie to odcinek #1388 (27.01.2021), w którym komentują bransoletę przypominającą trytytkę za 465 dolarów.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pan od flag": {
+  "id": 304,
+  "name": "Pan od flag",
+  "description": "Żart związany z autorem filmu \"Gdzie są flagi\", czyli operatorem, który nagrał głos ludu 11 listopada. Prowadzący oglądają jego wywiad.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Basia, dzwoń do Sławka": {
+  "id": 305,
+  "name": "Basia, dzwoń do Sławka",
+  "description": "Powtarzany cytat \"Basia, słuchaj kochana, dzwoń do Sławka\", który wraca w odcinkach z mailami widzów. W drugim odcinku pada przy mailu o frytkach z keczupem, w którym występuje Sławek.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jesteśmy Żugajkami": {
+  "id": 306,
+  "name": "Jesteśmy Żugajkami",
+  "description": "Hasło użyte jako tytuł odcinka z 3 marca 2025, w którym prowadzący zaczynają jako nauczyciele. Dowody nie wyjaśniają, kim są Żugajki.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zenon w celi": {
+  "id": 307,
+  "name": "Zenon w celi",
+  "description": "Groźba rzucana w skeczach z policjantami: jeśli ktoś nie będzie mówił prawdy, trafi do celi z Zenonem, który \"bardzo lubi chłopców takich jak ty\".",
+  "origin": "Pierwsze wystąpienie to odcinek #129 (25.08.2011), w skeczu z policjantami, którzy grożą przesłuchiwanemu celą z Zenonem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Powiedzmy sobie szczerze": {
+  "id": 308,
+  "name": "Powiedzmy sobie szczerze",
+  "description": "Zwrot wtrącany do rozmowy i bawiący się szczerością, np. \"tak szczerze, ale tak szczerze, tak między nami\". Aliasy to zwykłe polskie zwroty, więc ich wystąpienie samo w sobie nie oznacza żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Gdańsk": {
+  "id": 309,
+  "name": "Gdańsk",
+  "description": "Żarty o Gdańsku: najpierw, że jest morzem (byli w Gdańsku, a nie nad morzem), potem, że jest największym miastem Polski. Według maila Olafa po zmianie przepisów wody terytorialne należą do gmin, więc Gdańsk stał się największy powierzchniowo.",
+  "origin": "Pierwsze wystąpienie to odcinek #166 (17.10.2011), po powrocie prowadzących z Gdańska, gdy żartują, że \"Gdańsk jest morzem\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "This guy knows": {
+  "id": 310,
+  "name": "This guy knows",
+  "description": "Żart z łamanej angielszczyzny typu \"skąd he knows?\", zamieniony w anegdotę z powtarzanym \"skąd he knows\". W 2026 wraca jako cytat blurba Włodka: \"This guy knows.\"",
+  "origin": "Pierwsze wystąpienie to odcinek #274 (15.03.2012) zatytułowany \"Skąd He Knows?!\", w którym żart pada po historii o pani dzwoniącej na 997.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Sideways high five": {
+  "id": 311,
+  "name": "Sideways high five",
+  "description": "Hasło pojawiające się w konspektach dwóch odcinków z 2011 roku. Dowody nie wyjaśniają, na czym polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Espumisan na wszystko": {
+  "id": 312,
+  "name": "Espumisan na wszystko",
+  "description": "Espumisan, środek na wzdęcia, traktowany jako lek na wszystko. Wątek łączy się z poleceniem \"jedź się leczyć do Choroszczy\".",
+  "origin": "Pierwsze wystąpienie to odcinek #381 (13.08.2012), w którym tematem rozmowy jest Espumisan polecany na wzdęcia.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pan Miecio i maszyna do blachy": {
+  "id": 313,
+  "name": "Pan Miecio i maszyna do blachy",
+  "description": "Przykład pana Miecia, który przez 10 lat zagniata blachę w maszynie z jednym guzikiem i wylatuje z pracy, gdy pojawia się nowy model. Służy do żartów o przekwalifikowaniu się na rynku pracy.",
+  "origin": "Pierwsze wystąpienie to odcinek #327 (29.05.2012), w dyskusji o zmienności rynku pracy i konieczności szkoleń.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Drodzy państwo": {
+  "id": 314,
+  "name": "Drodzy państwo",
+  "description": "Zwyczajowy zwrot do widzów, z którego prowadzący raz zażartowali, proponując zmianę na \"biedni państwo\". Aliasy to zwykłe polskie zwroty, więc ich wystąpienie nie oznacza żartu.",
+  "origin": "Pierwsze wystąpienie w dowodach to odcinek #1185 (17.04.2020), w którym żartują o zwracaniu się do widzów per \"drodzy państwo\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Lekko porobiony": {
+  "id": 315,
+  "name": "Lekko porobiony",
+  "description": "Wariacja na nazwę programu. W intro z 2020 roku prowadzący udają, że nie pamiętają, jak się nazywa ich program. W 2025 roku żartują, że Kazik mógł wyjść na koncert w Zielonej Górze lekko porobiony, nawiązując do tytułu.",
+  "origin": "Pierwsze wystąpienie w odcinku #1176 (2020-04-06), gdzie Karol i Włodek w intro udają, że zapomnieli nazwę programu.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Polimaty": {
+  "id": 316,
+  "name": "Polimaty",
+  "description": "Nawiązania do programu Polimaty Radka Kotarskiego. Prowadzący parodiują jego format, a w 2013 roku żartują, że Radek tak właśnie opowiadałby odcinki.",
+  "origin": "Pierwsze wystąpienie w odcinku #513 (2013-02-13) jako parodia programu Polimaty.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Smart": {
+  "id": 317,
+  "name": "Smart",
+  "description": "Żart o samochodzie Smart, który według Włodka wygląda jak jeżdżący żart i nie ma odtwarzacza płyt. Karol woli Smarta, a temat wywołał dyskusję w komentarzach i wrócił dzień później jako samochód wstydu.",
+  "origin": "Pierwsze wystąpienie w odcinku #541 (2013-03-25), w dyskusji o małym elektrycznym samochodzie z żartem, że Smart wygląda jak jeżdżący żart.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pepsi": {
+  "id": 318,
+  "name": "Pepsi",
+  "description": "Żart o Pepsi podawanej zamiast kawy, oparty na anegdocie Włodka o wizycie u Karola. W 2021 roku wraca przy mailu o SodaStream i syropie Pepsi, z żartami o składzie napoju.",
+  "origin": "Pierwsze wystąpienie w odcinku #532 (2013-03-12), w anegdocie Włodka, który zapytany przez Karola o kawę dostał Pepsi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Tytus": {
+  "id": 319,
+  "name": "Tytus",
+  "description": "Postać Tytusa wywoływana w absurdalnych kontekstach. Najpierw jako ten, który pomoże zwycięzcy iPada, jeśli kupi u niego piwo w klubie, potem jako rzekomy ekspert od zdrady.",
+  "origin": "Pierwsze wystąpienie w odcinku #720 (2013-11-29), w żarcie o konkursie na iPada Air, w którym Tytus miał potwierdzić pomoc zwycięzcy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Przeciętniak": {
+  "id": 320,
+  "name": "Przeciętniak",
+  "description": "Parodia poradników sukcesu i finansowych guru. Prowadzący zwracają się do siebie per przeciętniak, straszą, że nie chcesz być jak 98 procent populacji, i liczą oznaki przeciętności.",
+  "origin": "Pierwsze wystąpienie w odcinku #1103 (2019-12-25), którego tytuł nawiązuje do Gryna, Lopeza i Lepre. Kolejnego dnia Włodek żartuje, że po nocy z kanałem Roberta Gryna i książką Kiyosakiego wie już wszystko.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Nie daj Owsiakowi": {
+  "id": 321,
+  "name": "Nie daj Owsiakowi",
+  "description": "Dwa osobne żarty. Hasło \"nie daj Owsiakowi\" pochodzi z parodii oskarżeń, że WOŚP odwraca uwagę Polaków od prawdziwych problemów. \"Nie idź, biegnij\" to zachęta z maila do Włodka, by pobiegł do Empiku po rzeczy w motywie wymarzonego kampera.",
+  "origin": "Pierwsze wystąpienie w odcinku #751 (2014-01-13), w żartobliwym wstępie o kontrowersjach wokół WOŚP i Owsiaka.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Szwagier": {
+  "id": 322,
+  "name": "Szwagier",
+  "description": "Żart wokół słowa szwagier, definiowanego jako mąż siostry żony. W jednym odcinku pada przy rozmowie o piwie 0%, w drugim jeden z prowadzących przyznaje, że nie znał tego słowa.",
+  "origin": "Pierwsze wystąpienie w odcinku #1270 (2020-08-14), przy rozmowie o piwie bezalkoholowym, gdzie pada definicja szwagra jako męża siostry żony.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Nieco lepiej albo nieco gorzej jutro": {
+  "id": 323,
+  "name": "Nieco lepiej albo nieco gorzej jutro",
+  "description": "Żart z horoskopów: przewidywanie, że jutro będzie nieco lepiej albo nieco gorzej. Później używany jako ironiczne pożegnanie, że jutro będzie jeszcze gorzej.",
+  "origin": "Pierwsze wystąpienie w odcinku #466 (2012-12-10), w parodii programu astrologicznego Gwiezdna TV, gdzie wydarzenie dnia \"zmieni nieco twoje życie\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Prowokacja gliwicka": {
+  "id": 324,
+  "name": "Prowokacja gliwicka",
+  "description": "Powtarzający się żart, w którym prowokacja gliwicka pada jako odpowiedź na wszystko. Pokrewny jest żart z frazą \"mam wrażenie\" jako uzasadnieniem każdej tezy.",
+  "origin": "Pierwsze wystąpienie w odcinku #1240 (2020-07-03), gdzie żartowano z frazy \"mam wrażenie\" jako uzasadnienia wszystkiego. Skąd pochodzi sama prowokacja gliwicka, dowody nie mówią.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Jazda z kawkami": {
+  "id": 325,
+  "name": "Jazda z kawkami",
+  "description": "Hasło związane z kawą. Najpierw jako żart o zaproszeniach \"chodź ze mną na kawę\" od widzów, potem jako hasło akcji Żabki z kawą za 3 zł w aplikacji, którą prowadzący komentują.",
+  "origin": "Pierwsze wystąpienie w odcinku #783 (2014-02-26), przy radach o pisaniu maili i zaproszeniach na kawę. Hasło \"jazda z kawkami\" pojawia się w 2023 roku jako akcja Żabki.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Rodzic jak kaloryfer": {
+  "id": 326,
+  "name": "Rodzic jak kaloryfer",
+  "description": "Metafora wychowawcza, według której rodzic ma być jak kaloryfer: twardy, ale ciepły. Prowadzący wracają do niej w rozmowie o pracy zdalnej z dzieckiem, nazywając ją metaforą za trzy złote.",
+  "origin": "Pierwsze wystąpienie w odcinku #1187 (2020-04-21), w żarcie z radą \"nie możesz być twardy, musisz być jak kaloryfer\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zdarta płyta legalnie": {
+  "id": 327,
+  "name": "Zdarta płyta legalnie",
+  "description": "Żart oparty na powtarzaniu słowa \"legalnie\" jak zdarta płyta. Wariant tego żartu to fraza \"to nie jest prawnej\".",
+  "origin": "Pierwsze wystąpienie w odcinku #1226 (2020-06-15), gdzie słowo \"legalnie\" pada wielokrotnie z rzędu w rozmowie o meczach piłkarskich.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Jeden można, dwa nie można": {
+  "id": 328,
+  "name": "Jeden można, dwa nie można",
+  "description": "Żart o regule, że jednego wulgaryzmu można użyć, a dwóch już nie, z powołaniem się na sędzię Annę Marię Wesołowską. Wraca w 2026 roku jako fraza \"ani po jednej, ani po drugiej stronie\" w rozmowie o tym, czy prowadzący są po stronie TVN, czy Republiki.",
+  "origin": "Pierwsze wystąpienie w odcinku #1326 (2020-11-02), w rozmowie o wypowiedzi sędzi Wesołowskiej o wulgaryzmach.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Czarna Wołga": {
+  "id": 329,
+  "name": "Czarna Wołga",
+  "description": "Żart o straszeniu niegrzecznych dzieci czarną wołgą, która przyjedzie i je zabierze. W 2026 roku wraca w żartach o dzieciach w bagażniku.",
+  "origin": "Pierwsze wystąpienie w odcinku #1439 (2021-04-08), w rozmowie o poradach wychowawczych i straszeniu dzieci Czarną Wołgą.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Władimirec T25": {
+  "id": 330,
+  "name": "Władimirec T25",
+  "description": "Stary radziecki traktor T25 Władimirec, z którego prowadzący żartują przy okazji rolniczych tematów. W 2022 roku próbują zrozumieć jego skrzynię biegów, w tym bieg wsteczny i skomplikowany układ biegów.",
+  "origin": "Odcinek 1516 (2021-07-26): zapowiadają nowy rolniczy format \"agrobiznes\" i żartują o starym traktorze T25 Władimirec.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Magnetyzer": {
+  "id": 331,
+  "name": "Magnetyzer",
+  "description": "Żart o \"subtelnych polach magnetycznych\" i magnetyzerach. Prowadzący wyśmiewają kanał NTV zdrowie i duchowość oraz materiał z telewizji śniadaniowej, w którym magnetyzer ma namagnesować ciało.",
+  "origin": "Odcinek 1533 (2021-08-18): wracają do kanału NTV zdrowie i duchowość, który reklamuje subtelne pola magnetyczne, i oglądają jego nagrania.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Traktor Kubota": {
+  "id": 332,
+  "name": "Traktor Kubota",
+  "description": "Traktor Kubota pojawia się jako element wiejskiego tła w odcinkach o rolnictwie i nagranych na wsi. Dowody nie mówią, na czym dokładnie polega żart.",
+  "origin": "Odcinek 1761 (2022-07-04): hasło notowane w odcinku o sytuacji rolników. Dzień później traktor jest w tle nagrania na wsi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lexus LS 460": {
+  "id": 333,
+  "name": "Lexus LS 460",
+  "description": "Wątek porównywania aut: Lexus jako punkt odniesienia dla wygodnej, solidnej limuzyny, zestawiany z Porsche i Mercedesem klasy S. Widzowie chwalą się własnym Lexusem LS 460, a prowadzący traktują go jako lepsze auto od wszystkich.",
+  "origin": "Odcinek 1836 (2022-10-17): Włodek daje Karolowi na urodziny Porsche Boxstera z 2001 roku. Padają żarty o komforcie, progach zwalniających i spalaniu, a Porsche jest zestawiane z Lexusem.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Gruba Berta": {
+  "id": 334,
+  "name": "Gruba Berta",
+  "description": "Hasło widnieje w konspektach dwóch odcinków. W transkrypcji z 2022-04-01 pada przy przeglądaniu zdjęć, jako komentarz do czegoś ogromnego. Dowody nie mówią, na czym dokładnie polega żart.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Siostra Rafaela": {
+  "id": 335,
+  "name": "Siostra Rafaela",
+  "description": "Żart o siostrze Rafaeli, która prowadzi scholę i gra na gitarze, oraz o niedzielnej mszy. Prowadzący przekręcają jej imię, wysyłają jej pozdrowienia i żartują o repertuarze scholi.",
+  "origin": "Odcinek 1901 (2023-01-16): na końcu odcinka żartują, że dzwoni siostra Rafaela, i przekręcają jej imię. Dzień później wracają do tematu przy okazji niedzielnej scholi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Dodaj colę do chaosu": {
+  "id": 336,
+  "name": "Dodaj colę do chaosu",
+  "description": "Hasło z reklamy coli, która przyśniła się Włodkowi. Prowadzący rozwijają je jako agencyjną scenkę reklamową, a \"chaos\" okazuje się metaforą alkoholu.",
+  "origin": "Odcinek z 2025-02-07 (\"Polak zjada 125g cukru DZIENNIE\"): rozmowa o coli i cukrze, w której Włodek opowiada sen o reklamie z hasłem \"Dodaj colę do chaosu\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Energia biedy": {
+  "id": 337,
+  "name": "Energia biedy",
+  "description": "Fraza z rolek Sandry z podcastu o umyśle milionerek, którą prowadzący kpią ze standardów autorki i sprzedaży kursów. Później Włodek używa jej żartobliwie, mówiąc, że odcina się od \"energii biedy\".",
+  "origin": "Odcinek z 2025-10-13 (\"Pierwszy milion należy WYMANIFESTOWAĆ\"): oglądają rolki Sandry i komentują jej wypowiedzi o energii biedy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Lista zwierząt leśnych": {
+  "id": 338,
+  "name": "Lista zwierząt leśnych",
+  "description": "Żartobliwa wyliczanka zwierząt: łosie, borsuki, kuny, jenoty. W odcinku o wędkarstwie pada tuż przed prośbą o opowiedzenie o rybach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Porn boty": {
+  "id": 339,
+  "name": "Porn boty",
+  "description": "Boty piszące komentarze pod filmami, które prowadzący traktują jak najwierniejszych widzów. Zdarza im się pisać miłe, pochlebne komentarze, a w odcinku o notatkach YouTube prowadzący wspominają, że porn boty są u nich w komentarzach na pierwszych miejscach.",
+  "origin": "Odcinek z 2024-04-15 (\"Debata o aborcji dotyczy nas wszystkich\"): na zakończenie prośba o kulturę w komentarzach i żart, że porn boty są najwierniejszymi widzami.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Chiński Red": {
+  "id": 340,
+  "name": "Chiński Red",
+  "description": "Żartobliwa nazwa nowej kamery Włodka, taniego zamiennika kamery marki Red. Karol twierdzi, że widzowie i tak nie zauważą różnicy w jakości. Później żartuje, że \"chiński Red\" może nie nagrać odcinka.",
+  "origin": "Odcinek 1821 (2022-09-26): Włodek prezentuje nową kamerę, o której mówią \"tak zwany chiński Red\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Krokodyl z Dębicy": {
+  "id": 341,
+  "name": "Krokodyl z Dębicy",
+  "description": "Hasło określane w konspekcie jako lokalna legenda o krokodylu z Dębicy. Transkrypcje nie pokazują samego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Sweter dla bogatych ludzi": {
+  "id": 342,
+  "name": "Sweter dla bogatych ludzi",
+  "description": "Żart o swetrze Włodka, który ma być swetrem dla bogatych ludzi, i o tym, czy Włodek go pierze. Karol wraca do niego kilka dni później, pokazując ubrania i plecak do biegania.",
+  "origin": "Odcinek 1972 (2023-04-25): żart, że Włodek dowiedział się o swetrze dla bogatych ludzi i że go nie pierze, oraz scenka telefonu do jego żony Moniki.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pani Małgorzato, pani oszukuje ludzi": {
+  "id": 343,
+  "name": "Pani Małgorzato, pani oszukuje ludzi",
+  "description": "Okrzyk oburzenia na sprzedawczynię, której produkt okazał się oszustwem. Prowadzący za 300 zł dostali zardzewiałą sprężynkę związaną drucikiem.",
+  "origin": "Odcinek 1536 (2021-08-23), recenzja Kompasu Zdrowia: po odkryciu sprężynki związanej drucikiem prowadzący mówią \"pani Małgorzato, pani oszukuje ludzi\".",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Fajne Polaki": {
+  "id": 344,
+  "name": "Fajne Polaki",
+  "description": "Żartobliwy wątek o \"fajnych Polakach\", do których prowadzący aspirują, ale wiedzą, że do nich nie należą. Wiąże się z książką autora tego określenia i jej radami dla dzieci.",
+  "origin": "Odcinek 1446 (2021-04-19): rozmowa o fajnych Polakach i o książce, której autor stworzył to określenie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zrzutka na wykupienie Włodka": {
+  "id": 345,
+  "name": "Zrzutka na wykupienie Włodka",
+  "description": "Żartobliwa zrzutka na 15 000 zł. W jednej wersji ma służyć do wykupienia Włodka, w drugiej do tego, żeby Włodek nie wracał jeszcze przez tydzień. Żart pojawia się w odcinkach z gośćmi, w których prowadzący podsumowują tydzień.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Japońska toaleta": {
+  "id": 346,
+  "name": "Japońska toaleta",
+  "description": "Wątek o zamiłowaniu do japońskich toalet. W 2021 roku wiązał się z marzeniem Włodka o takiej toalecie, a w konspekcie z 2022 roku jest opisany jako zamiłowanie Karola.",
+  "origin": "Pierwsze wystąpienie w odcinku 1410 (26 lutego 2021), podczas komentowania wyposażenia oglądanego mieszkania (lodówka z podajnikiem lodu, samootwierający się kosz). Włodek wyraził tam marzenie o japońskiej toalecie.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "This is so deep": {
+  "id": 347,
+  "name": "This is so deep",
+  "description": "Angielska fraza rzucana jako komentarz do górnolotnej myśli. Wypowiedziana m.in. po rzekomej radzie z listu Buffetta, że w życiu ma się tylko tyle, ile się oddało.",
+  "origin": "Pierwsze wystąpienie w odcinku z 21 listopada 2025 o liście pożegnalnym miliardera, po fragmencie o tym, że wielkość to robienie dobra dla innych.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Troszeczkę wolniej": {
+  "id": 348,
+  "name": "Troszeczkę wolniej",
+  "description": "Prośba o zwolnienie tempa, powracająca w odcinkach jako stały zwrot. W drugim wystąpieniu towarzyszy jej prośba o ponowne wytłumaczenie konfiguracji.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Szkoda Octavia": {
+  "id": 349,
+  "name": "Szkoda Octavia",
+  "description": "Kalambur na markę Škoda Octavia, wysłany przez widzów jako czeski żart. Prowadzący wracają do niego w kolejnym odcinku.",
+  "origin": "Odcinek z 16 marca 2026: Agnieszka i Doma wysłały mailem na adres programu czeski żart o szkodzie Octavii (\"Witali rimane z gajus Octavius. Szkoda Octavia\").",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Desk to deska": {
+  "id": 350,
+  "name": "Desk to deska",
+  "description": "Żart o dosłownym tłumaczeniu angielskich nazw mebli: table to stół, a desk to deska, a nie biurko.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Pędzą konie po betonie": {
+  "id": 351,
+  "name": "Pędzą konie po betonie",
+  "description": "Rym użyty do komentowania otwarcia skweru z fontanną w kształcie koni w Janowie Podlaskim, pod którą wycięto 94 drzewa i zalano miejsce betonem. Alias \"walenie konia w pracy\" pojawia się później w konspekcie jako temat programu.",
+  "origin": "Odcinek 1518 (28 lipca 2021): komentarz do fontanny z końmi w Janowie Podlaskim, gdzie pod betonowy skwer wycięto drzewa.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mega fajne": {
+  "id": 352,
+  "name": "Mega fajne",
+  "description": "Zwykłe określenie pochwalne, używane przez prowadzących np. przy oglądaniu wnętrz (\"mega fajna rzecz, huśtawka\"). Dowody nie wskazują konkretnego powracającego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Proszę nas nie wtrącać do lochu": {
+  "id": 353,
+  "name": "Proszę nas nie wtrącać do lochu",
+  "description": "Ironiczna prośba skierowana do senatora Tomasza Lenza po jego oświadczeniu z groźbą kroków prawnych wobec mediów. Dotyczyło ono doniesień o zabiegu jego syna w szpitalu w Aleksandrowie Kujawskim. Wariant z \"panie Pawle\" wraca w odcinku z 20 kwietnia 2026.",
+  "origin": "Odcinek z 15 kwietnia 2026: prowadzący zażartowali tak po odczytaniu oświadczenia senatora Lenza, w którym zapowiadał kroki prawne i więzienie dla winnych.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Cliffhanger z TikTokiem": {
+  "id": 354,
+  "name": "Cliffhanger z TikTokiem",
+  "description": "Karol zapowiedział, że chce pokazać Włodkowi pewien film z TikToka, ale odłożył to na później jako cliffhanger. W kolejnym odcinku wraca do tej obietnicy i zapowiada reakcję na film.",
+  "origin": "Pod koniec wtorkowego odcinka z 2 czerwca 2026 Karol powiedział Włodkowi, że ma coś do pokazania, po czym zostawił to na \"jutro\". Wątek wraca w odcinku z 4 czerwca.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Wybrałem przemoc": {
+  "id": 355,
+  "name": "Wybrałem przemoc",
+  "description": "Krótka kwestia rzucana żartobliwie w trakcie rozmowy, np. jako \"znowu wybrałem przemoc\". Dowody nie pokazują, do czego dokładnie się odnosi.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Włodek szpieg": {
+  "id": 356,
+  "name": "Włodek szpieg",
+  "description": "Żart, że Włodek jest szpiegiem obcego państwa, wyrosły z jego podróży do Paryża i miejsca w radzie nadzorczej francuskiej spółki. Wraca przy okazji Le Mans, gdy Włodek tłumaczy zakaz zdjęć w garażach (\"corporate espionage\").",
+  "origin": "Odcinek z 22 czerwca 2026: żarty o podróży Włodka do Paryża i francuskiej spółce, w konspekcie opisane jako szpiegostwo na rzecz obcego państwa.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ }
+}

@@ -9,8 +9,19 @@
  */
 
 import type * as episodes from "../episodes.js";
+import type * as faq from "../faq.js";
 import type * as importer from "../importer.js";
+import type * as lore from "../lore.js";
+import type * as migrations from "../migrations.js";
+import type * as people from "../people.js";
+import type * as phrases from "../phrases.js";
+import type * as quotes from "../quotes.js";
+import type * as schedule from "../schedule.js";
 import type * as search from "../search.js";
+import type * as soundboard from "../soundboard.js";
+import type * as text from "../text.js";
+import type * as timeline from "../timeline.js";
+import type * as vault from "../vault.js";
 
 import type {
   ApiFromModules,
@@ -20,8 +31,19 @@ import type {
 
 declare const fullApi: ApiFromModules<{
   episodes: typeof episodes;
+  faq: typeof faq;
   importer: typeof importer;
+  lore: typeof lore;
+  migrations: typeof migrations;
+  people: typeof people;
+  phrases: typeof phrases;
+  quotes: typeof quotes;
+  schedule: typeof schedule;
   search: typeof search;
+  soundboard: typeof soundboard;
+  text: typeof text;
+  timeline: typeof timeline;
+  vault: typeof vault;
 }>;
 
 /**
