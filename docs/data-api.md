@@ -158,3 +158,18 @@ type VaultItem = { _id: string; url: string | null; title: string; kind: "meme" 
 ## FAQ
 
 - `faq.list()` (**dev**) → `Array<{ question: string; answer: string; sourceUrl: string; sourceTitle: string }>`, 25 entries.
+
+## Requests from the frontend
+
+Open items from user feedback (2026-11-22). The frontend already handles each case on its side, as noted.
+
+- **Lore: drop `klaniamy-sie-az-po-same-kule`.** The user says it is an ordinary sign-off, not lore, so it should not be an entry in any tier. Until it is gone, the frontend hides it by slug in `app/src/data/lore.ts`.
+- **Quotes: recency weighting for the ticker.** `quotes.sample({ count, seed, recentShare? })`, where `recentShare` (0 to 1, frontend default 2/3) is the share of quotes from the last 3 years. The ticker still uses the stub for now and applies the weighting itself.
+- **FAQ: the 2015 to 2019 gap.** The user's account: the hosts had a bit of a falling out, each went their own way, and they came back together years later. Keep it light, no speculation beyond what they said. Suggested answer and sources (the frontend stub already uses them):
+  - Answer: "Po odcinku #1000 ze stycznia 2015 prowadzący trochę się poróżnili i każdy poszedł w swoją stronę. Karol robił na kanale Kto Wie Ten Wie, a w marcu 2018 przeniósł się na Imponderabilię. W sierpniu 2019 wrócili razem odcinkiem #1001 „Wrócili”. Dziś sami żartują, że film o nich szedłby tak: zaczęli od niczego, pokłócili się, cztery lata się nie lubili i wrócili."
+  - Main source: `https://youtu.be/Dm7K1i71YVg?t=960` (2022-07-18, they joke about it themselves).
+  - More: `B2z2odlYaWg` t=0 (#1000, 2015-01-04), `90J45-RXfRY` t=0 ("KONIEC", 2018-03-15), `U4c04hdne5I` t=3 (#1001 "Wrócili", 2019-08-05).
+  - The frontend supports an optional `moreSources?: Array<{ url: string; title: string }>` on FAQ entries.
+- **FAQ: no "kłaniamy się aż po same kule" entry.** The user removed it from the stub; please do not add one.
+- **Timeline: the same framing for the gap.** For the 2015 to 2019 entries, use the user's wording ("trochę się poróżnili, każdy poszedł w swoją stronę, po latach wrócili") and link the moments above. "Karol Paciorek prowadzi kanał sam. Wniosek z listy filmów." can stay as a fact, but the gap entry should say why in their words.
+- **Lore: origin of `chlopa-nie-ma`.** The user's account: it started when a viewer (Mati) wrote that he turns an episode off at the first unneeded English word, and the hosts riffed on it. The earliest moment we found is `EyRSxSiqfi0` t=410 (2026-02-18, "Poradnik bezpieczeństwa - wideorecenzja", the joke itself at t=453). The live entry says "od 2013" and describes a different situation; please set `origin` and `first` from that moment.

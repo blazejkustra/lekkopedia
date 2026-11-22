@@ -1,6 +1,7 @@
 import { useEffect, useState, type DragEvent, type FormEvent } from "react";
 import { ChlopaNieMa } from "../components/ChlopaNieMa.tsx";
-import { useLoreList, useVaultApproved, useVaultSubmit } from "../data/planned.ts";
+import { useLoreList } from "../data/lore.ts";
+import { useVaultApproved, useVaultSubmit } from "../data/planned.ts";
 import type { VaultItem, VaultKind } from "../data/types.ts";
 import { formatDate } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";

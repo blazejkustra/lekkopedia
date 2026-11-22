@@ -6,7 +6,7 @@ import { Thumb } from "../components/Thumb.tsx";
 import { useDebounced, useSearch, type SearchResult, type SegmentHit, type TopicHit } from "../data/archive.ts";
 import type { EpisodeRef } from "../data/types.ts";
 import { formatDate, formatTimestamp } from "../lib/format.ts";
-import { SEARCH_EXAMPLES } from "../lib/lore.ts";
+import { useSearchChips } from "../data/searchChips.ts";
 import { Link, navigate, paths } from "../lib/router.tsx";
 
 type Moment = { key: string; startSeconds: number; title: string | null; text: string };
@@ -151,6 +151,7 @@ function useUrlSync(term: string) {
 
 export function Search({ initialTerm }: { initialTerm: string }) {
   const [term, setTerm] = useState(initialTerm);
+  const chips = useSearchChips();
   const debounced = useDebounced(term, 250);
   useUrlSync(debounced);
   const hasTerm = debounced.trim().length >= 2;
@@ -163,7 +164,7 @@ export function Search({ initialTerm }: { initialTerm: string }) {
         <div className="search-empty">
           <p className="label">Spróbuj</p>
           <div className="chips">
-            {SEARCH_EXAMPLES.map((example) => (
+            {chips.map((example) => (
               <button key={example} type="button" onClick={() => setTerm(example)}>
                 {example}
               </button>

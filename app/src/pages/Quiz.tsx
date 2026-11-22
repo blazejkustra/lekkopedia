@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
-import { useGamePool, useLoreList, useQuizQuote } from "../data/planned.ts";
+import { useLoreList } from "../data/lore.ts";
+import { useGamePool, useQuizQuote } from "../data/planned.ts";
 import type { EpisodeRef, GameEpisode, LoreEntry, QuizQuote } from "../data/types.ts";
 import { formatDate } from "../lib/format.ts";
 import { newSeed, pick, seededRandom, shuffled } from "../lib/random.ts";

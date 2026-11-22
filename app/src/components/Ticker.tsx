@@ -11,7 +11,7 @@ function daySeed() {
 
 export function Ticker() {
   const seed = useMemo(daySeed, []);
-  const quotes = useQuoteSample(QUOTE_COUNT, seed);
+  const quotes = useQuoteSample(QUOTE_COUNT, seed, true);
   if (!quotes || quotes.length === 0) {
     return <div className="ticker ticker-empty" aria-hidden="true" />;
   }

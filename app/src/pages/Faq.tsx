@@ -12,15 +12,30 @@ function internalHref(url: string) {
   return url.startsWith("/") ? url : null;
 }
 
-function Source({ entry }: { entry: FaqEntry }) {
-  const href = internalHref(entry.sourceUrl);
+function Source({ url, title }: { url: string; title: string }) {
+  const href = internalHref(url);
   if (href) {
-    return <Link href={href}>{entry.sourceTitle}</Link>;
+    return <Link href={href}>{title}</Link>;
   }
   return (
-    <a href={entry.sourceUrl} target="_blank" rel="noreferrer">
-      {entry.sourceTitle}
+    <a href={url} target="_blank" rel="noreferrer">
+      {title}
     </a>
+  );
+}
+
+function Sources({ entry }: { entry: FaqEntry }) {
+  const sources = [{ url: entry.sourceUrl, title: entry.sourceTitle }, ...(entry.moreSources ?? [])];
+  return (
+    <p className="row-meta">
+      {sources.length > 1 ? "Źródła: " : "Źródło: "}
+      {sources.map((source, index) => (
+        <span key={source.url}>
+          {index > 0 && ", "}
+          <Source url={source.url} title={source.title} />
+        </span>
+      ))}
+    </p>
   );
 }
 
@@ -35,9 +50,7 @@ export function Faq() {
           <details key={entry.question} open={index === 0}>
             <summary>{entry.question}</summary>
             <p>{entry.answer}</p>
-            <p className="row-meta">
-              Źródło: <Source entry={entry} />
-            </p>
+            <Sources entry={entry} />
           </details>
         ))}
       </div>

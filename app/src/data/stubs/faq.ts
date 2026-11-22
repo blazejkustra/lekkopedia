@@ -39,14 +39,14 @@ export const FAQ_STUB: FaqEntry[] = [
   },
   {
     question: "Czemu w latach 2015 do 2018 prawie nie ma odcinków?",
-    answer: "W archiwum z tych lat jest tylko kilkadziesiąt filmów. Regularne odcinki wróciły w 2019 roku. Powodu przerwy nie znaleźliśmy w samych odcinkach.",
-    sourceUrl: "/historia",
-    sourceTitle: "Historia kanału w Lekkopedii",
-  },
-  {
-    question: "Co to jest „kłaniamy się aż po same kule”?",
-    answer: "Pożegnanie Karola, które Włodek dokończył za niego w lutym 2026 roku. Karol mówi, że nigdy go nie lubił.",
-    sourceUrl: "https://youtu.be/kvq8BOrd1qo?t=703",
-    sourceTitle: "Piesek to zdrowie",
+    answer:
+      "Po odcinku #1000 ze stycznia 2015 prowadzący trochę się poróżnili i każdy poszedł w swoją stronę. Karol robił na kanale Kto Wie Ten Wie, a w marcu 2018 przeniósł się na Imponderabilię. W sierpniu 2019 wrócili razem odcinkiem #1001 „Wrócili”. Dziś sami żartują, że film o nich szedłby tak: zaczęli od niczego, pokłócili się, cztery lata się nie lubili i wrócili.",
+    sourceUrl: "https://youtu.be/Dm7K1i71YVg?t=960",
+    sourceTitle: "Lewandowski nareszcie w Barcelonie! - Lekko Stronniczy 1771",
+    moreSources: [
+      { url: "https://youtu.be/B2z2odlYaWg?t=0", title: "Ostatni odcinek - LS #1000" },
+      { url: "https://youtu.be/90J45-RXfRY?t=0", title: "KONIEC" },
+      { url: "https://youtu.be/U4c04hdne5I?t=3", title: "Lekko Stronniczy #1001 - Wrócili" },
+    ],
   },
 ];

@@ -2,10 +2,12 @@ import { useEffect, useState } from "react";
 import { Thumb } from "../components/Thumb.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
 import { useLatestEpisodes } from "../data/archive.ts";
-import { useLoreList, useNextEpisodeEstimate } from "../data/planned.ts";
+import { useLoreFeatured } from "../data/lore.ts";
+import { useNextEpisodeEstimate } from "../data/planned.ts";
 import type { NextEpisodeEstimate } from "../data/types.ts";
 import { formatAgo, formatDate, formatTimestamp, splitDuration } from "../lib/format.ts";
-import { SEARCH_EXAMPLES, TIER_NAMES } from "../lib/lore.ts";
+import { tierName } from "../lib/lore.ts";
+import { useSearchChips } from "../data/searchChips.ts";
 import { Link, navigate, paths } from "../lib/router.tsx";
 
 function useNow(intervalMs: number) {
@@ -17,39 +19,48 @@ function useNow(intervalMs: number) {
   return now;
 }
 
-function CountdownUnit({ value, label }: { value: number; label: string }) {
-  return (
-    <span className="countdown-unit">
-      <strong>{String(value).padStart(2, "0")}</strong>
-      <span>{label}</span>
-    </span>
-  );
+const SHORT_WEEKDAYS = ["nd.", "pon.", "wt.", "śr.", "czw.", "pt.", "sob."];
+
+function scheduleLabel(estimate: NextEpisodeEstimate) {
+  const days = [...estimate.weekdays].sort((a, b) => a - b);
+  const isWorkweek = days.join(",") === "1,2,3,4,5";
+  const daysLabel = isWorkweek ? "pon. do pt." : days.map((day) => SHORT_WEEKDAYS[day]).join(", ");
+  return `zwykle ${daysLabel} ok. ${estimate.typicalTime}`;
 }
 
-function Countdown({ target, now }: { target: number; now: number }) {
-  if (target <= now) {
-    return <p className="countdown-live">Powinien być już na kanale. Odśwież YouTube.</p>;
-  }
-  const { days, hours, minutes, seconds } = splitDuration(target - now);
-  return (
-    <p className="countdown" aria-label="Czas do następnego odcinka">
-      {days > 0 && <CountdownUnit value={days} label="dni" />}
-      <CountdownUnit value={hours} label="godz." />
-      <CountdownUnit value={minutes} label="min" />
-      <CountdownUnit value={seconds} label="s" />
-    </p>
-  );
+function countdownLabel(ms: number) {
+  const { days, hours, minutes, seconds } = splitDuration(ms);
+  const clock = [hours, minutes, seconds].map((value) => String(value).padStart(2, "0")).join(":");
+  return days > 0 ? `${days} d ${clock}` : clock;
 }
 
-const WEEKDAY_NAMES = ["niedzielę", "poniedziałek", "wtorek", "środę", "czwartek", "piątek", "sobotę"];
+function isOverdue(estimate: NextEpisodeEstimate, now: number) {
+  return estimate.nextAt !== null && estimate.nextAt <= now && estimate.latest.publishedAt < estimate.nextAt;
+}
 
-function nextLabel(estimate: NextEpisodeEstimate) {
-  if (estimate.nextAt === null) {
-    return "Nie wiemy, kiedy następny odcinek.";
+function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: number }) {
+  if (isOverdue(estimate, now)) {
+    return (
+      <div className="hero-next">
+        <p className="hero-headline">Karol jeszcze nie kliknął.</p>
+        <p className="hero-schedule">Odcinek miał być ok. {estimate.typicalTime}. Palec już nad przyciskiem, chyba.</p>
+      </div>
+    );
   }
-  const day = WEEKDAY_NAMES[new Date(estimate.nextAt).getDay()];
-  const hedge = estimate.confidence === "high" ? "" : "pewnie ";
-  return `Następny odcinek ${hedge}w ${day} o ${estimate.typicalTime}`;
+  return (
+    <div className="hero-next">
+      <p className="hero-headline">Następny odcinek: jak Karol kliknie „Opublikuj”</p>
+      <p className="hero-schedule">
+        {scheduleLabel(estimate)}
+        {estimate.nextAt !== null && (
+          <>
+            {" · za "}
+            <span className="hero-countdown">{countdownLabel(estimate.nextAt - now)}</span>
+          </>
+        )}
+      </p>
+    </div>
+  );
 }
 
 function Hero() {
@@ -61,10 +72,7 @@ function Hero() {
   const { latest } = estimate;
   return (
     <section className="hero">
-      <div className="hero-next">
-        <p className="hero-label">{nextLabel(estimate)}</p>
-        {estimate.nextAt !== null && <Countdown target={estimate.nextAt} now={now} />}
-      </div>
+      <NextEpisode estimate={estimate} now={now} />
       <Link className="hero-latest" href={paths.episode(latest.videoId)}>
         <Thumb videoId={latest.videoId} title={latest.title} sizes="(max-width: 640px) 40vw, 200px" eager />
         <span>
@@ -77,7 +85,7 @@ function Hero() {
 }
 
 function LoreTeaser() {
-  const lore = useLoreList("joke");
+  const lore = useLoreFeatured(6);
   if (!lore) {
     return null;
   }
@@ -88,12 +96,14 @@ function LoreTeaser() {
         <Link href={paths.lore()}>wszystkie hasła</Link>
       </div>
       <ol className="lore-teaser">
-        {lore.slice(0, 6).map((entry) => (
+        {lore.map((entry) => (
           <li key={entry.slug}>
             <Link href={paths.loreEntry(entry.slug)}>
               <span className="lore-name">{entry.name}</span>
-              <span className={`tier tier-${entry.tier}`}>{TIER_NAMES[entry.tier]}</span>
-              <span className="dim">{entry.episodeCount} odc.</span>
+              <span className={`tier tier-${entry.tier}`}>{tierName(entry.tier)}</span>
+              <span className="dim">
+                {entry.episodeCount} odc. · ostatnio {formatDate(entry.lastSeen.episode.date)}
+              </span>
             </Link>
           </li>
         ))}
@@ -148,6 +158,7 @@ function PlayLinks() {
 
 export function Home() {
   const [term, setTerm] = useState("");
+  const chips = useSearchChips();
   const goToSearch = (value: string) => navigate(paths.search(value));
   useEffect(() => {
     if (term.trim().length >= 2) {
@@ -161,7 +172,7 @@ export function Home() {
         <h1>Co pamiętasz z odcinka?</h1>
         <SearchBox value={term} onChange={setTerm} onSubmit={goToSearch} />
         <div className="chips">
-          {SEARCH_EXAMPLES.map((example) => (
+          {chips.map((example) => (
             <Link key={example} href={paths.search(example)}>
               {example}
             </Link>

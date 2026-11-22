@@ -9,8 +9,6 @@ export type NextEpisodeEstimate = {
   sampleSize: number;
 };
 
-export type LoreTier = 1 | 2 | 3 | 4 | 5;
-
 export type LoreEntry = {
   slug: string;
   name: string;
@@ -18,11 +16,14 @@ export type LoreEntry = {
   kind: "joke" | "topic";
   description: string;
   origin: string;
-  tier: LoreTier;
+  tier: number;
   count: number;
   episodeCount: number;
   rank: number;
   first: { episode: EpisodeRef; startSeconds: number | null };
+  lastSeen: { episode: EpisodeRef; startSeconds: number | null };
+  recentCount: number;
+  homeRank: number;
 };
 
 export type LoreOccurrence = { episode: EpisodeRef; startSeconds: number | null; text: string };
@@ -93,6 +94,12 @@ export type VaultItem = {
 
 export type VaultSubmission = { file: File; title: string; kind: VaultKind; author?: string; loreSlug?: string; videoId?: string };
 
-export type FaqEntry = { question: string; answer: string; sourceUrl: string; sourceTitle: string };
+export type FaqEntry = {
+  question: string;
+  answer: string;
+  sourceUrl: string;
+  sourceTitle: string;
+  moreSources?: Array<{ url: string; title: string }>;
+};
 
 export type GameEpisode = EpisodeRef & { viewCount: number; publishedAt: number | null };

@@ -1,14 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { pick, seededRandom, shuffled } from "../lib/random.ts";
+import { sampleByRecency } from "../lib/recency.ts";
 import { useLatestEpisodes, useSearch } from "./archive.ts";
 import { FAQ_STUB } from "./stubs/faq.ts";
 import type {
   Appearance,
   FaqEntry,
   GameEpisode,
-  LoreEntry,
-  LoreForEpisode,
-  LoreOccurrence,
   NextEpisodeEstimate,
   Person,
   PhraseCount,
@@ -22,11 +20,9 @@ import type {
   VaultSubmission,
 } from "./types.ts";
 
-type LoreRecord = { entry: LoreEntry; occurrences: LoreOccurrence[] };
 type PersonRecord = { person: Person; appearances: Appearance[] };
 
 const STUB_FILES = {
-  lore: () => import("./stubs/lore.json?raw"),
   people: () => import("./stubs/people.json?raw"),
   timeline: () => import("./stubs/timeline.json?raw"),
   quotes: () => import("./stubs/quotes.json?raw"),
@@ -100,9 +96,15 @@ export function useNextEpisodeEstimate(): NextEpisodeEstimate | undefined {
   }, [latest, published]);
 }
 
-export function useQuoteSample(count: number, seed: number) {
+export function useQuoteSample(count: number, seed: number, weightRecent = false) {
   const quotes = useStub<Quote[]>("quotes");
-  return useMemo(() => (quotes ? shuffled(quotes, seededRandom(seed)).slice(0, count) : undefined), [quotes, count, seed]);
+  return useMemo(() => {
+    if (!quotes) {
+      return undefined;
+    }
+    const random = seededRandom(seed);
+    return weightRecent ? sampleByRecency(quotes, (quote) => quote.episode.date, count, random) : shuffled(quotes, random).slice(0, count);
+  }, [quotes, count, seed, weightRecent]);
 }
 
 export function useQuizQuote(seed: number): QuizQuote | undefined {
@@ -117,31 +119,6 @@ export function useQuizQuote(seed: number): QuizQuote | undefined {
     const others = shuffled(pool.filter((episode) => episode.videoId !== quote.episode.videoId), random).slice(0, 3);
     return { quote, options: shuffled([quote.episode, ...others], random) };
   }, [quotes, pool, seed]);
-}
-
-export function useLoreList(kind?: LoreEntry["kind"]) {
-  const records = useStub<LoreRecord[]>("lore");
-  return useMemo(
-    () => records?.map((record) => record.entry).filter((entry) => !kind || entry.kind === kind).sort((a, b) => a.rank - b.rank),
-    [records, kind],
-  );
-}
-
-export function useLoreEntry(slug: string) {
-  const records = useStub<LoreRecord[]>("lore");
-  return records ? (records.find((record) => record.entry.slug === slug) ?? null) : undefined;
-}
-
-export function useLoreForEpisode(videoId: string): LoreForEpisode[] | undefined {
-  const records = useStub<LoreRecord[]>("lore");
-  return useMemo(
-    () =>
-      records?.flatMap(({ entry, occurrences }) => {
-        const hit = occurrences.find((occurrence) => occurrence.episode.videoId === videoId);
-        return hit ? [{ slug: entry.slug, name: entry.name, tier: entry.tier, startSeconds: hit.startSeconds }] : [];
-      }),
-    [records, videoId],
-  );
 }
 
 export function usePeopleList() {

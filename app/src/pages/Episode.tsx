@@ -10,9 +10,9 @@ import {
   type Segment,
   type Topic,
 } from "../data/archive.ts";
-import { useLoreForEpisode } from "../data/planned.ts";
+import { useLoreForEpisode } from "../data/lore.ts";
 import { formatDate, formatTimestamp, youtubeUrl } from "../lib/format.ts";
-import { TIER_NAMES } from "../lib/lore.ts";
+import { tierName } from "../lib/lore.ts";
 import { absoluteUrl, Link, paths } from "../lib/router.tsx";
 
 type Seek = (seconds: number) => void;
@@ -172,7 +172,7 @@ function LoreChips({ videoId, seek }: { videoId: string; seek: Seek }) {
       <span className="dim">W tym odcinku:</span>
       {lore.map((item) => (
         <span key={item.slug} className="lore-chip">
-          <Link href={paths.loreEntry(item.slug)} title={TIER_NAMES[item.tier]}>
+          <Link href={paths.loreEntry(item.slug)} title={tierName(item.tier)}>
             {item.name}
           </Link>
           {item.startSeconds !== null && (
