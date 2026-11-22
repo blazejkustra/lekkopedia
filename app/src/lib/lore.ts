@@ -19,5 +19,4 @@ export function tierName(tier: number) {
   return TIER_NAMES[tier] ?? "Lekko znane";
 }
 
-export const ARCHIVE_STATS = { videos: 2852, episodes: 2825, hours: 551, since: 2011 };
 

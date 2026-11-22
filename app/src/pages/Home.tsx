@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useGames } from "../components/Navigation.tsx";
 import { Thumb } from "../components/Thumb.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
 import { useLatestEpisodes } from "../data/archive.ts";
@@ -164,20 +165,20 @@ function LatestEpisodes() {
 }
 
 function PlayLinks() {
+  const games = useGames();
   return (
-    <section className="home-section play-links">
-      <Link className="play-link" href={paths.random()}>
-        <strong>Losuj moment</strong>
-        <span>Jedna przypadkowa minuta z 551 godzin.</span>
-      </Link>
-      <Link className="play-link" href={paths.quiz()}>
-        <strong>Jesteś prawdziwym fanem LS?</strong>
-        <span>Dziesięć pytań. Pani Kasia zdałaby za pierwszym razem.</span>
-      </Link>
-      <Link className="play-link" href={paths.higherLower()}>
-        <strong>Wyżej czy niżej</strong>
-        <span>Który odcinek ma więcej wyświetleń?</span>
-      </Link>
+    <section className="home-section">
+      <div className="section-head">
+        <h2>Zagraj</h2>
+      </div>
+      <div className="play-links">
+        {games.map((game) => (
+          <Link key={game.href} className="play-link" href={game.href}>
+            <strong>{game.label}</strong>
+            <span>{game.description}</span>
+          </Link>
+        ))}
+      </div>
     </section>
   );
 }

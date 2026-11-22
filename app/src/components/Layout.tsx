@@ -1,49 +1,17 @@
-import { useEffect, useState, type ReactNode } from "react";
-import { useSoundboard } from "../data/content.ts";
-import { ARCHIVE_STATS } from "../lib/lore.ts";
-import { Link, paths } from "../lib/router.tsx";
+import { useEffect, type ReactNode } from "react";
+import { Link } from "../lib/router.tsx";
 import { useTheme, type Theme } from "../lib/theme.ts";
+import { SECTIONS, TopBar, useGames, type NavItem } from "./Navigation.tsx";
 import { Ticker } from "./Ticker.tsx";
 
-type NavItem = { href: string; label: string };
-
-const PRIMARY: NavItem[] = [
-  { href: paths.search(""), label: "Szukaj" },
-  { href: paths.lore(), label: "Lekkopedia" },
-  { href: paths.people(), label: "Ludzie" },
-  { href: paths.timeline(), label: "Historia" },
-  { href: paths.vault(), label: "Skarbiec" },
-];
-
-const ARCHIVE: NavItem[] = [
-  { href: paths.ranking(), label: "Ranking" },
-  { href: paths.counter(), label: "Ile razy padło" },
-  { href: paths.faq(), label: "FAQ" },
-];
-
-const GAMES: NavItem[] = [
-  { href: paths.random(), label: "Losuj moment" },
-  { href: paths.higherLower(), label: "Wyżej czy niżej" },
-  { href: paths.quiz(), label: "Quiz dla fanów" },
-];
-
-const SOUNDBOARD: NavItem = { href: paths.soundboard(), label: "Soundboard" };
-
-function useGames() {
-  const clips = useSoundboard();
-  return clips && clips.length > 0 ? [...GAMES, SOUNDBOARD] : GAMES;
-}
-
-function NavList({ title, items, onPick }: { title: string; items: NavItem[]; onPick: () => void }) {
+function FooterList({ title, items }: { title: string; items: NavItem[] }) {
   return (
-    <div className="nav-group">
-      <p className="nav-group-title">{title}</p>
+    <div className="footer-group">
+      <h2>{title}</h2>
       <ul>
         {items.map((item) => (
           <li key={item.href}>
-            <Link href={item.href} onClick={onPick}>
-              {item.label}
-            </Link>
+            <Link href={item.href}>{item.label}</Link>
           </li>
         ))}
       </ul>
@@ -51,47 +19,6 @@ function NavList({ title, items, onPick }: { title: string; items: NavItem[]; on
   );
 }
 
-function useCloseOnNavigate(close: () => void) {
-  useEffect(() => {
-    window.addEventListener("popstate", close);
-    return () => window.removeEventListener("popstate", close);
-  }, [close]);
-}
-
-function TopBar() {
-  const [open, setOpen] = useState(false);
-  const games = useGames();
-  const close = () => setOpen(false);
-  useCloseOnNavigate(close);
-  return (
-    <header className="topbar">
-      <div className="topbar-row">
-        <Link className="brand" href={paths.home()}>
-          lekkopedia
-        </Link>
-        <nav className="topbar-links" aria-label="Główne">
-          {PRIMARY.map((item) => (
-            <Link key={item.href} href={item.href}>
-              {item.label}
-            </Link>
-          ))}
-        </nav>
-        <span className="topbar-stats">
-          {ARCHIVE_STATS.episodes} odcinków / {ARCHIVE_STATS.hours} h
-        </span>
-        <button type="button" className="menu-button" aria-expanded={open} onClick={() => setOpen(!open)}>
-          {open ? "Zamknij" : "Menu"}
-        </button>
-      </div>
-      {open && (
-        <div className="menu-panel">
-          <NavList title="Archiwum" items={[...PRIMARY, ...ARCHIVE]} onPick={close} />
-          <NavList title="Zabawy" items={games} onPick={close} />
-        </div>
-      )}
-    </header>
-  );
-}
 
 function MoonIcon() {
   return (
@@ -129,8 +56,8 @@ function Footer({ theme, onToggleTheme }: { theme: Theme; onToggleTheme: () => v
   return (
     <footer className="footer">
       <div className="footer-links">
-        <NavList title="Archiwum" items={[...PRIMARY, ...ARCHIVE]} onPick={() => undefined} />
-        <NavList title="Zabawy" items={games} onPick={() => undefined} />
+        <FooterList title="Archiwum" items={SECTIONS} />
+        <FooterList title="Zagraj" items={games} />
       </div>
       <div className="footer-bottom">
         <span>

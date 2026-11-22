@@ -1,51 +1,87 @@
 import { useMemo, useState } from "react";
+import { Thumb } from "../components/Thumb.tsx";
+import { useEpisode } from "../data/archive.ts";
+import { useGamePool, useQuizQuote, useQuoteSample } from "../data/content.ts";
 import { useLoreList } from "../data/lore.ts";
-import { useGamePool, useQuizQuote } from "../data/content.ts";
-import type { EpisodeRef, GameEpisode, LoreEntry, QuizQuote } from "../data/types.ts";
-import { formatDate } from "../lib/format.ts";
-import { newSeed, pick, querySeed, seededRandom, shuffled } from "../lib/random.ts";
-import { Link, paths } from "../lib/router.tsx";
+import { newSeed, pick, querySeed, seededRandom } from "../lib/random.ts";
+import { Link } from "../lib/router.tsx";
+import {
+  easyEraQuestion,
+  easyLoreQuestion,
+  easyQuoteQuestion,
+  easyTopicQuestion,
+  easyViewsQuestion,
+  hardLoreQuestion,
+  hardQuoteQuestion,
+  hardYearQuestion,
+  pickPopularQuote,
+  pickTopicPair,
+  pickViewsPair,
+  popularEpisodes,
+  type Option,
+  type Question,
+} from "./quiz/questions.ts";
 
 const QUESTION_COUNT = 10;
+const QUOTE_SAMPLE = 50;
 
-type Option = { key: string; label: string; correct: boolean };
-type Question = { prompt: string; detail?: string; options: Option[]; source: { href: string; label: string } };
+type Difficulty = "easy" | "hard";
+type EasyKind = "lore" | "quote" | "era" | "topic" | "views";
 
-function quoteQuestion({ quote, options }: QuizQuote): Question {
-  return {
-    prompt: "Z którego odcinka jest ten cytat?",
-    detail: `„${quote.text}”`,
-    options: options.map((episode: EpisodeRef) => ({ key: episode.videoId, label: episode.title, correct: episode.videoId === quote.episode.videoId })),
-    source: { href: paths.episode(quote.episode.videoId, quote.startSeconds), label: quote.episode.title },
-  };
+const EASY_PLAN: EasyKind[] = ["lore", "quote", "era", "topic", "views", "lore", "quote", "era", "topic", "lore"];
+
+const DIFFICULTY_COPY: Record<Difficulty, { tab: string; lead: string }> = {
+  easy: { tab: "Łatwy", lead: "Dziesięć pytań o hasła, cytaty i odcinki, które zna każdy widz. Bez googlowania, chłop patrzy." },
+  hard: { tab: "Trudny", lead: "Cytaty z dowolnych odcinków i dokładne lata. Dla tych, co oglądają od 2011 roku." },
+};
+
+function questionRandom(seed: number, index: number) {
+  return seededRandom(seed * 31 + index + 7);
 }
 
-function yearOptions(correctYear: number, random: () => number) {
-  const nearby = shuffled([-3, -2, -1, 1, 2, 3].map((offset) => correctYear + offset).filter((year) => year >= 2011 && year <= 2026), random);
-  return shuffled([correctYear, ...nearby.slice(0, 3)], random);
+function useEasyQuestion(index: number, seed: number): Question | undefined {
+  const kind = EASY_PLAN[index % EASY_PLAN.length];
+  const pool = useGamePool();
+  const lore = useLoreList("joke");
+  const quotes = useQuoteSample(QUOTE_SAMPLE, querySeed(seed, index));
+  const popular = useMemo(() => (pool ? popularEpisodes(pool) : undefined), [pool]);
+  const topicPair = useMemo(
+    () => (popular && kind === "topic" ? pickTopicPair(popular, seededRandom(seed * 17 + index)) : null),
+    [popular, kind, seed, index],
+  );
+  const host = useEpisode(topicPair?.[0].videoId ?? null);
+  const foreign = useEpisode(topicPair?.[1].videoId ?? null);
+  return useMemo(() => {
+    if (!popular || !lore) {
+      return undefined;
+    }
+    const random = questionRandom(seed, index);
+    const fallback = () => easyEraQuestion(popular, random);
+    if (kind === "lore") {
+      return easyLoreQuestion(lore, random) ?? fallback();
+    }
+    if (kind === "quote") {
+      if (!quotes) {
+        return undefined;
+      }
+      const quote = pickPopularQuote(quotes, popular, random);
+      return (quote && easyQuoteQuestion(quote, popular, random)) ?? fallback();
+    }
+    if (kind === "views") {
+      const pair = pickViewsPair(popular, random);
+      return pair ? easyViewsQuestion(pair, random) : fallback();
+    }
+    if (kind === "topic") {
+      if (host === undefined || foreign === undefined) {
+        return undefined;
+      }
+      return (host && foreign && easyTopicQuestion(host, foreign, random)) ?? fallback();
+    }
+    return fallback();
+  }, [kind, popular, lore, quotes, host, foreign, seed, index]);
 }
 
-function loreQuestion(entry: LoreEntry, random: () => number): Question {
-  const year = Number(entry.first.episode.date?.slice(0, 4));
-  return {
-    prompt: `W którym roku pierwszy raz pojawiło się „${entry.name}”?`,
-    options: yearOptions(year, random).map((option) => ({ key: String(option), label: String(option), correct: option === year })),
-    source: { href: paths.loreEntry(entry.slug), label: `${entry.name} w Lekkopedii` },
-  };
-}
-
-function ageQuestion(pool: GameEpisode[], random: () => number): Question {
-  const episode = pick(pool, random);
-  const year = Number(episode.date?.slice(0, 4));
-  return {
-    prompt: "Kiedy wyszedł ten odcinek?",
-    detail: episode.title,
-    options: yearOptions(year, random).map((option) => ({ key: String(option), label: String(option), correct: option === year })),
-    source: { href: paths.episode(episode.videoId), label: `${episode.title}, ${formatDate(episode.date)}` },
-  };
-}
-
-function useQuestion(index: number, seed: number) {
+function useHardQuestion(index: number, seed: number): Question | undefined {
   const quiz = useQuizQuote(querySeed(seed, index));
   const pool = useGamePool();
   const lore = useLoreList("joke");
@@ -53,14 +89,14 @@ function useQuestion(index: number, seed: number) {
     if (!quiz || !pool || !lore) {
       return undefined;
     }
-    const random = seededRandom(seed * 31 + index);
+    const random = questionRandom(seed, index);
     if (index % 3 === 0) {
-      return quoteQuestion(quiz);
+      return hardQuoteQuestion(quiz);
     }
     if (index % 3 === 1) {
-      return loreQuestion(pick(lore, random), random);
+      return hardLoreQuestion(pick(lore, random), random);
     }
-    return ageQuestion(pool, random);
+    return hardYearQuestion(pool, random);
   }, [quiz, pool, lore, seed, index]);
 }
 
@@ -75,28 +111,49 @@ function ratingFor(score: number) {
   return RATINGS.find((rating) => score >= rating.min) ?? RATINGS[RATINGS.length - 1];
 }
 
+function optionState(option: Option, chosen: Option | null) {
+  if (!chosen) {
+    return "";
+  }
+  if (option.correct) {
+    return "is-correct";
+  }
+  return option === chosen ? "is-wrong" : "";
+}
+
+function OptionButton({ option, chosen, onChoose }: { option: Option; chosen: Option | null; onChoose: (option: Option) => void }) {
+  return (
+    <li>
+      <button type="button" className={optionState(option, chosen)} disabled={chosen !== null} onClick={() => onChoose(option)}>
+        {option.thumb && <Thumb videoId={option.thumb.videoId} title={option.thumb.title} sizes="(max-width: 640px) 45vw, 240px" />}
+        <span>{option.label}</span>
+      </button>
+    </li>
+  );
+}
+
 function QuestionCard({ question, onAnswer }: { question: Question; onAnswer: (correct: boolean) => void }) {
   const [chosen, setChosen] = useState<Option | null>(null);
+  const withThumbs = question.options.some((option) => option.thumb);
   return (
     <div className="quiz-card">
       <h2>{question.prompt}</h2>
+      {question.detailThumb && (
+        <div className="quiz-detail-thumb">
+          <Thumb videoId={question.detailThumb.videoId} title={question.detailThumb.title} sizes="(max-width: 640px) 100vw, 420px" eager />
+        </div>
+      )}
       {question.detail && <p className="quiz-detail">{question.detail}</p>}
-      <ul className="quiz-options">
-        {question.options.map((option) => {
-          const state = chosen ? (option.correct ? "is-correct" : option === chosen ? "is-wrong" : "") : "";
-          return (
-            <li key={option.key}>
-              <button type="button" className={state} disabled={chosen !== null} onClick={() => setChosen(option)}>
-                {option.label}
-              </button>
-            </li>
-          );
-        })}
+      <ul className={withThumbs ? "quiz-options quiz-options-thumbs" : "quiz-options"}>
+        {question.options.map((option) => (
+          <OptionButton key={option.key} option={option} chosen={chosen} onChoose={setChosen} />
+        ))}
       </ul>
       {chosen && (
         <div className="quiz-after">
+          <p className={chosen.correct ? "quiz-verdict is-correct" : "quiz-verdict is-wrong"}>{chosen.correct ? "Dobrze." : "Pudło."}</p>
           <p>
-            {chosen.correct ? "Dobrze." : "Pudło."} Źródło: <Link href={question.source.href}>{question.source.label}</Link>
+            {question.explanation.text} <Link href={question.explanation.href}>Zobacz ten moment: {question.explanation.label}</Link>
           </p>
           <button type="button" className="button-primary" onClick={() => onAnswer(chosen.correct)}>
             Dalej
@@ -105,6 +162,23 @@ function QuestionCard({ question, onAnswer }: { question: Question; onAnswer: (c
       )}
     </div>
   );
+}
+
+type QuestionProps = { index: number; seed: number; onAnswer: (correct: boolean) => void };
+
+function LoadedQuestion({ question, index, seed, onAnswer }: QuestionProps & { question: Question | undefined }) {
+  if (!question) {
+    return <p className="dim">wczytywanie…</p>;
+  }
+  return <QuestionCard key={`${seed}-${index}`} question={question} onAnswer={onAnswer} />;
+}
+
+function EasyQuestion(props: QuestionProps) {
+  return <LoadedQuestion {...props} question={useEasyQuestion(props.index, props.seed)} />;
+}
+
+function HardQuestion(props: QuestionProps) {
+  return <LoadedQuestion {...props} question={useHardQuestion(props.index, props.seed)} />;
 }
 
 function Result({ score, onRestart }: { score: number; onRestart: () => void }) {
@@ -123,11 +197,10 @@ function Result({ score, onRestart }: { score: number; onRestart: () => void }) 
   );
 }
 
-export function Quiz() {
+function QuizRun({ difficulty }: { difficulty: Difficulty }) {
   const [seed, setSeed] = useState(newSeed);
   const [index, setIndex] = useState(0);
   const [score, setScore] = useState(0);
-  const question = useQuestion(index, seed);
   const answer = (correct: boolean) => {
     setScore(score + (correct ? 1 : 0));
     setIndex(index + 1);
@@ -137,19 +210,34 @@ export function Quiz() {
     setIndex(0);
     setScore(0);
   };
-  const finished = index >= QUESTION_COUNT;
+  if (index >= QUESTION_COUNT) {
+    return <Result score={score} onRestart={restart} />;
+  }
+  const Question = difficulty === "easy" ? EasyQuestion : HardQuestion;
+  return (
+    <>
+      <p className="quiz-progress">
+        Pytanie {index + 1} z {QUESTION_COUNT} · wynik {score}
+      </p>
+      <Question index={index} seed={seed} onAnswer={answer} />
+    </>
+  );
+}
+
+export function Quiz() {
+  const [difficulty, setDifficulty] = useState<Difficulty>("easy");
   return (
     <div className="page page-narrow">
       <h1>Jesteś prawdziwym fanem LS?</h1>
-      <p className="lead">Dziesięć pytań z cytatów, Lekkopedii i dat odcinków. Bez googlowania, chłop patrzy.</p>
-      {!finished && (
-        <p className="quiz-progress">
-          Pytanie {index + 1} z {QUESTION_COUNT} · wynik {score}
-        </p>
-      )}
-      {finished && <Result score={score} onRestart={restart} />}
-      {!finished && question && <QuestionCard key={`${seed}-${index}`} question={question} onAnswer={answer} />}
-      {!finished && !question && <p className="dim">wczytywanie…</p>}
+      <p className="lead">{DIFFICULTY_COPY[difficulty].lead}</p>
+      <div className="segmented" role="tablist" aria-label="Poziom trudności">
+        {(Object.keys(DIFFICULTY_COPY) as Difficulty[]).map((option) => (
+          <button key={option} type="button" role="tab" aria-selected={difficulty === option} onClick={() => setDifficulty(option)}>
+            {DIFFICULTY_COPY[option].tab}
+          </button>
+        ))}
+      </div>
+      <QuizRun key={difficulty} difficulty={difficulty} />
     </div>
   );
 }
