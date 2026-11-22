@@ -648,6 +648,23 @@
   "rank": 24
  },
  {
+  "slug": "sajonara",
+  "phrase": "Do widzenia, Sajonara",
+  "count": 11,
+  "episodeCount": 10,
+  "byYear": [
+   {
+    "year": 2024,
+    "count": 1
+   },
+   {
+    "year": 2026,
+    "count": 10
+   }
+  ],
+  "rank": 25
+ },
+ {
   "slug": "prawda-w-tiktoku-zakleta",
   "phrase": "Prawda w TikToku zaklęta",
   "count": 11,
@@ -662,7 +679,7 @@
     "count": 5
    }
   ],
-  "rank": 25
+  "rank": 26
  },
  {
   "slug": "wizja-komunizmu",
@@ -683,7 +700,7 @@
     "count": 3
    }
   ],
-  "rank": 26
+  "rank": 27
  },
  {
   "slug": "pachnie-patologia",
@@ -700,7 +717,7 @@
     "count": 8
    }
   ],
-  "rank": 27
+  "rank": 28
  },
  {
   "slug": "paroweczki-kajzereczki-i-czteropak",
@@ -711,19 +728,6 @@
    {
     "year": 2026,
     "count": 7
-   }
-  ],
-  "rank": 28
- },
- {
-  "slug": "sajonara",
-  "phrase": "Do widzenia, Sajonara",
-  "count": 6,
-  "episodeCount": 6,
-  "byYear": [
-   {
-    "year": 2026,
-    "count": 6
    }
   ],
   "rank": 29

@@ -126,8 +126,8 @@
   "date": "2015-03-11",
   "kind": "cast",
   "title": "Karol Paciorek prowadzi kanał sam",
-  "description": "W tym okresie na kanale publikuje głównie Karol Paciorek. Wniosek z listy filmów.",
-  "uncertain": true,
+  "description": "W tym okresie na kanale publikuje głównie Karol Paciorek.",
+  "uncertain": false,
   "endDate": "2017-08-08"
  },
  {
@@ -135,7 +135,7 @@
   "kind": "notable",
   "title": "Film „KONIEC”",
   "description": "Ostatni film przed powrotem programu. Prowadzący mówią w nim o kanale „Karol Paciorek, wcześniej Lekko Stronniczy”.",
-  "uncertain": true,
+  "uncertain": false,
   "episode": {
    "videoId": "90J45-RXfRY",
    "title": "KONIEC",
@@ -160,7 +160,7 @@
   "kind": "era",
   "title": "Era „Lekko Stronniczy #numer”",
   "description": "Tytuły mają format „temat - Lekko Stronniczy #numer”.",
-  "uncertain": true,
+  "uncertain": false,
   "endDate": "2023-06-02"
  },
  {
@@ -195,7 +195,7 @@
   "kind": "era",
   "title": "Tytuły bez numerów",
   "description": "Od odcinka 2001 tytuły zwykle nie zawierają numeru odcinka.",
-  "uncertain": true,
+  "uncertain": false,
   "episode": {
    "videoId": "p2RsKiNYaAQ",
    "title": "WRÓCILIŚMY - Lekko Stronniczy 2001",
@@ -221,6 +221,6 @@
   "kind": "notable",
   "title": "Start profilu na Patronite",
   "description": "Program zaczyna zbierać wsparcie widzów na Patronite.",
-  "uncertain": true
+  "uncertain": false
  }
 ]

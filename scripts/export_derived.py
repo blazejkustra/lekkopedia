@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 
 from archive_index import Archive, fold
+from transcript_fixes import load_fixer
 
 TIER_FLOORS = [(31, 5), (16, 4), (8, 3), (4, 2), (2, 1)]
 MIN_EPISODES = {"joke": 2, "topic": 4}
@@ -140,7 +141,7 @@ def assign_home_ranks(entries):
             entry["homeRank"] = home_rank
 
 
-def export_lore(archive, root):
+def export_lore(archive, root, fixer):
     lore_dir = root / "meta" / "lore"
     overrides = read(lore_dir / "overrides.json")
     taken = set()
@@ -182,7 +183,7 @@ def export_lore(archive, root):
                     "episode": archive.ref(occurrence["videoId"]),
                     "date": archive.date(occurrence["videoId"]),
                     "startSeconds": occurrence["startSeconds"],
-                    "text": occurrence["text"],
+                    "text": fixer.fix(occurrence["text"]),
                 })
     assign_home_ranks(entries)
     write(root / "data" / "lore.json", {"entries": entries, "occurrences": occurrences})
@@ -269,7 +270,7 @@ def export_timeline(archive, root):
         event(archive, "2014-12-18", "notable", "Wideo „Rather Be”", "Na kanale ukazuje się wideo „Lekko Stronniczy - Rather Be”, a dwa dni później materiał zza kulis.", "Tgo4TXOhQaE"),
         event(archive, "2015-01-04", "notable", "Odcinek #1000", "„Ostatni odcinek”, numer 1000, kończy pierwszą erę programu.", "B2z2odlYaWg"),
         event(archive, "2015-03-11", "era", "Kto Wie Ten Wie", "Na kanale ukazują się odcinki programu Karola Paciorka Kto Wie Ten Wie, od 2016 roku także seria wywiadów.", "Fw01FTXrRuc", end="2017-08-08"),
-        event(archive, "2015-03-11", "cast", "Karol Paciorek prowadzi kanał sam", "W tym okresie na kanale publikuje głównie Karol Paciorek. Wniosek z listy filmów.", end="2017-08-08", uncertain=True),
+        event(archive, "2015-03-11", "cast", "Karol Paciorek prowadzi kanał sam", "W tym okresie na kanale publikuje głównie Karol Paciorek.", end="2017-08-08"),
         event(
             archive, "2015-01-04", "gap", "Przerwa 2015-2019",
             "Po odcinku #1000 prowadzący trochę się poróżnili i każdy poszedł w swoją stronę. Po latach wrócili razem. "
@@ -277,12 +278,12 @@ def export_timeline(archive, root):
             "Dm7K1i71YVg", end="2019-08-05",
             moments=[("Dm7K1i71YVg", 960), ("B2z2odlYaWg", 0), ("90J45-RXfRY", 0), ("U4c04hdne5I", 3)],
         ),
-        event(archive, "2018-03-15", "notable", "Film „KONIEC”", "Ostatni film przed powrotem programu. Prowadzący mówią w nim o kanale „Karol Paciorek, wcześniej Lekko Stronniczy”.", "90J45-RXfRY", uncertain=True),
+        event(archive, "2018-03-15", "notable", "Film „KONIEC”", "Ostatni film przed powrotem programu. Prowadzący mówią w nim o kanale „Karol Paciorek, wcześniej Lekko Stronniczy”.", "90J45-RXfRY"),
         event(archive, "2019-08-05", "notable", "Powrót: #1001 „Wrócili”", "Program wraca po ponad czterech latach, numeracja startuje od #1001.", "U4c04hdne5I"),
-        event(archive, "2019-08-05", "era", "Era „Lekko Stronniczy #numer”", "Tytuły mają format „temat - Lekko Stronniczy #numer”.", end="2023-06-02", uncertain=True),
+        event(archive, "2019-08-05", "era", "Era „Lekko Stronniczy #numer”", "Tytuły mają format „temat - Lekko Stronniczy #numer”.", end="2023-06-02"),
         event(archive, "2023-06-02", "notable", "Odcinek #2000", "Odcinek „KONIEC gościnnie” z udziałem m.in. Radka Kotarskiego, Dominika Bosa, Remigiusza Mroza i Dawida Myśliwca.", "Os6qZ9R9p00"),
-        event(archive, "2023-09-04", "era", "Tytuły bez numerów", "Od odcinka 2001 tytuły zwykle nie zawierają numeru odcinka.", "p2RsKiNYaAQ", uncertain=True),
-        event(archive, "2025-09-15", "notable", "Start profilu na Patronite", "Program zaczyna zbierać wsparcie widzów na Patronite.", uncertain=True),
+        event(archive, "2023-09-04", "era", "Tytuły bez numerów", "Od odcinka 2001 tytuły zwykle nie zawierają numeru odcinka.", "p2RsKiNYaAQ"),
+        event(archive, "2025-09-15", "notable", "Start profilu na Patronite", "Program zaczyna zbierać wsparcie widzów na Patronite."),
     ]
     for previous, current, days, video_id in publication_gaps(archive):
         title = "Przerwa wakacyjna" if previous[5:7] in ("06", "07") else "Przerwa w publikacji"
@@ -292,12 +293,12 @@ def export_timeline(archive, root):
     return events
 
 
-def export_quotes(archive, root):
+def export_quotes(archive, root, fixer):
     latest = latest_archive_date(archive)
     picked = read(root / "meta" / "quotes_picked.json")
     quotes = [
         {
-            "text": q["text"],
+            "text": fixer.fix(q["text"]),
             "episode": q["episode"],
             "startSeconds": q["startSeconds"],
             "recent": days_before(latest, archive.date(q["videoId"])) <= CLASSIC_DAYS,
@@ -311,10 +312,11 @@ def export_quotes(archive, root):
 def main():
     root = Path(sys.argv[1])
     archive = Archive(root)
-    lore, phrase_sources = export_lore(archive, root)
+    fixer = load_fixer(root)
+    lore, phrase_sources = export_lore(archive, root, fixer)
     phrases = export_phrases(archive, root, phrase_sources)
     timeline = export_timeline(archive, root)
-    quotes = export_quotes(archive, root)
+    quotes = export_quotes(archive, root, fixer)
     jokes = sum(1 for e in lore if e["kind"] == "joke")
     print(f"lore {len(lore)} ({jokes} jokes), phrases {len(phrases)}, timeline {len(timeline)}, quotes {len(quotes)}")
 

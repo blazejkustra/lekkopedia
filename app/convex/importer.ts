@@ -173,3 +173,16 @@ export const patchEpisodeStats = mutation({
     }
   },
 });
+
+export const deleteLoreEntry = mutation({
+  args: { secret: v.string(), slug: v.string() },
+  handler: async (ctx, { secret, slug }) => {
+    assertSecret(secret);
+    const entries = await ctx.db.query("loreEntries").withIndex("by_slug", (q) => q.eq("slug", slug)).collect();
+    const occurrences = await ctx.db.query("loreOccurrences").withIndex("by_entry_date", (q) => q.eq("entrySlug", slug)).collect();
+    for (const row of [...entries, ...occurrences]) {
+      await ctx.db.delete(row._id);
+    }
+    return { entries: entries.length, occurrences: occurrences.length };
+  },
+});

@@ -3,6 +3,8 @@ import re
 import sys
 from pathlib import Path
 
+from transcript_fixes import load_fixer
+
 TARGET_SECONDS = 20
 SOFT_MIN_SECONDS = 15
 PAUSE_SECONDS = 1.0
@@ -57,7 +59,7 @@ def group_into_segments(events):
     return segments
 
 
-def to_output_segments(segments):
+def to_output_segments(segments, fixer):
     output = []
     for index, segment in enumerate(segments):
         end = segment["end"]
@@ -66,16 +68,16 @@ def to_output_segments(segments):
         output.append({
             "start_seconds": round(segment["start"], 2),
             "end_seconds": round(end, 2),
-            "text": " ".join(segment["words"]),
+            "text": fixer.fix(" ".join(segment["words"])),
         })
     return output
 
 
-def build_transcript(subs_dir, video_id):
+def build_transcript(subs_dir, video_id, fixer):
     source = pick_subtitle_file(subs_dir, video_id)
     if source is None:
         return None
-    segments = to_output_segments(group_into_segments(caption_events(source)))
+    segments = to_output_segments(group_into_segments(caption_events(source)), fixer)
     return {"id": video_id, "source": source.name.split(".")[1], "segments": segments}
 
 
@@ -161,6 +163,7 @@ def main():
     videos = read_pipe_file(root / "all_videos.txt", ["id", "duration", "title"])
     polish_titles = read_pipe_file(root / "meta" / "titles.txt", ["id", "date", "duration", "title"])
     outlines = load_outlines(root / "outlines")
+    fixer = load_fixer(root)
     exact_stats = read_pipe_file(root / "data" / "video_stats.txt", ["id", "views", "timestamp", "likes"])
     flat_views = read_pipe_file(root / "meta" / "views_flat.txt", ["id", "views", "timestamp"])
     thumbs_dir = root / "app" / "public" / "thumbs"
@@ -168,7 +171,7 @@ def main():
     episodes = []
     segment_count = 0
     for video_id, row in videos.items():
-        transcript = build_transcript(subs_dir, video_id)
+        transcript = build_transcript(subs_dir, video_id, fixer)
         if transcript:
             write_json(transcripts_dir / f"{video_id}.json", transcript)
             segment_count += len(transcript["segments"])

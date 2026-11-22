@@ -17,7 +17,7 @@ All 2852 videos on the channel up to 2026-11-20. 2839 have a transcript and an o
 Rebuild `data/` after downloading more subtitles:
 
 ```
-python3 -I scripts/build_data.py
+python3 scripts/build_data.py
 ```
 
 ## App (`app/`)

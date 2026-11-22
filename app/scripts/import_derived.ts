@@ -54,13 +54,18 @@ function faqRows(faq: Row[]) {
 class DerivedImporter {
   client: ConvexHttpClient;
   secret: string;
+  only: Set<string>;
 
-  constructor(client: ConvexHttpClient, secret: string) {
+  constructor(client: ConvexHttpClient, secret: string, only: string[]) {
     this.client = client;
     this.secret = secret;
+    this.only = new Set(only);
   }
 
   async replace(table: Table, rows: Row[]) {
+    if (this.only.size > 0 && !this.only.has(table)) {
+      return;
+    }
     let deleted = 1;
     while (deleted > 0) {
       const result = await this.client.mutation(api.importer.clearTable, { secret: this.secret, table });
@@ -76,7 +81,7 @@ class DerivedImporter {
 async function main() {
   process.loadEnvFile(join(import.meta.dirname, "..", ".env.local"));
   const client = new ConvexHttpClient(requireEnv("VITE_CONVEX_URL"));
-  const importer = new DerivedImporter(client, requireEnv("IMPORT_SECRET"));
+  const importer = new DerivedImporter(client, requireEnv("IMPORT_SECRET"), process.argv.slice(2));
 
   const lore = readData<{ entries: Row[]; occurrences: Row[] }>("lore.json");
   const { persons, appearances } = peopleRows(readData<PersonFile[]>("people.json"));

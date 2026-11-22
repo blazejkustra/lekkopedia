@@ -1,0 +1,221 @@
+{
+ "id": "QjFbyaCDsO8",
+ "source": "pl-orig",
+ "segments": [
+  {
+   "start_seconds": 9.48,
+   "end_seconds": 29.64,
+   "text": "Drodzy państwo, wybaczcie, że tak na gorąco wszystko jest na żywo, na gorąco, nieudawane. >> Między odcinkami Tomek zaczął mi opowiadać, mówię: \"Stop, stop, stop, stop, zatrzymaj się, włączymy nagrywanie, będziesz mi to opowiadał, ale przed kamerą, żeby inni słyszeli, bo to jest jakby czemu miałbym skorzystać tylko ja, skoro możecie skorzystać również wy.\" >> No właśnie."
+  },
+  {
+   "start_seconds": 34.06,
+   "end_seconds": 55.72,
+   "text": ">> >> Po pierwsze tak to co mamy teraz podłączone to jest na powerbanku Raspberry Pi trójka jeszcze ale jest >> to jest własnej produkcji też >> tak tak >> z kamerką tutaj >> tylko ona musi mieć specyficzny obiektyw żeby wyostrzyć n tak zwany spektroskop który jest bardzo blisko ustawiony"
+  },
+  {
+   "start_seconds": 55.72,
+   "end_seconds": 76.44,
+   "text": ">> Aha czyli to jest sp sp spektroskop przed kamerą Tak. >> I dzięki temu jak sobie tutaj na przykład postawimy iPhona to widzimy to co wam pokazywaliśmy już w poniedziałkowym odcinku. Te wykresy rozpadalny rozp. Tak myślę, że nie do końca może być dla ludzi jasne po co my to badamy, ale no wiecie no jak tutaj nakierowuję na Czekaj, zrobię zdjęcie. O, może tak zrobi. >> No najlepiej to nagraj właśnie tym."
+  },
+  {
+   "start_seconds": 76.44,
+   "end_seconds": 97.12,
+   "text": ">> To widzimy i to co jest to co w sensie patrzymy na ekran laptopa, no to to jest to co wam pokazywaliśmy jako ten ekran pfS nie w sensie, że jest ten pik na takim pomarańczowym. Tak. I w przypadku pomiarów jakieś źródła, na przykład latarek albo świateł, używa się czegoś takiego. I to jest tylko i wyłącznie zabawka, można powiedzieć. To jest sfera olub bricha. Chodzi o to, że jakbyś patrzył spektrometrem na światło, ono jest najczęściej zbyt jasne. Dla"
+  },
+  {
+   "start_seconds": 97.12,
+   "end_seconds": 118.44,
+   "text": "spektrometrów to jest zbyt dużo. Więc świecisz na taką sferę. Ona jest możliwie jak najbardziej biała w środku. >> No to dawaj. >> I po prostu spektrometrem patrzysz w tą małą dziurkę. >> A czemu nie ma pików tylko jest? Czekaj, >> bo to znaczy, że jest bardzo dobrze w to światełko ma rozproszone światło. Zielone, żółte, czerwone. >> A czemu niebieskie jest osobno? >> Niebieskie osobno? Bo w przypadku światełek masz niebieskiego leda i niebieski LED ma taką specjalną jakby"
+  },
+  {
+   "start_seconds": 118.44,
+   "end_seconds": 139.0,
+   "text": "powłokę na sobie, tak zwany luminofor, czyli niebieski LED rozświetla ten luminofor i luminofor bierze tą energię i pokazuje światło żółtawe i dzięki temu mamy światło białe, bo jeśli chcesz niebieskiego leda zrobić światło białe, to musisz połączyć niebieski żółtym. >> Kurczę, to będziesz musiał przyjechać z tym. >> No >> już będziemy mieli kur odpalone. >> No >> już to pomierzymy. Jak woda woda zejdzie, to zobaczymy kto pływał bez majtek i kto jest kim."
+  },
+  {
+   "start_seconds": 139.0,
+   "end_seconds": 161.0,
+   "text": ">> No zobaczymy, zobaczymy. Tak, tak, tak. Ale to jest taki, można powiedzieć spektrometr, taki pierwszy, który zrobiłem. Tak więc on jest taki bardzo podstawowy. Tutaj masz spektrometry znacznie lepsze od tego można powiedzieć. To jest spektrometr, który jest robiony na bazie projektu jednego astrofizyka i to jest taki, można powiedzieć, topowy spektrometr na na świecie. Tutaj wpada światło, ono idzie aż do środka i tutaj jest specjalna taka siateczka, która rozprasza to światło,"
+  },
+  {
+   "start_seconds": 161.0,
+   "end_seconds": 181.28,
+   "text": "ale bardzo mocno, znacznie mocniej niż to co ty widziałeś tam albo tutaj. I to dzięki temu, że rozprasza światło bardzo, bardzo szeroko, to wysyła. >> Lustro. >> Tak. To jest takie specjalne lustro. Jakbyś G siateczka. Ach czy interie? >> To chodzi o taką siatkę dysfrakcyjną. Ona jest, nie widzisz jej? Ona jest jakby tutaj takim hologramem można powiedzieć. I dzięki temu, że to rozprasza światło na bardzo szeroko, to"
+  },
+  {
+   "start_seconds": 181.28,
+   "end_seconds": 202.76,
+   "text": "światło, które trafia do kamery, tu jest kamera, jest bardzo wąskie, czyli możesz się bardzo na te spektrum zbliżyć, tak jakbyś mógł zoomować, zoomować, zoomować, zoomować. >> Panowie, nic, nic nie rozumiem. >> Za pomocą tego się bada różnego rodzaju rzeczy. Gwiazdy, atmosferę gwiazd, atmosferę słońca, atmosferę wszędzie indziej. To jest część twojego teleskopu. >> To można używać jako teleskop, ale możesz za pomocą takich spektrometrów zrobić bardzo dobre zdjęcie słońca tylko"
+  },
+  {
+   "start_seconds": 202.76,
+   "end_seconds": 223.44,
+   "text": "i wyłącznie tego koloru, tej fali, która ciebie interesuje. Czyli powiedzmy, że ciebie interesuje tylko i wyłącznie taki specyficzny wodór. Na bazie tego celujesz słońcu i można powiedzieć, że skanujesz w czasie to słońce i możesz uzyskać ultra bardzo wysoką jakość słońca danego jednego. A >> ale to zdemontowałeś z tamtego teleskopu, czy to jest jakaś osobna część? To jest osobne, bo to też na tym to możesz też sobie w telewizory patrzeć i monitor jakby ci się nudziło."
+  },
+  {
+   "start_seconds": 223.44,
+   "end_seconds": 244.32,
+   "text": ">> To jest tej samej samej serii, bo jest tego samego koloru. Czyli >> to jest kamera normalna. Tak. Ja to wszystko sam zbudowałem. >> Sam to budowałeś? >> Tak, tak, tak. Sam drukowałem sam wszystko. >> A tamten teleskop też nie. >> Znaczy to trzeba złożyć z części. To samemu trzeba złożyć części. >> Aha. >> Tylko kupujesz osobno montaż, osobno kamerę, osobno obiektyw, osobno statyw i po prostu budujesz sobie taką. >> Ona działa na bazie tego spektroskopu, który masz tutaj. Jakbyśmy to sobie"
+  },
+  {
+   "start_seconds": 244.32,
+   "end_seconds": 264.92,
+   "text": "podłączyli do komputera, to to by widziało to co to urządzenie, tylko w znacznie wyższej rozdzielczości. >> Okej. A mogę se kupić taki gotowy zestawik na Raspberry P? Czy to czas? >> Tego raczej nie. To są tak nieszowe projekty, że znaczy tutaj jakby sam model i wszystko to ja sobie sam musiałem to robić. Tutaj tylko oprogramowanie wziąłem od tego pana, co nie? Cała reszta jest jakby no wymysłem tutaj. >> A jakbyśmy to wycelowali w słońce, to co by pokazało? >> To byś bardzo fajne rzeczy zobaczył."
+  },
+  {
+   "start_seconds": 264.92,
+   "end_seconds": 285.72,
+   "text": "Akurat >> buzie widzę, twarz widzę >> w słońce może nie, bo będzie za jasno, ale jakbyś wycelował coś takiego w niebo, to będziesz w stanie zobaczyć tęczę. Buzę widzę w tym tęczu. >> Jak widzisz tęczę, normalną tęczę w prawdziwym życiu, to to jest po prostu rozka spektralny światła słonecznego przechodzącego przez naszą atmosferę. >> Czyli co by tu co? >> I tutaj byś widział takie światło bardzo płaskie, ale widziałbyś też bardzo"
+  },
+  {
+   "start_seconds": 285.72,
+   "end_seconds": 307.56,
+   "text": "często takie wcięcia różne i te wcięcia odpowiadałyby temu, co się znajduje w atmosferze słońca i w naszej atmosferze. Czyli widziałbyś, że jak na przykład jest woda, tam by było to byłaby większa absorpcja. Jakby był wodór, tlen i tak dalej, wszędzie byś widział piki >> absorpcja. Jak masz źródło światła, a my jesteśmy z drugiej strony i my chcemy zmierzyć rozkład spektralny światła, to jeśli pomiędzy nami coś istnieje, jeśli"
+  },
+  {
+   "start_seconds": 307.56,
+   "end_seconds": 328.48,
+   "text": "to reaguje z tym światłem, to ono absorbuje energię. Y jakby absorbuje po prostu światło słoneczne. >> Czat. To jest czat. >> No topowa rzecz. >> Chodziłbym, chodziłbym po świecie i tak w mierzył ten. >> Na pewno, na pewno. >> No, a wpisz sobie tylko spektrum nieba, żebyś zrozumiał też o co chodzi i można ludziom to fajnie pokazać. >> Dobra. I tutaj możesz zobaczyć rozkład spektralny światła słonecznego w jakimś"
+  },
+  {
+   "start_seconds": 328.48,
+   "end_seconds": 349.08,
+   "text": "akurat terminie, bo pamiętaj, że czasami to słońce jest bardziej niebieskie, czasami bardziej żółte. >> No właśnie. O różnych porach >> jest różna temperatura barwowa słońca, nie? >> Dokładnie. Dokładnie. I każdy ten pik odpowiada czemuś, co absorbuje to słońce, tą ten tą energię słońc. No na przykład powie tym, że to jest F i sobie zejdź teraz niżej >> i literka F będzie odpowiadać. Czekaj,"
+  },
+  {
+   "start_seconds": 349.08,
+   "end_seconds": 372.0,
+   "text": "nie daj trochę wyżej. Może tutaj w tym opisie będzie tu, tu, tu w tym takim długim. >> Nie ma. Kurde, nie ma tego opisanego. Niech się czat czatept zastanowi chwilkę >> troszeczkę. Może zmienimy >> Tomku temat. >> Dobrze. >> Powiedziałeś mi, że najlepsze co ludzkość wymyśliła to nie Super Mario 3."
+  },
+  {
+   "start_seconds": 372.0,
+   "end_seconds": 392.64,
+   "text": ">> Nie, na pewno nie. >> Tylko Clire Obscour Expedition 33. >> Według mnie tak. >> Ja się nie wypowiem, bo nie grałem. Znam jeszcze jedną osobę, która uważa podobnie. Natomiast często graną grą jest Counter Strike 2. W tej grze obronie mogą mieć swoje skórki, skiny tak zwane, czyli zabarwienie, loga, jakie, jakieś tam personalizacje i za te"
+  },
+  {
+   "start_seconds": 392.64,
+   "end_seconds": 412.84,
+   "text": "personalizacje ludzie sobie życzyli bardzo dużo pieniędzy, bo żeby taką skórkę wygrać, często trzeba było otworzyć skrzynkę, która losowo ci gdzieś wypadnie w grze i jak ci się udało wylosować coś takiego, co jest raz na 10 000, to potem płacisz za to 200 $arów na przykład, nie? I teraz była aktualizacja, nie wiem czy wiesz, ale"
+  },
+  {
+   "start_seconds": 412.84,
+   "end_seconds": 433.96,
+   "text": "chyba wieszem >> w Counter Strikeu, która spowodowała, że prawdopodobieństwo wypadnięcia tych rzadkich przedmiotów bardzo wzrosło. Dla ludzi oznacza to, że to co kiedyś było bardzo białym krukiem, rzadkim okazem spowrzedniało >> i ludzie stracili mnóstwo pieniędzy i w ogóle. >> Prawda? >> Tutaj gdzieś widziałem, że tutaj jakby strata tego wszystkiego jest oszcona"
+  },
+  {
+   "start_seconds": 433.96,
+   "end_seconds": 455.48,
+   "text": "gdzieś na miliard dolarów >> już nawet w okolice dwójki. No podobno za tydzień ma być jeszcze gorzej. Naprawdę >> tak. Dawno temu mogłeś sobie wybrać pięć jakichś skinów i z tych skinów zrobić skin wyższej klasy, ale jakiś losowy. A oni nagle sobie powiedzieli: \"A to my teraz zrobimy tak, że za pomocą innych takich skinów, troszkę zapomnianych, niższej klasy, tożeb sobie zrobić na przykład nóż.\" I nagle te noże, które były bardzo dużo warte wcześniej,"
+  },
+  {
+   "start_seconds": 455.48,
+   "end_seconds": 476.6,
+   "text": ">> mogą być znacznie częściej wytwarzane za pomocą skórek, które wcześniej były małej wartości. Więc niektóre skórki bardzo też podrożały, które mogą być wykorzystane do tego, ale ogólnie jakby tak średnio, no to krach. Ale ci co sobie to trzymali to trzymali, bo wychodzili z założenia, że no trzymam to nie dla siebie, bo lubię z takim nożem grać, tylko że kiedyś jeszcze to sprzedam jeszcze drożej. Tak. >> Ja bym powiedział, że są dwie grupy."
+  },
+  {
+   "start_seconds": 476.6,
+   "end_seconds": 497.64,
+   "text": "Masz oczywiście graczy, gracze się jarają, jak coś im wypadnie albo coś sobie kupią, no to chcą to mieć, chcą to używać. Ale masz też grupę w przypadku CS-a, w cudzysłowie inwestorów. Widziałem jakiegoś jednego youtubera, który ogarnia, to on miał warty ekwipunek chyba 48000 doarów, a po aktualizacji było 18000 doarów. >> Ile? 30 000 dolarów znikło po prostu. >> Just like that. >> Temat naprawdę >> nie było żadnego"
+  },
+  {
+   "start_seconds": 497.64,
+   "end_seconds": 518.08,
+   "text": "żadnej zapowiedzi ze strony Valva. >> Nie no, jakby było no to no to i tak by jakiś krach czekał, bo wtedy wszyscy by chcieli jest korzyść dla Val, że to zrobili. >> Szczerze nie wiem. >> Ja też nie wiem. >> Żeby ludzi wkurzyć, żeby było głośno z Counter Strikeu znowu. >> Ale kurde głośno jest, no bo jednak tyle osób gra tego w CSA nadal. To są okropne, ogromne liczby po prostu. >> A mogliby grać w Claropsour Expedition 33? >> Mogliby, prawda? Mogliby."
+  },
+  {
+   "start_seconds": 518.08,
+   "end_seconds": 539.28,
+   "text": ">> A grałem w grałeś w Counter Strikea? >> Grałem. Ja bardzo lubią swego czasu. >> Ile masz godzin przegranych w CSie? >> 6 bilardów. >> Dobra, zobaczmy co nam y Czy to się mniej więcej zgadza. Tomku >> powiedzmy. A to jest jako tlen 2, tlen 2 to dobrze. Mamy wodór alfa. Te rzeczy, których ja przynajmniej jestem trochę bardziej pewny, jeśli chodzi o zwykły wodór i tak dalej, to się zgadza. Cała reszta, nie mam bladego pojęcia, ale"
+  },
+  {
+   "start_seconds": 539.28,
+   "end_seconds": 561.36,
+   "text": "obstawiam, że dobrze tutaj powiedział, bo jak klikniesz Wikipedię, to ciebie teraz pewnie na te linę pana Franhovera prze o dokładnie. Czemu magnes jako pierwiastek ma swoją konkretną >> yyy długość fali? W sensie jako >> wiem o co ci chodzi. Czemu? Dlaczego magnes akurat ma taką falę? Nie, nie, nie, nie, nie. Czemu? Czemu coś jako pierwiastek ma przełożenie w długości"
+  },
+  {
+   "start_seconds": 561.36,
+   "end_seconds": 582.64,
+   "text": "fali? Mimo że rozumiem, że to jest jakaś cząstka. >> Mhm. >> No że to chła mnie interesuje. >> Nie wiedziałem, że rzeczy się przekładają na światło. >> Wszystko się przekłada na światło. To jest właśnie ten temat fascynujący i to jest klu, można powiedzieć, fizyki kwantowej. Jeśli miałbym tak łatwo wytłumaczyć trochę. >> Wszystko się przekłada na światło, >> tak? >> Wszystko jest światłem, wszystko jest fal. Właśnie nie. Jeśli by nie było"
+  },
+  {
+   "start_seconds": 582.64,
+   "end_seconds": 603.6,
+   "text": "źródła światła w tym pokoju, >> no >> no to ten ten case, ten telefon nie ma swojego jakby, >> no on nic nie emituje, ale emituje na przykład fale radiowe. To jest światło tylko niewidzialne. My po prostu jako ludzie światłem nazywamy światło, które widzimy. >> Ale masz na przykład światło pod czerwone, to się nazywa światło, ale my tego nie widzimy. >> Ja widzę. Tak, >> jeśli chodzi o tego rodaju pierwiastki, >> no to jeśli je jakoś"
+  },
+  {
+   "start_seconds": 603.6,
+   "end_seconds": 623.6,
+   "text": ">> podekscytujesz, czyli powiedzmy, że mamy sobie kawałek magnezu i ty chcesz go podpalić, w tym płomieniu jest bardzo dużo energii w całym zakresie świata, widzialnego, niewidzialnego i tak dalej, bo temperatura sama z siebie po prostu tworzy promieniowanie bardzo duże. I ten magnes, on może zaakceptować sobie tą energię z tego światła bardzo specyficzną. Te 517, powiedzmy na przykład nanometrów,"
+  },
+  {
+   "start_seconds": 623.6,
+   "end_seconds": 644.0,
+   "text": ">> to jest może spróbujemy to wytłumaczyć, damy radę. I tu jest jakby centrum tego atomu, co nie? >> Tak >> powiedzmy, że tutaj mamy różne poziomy energetyczne, na których mogą być elektrony. Jeśli powiemy, że elektron zaabsorbuje jakąś energię i on skoczy na przykład z poziomu pierwszego na trzeciego, na trzeci, >> to on później będzie chciał jak najszybciej wrócić do tego poziomu, bo on nie chce być daleko, on chce być blisko tego środka."
+  },
+  {
+   "start_seconds": 644.0,
+   "end_seconds": 664.96,
+   "text": ">> A kto mu powiedział, że chce być blisko środka? >> Niestety tak działa fizyka. On po prostu chce zawsze być jak najbliżej. >> Czemu niestety? Właśnie może super. Znaczy to bardzo dobrze, bo dzięki temu świat działa. No i powiedzmy, że teraz ten elektron chce spaść. Yyy, >> więc on może na przykład wyemitować część energii w postaci fotonu, jakiegoś, nie wiem, światłopodczerwonego. My go nie widzimy. Powiedzmy, że wyimitował energię, która mu pozwoli spaść z poziomu trzeciego na drugi i później na przykład jeszcze sobie wymimituje jakąś inną energię, na"
+  },
+  {
+   "start_seconds": 664.96,
+   "end_seconds": 687.12,
+   "text": "przykład już w postaci światła widzialnego z drugiego na pierwszy. Albo może ten elektron, który przed chwilą dostał daną energię spaść w taki sam sposób. I on też tak naprawdę wyimituje energię w postaci fotonu, który ma na przykład 2.4 elektron, czyli w postaci światła zielonego. >> Rozumiecie to? >> Nie rozumiemy tego. Trudne rzeczy to są. To są trudne rzeczy, prawda? Bo przed chwilą gadaliśmy o skórkach w CSie. Co"
+  },
+  {
+   "start_seconds": 687.12,
+   "end_seconds": 708.4,
+   "text": "jeśli moja mama ogląda ten odcinek, to to też jest niełatwe do zrozumienia, że jest jakaś gra, w której ludzie płacą za granie i i skórki i potem tracą 30 000 doarów w ciągu dnia. To też jest trudne do zrozumienie, ale to jest trudniejsze. >> To trudne. Dlatego ja wolę sobie noże ostrzyć niż być fizykiem kątowym, bo mi to gorzej wychodzi. No >> ale jednocześnie cię to interesuje. Czytałeś o tym? Interesuj czytać. >> Tak, to prawda, ale dochodzę do wniosku,"
+  },
+  {
+   "start_seconds": 708.4,
+   "end_seconds": 729.16,
+   "text": "że raczej nie powinienem o tym mówić, że jednak mój poziom wiedzy >> jest zbyt ograniczony. >> Kiedykolwiek o tym mówiłeś? Znajomym na imprezie albo z komuś innemu opowiadałeś o takich rzeczach? >> Nie, to chyba tak. >> Na YouTubie też nigdy. >> Kto by chciał tego słuchać, co nie? >> No właśnie nie wiem. Ludzie chodzą do szkół chyba, żeby tego słuchać. Ja się założę, że te informacje, które ja pokazałem, to w komentarzach będzie dużo yyy poprawek i bardzo dobrze. Proszę mnie poprawiajcie, wtedy ludzie będą"
+  },
+  {
+   "start_seconds": 729.16,
+   "end_seconds": 750.04,
+   "text": "mądrzejsi. >> Lubisz jak cię poprawiają? >> Bardzo >> tak nie, ja sobie bardzo, bardzo, >> bardzo, bardzo, bardzo. Dlatego mówię dużo, żebyście mogli dużo poprawić. >> Ja się śmieję, że ja pół życia to ja się nauczyłem z komentarzy na YouTubea, co nieprawdę? >> No zawsze jest ktoś mądrzejszy od ciebie i to w takim bardzo pozytywnym sensie. Nieważne o czym byś mówił, co byś nagrywał. Zawsze będzie ktoś kto siedzi w danej branży i on wie lepiej i on napisze komentarz, bardzo dobry komentarz, który na przykład ciebie yyy"
+  },
+  {
+   "start_seconds": 750.04,
+   "end_seconds": 770.56,
+   "text": "poprawi i nagle sobie zdasz sprawę, kurde, nauczyłeś się dzięki takiemu komentarzowi, jeśli to oczywiście zweryfikowałeś, czegoś nowego. >> Często opinia jest taka, że nie czytaj komentarzy na YouTubie, bo coś >> nie, ja się nie zgadzam w ogóle. Nawet jeśli na YouTubie są ludzie, którzy są krytyczni i czasami zostają jakieś komentarze, które są w ogóle czymś, można powiedzieć, nieuzasadnione, to zdecydowanej większości komentarze są naprawdę dobre. A taka konstruktywna krytyka to jest najlepszy komentarz"
+  },
+  {
+   "start_seconds": 770.56,
+   "end_seconds": 790.76,
+   "text": "według mnie, jaki każdy youtuber może dostać. Ktoś za ciebie wykonał robotę, której ty nie wykonałeś wcześniej? Wypowiadałeś się na jakiś temat, nie wiesz o czymś? Ktoś ciebie poprawił. Powinieneś takiej osobie być bardzo wdzięczny, moim zdaniem. >> Ja nie wiem yyy Tomku, czy kanał technologiczny jest ci wdzięczny. >> Czemu? >> Że ich poprawiłeś. >> Skoro mamy matrycę VA, to mamy świetne kąty widzenia, mamy naprawdę fajne"
+  },
+  {
+   "start_seconds": 790.76,
+   "end_seconds": 812.08,
+   "text": "odwzorowanie barw. Co za bzdura. >> Może im było przykro. >> No ale jeśli jesteś w błędzie, no to jeśli ktoś ci to wytknie, to może ci być przykł. >> A może oni się nie zgadzają, że że byli w błędzie? Jeżeli liczycie na to, że ja tutaj powiem, że ej, ty Stilgar jesteś niedobry. Yyy, tutaj mój film jest lepszy od twojego i będziemy się wyzywać, no to powiem wam tyle, że się"
+  },
+  {
+   "start_seconds": 812.08,
+   "end_seconds": 832.76,
+   "text": "przeliczycie. Steelgar w tym swoim filmie miał po prostu w dużej mierze rację. >> Czyli nie miałeś tych intencji? >> Nie, nie w życiu. A >> jakie miałeś intencje? >> No ja chciałem, żeby ludzie po prostu jak najwięcej się dowiedzieli o tych telewizorach w taki sposób, powiedziałbym, poprawny, możliwie jak najbardziej obiektywny, merytoryczny, że zmierzony, że prawdziwe właściwości i żeby się zainteresowali tym tematem. Ja chyba po to tak naprawdę mojego YouTubea nagrywam, żeby ludzi zainteresować czy"
+  },
+  {
+   "start_seconds": 832.76,
+   "end_seconds": 855.04,
+   "text": ">> bo to jest jeden z popularniejszych materiałów u ciebie chyba nie, czy nie? >> Chyba nie. No szczerze nie wiem. Nie, nie, chyba nie. Znaczy jest popularny, ale nie, nie, żeby być. >> No to to dobrze. To dobrze, ale to nie w topce jakoś. >> A co jest w topce? >> W topce jest moja pizza. Pizza studenta. Wejdźmy na mój kanał. To jest materiał sprzed 10 lat chyba, jak pokazywałem jak robić najprostszą pizzę. No cztery c 4 miliony co jezu"
+  },
+  {
+   "start_seconds": 855.04,
+   "end_seconds": 875.48,
+   "text": "to są te pizze coś >> tego nie pokazuj lepiej. Co ja robię w życiu? Czemu to ma 90 000 łapek w górę? >> To jesteś ty? >> Tak, to jestem jaś 10 lat temu. >> Ej, nie poznałbym cię teraz. >> Ja też bym siebie nie poznał. >> Dziękujemy bardzo Tomku, dziękuję ci bardzo za dzisiejszy odcinek. Ja już nie wiem kim ty jesteś. Czy ty jesteś profesorem fizyki, youtuberem technologicznym, >> czy ty jesteś zajawkowiczem i"
+  },
+  {
+   "start_seconds": 875.48,
+   "end_seconds": 896.32,
+   "text": "budowniczym własnych >> narzędzi.hm, >> kiedy ty masz czas w ogóle na granie w gry tak jak Cler Obsur Exposition 33, kiedy tyle rzeczy robisz albo się uczysz? >> Jak się człowiek wkręci w taką grę, to ja wtedy po 12 godzin dziennie. Ale ty nie śpisz? Nie, na szczęście śpię bardzo dobrze. >> Śpiszesz bardzo dobrze? >> Czy nie masz nic na sumieniu? >> Nie mam nic na sumieniu. >> No to kamień serca. >> Dziękujemy bardzo za oglądanie tego odcinka lekko stronniczego. Pamiętajcie, że po obejrzeniu tego odcinka"
+  },
+  {
+   "start_seconds": 896.32,
+   "end_seconds": 903.56,
+   "text": "właśnie zostaliście lekko stronniczy. Yeah."
+  }
+ ]
+}

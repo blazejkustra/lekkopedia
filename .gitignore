@@ -7,7 +7,7 @@ dist/
 usage.jsonl
 meta/usage_*.json
 .DS_Store
-transcripts/
+/transcripts/
 meta/rest/
 meta/whisper2/
 meta/*.bak
@@ -18,3 +18,4 @@ meta/lore/*_built.json
 meta/soundboard/clips/
 meta/lore/recall_candidates.json
 meta/soundboard/uploaded.json
+meta/fixes/candidates.json

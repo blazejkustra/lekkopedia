@@ -1,0 +1,21 @@
+{
+ "id": "0MfHqdlVeO0",
+ "source": "whisper",
+ "segments": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 3.16,
+   "text": "Ale mamy designerskie koszulki, więc to mu..."
+  },
+  {
+   "start_seconds": 30.0,
+   "end_seconds": 59.98,
+   "text": "Dziękuję za uwagę."
+  },
+  {
+   "start_seconds": 60.0,
+   "end_seconds": 86.24,
+   "text": "Dziękuję za uwagę."
+  }
+ ]
+}
