@@ -25,7 +25,7 @@ A static file avoids reading every episode document per visitor. `viewCount` is 
 
 ## Episodes
 
-`episodes` gains optional fields (**dev**, import running):
+`episodes` gains optional fields (**dev**):
 
 ```ts
 viewCount?: number
@@ -41,7 +41,7 @@ Existing queries `episodes.list`, `episodes.get`, `episodes.transcript`, `episod
 
 ## Schedule
 
-- `schedule.nextEpisodeEstimate()` (**dev** once the episode import finishes) → `null` when no publish times are known, otherwise:
+- `schedule.nextEpisodeEstimate()` (**dev**; currently Monday to Friday, 18:00, confidence high) → `null` when no publish times are known, otherwise:
 
 ```ts
 {
@@ -136,7 +136,7 @@ type Quote = { _id: string; text: string; episode: EpisodeRef; startSeconds: num
 
 ## Soundboard
 
-- `soundboard.list()` (**dev**, empty until clips are uploaded) → `Array<{ _id: string; label: string; loreSlug?: string; url: string; durationSeconds: number; episode: EpisodeRef; startSeconds: number }>`.
+- `soundboard.list()` (**dev**; 78 clips uploaded to dev, all disabled, so it returns `[]`) → `Array<{ _id: string; label: string; loreSlug?: string; url: string; durationSeconds: number; episode: EpisodeRef; startSeconds: number }>`.
   Returns only clips with `enabled: true`. All clips are disabled until the hosts consent, so expect an empty array.
 
 ## Vault (community memes and fan art)

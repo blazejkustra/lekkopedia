@@ -66,7 +66,6 @@ export default defineSchema({
     textFolded: v.optional(v.string()),
   })
     .index("by_episode_start", ["episodeId", "startSeconds"])
-    .searchIndex("search_text", { searchField: "text", filterFields: ["episodeId"] })
     .searchIndex("search_folded", { searchField: "textFolded", filterFields: ["episodeId"] }),
 
   loreEntries: defineTable({

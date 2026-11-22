@@ -22,10 +22,17 @@ crop_args() {
   esac
 }
 
+quality_for() {
+  case "$1" in
+    320) echo 70 ;;
+    *) echo 50 ;;
+  esac
+}
+
 encode() {
   local source="$1" video_id="$2" crop="$3"
   for width in 320 640; do
-    cwebp -quiet -q 72 $crop -resize "$width" "$((width * 9 / 16))" "$source" -o "$out_dir/$video_id-$width.webp" || return 1
+    cwebp -quiet -q "$(quality_for "$width")" -m 6 $crop -resize "$width" "$((width * 9 / 16))" "$source" -o "$out_dir/$video_id-$width.webp" || return 1
   done
 }
 

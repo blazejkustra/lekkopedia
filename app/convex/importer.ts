@@ -153,3 +153,23 @@ export const insertRows = mutation({
     }
   },
 });
+
+const episodeStats = v.object({
+  videoId: v.string(),
+  viewCount: v.optional(v.number()),
+  publishedAt: v.optional(v.number()),
+  hasThumbnail: v.boolean(),
+});
+
+export const patchEpisodeStats = mutation({
+  args: { secret: v.string(), stats: v.array(episodeStats) },
+  handler: async (ctx, { secret, stats }) => {
+    assertSecret(secret);
+    for (const { videoId, ...fields } of stats) {
+      const episode = await findEpisode(ctx, videoId);
+      if (episode) {
+        await ctx.db.patch(episode._id, fields);
+      }
+    }
+  },
+});

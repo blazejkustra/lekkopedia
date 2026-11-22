@@ -41,6 +41,18 @@ npm run import -- --force          # rewrite all transcript segments
 
 The importer needs `IMPORT_SECRET` in `app/.env.local` and the same value on the deployment (`npx convex env set IMPORT_SECRET <value>`).
 
+## Derived data
+
+Built from the outlines and transcripts, imported with `npm run import:derived` in `app/` (replaces the tables):
+
+- `data/lore.json`: running jokes and repeated topics with every occurrence. Pipeline: `scripts/lore_candidates.py` (multilingual embeddings and clustering, `uv run --with fastembed --with numpy --with scipy`), `scripts/lore_name.py` (Sonnet names and merges clusters), `scripts/lore_build.py` (occurrences and timestamps from transcripts), `scripts/lore_describe.py` (Sonnet descriptions from the evidence), then `scripts/export_derived.py`. Manual corrections live in `meta/lore/overrides.json` and `meta/lore/seed_entries.json`.
+- `data/people.json`: public figures with appearances, from `scripts/people_build.py` (corrections in `meta/people/overrides.json`).
+- `data/timeline.json`, `data/phrases.json`, `data/quotes.json` (picked by `scripts/quotes_pick.py`): from `scripts/export_derived.py`.
+- `data/faq.json`: hand-checked answers with public sources.
+- `data/video_stats.txt`: exact view counts and publish times from `scripts/fetch_stats.sh`; refresh Convex with `npm run import:stats`.
+- `app/public/thumbs/`: thumbnails from `scripts/fetch_thumbnails.sh`.
+- Soundboard clips: `scripts/soundboard_clips.py` cuts them into `meta/soundboard/clips/` (not committed), `npm run upload:clips` uploads them disabled.
+
 ## Deploy
 
 Live at https://lekkopedia.blazejkustra.com: static assets on Cloudflare Workers (`app/wrangler.jsonc`), data on the production Convex deployment.
@@ -57,4 +69,12 @@ Import into prod by exporting the prod values before running the importer, since
 ```
 set -a; . ./.env.prod.local; set +a   # VITE_CONVEX_URL and IMPORT_SECRET for prod, not committed
 npm run import
+npm run import:derived
+```
+
+After the first deploy of the accent-insensitive search, fill the folded fields on existing rows:
+
+```
+npx convex run --prod migrations:foldSegments '{"cursor":null}'
+npx convex run --prod migrations:foldTopics '{"cursor":null}'
 ```

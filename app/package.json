@@ -9,7 +9,9 @@
     "build": "tsc -b && vite build",
     "import": "node scripts/import.ts",
     "import:derived": "node scripts/import_derived.ts",
+    "import:stats": "node scripts/import_stats.ts",
     "vault": "node scripts/vault_admin.ts",
+    "upload:clips": "node scripts/upload_clips.ts",
     "preview": "vite preview"
   },
   "dependencies": {

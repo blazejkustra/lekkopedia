@@ -1,0 +1,704 @@
+[
+ {
+  "videoId": "XxxdozWyruY",
+  "startMs": 336750,
+  "endMs": 339730,
+  "date": "2011-07-12",
+  "label": "Bądźcie lekko stronniczy",
+  "loreSlug": "badzcie-lekko-stronniczy",
+  "file": "badzcie-lekko-stronniczy-1.mp3"
+ },
+ {
+  "videoId": "HtY3S31oC-w",
+  "startMs": 1056410,
+  "endMs": 1058550,
+  "date": "2023-02-09",
+  "label": "Bądźcie lekko stronniczy",
+  "loreSlug": "badzcie-lekko-stronniczy",
+  "file": "badzcie-lekko-stronniczy-2.mp3"
+ },
+ {
+  "videoId": "fA327Q5Dx6Q",
+  "startMs": 804790,
+  "endMs": 807770,
+  "date": "2026-11-20",
+  "label": "Bądźcie lekko stronniczy",
+  "loreSlug": "badzcie-lekko-stronniczy",
+  "file": "badzcie-lekko-stronniczy-3.mp3"
+ },
+ {
+  "videoId": "j_oo2SD5yo8",
+  "startMs": 10790,
+  "endMs": 12609,
+  "date": "2011-02-25",
+  "label": "grupa na Facebooku",
+  "loreSlug": "grupa-na-facebooku-na-dzis",
+  "file": "grupa-na-facebooku-na-dzis-1.mp3"
+ },
+ {
+  "videoId": "OQG-21uv2bM",
+  "startMs": 34430,
+  "endMs": 36009,
+  "date": "2011-10-24",
+  "label": "grupa na Facebooku",
+  "loreSlug": "grupa-na-facebooku-na-dzis",
+  "file": "grupa-na-facebooku-na-dzis-2.mp3"
+ },
+ {
+  "videoId": "49FDlR6bTks",
+  "startMs": 447990,
+  "endMs": 449489,
+  "date": "2025-06-20",
+  "label": "grupa na Facebooku",
+  "loreSlug": "grupa-na-facebooku-na-dzis",
+  "file": "grupa-na-facebooku-na-dzis-3.mp3"
+ },
+ {
+  "videoId": "_UgLGKSyFB0",
+  "startMs": 3230,
+  "endMs": 4850,
+  "date": "2011-03-01",
+  "label": "Pani Kasia",
+  "loreSlug": "pani-kasia",
+  "file": "pani-kasia-1.mp3"
+ },
+ {
+  "videoId": "qGmJf0njY00",
+  "startMs": 17710,
+  "endMs": 19290,
+  "date": "2011-09-06",
+  "label": "Pani Kasia",
+  "loreSlug": "pani-kasia",
+  "file": "pani-kasia-2.mp3"
+ },
+ {
+  "videoId": "BLezwzkqF0M",
+  "startMs": 226489,
+  "endMs": 228090,
+  "date": "2023-05-19",
+  "label": "Pani Kasia",
+  "loreSlug": "pani-kasia",
+  "file": "pani-kasia-3.mp3"
+ },
+ {
+  "videoId": "Wh9Y8lUq7Jg",
+  "startMs": 264590,
+  "endMs": 265890,
+  "date": "2011-07-27",
+  "label": "w Ropczycach",
+  "loreSlug": "ropczyce",
+  "file": "ropczyce-1.mp3"
+ },
+ {
+  "videoId": "XRBupcIpv0c",
+  "startMs": 207319,
+  "endMs": 208500,
+  "date": "2022-07-22",
+  "label": "w Ropczycach",
+  "loreSlug": "ropczyce",
+  "file": "ropczyce-2.mp3"
+ },
+ {
+  "videoId": "xOOeIIWiQLI",
+  "startMs": 4635389,
+  "endMs": 4636649,
+  "date": "2026-08-31",
+  "label": "w Ropczycach",
+  "loreSlug": "ropczyce",
+  "file": "ropczyce-3.mp3"
+ },
+ {
+  "videoId": "y3L3fe8w5WY",
+  "startMs": 56710,
+  "endMs": 58090,
+  "date": "2011-08-03",
+  "label": "łapkę w górę",
+  "loreSlug": "lapka-w-gore",
+  "file": "lapka-w-gore-1.mp3"
+ },
+ {
+  "videoId": "LtSE45FzcJQ",
+  "startMs": 61140,
+  "endMs": 63249,
+  "date": "2020-08-17",
+  "label": "łapkę w górę",
+  "loreSlug": "lapka-w-gore",
+  "file": "lapka-w-gore-2.mp3"
+ },
+ {
+  "videoId": "sB2nZPoyyx4",
+  "startMs": 159390,
+  "endMs": 160609,
+  "date": "2026-10-21",
+  "label": "łapkę w górę",
+  "loreSlug": "lapka-w-gore",
+  "file": "lapka-w-gore-3.mp3"
+ },
+ {
+  "videoId": "RDbHhFD9I_U",
+  "startMs": 12389,
+  "endMs": 13969,
+  "date": "2011-03-03",
+  "label": "Pan Andrzej",
+  "loreSlug": "pan-andrzej",
+  "file": "pan-andrzej-1.mp3"
+ },
+ {
+  "videoId": "bupyqmW66yE",
+  "startMs": 74750,
+  "endMs": 75929,
+  "date": "2011-05-12",
+  "label": "Pan Andrzej",
+  "loreSlug": "pan-andrzej",
+  "file": "pan-andrzej-2.mp3"
+ },
+ {
+  "videoId": "xW-LcprbPmE",
+  "startMs": 430509,
+  "endMs": 431730,
+  "date": "2026-03-20",
+  "label": "Pan Andrzej",
+  "loreSlug": "pan-andrzej",
+  "file": "pan-andrzej-3.mp3"
+ },
+ {
+  "videoId": "svIZ8fG7pJU",
+  "startMs": 73590,
+  "endMs": 75050,
+  "date": "2011-12-09",
+  "label": "Dzień Dobry TVN",
+  "loreSlug": "dzien-dobry-tvn",
+  "file": "dzien-dobry-tvn-1.mp3"
+ },
+ {
+  "videoId": "0feRXDc-UDc",
+  "startMs": 400370,
+  "endMs": 401820,
+  "date": "2022-05-11",
+  "label": "Dzień Dobry TVN",
+  "loreSlug": "dzien-dobry-tvn",
+  "file": "dzien-dobry-tvn-2.mp3"
+ },
+ {
+  "videoId": "osBOUzPb_4s",
+  "startMs": 833470,
+  "endMs": 835090,
+  "date": "2026-09-17",
+  "label": "Dzień Dobry TVN",
+  "loreSlug": "dzien-dobry-tvn",
+  "file": "dzien-dobry-tvn-3.mp3"
+ },
+ {
+  "videoId": "fX8xsBilVJI",
+  "startMs": 120250,
+  "endMs": 121580,
+  "date": "2020-11-11",
+  "label": "Hotel Paradise",
+  "loreSlug": "hotel-paradise",
+  "file": "hotel-paradise-1.mp3"
+ },
+ {
+  "videoId": "Vau_CHRx84o",
+  "startMs": 797930,
+  "endMs": 799960,
+  "date": "2021-04-01",
+  "label": "Hotel Paradise",
+  "loreSlug": "hotel-paradise",
+  "file": "hotel-paradise-2.mp3"
+ },
+ {
+  "videoId": "NiYq4miIlLw",
+  "startMs": 689589,
+  "endMs": 690930,
+  "date": "2026-05-19",
+  "label": "Hotel Paradise",
+  "loreSlug": "hotel-paradise",
+  "file": "hotel-paradise-3.mp3"
+ },
+ {
+  "videoId": "1-GSyhyR7EY",
+  "startMs": 246210,
+  "endMs": 247600,
+  "date": "2019-09-13",
+  "label": "Gaz gaz gaz",
+  "loreSlug": "gaz-gaz-gaz",
+  "file": "gaz-gaz-gaz-1.mp3"
+ },
+ {
+  "videoId": "p1e76aX--0s",
+  "startMs": 87720,
+  "endMs": 88780,
+  "date": "2020-04-14",
+  "label": "Gaz gaz gaz",
+  "loreSlug": "gaz-gaz-gaz",
+  "file": "gaz-gaz-gaz-2.mp3"
+ },
+ {
+  "videoId": "MaAhvkgS_r0",
+  "startMs": 1459390,
+  "endMs": 1461050,
+  "date": "2026-08-05",
+  "label": "Gaz gaz gaz",
+  "loreSlug": "gaz-gaz-gaz",
+  "file": "gaz-gaz-gaz-3.mp3"
+ },
+ {
+  "videoId": "Am2L6DM5suE",
+  "startMs": 529730,
+  "endMs": 531749,
+  "date": "2019-08-12",
+  "label": "Zapytaj lekko stronniczych",
+  "loreSlug": "zapytaj-lekko-stronniczych",
+  "file": "zapytaj-lekko-stronniczych-1.mp3"
+ },
+ {
+  "videoId": "Ak-BXbykeFk",
+  "startMs": 56329,
+  "endMs": 59100,
+  "date": "2020-08-19",
+  "label": "Zapytaj lekko stronniczych",
+  "loreSlug": "zapytaj-lekko-stronniczych",
+  "file": "zapytaj-lekko-stronniczych-2.mp3"
+ },
+ {
+  "videoId": "_ykzRBY5lEc",
+  "startMs": 822350,
+  "endMs": 824330,
+  "date": "2026-10-05",
+  "label": "Zapytaj lekko stronniczych",
+  "loreSlug": "zapytaj-lekko-stronniczych",
+  "file": "zapytaj-lekko-stronniczych-3.mp3"
+ },
+ {
+  "videoId": "ugeFI8jM5T0",
+  "startMs": 669589,
+  "endMs": 672090,
+  "date": "2023-02-06",
+  "label": "Rączki jak z bursztynu",
+  "loreSlug": "raczki-jak-z-bursztynu",
+  "file": "raczki-jak-z-bursztynu-1.mp3"
+ },
+ {
+  "videoId": "ad5Hd9gQocc",
+  "startMs": 398110,
+  "endMs": 400410,
+  "date": "2024-04-18",
+  "label": "Rączki jak z bursztynu",
+  "loreSlug": "raczki-jak-z-bursztynu",
+  "file": "raczki-jak-z-bursztynu-2.mp3"
+ },
+ {
+  "videoId": "ltNcZntBW-I",
+  "startMs": 135069,
+  "endMs": 137330,
+  "date": "2026-11-04",
+  "label": "Rączki jak z bursztynu",
+  "loreSlug": "raczki-jak-z-bursztynu",
+  "file": "raczki-jak-z-bursztynu-3.mp3"
+ },
+ {
+  "videoId": "EyRSxSiqfi0",
+  "startMs": 463069,
+  "endMs": 464530,
+  "date": "2026-02-18",
+  "label": "Chłopa nie ma",
+  "loreSlug": "chlopa-nie-ma",
+  "file": "chlopa-nie-ma-1.mp3"
+ },
+ {
+  "videoId": "xW-LcprbPmE",
+  "startMs": 104469,
+  "endMs": 105730,
+  "date": "2026-03-20",
+  "label": "Chłopa nie ma",
+  "loreSlug": "chlopa-nie-ma",
+  "file": "chlopa-nie-ma-2.mp3"
+ },
+ {
+  "videoId": "TiA52Wox874",
+  "startMs": 847709,
+  "endMs": 848930,
+  "date": "2026-11-05",
+  "label": "Chłopa nie ma",
+  "loreSlug": "chlopa-nie-ma",
+  "file": "chlopa-nie-ma-3.mp3"
+ },
+ {
+  "videoId": "dGoSH6-eaZ8",
+  "startMs": 419030,
+  "endMs": 420390,
+  "date": "2021-08-20",
+  "label": "Alfa Romeo",
+  "loreSlug": "alfa-romeo-matiego",
+  "file": "alfa-romeo-matiego-1.mp3"
+ },
+ {
+  "videoId": "N77eUqmdYRI",
+  "startMs": 867589,
+  "endMs": 868770,
+  "date": "2026-01-02",
+  "label": "Alfa Romeo",
+  "loreSlug": "alfa-romeo-matiego",
+  "file": "alfa-romeo-matiego-2.mp3"
+ },
+ {
+  "videoId": "Sa50pPC8Ls4",
+  "startMs": 70869,
+  "endMs": 72050,
+  "date": "2026-11-17",
+  "label": "Alfa Romeo",
+  "loreSlug": "alfa-romeo-matiego",
+  "file": "alfa-romeo-matiego-3.mp3"
+ },
+ {
+  "videoId": "ebmdW2A_c-M",
+  "startMs": 121789,
+  "endMs": 125250,
+  "date": "2023-11-07",
+  "label": "Idziesz do piekła",
+  "loreSlug": "idziesz-do-piekla",
+  "file": "idziesz-do-piekla-1.mp3"
+ },
+ {
+  "videoId": "ApBtao4ZoCY",
+  "startMs": 519870,
+  "endMs": 521330,
+  "date": "2025-11-14",
+  "label": "Idziesz do piekła",
+  "loreSlug": "idziesz-do-piekla",
+  "file": "idziesz-do-piekla-2.mp3"
+ },
+ {
+  "videoId": "hQMnpNYA0r4",
+  "startMs": 541990,
+  "endMs": 543650,
+  "date": "2026-10-26",
+  "label": "Idziesz do piekła",
+  "loreSlug": "idziesz-do-piekla",
+  "file": "idziesz-do-piekla-3.mp3"
+ },
+ {
+  "videoId": "GGjzfGO17e4",
+  "startMs": 431550,
+  "endMs": 433570,
+  "date": "2025-02-07",
+  "label": "Zgadzam się z przedmówcą",
+  "loreSlug": "zgadzam-sie-z-przedmowca",
+  "file": "zgadzam-sie-z-przedmowca-1.mp3"
+ },
+ {
+  "videoId": "waO9YBWg57A",
+  "startMs": 1158510,
+  "endMs": 1160570,
+  "date": "2026-03-03",
+  "label": "Zgadzam się z przedmówcą",
+  "loreSlug": "zgadzam-sie-z-przedmowca",
+  "file": "zgadzam-sie-z-przedmowca-2.mp3"
+ },
+ {
+  "videoId": "guDZsTcubKg",
+  "startMs": 139470,
+  "endMs": 141530,
+  "date": "2026-10-30",
+  "label": "Zgadzam się z przedmówcą",
+  "loreSlug": "zgadzam-sie-z-przedmowca",
+  "file": "zgadzam-sie-z-przedmowca-3.mp3"
+ },
+ {
+  "videoId": "4UuFpgNfim4",
+  "startMs": 68270,
+  "endMs": 69530,
+  "date": "2012-09-05",
+  "label": "fakt na dziś",
+  "loreSlug": "random-fact-na-dzis",
+  "file": "random-fact-na-dzis-1.mp3"
+ },
+ {
+  "videoId": "wJz4ueQFpNQ",
+  "startMs": 75670,
+  "endMs": 76850,
+  "date": "2012-11-05",
+  "label": "fakt na dziś",
+  "loreSlug": "random-fact-na-dzis",
+  "file": "random-fact-na-dzis-2.mp3"
+ },
+ {
+  "videoId": "JPzi6FTVh_w",
+  "startMs": 36149,
+  "endMs": 38010,
+  "date": "2013-01-15",
+  "label": "fakt na dziś",
+  "loreSlug": "random-fact-na-dzis",
+  "file": "random-fact-na-dzis-3.mp3"
+ },
+ {
+  "videoId": "LHkSgSDjZ_Y",
+  "startMs": 808850,
+  "endMs": 810990,
+  "date": "2023-02-15",
+  "label": "10 kg karpia",
+  "loreSlug": "10-kg-karpia",
+  "file": "10-kg-karpia-1.mp3"
+ },
+ {
+  "videoId": "RhBFm46if8I",
+  "startMs": 197069,
+  "endMs": 199250,
+  "date": "2026-02-04",
+  "label": "10 kg karpia",
+  "loreSlug": "10-kg-karpia",
+  "file": "10-kg-karpia-2.mp3"
+ },
+ {
+  "videoId": "sB2nZPoyyx4",
+  "startMs": 795790,
+  "endMs": 797930,
+  "date": "2026-10-21",
+  "label": "10 kg karpia",
+  "loreSlug": "10-kg-karpia",
+  "file": "10-kg-karpia-3.mp3"
+ },
+ {
+  "videoId": "MvK8D6aimVY",
+  "startMs": 34469,
+  "endMs": 36170,
+  "date": "2011-10-17",
+  "label": "Zdjęcie poglądowe",
+  "loreSlug": "zdjecie-pogladowe",
+  "file": "zdjecie-pogladowe-1.mp3"
+ },
+ {
+  "videoId": "t0QR7zNXThc",
+  "startMs": 569920,
+  "endMs": 571829,
+  "date": "2021-11-04",
+  "label": "Zdjęcie poglądowe",
+  "loreSlug": "zdjecie-pogladowe",
+  "file": "zdjecie-pogladowe-2.mp3"
+ },
+ {
+  "videoId": "2JFeHsfjGbU",
+  "startMs": 437150,
+  "endMs": 438769,
+  "date": "2026-02-10",
+  "label": "Zdjęcie poglądowe",
+  "loreSlug": "zdjecie-pogladowe",
+  "file": "zdjecie-pogladowe-3.mp3"
+ },
+ {
+  "videoId": "4P54wbNMHys",
+  "startMs": 117799,
+  "endMs": 119650,
+  "date": "2019-12-30",
+  "label": "Nintendo Switch",
+  "loreSlug": "nintendo-switch",
+  "file": "nintendo-switch-1.mp3"
+ },
+ {
+  "videoId": "jCXSO_hrqyg",
+  "startMs": 621069,
+  "endMs": 622370,
+  "date": "2020-04-16",
+  "label": "Nintendo Switch",
+  "loreSlug": "nintendo-switch",
+  "file": "nintendo-switch-2.mp3"
+ },
+ {
+  "videoId": "kQhZvD89KGk",
+  "startMs": 138349,
+  "endMs": 139810,
+  "date": "2026-02-11",
+  "label": "Nintendo Switch",
+  "loreSlug": "nintendo-switch",
+  "file": "nintendo-switch-3.mp3"
+ },
+ {
+  "videoId": "dxhtMC7vQ5I",
+  "startMs": 126110,
+  "endMs": 128849,
+  "date": "2024-03-06",
+  "label": "Dziś sam jestem dziadkiem",
+  "loreSlug": "dzis-sam-jestem-dziadkiem",
+  "file": "dzis-sam-jestem-dziadkiem-1.mp3"
+ },
+ {
+  "videoId": "GivoWt_kK14",
+  "startMs": 302910,
+  "endMs": 305410,
+  "date": "2025-06-12",
+  "label": "Dziś sam jestem dziadkiem",
+  "loreSlug": "dzis-sam-jestem-dziadkiem",
+  "file": "dzis-sam-jestem-dziadkiem-2.mp3"
+ },
+ {
+  "videoId": "uF8Ps1ydfEc",
+  "startMs": 328830,
+  "endMs": 330610,
+  "date": "2026-10-13",
+  "label": "Dziś sam jestem dziadkiem",
+  "loreSlug": "dzis-sam-jestem-dziadkiem",
+  "file": "dzis-sam-jestem-dziadkiem-3.mp3"
+ },
+ {
+  "videoId": "dgsWTef7jq8",
+  "startMs": 670110,
+  "endMs": 672610,
+  "date": "2024-05-14",
+  "label": "Kocha nasz kraj Polskę",
+  "loreSlug": "kocha-nasz-kraj-polske",
+  "file": "kocha-nasz-kraj-polske-1.mp3"
+ },
+ {
+  "videoId": "engvI1Z-t1g",
+  "startMs": 4444949,
+  "endMs": 4447610,
+  "date": "2025-09-01",
+  "label": "Kocha nasz kraj Polskę",
+  "loreSlug": "kocha-nasz-kraj-polske",
+  "file": "kocha-nasz-kraj-polske-2.mp3"
+ },
+ {
+  "videoId": "vbDHUTlXT00",
+  "startMs": 599589,
+  "endMs": 602250,
+  "date": "2026-09-25",
+  "label": "Kocha nasz kraj Polskę",
+  "loreSlug": "kocha-nasz-kraj-polske",
+  "file": "kocha-nasz-kraj-polske-3.mp3"
+ },
+ {
+  "videoId": "Wf4KdN5pvn0",
+  "startMs": 429389,
+  "endMs": 430970,
+  "date": "2023-10-25",
+  "label": "Loro Piana",
+  "loreSlug": "loro-piana",
+  "file": "loro-piana-1.mp3"
+ },
+ {
+  "videoId": "jkRGmHCXgeM",
+  "startMs": 133550,
+  "endMs": 134969,
+  "date": "2024-03-25",
+  "label": "Loro Piana",
+  "loreSlug": "loro-piana",
+  "file": "loro-piana-2.mp3"
+ },
+ {
+  "videoId": "maFqapdB_2A",
+  "startMs": 692950,
+  "endMs": 694770,
+  "date": "2025-01-23",
+  "label": "Loro Piana",
+  "loreSlug": "loro-piana",
+  "file": "loro-piana-3.mp3"
+ },
+ {
+  "videoId": "Uh51IwOYEKo",
+  "startMs": 276550,
+  "endMs": 277700,
+  "date": "2019-11-27",
+  "label": "Sock it to me",
+  "loreSlug": "sock-it-to-me",
+  "file": "sock-it-to-me-1.mp3"
+ },
+ {
+  "videoId": "fX8xsBilVJI",
+  "startMs": 509360,
+  "endMs": 511260,
+  "date": "2020-11-11",
+  "label": "Sock it to me",
+  "loreSlug": "sock-it-to-me",
+  "file": "sock-it-to-me-2.mp3"
+ },
+ {
+  "videoId": "j5Ot-5Ngr2s",
+  "startMs": 902480,
+  "endMs": 904410,
+  "date": "2021-07-01",
+  "label": "Sock it to me",
+  "loreSlug": "sock-it-to-me",
+  "file": "sock-it-to-me-3.mp3"
+ },
+ {
+  "videoId": "kRL9zdQEQAs",
+  "startMs": 68790,
+  "endMs": 70450,
+  "date": "2011-04-18",
+  "label": "Koncert Życzeń",
+  "loreSlug": "koncert-zyczen-w-tv-trwam",
+  "file": "koncert-zyczen-w-tv-trwam-1.mp3"
+ },
+ {
+  "videoId": "Hak6-Iszf-E",
+  "startMs": 769949,
+  "endMs": 771970,
+  "date": "2025-11-13",
+  "label": "Koncert Życzeń",
+  "loreSlug": "koncert-zyczen-w-tv-trwam",
+  "file": "koncert-zyczen-w-tv-trwam-2.mp3"
+ },
+ {
+  "videoId": "weXNhfKTquY",
+  "startMs": 45270,
+  "endMs": 47289,
+  "date": "2026-10-14",
+  "label": "Koncert Życzeń",
+  "loreSlug": "koncert-zyczen-w-tv-trwam",
+  "file": "koncert-zyczen-w-tv-trwam-3.mp3"
+ },
+ {
+  "videoId": "VIDInl4NnS8",
+  "startMs": 486840,
+  "endMs": 488350,
+  "date": "2020-12-10",
+  "label": "Maciej Gądek",
+  "loreSlug": "maciej-gadek-krol-memow",
+  "file": "maciej-gadek-krol-memow-1.mp3"
+ },
+ {
+  "videoId": "x84DM8XtPuU",
+  "startMs": 733509,
+  "endMs": 734930,
+  "date": "2021-02-22",
+  "label": "Maciej Gądek",
+  "loreSlug": "maciej-gadek-krol-memow",
+  "file": "maciej-gadek-krol-memow-2.mp3"
+ },
+ {
+  "videoId": "nZ2MDWHeBj8",
+  "startMs": 671670,
+  "endMs": 673050,
+  "date": "2026-09-18",
+  "label": "Maciej Gądek",
+  "loreSlug": "maciej-gadek-krol-memow",
+  "file": "maciej-gadek-krol-memow-3.mp3"
+ },
+ {
+  "videoId": "v4T-BVBXVbU",
+  "startMs": 19270,
+  "endMs": 21870,
+  "date": "2019-08-16",
+  "label": "jeden rabin powie tak",
+  "loreSlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+  "file": "jeden-rabin-powie-tak-drugi-powie-nie-1.mp3"
+ },
+ {
+  "videoId": "M8U_8hkS5ZA",
+  "startMs": 327229,
+  "endMs": 329969,
+  "date": "2024-07-11",
+  "label": "jeden rabin powie tak",
+  "loreSlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+  "file": "jeden-rabin-powie-tak-drugi-powie-nie-2.mp3"
+ },
+ {
+  "videoId": "4or8a83cMtE",
+  "startMs": 785350,
+  "endMs": 788050,
+  "date": "2026-11-06",
+  "label": "jeden rabin powie tak",
+  "loreSlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+  "file": "jeden-rabin-powie-tak-drugi-powie-nie-3.mp3"
+ }
+]
