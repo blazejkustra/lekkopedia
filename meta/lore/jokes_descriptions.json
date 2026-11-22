@@ -3211,5 +3211,311 @@
   "commonPhrase": false,
   "private": false,
   "drop": false
+ },
+ "Wodek": {
+  "id": 0,
+  "name": "Wodek",
+  "description": "Błędna lub zniekształcona forma imienia Włodek (Włodek Markowicz), która pojawia się w transkrypcji i w zwrotach do niego. Dowody nie wskazują żadnego osobnego żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": true
+ },
+ "Proszę o film": {
+  "id": 7,
+  "name": "Proszę o film",
+  "description": "Formułka, którą prowadzący rzucają, gdy chcą puścić klip lub nagranie, na przykład po żarcie albo przed obejrzeniem materiału przesłanego przez widza.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Zobaczcie jaki ładny": {
+  "id": 17,
+  "name": "Zobaczcie jaki ładny",
+  "description": "Żartobliwy okrzyk przy pokazywaniu zdjęcia lub czegoś niezbyt ładnego, jakby było ładne. W 2026 padł po obejrzeniu zdjęcia Karola przysłanego mailem przez Marka.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Bochnia": {
+  "id": 19,
+  "name": "Bochnia",
+  "description": "Powracająca wzmianka o Bochni jako małym mieście, w którym ktoś się czegoś uczył lub o którym opowiada się anegdoty: nauka jazdy, złodziej telefonu, brak taksówek po 22:00, salony medycyny estetycznej.",
+  "origin": "W odcinku #97 z 2011 roku jeden z prowadzących mówi, że uczył się jeździć i zdawał egzamin na prawo jazdy w Bochni.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Kielce": {
+  "id": 21,
+  "name": "Kielce",
+  "description": "Kielce są żartobliwym przedmiotem docinków, m.in. przez żart o ulubionym majonezie (Helmans) oraz o wodociągach kieleckich i majonezie kieleckim.",
+  "origin": "W odcinku #214 z 2011 roku prowadzący cytują serial \"Moje miasto\" (\"Jestem z Kielc, mam w dupie Warszawę\"). Dowody nie mówią, czy to źródło żartu.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Włotek": {
+  "id": 29,
+  "name": "Włotek",
+  "description": "Żartobliwa, zniekształcona forma imienia Włodek, używana jako przezwisko, także w formie \"redaktor Włotek\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Trudno, co robić": {
+  "id": 30,
+  "name": "Trudno, co robić",
+  "description": "Rezygnacyjne wzruszenie ramion po stwierdzeniu czegoś, na co nie ma wpływu, np. po stwierdzeniu, że media nie przestaną kłamać albo po sporze o serial.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Lecisz, aniołku, dawaj": {
+  "id": 32,
+  "name": "Lecisz, aniołku, dawaj",
+  "description": "Zawołanie zachęcające do rozpoczęcia czegoś, w dowodach widoczne jako \"dawaj lecimy\" przy początku degustacji słodyczy z USA. Dowody nie pokazują pełnej formy żartu.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Wieliczka": {
+  "id": 36,
+  "name": "Wieliczka",
+  "description": "Żart o tym, że Włodek mieszka w Wieliczce, a nie w Krakowie, np. w odcinku o tym, że mieszkanie w Wieliczce ma być faktem, oraz przy rozmowie o godzinie wstawania w Wieliczce, a nie w Warszawie.",
+  "origin": "W odcinku #127 z 2011 roku Włodek żartobliwie opowiada o Czesławie Mozilu, który jest \"z Wieliczki\". Dowody nie mówią, skąd wzięło się mieszkanie Włodka w Wieliczce jako żart.",
+  "commonPhrase": false,
+  "private": true,
+  "drop": false
+ },
+ "Alfie": {
+  "id": 40,
+  "name": "Alfa",
+  "description": "Żarty o samochodach Alfa Romeo: mem o kontrolce w Alfie z mapy klasyków internetu, Mati, który ma kupić Alfę, oraz zdjęcie auta naprawianego trytytkami i logo Alfy Romeo.",
+  "origin": "W odcinku z 2021 roku prowadzący oglądają mapę klasyków internetu, na której jest kontrolka w Alfie.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Brawo, duże brawo": {
+  "id": 43,
+  "name": "Brawo, duże brawo",
+  "description": "Ironiczne lub żartobliwe oklaski wypowiadane na głos po czyimś sukcesie albo po przeżyciu czegoś niebezpiecznego, np. \"Cieszę się, że żyję, duże brawo\".",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Bogactwo, część główna": {
+  "id": 44,
+  "name": "Bogactwo, część główna",
+  "description": "Nawiązanie do filmiku o tym, jak Polacy bawią się i żyją na bogato. Później wtrącane jako komentarz przy luksusie, np. przy zegarku Jana Pawła II.",
+  "origin": "W odcinku #315 z 2012 roku prowadzący polecają link do filmiku \"Bogactwo część główna\", pokazującego, jak Polacy bawią się i żyją na bogato.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Janek Śpiewak": {
+  "id": 48,
+  "name": "Janek Śpiewak",
+  "description": "Prowadzący parodiują powitanie \"Cześć, tu Janek Śpiewak\" i powołują się na niego przy tematach mieszkaniowych. Włodek opowiadał też o oznaczeniu przez niego na Instagramie.",
+  "origin": "W odcinku 1644 z 2022 roku Włodek żartuje, że Janek Śpiewak zaraz mu powie, że PiS i PO zabetonowały rynek mieszkaniowy.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Bożenka": {
+  "id": 50,
+  "name": "Bożenka",
+  "description": "Pani Bożenka to żartobliwy typ plotkującej pani. Zwrot \"Bożenko, daj spokój\" kierują do siebie prowadzący, gdy ktoś zachowuje się jak ona. Pojawia się też Bożenka z Klanu.",
+  "origin": "W odcinku #154 z 2011 roku prowadzący parodiują rozmowę dwóch pań o Hugh Jackmanie, w której pada \"Bożenko\".",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Fiu, fiu, fiu, ekstra": {
+  "id": 51,
+  "name": "Fiu, fiu, fiu, ekstra",
+  "description": "Okrzyk lub wstawka dźwiękowa wyrażająca podziw, rzucana przy jedzeniu lub zachwycie, np. przy kluskach śląskich albo w aluzji do Roberta Makłowicza.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Nada na maksa": {
+  "id": 56,
+  "name": "Nada na maksa",
+  "description": "Wykrzyknik lub odpowiedź wyrażająca całkowity brak entuzjazmu i pogardę wobec omawianej rzeczy. W odcinku z 2026 padł jako opinia na pytanie „co o tym sądzimy”, z dopowiedzeniem „po prostu gardzę tym”.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Ach ten Włodek": {
+  "id": 62,
+  "name": "Ach ten Włodek",
+  "description": "Ironiczne westchnienie rzucane po tym, jak Włodek powie coś niemądrego lub niefortunnego. W odcinku z 2026 padło tuż po jego wypowiedzi o sprzedawanych herbatnikach Leibniz.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Jureczek": {
+  "id": 70,
+  "name": "Jureczek",
+  "description": "Jurek, współpracownik i montażysta z biura, któremu prowadzący poświęcają żarty. W 2011 dostał dedykowaną grupę na Facebooku, bo narzucał w biurze swoją muzykę, a później pojawia się jako postać żartów (np. „cała prawda o Jureczku”) i ktoś, kto kiedyś używał dawnego awatara z forów.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Daj pan spokój": {
+  "id": 71,
+  "name": "Daj pan spokój",
+  "description": "Zwrot z odgrywanych skeczów, w których dwaj starsi panowie spotykają się w przychodni i narzekają na dolegliwości. W 2013 skecz o hemoroidach otworzył odcinek, a później zwrot wraca jako wtrącenie w rozmowie.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #557 z 2013: krótki skecz w przychodni o hemoroidach na początku nagrania.",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Jak się żyje w mieście, wypadałoby wiele rzeczy wiedzieć": {
+  "id": 72,
+  "name": "Jak się żyje w mieście, wypadałoby wiele rzeczy wiedzieć",
+  "description": "Pouczający komentarz kierowany do kogoś, kto nie zna rzeczy powszechnie znanej. W 2022 padł po rozmowie o nazwach marek, które stały się rzeczownikami pospolitymi, a w 2026 jako uszczypliwość, gdy ktoś nie słyszał o „Rzeczpospolitej”.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Niestety, panie producencie": {
+  "id": 79,
+  "name": "Niestety, panie producencie",
+  "description": "Udawanie przepraszającego, urzędowego tonu przy odpowiedzi, która rozmówcy się nie spodoba. Używane jako puenta lub riposta, np. gdy ktoś musi przyznać rację niewygodnej tezie.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "A kto to przyszedł?": {
+  "id": 80,
+  "name": "A kto to przyszedł?",
+  "description": "Zaczepka z odgrywaną wymianą zdań: gdy ktoś zaczyna marudzić, pada „przyszedł Maruda”, potem „a kto to przyszedł?” i odpowiedź „ja”. Służy do żartobliwego wytknięcia komuś narzekania.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Sajonara": {
+  "id": 86,
+  "name": "Sajonara",
+  "description": "Pożegnanie na koniec odcinka, wymawiane z żartobliwą japońską nutą („sayonara”), często łączone z „do widzenia”. W 2026 pojawia się w wersji „Sajonara, kocham cię”.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Mati montuje ten odcinek": {
+  "id": 87,
+  "name": "Mati montuje ten odcinek",
+  "description": "Odwołanie do montażysty odcinka (imię bywa różne: Mati, Mateusz, Adam), z którym prowadzący żartobliwie się komunikują. Używane np. jako uwaga, że dzięki montażowi Włodek wypadnie mądrze, albo jako pretekst do wrzucenia żartu (np. o Alfie).",
+  "origin": "Pierwsze wystąpienie w odcinku LS 1620 z 2021: Włodek mówi, że cieszy się, bo „Adam montuje ten odcinek”, więc będzie wyglądał na super mądrego.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Niech żyje wolna Polska": {
+  "id": 94,
+  "name": "Niech żyje wolna Polska",
+  "description": "Patetyczna wstawka rzucana żartobliwie w środku rozmowy, w odcinkach z 2026 w wersji „niech żyje wolna Polska przed komuną”. Nie jest związana z konkretnym tematem.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Szkoda szczepić ryja": {
+  "id": 95,
+  "name": "Szkoda strzępić ryja",
+  "description": "Potoczne „szkoda strzępić języka” w ostrzejszej wersji, rzucane jako zdanie ucinające temat, który nie jest wart dyskusji. Pada przy komentowaniu spraw, którymi prowadzący się nie interesowali, albo działań, które uznają za bezsensowne.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Nie zaprzeczam, nie potwierdzam": {
+  "id": 101,
+  "name": "Nie zaprzeczam, nie potwierdzam",
+  "description": "Wymijająca, żartobliwa odpowiedź na pytanie, na które prowadzący nie chcą odpowiadać wprost. Używana np. przy pytaniu o szybką jazdę samochodem czy porównaniu z osiągnięciami gołębia.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "YouTube w YouTube": {
+  "id": 102,
+  "name": "YouTube w YouTube",
+  "description": "Żart o radzie, by cokolwiek znaleźć, wpisując to w wyszukiwarkę YouTube (w skrajnej wersji samo „YouTube” w YouTube). Pada jako lekceważąca odpowiedź na pytanie o nagranie lub zdarzenie.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Limanowa": {
+  "id": 127,
+  "name": "Limanowa",
+  "description": "Limanowa jako miasto, w którym dzieją się dziwne rzeczy, i miejsce urodzenia jednego z prowadzących. Wraca w historiach o słupie na środku drogi, kierowcy z rurami PCV dostającym mandat oraz góralskiej imprezie z maila.",
+  "origin": "Pierwsze wystąpienie w odcinku LS #26 z 2011: wspominają Limanową, gdzie stoi słup na środku drogi.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Już widzę, że nudne": {
+  "id": 128,
+  "name": "Już widzę, że nudne",
+  "description": "Ironiczny komentarz po zapowiedzi tematu, przewidujący, że będzie nudny, często zanim okaże się inaczej. W 2026 padł też w wersji „pomyślałem, widzę, że nudne, ale teraz jest ciekawe”.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": false
+ },
+ "Skąd, że znowu": {
+  "id": 129,
+  "name": "Skąd, że znowu",
+  "description": "Dowody nie pokazują powracającego żartu. Pierwsze wystąpienie to najpewniej błąd rozpoznawania mowy w wątku o serialu \"Suits\", a drugie to zwykłe zdanie w rozmowie o fake newsach.",
+  "origin": "nie wiadomo",
+  "commonPhrase": true,
+  "private": false,
+  "drop": true
+ },
+ "Paweł Jumper": {
+  "id": 161,
+  "name": "Paweł Jumper",
+  "description": "Bohater głośnego internetowego nagrania ze skokiem, do którego prowadzący wracają jako do elementu kanonu polskiego internetu. Omawiali zremasterowaną wersję w wyższej rozdzielczości, żartobliwą interpretację skoku jako wiersza o pokorze i porażce oraz ukraiński odpowiednik wideo.",
+  "origin": "Najstarsze wystąpienie w dowodach to odcinek #1233 z 2020 roku, w którym omawiają zremasterowane nagranie (1440p, większa płynność). Skąd pochodzi samo wideo, dowody nie mówią.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Mariusz z Brighton": {
+  "id": 221,
+  "name": "Mariusz z Brighton",
+  "description": "Mem o stereotypowym telefonie widza do kanału Zero, który prowadzący tłumaczą w odcinkach. Spierają się przy tym, czy wyśmiewanie takich widzów jest uzasadnione.",
+  "origin": "nie wiadomo",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
+ },
+ "Karopaciorek": {
+  "id": 240,
+  "name": "Karopaciorek",
+  "description": "Żartobliwa zbitka imienia i nazwiska Karola Paciorka, używana jako przezwisko. Karol określa się jako \"oryginalny Karopaciorek\", w odróżnieniu od zmienników, którzy prowadzą odcinki zamiast nich.",
+  "origin": "W odcinku LS #150 z 2011 roku Karol jako \"oryginalny Karopaciorek\" odcina się od tego, co mówią zmiennicy w piątkowych odcinkach.",
+  "commonPhrase": false,
+  "private": false,
+  "drop": false
  }
 }

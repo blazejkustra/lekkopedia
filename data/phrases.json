@@ -294,6 +294,31 @@
   "rank": 6
  },
  {
+  "slug": "prosze-o-film",
+  "phrase": "Proszę o film",
+  "count": 87,
+  "episodeCount": 83,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 21
+   },
+   {
+    "year": 2024,
+    "count": 27
+   },
+   {
+    "year": 2025,
+    "count": 19
+   },
+   {
+    "year": 2026,
+    "count": 20
+   }
+  ],
+  "rank": 7
+ },
+ {
   "slug": "radek-kotarski",
   "phrase": "Radek Kotarski",
   "count": 76,
@@ -344,7 +369,7 @@
     "count": 6
    }
   ],
-  "rank": 7
+  "rank": 8
  },
  {
   "slug": "dzien-dobry-tvn",
@@ -401,7 +426,7 @@
     "count": 7
    }
   ],
-  "rank": 8
+  "rank": 9
  },
  {
   "slug": "remigiusz-mroz",
@@ -432,43 +457,6 @@
    {
     "year": 2026,
     "count": 5
-   }
-  ],
-  "rank": 9
- },
- {
-  "slug": "rafal-trzaskowski",
-  "phrase": "Rafał Trzaskowski",
-  "count": 39,
-  "episodeCount": 31,
-  "byYear": [
-   {
-    "year": 2020,
-    "count": 4
-   },
-   {
-    "year": 2021,
-    "count": 2
-   },
-   {
-    "year": 2022,
-    "count": 2
-   },
-   {
-    "year": 2023,
-    "count": 2
-   },
-   {
-    "year": 2024,
-    "count": 10
-   },
-   {
-    "year": 2025,
-    "count": 15
-   },
-   {
-    "year": 2026,
-    "count": 4
    }
   ],
   "rank": 10
@@ -503,26 +491,50 @@
   "rank": 11
  },
  {
-  "slug": "gaz-gaz-gaz",
-  "phrase": "Gaz gaz gaz",
-  "count": 36,
-  "episodeCount": 13,
+  "slug": "bochnia",
+  "phrase": "w Bochni",
+  "count": 32,
+  "episodeCount": 28,
   "byYear": [
    {
-    "year": 2019,
-    "count": 10
+    "year": 2011,
+    "count": 2
    },
    {
-    "year": 2020,
-    "count": 18
+    "year": 2012,
+    "count": 3
+   },
+   {
+    "year": 2013,
+    "count": 1
+   },
+   {
+    "year": 2014,
+    "count": 4
+   },
+   {
+    "year": 2019,
+    "count": 1
    },
    {
     "year": 2021,
+    "count": 4
+   },
+   {
+    "year": 2022,
     "count": 5
    },
    {
+    "year": 2024,
+    "count": 7
+   },
+   {
+    "year": 2025,
+    "count": 4
+   },
+   {
     "year": 2026,
-    "count": 3
+    "count": 1
    }
   ],
   "rank": 12
@@ -569,6 +581,31 @@
   "rank": 13
  },
  {
+  "slug": "lecisz-aniolku-dawaj",
+  "phrase": "Lecisz, aniołku, dawaj",
+  "count": 32,
+  "episodeCount": 30,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 3
+   },
+   {
+    "year": 2024,
+    "count": 10
+   },
+   {
+    "year": 2025,
+    "count": 8
+   },
+   {
+    "year": 2026,
+    "count": 11
+   }
+  ],
+  "rank": 14
+ },
+ {
   "slug": "raczki-jak-z-bursztynu",
   "phrase": "Rączki jak z bursztynu",
   "count": 30,
@@ -591,7 +628,7 @@
     "count": 7
    }
   ],
-  "rank": 14
+  "rank": 15
  },
  {
   "slug": "chlopa-nie-ma",
@@ -604,7 +641,7 @@
     "count": 29
    }
   ],
-  "rank": 15
+  "rank": 16
  },
  {
   "slug": "alfa-romeo-matiego",
@@ -629,7 +666,36 @@
     "count": 16
    }
   ],
-  "rank": 16
+  "rank": 17
+ },
+ {
+  "slug": "bogactwo-czesc-glowna",
+  "phrase": "Bogactwo, część główna",
+  "count": 29,
+  "episodeCount": 29,
+  "byYear": [
+   {
+    "year": 2012,
+    "count": 1
+   },
+   {
+    "year": 2023,
+    "count": 2
+   },
+   {
+    "year": 2024,
+    "count": 14
+   },
+   {
+    "year": 2025,
+    "count": 4
+   },
+   {
+    "year": 2026,
+    "count": 8
+   }
+  ],
+  "rank": 18
  },
  {
   "slug": "idziesz-do-piekla",
@@ -654,7 +720,7 @@
     "count": 11
    }
   ],
-  "rank": 17
+  "rank": 19
  },
  {
   "slug": "zgadzam-sie-z-przedmowca",
@@ -671,7 +737,7 @@
     "count": 17
    }
   ],
-  "rank": 18
+  "rank": 20
  },
  {
   "slug": "maklowicz",
@@ -708,7 +774,28 @@
     "count": 4
    }
   ],
-  "rank": 19
+  "rank": 21
+ },
+ {
+  "slug": "janek-spiewak",
+  "phrase": "Janek Śpiewak",
+  "count": 26,
+  "episodeCount": 20,
+  "byYear": [
+   {
+    "year": 2024,
+    "count": 16
+   },
+   {
+    "year": 2025,
+    "count": 5
+   },
+   {
+    "year": 2026,
+    "count": 5
+   }
+  ],
+  "rank": 22
  },
  {
   "slug": "random-fact-na-dzis",
@@ -725,7 +812,7 @@
     "count": 2
    }
   ],
-  "rank": 20
+  "rank": 23
  },
  {
   "slug": "10-kg-karpia",
@@ -746,7 +833,7 @@
     "count": 14
    }
   ],
-  "rank": 21
+  "rank": 24
  },
  {
   "slug": "zdjecie-pogladowe",
@@ -795,7 +882,7 @@
     "count": 1
    }
   ],
-  "rank": 22
+  "rank": 25
  },
  {
   "slug": "nintendo-switch",
@@ -824,7 +911,7 @@
     "count": 1
    }
   ],
-  "rank": 23
+  "rank": 26
  },
  {
   "slug": "dzis-sam-jestem-dziadkiem",
@@ -845,7 +932,7 @@
     "count": 10
    }
   ],
-  "rank": 24
+  "rank": 27
  },
  {
   "slug": "kocha-nasz-kraj-polske",
@@ -866,28 +953,28 @@
     "count": 3
    }
   ],
-  "rank": 25
+  "rank": 28
  },
  {
-  "slug": "loro-piana",
-  "phrase": "Loro Piana",
+  "slug": "niestety-panie-producencie",
+  "phrase": "Niestety, panie producencie",
   "count": 20,
-  "episodeCount": 11,
+  "episodeCount": 20,
   "byYear": [
    {
-    "year": 2023,
-    "count": 5
-   },
-   {
     "year": 2024,
-    "count": 9
+    "count": 8
    },
    {
     "year": 2025,
-    "count": 6
+    "count": 3
+   },
+   {
+    "year": 2026,
+    "count": 9
    }
   ],
-  "rank": 26
+  "rank": 29
  },
  {
   "slug": "sock-it-to-me",
@@ -906,85 +993,6 @@
    {
     "year": 2021,
     "count": 8
-   }
-  ],
-  "rank": 27
- },
- {
-  "slug": "koncert-zyczen-w-tv-trwam",
-  "phrase": "Koncert Życzeń",
-  "count": 18,
-  "episodeCount": 15,
-  "byYear": [
-   {
-    "year": 2011,
-    "count": 2
-   },
-   {
-    "year": 2023,
-    "count": 3
-   },
-   {
-    "year": 2025,
-    "count": 6
-   },
-   {
-    "year": 2026,
-    "count": 7
-   }
-  ],
-  "rank": 28
- },
- {
-  "slug": "maciej-gadek-krol-memow",
-  "phrase": "Maciej Gądek",
-  "count": 18,
-  "episodeCount": 8,
-  "byYear": [
-   {
-    "year": 2020,
-    "count": 1
-   },
-   {
-    "year": 2021,
-    "count": 12
-   },
-   {
-    "year": 2023,
-    "count": 2
-   },
-   {
-    "year": 2026,
-    "count": 3
-   }
-  ],
-  "rank": 29
- },
- {
-  "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
-  "phrase": "jeden rabin powie tak",
-  "count": 16,
-  "episodeCount": 15,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2022,
-    "count": 1
-   },
-   {
-    "year": 2024,
-    "count": 7
-   },
-   {
-    "year": 2025,
-    "count": 4
-   },
-   {
-    "year": 2026,
-    "count": 3
    }
   ],
   "rank": 30

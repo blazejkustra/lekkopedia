@@ -1,0 +1,539 @@
+[
+ {
+  "name": "Bożenka",
+  "aliases": [
+   "Bożenko",
+   "Bożenka",
+   "Bożenki",
+   "Bożenko, daj spokój"
+  ],
+  "why": "Prowadzący zwracają się tak do wyimaginowanej Bożenki w scenkach i powiedzonku „Bożenko, daj spokój”, jak w stylizacji na rozmowę starszych pań.",
+  "trust": true
+ },
+ {
+  "name": "Moniczka",
+  "aliases": [
+   "Moniczka",
+   "Moniczki",
+   "Moniczce",
+   "Monika"
+  ],
+  "why": "Stała, rzadko widoczna postać z otoczenia prowadzących, o której żałują, że nie ma jej w studiu, i której nazwisko pada wśród pozdrowień dla całej ekipy.",
+  "trust": true
+ },
+ {
+  "name": "Pani Kasia",
+  "aliases": [
+   "Kasiu",
+   "pani Kasiu",
+   "pani Kasia",
+   "Kasi"
+  ],
+  "why": "Powracający gag z zwracaniem się do pani Kasi, m.in. prośbą, by wyszła z łóżka prowadzącego.",
+  "trust": true
+ },
+ {
+  "name": "Radek Kotarski",
+  "aliases": [
+   "Radku",
+   "Radek",
+   "Radka",
+   "Radosław Kotarski"
+  ],
+  "why": "Stały bohater i gość programu (Radosław Kotarski), do którego wracają m.in. żarty o jego weselu i o tym, że „jak zawsze dowiózł obietnicę”.",
+  "trust": true
+ },
+ {
+  "name": "Alfie",
+  "aliases": [
+   "Alfie",
+   "Alfie",
+   "o Alfie"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Włotek",
+  "aliases": [
+   "Włotek",
+   "Włotku",
+   "Włotka",
+   "redaktor Włotek"
+  ],
+  "why": "Przekręcone przezwisko Włodka, którym zwracają się do niego prowadzący i widzowie piszący maile.",
+  "trust": true
+ },
+ {
+  "name": "Mogę kupić za to 10 kg karpia",
+  "aliases": [
+   "Mogam kupić za to 10 kg karpia",
+   "Mogę kupić za to 10 kg karpia",
+   "10 kg karpia",
+   "kilo karpia"
+  ],
+  "why": "Powtarzana riposta na wzmianki o dużych kwotach, przeliczająca je na to, ile karpia dałoby się za nie kupić.",
+  "trust": true
+ },
+ {
+  "name": "Maciek Gądek",
+  "aliases": [
+   "Maciek Gądek",
+   "Maciej Gądek",
+   "Maćku Gątku",
+   "Maćka Gądka"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Jureczek",
+  "aliases": [
+   "Jureczek",
+   "Jureczku",
+   "Jureczka",
+   "Jureczkowi"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Wodek",
+  "aliases": [
+   "Wodek",
+   "Wodkowi",
+   "Wodka",
+   "pan Wodek",
+   "Wókowi"
+  ],
+  "why": "Zdrobniałe przezwisko Włodka Markowicza, którym posługują się w żartach, np. \"panu Wodkowi z wiadomych przyczyn\".",
+  "trust": true
+ },
+ {
+  "name": "Karopaciorek",
+  "aliases": [
+   "Karopaciorek",
+   "Karopaciorka",
+   "Karopaciorkowi",
+   "oryginalny Karopaciorek"
+  ],
+  "why": "Żartobliwe przezwisko Karola Paciorka, używane też jako kwestia w powtarzanym motywie z nocną ulicą.",
+  "trust": true
+ },
+ {
+  "name": "Remigiusz Mróz",
+  "aliases": [
+   "Remigiusz Mróz",
+   "Remigiusza Mroza",
+   "Remigiusza",
+   "Mroza",
+   "Remigiuszu"
+  ],
+  "why": "Pisarz, z którego prowadzący regularnie się nabijają, m.in. wyobrażają sobie scenę erotyczną z jego powieści i schody z jego książkami.",
+  "trust": true
+ },
+ {
+  "name": "Wieliczka",
+  "aliases": [
+   "Wieliczka",
+   "Wieliczce",
+   "Wieliczki",
+   "z Wieliczki",
+   "w Wieliczce"
+  ],
+  "why": "Karol żartuje, że Włodek mieszka w Wieliczce i nie przyznaje się do Krakowa.",
+  "trust": true
+ },
+ {
+  "name": "Ropczyce",
+  "aliases": [
+   "Ropczyce",
+   "Ropczycach",
+   "Rczyca",
+   "Rczycach",
+   "w Ropczycach"
+  ],
+  "why": "Małe miasteczko, z którego prowadzący się nabijają jako z typowej prowincji, do której nikt nie przyjeżdża.",
+  "trust": true
+ },
+ {
+  "name": "Bochnia",
+  "aliases": [
+   "Bochnia",
+   "Bochni",
+   "Bochnię",
+   "w Bochni"
+  ],
+  "why": "Wraca w żartach o małych miasteczkach, do których nikt nie przyjeżdża, np. razem z Ropczycami, Limanową i Dębicą.",
+  "trust": true
+ },
+ {
+  "name": "Dębica",
+  "aliases": [
+   "Dębica",
+   "Dębicy",
+   "Dębicę",
+   "w Dębicy"
+  ],
+  "why": "Małe miasto wracające w żartach o prowincji (np. 10 miejsc na botoks), obok Ropczyc i Bochni.",
+  "trust": true
+ },
+ {
+  "name": "Sajonara",
+  "aliases": [
+   "Sajonara",
+   "Sjoara",
+   "Sajonara kocham cię",
+   "Do widzenia, Sajonara"
+  ],
+  "why": "Stałe, żartobliwe pożegnanie na końcu odcinka, wypowiadane razem z \"kocham cię\".",
+  "trust": true
+ },
+ {
+  "name": "Janek Śpiewak",
+  "aliases": [
+   "Janek Śpiewak",
+   "Janka Śpiewaka",
+   "Jankiem Śpiewakiem",
+   "Janek Śpiewak się nie cieszy"
+  ],
+  "why": "Wraca jako gag, np. że Janek Śpiewak się w ogóle mało cieszy, albo jako puenta w stylu \"dać Janka Śpiewaka\".",
+  "trust": true
+ },
+ {
+  "name": "Mariusz z Brighton",
+  "aliases": [
+   "Mariusz z Brighton",
+   "Mariusz Brighton",
+   "Brighton"
+  ],
+  "why": "Mem o przeciętnym widzu przedstawiającym się \"Mariusz z Brighton\", który prowadzący powtarzają jako żart.",
+  "trust": true
+ },
+ {
+  "name": "Paweł Jumper",
+  "aliases": [
+   "Paweł Jumper",
+   "Pawła Jumpera",
+   "Pawłem Jumperem",
+   "Jumper"
+  ],
+  "why": "Stała postać, o której prowadzący żartują, że skacze i ma swoje ukraińskie odpowiedniki; szczegóły żartu nie wynikają jasno z przykładów.",
+  "trust": true
+ },
+ {
+  "name": "Limanowa",
+  "aliases": [
+   "Limanowa",
+   "Limanowej",
+   "Limanową",
+   "Limanowie",
+   "z Limanowej"
+  ],
+  "why": "Małe miasteczko, w którym urodził się Karol i z którego prowadzący się nabijają (słup na środku drogi, miasto, do którego nikt nie przyjeżdża).",
+  "trust": true
+ },
+ {
+  "name": "Kielce",
+  "aliases": [
+   "Kielce",
+   "Kielcach",
+   "Kielc",
+   "kieleckie"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Trudne się wylosowało",
+  "aliases": [
+   "trudne się wylosowało",
+   "trudne, trudne się wylosowało",
+   "oj, trudne się wylosowało",
+   "trudne się wylosowało też"
+  ],
+  "why": "Stała riposta, którą prowadzący rzucają, gdy dostają niewygodne lub trudne pytanie albo zadanie, jakby wylosowali je w grze.",
+  "trust": true
+ },
+ {
+  "name": "Trudno, co robić",
+  "aliases": [
+   "trudno, co robić",
+   "trudno co robić",
+   "no trudno, co robić"
+  ],
+  "why": "Powtarzane z rezygnacją powiedzonko na koniec kłopotliwej sytuacji lub złej wiadomości.",
+  "trust": true
+ },
+ {
+  "name": "Lecisz, aniołku, dawaj",
+  "aliases": [
+   "lecisz aniołku, dawaj",
+   "lecisz aniołku dawaj",
+   "dawaj, lecisz aniołku",
+   "dawaj lecimy"
+  ],
+  "why": "Stałe powiedzonko, którym prowadzący zachęcają się nawzajem do rozpoczęcia kolejnego punktu lub pytania.",
+  "trust": true
+ },
+ {
+  "name": "Prosiłbym szybciej, bo mamy mało czasu na program",
+  "aliases": [
+   "prosiłbym szybciej",
+   "prosiłbym szybciej, bo mamy mało czasu na program",
+   "mamy mało czasu na program",
+   "szybciej, bo mamy mało czasu"
+  ],
+  "why": "Gag, w którym ktoś ponagla rozmowę słowami o braku czasu na program, często w środku długiej dygresji.",
+  "trust": true
+ },
+ {
+  "name": "Troszeczkę wolniej, jeszcze raz",
+  "aliases": [
+   "troszeczkę wolniej",
+   "troszeczkę wolniej, jeszcze raz",
+   "wolniej, jeszcze raz",
+   "wytłumacz mi tę konfigurację"
+  ],
+  "why": "Powracająca prośba o powolne, powtórne wyjaśnienie czegoś skomplikowanego, zwykle w formule „troszeczkę wolniej, jeszcze raz wytłumacz mi”.",
+  "trust": true
+ },
+ {
+  "name": "Proszę o film",
+  "aliases": [
+   "proszę o film",
+   "poproszę o film",
+   "proszę o film."
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Mega fajna rzecz",
+  "aliases": [
+   "mega fajna rzecz",
+   "mega fajna",
+   "to jest mega fajna rzecz"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Zobaczcie jaki ładny",
+  "aliases": [
+   "zobaczcie jaki ładny",
+   "zobaczcie jaki ładna",
+   "zobaczcie, jaki ładny",
+   "jaki ładny"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Brawo, duże brawo",
+  "aliases": [
+   "brawo duże brawo",
+   "brawo, duże brawo",
+   "duże brawo"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Niestety, panie producencie",
+  "aliases": [
+   "niestety panie producencie",
+   "niestety, panie producencie",
+   "panie producencie"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Bogactwo, część główna",
+  "aliases": [
+   "bogactwo część główna",
+   "bogactwo, część główna",
+   "bogactwo część główną"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "A kto to przyszedł?",
+  "aliases": [
+   "a kto to przyszedł",
+   "kto to przyszedł",
+   "przyszedł Maruda",
+   "kto to przyszedł?"
+  ],
+  "why": "Pytanie padające, gdy ktoś się pojawia lub wtrąca, a w jednym z przykładów odpowiedzią jest \"Przyszedł Maruda\".",
+  "trust": true
+ },
+ {
+  "name": "Fiu, fiu, fiu, ekstra",
+  "aliases": [
+   "fiu fiu fiu",
+   "fiu fiu ekstra",
+   "fiu, fiu, fiu",
+   "fiu, fiu, fiu, ekstra"
+  ],
+  "why": "Okrzyk uznania lub ironicznego podziwu przy oglądaniu czegoś, np. jedzenia czy zdjęć.",
+  "trust": true
+ },
+ {
+  "name": "Nie zaprzeczam, nie potwierdzam",
+  "aliases": [
+   "nie zaprzeczam nie potwierdzam",
+   "nie zaprzeczam, nie potwierdzam",
+   "nie zaprzeczam. nie potwierdzam"
+  ],
+  "why": "Wymijająca odpowiedź na pytania i docinki, np. gdy ktoś sugeruje coś o prowadzących.",
+  "trust": true
+ },
+ {
+  "name": "Niech żyje wolna Polska",
+  "aliases": [
+   "niech żyje wolna Polska",
+   "żyje wolna Polska",
+   "niech żyje wolna Polska przed komuną",
+   "nie żyje Wolna Polska"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Mati montuje ten odcinek",
+  "aliases": [
+   "Mati montuje ten odcinek",
+   "Mateusz montuje ten odcinek",
+   "montuje ten odcinek",
+   "Adam montuje ten odcinek"
+  ],
+  "why": "Prowadzący zwracają się do montażysty w trakcie nagrania i żartują, że to on będzie widział lub wytnie to, co mówią.",
+  "trust": true
+ },
+ {
+  "name": "Tak średnio bym powiedział",
+  "aliases": [
+   "tak średnio bym powiedział",
+   "no tak średnio bym powiedział",
+   "tak średnio"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Szok, rozpacz, niedowierzanie",
+  "aliases": [
+   "szok, rozpacz, niedowierzanie",
+   "szok rozpacz niedowierzanie",
+   "szok, rozpacz i niedowierzanie"
+  ],
+  "why": "Stałe powiedzonko rzucane jako dramatyczna reakcja na absurdalne lub żenujące wiadomości.",
+  "trust": true
+ },
+ {
+  "name": "Już widzę, że nudne",
+  "aliases": [
+   "już widzę, że nudne",
+   "widzę, że nudne",
+   "już widzę że nudne"
+  ],
+  "why": "Powracający gag: ironiczny komentarz rzucany, gdy temat zapowiada się na nudny, po czym następuje sarkastyczne „Wow, ale ciekawe”.",
+  "trust": true
+ },
+ {
+  "name": "Szkoda szczepić ryja",
+  "aliases": [
+   "szkoda szczepić ryja",
+   "szkoda szczępić ryja",
+   "szkoda szczepić"
+  ],
+  "why": "Cytat z Wojciecha Cejrowskiego, który prowadzący wielokrotnie przywołują jako powiedzonko.",
+  "trust": true
+ },
+ {
+  "name": "Ach ten Włodek",
+  "aliases": [
+   "ach ten Włodek",
+   "ach, ten Włodek",
+   "ten Włodek"
+  ],
+  "why": "Powracająca kwestia komentująca Włodka, gdy robi lub mówi coś w swoim stylu.",
+  "trust": true
+ },
+ {
+  "name": "Daj pan spokój",
+  "aliases": [
+   "daj pan spokój",
+   "panie daj pan spokój",
+   "panie, daj pan spokój",
+   "panie daj pan"
+  ],
+  "why": "Stałe powiedzonko, którym prowadzący przerywają sobie nawzajem lub komentują absurdy.",
+  "trust": true
+ },
+ {
+  "name": "Bożenko, daj spokój",
+  "aliases": [
+   "Bożenko, daj spokój",
+   "Bożenko daj spokój",
+   "Bożenka daj spokój"
+  ],
+  "why": "Powracający gag z zaczepnym zwrotem do wymyślonej „Bożenki”, nie wiadomo dokładnie skąd pochodzi.",
+  "trust": true
+ },
+ {
+  "name": "Nada na maksa",
+  "aliases": [
+   "nada na maksa",
+   "nada na maxa",
+   "nada"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Jak się żyje w mieście, wypadałoby wiele rzeczy wiedzieć",
+  "aliases": [
+   "jak się żyje w mieście",
+   "w mieście wypadałoby wiele rzeczy wiedzieć",
+   "wypadałoby wiele rzeczy wiedzieć"
+  ],
+  "why": "Powtarzany cytat, który prowadzący wrzucają do rozmowy jako żartobliwą frazę.",
+  "trust": true
+ },
+ {
+  "name": "Skąd, że znowu",
+  "aliases": [
+   "skąd, że znowu",
+   "skąd że znowu",
+   "a skąd że znowu"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "YouTube w YouTube",
+  "aliases": [
+   "YouTube w YouTube",
+   "wpisz w YouTube",
+   "wpisz YouTube w YouTube",
+   "w YouTube wpisz"
+  ],
+  "why": "nie wiadomo",
+  "trust": true
+ },
+ {
+  "name": "Grupa na Facebooku na dziś",
+  "aliases": [
+   "grupa na Facebooku",
+   "grupę na Facebooku",
+   "grupa na Facebooku na dziś",
+   "polecamy grupę na Facebooku"
+  ],
+  "why": "Stała rubryka z wczesnych odcinków, w której prowadzący polecają jakąś absurdalną grupę na Facebooku.",
+  "trust": true
+ }
+]

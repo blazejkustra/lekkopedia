@@ -50,6 +50,8 @@ def lore_entries(lore_dir, kind, overrides):
         occurrences = entry["occurrences"]
         count = entry["count"]
         common = bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
+        if common and entry.get("seed"):
+            continue
         if common:
             occurrences = [o for o in occurrences if o["source"] == "outline"]
             count = len(occurrences)

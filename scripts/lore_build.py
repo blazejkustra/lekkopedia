@@ -6,7 +6,7 @@ from archive_index import Archive, fold
 
 GENERIC_FACTOR = 3
 GENERIC_SLACK = 20
-EVIDENCE_OCCURRENCES = 2
+EVIDENCE_OCCURRENCES = 4
 
 
 def outline_episodes(entry, candidates):
@@ -17,14 +17,33 @@ def outline_episodes(entry, candidates):
     return texts
 
 
+def outline_texts(outline):
+    topics = [f"{topic['title']}: {topic.get('summary_1_sentence', '')}" for topic in outline["topics"]]
+    return [*outline["running_jokes"], *topics, outline["summary"]]
+
+
 def seed_outline_episodes(archive, entry):
     needles = [fold(alias) for alias in [entry["name"], *entry["aliases"]]]
     texts = {}
     for video_id, outline in archive.outlines.items():
-        for joke in outline["running_jokes"]:
-            if any(needle in fold(joke) for needle in needles):
-                texts.setdefault(video_id, joke)
+        match = next((text for text in outline_texts(outline) if any(needle in fold(text) for needle in needles)), None)
+        if match:
+            texts[video_id] = match[:300]
     return texts
+
+
+def entry_terms(entry):
+    return {fold(term).strip() for term in [entry["name"], *entry["aliases"]] if len(fold(term).strip()) >= 4}
+
+
+def new_seeds(seeds, entries):
+    known = set().union(*(entry_terms(entry) for entry in entries))
+    fresh = []
+    for seed in seeds:
+        if fold(seed["name"]).strip() not in known and not entry_terms(seed) & known:
+            fresh.append(seed)
+            known |= entry_terms(seed)
+    return fresh
 
 
 def is_specific(hits, outline_count):
@@ -47,7 +66,7 @@ def build_occurrences(archive, entry, candidates):
     occurrences = {}
     mentions = 0
     for alias, hits in hits_by_alias.items():
-        expand = is_specific(hits, len(from_outlines))
+        expand = entry.get("trust", False) or is_specific(hits, len(from_outlines))
         for video_id, segments in hits.items():
             if video_id not in from_outlines and not expand:
                 continue
@@ -78,9 +97,16 @@ def topic_occurrences(entry, candidates):
     return list(first_by_episode.values()), count
 
 
+def evidence_picks(occurrences):
+    outline_notes = [o for o in occurrences if o.get("source") == "outline"]
+    picks = [occurrences[0], *outline_notes[:2], occurrences[-1]]
+    unique = list({id(o): o for o in picks}.values())
+    return unique[:EVIDENCE_OCCURRENCES]
+
+
 def evidence(archive, occurrences):
     lines = []
-    for occurrence in occurrences[:EVIDENCE_OCCURRENCES]:
+    for occurrence in evidence_picks(occurrences):
         video_id = occurrence["videoId"]
         topic = archive.topic_at(video_id, occurrence["startSeconds"])
         lines.append({
@@ -108,7 +134,9 @@ def main():
     candidates = json.loads((lore_dir / f"{mode}_candidates.json").read_text(encoding="utf-8"))
     entries = json.loads((lore_dir / f"{mode}_entries.json").read_text(encoding="utf-8"))
     if mode == "jokes":
-        entries += json.loads((lore_dir / "seed_entries.json").read_text(encoding="utf-8"))
+        seeds = json.loads((lore_dir / "seed_entries.json").read_text(encoding="utf-8"))
+        seeds += json.loads((lore_dir / "recall_seeds.json").read_text(encoding="utf-8"))
+        entries += new_seeds(seeds, entries)
     built = []
     for entry in entries:
         occurrences, count = occurrences_for(archive, entry, candidates, mode)
@@ -116,6 +144,7 @@ def main():
             "name": entry["name"],
             "aliases": entry["aliases"],
             "kind": "topic" if mode == "topics" else "joke",
+            "seed": "groups" not in entry,
             "count": count,
             "occurrences": occurrences,
             "evidence": evidence(archive, occurrences),
