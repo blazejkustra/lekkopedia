@@ -6,6 +6,7 @@ import { Thumb } from "../components/Thumb.tsx";
 import { useDebounced, useSearch, type SearchResult, type SegmentHit, type TopicHit } from "../data/archive.ts";
 import type { EpisodeRef } from "../data/types.ts";
 import { formatDate, formatTimestamp } from "../lib/format.ts";
+import { parseEpisodeNumber, useEpisodeNumberLookup, type NumberLookup } from "../data/episodeNumbers.ts";
 import { useSearchChips } from "../data/searchChips.ts";
 import { Link, navigate, paths } from "../lib/router.tsx";
 
@@ -106,18 +107,67 @@ function GroupRow({ group, term }: { group: EpisodeGroup; term: string }) {
   );
 }
 
-function Results({ term }: { term: string }) {
+function MissingNumber({ lookup }: { lookup: NumberLookup }) {
+  if (lookup.number > lookup.highestKnown) {
+    return (
+      <ChlopaNieMa title={`Odcinka #${lookup.number} jeszcze nie ma.`}>
+        <p>Ostatni odcinek z numerem w tytule to #{lookup.highestKnown}.</p>
+      </ChlopaNieMa>
+    );
+  }
+  return (
+    <ChlopaNieMa title={`Odcinka #${lookup.number} nie znaleźliśmy po numerze.`}>
+      <p>Od 2023 roku tytuły zwykle nie mają numerów, więc część odcinków da się znaleźć tylko po temacie.</p>
+    </ChlopaNieMa>
+  );
+}
+
+function NumberMatches({ lookup }: { lookup: NumberLookup }) {
+  return (
+    <section className="number-matches">
+      <h2 className="label">
+        Odcinek #{lookup.number} <span>{lookup.matches.length}</span>
+      </h2>
+      <ul className="episode-rows">
+        {lookup.matches.map((episode) => (
+          <li key={episode.videoId}>
+            <Link href={paths.episode(episode.videoId)}>
+              <Thumb videoId={episode.videoId} title={episode.title} sizes="(max-width: 640px) 132px, 176px" eager />
+              <span>
+                <span className="row-title">{episode.title}</span>
+                <span className="row-meta">{formatDate(episode.date)}</span>
+                <span className="number-open">Otwórz odcinek</span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function NoTextResults({ term, lookup }: { term: string; lookup: NumberLookup | null | undefined }) {
+  if (lookup) {
+    return null;
+  }
+  return (
+    <ChlopaNieMa>
+      <p>Nic nie pasuje do „{term}”. Spróbuj słowa, które mogło paść w rozmowie, albo krótszej frazy.</p>
+    </ChlopaNieMa>
+  );
+}
+
+function Results({ term, lookup }: { term: string; lookup: NumberLookup | null | undefined }) {
   const result = useSearch(term);
+  if (term.trim().length < 2) {
+    return <NoTextResults term={term} lookup={lookup} />;
+  }
   if (result === undefined) {
     return <p className="dim">szukam…</p>;
   }
   const sections = buildSections(result, term);
   if (sections.length === 0) {
-    return (
-      <ChlopaNieMa>
-        <p>Nic nie pasuje do „{term}”. Spróbuj słowa, które mogło paść w rozmowie, albo krótszej frazy.</p>
-      </ChlopaNieMa>
-    );
+    return <NoTextResults term={term} lookup={lookup} />;
   }
   return (
     <div className="results">
@@ -149,17 +199,30 @@ function useUrlSync(term: string) {
   }, [term]);
 }
 
+function isSearchable(term: string) {
+  return term.trim().length >= 2 || parseEpisodeNumber(term) !== null;
+}
+
+function openSingleMatch(lookup: NumberLookup | null | undefined) {
+  if (lookup && lookup.matches.length === 1) {
+    navigate(paths.episode(lookup.matches[0].videoId));
+  }
+}
+
 export function Search({ initialTerm }: { initialTerm: string }) {
   const [term, setTerm] = useState(initialTerm);
   const chips = useSearchChips();
   const debounced = useDebounced(term, 250);
+  const lookup = useEpisodeNumberLookup(term);
+  const debouncedLookup = useEpisodeNumberLookup(debounced);
   useUrlSync(debounced);
-  const hasTerm = debounced.trim().length >= 2;
   return (
     <div className="page page-search">
-      <SearchBox value={term} onChange={setTerm} autoFocus />
-      {hasTerm ? (
-        <Results term={debounced} />
+      <SearchBox value={term} onChange={setTerm} onSubmit={() => openSingleMatch(lookup)} autoFocus />
+      {debouncedLookup && debouncedLookup.matches.length > 0 && <NumberMatches lookup={debouncedLookup} />}
+      {debouncedLookup && debouncedLookup.matches.length === 0 && <MissingNumber lookup={debouncedLookup} />}
+      {isSearchable(debounced) ? (
+        <Results term={debounced} lookup={debouncedLookup} />
       ) : (
         <div className="search-empty">
           <p className="label">Spróbuj</p>

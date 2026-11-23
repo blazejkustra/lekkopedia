@@ -582,3 +582,7 @@ a { -webkit-tap-highlight-color: rgba(125, 98, 0, 0.12); }
   .strip button, .strip button:hover { height: 44px; min-width: 6px; padding-top: 28px; background-clip: content-box; }
   .strip button.is-active { height: 44px; padding-top: 16px; }
 }
+
+.number-matches { margin-top: 8px; }
+.number-matches .episode-rows { border-top: 1px solid var(--line); }
+.number-open { display: inline-block; margin-top: 6px; color: var(--accent); font-weight: 600; font-size: 14px; }
