@@ -4,6 +4,7 @@ from collections import Counter
 from pathlib import Path
 
 FIXES_PATH = Path("data") / "transcript_fixes.tsv"
+MAX_PASSES = 3
 
 
 def case_insensitive_first(word):
@@ -30,7 +31,12 @@ class TranscriptFixer:
     def fix(self, text):
         if not self.pattern or not text:
             return text
-        return self.pattern.sub(self.replacement, text)
+        for _ in range(MAX_PASSES):
+            fixed = self.pattern.sub(self.replacement, text)
+            if fixed == text:
+                break
+            text = fixed
+        return text
 
 
 def load_fixer(root):
