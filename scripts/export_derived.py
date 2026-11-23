@@ -39,10 +39,11 @@ def write(path, value):
 
 
 def keep_entry(entry, description, overrides):
-    dropped_topic = entry["kind"] == "topic" and entry["name"] in overrides.get("dropTopics", [])
-    if entry["name"] in overrides["drop"] or dropped_topic or description.get("drop"):
+    names = {entry["name"], description.get("name", entry["name"])}
+    dropped_topic = entry["kind"] == "topic" and names & set(overrides.get("dropTopics", []))
+    if names & set(overrides["drop"]) or dropped_topic or description.get("drop"):
         return False
-    return not description.get("private") or entry["name"] in overrides["keep"]
+    return not description.get("private") or bool(names & set(overrides["keep"]))
 
 
 def isolated_prefix_length(archive, occurrences):
