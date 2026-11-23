@@ -53,6 +53,12 @@ Built from the outlines and transcripts, imported with `npm run import:derived` 
 - `app/public/thumbs/`: thumbnails from `scripts/fetch_thumbnails.sh`.
 - Soundboard clips: `scripts/soundboard_clips.py` cuts them into `meta/soundboard/clips/` (not committed), `npm run upload:clips` uploads them disabled.
 
+## Updating with new episodes
+
+`npm run update` in `app/` (or `npm run update -- --prod`) finds new videos on the channel, fetches subtitles (Whisper the next day if YouTube still has none), outlines them with `claude -p`, applies `data/transcript_fixes.tsv`, fetches stats and thumbnails, rebuilds `data/` and imports the new episodes. It is idempotent and retries recent episodes that still lack a transcript or outline.
+
+`scripts/launchd/install.sh` installs a LaunchAgent (`com.lekkopedia.update`) that runs the prod update daily at 18:05, 19:05, 21:05 and 23:05; the log is in `~/Library/Logs/lekkopedia/update.log`. Commit the refreshed data afterwards.
+
 ## Deploy
 
 Live at https://lekkopedia.blazejkustra.com: static assets on Cloudflare Workers (`app/wrangler.jsonc`), data on the production Convex deployment.
