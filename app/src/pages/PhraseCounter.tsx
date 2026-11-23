@@ -4,7 +4,7 @@ import { SearchBox } from "../components/SearchBox.tsx";
 import { useDebounced } from "../data/archive.ts";
 import { usePhraseCount, usePhrasesTop } from "../data/content.ts";
 import type { PhraseStat } from "../data/types.ts";
-import { countLabel, episodesLabel, formatNumber } from "../lib/format.ts";
+import { countLabel, episodesLabel, formatNumber, inEpisodesLabel } from "../lib/format.ts";
 import { Link, navigate, paths } from "../lib/router.tsx";
 
 function timesLabel(count: number) {
@@ -65,7 +65,7 @@ function CountResult({ phrase, top }: { phrase: string; top: PhraseStat[] | unde
         {timesLabel(result.segmentCount)}
       </p>
       <p>
-        „{result.phrase}” w {episodesLabel(result.episodeCount)}. <Link href={paths.search(phrase)}>Zobacz momenty</Link>
+        „{result.phrase}” {inEpisodesLabel(result.episodeCount)}. <Link href={paths.search(phrase)}>Zobacz momenty</Link>
       </p>
       {known ? <YearChart byYear={known.byYear} /> : <p className="row-meta">Rozkład na lata mamy dla 30 najczęstszych fraz z listy niżej.</p>}
     </div>
