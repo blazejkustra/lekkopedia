@@ -125,6 +125,39 @@ import_batch() {
   : > "$queue"
 }
 
+data_paths() {
+  echo all_videos.txt meta/titles.txt data/episodes.json data/video_stats.txt data/transcripts \
+    outlines outlines.json app/public/thumbs app/public/data/game-pool.json
+}
+
+commit_message() {
+  local added
+  added="$(cut -d'|' -f1 "$work/to_add.txt")"
+  if [ "$(echo "$added" | grep -c .)" -eq 1 ]; then
+    echo "Add episode $(grep "^$added|" meta/titles.txt | head -1 | cut -d'|' -f4)"
+  elif [ -n "$added" ]; then
+    echo "Add $(echo "$added" | grep -c .) episodes"
+  else
+    echo "Update episode data"
+  fi
+}
+
+commit_and_push() {
+  local paths
+  read -r -a paths <<< "$(data_paths)"
+  git add -- "${paths[@]}"
+  if git diff --cached --quiet -- "${paths[@]}"; then
+    echo "no data changes to commit"
+    return 0
+  fi
+  git commit -q -m "$(commit_message)" -- "${paths[@]}"
+  if ! git pull -q --rebase --autostash || ! git push -q; then
+    echo "push failed; data is in Convex, commit $(git rev-parse --short HEAD) is local only"
+    exit 1
+  fi
+  echo "pushed $(git rev-parse --short HEAD)"
+}
+
 report_incomplete() {
   cut -d'|' -f1 "$work/batch.txt" | while read -r id; do
     is_incomplete "$id" && echo "still without transcript or outline: $id"
@@ -142,4 +175,5 @@ echo "videos for $target: $(cut -d'|' -f1 "$work/batch.txt" | tr '\n' ' ')"
 process_batch
 import_batch
 report_incomplete
+commit_and_push
 echo "update $target finished $(date '+%Y-%m-%d %H:%M:%S')"
