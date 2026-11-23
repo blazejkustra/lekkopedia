@@ -225,6 +225,32 @@ def best_phrase(archive, entry, people):
     return named if named and hit_count(named) * 2 >= hit_count(best) else best
 
 
+def without_overlaps(spans):
+    kept = []
+    for start, end in sorted(spans):
+        if not kept or start >= kept[-1][1]:
+            kept.append((start, end))
+    return kept
+
+
+def variant_hits(archive, patterns):
+    spans = {}
+    for pattern in patterns:
+        for video_id, found in archive.pattern_spans(pattern["regex"], pattern.get("lastSeconds")).items():
+            spans.setdefault(video_id, []).extend(found)
+    return {
+        video_id: [archive.segment_at(video_id, start) for start, _ in without_overlaps(found)]
+        for video_id, found in spans.items()
+    }
+
+
+def phrase_for(archive, entry, people, variants):
+    variant = variants.get(entry["name"])
+    if variant:
+        return entry["name"], variant_hits(archive, variant["patterns"])
+    return best_phrase(archive, entry, people)
+
+
 def catchphrase_sources(root, sources):
     path = root / "meta" / "lore" / "catchphrases.json"
     verdicts = read(path) if path.exists() else {}
@@ -234,8 +260,9 @@ def catchphrase_sources(root, sources):
 def export_phrases(archive, root, lore):
     rows = []
     people = person_names(root)
+    variants = read(root / "meta" / "lore" / "phrase_variants.json")
     for entry in catchphrase_sources(root, lore):
-        found = best_phrase(archive, entry, people)
+        found = phrase_for(archive, entry, people, variants)
         if not found:
             continue
         phrase, hits = found
