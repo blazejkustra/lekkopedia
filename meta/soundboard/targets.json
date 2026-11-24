@@ -1,0 +1,232 @@
+[
+ {
+  "slug": "badzcie-lekko-stronniczy",
+  "label": "Bądźcie lekko stronniczy",
+  "spoken": [
+   "bądźcie lekko stronniczy"
+  ]
+ },
+ {
+  "slug": "lapka-w-gore",
+  "label": "Łapkę w górę",
+  "spoken": [
+   "dajcie łapkę w górę",
+   "łapkę w górę"
+  ]
+ },
+ {
+  "slug": "prosze-o-film",
+  "label": "Proszę o film",
+  "spoken": [
+   "proszę o film"
+  ]
+ },
+ {
+  "slug": "chlopa-nie-ma",
+  "label": "Chłopa nie ma",
+  "spoken": [
+   "chłopa już nie ma",
+   "chłopa nie ma"
+  ]
+ },
+ {
+  "slug": "raczki-jak-z-bursztynu",
+  "label": "Rączki jak z bursztynu",
+  "spoken": [
+   "rączki jak z bursztynu"
+  ]
+ },
+ {
+  "slug": "lecisz-aniolku-dawaj",
+  "label": "Lecisz, aniołku, dawaj",
+  "spoken": [
+   "lecisz aniołku dawaj"
+  ]
+ },
+ {
+  "slug": "bogactwo-czesc-glowna",
+  "label": "Bogactwo, część główna",
+  "spoken": [
+   "bogactwo część główna"
+  ]
+ },
+ {
+  "slug": "fiu-fiu-fiu-ekstra",
+  "label": "Fiu fiu fiu",
+  "spoken": [
+   "fiu fiu fiu"
+  ]
+ },
+ {
+  "slug": "idziesz-do-piekla",
+  "label": "Idziesz do piekła",
+  "spoken": [
+   "idziesz do piekła"
+  ]
+ },
+ {
+  "slug": "zgadzam-sie-z-przedmowca",
+  "label": "Zgadzam się z przedmówcą",
+  "spoken": [
+   "zgadzam się z przedmówcą"
+  ]
+ },
+ {
+  "slug": "zenada-na-maksa",
+  "label": "Żenada na maksa",
+  "spoken": [
+   "żenada na maksa"
+  ]
+ },
+ {
+  "slug": "dzis-sam-jestem-dziadkiem",
+  "label": "Dziś sam jestem dziadkiem",
+  "spoken": [
+   "dziś sam jestem dziadkiem"
+  ]
+ },
+ {
+  "slug": "kocha-nasz-kraj-polske",
+  "label": "Kocha nasz kraj Polskę",
+  "spoken": [
+   "kocha nasz kraj polskę"
+  ]
+ },
+ {
+  "slug": "niestety-panie-producencie",
+  "label": "Niestety, panie producencie",
+  "spoken": [
+   "niestety panie producencie"
+  ]
+ },
+ {
+  "slug": "mati-montuje-ten-odcinek",
+  "label": "Mati montuje ten odcinek",
+  "spoken": [
+   "mati montuje ten odcinek",
+   "montuje ten odcinek"
+  ]
+ },
+ {
+  "slug": "szkoda-strzepic-ryja",
+  "label": "Szkoda strzępić ryja",
+  "spoken": [
+   "szkoda strzępić ryja",
+   "szkoda szczępić ryja",
+   "szkoda szczepić ryja"
+  ]
+ },
+ {
+  "slug": "sock-it-to-me",
+  "label": "Sock it to me",
+  "spoken": [
+   "sock it to me"
+  ]
+ },
+ {
+  "slug": "ach-ten-wlodek",
+  "label": "Ach ten Włodek",
+  "spoken": [
+   "ach ten włodek"
+  ]
+ },
+ {
+  "slug": "przychodzi-baba-do-lekarza",
+  "label": "Przychodzi baba do lekarza",
+  "spoken": [
+   "przychodzi baba do lekarza"
+  ],
+  "loreSlug": "baba-przychodzi-do-lekarza"
+ },
+ {
+  "slug": "gaz-gaz-gaz",
+  "label": "Gaz gaz gaz",
+  "spoken": [
+   "gaz gaz gaz"
+  ]
+ },
+ {
+  "slug": "wroclaw-nie-jest-czescia-polski",
+  "label": "Wrocław nie jest częścią Polski",
+  "spoken": [
+   "wrocław nie jest częścią polski"
+  ]
+ },
+ {
+  "slug": "wizja-komunizmu",
+  "label": "To jest wizja komunizmu",
+  "spoken": [
+   "to jest wizja komunizmu",
+   "wizja komunizmu"
+  ]
+ },
+ {
+  "slug": "jeden-rabin-powie-tak",
+  "label": "Jeden rabin powie tak",
+  "spoken": [
+   "jeden rabin powie tak a inny tak",
+   "jeden rabin powie tak"
+  ],
+  "loreSlug": "jeden-rabin-powie-tak-drugi-powie-nie"
+ },
+ {
+  "slug": "juz-widze-ze-nudne",
+  "label": "Już widzę, że nudne",
+  "spoken": [
+   "już widzę że nudne"
+  ]
+ },
+ {
+  "slug": "sajonara",
+  "label": "Do widzenia, sajonara",
+  "spoken": [
+   "do widzenia sajonara",
+   "sajonara"
+  ]
+ },
+ {
+  "slug": "prawda-w-tiktoku-zakleta",
+  "label": "Prawda w TikToku zaklęta",
+  "spoken": [
+   "prawda w tiktoku zaklęta"
+  ]
+ },
+ {
+  "slug": "pachnie-patologia",
+  "label": "Pachnie patologią",
+  "spoken": [
+   "pachnie patologią"
+  ]
+ },
+ {
+  "slug": "zapytaj-lekko-stronniczych",
+  "label": "Zapytaj lekko stronniczych",
+  "spoken": [
+   "zapytaj lekko stronniczych"
+  ]
+ },
+ {
+  "slug": "prosze-pana",
+  "label": "Proszę pana",
+  "spoken": [
+   "proszę pana"
+  ]
+ },
+ {
+  "slug": "nie-wiem-choc-sie-domyslam",
+  "label": "Nie wiem, choć się domyślam",
+  "spoken": [
+   "nie wiem choć się domyślam"
+  ],
+  "loreSlug": "ja-tez-nie-wiem-choc-sie-domyslam"
+ },
+ {
+  "slug": "jak-sie-zyje-w-miescie",
+  "label": "Jak się żyje w mieście…",
+  "spoken": [
+   "jak się żyje w mieście to wypadałoby wiele rzeczy wiedzieć",
+   "jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć"
+  ],
+  "loreSlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec"
+ }
+]

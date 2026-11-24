@@ -21,6 +21,7 @@ export const timelineKind = v.union(
   v.literal("notable"),
   v.literal("gap"),
 );
+export const clipHost = v.union(v.literal("karol"), v.literal("wlodek"));
 export const vaultKind = v.union(v.literal("meme"), v.literal("fanart"));
 export const vaultStatus = v.union(v.literal("pending"), v.literal("approved"), v.literal("rejected"));
 
@@ -165,6 +166,10 @@ export default defineSchema({
     episode: episodeRef,
     startSeconds: v.number(),
     enabled: v.boolean(),
+    slug: v.optional(v.string()),
+    rank: v.optional(v.number()),
+    weight: v.optional(v.number()),
+    host: v.optional(clipHost),
   }).index("by_enabled", ["enabled"]),
 
   vaultItems: defineTable({
