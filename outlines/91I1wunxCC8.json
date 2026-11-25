@@ -1,0 +1,135 @@
+{
+ "id": "91I1wunxCC8",
+ "title": "Jesteśmy wujkami",
+ "date": "2026-11-25",
+ "duration": 858,
+ "summary": "Karol i Włodek zaczynają od żartów o stylizacji na braci i o słowie „sequel” w kontekście Roberta Pattinsona jako Bonda od Amazon Studios. Omawiają historię zwróconego do Amazona dysku SSD z rodzinnymi danymi, który trafił na eBay, a Karol opowiada o swoim starym numerze telefonu przydzielonym innej osobie. Dalej rozmawiają o braku młodych nauczycieli, czytają list widza Igora z prośbą o autograf na książce, a kończą żartami o Liberacu, czołgach Abrams i książce Hemingwaya „Mieć i nie mieć”.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Bracia w objęciach i wstęp",
+   "summary_1_sentence": "Prowadzący żartują, że są ubrani jak bracia (brothers in arms), i witają widzów w kolejnym odcinku, pół żartem tłumacząc, czemu nie wychodzi na Spotify.",
+   "tags": [
+    "wstęp",
+    "żarty",
+    "brothers in arms",
+    "spotify"
+   ]
+  },
+  {
+   "start_seconds": 60,
+   "title": "Pattinson jako Bond i spór o „sequel”",
+   "summary_1_sentence": "Nawiązanie do wczorajszego tematu o Robercie Pattinsonie jako Jamesie Bondzie z Amazon Studios przeradza się w żartobliwy spór o wymowę i pisownię słowa „sequel”.",
+   "tags": [
+    "james bond",
+    "pattinson",
+    "amazon",
+    "wymowa"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "Dysk SSD zwrócony Amazonowi trafił na eBay",
+   "summary_1_sentence": "Karol czyta tweeta o zwróconym dysku SSD, który po prawie dwóch latach trafił na eBay z rodzinnymi zdjęciami, dokumentami i danymi finansowymi poprzedniego właściciela.",
+   "tags": [
+    "amazon",
+    "ebay",
+    "dane osobowe",
+    "bezpieczeństwo",
+    "dysk ssd"
+   ]
+  },
+  {
+   "start_seconds": 188,
+   "title": "Stary numer telefonu Karola u obcej osoby",
+   "summary_1_sentence": "Karol opowiada, jak zmienił numer w Orange, a potem okazało się, że jego stary numer dostała obca pani, do której dzwonią znajomi, w tym Radek Kotarski.",
+   "tags": [
+    "numer telefonu",
+    "orange",
+    "radek kotarski",
+    "anegdota"
+   ]
+  },
+  {
+   "start_seconds": 397,
+   "title": "Brakuje młodych nauczycieli",
+   "summary_1_sentence": "Na podstawie raportu o największych miastach rozmawiają o starzeniu się kadry nauczycielskiej, niskich zarobkach i tym, że dzieci chcą być youtuberami, co wiąże się z żartami o ich własnej winie.",
+   "tags": [
+    "nauczyciele",
+    "edukacja",
+    "raport",
+    "youtuberzy",
+    "zarobki"
+   ]
+  },
+  {
+   "start_seconds": 525,
+   "title": "List od Igora: „szanowni wujkowie” i autograf",
+   "summary_1_sentence": "Prowadzący czytają list widza Igora, który oglądał ich od dzieciństwa, kupił ich książkę za 10 zł i prosi o autograf, a Karol tłumaczy dawną etykietę proszenia o podpis.",
+   "tags": [
+    "list od widza",
+    "autograf",
+    "książka",
+    "lsa",
+    "wujkowie"
+   ]
+  },
+  {
+   "start_seconds": 705,
+   "title": "Dzieci chcą być youtuberami, Liberac i czołgi Abrams",
+   "summary_1_sentence": "Rozmowa o 15-latkach chcących być youtuberami schodzi na filmik o Liberacu i wzięcie 200 czołgów Abrams, co prowadzi do dyskusji, ile ich ma polskie wojsko.",
+   "tags": [
+    "youtuberzy",
+    "liberac",
+    "abrams",
+    "wojsko",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 783,
+   "title": "Hemingway „Mieć i nie mieć” i zakończenie",
+   "summary_1_sentence": "Włodek opowiada fabułę „Mieć i nie mieć” Hemingwaya, po czym prowadzący zapraszają na jutrzejszy odcinek o 18:00 i się żegnają.",
+   "tags": [
+    "hemingway",
+    "książki",
+    "mieć i nie mieć",
+    "zakończenie"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Robert Pattinson",
+  "James Bond",
+  "Bartosz Malinowski",
+  "Radek Kotarski",
+  "Leszek Miller",
+  "Igor",
+  "Ola",
+  "Liberace",
+  "Ernest Hemingway",
+  "Karol Paciorek",
+  "Włodek Markowicz"
+ ],
+ "running_jokes": [
+  "Prowadzący są „wujkami”, a Igor zwraca się do nich „szanowni wujkowie”",
+  "Żartobliwe sprzeczki o to, kto ma zrobić dane zadanie, np. wysłać autograf",
+  "Niepewność co do wymowy i pisowni słowa „sequel”",
+  "Docinki do Oli, która montuje odcinek",
+  "Absurdalne skojarzenia (Liberace i 200 czołgów Abrams)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 397,
+   "text": "No starzeje się, bo nikt nie chce być nauczycielem za te pieniądze."
+  },
+  {
+   "start_seconds": 370,
+   "text": "Dostajesz numer po Leszku Millerze i dzwonisz do takiego Leszka i mówisz: Kurczę, nigdy się z tobą nie zgadzałem."
+  },
+  {
+   "start_seconds": 630,
+   "text": "Wkładałeś kopertę już zaadresowaną z adresem zwrotnym i z przyklejonym znaczkiem."
+  }
+ ]
+}
