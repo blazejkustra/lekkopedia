@@ -309279,5 +309279,154 @@
     "text": "Wkładałeś kopertę już zaadresowaną z adresem zwrotnym i z przyklejonym znaczkiem."
    }
   ]
+ },
+ {
+  "id": "bDep4lm7DzY",
+  "title": "Weź pożyczkę w Żabce",
+  "date": "2026-11-26",
+  "duration": 968,
+  "summary": "Karol i Włodek zaczynają od zakupu biletu na pociąg, a potem rozmawiają o 50-leciu Rocky'ego, historii powstania scenariusza i filmach o kręceniu filmów. Następnie omawiają vibe coding oraz nieoficjalne oprogramowanie do aparatów (Fuji Recipes, Magic Lantern), kraby z Wyspy Bożego Narodzenia i nurogęsi w Warszawie. Na koniec komentują zakaz promocji na alkohol i kredyt na zakupy w Żabce.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Bilet na pociąg",
+    "summary_1_sentence": "Włodek kupuje bilet na pociąg w trakcie wstępu do programu, a Karol popędza go, bo brakuje czasu.",
+    "tags": [
+     "bilet",
+     "pociąg",
+     "wstęp",
+     "apple pay"
+    ]
+   },
+   {
+    "start_seconds": 25,
+    "title": "Rocky i 50-lecie filmu",
+    "summary_1_sentence": "Rozmowa o schemacie fabularnym Hemingwaya i Rocky'ego, premierze filmu o powstawaniu Rocky'ego oraz historii, jak Stallone napisał scenariusz dla siebie i odmówił sprzedaży bez roli.",
+    "tags": [
+     "rocky",
+     "stallone",
+     "scenariusz",
+     "underdog",
+     "film"
+    ]
+   },
+   {
+    "start_seconds": 157,
+    "title": "Bieg po schodach i realityczek",
+    "summary_1_sentence": "Rekord Guinnessa w bieganiu po schodach w Filadelfii, ujęcia z bagażnika samochodu i Karol przypominający, że opowieści o planie zdjęciowym bywają podkolorowane.",
+    "tags": [
+     "filadelfia",
+     "rekord guinnessa",
+     "hagiografia",
+     "plan zdjęciowy"
+    ]
+   },
+   {
+    "start_seconds": 236,
+    "title": "Filmy o powstawaniu filmów",
+    "summary_1_sentence": "Prowadzący zastanawiają się, o powstawaniu jakich filmów chcieliby zobaczyć produkcję, m.in. Lśnienia, Kubricka i Hitchcocka, wspominając serial The Offer.",
+    "tags": [
+     "the offer",
+     "kubrick",
+     "hitchcock",
+     "lśnienie",
+     "film"
+    ]
+   },
+   {
+    "start_seconds": 287,
+    "title": "Vibe coding",
+    "summary_1_sentence": "Włodek opisuje vibe coding na przykładzie gry Flappy Bird z obsługą pada, którą zrobił dla dzieci za pomocą Claude Code.",
+    "tags": [
+     "vibe coding",
+     "ai",
+     "claude code",
+     "flappy bird",
+     "gry"
+    ]
+   },
+   {
+    "start_seconds": 340,
+    "title": "Nieoficjalne oprogramowanie do aparatów",
+    "summary_1_sentence": "Dzięki AI i hakowaniu firmware'u starsze aparaty zyskują odblokowane funkcje i emulację kolorów Fuji Recipes, a prowadzący wspominają też Magic Lantern.",
+    "tags": [
+     "aparaty",
+     "fuji recipes",
+     "firmware",
+     "magic lantern",
+     "color science"
+    ]
+   },
+   {
+    "start_seconds": 627,
+    "title": "Kraby na Wyspie Bożego Narodzenia",
+    "summary_1_sentence": "Oglądają migrację milionów krabów z oceanu do lasu na wyspie Bożego Narodzenia i specjalne przejścia dla nich nad ulicami.",
+    "tags": [
+     "kraby",
+     "australia",
+     "migracja",
+     "wyspa bożego narodzenia"
+    ]
+   },
+   {
+    "start_seconds": 671,
+    "title": "Nurogęsi w Warszawie",
+    "summary_1_sentence": "Włodek opowiada o nurogęsiach przechodzących przez Wisłostradę z rodzinami, o znakach dla kierowców i o pochodzeniu nazwy z łacińskiego mergus.",
+    "tags": [
+     "nurogęsi",
+     "warszawa",
+     "wisłostrada",
+     "etymologia",
+     "kaczki"
+    ]
+   },
+   {
+    "start_seconds": 778,
+    "title": "Zakaz promocji na alkohol i kredyt w Żabce",
+    "summary_1_sentence": "Sejm przyjął poprawki zakazujące promocji na alkohol, a prowadzący żartują o zestawach na gryla i o kupowaniu na kreskę w Żabce z wysokim RRSO.",
+    "tags": [
+     "alkohol",
+     "sejm",
+     "żabka",
+     "rrso",
+     "kredyt",
+     "promocje"
+    ]
+   },
+   {
+    "start_seconds": 935,
+    "title": "Zakończenie odcinka",
+    "summary_1_sentence": "Karol żegna się z widzami i zapowiada kolejny odcinek, w którym Włodek opowie o swoim życiu, a Karol o reality show.",
+    "tags": [
+     "zakończenie",
+     "zapowiedź",
+     "reality show"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Ernest Hemingway",
+   "Sylvester Stallone",
+   "Karol Paciorek",
+   "Włodek Markowicz"
+  ],
+  "running_jokes": [
+   "Włodek ślepo wierzy w wersję historii z filmu, a Karol robi mu „reality check”",
+   "Kupowanie na kreskę i zestaw na gryla (6 plus 6, 12 plus 12) w Żabce"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 2460,
+    "text": "Wiesz, że to jest hagiografia, że to jest film."
+   },
+   {
+    "start_seconds": 6240,
+    "text": "A mogę takie 12 plus 12 wziąć na kreskę w żabce?"
+   },
+   {
+    "start_seconds": 5760,
+    "text": "Mergus to nurek."
+   }
+  ]
  }
 ]
