@@ -1,0 +1,155 @@
+{
+ "id": "Q44D_TEXeSU",
+ "title": "Samotne podróżowanie po świecie",
+ "date": "2026-11-27",
+ "duration": 1089,
+ "summary": "Prowadzący zaczynają od porannej podróży Pendolino i irytacji hałaśliwymi pasażerami w strefie ciszy. Rozmawiają o tym, jak nie dać sobie zepsuć dnia, o marzeniu wyjazdu solo bez mediów społecznościowych oraz o rekolekcjach w milczeniu. Potem czytają maile od widzów, w tym wzruszający list o śmiechu z choroby nowotworowej i filmik z kempingu na granicy Holandii i Belgii.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Pendolino i strefa ciszy",
+   "summary_1_sentence": "Karol opowiada, jak w wagonie siódmym, w strefie ciszy, hałaśliwi pasażerowie zepsuli mu poranek.",
+   "tags": [
+    "pendolino",
+    "strefa ciszy",
+    "pociąg",
+    "poranek"
+   ]
+  },
+  {
+   "start_seconds": 93,
+   "title": "Zepsuty dzień i napiwek 75 centów",
+   "summary_1_sentence": "Rozmowa o tym, jak ktoś komuś psuje dzień, oraz o historii mężczyzny, który dał wysokiego napiwka za keczup i nagrał o tym wideo.",
+   "tags": [
+    "zepsuty dzień",
+    "napiwek",
+    "Stany",
+    "wideo",
+    "dobroczynność"
+   ]
+  },
+  {
+   "start_seconds": 214,
+   "title": "Internet w Pendolino i Starlink",
+   "summary_1_sentence": "Prowadzący omawiają brak internetu satelitarnego w Pendolino, speedtest i wysokie ceny Starlinka.",
+   "tags": [
+    "internet",
+    "pendolino",
+    "starlink",
+    "intercity"
+   ]
+  },
+  {
+   "start_seconds": 299,
+   "title": "Miesiąc bez telefonu i solo trip",
+   "summary_1_sentence": "Włodek marzy o wyjeździe w pojedynkę, bez mediów społecznościowych, a rozmówcy żartują o Islandii i odcięciu od telefonu.",
+   "tags": [
+    "solo trip",
+    "telefon",
+    "podróże",
+    "islandia",
+    "social media"
+   ]
+  },
+  {
+   "start_seconds": 429,
+   "title": "Rekolekcje ignacjańskie w milczeniu",
+   "summary_1_sentence": "Karol opowiada o rekolekcjach, w których się nie rozmawia, o rozmowie z kierownikiem duchowym i o wniosku, że lubi rozmawiać z ludźmi.",
+   "tags": [
+    "rekolekcje",
+    "milczenie",
+    "duchowość",
+    "bieszczady"
+   ]
+  },
+  {
+   "start_seconds": 585,
+   "title": "Parcie na szkło",
+   "summary_1_sentence": "Prowadzący żartują o parciu na szkło i o ludziach, którzy twierdzą, że nigdy nie mogliby robić YouTube'a.",
+   "tags": [
+    "parcie na szkło",
+    "youtube",
+    "internet",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 660,
+   "title": "Maile: Alfa kontra Golf",
+   "summary_1_sentence": "Prowadzący czytają maila od Marii z żartem o pchaniu Alfy zamiast jazdy Golfem.",
+   "tags": [
+    "maile",
+    "alfa romeo",
+    "golf",
+    "motoryzacja"
+   ]
+  },
+  {
+   "start_seconds": 685,
+   "title": "Śmiech z raka i badanie piersi",
+   "summary_1_sentence": "Barbara, pacjentka onkologiczna po leczeniu raka piersi, pisze, że czarny humor pomaga, i zachęca do badań także mężczyzn.",
+   "tags": [
+    "rak",
+    "humor",
+    "profilaktyka",
+    "BRCA",
+    "zdrowie"
+   ]
+  },
+  {
+   "start_seconds": 789,
+   "title": "Filmik z kempingu na granicy Holandii i Belgii",
+   "summary_1_sentence": "Pan Robert przysłał nagranie kempingu z przerobionym autobusem, gitarą z łopaty i odnawianym garbusem, które prowadzący komentują z uznaniem.",
+   "tags": [
+    "kemping",
+    "garbus",
+    "maile",
+    "holandia",
+    "stare auta"
+   ]
+  },
+  {
+   "start_seconds": 1006,
+   "title": "Pożegnanie i podziękowania",
+   "summary_1_sentence": "Prowadzący dziękują patronom i widzom, a odcinek kończy się żartobliwą wymianą zdań.",
+   "tags": [
+    "pożegnanie",
+    "patroni",
+    "podziękowania",
+    "żarty"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mati",
+  "Maria",
+  "Barbara",
+  "Robert",
+  "Jan Paweł II",
+  "Ali Agca",
+  "Christopher Nolan",
+  "Standziaks"
+ ],
+ "running_jokes": [
+  "Alfa Romeo kontra Golf i silnik bokser do garbusa",
+  "Parcie na szkło i robienie YouTube'a",
+  "Wymuszone pożegnanie z taksówką i wyproszeniem prowadzącego",
+  "Pozdrowienia dla Matiego"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 228,
+   "text": "Ja bym sobie wziął Starlinka, ale to jest szalenie drogie, stary."
+  },
+  {
+   "start_seconds": 588,
+   "text": "Ja mam parcie na szkło."
+  },
+  {
+   "start_seconds": 1006,
+   "text": "Trzymajcie się i bądźcie lekko stronniczy."
+  }
+ ]
+}
