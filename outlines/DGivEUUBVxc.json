@@ -1,0 +1,149 @@
+{
+ "id": "DGivEUUBVxc",
+ "title": "Mamy Taco Bell w Polsce",
+ "date": "2026-12-01",
+ "duration": 910,
+ "summary": "Karol i Włodek zaczynają od żartów o aquaparku i zaproszeniu na lekcje pływania od Pawła Korzeniowskiego, po czym porównują najgorsze wiadomości tygodnia, w tym zamknięcie Sky Showtime w Polsce. Omawiają konto z AI o samochodach (Alfa, Octavia), otwarcie Taco Bell w galerii Młociny z darmowymi burrito i awanturami nastolatków oraz świąteczne pierdółki z Teddy'ego. W części mailowej czytają historie słuchaczy o odzyskanych numerach telefonów, w tym o żwirowni Gawron.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Aquapark i lekcje pływania",
+   "summary_1_sentence": "Włodek żartuje o wspólnym wyjściu do aquaparku, a Karol wspomina, że dostał od Pawła Korzeniowskiego zaproszenie na lekcję pływania.",
+   "tags": [
+    "aquapark",
+    "pływanie",
+    "Paweł Korzeniowski",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 139,
+   "title": "Najgorsza wiadomość tygodnia",
+   "summary_1_sentence": "Prowadzący licytują się na najgorsze newsy, od spotkania z Radkiem Kotarskim po kamicę żółciową.",
+   "tags": [
+    "newsy",
+    "Radek Kotarski",
+    "kamica",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 243,
+   "title": "Sky Showtime kończy działalność w Polsce",
+   "summary_1_sentence": "Sky Showtime zawija się z polskiego rynku do końca 2027 roku, a prowadzący zastanawiają się nad konkurencją streamingową i jakością produkcji.",
+   "tags": [
+    "sky showtime",
+    "streaming",
+    "hbo",
+    "seriale"
+   ]
+  },
+  {
+   "start_seconds": 320,
+   "title": "Konto z AI o samochodach",
+   "summary_1_sentence": "Karol pokazuje śmieszne konto z materiałami generowanymi przez AI o Alfach, Octaviach i BMW, które naprawdę go bawi.",
+   "tags": [
+    "ai",
+    "samochody",
+    "alfa romeo",
+    "internet"
+   ]
+  },
+  {
+   "start_seconds": 451,
+   "title": "Taco Bell w galerii Młociny",
+   "summary_1_sentence": "Rozmowa o otwarciu pierwszego Taco Bell w Polsce, darmowych burrito i przepychankach młodzieży, porównywanych do rozkradania karpi i cytryn.",
+   "tags": [
+    "taco bell",
+    "młociny",
+    "fast food",
+    "młodzież"
+   ]
+  },
+  {
+   "start_seconds": 557,
+   "title": "Teddy i choinki",
+   "summary_1_sentence": "Włodek opowiada o sklepie Teddy i małej choince za 20 zł, a Karol wyznaje, że nigdy nie miał własnej choinki.",
+   "tags": [
+    "teddy",
+    "choinka",
+    "święta",
+    "zakupy"
+   ]
+  },
+  {
+   "start_seconds": 610,
+   "title": "Świąteczne intro i początek maili",
+   "summary_1_sentence": "Prowadzący zauważają, że od dziś obowiązuje świąteczne intro, po czym przechodzą do czytania maili od słuchaczy.",
+   "tags": [
+    "intro świąteczne",
+    "maile",
+    "grudzień"
+   ]
+  },
+  {
+   "start_seconds": 661,
+   "title": "Numery telefonów wracające do puli",
+   "summary_1_sentence": "Słuchacze opisują, jak dawne numery bliskich wracają do obiegu, a prowadzący rozważają związane z tym ryzyko bezpieczeństwa.",
+   "tags": [
+    "numer telefonu",
+    "security",
+    "telegram",
+    "maile"
+   ]
+  },
+  {
+   "start_seconds": 765,
+   "title": "Żwirownia Gawron",
+   "summary_1_sentence": "Mela opowiada o numerze telefonu po żwirowni Gawron, przez który latami odbierała telefony od klientów chcących kupić żwir.",
+   "tags": [
+    "żwirownia",
+    "numer telefonu",
+    "maile",
+    "historia słuchacza"
+   ]
+  },
+  {
+   "start_seconds": 868,
+   "title": "Zakończenie i piosenka Petera Gabriela",
+   "summary_1_sentence": "Prowadzący żegnają się, polecając piosenkę Till Your Mind Is Shining z nowej płyty Petera Gabriela.",
+   "tags": [
+    "zakończenie",
+    "peter gabriel",
+    "muzyka"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Paweł Korzeniowski",
+  "Radek Kotarski",
+  "Taylor Sheridan",
+  "Adam Alfowicz",
+  "Martyna",
+  "Mela",
+  "Peter Gabriel",
+  "Nina"
+ ],
+ "running_jokes": [
+  "Włodek i Karol żartują, że 1 grudnia to 31 listopada",
+  "Docinki o tym, że Karol nie umie pływać i wspólne wyjście do aquaparku",
+  "Alfa Romeo jako auto, któremu wybacza się wszystko",
+  "Pozdrowienia z Niemiec (Deutschland)"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 2419,
+   "text": "Ja przypominam tylko, że od dziś jest świąteczne intro."
+  },
+  {
+   "start_seconds": 505,
+   "text": "Gratis to uczciwa cena."
+  },
+  {
+   "start_seconds": 868,
+   "text": "Widzisz, my jesteśmy zawsze przygotowani na pozdrowienia z Niemiec."
+  }
+ ]
+}
