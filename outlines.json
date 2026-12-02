@@ -309896,5 +309896,156 @@
     "text": "Widzisz, my jesteśmy zawsze przygotowani na pozdrowienia z Niemiec."
    }
   ]
+ },
+ {
+  "id": "Zk9DEsRKZKE",
+  "title": "Poznajcie LEKKOPEDIĘ",
+  "date": "2026-12-02",
+  "duration": 919,
+  "summary": "Prowadzący przedstawiają Lekkopedię, fanowską stronę Błażeja Kustry z wyszukiwarką wypowiedzi z odcinków, encyklopedią żartów i quizami, i testują ją na żywo. Potem rozmawiają o powrocie Top Gear z Gordonem Ramsayem, samochodach oraz mailu od widzki, która montuje w regionalnej TVP i trafiła w materiale na fragment ich programu.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Niespodzianka: Lekkopedia",
+    "summary_1_sentence": "Prowadzący czytają mail od Błażeja Kustry, który stworzył fanowską wyszukiwarkę i encyklopedię programu, i zgadzają się na uruchomienie soundboardu.",
+    "tags": [
+     "lekkopedia",
+     "błażej kustra",
+     "wyszukiwarka",
+     "mail od widza",
+     "soundboard"
+    ]
+   },
+   {
+    "start_seconds": 152,
+    "title": "Testowanie quizów i zabaw",
+    "summary_1_sentence": "Podczas klikania po stronie prowadzący sprawdzają losowy moment, grę „wyżej czy niżej” i quiz, odkrywając, jak mało pamiętają z własnych odcinków.",
+    "tags": [
+     "quiz",
+     "wyżej czy niżej",
+     "losowy moment",
+     "archiwum",
+     "pamięć"
+    ]
+   },
+   {
+    "start_seconds": 359,
+    "title": "Licznik fraz i skarbiec",
+    "summary_1_sentence": "Prowadzący sprawdzają, ile razy padały różne hasła, a następnie oglądają skarbiec na memy i fan arty oraz tryb nocny.",
+    "tags": [
+     "licznik fraz",
+     "robczyce",
+     "pani kasia",
+     "memy",
+     "fan arty"
+    ]
+   },
+   {
+    "start_seconds": 437,
+    "title": "Powrót Top Gear",
+    "summary_1_sentence": "Wiadomość o powrocie Top Gear z Gordonem Ramsayem prowokuje dyskusję o potrzebie świeżych twarzy, The Grand Tour i długim czasie produkcji.",
+    "tags": [
+     "top gear",
+     "gordon ramsay",
+     "the grand tour",
+     "motoryzacja",
+     "telewizja"
+    ]
+   },
+   {
+    "start_seconds": 567,
+    "title": "Ekrany w nowych Mercedesach",
+    "summary_1_sentence": "Prowadzący narzekają na jakość nowych Mercedesów i wielkie panele ekranów, które uznają za mniej bezpieczne od fizycznych przycisków.",
+    "tags": [
+     "mercedes",
+     "ekrany",
+     "przyciski",
+     "bezpieczeństwo"
+    ]
+   },
+   {
+    "start_seconds": 593,
+    "title": "Volkswagen i ID. Buzz",
+    "summary_1_sentence": "Rozmowa o zapowiadanych zwolnieniach w Volkswagenie i ryzyku pożaru przechodzi w żarty o zasięgu ID. Buzzów i ich zlotach.",
+    "tags": [
+     "volkswagen",
+     "id. buzz",
+     "zwolnienia",
+     "zasięg",
+     "elektryki"
+    ]
+   },
+   {
+    "start_seconds": 675,
+    "title": "Mail od montażystki z TVP",
+    "summary_1_sentence": "Widzka pracująca w regionalnej TVP opisuje, jak w materiale do programu „Pogadajmy o Pomorzu” znalazła fragment ich odcinka, a prowadzący analizują przesłane zdjęcie.",
+    "tags": [
+     "tvp",
+     "montaż",
+     "mail od widza",
+     "pomorze",
+     "sprzęt"
+    ]
+   },
+   {
+    "start_seconds": 829,
+    "title": "Aktualizacje programów i pożegnanie",
+    "summary_1_sentence": "Stara wersja Premiere widoczna u montażystki wywołuje rozmowę o tym, czy warto aktualizować działające oprogramowanie, po czym prowadzący żegnają widzów i polecają Lekkopedię.",
+    "tags": [
+     "premiere",
+     "aktualizacje",
+     "windows",
+     "mac",
+     "pożegnanie"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Włodek Markowicz",
+   "Ola",
+   "Błażej Kustra",
+   "Bożenka",
+   "Kacper",
+   "Pani Kasia",
+   "Gargamel",
+   "Beyoncé",
+   "Remigiusz Mróz",
+   "Mati",
+   "Gordon Ramsay",
+   "Jeremy Clarkson",
+   "Richard Hammond",
+   "James May",
+   "Maciej Kuchno",
+   "Jurek",
+   "Donald Tusk",
+   "Ewa",
+   "Agata",
+   "Karolina"
+  ],
+  "running_jokes": [
+   "Prowadzący nie pamiętają tematów z własnych odcinków, nawet tych świeżo nagranych",
+   "Powracające hasła z archiwum: pani Kasia i Robczyce",
+   "„TVP nie nadaje w nocy, oszczędza”",
+   "Opłakiwanie zapowiedzianego zniknięcia SkyShowtime",
+   "Żarty z małego zasięgu ID. Buzzów: zloty tylko w obrębie powiatu",
+   "Docinki pod adresem sprzętu Behringera i jego szumów",
+   "„Działa, to nie ruszaj” w sprawie aktualizacji",
+   "Pożegnanie „bądźcie lekko stronniczy”"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 50,
+    "text": "Kolego, mamy dokładnie ty i ja mamy dokładnie to samo, a ja ten program prowadzę."
+   },
+   {
+    "start_seconds": 649,
+    "text": "Wziąć 200 ID. Buzzów i się przed granicą by się zatrzymały."
+   },
+   {
+    "start_seconds": 880,
+    "text": "Działa. Nie updatuj."
+   }
+  ]
  }
 ]
