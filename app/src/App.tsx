@@ -3,6 +3,7 @@ import { Layout } from "./components/Layout.tsx";
 import { useRoute, type Route } from "./lib/router.tsx";
 import { Episode } from "./pages/Episode.tsx";
 import { Faq } from "./pages/Faq.tsx";
+import { Feedback } from "./pages/Feedback.tsx";
 import { HigherLower } from "./pages/HigherLower.tsx";
 import { Home } from "./pages/Home.tsx";
 import { LoreEntryPage, LoreIndex, Ranking } from "./pages/Lore.tsx";
@@ -31,6 +32,7 @@ const TITLES: Partial<Record<Route["name"], string>> = {
   vault: "Skarbiec",
   vaultModeration: "Moderacja skarbca",
   faq: "FAQ",
+  feedback: "Zgłoś uwagę",
   notFound: "Chłopa nie ma",
 };
 
@@ -93,6 +95,8 @@ function Page({ route }: { route: Route }) {
       return <VaultModeration />;
     case "faq":
       return <Faq />;
+    case "feedback":
+      return <Feedback initialText={route.text} from={route.from} />;
     case "notFound":
       return <NotFound />;
   }

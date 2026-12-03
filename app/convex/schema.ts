@@ -23,6 +23,7 @@ export const timelineKind = v.union(
 );
 export const clipHost = v.union(v.literal("karol"), v.literal("wlodek"));
 export const vaultKind = v.union(v.literal("meme"), v.literal("fanart"));
+export const feedbackStatus = v.union(v.literal("new"), v.literal("done"));
 export const vaultStatus = v.union(v.literal("pending"), v.literal("approved"), v.literal("rejected"));
 
 export default defineSchema({
@@ -187,6 +188,17 @@ export default defineSchema({
   })
     .index("by_status_created", ["status", "createdAt"])
     .index("by_status_kind_created", ["status", "kind", "createdAt"]),
+
+  feedback: defineTable({
+    text: v.string(),
+    contact: v.optional(v.string()),
+    path: v.string(),
+    status: feedbackStatus,
+    clientKey: v.string(),
+    createdAt: v.number(),
+  })
+    .index("by_status_created", ["status", "createdAt"])
+    .index("by_client_created", ["clientKey", "createdAt"]),
 
   vaultUploads: defineTable({
     clientKey: v.string(),

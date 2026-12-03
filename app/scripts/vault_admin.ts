@@ -3,7 +3,7 @@ import { ConvexHttpClient } from "convex/browser";
 import { api } from "../convex/_generated/api.js";
 import type { Id } from "../convex/_generated/dataModel.js";
 
-const USAGE = "usage: npm run vault -- [--prod] list | approve <id> | reject <id>";
+const USAGE = "usage: npm run vault -- [--prod] list | approve <id> | reject <id> | feedback | done <id>";
 const PROD_FLAG = "--prod";
 
 function requireEnv(name: string) {
@@ -29,6 +29,21 @@ async function decide(client: ConvexHttpClient, secret: string, id: string, deci
   console.log(`${result.id}: ${result.status}`);
 }
 
+async function listFeedback(client: ConvexHttpClient, secret: string) {
+  const items = await client.query(api.feedback.list, { secret, status: "new" });
+  if (items.length === 0) {
+    console.log("no new feedback");
+  }
+  for (const item of items) {
+    console.log(`${item._id}  ${new Date(item.createdAt).toISOString()}  ${item.path}  ${item.contact ?? "bez kontaktu"}\n  ${item.text.replace(/\n/g, "\n  ")}`);
+  }
+}
+
+async function markDone(client: ConvexHttpClient, secret: string, id: string) {
+  const result = await client.mutation(api.feedback.setStatus, { secret, id: id as Id<"feedback">, status: "done" });
+  console.log(`${result.id}: ${result.status}`);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const envFile = args.includes(PROD_FLAG) ? ".env.prod.local" : ".env.local";
@@ -40,6 +55,10 @@ async function main() {
     await listPending(client, secret);
   } else if ((command === "approve" || command === "reject") && id) {
     await decide(client, secret, id, command === "approve" ? "approved" : "rejected");
+  } else if (command === "feedback") {
+    await listFeedback(client, secret);
+  } else if (command === "done" && id) {
+    await markDone(client, secret, id);
   } else {
     console.log(USAGE);
   }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { ChlopaNieMa } from "../components/ChlopaNieMa.tsx";
+import { FeedbackLink } from "../components/FeedbackLink.tsx";
 import { Highlight } from "../components/Highlight.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
 import { Thumb } from "../components/Thumb.tsx";
@@ -153,6 +154,10 @@ function NoTextResults({ term, lookup }: { term: string; lookup: NumberLookup | 
   return (
     <ChlopaNieMa>
       <p>Nic nie pasuje do „{term}”. Spróbuj słowa, które mogło paść w rozmowie, albo krótszej frazy.</p>
+      <p>
+        Nie ma tego, a pamiętasz, że padło?{" "}
+        <FeedbackLink text={`Szukam: „${term}”. Pamiętam, że to padło w odcinku: `}>Daj znać</FeedbackLink>
+      </p>
     </ChlopaNieMa>
   );
 }

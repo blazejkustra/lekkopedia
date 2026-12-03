@@ -5,11 +5,12 @@ import type { Id } from "../../convex/_generated/dataModel";
 import { formatDate } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";
 import { readStored, writeStored } from "../lib/storage.ts";
+import { FeedbackList, useNewFeedbackCount } from "./FeedbackModeration.tsx";
 
 const SECRET_KEY = "lekkopedia-skarbiec-admin";
 const APPROVED_PAGE = 30;
 
-type Tab = "pending" | "approved";
+type Tab = "pending" | "approved" | "feedback";
 type Decision = "approved" | "rejected";
 
 type ModerationItem = {
@@ -224,6 +225,7 @@ function usePendingTitle(count: number | null) {
 function Moderation({ secret, onLogout }: { secret: string; onLogout: () => void }) {
   const [tab, setTab] = useState<Tab>("pending");
   const [pendingCount, setPendingCount] = useState<number | null>(null);
+  const feedbackCount = useNewFeedbackCount(secret);
   usePendingTitle(pendingCount);
   return (
     <>
@@ -240,11 +242,15 @@ function Moderation({ secret, onLogout }: { secret: string; onLogout: () => void
         <button type="button" role="tab" aria-selected={tab === "approved"} onClick={() => setTab("approved")}>
           Opublikowane
         </button>
+        <button type="button" role="tab" aria-selected={tab === "feedback"} onClick={() => setTab("feedback")}>
+          Uwagi{feedbackCount !== undefined ? ` (${feedbackCount})` : ""}
+        </button>
       </div>
       <div className={tab === "pending" ? undefined : "is-hidden"}>
         <PendingList secret={secret} onCount={setPendingCount} />
       </div>
       {tab === "approved" && <ApprovedList secret={secret} />}
+      {tab === "feedback" && <FeedbackList secret={secret} />}
     </>
   );
 }

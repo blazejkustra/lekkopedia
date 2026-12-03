@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useGamePool, useSoundboard } from "../data/content.ts";
 import { countLabel } from "../lib/format.ts";
 import { Link, paths, useRoute } from "../lib/router.tsx";
+import { FeedbackLink } from "./FeedbackLink.tsx";
 
 export type NavItem = { href: string; label: string; description?: string };
 
@@ -113,6 +114,9 @@ function MobileMenu({ current, onPick }: { current: string; onPick: () => void }
       </ul>
       <h2 className="mobile-games-title">Zagraj</h2>
       <GameList games={games} onPick={onPick} />
+      <FeedbackLink className="mobile-feedback" onClick={onPick}>
+        Zgłoś uwagę albo błąd
+      </FeedbackLink>
       <ArchiveCount />
     </div>
   );

@@ -88,7 +88,7 @@ export function useVaultApproved(kind: VaultKind | null) {
   return status === "LoadingFirstPage" ? undefined : results;
 }
 
-function clientKey() {
+export function clientKey() {
   const stored = readStored(CLIENT_KEY);
   if (stored) {
     return stored;

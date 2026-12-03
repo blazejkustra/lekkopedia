@@ -1,5 +1,6 @@
 import { useEffect, type ReactNode } from "react";
 import { Link } from "../lib/router.tsx";
+import { FeedbackLink } from "./FeedbackLink.tsx";
 import { useTheme, type Theme } from "../lib/theme.ts";
 import { SECTIONS, TopBar, useGames, type NavItem } from "./Navigation.tsx";
 import { Ticker } from "./Ticker.tsx";
@@ -61,7 +62,8 @@ function Footer({ theme, onToggleTheme }: { theme: Theme; onToggleTheme: () => v
       </div>
       <div className="footer-bottom">
         <span>
-          Archiwum fanowskie Lekko Stronniczego. Transkrypcje z automatycznych napisów YouTube, więc chłop czasem przekręci słowo.
+          Archiwum fanowskie Lekko Stronniczego. Transkrypcje z automatycznych napisów YouTube, więc chłop czasem przekręci słowo.{" "}
+          <FeedbackLink className="footer-feedback">Zgłoś uwagę</FeedbackLink>
         </span>
         <ThemeToggle theme={theme} onToggle={onToggleTheme} />
       </div>

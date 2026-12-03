@@ -18,6 +18,7 @@ export type Route =
   | { name: "vault" }
   | { name: "vaultModeration" }
   | { name: "faq" }
+  | { name: "feedback"; text: string; from: string }
   | { name: "notFound" };
 
 const NAVIGATE_EVENT = "lekkopedia:navigate";
@@ -51,6 +52,9 @@ function parseLocation(pathname: string, search: string): Route {
   }
   if (segments[0] === "szukaj" && segments.length === 1) {
     return { name: "search", term: params.get("q") ?? "" };
+  }
+  if (path === "/zglos") {
+    return { name: "feedback", text: params.get("tresc") ?? "", from: params.get("z") ?? "" };
   }
   if (segments[0] === "licznik" && segments.length === 1) {
     return { name: "counter", phrase: params.get("fraza") ?? "" };
@@ -143,6 +147,13 @@ export const paths = {
   vault: () => "/skarbiec",
   vaultModeration: () => "/skarbiec/moderacja",
   faq: () => "/faq",
+  feedback: (from: string, text?: string) => {
+    const params = new URLSearchParams({ z: from });
+    if (text) {
+      params.set("tresc", text);
+    }
+    return `/zglos?${params}`;
+  },
 };
 
 export function absoluteUrl(href: string) {

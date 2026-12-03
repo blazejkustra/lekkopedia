@@ -10,6 +10,7 @@
 
 import type * as episodes from "../episodes.js";
 import type * as faq from "../faq.js";
+import type * as feedback from "../feedback.js";
 import type * as importer from "../importer.js";
 import type * as lore from "../lore.js";
 import type * as migrations from "../migrations.js";
@@ -32,6 +33,7 @@ import type {
 declare const fullApi: ApiFromModules<{
   episodes: typeof episodes;
   faq: typeof faq;
+  feedback: typeof feedback;
   importer: typeof importer;
   lore: typeof lore;
   migrations: typeof migrations;

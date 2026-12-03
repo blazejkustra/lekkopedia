@@ -1,0 +1,16 @@
+.feedback-form { display: grid; gap: 14px; }
+.feedback-form textarea { width: 100%; min-height: 150px; resize: vertical; border: 1px solid var(--line); background: var(--panel); border-radius: 10px; padding: 12px 14px; font: inherit; font-size: 16px; color: var(--text); }
+.feedback-form textarea:focus, .feedback-form input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.feedback-form .button-primary { justify-self: start; min-height: 44px; padding: 10px 24px; }
+.feedback-form .field input { width: 100%; }
+.feedback-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.feedback-sent { background: var(--panel); border-radius: 16px; padding: 20px; }
+.feedback-sent-title { font-size: 24px; font-weight: 800; margin: 0 0 6px; }
+.feedback-sent .button-primary { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-feedback, .chlopa-body a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.mobile-feedback { display: flex; align-items: center; min-height: 44px; margin-top: 12px; color: var(--accent); font-weight: 600; }
+.feedback-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.feedback-item { background: var(--panel); border-radius: 14px; padding: 14px; display: grid; gap: 8px; }
+.feedback-item p { margin: 0; }
+.feedback-text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 16px; }
+.feedback-status { display: flex; width: fit-content; }
