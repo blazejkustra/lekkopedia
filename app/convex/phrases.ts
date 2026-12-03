@@ -1,13 +1,9 @@
 import { v } from "convex/values";
 import { query, type QueryCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
-import { foldText } from "./text";
+import { toWords } from "./text";
 
 const SEARCH_LIMIT = 1024;
-
-function toWords(text: string) {
-  return foldText(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-}
 
 function startsWithWords(haystack: string[], needle: string[], offset = 0) {
   return needle.every((word, index) => haystack[offset + index] === word);

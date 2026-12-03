@@ -247,7 +247,7 @@ def variant_hits(archive, patterns):
 def phrase_for(archive, entry, people, variants):
     variant = variants.get(entry["name"])
     if variant:
-        return entry["name"], variant_hits(archive, variant["patterns"])
+        return variant.get("label", entry["name"]), variant_hits(archive, variant["patterns"])
     return best_phrase(archive, entry, people)
 
 

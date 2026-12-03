@@ -1,19 +1,19 @@
 import { v } from "convex/values";
 import { query, type QueryCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
-import { foldText } from "./text";
+import { foldText, toWords } from "./text";
 
 const TOPIC_LIMIT = 20;
 const SEGMENT_LIMIT = 40;
 const CANDIDATE_LIMIT = 256;
 
-type Match = "phrase" | "all" | "partial";
+const NEAR_COVERAGE = 0.6;
+const STEM_LENGTH = 5;
+const STOPWORDS = new Set(["a", "i", "o", "w", "z", "na", "za", "to", "do", "ze", "sie", "nie", "jak", "co", "czy", "ale", "ten", "ta", "ja", "ty"]);
 
-const MATCH_RANK: Record<Match, number> = { phrase: 0, all: 1, partial: 2 };
+type Match = "phrase" | "all" | "near" | "partial";
 
-function toWords(text: string) {
-  return foldText(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-}
+const MATCH_RANK: Record<Match, number> = { phrase: 0, all: 1, near: 2, partial: 3 };
 
 function startsWithWords(haystack: string[], needle: string[], offset = 0) {
   return needle.every((word, index) => haystack[offset + index] === word);
@@ -23,16 +23,40 @@ function containsPhrase(haystack: string[], phrase: string[]) {
   return haystack.some((_, index) => index + phrase.length <= haystack.length && startsWithWords(haystack, phrase, index));
 }
 
+function stem(word: string) {
+  return word.slice(0, STEM_LENGTH);
+}
+
+function contentWords(termWords: string[]) {
+  return termWords.filter((word) => !STOPWORDS.has(word));
+}
+
+function coverage(textWords: string[], termWords: string[]) {
+  const content = contentWords(termWords);
+  if (content.length < 2) {
+    return 0;
+  }
+  const stems = new Set(textWords.map(stem));
+  return content.filter((word) => stems.has(stem(word))).length / content.length;
+}
+
 function classify(textWords: string[], termWords: string[]): Match {
   if (containsPhrase(textWords, termWords)) {
     return "phrase";
   }
   const present = new Set(textWords);
-  return termWords.every((word) => present.has(word)) ? "all" : "partial";
+  if (termWords.every((word) => present.has(word))) {
+    return "all";
+  }
+  return coverage(textWords, termWords) >= NEAR_COVERAGE ? "near" : "partial";
 }
 
-function byMatch<T extends { match: Match }>(a: T, b: T) {
-  return MATCH_RANK[a.match] - MATCH_RANK[b.match];
+function byMatch<T extends { match: Match; score: number }>(a: T, b: T) {
+  return MATCH_RANK[a.match] - MATCH_RANK[b.match] || b.score - a.score;
+}
+
+function scored<T>(item: T, textWords: string[], termWords: string[]) {
+  return { ...item, match: classify(textWords, termWords), score: coverage(textWords, termWords) };
 }
 
 function partialLengths(termWords: string[]) {
@@ -46,6 +70,25 @@ function phraseStartAtEnd(textWords: string[], termWords: string[]) {
 
 function startsWithPhraseEnd(textWords: string[], termWords: string[]) {
   return partialLengths(termWords).some((length) => startsWithWords(textWords, termWords.slice(-length)));
+}
+
+function longestWord(words: string[]) {
+  return words.reduce((longest, word) => (word.length > longest.length ? word : longest), "");
+}
+
+async function searchSegments(ctx: QueryCtx, terms: string) {
+  return await ctx.db
+    .query("transcriptSegments")
+    .withSearchIndex("search_folded", (q) => q.search("textFolded", terms))
+    .take(CANDIDATE_LIMIT);
+}
+
+async function segmentCandidates(ctx: QueryCtx, folded: string, termWords: string[]) {
+  const searches = [searchSegments(ctx, folded)];
+  if (termWords.length > 1) {
+    searches.push(searchSegments(ctx, longestWord(contentWords(termWords)) || longestWord(termWords)));
+  }
+  return uniqueById((await Promise.all(searches)).flat());
 }
 
 async function adjacentSegment(ctx: QueryCtx, segment: Doc<"transcriptSegments">, direction: "next" | "previous") {
@@ -83,12 +126,12 @@ async function findSplitPhrase(ctx: QueryCtx, segment: Doc<"transcriptSegments">
 }
 
 async function rankSegment(ctx: QueryCtx, segment: Doc<"transcriptSegments">, termWords: string[]) {
-  const match = classify(toWords(segment.text), termWords);
-  if (match === "phrase" || termWords.length < 2) {
-    return { ...segment, match };
+  const ranked = scored(segment, toWords(segment.text), termWords);
+  if (ranked.match === "phrase" || termWords.length < 2) {
+    return ranked;
   }
   const joined = await findSplitPhrase(ctx, segment, termWords);
-  return joined ? { ...joined, match: "phrase" as const } : { ...segment, match };
+  return joined ? { ...joined, match: "phrase" as const, score: 1 } : ranked;
 }
 
 function uniqueById<T extends { _id: string }>(items: T[]) {
@@ -133,16 +176,13 @@ export const all = query({
       .query("topics")
       .withSearchIndex("search_text", (q) => q.search("searchText", folded))
       .take(CANDIDATE_LIMIT);
-    const segmentCandidates = await ctx.db
-      .query("transcriptSegments")
-      .withSearchIndex("search_folded", (q) => q.search("textFolded", folded))
-      .take(CANDIDATE_LIMIT);
+    const candidates = await segmentCandidates(ctx, folded, termWords);
 
     const topics = topicCandidates
-      .map((topic) => ({ ...topic, match: classify(toWords(`${topic.title} ${topic.summary}`), termWords) }))
+      .map((topic) => scored(topic, toWords(`${topic.title} ${topic.summary}`), termWords))
       .sort(byMatch)
       .slice(0, TOPIC_LIMIT);
-    const rankedSegments = await Promise.all(segmentCandidates.map((segment) => rankSegment(ctx, segment, termWords)));
+    const rankedSegments = await Promise.all(candidates.map((segment) => rankSegment(ctx, segment, termWords)));
     const segments = uniqueById(rankedSegments.sort(byMatch)).slice(0, SEGMENT_LIMIT);
 
     const episodes = await loadEpisodes(ctx, [

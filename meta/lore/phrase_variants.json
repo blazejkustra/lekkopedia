@@ -1,9 +1,26 @@
 {
  "Bądźcie lekko stronniczy": {
   "patterns": [
-   {"regex": "(?<![a-z0-9])(?:badzc\\w*|pozostancie|jestescie|bedziecie|zostancie|wascie)(?: \\w+){0,2} stron+i\\w*", "lastSeconds": 150},
-   {"regex": "(?<![a-z0-9])(?:badzcie|pozostancie|jestescie)(?: aplauz)? lekk\\w*", "lastSeconds": 150},
-   {"regex": "(?<![a-z0-9])lekk\\w* stron+icz\\w*", "lastSeconds": 45}
+   {
+    "regex": "(?<![a-z0-9])(?:badzc\\w*|pozostancie|jestescie|bedziecie|zostancie|wascie)(?: \\w+){0,2} stron+i\\w*",
+    "lastSeconds": 150
+   },
+   {
+    "regex": "(?<![a-z0-9])(?:badzcie|pozostancie|jestescie)(?: aplauz)? lekk\\w*",
+    "lastSeconds": 150
+   },
+   {
+    "regex": "(?<![a-z0-9])lekk\\w* stron+icz\\w*",
+    "lastSeconds": 45
+   }
+  ]
+ },
+ "10 kg karpia": {
+  "label": "Mogłam kupić za to 10 kg karpia",
+  "patterns": [
+   {
+    "regex": "(?<![a-z0-9])(?:10|dziesiec) (?:kg|kilo|kil|kilogramow) karpia"
+   }
   ]
  }
 }

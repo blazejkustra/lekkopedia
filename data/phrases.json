@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2240,
-  "episodeCount": 2011,
+  "count": 2249,
+  "episodeCount": 2019,
   "byYear": [
    {
     "year": 2011,
@@ -51,7 +51,7 @@
    },
    {
     "year": 2026,
-    "count": 181
+    "count": 190
    }
   ],
   "rank": 1
@@ -149,15 +149,40 @@
  {
   "slug": "chlopa-nie-ma",
   "phrase": "Chłopa nie ma",
-  "count": 35,
-  "episodeCount": 20,
+  "count": 36,
+  "episodeCount": 21,
   "byYear": [
    {
     "year": 2026,
-    "count": 35
+    "count": 36
    }
   ],
   "rank": 4
+ },
+ {
+  "slug": "lecisz-aniolku-dawaj",
+  "phrase": "Lecisz, aniołku, dawaj",
+  "count": 34,
+  "episodeCount": 32,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 3
+   },
+   {
+    "year": 2024,
+    "count": 11
+   },
+   {
+    "year": 2025,
+    "count": 8
+   },
+   {
+    "year": 2026,
+    "count": 12
+   }
+  ],
+  "rank": 5
  },
  {
   "slug": "raczki-jak-z-bursztynu",
@@ -182,32 +207,32 @@
     "count": 7
    }
   ],
-  "rank": 5
+  "rank": 6
  },
  {
-  "slug": "lecisz-aniolku-dawaj",
-  "phrase": "Lecisz, aniołku, dawaj",
+  "slug": "10-kg-karpia",
+  "phrase": "Mogłam kupić za to 10 kg karpia",
   "count": 33,
-  "episodeCount": 31,
+  "episodeCount": 32,
   "byYear": [
    {
     "year": 2023,
-    "count": 3
+    "count": 1
    },
    {
     "year": 2024,
-    "count": 11
+    "count": 4
    },
    {
     "year": 2025,
-    "count": 8
+    "count": 14
    },
    {
     "year": 2026,
-    "count": 11
+    "count": 14
    }
   ],
-  "rank": 6
+  "rank": 7
  },
  {
   "slug": "bogactwo-czesc-glowna",
@@ -236,13 +261,13 @@
     "count": 9
    }
   ],
-  "rank": 7
+  "rank": 8
  },
  {
   "slug": "fiu-fiu-fiu-ekstra",
   "phrase": "fiu fiu fiu",
-  "count": 30,
-  "episodeCount": 25,
+  "count": 31,
+  "episodeCount": 26,
   "byYear": [
    {
     "year": 2013,
@@ -262,16 +287,16 @@
    },
    {
     "year": 2026,
-    "count": 5
+    "count": 6
    }
   ],
-  "rank": 8
+  "rank": 9
  },
  {
   "slug": "idziesz-do-piekla",
   "phrase": "Idziesz do piekła",
-  "count": 28,
-  "episodeCount": 28,
+  "count": 29,
+  "episodeCount": 29,
   "byYear": [
    {
     "year": 2023,
@@ -287,16 +312,16 @@
    },
    {
     "year": 2026,
-    "count": 11
+    "count": 12
    }
   ],
-  "rank": 9
+  "rank": 10
  },
  {
   "slug": "zgadzam-sie-z-przedmowca",
   "phrase": "Zgadzam się z przedmówcą",
-  "count": 28,
-  "episodeCount": 27,
+  "count": 29,
+  "episodeCount": 28,
   "byYear": [
    {
     "year": 2025,
@@ -304,10 +329,10 @@
    },
    {
     "year": 2026,
-    "count": 17
+    "count": 18
    }
   ],
-  "rank": 10
+  "rank": 11
  },
  {
   "slug": "zenada-na-maksa",
@@ -328,13 +353,13 @@
     "count": 10
    }
   ],
-  "rank": 11
+  "rank": 12
  },
  {
   "slug": "dzis-sam-jestem-dziadkiem",
   "phrase": "Dziś sam jestem dziadkiem",
-  "count": 24,
-  "episodeCount": 22,
+  "count": 25,
+  "episodeCount": 23,
   "byYear": [
    {
     "year": 2024,
@@ -346,10 +371,10 @@
    },
    {
     "year": 2026,
-    "count": 11
+    "count": 12
    }
   ],
-  "rank": 12
+  "rank": 13
  },
  {
   "slug": "kocha-nasz-kraj-polske",
@@ -370,7 +395,7 @@
     "count": 3
    }
   ],
-  "rank": 13
+  "rank": 14
  },
  {
   "slug": "niestety-panie-producencie",
@@ -391,7 +416,7 @@
     "count": 9
    }
   ],
-  "rank": 14
+  "rank": 15
  },
  {
   "slug": "mati-montuje-ten-odcinek",
@@ -424,7 +449,7 @@
     "count": 8
    }
   ],
-  "rank": 15
+  "rank": 16
  },
  {
   "slug": "szkoda-strzepic-ryja",
@@ -449,7 +474,7 @@
     "count": 7
    }
   ],
-  "rank": 16
+  "rank": 17
  },
  {
   "slug": "sock-it-to-me",
@@ -470,7 +495,7 @@
     "count": 8
    }
   ],
-  "rank": 17
+  "rank": 18
  },
  {
   "slug": "ach-ten-wlodek",
@@ -499,7 +524,7 @@
     "count": 7
    }
   ],
-  "rank": 18
+  "rank": 19
  },
  {
   "slug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
@@ -528,7 +553,7 @@
     "count": 7
    }
   ],
-  "rank": 19
+  "rank": 20
  },
  {
   "slug": "baba-przychodzi-do-lekarza",
@@ -553,7 +578,7 @@
     "count": 1
    }
   ],
-  "rank": 20
+  "rank": 21
  },
  {
   "slug": "gaz-gaz-gaz",
@@ -578,7 +603,7 @@
     "count": 3
    }
   ],
-  "rank": 21
+  "rank": 22
  },
  {
   "slug": "wroclaw-nie-jest-czescia-polski",
@@ -611,7 +636,7 @@
     "count": 4
    }
   ],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "wizja-komunizmu",
@@ -632,7 +657,7 @@
     "count": 3
    }
   ],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
@@ -661,13 +686,13 @@
     "count": 3
    }
   ],
-  "rank": 24
+  "rank": 25
  },
  {
   "slug": "juz-widze-ze-nudne",
   "phrase": "Już widzę, że nudne",
-  "count": 13,
-  "episodeCount": 13,
+  "count": 14,
+  "episodeCount": 14,
   "byYear": [
    {
     "year": 2025,
@@ -675,10 +700,10 @@
    },
    {
     "year": 2026,
-    "count": 5
+    "count": 6
    }
   ],
-  "rank": 25
+  "rank": 26
  },
  {
   "slug": "sajonara",
@@ -699,7 +724,7 @@
     "count": 10
    }
   ],
-  "rank": 26
+  "rank": 27
  },
  {
   "slug": "prawda-w-tiktoku-zakleta",
@@ -716,7 +741,7 @@
     "count": 5
    }
   ],
-  "rank": 27
+  "rank": 28
  },
  {
   "slug": "pachnie-patologia",
@@ -733,7 +758,7 @@
     "count": 9
    }
   ],
-  "rank": 28
+  "rank": 29
  },
  {
   "slug": "be-cringe-be-free",
@@ -752,19 +777,6 @@
    {
     "year": 2014,
     "count": 1
-   }
-  ],
-  "rank": 29
- },
- {
-  "slug": "paroweczki-kajzereczki-i-czteropak",
-  "phrase": "Paróweczki, kajzereczki i czteropak",
-  "count": 7,
-  "episodeCount": 6,
-  "byYear": [
-   {
-    "year": 2026,
-    "count": 7
    }
   ],
   "rank": 30
