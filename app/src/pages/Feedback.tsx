@@ -15,6 +15,14 @@ function errorMessage(error: unknown) {
   return known ?? "Nie udało się wysłać. Spróbuj za chwilę.";
 }
 
+function readablePath(path: string) {
+  try {
+    return decodeURIComponent(path);
+  } catch {
+    return path;
+  }
+}
+
 function safeReturnPath(from: string) {
   return from.startsWith("/") && !from.startsWith("//") ? from : paths.home();
 }
@@ -87,7 +95,7 @@ export function Feedback({ initialText, from }: { initialText: string; from: str
             Strona
             <input tabIndex={-1} autoComplete="off" value={website} onChange={(event) => setWebsite(event.target.value)} />
           </label>
-          {from && <p className="row-meta">Wysyłasz ze strony {from}</p>}
+          {from && <p className="row-meta">Wysyłasz ze strony {readablePath(from)}</p>}
           <button type="submit" className="button-primary" disabled={!ready}>
             {status.kind === "sending" ? "Wysyłam…" : "Wyślij"}
           </button>
