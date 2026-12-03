@@ -73,7 +73,7 @@ function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: nu
   if (isOverdue(estimate, now)) {
     return (
       <div className="hero-next">
-        <p className="hero-headline">Karol jeszcze nie kliknął.</p>
+        <p className="hero-headline">Kacper jeszcze nie kliknął.</p>
         <p className="hero-schedule">Miało być o {estimate.typicalTime}. Palec już nad przyciskiem, chyba.</p>
       </div>
     );
@@ -82,7 +82,7 @@ function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: nu
     <div className="hero-next">
       <p className="hero-headline">Kolejny odcinek za<span className="hero-star">*</span></p>
       {nextSlot(estimate, now) !== null && <Countdown target={nextSlot(estimate, now) ?? now} now={now} />}
-      <p className="hero-schedule"><span className="hero-star">*</span>jak Karol kliknie „Opublikuj”. {scheduleLabel(estimate)}</p>
+      <p className="hero-schedule"><span className="hero-star">*</span>jak Kacper kliknie „Opublikuj”. {scheduleLabel(estimate)}</p>
     </div>
   );
 }
