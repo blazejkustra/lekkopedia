@@ -310047,5 +310047,144 @@
     "text": "Działa. Nie updatuj."
    }
   ]
+ },
+ {
+  "id": "w0Hx5LaI-qk",
+  "title": "Chłop oszukał butelkomat",
+  "date": "2026-12-03",
+  "duration": 948,
+  "summary": "Prowadzący omawiają sprawę mężczyzny z Bielska Podlaskiego, który płacił za zakupy podrobionymi kuponami z butelkomatu, a następnie rozmawiają o doniesieniach o dowodzie hipotezy Riemanna i o matematyku Grigoriju Perelmanie. Dalej poruszają temat AI w muzyce i filmie (Tidal, David Fincher, firma Bena Afflecka). Odcinek kończy się polecanym przez widza utworem „Gorące noce i dnie” jako przykładem ludzkiej twórczości.",
+  "topics": [
+   {
+    "start_seconds": 3,
+    "title": "Oszustwo na kupony z butelkomatu",
+    "summary_1_sentence": "41-latek z Bielska Podlaskiego usłyszał 33 zarzuty za realizowanie podrobionych kuponów kaucyjnych, a straty sklepu oszacowano na blisko 11 tysięcy złotych.",
+    "tags": [
+     "butelkomat",
+     "kaucja",
+     "oszustwo",
+     "vibe coding",
+     "bielsk podlaski"
+    ]
+   },
+   {
+    "start_seconds": 193,
+    "title": "Dygresja o przyzwoitości",
+    "summary_1_sentence": "Prowadzący nawiązują do okrzyku o przyzwoitości skierowanego do Sakiewicza i żartują o przekonaniu, że sprzeciw innych potwierdza wagę własnych działań.",
+    "tags": [
+     "sakiewicz",
+     "przyzwoitość",
+     "dygresja"
+    ]
+   },
+   {
+    "start_seconds": 238,
+    "title": "Hipoteza Riemanna i AI",
+    "summary_1_sentence": "Rozmowa dotyczy doniesień, że matematyk związany z Anthropic udowodnił hipotezę Riemanna (co według prowadzących nie jest jeszcze ostatecznie potwierdzone), wywiadu Winiego z dr. Tomaszem Millerem i postępów AI w matematyce.",
+    "tags": [
+     "matematyka",
+     "hipoteza riemanna",
+     "anthropic",
+     "ai",
+     "liczby pierwsze",
+     "wini"
+    ]
+   },
+   {
+    "start_seconds": 417,
+    "title": "Perelman i problemy milenijne",
+    "summary_1_sentence": "Prowadzący z podziwem opowiadają o rosyjskim geniuszu, który rozwiązał jeden z problemów milenijnych, odmówił przyjęcia nagrody i unikał mediów.",
+    "tags": [
+     "perelman",
+     "problemy milenijne",
+     "matematyka",
+     "nagrody",
+     "geniusz"
+    ]
+   },
+   {
+    "start_seconds": 529,
+    "title": "Tidal kontra muzyka z AI",
+    "summary_1_sentence": "Tidal zapowiada usuwanie od 9 grudnia utworów wygenerowanych przez AI, które według przytoczonych danych stanowiły 43% kawałków wrzuconych w ostatnich 90 dniach.",
+    "tags": [
+     "tidal",
+     "muzyka",
+     "ai",
+     "streaming"
+    ]
+   },
+   {
+    "start_seconds": 595,
+    "title": "Fincher i Affleck o AI w filmie",
+    "summary_1_sentence": "Prowadzący omawiają otwarte przyznanie Davida Finchera do użycia AI w nowym filmie oraz zakup firmy InterPositive Bena Afflecka przez Netflix.",
+    "tags": [
+     "david fincher",
+     "ben affleck",
+     "netflix",
+     "film",
+     "ai"
+    ]
+   },
+   {
+    "start_seconds": 712,
+    "title": "AI rap i muzyka na siłkę",
+    "summary_1_sentence": "Prowadzący słuchają popularnego rapu wygenerowanego przez AI, w tym utworu Starego Lwa, i kpią z jego jakości.",
+    "tags": [
+     "ai rap",
+     "stary lew",
+     "siłownia",
+     "streaming"
+    ]
+   },
+   {
+    "start_seconds": 797,
+    "title": "Gorące noce i dnie",
+    "summary_1_sentence": "Na koniec prowadzący puszczają nadesłany przez widza Artura utwór Carringtona i zachęcają do wspierania prawdziwych artystów.",
+    "tags": [
+     "carrington",
+     "polska muzyka",
+     "od widza",
+     "artyści",
+     "zakończenie"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Błażej",
+   "Tomasz Sakiewicz",
+   "Wini",
+   "Bernhard Riemann",
+   "Tomasz Miller",
+   "Marcin Najman",
+   "Wojtek",
+   "Grigorij Perelman",
+   "Kaczyński",
+   "David Fincher",
+   "Quentin Tarantino",
+   "Ben Affleck",
+   "Stary Lew",
+   "Artur",
+   "Carrington"
+  ],
+  "running_jokes": [
+   "Zmęczony życiem Ben Affleck",
+   "„I na to wszystko wchodzi Wini”",
+   "Problemy milenijne przekręcone na problemy milenialsów, np. jak zebrać na wkład własny",
+   "Licytowanie się na to, kto mieszkał w mniejszym pokoju"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 166,
+    "text": "Kochani, nie nadstawiajmy karku za takie kwoty, bo 8 lat to jest bardzo dużo."
+   },
+   {
+    "start_seconds": 477,
+    "text": "Przeszkadzasz mi, zbieram grzyby."
+   },
+   {
+    "start_seconds": 894,
+    "text": "Prawdziwa inteligencja zawsze pokona, jeżeli chodzi o sztukę, to co zostało wygenerowane."
+   }
+  ]
  }
 ]

@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2249,
-   "episodeCount": 2019,
+   "count": 2250,
+   "episodeCount": 2020,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,12 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "Zk9DEsRKZKE",
-     "title": "Poznajcie LEKKOPEDIĘ",
-     "date": "2026-12-02"
+     "videoId": "w0Hx5LaI-qk",
+     "title": "Chłop oszukał butelkomat",
+     "number": 2741,
+     "date": "2026-12-03"
     },
-    "startSeconds": 902
+    "startSeconds": 926
    },
    "recentCount": 199,
    "homeRank": 1
@@ -154,7 +155,7 @@
     "startSeconds": 143
    },
    "recentCount": 4,
-   "homeRank": 20
+   "homeRank": 21
   },
   {
    "slug": "prosze-o-film",
@@ -858,8 +859,8 @@
     },
     "startSeconds": 256
    },
-   "recentCount": 10,
-   "homeRank": 15
+   "recentCount": 9,
+   "homeRank": 16
   },
   {
    "slug": "maklowicz",
@@ -967,7 +968,7 @@
     "startSeconds": null
    },
    "recentCount": 4,
-   "homeRank": 26
+   "homeRank": 27
   },
   {
    "slug": "zenada-na-maksa",
@@ -1138,7 +1139,7 @@
     "startSeconds": null
    },
    "recentCount": 7,
-   "homeRank": 24
+   "homeRank": 25
   },
   {
    "slug": "dzis-sam-jestem-dziadkiem",
@@ -1243,7 +1244,7 @@
     "startSeconds": 306
    },
    "recentCount": 9,
-   "homeRank": 16
+   "homeRank": 15
   },
   {
    "slug": "kryska",
@@ -1412,7 +1413,7 @@
     "startSeconds": 412
    },
    "recentCount": 7,
-   "homeRank": 27
+   "homeRank": 28
   },
   {
    "slug": "fryzura-karola",
@@ -1481,7 +1482,7 @@
     "startSeconds": 227
    },
    "recentCount": 8,
-   "homeRank": 23
+   "homeRank": 24
   },
   {
    "slug": "ach-ten-wlodek",
@@ -1516,7 +1517,43 @@
     "startSeconds": 73
    },
    "recentCount": 8,
-   "homeRank": 21
+   "homeRank": 22
+  },
+  {
+   "slug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "name": "Jak się żyje w mieście, wypadałoby wiele rzeczy wiedzieć",
+   "aliases": [
+    "jak się żyje w mieście",
+    "w mieście wypadałoby wiele rzeczy wiedzieć",
+    "wypadałoby wiele rzeczy wiedzieć"
+   ],
+   "kind": "joke",
+   "description": "Pouczający komentarz kierowany do kogoś, kto nie zna rzeczy powszechnie znanej. W 2022 padł po rozmowie o nazwach marek, które stały się rzeczownikami pospolitymi, a w 2026 jako uszczypliwość, gdy ktoś nie słyszał o „Rzeczpospolitej”.",
+   "origin": "nie wiadomo",
+   "tier": 4,
+   "count": 18,
+   "episodeCount": 18,
+   "rank": 44,
+   "first": {
+    "episode": {
+     "videoId": "wcPtcSVydpE",
+     "title": "Ważny komunikat z Federacji Galaktycznej - Lekko Stronniczy 1703",
+     "number": 1703,
+     "date": "2022-04-13"
+    },
+    "startSeconds": 251
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w0Hx5LaI-qk",
+     "title": "Chłop oszukał butelkomat",
+     "number": 2741,
+     "date": "2026-12-03"
+    },
+    "startSeconds": 356
+   },
+   "recentCount": 9,
+   "homeRank": 20
   },
   {
    "slug": "sock-it-to-me",
@@ -1530,7 +1567,7 @@
    "tier": 4,
    "count": 18,
    "episodeCount": 17,
-   "rank": 44,
+   "rank": 45,
    "first": {
     "episode": {
      "videoId": "Uh51IwOYEKo",
@@ -1565,7 +1602,7 @@
    "tier": 4,
    "count": 17,
    "episodeCount": 17,
-   "rank": 45,
+   "rank": 46,
    "first": {
     "episode": {
      "videoId": "3Zty8EZEU7E",
@@ -1585,42 +1622,6 @@
    },
    "recentCount": 2,
    "homeRank": 56
-  },
-  {
-   "slug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "name": "Jak się żyje w mieście, wypadałoby wiele rzeczy wiedzieć",
-   "aliases": [
-    "jak się żyje w mieście",
-    "w mieście wypadałoby wiele rzeczy wiedzieć",
-    "wypadałoby wiele rzeczy wiedzieć"
-   ],
-   "kind": "joke",
-   "description": "Pouczający komentarz kierowany do kogoś, kto nie zna rzeczy powszechnie znanej. W 2022 padł po rozmowie o nazwach marek, które stały się rzeczownikami pospolitymi, a w 2026 jako uszczypliwość, gdy ktoś nie słyszał o „Rzeczpospolitej”.",
-   "origin": "nie wiadomo",
-   "tier": 4,
-   "count": 17,
-   "episodeCount": 17,
-   "rank": 46,
-   "first": {
-    "episode": {
-     "videoId": "wcPtcSVydpE",
-     "title": "Ważny komunikat z Federacji Galaktycznej - Lekko Stronniczy 1703",
-     "number": 1703,
-     "date": "2022-04-13"
-    },
-    "startSeconds": 251
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "sB2nZPoyyx4",
-     "title": "Dlaczego nie czytamy książek?",
-     "number": 2710,
-     "date": "2026-10-21"
-    },
-    "startSeconds": 204
-   },
-   "recentCount": 8,
-   "homeRank": 28
   },
   {
    "slug": "maciej-gadek-krol-memow",
@@ -1759,7 +1760,7 @@
     "startSeconds": 467
    },
    "recentCount": 8,
-   "homeRank": 25
+   "homeRank": 26
   },
   {
    "slug": "wieliczka",
@@ -1896,7 +1897,7 @@
     "startSeconds": 788
    },
    "recentCount": 9,
-   "homeRank": 22
+   "homeRank": 23
   },
   {
    "slug": "gaz-gaz-gaz",
@@ -40597,6 +40598,19 @@
    "text": "sobie wejść i poklikać. Bardzo pięknie dziękujemy. Trzymajcie się i bądźcie lekko >> stronniczy. >> Do widzeniaara. >> Kocham cię. He."
   },
   {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "w0Hx5LaI-qk",
+   "episode": {
+    "videoId": "w0Hx5LaI-qk",
+    "title": "Chłop oszukał butelkomat",
+    "number": 2741,
+    "date": "2026-12-03"
+   },
+   "date": "2026-12-03",
+   "startSeconds": 926,
+   "text": "Zobaczymy się jutro w programie, który nazywa się Lekko >> stronniczy. >> Gorące noce i dnie. Ciało ci się. Każdy oddel odbiera siłżenie."
+  },
+  {
    "entrySlug": "pani-kasia",
    "videoId": "J34kjeeZDWQ",
    "episode": {
@@ -60392,6 +60406,228 @@
    "text": ">> No w tych sprzedawałem Leibniz, nie no jest tam. >> austriackiego malarza? >> >> Włodek. >> Ach ten Włodek. >> Druga wojna światowa nie była aż tak dawno temu, żeby już można było się z niej śmiać. >> Nie, bo widziałem mapę z najbardziej znanymi ludźmi z każdego kraju. W Polsce był Szopen. >> Mów głośniej chłopcze."
   },
   {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "wcPtcSVydpE",
+   "episode": {
+    "videoId": "wcPtcSVydpE",
+    "title": "Ważny komunikat z Federacji Galaktycznej - Lekko Stronniczy 1703",
+    "number": 1703,
+    "date": "2022-04-13"
+   },
+   "date": "2022-04-13",
+   "startSeconds": 251,
+   "text": "pianpur pianpur sami junkersami junkersami to nie słyszałam słyszałam umieścić dwukołowce napędzane siłą nóg są rowerami nadzorował chodzi o od brytyjskiej firmy Rover z tego nie wiedziałem czego nie wiedziałem jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć jak"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "xiNreXMnJ1g",
+   "episode": {
+    "videoId": "xiNreXMnJ1g",
+    "title": "Zabawny język Czechów - Lekko Stronniczy 1918",
+    "number": 1918,
+    "date": "2023-02-08"
+   },
+   "date": "2023-02-08",
+   "startSeconds": 403,
+   "text": "śmiesznie to nie widziałeś o tym nie jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć w Polsce podobne rzeczy się dzieją tylko na bogatszych autach wiesz No właśnie w tym syfie jeżdżone jedni z najbogatszych ale akurat McLaren w Polsce podobne rzeczy tylko właśnie z macarenem w roli głównej ani z jakąś"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "5x2h-zA-PO8",
+   "episode": {
+    "videoId": "5x2h-zA-PO8",
+    "title": "800 PLUS: Kaczyński wygra wybory 2023, a Popek Monster zagra na dzień dziecka- Lekko Stronniczy 1993",
+    "number": 1993,
+    "date": "2023-05-24"
+   },
+   "date": "2023-05-24",
+   "startSeconds": 667,
+   "text": "go można kupić w sklepach i tak dalej pamiętam jeśli ktoś Jeśli ktoś ma kłopot z alkoholem że kupuje między północą a 5:30 dla niego to będzie problem A w kontek miast tego jak się w mieście żyje jak się żyje w mieście wypadałoby"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "i0BICB3VIjE",
+   "episode": {
+    "videoId": "i0BICB3VIjE",
+    "title": "Beka z KLANU i paragony grozy- Lekko Stronniczy 2008",
+    "number": 2008,
+    "date": "2023-09-13"
+   },
+   "date": "2023-09-13",
+   "startSeconds": 316,
+   "text": "ale ale to że uciekające psy są potem odnajdywane na koncertach metaliki to nowość A tego nie znam jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć A widzisz w Kalifornii takie rzeczy się wydarzają że psa odnaleziono na koncercie Metalliki o jest wideo idealnie ekstra nasz program to takie commentary specjalne"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "pf8P08NjLiI",
+   "episode": {
+    "videoId": "pf8P08NjLiI",
+    "title": "Mój stary to fan wędkarstwa",
+    "date": "2023-10-11"
+   },
+   "date": "2023-10-11",
+   "startSeconds": 140,
+   "text": "tak ale takie bardziej krajobrazowe czy jakś animac po jak to wygląda też super wygląda z zewnątrz nie że to jest niesamowite że masz ekrany wewnątrz jeszcze masz ekrany które ca cały czas się na zewnątrz a to tego nie wiedziałem jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć Kurde C mieszkasz WID coś"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "FCcwW8tuy6k",
+   "episode": {
+    "videoId": "FCcwW8tuy6k",
+    "title": "QUIZ: prawie jak 1 z 10, ale jesteś uczniem podstawówki",
+    "date": "2024-02-14"
+   },
+   "date": "2024-02-14",
+   "startSeconds": 655,
+   "text": "jesze czerwonych owocówka rzodkiewka pięknie ckw jest czerwona jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć pić dobrych filmów Ojciec chrzestny 1 Ojciec chrzestny 2 Matrix gorączka doni Darko 25 godzina Wielkie"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "xwzTsMhn9M0",
+   "episode": {
+    "videoId": "xwzTsMhn9M0",
+    "title": "MÓJ NAJWIĘKSZY KOSZMAR",
+    "date": "2024-04-17"
+   },
+   "date": "2024-04-17",
+   "startSeconds": 225,
+   "text": "mieście to pewne rzeczy trzeba wiedzieć jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć Nie wiem czy dałoby się wyłączać na czas kiedy te kuny tam akurat nie chodzą bo wątpię żeby Faktycznie w garażu podziemnym kuny chodziły a a to nie było u ciebie w garażu wakcje macie Kuny w infj dokładnie nie nie mamy A czyli to ktoś miał w aucie i piszczy cały czas daj"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "HXScGS0U3M8",
+   "episode": {
+    "videoId": "HXScGS0U3M8",
+    "title": "Widzimy się we wrześniu!",
+    "date": "2025-06-27"
+   },
+   "date": "2025-06-27",
+   "startSeconds": 209,
+   "text": "i jaką taśmę wybierasz. Wytłumaczum jak się żyje w mieście. Wypadałoby wiele rzeczy wiedzieć, bo już parę lat temu Sony wymyśliło sobie przenośną klimatyzację."
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "pmJj2RX2B-k",
+   "episode": {
+    "videoId": "pmJj2RX2B-k",
+    "title": "Kto dba o wizerunek Karola?",
+    "date": "2025-09-25"
+   },
+   "date": "2025-09-25",
+   "startSeconds": 745,
+   "text": "jakie dramy, najważniejsze, takie bullet pointy, to byłbym bardzo wdzięczny, bo chciałbym wiedzieć >> jak się żyje w mieście. Wypadałoby wiele rzeczy wiedzieć. >> Chciałoby się dowiedzieć i wiem, że jest tutaj osoba, albo nawet więcej niż jedna, która mi to wyjaśni. Dziękuję bardzo. To była szczera prośba, a wzy >> w przyszłym tygodniu będziemy mogli do tego nawiązać. Tymczasem dziękujemy. Zerknij"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "RLf5bPp9DCE",
+   "episode": {
+    "videoId": "RLf5bPp9DCE",
+    "title": "Znani ludzie z Ropczyc",
+    "date": "2025-12-10"
+   },
+   "date": "2025-12-10",
+   "startSeconds": 133,
+   "text": "wiadomo, że nie jest z samychczyc pochodziła babcia. Pokaż na mapsach gdzie jest Lubzina. Są bok stary wszyscy wiedzą gdzie jest Lubzina. >> No ale ja nie wiem gdzie jest Lubzina. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć >> stary w stronę Dębicy. >> Czyli Mati Borek, czyli matka Jacka White mogła wpaść na Matiego Borka stary w Lubinie. >> Równo między Dębicą a Robczycami. >> Tak."
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "RhBFm46if8I",
+   "episode": {
+    "videoId": "RhBFm46if8I",
+    "title": "Co dawać jako prezent z okazji narodzin",
+    "date": "2026-02-04"
+   },
+   "date": "2026-02-04",
+   "startSeconds": 476,
+   "text": "porodówka. To nie tak działa. >> Ja tutaj widzę współpraca płatna Szpital Medic. >> Tuż wyżej masz napisane: \"Początkowo został on oznaczony jedynie wyrażeniem współpraca\". I tak nie można oznaczać tylko hasłem współpraca. Musi być albo reklama, albo współpraca reklamowa. >> A to ja nie wiedziałem >> jak się żyje w mieście. Wypadałoby wiele rzeczy wiedzieć. Najłatwiej jest po prostu pisać reklama."
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "O84k6BwYDLE",
+   "episode": {
+    "videoId": "O84k6BwYDLE",
+    "title": "Sprawdzamy naszą sprawność fizyczną",
+    "date": "2026-05-21"
+   },
+   "date": "2026-05-21",
+   "startSeconds": 331,
+   "text": ">> Niestety bardzo słyszałam, ponieważ mieszkam tutaj. >> Ja jestem bardzo przeciwna, że tak powiem. Ja >> ja nie lubię tych radiuch bardziej. Ja rozumiem ludzi, którzy mają, zwłaszcza na Wilanowie to nie jest jednak centrum Warszawy, którzy mają z tym problem, że jest głośniej. >> A czyli dla ludzi to nie jest centrum świat. >> Mieszka w mieście, >> jak się żyje w mieście wypadałoby wiele rzeczy "
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "e1SwRT-VXl4",
+   "episode": {
+    "videoId": "e1SwRT-VXl4",
+    "title": "Ile kosztuje chleb w Warszawie",
+    "date": "2026-06-19"
+   },
+   "date": "2026-06-19",
+   "startSeconds": 301,
+   "text": "będą połowę tańsze, a nie sezonowe z tego roku zbierane, wiesz, jagody świeże, bo to jest zupełnie inna cena półpruktu i to ci robi cenę potem jego dzianki. >> Może ja nawet nie wiem jaka jest różnica od smaku między jagodami a borówkami. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Nie chcę się teraz wydurnić czy ja bym był w stanie rozpoznać. Nie wiem. Nie robiłem nigdy takiego"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "13CVH-Xrl9Q",
+   "episode": {
+    "videoId": "13CVH-Xrl9Q",
+    "title": "Jaki będzie film (albo serial) Lalka?",
+    "date": "2026-09-09"
+   },
+   "date": "2026-09-09",
+   "startSeconds": 467,
+   "text": "sobie myślałem, kurczę, chciałbyś go to zobaczyć, bo to jest taka strasznie ciekawa wersja filmu. >> Ile było osób na sali? >> Sześć. >> Sześć? Jaki projektor? >> Nie wiem. Wódeczku, nie pytałem. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Stary, ty widziałeś obsadę? >> Pokaż. Tam są everyone. Dorociński, Kamila Urzędowska, Marek Kondrad, Maja Komorowska, Agata Kulesza, Andrzej "
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "REThY5L4YNM",
+   "episode": {
+    "videoId": "REThY5L4YNM",
+    "title": "Kukiriniarze zawładnęli polskimi drogami",
+    "date": "2026-09-30"
+   },
+   "date": "2026-09-30",
+   "startSeconds": 44,
+   "text": ">> co wiosk teraz ty nie, bo mi złamiesz. E, >> ja, pokaż, >> pokaż. >> Nie, nie, nie, nie. Widać, >> prawda? Nie, bo w złym miejscu łapiesz. Tu trzeba bardziej złapać. >> No to nie, to bez sensu. Ty, ty mi wciskałeś tu. >> No dobra, spróbuj. >> Nie chcę ci palców połamać, wiesz. Okej, dobra. Czy ty wiesz kim są kukuryniarze? >> Nie, >> powinienem. Nie, nie powinienem. >> Jak się żyje w mieście, w"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "weXNhfKTquY",
+   "episode": {
+    "videoId": "weXNhfKTquY",
+    "title": "Ile regenerują się komórki mózgu",
+    "date": "2026-10-14"
+   },
+   "date": "2026-10-14",
+   "startSeconds": 122,
+   "text": "parlamencie? >> Nie. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Masz Facebooka na tym swoim komputerku? >> Muszę sprawdzić. Karol i wpisz Robert Rutkowski w swojej wyszukiwarce. >> Muszę. >> Musisz. >> Mam dwóch wspólnych zdj >> kłamiesz. >> Proszę, żeby nie było, że zmyślam. >> Wow. Wow. >> To mnie przekonało. >> A no to ty nie mogłeś przecież pić"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "sB2nZPoyyx4",
+   "episode": {
+    "videoId": "sB2nZPoyyx4",
+    "title": "Dlaczego nie czytamy książek?",
+    "number": 2710,
+    "date": "2026-10-21"
+   },
+   "date": "2026-10-21",
+   "startSeconds": 204,
+   "text": "wybitna. >> Zafera. Jest afera czy co? >> To ty nic nie wiesz, >> nie? >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Słyszałeś kiedyś o Rzeczpospolitej? O >> Tokarczuk słyszałem. >> A o Rzeczpospolitej słyszałeś? >> Nie. >> A w ogóle chciałem ci podziękować. Proszę >> stary, jak wejdziesz se do mojego telefonu i wejdziesz na ekran główny wiz Rzeczpospolitą >> zobaczysz Rzeczpospie"
+  },
+  {
+   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
+   "videoId": "w0Hx5LaI-qk",
+   "episode": {
+    "videoId": "w0Hx5LaI-qk",
+    "title": "Chłop oszukał butelkomat",
+    "number": 2741,
+    "date": "2026-12-03"
+   },
+   "date": "2026-12-03",
+   "startSeconds": 356,
+   "text": "odpowiedzi na to. A skąd powstała materia? >> Skąd powstała materia? I >> czyli to w ogóle jest no nie do końca z matematyką związane. Nie do końca też z hipotetą Rimana. >> No i fajnie. >> No nie jest to do końca matematyczne pytanie, to trzeba przyznać. >> No. No to skąd? >> No. No dawaj. Słucham. >> Jak się żyje w mieście? Wypadałoby wiele"
+  },
+  {
    "entrySlug": "sock-it-to-me",
    "videoId": "Uh51IwOYEKo",
    "episode": {
@@ -60827,215 +61063,6 @@
    "date": "2026-06-05",
    "startSeconds": null,
    "text": "Auto Karola, które może się samo zapalić, i śmiech Włodka z jego BMW"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "wcPtcSVydpE",
-   "episode": {
-    "videoId": "wcPtcSVydpE",
-    "title": "Ważny komunikat z Federacji Galaktycznej - Lekko Stronniczy 1703",
-    "number": 1703,
-    "date": "2022-04-13"
-   },
-   "date": "2022-04-13",
-   "startSeconds": 251,
-   "text": "pianpur pianpur sami junkersami junkersami to nie słyszałam słyszałam umieścić dwukołowce napędzane siłą nóg są rowerami nadzorował chodzi o od brytyjskiej firmy Rover z tego nie wiedziałem czego nie wiedziałem jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć jak"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "xiNreXMnJ1g",
-   "episode": {
-    "videoId": "xiNreXMnJ1g",
-    "title": "Zabawny język Czechów - Lekko Stronniczy 1918",
-    "number": 1918,
-    "date": "2023-02-08"
-   },
-   "date": "2023-02-08",
-   "startSeconds": 403,
-   "text": "śmiesznie to nie widziałeś o tym nie jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć w Polsce podobne rzeczy się dzieją tylko na bogatszych autach wiesz No właśnie w tym syfie jeżdżone jedni z najbogatszych ale akurat McLaren w Polsce podobne rzeczy tylko właśnie z macarenem w roli głównej ani z jakąś"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "5x2h-zA-PO8",
-   "episode": {
-    "videoId": "5x2h-zA-PO8",
-    "title": "800 PLUS: Kaczyński wygra wybory 2023, a Popek Monster zagra na dzień dziecka- Lekko Stronniczy 1993",
-    "number": 1993,
-    "date": "2023-05-24"
-   },
-   "date": "2023-05-24",
-   "startSeconds": 667,
-   "text": "go można kupić w sklepach i tak dalej pamiętam jeśli ktoś Jeśli ktoś ma kłopot z alkoholem że kupuje między północą a 5:30 dla niego to będzie problem A w kontek miast tego jak się w mieście żyje jak się żyje w mieście wypadałoby"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "i0BICB3VIjE",
-   "episode": {
-    "videoId": "i0BICB3VIjE",
-    "title": "Beka z KLANU i paragony grozy- Lekko Stronniczy 2008",
-    "number": 2008,
-    "date": "2023-09-13"
-   },
-   "date": "2023-09-13",
-   "startSeconds": 316,
-   "text": "ale ale to że uciekające psy są potem odnajdywane na koncertach metaliki to nowość A tego nie znam jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć A widzisz w Kalifornii takie rzeczy się wydarzają że psa odnaleziono na koncercie Metalliki o jest wideo idealnie ekstra nasz program to takie commentary specjalne"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "pf8P08NjLiI",
-   "episode": {
-    "videoId": "pf8P08NjLiI",
-    "title": "Mój stary to fan wędkarstwa",
-    "date": "2023-10-11"
-   },
-   "date": "2023-10-11",
-   "startSeconds": 140,
-   "text": "tak ale takie bardziej krajobrazowe czy jakś animac po jak to wygląda też super wygląda z zewnątrz nie że to jest niesamowite że masz ekrany wewnątrz jeszcze masz ekrany które ca cały czas się na zewnątrz a to tego nie wiedziałem jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć Kurde C mieszkasz WID coś"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "FCcwW8tuy6k",
-   "episode": {
-    "videoId": "FCcwW8tuy6k",
-    "title": "QUIZ: prawie jak 1 z 10, ale jesteś uczniem podstawówki",
-    "date": "2024-02-14"
-   },
-   "date": "2024-02-14",
-   "startSeconds": 655,
-   "text": "jesze czerwonych owocówka rzodkiewka pięknie ckw jest czerwona jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć pić dobrych filmów Ojciec chrzestny 1 Ojciec chrzestny 2 Matrix gorączka doni Darko 25 godzina Wielkie"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "xwzTsMhn9M0",
-   "episode": {
-    "videoId": "xwzTsMhn9M0",
-    "title": "MÓJ NAJWIĘKSZY KOSZMAR",
-    "date": "2024-04-17"
-   },
-   "date": "2024-04-17",
-   "startSeconds": 225,
-   "text": "mieście to pewne rzeczy trzeba wiedzieć jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć Nie wiem czy dałoby się wyłączać na czas kiedy te kuny tam akurat nie chodzą bo wątpię żeby Faktycznie w garażu podziemnym kuny chodziły a a to nie było u ciebie w garażu wakcje macie Kuny w infj dokładnie nie nie mamy A czyli to ktoś miał w aucie i piszczy cały czas daj"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "HXScGS0U3M8",
-   "episode": {
-    "videoId": "HXScGS0U3M8",
-    "title": "Widzimy się we wrześniu!",
-    "date": "2025-06-27"
-   },
-   "date": "2025-06-27",
-   "startSeconds": 209,
-   "text": "i jaką taśmę wybierasz. Wytłumaczum jak się żyje w mieście. Wypadałoby wiele rzeczy wiedzieć, bo już parę lat temu Sony wymyśliło sobie przenośną klimatyzację."
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "pmJj2RX2B-k",
-   "episode": {
-    "videoId": "pmJj2RX2B-k",
-    "title": "Kto dba o wizerunek Karola?",
-    "date": "2025-09-25"
-   },
-   "date": "2025-09-25",
-   "startSeconds": 745,
-   "text": "jakie dramy, najważniejsze, takie bullet pointy, to byłbym bardzo wdzięczny, bo chciałbym wiedzieć >> jak się żyje w mieście. Wypadałoby wiele rzeczy wiedzieć. >> Chciałoby się dowiedzieć i wiem, że jest tutaj osoba, albo nawet więcej niż jedna, która mi to wyjaśni. Dziękuję bardzo. To była szczera prośba, a wzy >> w przyszłym tygodniu będziemy mogli do tego nawiązać. Tymczasem dziękujemy. Zerknij"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "RLf5bPp9DCE",
-   "episode": {
-    "videoId": "RLf5bPp9DCE",
-    "title": "Znani ludzie z Ropczyc",
-    "date": "2025-12-10"
-   },
-   "date": "2025-12-10",
-   "startSeconds": 133,
-   "text": "wiadomo, że nie jest z samychczyc pochodziła babcia. Pokaż na mapsach gdzie jest Lubzina. Są bok stary wszyscy wiedzą gdzie jest Lubzina. >> No ale ja nie wiem gdzie jest Lubzina. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć >> stary w stronę Dębicy. >> Czyli Mati Borek, czyli matka Jacka White mogła wpaść na Matiego Borka stary w Lubinie. >> Równo między Dębicą a Robczycami. >> Tak."
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "RhBFm46if8I",
-   "episode": {
-    "videoId": "RhBFm46if8I",
-    "title": "Co dawać jako prezent z okazji narodzin",
-    "date": "2026-02-04"
-   },
-   "date": "2026-02-04",
-   "startSeconds": 476,
-   "text": "porodówka. To nie tak działa. >> Ja tutaj widzę współpraca płatna Szpital Medic. >> Tuż wyżej masz napisane: \"Początkowo został on oznaczony jedynie wyrażeniem współpraca\". I tak nie można oznaczać tylko hasłem współpraca. Musi być albo reklama, albo współpraca reklamowa. >> A to ja nie wiedziałem >> jak się żyje w mieście. Wypadałoby wiele rzeczy wiedzieć. Najłatwiej jest po prostu pisać reklama."
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "O84k6BwYDLE",
-   "episode": {
-    "videoId": "O84k6BwYDLE",
-    "title": "Sprawdzamy naszą sprawność fizyczną",
-    "date": "2026-05-21"
-   },
-   "date": "2026-05-21",
-   "startSeconds": 331,
-   "text": ">> Niestety bardzo słyszałam, ponieważ mieszkam tutaj. >> Ja jestem bardzo przeciwna, że tak powiem. Ja >> ja nie lubię tych radiuch bardziej. Ja rozumiem ludzi, którzy mają, zwłaszcza na Wilanowie to nie jest jednak centrum Warszawy, którzy mają z tym problem, że jest głośniej. >> A czyli dla ludzi to nie jest centrum świat. >> Mieszka w mieście, >> jak się żyje w mieście wypadałoby wiele rzeczy "
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "e1SwRT-VXl4",
-   "episode": {
-    "videoId": "e1SwRT-VXl4",
-    "title": "Ile kosztuje chleb w Warszawie",
-    "date": "2026-06-19"
-   },
-   "date": "2026-06-19",
-   "startSeconds": 301,
-   "text": "będą połowę tańsze, a nie sezonowe z tego roku zbierane, wiesz, jagody świeże, bo to jest zupełnie inna cena półpruktu i to ci robi cenę potem jego dzianki. >> Może ja nawet nie wiem jaka jest różnica od smaku między jagodami a borówkami. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Nie chcę się teraz wydurnić czy ja bym był w stanie rozpoznać. Nie wiem. Nie robiłem nigdy takiego"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "13CVH-Xrl9Q",
-   "episode": {
-    "videoId": "13CVH-Xrl9Q",
-    "title": "Jaki będzie film (albo serial) Lalka?",
-    "date": "2026-09-09"
-   },
-   "date": "2026-09-09",
-   "startSeconds": 467,
-   "text": "sobie myślałem, kurczę, chciałbyś go to zobaczyć, bo to jest taka strasznie ciekawa wersja filmu. >> Ile było osób na sali? >> Sześć. >> Sześć? Jaki projektor? >> Nie wiem. Wódeczku, nie pytałem. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Stary, ty widziałeś obsadę? >> Pokaż. Tam są everyone. Dorociński, Kamila Urzędowska, Marek Kondrad, Maja Komorowska, Agata Kulesza, Andrzej "
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "REThY5L4YNM",
-   "episode": {
-    "videoId": "REThY5L4YNM",
-    "title": "Kukiriniarze zawładnęli polskimi drogami",
-    "date": "2026-09-30"
-   },
-   "date": "2026-09-30",
-   "startSeconds": 44,
-   "text": ">> co wiosk teraz ty nie, bo mi złamiesz. E, >> ja, pokaż, >> pokaż. >> Nie, nie, nie, nie. Widać, >> prawda? Nie, bo w złym miejscu łapiesz. Tu trzeba bardziej złapać. >> No to nie, to bez sensu. Ty, ty mi wciskałeś tu. >> No dobra, spróbuj. >> Nie chcę ci palców połamać, wiesz. Okej, dobra. Czy ty wiesz kim są kukuryniarze? >> Nie, >> powinienem. Nie, nie powinienem. >> Jak się żyje w mieście, w"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "weXNhfKTquY",
-   "episode": {
-    "videoId": "weXNhfKTquY",
-    "title": "Ile regenerują się komórki mózgu",
-    "date": "2026-10-14"
-   },
-   "date": "2026-10-14",
-   "startSeconds": 122,
-   "text": "parlamencie? >> Nie. >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Masz Facebooka na tym swoim komputerku? >> Muszę sprawdzić. Karol i wpisz Robert Rutkowski w swojej wyszukiwarce. >> Muszę. >> Musisz. >> Mam dwóch wspólnych zdj >> kłamiesz. >> Proszę, żeby nie było, że zmyślam. >> Wow. Wow. >> To mnie przekonało. >> A no to ty nie mogłeś przecież pić"
-  },
-  {
-   "entrySlug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
-   "videoId": "sB2nZPoyyx4",
-   "episode": {
-    "videoId": "sB2nZPoyyx4",
-    "title": "Dlaczego nie czytamy książek?",
-    "number": 2710,
-    "date": "2026-10-21"
-   },
-   "date": "2026-10-21",
-   "startSeconds": 204,
-   "text": "wybitna. >> Zafera. Jest afera czy co? >> To ty nic nie wiesz, >> nie? >> Jak się żyje w mieście wypadałoby wiele rzeczy wiedzieć. >> Słyszałeś kiedyś o Rzeczpospolitej? O >> Tokarczuk słyszałem. >> A o Rzeczpospolitej słyszałeś? >> Nie. >> A w ogóle chciałem ci podziękować. Proszę >> stary, jak wejdziesz se do mojego telefonu i wejdziesz na ekran główny wiz Rzeczpospolitą >> zobaczysz Rzeczpospie"
   },
   {
    "entrySlug": "maciej-gadek-krol-memow",
