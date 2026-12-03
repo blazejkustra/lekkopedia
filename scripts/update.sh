@@ -111,13 +111,19 @@ process_batch() {
   python3 scripts/build_data.py .
 }
 
+env_file() {
+  if [ "$target" = "prod" ]; then
+    echo ".env.prod.local"
+  else
+    echo ".env.local"
+  fi
+}
+
 import_batch() {
-  local env_file=".env.local"
-  [ "$target" = "prod" ] && env_file=".env.prod.local"
   (
     cd app
     set -a
-    . "./$env_file"
+    . "./$(env_file)"
     set +a
     npm run -s import -- $(cut -d'|' -f1 "../$work/batch.txt")
     npm run -s import:stats
@@ -127,7 +133,19 @@ import_batch() {
 
 data_paths() {
   echo all_videos.txt meta/titles.txt data/episodes.json data/video_stats.txt data/transcripts \
-    outlines outlines.json app/public/thumbs app/public/data/game-pool.json
+    outlines outlines.json app/public/thumbs app/public/data/game-pool.json \
+    data/lore.json data/phrases.json data/quotes.json data/timeline.json
+}
+
+refresh_lore() {
+  python3 scripts/export_derived.py . >> "$log"
+  (
+    cd app
+    set -a
+    . "./$(env_file)"
+    set +a
+    npm run -s import:derived -- loreEntries loreOccurrences loreRedirects phrases
+  )
 }
 
 commit_message() {
@@ -174,6 +192,7 @@ fi
 echo "videos for $target: $(cut -d'|' -f1 "$work/batch.txt" | tr '\n' ' ')"
 process_batch
 import_batch
+refresh_lore
 report_incomplete
 commit_and_push
 echo "update $target finished $(date '+%Y-%m-%d %H:%M:%S')"

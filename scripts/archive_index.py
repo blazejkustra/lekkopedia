@@ -15,6 +15,13 @@ def fold(text):
     return " " + " ".join(re.findall(r"[a-z0-9]+", text)) + " "
 
 
+def inflected_word(word):
+    if len(word) < 4 or word.isdigit():
+        return re.escape(word)
+    stem = word[:-1] if len(word) <= 6 else word[:-2]
+    return re.escape(stem) + r"[a-z]{0,4}"
+
+
 class Archive:
     def __init__(self, root):
         root = Path(root)
@@ -98,6 +105,12 @@ class Archive:
             video_id: [self.segment_at(video_id, start) for start, _ in found]
             for video_id, found in self.pattern_spans(pattern, last_seconds).items()
         }
+
+    def inflected_hits(self, phrase):
+        words = fold(phrase).split()
+        if not words or len(" ".join(words)) < 3:
+            return {}
+        return self.pattern_hits(r"(?<![a-z0-9])" + " ".join(inflected_word(word) for word in words) + r"(?![a-z0-9])")
 
     def phrase_hits(self, phrase):
         needle = fold(phrase).strip()

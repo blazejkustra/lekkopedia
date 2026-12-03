@@ -149,12 +149,12 @@
  {
   "slug": "chlopa-nie-ma",
   "phrase": "Chłopa nie ma",
-  "count": 36,
-  "episodeCount": 21,
+  "count": 46,
+  "episodeCount": 25,
   "byYear": [
    {
     "year": 2026,
-    "count": 36
+    "count": 46
    }
   ],
   "rank": 4
@@ -185,31 +185,6 @@
   "rank": 5
  },
  {
-  "slug": "raczki-jak-z-bursztynu",
-  "phrase": "Rączki jak z bursztynu",
-  "count": 33,
-  "episodeCount": 30,
-  "byYear": [
-   {
-    "year": 2023,
-    "count": 9
-   },
-   {
-    "year": 2024,
-    "count": 15
-   },
-   {
-    "year": 2025,
-    "count": 2
-   },
-   {
-    "year": 2026,
-    "count": 7
-   }
-  ],
-  "rank": 6
- },
- {
   "slug": "10-kg-karpia",
   "phrase": "Mogłam kupić za to 10 kg karpia",
   "count": 33,
@@ -230,6 +205,31 @@
    {
     "year": 2026,
     "count": 14
+   }
+  ],
+  "rank": 6
+ },
+ {
+  "slug": "raczki-jak-z-bursztynu",
+  "phrase": "Rączki jak z bursztynu",
+  "count": 33,
+  "episodeCount": 30,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 9
+   },
+   {
+    "year": 2024,
+    "count": 15
+   },
+   {
+    "year": 2025,
+    "count": 2
+   },
+   {
+    "year": 2026,
+    "count": 7
    }
   ],
   "rank": 7
@@ -377,27 +377,6 @@
   "rank": 13
  },
  {
-  "slug": "kocha-nasz-kraj-polske",
-  "phrase": "Kocha nasz kraj Polskę",
-  "count": 21,
-  "episodeCount": 19,
-  "byYear": [
-   {
-    "year": 2024,
-    "count": 4
-   },
-   {
-    "year": 2025,
-    "count": 14
-   },
-   {
-    "year": 2026,
-    "count": 3
-   }
-  ],
-  "rank": 14
- },
- {
   "slug": "niestety-panie-producencie",
   "phrase": "Niestety, panie producencie",
   "count": 21,
@@ -416,7 +395,53 @@
     "count": 9
    }
   ],
+  "rank": 14
+ },
+ {
+  "slug": "kocha-nasz-kraj-polske",
+  "phrase": "Kocha nasz kraj Polskę",
+  "count": 21,
+  "episodeCount": 19,
+  "byYear": [
+   {
+    "year": 2024,
+    "count": 4
+   },
+   {
+    "year": 2025,
+    "count": 14
+   },
+   {
+    "year": 2026,
+    "count": 3
+   }
+  ],
   "rank": 15
+ },
+ {
+  "slug": "szkoda-strzepic-ryja",
+  "phrase": "szkoda szczepić",
+  "count": 19,
+  "episodeCount": 19,
+  "byYear": [
+   {
+    "year": 2022,
+    "count": 4
+   },
+   {
+    "year": 2024,
+    "count": 3
+   },
+   {
+    "year": 2025,
+    "count": 5
+   },
+   {
+    "year": 2026,
+    "count": 7
+   }
+  ],
+  "rank": 16
  },
  {
   "slug": "mati-montuje-ten-odcinek",
@@ -449,53 +474,7 @@
     "count": 8
    }
   ],
-  "rank": 16
- },
- {
-  "slug": "szkoda-strzepic-ryja",
-  "phrase": "szkoda szczepić",
-  "count": 19,
-  "episodeCount": 19,
-  "byYear": [
-   {
-    "year": 2022,
-    "count": 4
-   },
-   {
-    "year": 2024,
-    "count": 3
-   },
-   {
-    "year": 2025,
-    "count": 5
-   },
-   {
-    "year": 2026,
-    "count": 7
-   }
-  ],
   "rank": 17
- },
- {
-  "slug": "sock-it-to-me",
-  "phrase": "Sock it to me",
-  "count": 18,
-  "episodeCount": 17,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2020,
-    "count": 9
-   },
-   {
-    "year": 2021,
-    "count": 8
-   }
-  ],
-  "rank": 18
  },
  {
   "slug": "ach-ten-wlodek",
@@ -522,6 +501,27 @@
    {
     "year": 2026,
     "count": 7
+   }
+  ],
+  "rank": 18
+ },
+ {
+  "slug": "sock-it-to-me",
+  "phrase": "Sock it to me",
+  "count": 18,
+  "episodeCount": 17,
+  "byYear": [
+   {
+    "year": 2019,
+    "count": 1
+   },
+   {
+    "year": 2020,
+    "count": 9
+   },
+   {
+    "year": 2021,
+    "count": 8
    }
   ],
   "rank": 19
@@ -581,6 +581,35 @@
   "rank": 21
  },
  {
+  "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
+  "phrase": "jeden rabin powie tak",
+  "count": 16,
+  "episodeCount": 15,
+  "byYear": [
+   {
+    "year": 2019,
+    "count": 1
+   },
+   {
+    "year": 2022,
+    "count": 1
+   },
+   {
+    "year": 2024,
+    "count": 7
+   },
+   {
+    "year": 2025,
+    "count": 4
+   },
+   {
+    "year": 2026,
+    "count": 3
+   }
+  ],
+  "rank": 22
+ },
+ {
   "slug": "gaz-gaz-gaz",
   "phrase": "Gaz gaz gaz",
   "count": 16,
@@ -603,7 +632,7 @@
     "count": 3
    }
   ],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "wroclaw-nie-jest-czescia-polski",
@@ -636,7 +665,7 @@
     "count": 4
    }
   ],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "wizja-komunizmu",
@@ -651,35 +680,6 @@
    {
     "year": 2025,
     "count": 12
-   },
-   {
-    "year": 2026,
-    "count": 3
-   }
-  ],
-  "rank": 24
- },
- {
-  "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
-  "phrase": "jeden rabin powie tak",
-  "count": 16,
-  "episodeCount": 15,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2022,
-    "count": 1
-   },
-   {
-    "year": 2024,
-    "count": 7
-   },
-   {
-    "year": 2025,
-    "count": 4
    },
    {
     "year": 2026,

@@ -11,6 +11,7 @@ from transcript_fixes import load_fixer
 TIER_FLOORS = [(31, 5), (16, 4), (8, 3), (4, 2), (2, 1)]
 MIN_EPISODES = {"joke": 2, "topic": 4}
 TOP_PHRASES = 30
+COUNTER_SHARE = 0.8
 PHRASE_CANDIDATES = 120
 ISOLATED_GAP_DAYS = 730
 ISOLATED_MAX_COUNT = 3
@@ -67,14 +68,33 @@ def verified_occurrences(entry, verdicts, overrides):
     if entry["name"] in overrides.get("handVerified", []):
         return entry["occurrences"]
     decided = verdicts.get(f"{entry['kind']}:{entry['name']}", {})
-    return [o for o in entry["occurrences"] if decided.get(o["videoId"], True)]
+    return [o for o in entry["occurrences"] if decided.get(o["videoId"], not decided)]
 
 
 def mention_count(occurrences):
     return sum(o.get("mentions", 1) for o in occurrences)
 
 
-def lore_entries(archive, lore_dir, kind, overrides):
+def counted_by_counter(entry, name, description, overrides, counter):
+    if entry["kind"] != "joke":
+        return False
+    if name in counter.variants:
+        return True
+    trusted = not description.get("commonPhrase") or entry["name"] in overrides["trustTranscript"]
+    return counter.is_catchphrase(name) and trusted
+
+
+def entry_occurrences(archive, entry, name, aliases, description, verdicts, overrides, counter):
+    verified = without_isolated_start(archive, verified_occurrences(entry, verdicts, overrides))
+    found = counter.hits({"name": name, "aliases": aliases}) if counted_by_counter(entry, name, description, overrides, counter) else None
+    preferred = name in counter.variants or (found and len(found[1]) >= COUNTER_SHARE * len(verified))
+    if found and preferred:
+        occurrences = counter_occurrences(archive, found[1])
+        return occurrences, mention_count(occurrences), True
+    return verified, mention_count(verified), False
+
+
+def lore_entries(archive, lore_dir, kind, overrides, counter):
     built = read(lore_dir / f"{kind}s_built.json")
     descriptions = read(lore_dir / f"{kind}s_descriptions.json")
     verdicts_path = lore_dir / "verified.json"
@@ -85,9 +105,10 @@ def lore_entries(archive, lore_dir, kind, overrides):
         if entry["name"] in seen_names or not keep_entry(entry, description, overrides):
             continue
         seen_names.add(entry["name"])
-        occurrences = without_isolated_start(archive, verified_occurrences(entry, verdicts, overrides))
-        count = mention_count(occurrences)
-        common = bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
+        name = description.get("name") or entry["name"]
+        aliases = [a for a in entry["aliases"] if a != entry["name"]]
+        occurrences, count, from_counter = entry_occurrences(archive, entry, name, aliases, description, verdicts, overrides, counter)
+        common = not from_counter and bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
         if common and entry.get("seed"):
             continue
         if common:
@@ -96,14 +117,15 @@ def lore_entries(archive, lore_dir, kind, overrides):
         if len(occurrences) < MIN_EPISODES[kind]:
             continue
         entries.append({
-            "name": description.get("name") or entry["name"],
-            "aliases": [a for a in entry["aliases"] if a != entry["name"]],
+            "name": name,
+            "aliases": aliases,
             "kind": kind,
             "description": description.get("description") or "nie wiadomo",
             "origin": description.get("origin") or "nie wiadomo",
             "count": max(count, len(occurrences)),
             "occurrences": occurrences,
             "commonPhrase": common,
+            "fromCounter": from_counter,
         })
     entries.sort(key=lambda e: (-len(e["occurrences"]), -e["count"], e["name"]))
     return entries
@@ -118,7 +140,7 @@ def apply_entry_override(archive, entry, override):
         occurrences.insert(0, {"videoId": first["videoId"], "startSeconds": first["startSeconds"], "text": entry["name"], "source": "outline"})
     entry["occurrences"] = sorted(occurrences, key=lambda o: (archive.date(o["videoId"]), o["videoId"]))
     if since:
-        entry["count"] = len(occurrences)
+        entry["count"] = mention_count(occurrences)
     for field in ("description", "origin"):
         entry[field] = override.get(field, entry[field])
 
@@ -155,14 +177,41 @@ def assign_home_ranks(entries):
             entry["homeRank"] = home_rank
 
 
-def export_lore(archive, root, fixer):
+def merge_duplicate_topics(jokes, topics):
+    jokes_by_name = {fold(entry["name"]): entry for entry in jokes}
+    remaining = []
+    for topic in topics:
+        joke = jokes_by_name.get(fold(topic["name"]))
+        if joke is None:
+            remaining.append(topic)
+            continue
+        joke["mergedTopic"] = True
+        if joke["fromCounter"]:
+            continue
+        known = {o["videoId"] for o in joke["occurrences"]}
+        extra = [o for o in topic["occurrences"] if o["videoId"] not in known]
+        joke["occurrences"] = joke["occurrences"] + extra
+        joke["count"] += mention_count(extra)
+    return remaining
+
+
+def entries_by_kind(archive, lore_dir, overrides, counter):
+    jokes = lore_entries(archive, lore_dir, "joke", overrides, counter)
+    topics = merge_duplicate_topics(jokes, lore_entries(archive, lore_dir, "topic", overrides, counter))
+    for entry in jokes:
+        entry["occurrences"].sort(key=lambda o: (archive.date(o["videoId"]), o["videoId"]))
+    return {"joke": jokes, "topic": topics}
+
+
+def export_lore(archive, root, fixer, counter):
     lore_dir = root / "meta" / "lore"
     overrides = read(lore_dir / "overrides.json")
     taken = set()
     latest = latest_archive_date(archive)
     entries, occurrences, phrase_sources = [], [], []
+    grouped = entries_by_kind(archive, lore_dir, overrides, counter)
     for kind in ("joke", "topic"):
-        kind_entries = lore_entries(archive, lore_dir, kind, overrides)
+        kind_entries = grouped[kind]
         for entry in kind_entries:
             if entry["name"] in overrides.get("entries", {}):
                 apply_entry_override(archive, entry, overrides["entries"][entry["name"]])
@@ -201,6 +250,7 @@ def export_lore(archive, root, fixer):
                 })
     assign_home_ranks(entries)
     redirects = [{"fromSlug": old, "toSlug": new} for old, new in overrides.get("slugRedirects", {}).items()]
+    redirects += [{"fromSlug": f"{entry['slug']}-temat", "toSlug": entry["slug"]} for entry in grouped["joke"] if entry.get("mergedTopic")]
     write(root / "data" / "lore.json", {"entries": entries, "occurrences": occurrences, "redirects": redirects})
     return entries, phrase_sources
 
@@ -251,18 +301,36 @@ def phrase_for(archive, entry, people, variants):
     return best_phrase(archive, entry, people)
 
 
-def catchphrase_sources(root, sources):
-    path = root / "meta" / "lore" / "catchphrases.json"
-    verdicts = read(path) if path.exists() else {}
-    return [entry for entry in sources if verdicts.get(entry["name"], False)]
+class CatchphraseCounter:
+    def __init__(self, archive, root):
+        lore_dir = root / "meta" / "lore"
+        self.archive = archive
+        self.people = person_names(root)
+        self.variants = read(lore_dir / "phrase_variants.json")
+        self.verdicts = read(lore_dir / "catchphrases.json")
+        self.cache = {}
+
+    def is_catchphrase(self, name):
+        return bool(self.verdicts.get(name)) or name in self.variants
+
+    def hits(self, entry):
+        if entry["name"] not in self.cache:
+            self.cache[entry["name"]] = phrase_for(self.archive, entry, self.people, self.variants)
+        return self.cache[entry["name"]]
 
 
-def export_phrases(archive, root, lore):
+def counter_occurrences(archive, hits):
+    occurrences = [
+        {"videoId": video_id, "startSeconds": round(segments[0]["start_seconds"]), "text": segments[0]["text"][:400], "source": "transcript", "mentions": len(segments)}
+        for video_id, segments in hits.items()
+    ]
+    return sorted(occurrences, key=lambda o: (archive.date(o["videoId"]), o["videoId"]))
+
+
+def export_phrases(archive, root, lore, counter):
     rows = []
-    people = person_names(root)
-    variants = read(root / "meta" / "lore" / "phrase_variants.json")
-    for entry in catchphrase_sources(root, lore):
-        found = phrase_for(archive, entry, people, variants)
+    for entry in [entry for entry in lore if counter.is_catchphrase(entry["name"])]:
+        found = counter.hits(entry)
         if not found:
             continue
         phrase, hits = found
@@ -355,8 +423,9 @@ def main():
     root = Path(sys.argv[1])
     archive = Archive(root)
     fixer = load_fixer(root)
-    lore, phrase_sources = export_lore(archive, root, fixer)
-    phrases = export_phrases(archive, root, phrase_sources)
+    counter = CatchphraseCounter(archive, root)
+    lore, phrase_sources = export_lore(archive, root, fixer, counter)
+    phrases = export_phrases(archive, root, phrase_sources, counter)
     timeline = export_timeline(archive, root)
     quotes = export_quotes(archive, root, fixer)
     jokes = sum(1 for e in lore if e["kind"] == "joke")

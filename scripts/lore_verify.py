@@ -61,9 +61,17 @@ def verdict_key(entry):
     return f"{entry['kind']}:{entry['name']}"
 
 
-def work_items(built, descriptions, verdicts):
+def counted_names(lore_dir):
+    verdicts = json.loads((lore_dir / "catchphrases.json").read_text(encoding="utf-8"))
+    variants = json.loads((lore_dir / "phrase_variants.json").read_text(encoding="utf-8"))
+    return {name for name, is_catchphrase in verdicts.items() if is_catchphrase} | set(variants)
+
+
+def work_items(built, descriptions, verdicts, skipped):
     items = []
     for entry in built:
+        if entry["kind"] == "joke" and descriptions.get(entry["name"], {}).get("name", entry["name"]) in skipped:
+            continue
         decided = verdicts.get(verdict_key(entry), {})
         pending = [(i, o) for i, o in enumerate(entry["occurrences"]) if o["videoId"] not in decided]
         for start in range(0, len(pending), BATCH_OCCURRENCES):
@@ -121,7 +129,7 @@ def main():
     for kind in ("jokes", "topics"):
         built = json.loads((lore_dir / f"{kind}_built.json").read_text(encoding="utf-8"))
         descriptions = json.loads((lore_dir / f"{kind}_descriptions.json").read_text(encoding="utf-8"))
-        batches = batches_of(work_items(built, descriptions, verdicts))
+        batches = batches_of(work_items(built, descriptions, verdicts, counted_names(lore_dir)))
         print(f"{kind}: {len(batches)} batches", flush=True)
         with ThreadPoolExecutor(max_workers=PARALLEL_CALLS) as pool:
             list(pool.map(run, batches))

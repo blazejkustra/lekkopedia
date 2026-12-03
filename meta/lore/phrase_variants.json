@@ -22,5 +22,12 @@
     "regex": "(?<![a-z0-9])(?:10|dziesiec) (?:kg|kilo|kil|kilogramow) karpia"
    }
   ]
+ },
+ "Chłopa nie ma": {
+  "patterns": [
+   {
+    "regex": "(?<![a-z0-9])chlopa (?:juz )?nie ma(?![a-z0-9])"
+   }
+  ]
  }
 }
