@@ -68,7 +68,7 @@ def verified_occurrences(entry, verdicts, overrides):
     if entry["name"] in overrides.get("handVerified", []):
         return entry["occurrences"]
     decided = verdicts.get(f"{entry['kind']}:{entry['name']}", {})
-    return [o for o in entry["occurrences"] if decided.get(o["videoId"], not decided)]
+    return [o for o in entry["occurrences"] if decided.get(o["videoId"], not decided and o["source"] == "outline")]
 
 
 def mention_count(occurrences):

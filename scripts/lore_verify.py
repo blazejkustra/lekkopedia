@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import subprocess
 import sys
@@ -13,7 +14,7 @@ from lore_describe import SYSTEM_PROMPT
 BATCH_OCCURRENCES = 60
 PARALLEL_CALLS = 4
 USAGE_CHECK_EVERY = 20
-WEEKLY_LIMIT = 60
+WEEKLY_LIMIT = int(os.environ.get("LORE_WEEKLY_LIMIT", "60"))
 SNIPPET_CHARS = 450
 
 INSTRUCTIONS = """Sprawdzasz trafność wystąpień haseł lore. Dla każdego hasła masz nazwę, aliasy, opis i listę wystąpień (fragment automatycznej transkrypcji z okolic znacznika czasu lub notatka z konspektu).
@@ -67,10 +68,19 @@ def counted_names(lore_dir):
     return {name for name, is_catchphrase in verdicts.items() if is_catchphrase} | set(variants)
 
 
-def work_items(built, descriptions, verdicts, skipped):
+def outlines_only(entry, description, overrides):
+    if entry["name"] in overrides["drop"]:
+        return True
+    return bool(description.get("commonPhrase")) and entry["name"] not in overrides["trustTranscript"]
+
+
+def work_items(built, descriptions, verdicts, skipped, overrides):
     items = []
     for entry in built:
-        if entry["kind"] == "joke" and descriptions.get(entry["name"], {}).get("name", entry["name"]) in skipped:
+        description = descriptions.get(entry["name"], {})
+        if entry["kind"] == "joke" and description.get("name", entry["name"]) in skipped:
+            continue
+        if outlines_only(entry, description, overrides):
             continue
         decided = verdicts.get(verdict_key(entry), {})
         pending = [(i, o) for i, o in enumerate(entry["occurrences"]) if o["videoId"] not in decided]
@@ -109,6 +119,7 @@ def main():
     lore_dir = root / "meta" / "lore"
     path = lore_dir / "verified.json"
     verdicts = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    overrides = json.loads((lore_dir / "overrides.json").read_text(encoding="utf-8"))
     guard = UsageGuard(workdir)
     lock = threading.Lock()
 
@@ -129,7 +140,7 @@ def main():
     for kind in ("jokes", "topics"):
         built = json.loads((lore_dir / f"{kind}_built.json").read_text(encoding="utf-8"))
         descriptions = json.loads((lore_dir / f"{kind}_descriptions.json").read_text(encoding="utf-8"))
-        batches = batches_of(work_items(built, descriptions, verdicts, counted_names(lore_dir)))
+        batches = batches_of(work_items(built, descriptions, verdicts, counted_names(lore_dir), overrides))
         print(f"{kind}: {len(batches)} batches", flush=True)
         with ThreadPoolExecutor(max_workers=PARALLEL_CALLS) as pool:
             list(pool.map(run, batches))

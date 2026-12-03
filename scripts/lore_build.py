@@ -6,8 +6,7 @@ from archive_index import Archive, fold
 
 MIN_SINGLE_WORD_ALIAS = 6
 MIN_PROPER_SHARE = 0.8
-GENERIC_FACTOR = 3
-GENERIC_SLACK = 20
+SHORT_ALIAS = 6
 EVIDENCE_OCCURRENCES = 4
 
 
@@ -59,13 +58,10 @@ def new_seeds(seeds, entries):
     return fresh
 
 
-def is_specific(hits, outline_count):
-    return len(hits) <= max(outline_count * GENERIC_FACTOR, outline_count + GENERIC_SLACK)
-
-
-def alias_hits(archive, alias, outline_count):
-    inflected = archive.inflected_hits(alias)
-    return inflected if is_specific(inflected, outline_count) else archive.phrase_hits(alias)
+def alias_hits(archive, alias):
+    if " " not in alias.strip() and len(alias.strip()) < SHORT_ALIAS:
+        return archive.phrase_hits(alias)
+    return archive.inflected_hits(alias)
 
 
 def topic_seconds(archive, video_id, aliases):
@@ -77,17 +73,14 @@ def topic_seconds(archive, video_id, aliases):
     return None
 
 
-def build_occurrences(archive, entry, candidates, confirmed):
+def build_occurrences(archive, entry, candidates):
     from_outlines = outline_episodes(entry, candidates) if "groups" in entry else seed_outline_episodes(archive, entry)
     aliases = searchable_aliases(archive, entry)
-    hits_by_alias = {alias: alias_hits(archive, alias, len(from_outlines)) for alias in aliases}
+    hits_by_alias = {alias: alias_hits(archive, alias) for alias in aliases}
     occurrences = {}
     mentions = 0
     for alias, hits in hits_by_alias.items():
-        expand = entry.get("trust", False) or is_specific(hits, len(from_outlines))
         for video_id, segments in hits.items():
-            if video_id not in from_outlines and video_id not in confirmed and not expand:
-                continue
             mentions += len(segments)
             first = segments[0]
             current = occurrences.get(video_id)
@@ -139,15 +132,11 @@ def evidence(archive, occurrences):
     return lines
 
 
-def confirmed_videos(verdicts, entry):
-    return {video_id for video_id, ok in verdicts.get(f"joke:{entry['name']}", {}).items() if ok}
-
-
-def occurrences_for(archive, entry, candidates, mode, verdicts):
+def occurrences_for(archive, entry, candidates, mode):
     if mode == "topics":
         occurrences, count = topic_occurrences(entry, candidates)
         return sorted(occurrences, key=lambda o: (archive.date(o["videoId"]), o["videoId"])), count
-    return build_occurrences(archive, entry, candidates, confirmed_videos(verdicts, entry))
+    return build_occurrences(archive, entry, candidates)
 
 
 def main():
@@ -161,11 +150,9 @@ def main():
         seeds = json.loads((lore_dir / "seed_entries.json").read_text(encoding="utf-8"))
         seeds += json.loads((lore_dir / "recall_seeds.json").read_text(encoding="utf-8"))
         entries += new_seeds(seeds, entries)
-    verdicts_path = lore_dir / "verified.json"
-    verdicts = json.loads(verdicts_path.read_text(encoding="utf-8")) if verdicts_path.exists() else {}
     built = []
     for entry in entries:
-        occurrences, count = occurrences_for(archive, entry, candidates, mode, verdicts)
+        occurrences, count = occurrences_for(archive, entry, candidates, mode)
         if not occurrences:
             continue
         built.append({
