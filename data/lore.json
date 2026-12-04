@@ -825,7 +825,7 @@
     "startSeconds": 299
    },
    "recentCount": 12,
-   "homeRank": 10
+   "homeRank": 11
   },
   {
    "slug": "zgadzam-sie-z-przedmowca",
@@ -1070,6 +1070,38 @@
    "homeRank": 17
   },
   {
+   "slug": "zenada-na-maksa",
+   "name": "Żenada na maksa",
+   "aliases": [
+    "żenada na maksa"
+   ],
+   "kind": "joke",
+   "description": "Okrzyk „żenada na maksa”, którym prowadzący kwitują coś żenującego: wpadkę, nietrafiony pomysł albo czyjeś zachowanie, o którym właśnie czytają.",
+   "origin": "nie wiadomo",
+   "tier": 4,
+   "count": 26,
+   "episodeCount": 26,
+   "rank": 31,
+   "first": {
+    "episode": {
+     "videoId": "1zPjpyWZk1o",
+     "title": "POLSKA GUROM edition: Pudzianowski, Romper i Piwo Tesco",
+     "date": "2024-04-05"
+    },
+    "startSeconds": 348
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "CuNRS4QlIl4",
+     "title": "AI przerobiło polskie memy (i to jest przerażająco dobre)",
+     "date": "2026-12-04"
+    },
+    "startSeconds": 276
+   },
+   "recentCount": 13,
+   "homeRank": 10
+  },
+  {
    "slug": "zdjecie-pogladowe",
    "name": "Zdjęcie poglądowe",
    "aliases": [
@@ -1082,7 +1114,7 @@
    "tier": 4,
    "count": 84,
    "episodeCount": 25,
-   "rank": 31,
+   "rank": 32,
    "first": {
     "episode": {
      "videoId": "MvK8D6aimVY",
@@ -1119,7 +1151,7 @@
    "tier": 4,
    "count": 45,
    "episodeCount": 25,
-   "rank": 32,
+   "rank": 33,
    "first": {
     "episode": {
      "videoId": "EyRSxSiqfi0",
@@ -1153,7 +1185,7 @@
    "tier": 4,
    "count": 26,
    "episodeCount": 25,
-   "rank": 33,
+   "rank": 34,
    "first": {
     "episode": {
      "videoId": "QtSAGvaCidA",
@@ -1192,7 +1224,7 @@
    "tier": 4,
    "count": 25,
    "episodeCount": 25,
-   "rank": 34,
+   "rank": 35,
    "first": {
     "episode": {
      "videoId": "HXoQlB2nDmc",
@@ -1212,38 +1244,6 @@
    },
    "recentCount": 4,
    "homeRank": 30
-  },
-  {
-   "slug": "zenada-na-maksa",
-   "name": "Żenada na maksa",
-   "aliases": [
-    "żenada na maksa"
-   ],
-   "kind": "joke",
-   "description": "Okrzyk „żenada na maksa”, którym prowadzący kwitują coś żenującego: wpadkę, nietrafiony pomysł albo czyjeś zachowanie, o którym właśnie czytają.",
-   "origin": "nie wiadomo",
-   "tier": 4,
-   "count": 25,
-   "episodeCount": 25,
-   "rank": 35,
-   "first": {
-    "episode": {
-     "videoId": "1zPjpyWZk1o",
-     "title": "POLSKA GUROM edition: Pudzianowski, Romper i Piwo Tesco",
-     "date": "2024-04-05"
-    },
-    "startSeconds": 348
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "uF8Ps1ydfEc",
-     "title": "Życie przed czterdziestką",
-     "date": "2026-10-13"
-    },
-    "startSeconds": 171
-   },
-   "recentCount": 12,
-   "homeRank": 11
   },
   {
    "slug": "ja-tez-nie-wiem-choc-sie-domyslam",
@@ -60516,6 +60516,319 @@
    "text": ">> No i a >> a minimalnie, minimalnie. >> No dobra, lećmy dalej. >> Dobra, fajne. >> Jesteś prawdziwym fanem. >> Dobra. >> O, >> u. >> Dobra. >> Co to jest? Fiu, fiu, fiu, fiu. Ekstra. No to fiu fiu. Ekstra. >> Z którego odcinka jest ten cytat? Najłatwiejszą drogą do bycia nieszczęśliwym jest zadawanie sobie ciągle pytania czy jestem szczęśliwy. >> No to musisz to, ale wow"
   },
   {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "1zPjpyWZk1o",
+   "episode": {
+    "videoId": "1zPjpyWZk1o",
+    "title": "POLSKA GUROM edition: Pudzianowski, Romper i Piwo Tesco",
+    "date": "2024-04-05"
+   },
+   "date": "2024-04-05",
+   "startSeconds": 348,
+   "text": "tyle lat ocen piwa Myślę że zna się zdecydowanie tylko była taka wiesz no w piwach jest tak że trochę też kwestia gust wydaje mi się kiedyś No na pewno była żenada żenada na maksa Romper czy Pamiętajcie to robi profesjonalista Nie róbcie tego w domu Cześć tu J śpiewak Siemanko o o No krik to nie jest powiem wam"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "R563qd7xAAc",
+   "episode": {
+    "videoId": "R563qd7xAAc",
+    "title": "QUIZ FILMOWY: 100 filmów",
+    "date": "2024-05-07"
+   },
+   "date": "2024-05-07",
+   "startSeconds": 252,
+   "text": "Braveart. Brave. Star Warsy. Które to? Nie wiem. Żenada na maksa."
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "ZetaJJA5h8o",
+   "episode": {
+    "videoId": "ZetaJJA5h8o",
+    "title": "Wierzący vs ateista",
+    "date": "2024-12-10"
+   },
+   "date": "2024-12-10",
+   "startSeconds": 380,
+   "text": "Wiecie co czasem czasem czasem po prostu mam się tam przejechać żenada na maksa jak z klikniesz to No to ja dam tak sie OK widzisz mówiłem s głosów s głosów odrobinkę więcej ludzi jest na tym chz na grupkę wrz Wrzuć link na grupkę od razu bo zapom grup będzie więcej niewierzący to zróbmy osobną Jezus Maria jak uratować chrześcijaństwo"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "YVCEPxO9ODo",
+   "episode": {
+    "videoId": "YVCEPxO9ODo",
+    "title": "MISTRZ SZACHÓW",
+    "date": "2024-12-20"
+   },
+   "date": "2024-12-20",
+   "startSeconds": 546,
+   "text": "chce no nawet mi się nie chce czytać dalej tego artykułu to wie pan może to jest rekord świata ale w oczach Karola to jest słabe Ed wiesz co jakby Gdybyś był perfekcjonistów jakim jest na przykład Włodek to byś No umówmy się czy ty byś przebiegł tą trasę w 8 godzin ją minutę Nie wszystko byś zrobił żeby dociągnąć tą jedną minutę prawda Tak No właśnie żenada żenada na maksa 100 km i"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "RduJiVQKZxE",
+   "episode": {
+    "videoId": "RduJiVQKZxE",
+    "title": "Plac zabaw jak z więzienia",
+    "date": "2025-01-10"
+   },
+   "date": "2025-01-10",
+   "startSeconds": 223,
+   "text": "z recyklingu produkowana w Chinach w Indiach jest właśnie niestety te koszule są marne była porażka żenada żenada na maksa deweloperka w Krakowie zrobili podziemne balkony O ja też mam deweloperkę ale w Łodzi to zaraz ci opowiem w Krakowie wybudowano blok z balkonami również na po super mega fajna rzecz w tym przypadku deweloper przeszedł samego siebie"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "FsAcFCAParE",
+   "episode": {
+    "videoId": "FsAcFCAParE",
+    "title": "To miasto w Polsce trzeba odwiedzić! Najpiękniejsze widoki - Lekko Stronniczy 2425",
+    "number": 2425,
+    "date": "2025-05-16"
+   },
+   "date": "2025-05-16",
+   "startSeconds": 382,
+   "text": "mieście powstało dzieło powszechnie znane jako zaje pasztet. Nie wiem o co chodzi. Żenada na maksa. Potwierdzeniem tej informacji jest końcówka oryginalnego filmiku, na czym właśnie na czarnym tle widzimy białe poniatowa 3 729. Uznałam, że to fajna ciekawostka, bo zajebaszet często pojawia się w waszych przerwnikach. Jaki zajebasz? Jaki? Nie wiem jak wiesz o co chodzi. Ja"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "cKb741_NxxU",
+   "episode": {
+    "videoId": "cKb741_NxxU",
+    "title": "Nowości AI w 2025 roku: VEO 2, Apple i OpenAI, oraz Apple w Chinach",
+    "date": "2025-05-27"
+   },
+   "date": "2025-05-27",
+   "startSeconds": 434,
+   "text": "Na pewno mamy już naszej widowni. Już nie ma montuje ten odcinek czy nie? Mam nadzieję, że Mati nie. Ja się już nie odzywam, bo już zostałem tak zostałem tak zbesztany na forum publicznym, że miałem czelność zapomnieć o tym, że jeden z montażystów pojechał na urlop. Nie przejmuj się tym, stary. Zamknij uszy, wiesz. Słuchaj samego wszystich zastąpi. Nie słuchaj hejterów, żenada na maksa. Chciałem t"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "N56odxmMtNE",
+   "episode": {
+    "videoId": "N56odxmMtNE",
+    "title": "Rodacy Kamraci ARESZTOWANI",
+    "date": "2025-06-10"
+   },
+   "date": "2025-06-10",
+   "startSeconds": 818,
+   "text": "ludzie no co? No kur razy będziesz rozś [ __ ] nie policem jesteś pierdol nie o nie jaka straszna akcja boże żenada na maksa to że policja nie może w takiej sytuacji strzelać żeby zabić nie wiemy czy nie może. Nie wiemy czy nie może. Myślę, że nie może. Co za w"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "b8HOk_FDWjk",
+   "episode": {
+    "videoId": "b8HOk_FDWjk",
+    "title": "Komu przeszkadza Dino na Wilanowie?",
+    "date": "2025-09-05"
+   },
+   "date": "2025-09-05",
+   "startSeconds": 650,
+   "text": ">> Ej, możesz mi powiedzieć, bo dlaczego polajkowałeś post na Facebooku analizujący nowy film Tako Hamingoya? >> No bo się zgadzam z tym. >> Nie czytałem, >> żenada na maksa. >> I tak to jest Włodkie. Tak to jest Włodkie. Coś dzwoniło w którymś kościele, a okazało się, że to jest synagoga i nie dzwoniło tylko kuźwa, >> no to jest za mądre dla mnie. Ja jestem za głupi na czytanie takich postów. >> "
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "HEI4YqFGTHU",
+   "episode": {
+    "videoId": "HEI4YqFGTHU",
+    "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
+    "date": "2025-09-23"
+   },
+   "date": "2025-09-23",
+   "startSeconds": 568,
+   "text": ">> sprzedane. >> Czekaj. Spisek nie >> sprzedane po prostu nie spisek >> żenada na maksa. >> Ile było w tym roku wykolejeń wrocławskiego tramwaju? >> Coś było. Tak, było, było, było, było, było, było, >> było, było, było. >> O, coraz mniej wykolejeń, ale, ale to gazeta wrocławska donosi. Wiadomo, pewnie też opłaca >> wygląda. Panie, >> przepraszam, a dlaczego jest też statystyka liczby rozjechań? "
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "pOTXnZGXunI",
+   "episode": {
+    "videoId": "pOTXnZGXunI",
+    "title": "To musiało się w końcu wydarzyć",
+    "date": "2025-10-10"
+   },
+   "date": "2025-10-10",
+   "startSeconds": 584,
+   "text": ">> jeszcze raz. >> Tu nie ma. >> Słyszę. >> Tak, tu nie ma. No co ty? >> Czekaj, jak się nazywa ten? >> Żenada na maksa. >> Konina. Okej. Konina. >> Nie frytki. Ale to fryteczek. Nie musiszś. Klopsika >> też nie ma. Ciekawe. >> O to ciekawe, że na niektórych tylko >> jakie jeszcze mieliśmy znane odcinki"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "UQR6C6Esq00",
+   "episode": {
+    "videoId": "UQR6C6Esq00",
+    "title": "Dlaczego Wojewódzki odchodzi z teatru?",
+    "date": "2025-11-04"
+   },
+   "date": "2025-11-04",
+   "startSeconds": 532,
+   "text": "żenada na maksa. >> Ten myśli, że ma rację? >> O >> ten. >> No na tym tematy polegają chyba. A Bogdan Rymanowski ma zasięgi. Wiem to jest tak. Ten myśli, że ma rację, ten myśli, że ma rację. A Rymanowski ma zasięgi? >> Ale słuchałem. No chcia znaczy temat mi się wydawał bardzo ciekawy, a po po pół godzin godzinie już się zmęczyłem tym, że to było jedno i to samo w kółko. >> Ja chciałem tylko powie"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "_WXlDqCeRwo",
+   "episode": {
+    "videoId": "_WXlDqCeRwo",
+    "title": "Dotarliśmy do tajnych kaset Crunchips",
+    "date": "2025-11-27"
+   },
+   "date": "2025-11-27",
+   "startSeconds": 692,
+   "text": ">> Ci w tym nowym związku. >> No wiesz, okazało się, że mój mąż jest impotentem. O cholera. To nie powiedział ci o tym przed ślubem? No mówił, że ma jakąś nieruchomość, ale myślałam, że to willa. >> Żenada na maksa. Ej, i tłum się śmieje, stary."
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "7VUMN3KcHI8",
+   "episode": {
+    "videoId": "7VUMN3KcHI8",
+    "title": "POV: Twój stary gra na instrumencie",
+    "date": "2025-12-05"
+   },
+   "date": "2025-12-05",
+   "startSeconds": 30,
+   "text": ">> żenada na maksa. >> Powiedziałeś mu to, że jest, że z drukarni źle wyjechał. >> Niebawem będą im ponderabilia z Dawidem i ten egzemplarz no będzie można wygrać. >> A kim jest ta druga osoba? >> Ja myślałem, że jakiś ghoster."
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "lxNFos6FrDk",
+   "episode": {
+    "videoId": "lxNFos6FrDk",
+    "title": "Najwyższy JARMARK BOŻONARODZENIOWY w Polsce",
+    "date": "2025-12-23"
+   },
+   "date": "2025-12-23",
+   "startSeconds": 206,
+   "text": "taki jeden wielki wałek, taki przekręt po prostu. >> Świecie audio przekręt pierwsze słyszę >> niesamowita sprawa. >> Jarmark bożonarodzeniowy w Warszawie. Otóż najwyższy jarmark w Polsce, kochani, okazał się klapą, bo nie wiem czy wiecie, w Warso Tower w Warszawie, czyli najwyższym budynku w Unii Europejskiej tylko dlatego, że dali tam iglicę, która ma nie wiadomo ile metrów, a żenada na maksa"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "jMr6Nsn_DGQ",
+   "episode": {
+    "videoId": "jMr6Nsn_DGQ",
+    "title": "Jak zostać przedstawicielem handlowym fotowoltaiki",
+    "date": "2026-01-27"
+   },
+   "date": "2026-01-27",
+   "startSeconds": 563,
+   "text": "ich kanale i że przez rok i tam ktoś mieli je oddać pieniądze, przez rok mówili nie odbierali, a powiedzieli, że nie, że no że nie, nie mogą i tak dalej. Polsat news, dziennikarze z Polsat News zadzwonili, po kilku godzinach oddali pieniądze i powiedzieli, że to była jakaś usterka techniczna. >> Oczywiście, że tak, >> żenada na maksa. >> Ja ci pokażę, >> nie, bo to jest w ogóle to nie tylko po >> "
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "Gp0syczEOJc",
+   "episode": {
+    "videoId": "Gp0syczEOJc",
+    "title": "Alfą Romeo po świecie",
+    "date": "2026-02-03"
+   },
+   "date": "2026-02-03",
+   "startSeconds": 32,
+   "text": ">> O co ty mówisz? >> Bo mogą, może mogą ludzie powiedzieć, wiesz, że ej w piątkowym odcinku wyglądał tak samo jak w poniedziałkowym. To są niezdrowieje w ogóle, >> żenada na maksa. >> Czekaj, muszę jeść wysmarkać nos daj mi chwilę. >> Niech pan mnie umyka. Niech pan mnie trka."
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "LErdnxLnAbc",
+   "episode": {
+    "videoId": "LErdnxLnAbc",
+    "title": "Jaki będzie nowy Harry Potter?",
+    "date": "2026-03-31"
+   },
+   "date": "2026-03-31",
+   "startSeconds": 10,
+   "text": "Dzień dobry państwu. Witamy bardzo serdecznie w kolejnym odcinku programu Lekkozy. To jest Karol Paciorek. Przyjechał tutaj do nas do Krakowa prosto z Warszawy pociągiem klasy Pendolino, czyli Express Intercity. Expert Express Intercity Intercity EIC, a nie ep, >> żenada na maksa. No są tak poukładane godziny pociągów teraz wiesz co jest"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "ScT5uJkVSUM",
+   "episode": {
+    "videoId": "ScT5uJkVSUM",
+    "title": "Stan polskiego rynku mieszkań",
+    "date": "2026-05-05"
+   },
+   "date": "2026-05-05",
+   "startSeconds": 560,
+   "text": "zarejestrowane na żywo w ogólnodostępnej stronie internetowej Fly Radar służącej do śledzenia rotów lotów, a zrzuty ekranu przedstawiające >> prymitywne. >> No tak, prymitywne. >> Ja nie myślę o swoim pocie jeż jest prymitywnym, >> żenada na maksa. >> Szybko rozprzestrzeniły się w mediach społecznościowych. >> No to też pokazujesz. >> No nie, no to jest kur jak nic. No >> to nie jest, to jest pale"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "JIBRpyGtRN8",
+   "episode": {
+    "videoId": "JIBRpyGtRN8",
+    "title": "Czy KONTROLA CEN jest możliwa?",
+    "date": "2026-05-08"
+   },
+   "date": "2026-05-08",
+   "startSeconds": 572,
+   "text": ">> Czy to mógł być ten sam kot? a także z przewlekłego stresu i braku snu. Jest to zjawisko fizjologiczne, które występuje, gdy mózg jest przeciążony i działa w stanie obniżonej koncentracji. Błot, nie >> młodek. >> No tak. Słyszysz Mati jak on nas obraża. >> Słyszysz jak on nas obraża? Matiś śmieje nam się w twarz, >> żenada na maksa. >> Chciałem jeszcze tylko zapytać to, przepraszam, to nagrywan"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "NiYq4miIlLw",
+   "episode": {
+    "videoId": "NiYq4miIlLw",
+    "title": "LOVE IS BLIND",
+    "date": "2026-05-19"
+   },
+   "date": "2026-05-19",
+   "startSeconds": 250,
+   "text": ">> Tak, tak, tak. >> No to jaki ślub? Ślub humanistyczny >> cywilny. Ale ślub jest dużo później. >> Cywilno-urzędowy. >> Tak, >> żenada na maksa. >> Tak. I śluby będą dopiero w odcinku 30 maja. >> I teraz uwaga, jak się już, jak się już te pary wytworzą do oświadczeń, to dopiero wtedy, kiedy już są poświadczen oświadczany, też są blind, też są w tych pokojach. Czyli chłopak klęka w swoim pokoju, d"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "luyMlvm0JjE",
+   "episode": {
+    "videoId": "luyMlvm0JjE",
+    "title": "Ile macie obserwujących?",
+    "date": "2026-06-09"
+   },
+   "date": "2026-06-09",
+   "startSeconds": 382,
+   "text": "barach, że poproszę coś bezalkoholowego, a dziewczyna do mnie: \"No to po co tu przychodzisz jak nie pijesz alkoholu?\" >> No było tak, >> żenada na maksa. >> Byłam przekonana, że to się nie zmieni, a jesteśmy w 2026 i sytuacja się zupełnie zmieniła. Jest mnóstwo produktów, 0% nikt się nikomu nie dziwi, że nie pije alkoholu, nie dopytują: \"A co, jesteś chory w ciąży czy coś?\" To jest naturalne. Młod"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "MaAhvkgS_r0",
+   "episode": {
+    "videoId": "MaAhvkgS_r0",
+    "title": "Lamborghini vs Ferrari. Ścigamy się na torze w Kielcach",
+    "date": "2026-08-05"
+   },
+   "date": "2026-08-05",
+   "startSeconds": 385,
+   "text": ">> żenada na maksa. >> Teraz masz przed przed sobą prawy łagodny i pierwszy zakręt jest lewy dosyć ostry, więc trzeba będzie przyhamować. Masz świetnią kierownicę, więc jak skręcisz to auto skręca i przyspieszamy. Coraz więcej gazu. Więcej, więcej, więcej. Jeszcze z gazem."
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "g62vFoDeC-M",
+   "episode": {
+    "videoId": "g62vFoDeC-M",
+    "title": "Dlaczego Krzysztof Stanowski stracił prawo jazdy?",
+    "date": "2026-09-08"
+   },
+   "date": "2026-09-08",
+   "startSeconds": 161,
+   "text": ">> No to jest znane określenie tej przecież mafii reprywatyzacyjnej w Warszawie, że sprzedam kamienicę z wkładką mięsną >> żenada na maksa. Ten temat jest o tyle dziwny, że równolegle do tych przepisów są inne przepisy, które traktują 18latków gorzej niż dotychczas, którzy chcą mieć prawo jazdy. Więc o tyle się to nie łączy po prostu. Młodzi kierowcy pod szczególnym nadzorem nowe zasady"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "uF8Ps1ydfEc",
+   "episode": {
+    "videoId": "uF8Ps1ydfEc",
+    "title": "Życie przed czterdziestką",
+    "date": "2026-10-13"
+   },
+   "date": "2026-10-13",
+   "startSeconds": 171,
+   "text": ">> Mati, bo ty wysuwany, >> że przecież Włod jest załarzem. Co o tym sądzimy, Mati? Ja >> żenada na maksa. Po prostu gardzę tym. >> Aha. W ogóle chciałem powiedzieć, że tak się złożyło, że że byłem na filmie Lalka w kinie. O >> i w tym samym czasie, kiedy ja byłem, >> nie w tym czasie, kiedy ja byłem w kinie na lalka, w tym samym czasie, tylko że w"
+  },
+  {
+   "entrySlug": "zenada-na-maksa",
+   "videoId": "CuNRS4QlIl4",
+   "episode": {
+    "videoId": "CuNRS4QlIl4",
+    "title": "AI przerobiło polskie memy (i to jest przerażająco dobre)",
+    "date": "2026-12-04"
+   },
+   "date": "2026-12-04",
+   "startSeconds": 276,
+   "text": "No w chapterze jeden. No nie właśnie pograłeś >> za ctery godziny pięć może. >> Ja żenada na maksa. >> No i coś więcej pewnie już >> nie no właśnie gram tylko po prostu mam mak godzinkę dziennie, żeby sobie. Naprawdę nie żartuję ci, że tak koło 18:00 >> a gadasz. Jakbyś chciał to byś całą noc grał. >> Dobrze gada. >> Wiesz co? I to jest chyba starość, że dla mnie ja ci"
+  },
+  {
    "entrySlug": "zdjecie-pogladowe",
    "videoId": "MvK8D6aimVY",
    "episode": {
@@ -61754,307 +62067,6 @@
    "date": "2026-03-27",
    "startSeconds": null,
    "text": "Cepeliowa stylizacja kampera Włodka"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "1zPjpyWZk1o",
-   "episode": {
-    "videoId": "1zPjpyWZk1o",
-    "title": "POLSKA GUROM edition: Pudzianowski, Romper i Piwo Tesco",
-    "date": "2024-04-05"
-   },
-   "date": "2024-04-05",
-   "startSeconds": 348,
-   "text": "tyle lat ocen piwa Myślę że zna się zdecydowanie tylko była taka wiesz no w piwach jest tak że trochę też kwestia gust wydaje mi się kiedyś No na pewno była żenada żenada na maksa Romper czy Pamiętajcie to robi profesjonalista Nie róbcie tego w domu Cześć tu J śpiewak Siemanko o o No krik to nie jest powiem wam"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "R563qd7xAAc",
-   "episode": {
-    "videoId": "R563qd7xAAc",
-    "title": "QUIZ FILMOWY: 100 filmów",
-    "date": "2024-05-07"
-   },
-   "date": "2024-05-07",
-   "startSeconds": 252,
-   "text": "Braveart. Brave. Star Warsy. Które to? Nie wiem. Żenada na maksa."
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "ZetaJJA5h8o",
-   "episode": {
-    "videoId": "ZetaJJA5h8o",
-    "title": "Wierzący vs ateista",
-    "date": "2024-12-10"
-   },
-   "date": "2024-12-10",
-   "startSeconds": 380,
-   "text": "Wiecie co czasem czasem czasem po prostu mam się tam przejechać żenada na maksa jak z klikniesz to No to ja dam tak sie OK widzisz mówiłem s głosów s głosów odrobinkę więcej ludzi jest na tym chz na grupkę wrz Wrzuć link na grupkę od razu bo zapom grup będzie więcej niewierzący to zróbmy osobną Jezus Maria jak uratować chrześcijaństwo"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "YVCEPxO9ODo",
-   "episode": {
-    "videoId": "YVCEPxO9ODo",
-    "title": "MISTRZ SZACHÓW",
-    "date": "2024-12-20"
-   },
-   "date": "2024-12-20",
-   "startSeconds": 546,
-   "text": "chce no nawet mi się nie chce czytać dalej tego artykułu to wie pan może to jest rekord świata ale w oczach Karola to jest słabe Ed wiesz co jakby Gdybyś był perfekcjonistów jakim jest na przykład Włodek to byś No umówmy się czy ty byś przebiegł tą trasę w 8 godzin ją minutę Nie wszystko byś zrobił żeby dociągnąć tą jedną minutę prawda Tak No właśnie żenada żenada na maksa 100 km i"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "RduJiVQKZxE",
-   "episode": {
-    "videoId": "RduJiVQKZxE",
-    "title": "Plac zabaw jak z więzienia",
-    "date": "2025-01-10"
-   },
-   "date": "2025-01-10",
-   "startSeconds": 223,
-   "text": "z recyklingu produkowana w Chinach w Indiach jest właśnie niestety te koszule są marne była porażka żenada żenada na maksa deweloperka w Krakowie zrobili podziemne balkony O ja też mam deweloperkę ale w Łodzi to zaraz ci opowiem w Krakowie wybudowano blok z balkonami również na po super mega fajna rzecz w tym przypadku deweloper przeszedł samego siebie"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "FsAcFCAParE",
-   "episode": {
-    "videoId": "FsAcFCAParE",
-    "title": "To miasto w Polsce trzeba odwiedzić! Najpiękniejsze widoki - Lekko Stronniczy 2425",
-    "number": 2425,
-    "date": "2025-05-16"
-   },
-   "date": "2025-05-16",
-   "startSeconds": 382,
-   "text": "mieście powstało dzieło powszechnie znane jako zaje pasztet. Nie wiem o co chodzi. Żenada na maksa. Potwierdzeniem tej informacji jest końcówka oryginalnego filmiku, na czym właśnie na czarnym tle widzimy białe poniatowa 3 729. Uznałam, że to fajna ciekawostka, bo zajebaszet często pojawia się w waszych przerwnikach. Jaki zajebasz? Jaki? Nie wiem jak wiesz o co chodzi. Ja"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "cKb741_NxxU",
-   "episode": {
-    "videoId": "cKb741_NxxU",
-    "title": "Nowości AI w 2025 roku: VEO 2, Apple i OpenAI, oraz Apple w Chinach",
-    "date": "2025-05-27"
-   },
-   "date": "2025-05-27",
-   "startSeconds": 434,
-   "text": "Na pewno mamy już naszej widowni. Już nie ma montuje ten odcinek czy nie? Mam nadzieję, że Mati nie. Ja się już nie odzywam, bo już zostałem tak zostałem tak zbesztany na forum publicznym, że miałem czelność zapomnieć o tym, że jeden z montażystów pojechał na urlop. Nie przejmuj się tym, stary. Zamknij uszy, wiesz. Słuchaj samego wszystich zastąpi. Nie słuchaj hejterów, żenada na maksa. Chciałem t"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "N56odxmMtNE",
-   "episode": {
-    "videoId": "N56odxmMtNE",
-    "title": "Rodacy Kamraci ARESZTOWANI",
-    "date": "2025-06-10"
-   },
-   "date": "2025-06-10",
-   "startSeconds": 818,
-   "text": "ludzie no co? No kur razy będziesz rozś [ __ ] nie policem jesteś pierdol nie o nie jaka straszna akcja boże żenada na maksa to że policja nie może w takiej sytuacji strzelać żeby zabić nie wiemy czy nie może. Nie wiemy czy nie może. Myślę, że nie może. Co za w"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "b8HOk_FDWjk",
-   "episode": {
-    "videoId": "b8HOk_FDWjk",
-    "title": "Komu przeszkadza Dino na Wilanowie?",
-    "date": "2025-09-05"
-   },
-   "date": "2025-09-05",
-   "startSeconds": 650,
-   "text": ">> Ej, możesz mi powiedzieć, bo dlaczego polajkowałeś post na Facebooku analizujący nowy film Tako Hamingoya? >> No bo się zgadzam z tym. >> Nie czytałem, >> żenada na maksa. >> I tak to jest Włodkie. Tak to jest Włodkie. Coś dzwoniło w którymś kościele, a okazało się, że to jest synagoga i nie dzwoniło tylko kuźwa, >> no to jest za mądre dla mnie. Ja jestem za głupi na czytanie takich postów. >> "
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "HEI4YqFGTHU",
-   "episode": {
-    "videoId": "HEI4YqFGTHU",
-    "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
-    "date": "2025-09-23"
-   },
-   "date": "2025-09-23",
-   "startSeconds": 568,
-   "text": ">> sprzedane. >> Czekaj. Spisek nie >> sprzedane po prostu nie spisek >> żenada na maksa. >> Ile było w tym roku wykolejeń wrocławskiego tramwaju? >> Coś było. Tak, było, było, było, było, było, było, >> było, było, było. >> O, coraz mniej wykolejeń, ale, ale to gazeta wrocławska donosi. Wiadomo, pewnie też opłaca >> wygląda. Panie, >> przepraszam, a dlaczego jest też statystyka liczby rozjechań? "
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "pOTXnZGXunI",
-   "episode": {
-    "videoId": "pOTXnZGXunI",
-    "title": "To musiało się w końcu wydarzyć",
-    "date": "2025-10-10"
-   },
-   "date": "2025-10-10",
-   "startSeconds": 584,
-   "text": ">> jeszcze raz. >> Tu nie ma. >> Słyszę. >> Tak, tu nie ma. No co ty? >> Czekaj, jak się nazywa ten? >> Żenada na maksa. >> Konina. Okej. Konina. >> Nie frytki. Ale to fryteczek. Nie musiszś. Klopsika >> też nie ma. Ciekawe. >> O to ciekawe, że na niektórych tylko >> jakie jeszcze mieliśmy znane odcinki"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "UQR6C6Esq00",
-   "episode": {
-    "videoId": "UQR6C6Esq00",
-    "title": "Dlaczego Wojewódzki odchodzi z teatru?",
-    "date": "2025-11-04"
-   },
-   "date": "2025-11-04",
-   "startSeconds": 532,
-   "text": "żenada na maksa. >> Ten myśli, że ma rację? >> O >> ten. >> No na tym tematy polegają chyba. A Bogdan Rymanowski ma zasięgi. Wiem to jest tak. Ten myśli, że ma rację, ten myśli, że ma rację. A Rymanowski ma zasięgi? >> Ale słuchałem. No chcia znaczy temat mi się wydawał bardzo ciekawy, a po po pół godzin godzinie już się zmęczyłem tym, że to było jedno i to samo w kółko. >> Ja chciałem tylko powie"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "_WXlDqCeRwo",
-   "episode": {
-    "videoId": "_WXlDqCeRwo",
-    "title": "Dotarliśmy do tajnych kaset Crunchips",
-    "date": "2025-11-27"
-   },
-   "date": "2025-11-27",
-   "startSeconds": 692,
-   "text": ">> Ci w tym nowym związku. >> No wiesz, okazało się, że mój mąż jest impotentem. O cholera. To nie powiedział ci o tym przed ślubem? No mówił, że ma jakąś nieruchomość, ale myślałam, że to willa. >> Żenada na maksa. Ej, i tłum się śmieje, stary."
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "7VUMN3KcHI8",
-   "episode": {
-    "videoId": "7VUMN3KcHI8",
-    "title": "POV: Twój stary gra na instrumencie",
-    "date": "2025-12-05"
-   },
-   "date": "2025-12-05",
-   "startSeconds": 30,
-   "text": ">> żenada na maksa. >> Powiedziałeś mu to, że jest, że z drukarni źle wyjechał. >> Niebawem będą im ponderabilia z Dawidem i ten egzemplarz no będzie można wygrać. >> A kim jest ta druga osoba? >> Ja myślałem, że jakiś ghoster."
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "lxNFos6FrDk",
-   "episode": {
-    "videoId": "lxNFos6FrDk",
-    "title": "Najwyższy JARMARK BOŻONARODZENIOWY w Polsce",
-    "date": "2025-12-23"
-   },
-   "date": "2025-12-23",
-   "startSeconds": 206,
-   "text": "taki jeden wielki wałek, taki przekręt po prostu. >> Świecie audio przekręt pierwsze słyszę >> niesamowita sprawa. >> Jarmark bożonarodzeniowy w Warszawie. Otóż najwyższy jarmark w Polsce, kochani, okazał się klapą, bo nie wiem czy wiecie, w Warso Tower w Warszawie, czyli najwyższym budynku w Unii Europejskiej tylko dlatego, że dali tam iglicę, która ma nie wiadomo ile metrów, a żenada na maksa"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "jMr6Nsn_DGQ",
-   "episode": {
-    "videoId": "jMr6Nsn_DGQ",
-    "title": "Jak zostać przedstawicielem handlowym fotowoltaiki",
-    "date": "2026-01-27"
-   },
-   "date": "2026-01-27",
-   "startSeconds": 563,
-   "text": "ich kanale i że przez rok i tam ktoś mieli je oddać pieniądze, przez rok mówili nie odbierali, a powiedzieli, że nie, że no że nie, nie mogą i tak dalej. Polsat news, dziennikarze z Polsat News zadzwonili, po kilku godzinach oddali pieniądze i powiedzieli, że to była jakaś usterka techniczna. >> Oczywiście, że tak, >> żenada na maksa. >> Ja ci pokażę, >> nie, bo to jest w ogóle to nie tylko po >> "
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "Gp0syczEOJc",
-   "episode": {
-    "videoId": "Gp0syczEOJc",
-    "title": "Alfą Romeo po świecie",
-    "date": "2026-02-03"
-   },
-   "date": "2026-02-03",
-   "startSeconds": 32,
-   "text": ">> O co ty mówisz? >> Bo mogą, może mogą ludzie powiedzieć, wiesz, że ej w piątkowym odcinku wyglądał tak samo jak w poniedziałkowym. To są niezdrowieje w ogóle, >> żenada na maksa. >> Czekaj, muszę jeść wysmarkać nos daj mi chwilę. >> Niech pan mnie umyka. Niech pan mnie trka."
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "LErdnxLnAbc",
-   "episode": {
-    "videoId": "LErdnxLnAbc",
-    "title": "Jaki będzie nowy Harry Potter?",
-    "date": "2026-03-31"
-   },
-   "date": "2026-03-31",
-   "startSeconds": 10,
-   "text": "Dzień dobry państwu. Witamy bardzo serdecznie w kolejnym odcinku programu Lekkozy. To jest Karol Paciorek. Przyjechał tutaj do nas do Krakowa prosto z Warszawy pociągiem klasy Pendolino, czyli Express Intercity. Expert Express Intercity Intercity EIC, a nie ep, >> żenada na maksa. No są tak poukładane godziny pociągów teraz wiesz co jest"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "ScT5uJkVSUM",
-   "episode": {
-    "videoId": "ScT5uJkVSUM",
-    "title": "Stan polskiego rynku mieszkań",
-    "date": "2026-05-05"
-   },
-   "date": "2026-05-05",
-   "startSeconds": 560,
-   "text": "zarejestrowane na żywo w ogólnodostępnej stronie internetowej Fly Radar służącej do śledzenia rotów lotów, a zrzuty ekranu przedstawiające >> prymitywne. >> No tak, prymitywne. >> Ja nie myślę o swoim pocie jeż jest prymitywnym, >> żenada na maksa. >> Szybko rozprzestrzeniły się w mediach społecznościowych. >> No to też pokazujesz. >> No nie, no to jest kur jak nic. No >> to nie jest, to jest pale"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "JIBRpyGtRN8",
-   "episode": {
-    "videoId": "JIBRpyGtRN8",
-    "title": "Czy KONTROLA CEN jest możliwa?",
-    "date": "2026-05-08"
-   },
-   "date": "2026-05-08",
-   "startSeconds": 572,
-   "text": ">> Czy to mógł być ten sam kot? a także z przewlekłego stresu i braku snu. Jest to zjawisko fizjologiczne, które występuje, gdy mózg jest przeciążony i działa w stanie obniżonej koncentracji. Błot, nie >> młodek. >> No tak. Słyszysz Mati jak on nas obraża. >> Słyszysz jak on nas obraża? Matiś śmieje nam się w twarz, >> żenada na maksa. >> Chciałem jeszcze tylko zapytać to, przepraszam, to nagrywan"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "NiYq4miIlLw",
-   "episode": {
-    "videoId": "NiYq4miIlLw",
-    "title": "LOVE IS BLIND",
-    "date": "2026-05-19"
-   },
-   "date": "2026-05-19",
-   "startSeconds": 250,
-   "text": ">> Tak, tak, tak. >> No to jaki ślub? Ślub humanistyczny >> cywilny. Ale ślub jest dużo później. >> Cywilno-urzędowy. >> Tak, >> żenada na maksa. >> Tak. I śluby będą dopiero w odcinku 30 maja. >> I teraz uwaga, jak się już, jak się już te pary wytworzą do oświadczeń, to dopiero wtedy, kiedy już są poświadczen oświadczany, też są blind, też są w tych pokojach. Czyli chłopak klęka w swoim pokoju, d"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "luyMlvm0JjE",
-   "episode": {
-    "videoId": "luyMlvm0JjE",
-    "title": "Ile macie obserwujących?",
-    "date": "2026-06-09"
-   },
-   "date": "2026-06-09",
-   "startSeconds": 382,
-   "text": "barach, że poproszę coś bezalkoholowego, a dziewczyna do mnie: \"No to po co tu przychodzisz jak nie pijesz alkoholu?\" >> No było tak, >> żenada na maksa. >> Byłam przekonana, że to się nie zmieni, a jesteśmy w 2026 i sytuacja się zupełnie zmieniła. Jest mnóstwo produktów, 0% nikt się nikomu nie dziwi, że nie pije alkoholu, nie dopytują: \"A co, jesteś chory w ciąży czy coś?\" To jest naturalne. Młod"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "MaAhvkgS_r0",
-   "episode": {
-    "videoId": "MaAhvkgS_r0",
-    "title": "Lamborghini vs Ferrari. Ścigamy się na torze w Kielcach",
-    "date": "2026-08-05"
-   },
-   "date": "2026-08-05",
-   "startSeconds": 385,
-   "text": ">> żenada na maksa. >> Teraz masz przed przed sobą prawy łagodny i pierwszy zakręt jest lewy dosyć ostry, więc trzeba będzie przyhamować. Masz świetnią kierownicę, więc jak skręcisz to auto skręca i przyspieszamy. Coraz więcej gazu. Więcej, więcej, więcej. Jeszcze z gazem."
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "g62vFoDeC-M",
-   "episode": {
-    "videoId": "g62vFoDeC-M",
-    "title": "Dlaczego Krzysztof Stanowski stracił prawo jazdy?",
-    "date": "2026-09-08"
-   },
-   "date": "2026-09-08",
-   "startSeconds": 161,
-   "text": ">> No to jest znane określenie tej przecież mafii reprywatyzacyjnej w Warszawie, że sprzedam kamienicę z wkładką mięsną >> żenada na maksa. Ten temat jest o tyle dziwny, że równolegle do tych przepisów są inne przepisy, które traktują 18latków gorzej niż dotychczas, którzy chcą mieć prawo jazdy. Więc o tyle się to nie łączy po prostu. Młodzi kierowcy pod szczególnym nadzorem nowe zasady"
-  },
-  {
-   "entrySlug": "zenada-na-maksa",
-   "videoId": "uF8Ps1ydfEc",
-   "episode": {
-    "videoId": "uF8Ps1ydfEc",
-    "title": "Życie przed czterdziestką",
-    "date": "2026-10-13"
-   },
-   "date": "2026-10-13",
-   "startSeconds": 171,
-   "text": ">> Mati, bo ty wysuwany, >> że przecież Włod jest załarzem. Co o tym sądzimy, Mati? Ja >> żenada na maksa. Po prostu gardzę tym. >> Aha. W ogóle chciałem powiedzieć, że tak się złożyło, że że byłem na filmie Lalka w kinie. O >> i w tym samym czasie, kiedy ja byłem, >> nie w tym czasie, kiedy ja byłem w kinie na lalka, w tym samym czasie, tylko że w"
   },
   {
    "entrySlug": "ja-tez-nie-wiem-choc-sie-domyslam",

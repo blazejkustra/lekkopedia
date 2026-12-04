@@ -337,8 +337,8 @@
  {
   "slug": "zenada-na-maksa",
   "phrase": "Żenada na maksa",
-  "count": 25,
-  "episodeCount": 25,
+  "count": 26,
+  "episodeCount": 26,
   "byYear": [
    {
     "year": 2024,
@@ -350,7 +350,7 @@
    },
    {
     "year": 2026,
-    "count": 10
+    "count": 11
    }
   ],
   "rank": 12
