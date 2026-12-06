@@ -45,12 +45,13 @@ Needed for changes in `app/convex/`. Creates a free Convex dev deployment on you
 cd app
 npm install
 npx convex dev                                    # first terminal: log in, create a deployment, write .env.local, sync functions
-npx convex env set IMPORT_SECRET <random-string>  # second terminal
-echo "IMPORT_SECRET=<same-random-string>" >> .env.local
+echo "CONVEX_ADMIN_KEY='<dev deploy key>'" >> .env.local   # second terminal, key from the dashboard (below)
 npm run import                                    # transcripts and outlines, takes a few minutes
 npm run import:derived                            # lore, people, quotes and other derived data
 npm run dev                                       # http://localhost:5173
 ```
+
+The import functions are internal, so the scripts call them with an admin key. `npx convex dev` does not write one for cloud deployments: open the [Convex dashboard](https://dashboard.convex.dev), pick your dev deployment, go to Settings, click "Generate Development Deploy Key" and put it in `app/.env.local` as `CONVEX_ADMIN_KEY`, in single quotes (the key contains `|`). The name differs from `CONVEX_DEPLOY_KEY` on purpose: the Convex CLI reads that name from `.env.local` and would then point every `npx convex` command, including `deploy`, at that deployment.
 
 Send changes as pull requests (see [CONTRIBUTING.md](../CONTRIBUTING.md)). Deploys to production are done by the maintainer.
 
@@ -64,7 +65,7 @@ npm run import -- <videoId> ...    # selected episodes
 npm run import -- --force          # rewrite all transcript segments
 ```
 
-The importer needs `IMPORT_SECRET` in `app/.env.local` and the same value on the deployment (`npx convex env set IMPORT_SECRET <value>`).
+The importer needs `VITE_CONVEX_URL` and `CONVEX_ADMIN_KEY` in `app/.env.local` (see the full setup above). The same applies to `npm run import:derived` and `npm run import:stats`.
 
 ## Derived data
 
@@ -79,7 +80,7 @@ Built from the outlines and transcripts, imported with `npm run import:derived` 
 
 ## Updating with new episodes
 
-`npm run update` in `app/` (or `npm run update -- --prod`) finds new videos on the channel, fetches subtitles (Whisper the next day if YouTube still has none), outlines them with `claude -p`, applies `data/transcript_fixes.tsv`, fetches stats and thumbnails, rebuilds `data/` and imports the new episodes. It is idempotent and retries recent episodes that still lack a transcript or outline.
+`npm run update` in `app/` (or `npm run update -- --prod`, which reads `app/.env.prod.local`) finds new videos on the channel, fetches subtitles (Whisper the next day if YouTube still has none), outlines them with `claude -p`, applies `data/transcript_fixes.tsv`, fetches stats and thumbnails, rebuilds `data/` and imports the new episodes. It is idempotent and retries recent episodes that still lack a transcript or outline.
 
 `scripts/launchd/install.sh` installs a LaunchAgent (`com.lekkopedia.update`) that runs the prod update daily at 18:05, 19:05, 21:05 and 23:05; the log is in `~/Library/Logs/lekkopedia/update.log`. When a run changes data it commits only its own data paths and pushes to `main` (pull with rebase first, never force), which redeploys the frontend.
 
@@ -94,10 +95,10 @@ npm run build                      # uses VITE_CONVEX_URL from .env.production
 npx wrangler deploy                # uploads dist/ and binds the custom domain
 ```
 
-Import into prod by exporting the prod values before running the importer, since they take precedence over `app/.env.local`:
+Import into prod by exporting the prod values before running the importer, since they take precedence over `app/.env.local`. `app/.env.prod.local` (gitignored) holds `VITE_CONVEX_URL` and `CONVEX_ADMIN_KEY` for prod; generate the key in the dashboard under the production deployment's Settings ("Generate Production Deploy Key"):
 
 ```
-set -a; . ./.env.prod.local; set +a   # VITE_CONVEX_URL and IMPORT_SECRET for prod, not committed
+set -a; . ./.env.prod.local; set +a   # prod VITE_CONVEX_URL and CONVEX_ADMIN_KEY, not committed
 npm run import
 npm run import:derived
 ```
