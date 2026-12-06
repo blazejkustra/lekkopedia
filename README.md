@@ -22,14 +22,36 @@ python3 scripts/build_data.py
 
 ## App (`app/`)
 
-Vite + React frontend on Convex.
+Vite + React frontend on Convex. Requires Node 22.18+ (the import scripts run TypeScript directly).
+
+### Run it locally
+
+**Frontend only, on live data.** Point the dev server at the production Convex deployment (its URL is public and already in `app/.env.production`). No account or secrets needed:
 
 ```
 cd app
 npm install
-npx convex dev          # first terminal: syncs functions to the dev deployment
-npm run dev             # second terminal: http://localhost:5173
+VITE_CONVEX_URL=https://fast-meadowlark-34.convex.cloud npm run dev   # http://localhost:5173
 ```
+
+The site reads from production, so the feedback and vault forms also write to production. Use the full setup below to work on those.
+
+**Full setup, with your own backend.** Needed for changes in `app/convex/`. Creates a free Convex dev deployment on your own account and loads the data from this repo into it:
+
+```
+cd app
+npm install
+npx convex dev                                    # first terminal: log in, create a deployment, write .env.local, sync functions
+npx convex env set IMPORT_SECRET <random-string>  # second terminal
+echo "IMPORT_SECRET=<same-random-string>" >> .env.local
+npm run import                                    # transcripts and outlines, takes a few minutes
+npm run import:derived                            # lore, people, quotes and other derived data
+npm run dev                                       # http://localhost:5173
+```
+
+Send changes as pull requests. Deploys to production are done by the maintainer.
+
+### Importing
 
 Import into Convex (idempotent, skips unchanged transcripts):
 
@@ -51,7 +73,6 @@ Built from the outlines and transcripts, imported with `npm run import:derived` 
 - `data/faq.json`: hand-checked answers with public sources.
 - `data/video_stats.txt`: exact view counts and publish times from `scripts/fetch_stats.sh`; refresh Convex with `npm run import:stats`.
 - `app/public/thumbs/`: thumbnails from `scripts/fetch_thumbnails.sh`.
-- Soundboard clips: `scripts/soundboard_clips.py` cuts them into `meta/soundboard/clips/` (not committed), `npm run upload:clips` uploads them disabled.
 
 ## Updating with new episodes
 
@@ -84,3 +105,9 @@ After the first deploy of the accent-insensitive search, fill the folded fields 
 npx convex run --prod migrations:foldSegments '{"cursor":null}'
 npx convex run --prod migrations:foldTopics '{"cursor":null}'
 ```
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+The content of the Lekko Stronniczy channel (transcripts, outlines, quotes, thumbnails and stickers in `data/`, `outlines/`, `meta/` and `app/public/`) belongs to its creators and is not covered by the MIT License. The hosts approved its use in Lekkopedia on air in [Poznajcie LEKKOPEDIĘ](https://www.youtube.com/watch?v=Zk9DEsRKZKE&t=132s).
