@@ -1,7 +1,8 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
+import type { ConvexHttpClient } from "convex/browser";
+import { internal } from "../convex/_generated/api.js";
+import { adminClient } from "./admin_client.ts";
 
 const DATA_ROOT = join(import.meta.dirname, "..", "..", "data");
 const INSERT_BATCH = 200;
@@ -13,14 +14,6 @@ type PersonFile = Row & { slug: string; description: string | null; appearances:
 
 function readData<T>(name: string): T {
   return JSON.parse(readFileSync(join(DATA_ROOT, name), "utf-8")) as T;
-}
-
-function requireEnv(name: string) {
-  const value = process.env[name];
-  if (!value) {
-    throw new Error(`Missing ${name} in app/.env.local`);
-  }
-  return value;
 }
 
 function withoutNulls(row: Row) {
@@ -53,12 +46,10 @@ function faqRows(faq: Row[]) {
 
 class DerivedImporter {
   client: ConvexHttpClient;
-  secret: string;
   only: Set<string>;
 
-  constructor(client: ConvexHttpClient, secret: string, only: string[]) {
+  constructor(client: ConvexHttpClient, only: string[]) {
     this.client = client;
-    this.secret = secret;
     this.only = new Set(only);
   }
 
@@ -68,20 +59,18 @@ class DerivedImporter {
     }
     let deleted = 1;
     while (deleted > 0) {
-      const result = await this.client.mutation(api.importer.clearTable, { secret: this.secret, table });
+      const result = await this.client.mutation(internal.importer.clearTable, { table });
       deleted = result.deleted;
     }
     for (const batch of chunk(rows, INSERT_BATCH)) {
-      await this.client.mutation(api.importer.insertRows, { secret: this.secret, table, rows: batch });
+      await this.client.mutation(internal.importer.insertRows, { table, rows: batch });
     }
     console.log(`${table}: ${rows.length} rows`);
   }
 }
 
 async function main() {
-  process.loadEnvFile(join(import.meta.dirname, "..", ".env.local"));
-  const client = new ConvexHttpClient(requireEnv("VITE_CONVEX_URL"));
-  const importer = new DerivedImporter(client, requireEnv("IMPORT_SECRET"), process.argv.slice(2));
+  const importer = new DerivedImporter(adminClient(), process.argv.slice(2));
 
   const lore = readData<{ entries: Row[]; occurrences: Row[]; redirects: Row[] }>("lore.json");
   const { persons, appearances } = peopleRows(readData<PersonFile[]>("people.json"));

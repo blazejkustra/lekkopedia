@@ -5,7 +5,7 @@ import { foldText, toWords } from "./text";
 
 const TOPIC_LIMIT = 20;
 const SEGMENT_LIMIT = 40;
-const CANDIDATE_LIMIT = 256;
+const CANDIDATE_LIMIT = 128;
 
 const NEAR_COVERAGE = 0.6;
 const STEM_LENGTH = 5;

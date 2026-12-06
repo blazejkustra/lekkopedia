@@ -1,5 +1,6 @@
 import { v } from "convex/values";
 import { mutation, query, type MutationCtx } from "./_generated/server";
+import { consumeGlobalLimit } from "./rateLimits";
 import { feedbackStatus } from "./schema";
 
 const MIN_TEXT = 5;
@@ -48,6 +49,7 @@ export const submit = mutation({
     if ((await recentCount(ctx, clientKey)) >= SUBMISSIONS_PER_HOUR) {
       throw new Error("Limit zgłoszeń: spróbuj za godzinę.");
     }
+    await consumeGlobalLimit(ctx, "feedback", "Limit zgłoszeń: spróbuj za godzinę.");
     await ctx.db.insert("feedback", {
       text: trimmed,
       contact: contact?.trim().slice(0, MAX_CONTACT) || undefined,

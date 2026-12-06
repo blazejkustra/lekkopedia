@@ -3,7 +3,7 @@ import { query, type QueryCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
 import { toWords } from "./text";
 
-const SEARCH_LIMIT = 1024;
+const SEARCH_LIMIT = 256;
 
 function startsWithWords(haystack: string[], needle: string[], offset = 0) {
   return needle.every((word, index) => haystack[offset + index] === word);

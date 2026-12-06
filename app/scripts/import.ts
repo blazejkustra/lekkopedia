@@ -1,9 +1,10 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
+import type { ConvexHttpClient } from "convex/browser";
+import { internal } from "../convex/_generated/api.js";
 import type { Id } from "../convex/_generated/dataModel.js";
+import { adminClient } from "./admin_client.ts";
 
 const DATA_ROOT = join(import.meta.dirname, "..", "..");
 const SEGMENT_BATCH = 200;
@@ -39,14 +40,6 @@ function readJson<T>(path: string): T {
 
 function readOptionalJson<T>(path: string): T | null {
   return existsSync(path) ? readJson<T>(path) : null;
-}
-
-function requireEnv(name: string) {
-  const value = process.env[name];
-  if (!value) {
-    throw new Error(`Missing ${name} in app/.env.local`);
-  }
-  return value;
 }
 
 function uniqueTags(outline: Outline) {
@@ -103,20 +96,17 @@ function chunk<T>(items: T[], size: number) {
 
 class Importer {
   client: ConvexHttpClient;
-  secret: string;
   force: boolean;
 
-  constructor(client: ConvexHttpClient, secret: string, force: boolean) {
+  constructor(client: ConvexHttpClient, force: boolean) {
     this.client = client;
-    this.secret = secret;
     this.force = force;
   }
 
   async importEpisode(row: EpisodeRow) {
     const outline = readOptionalJson<Outline>(join(DATA_ROOT, "outlines", `${row.id}.json`));
     const transcript = readOptionalJson<Transcript>(join(DATA_ROOT, "data", "transcripts", `${row.id}.json`));
-    const { episodeId, transcriptHash } = await this.client.mutation(api.importer.upsertEpisode, {
-      secret: this.secret,
+    const { episodeId, transcriptHash } = await this.client.mutation(internal.importer.upsertEpisode, {
       episode: episodeArgs(row, outline),
       topics: topicArgs(outline),
     });
@@ -127,20 +117,16 @@ class Importer {
     }
     await this.clearSegments(episodeId);
     for (const batch of chunk(segments, SEGMENT_BATCH)) {
-      await this.client.mutation(api.importer.insertSegments, { secret: this.secret, episodeId, segments: batch });
+      await this.client.mutation(internal.importer.insertSegments, { episodeId, segments: batch });
     }
-    await this.client.mutation(api.importer.markTranscriptComplete, {
-      secret: this.secret,
-      episodeId,
-      transcriptHash: newHash,
-    });
+    await this.client.mutation(internal.importer.markTranscriptComplete, { episodeId, transcriptHash: newHash });
     return { topics: outline?.topics.length ?? 0, segments: segments.length };
   }
 
   async clearSegments(episodeId: Id<"episodes">) {
     let deleted = 1;
     while (deleted > 0) {
-      const result = await this.client.mutation(api.importer.clearSegments, { secret: this.secret, episodeId });
+      const result = await this.client.mutation(internal.importer.clearSegments, { episodeId });
       deleted = result.deleted;
     }
   }
@@ -155,12 +141,10 @@ function selectRows(rows: EpisodeRow[], ids: string[]) {
 }
 
 async function main() {
-  process.loadEnvFile(join(import.meta.dirname, "..", ".env.local"));
   const args = process.argv.slice(2);
   const force = args.includes("--force");
   const ids = args.filter((arg) => !arg.startsWith("--"));
-  const client = new ConvexHttpClient(requireEnv("VITE_CONVEX_URL"));
-  const importer = new Importer(client, requireEnv("IMPORT_SECRET"), force);
+  const importer = new Importer(adminClient(), force);
 
   const rows = selectRows(readJson<EpisodeRow[]>(join(DATA_ROOT, "data", "episodes.json")), ids);
   const totals = { episodes: 0, topics: 0, segments: 0 };
