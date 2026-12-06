@@ -56,10 +56,6 @@ export function usePhraseCount(phrase: string) {
   return useQuery(api.phrases.count, trimmed.length < 2 ? "skip" : { phrase: trimmed });
 }
 
-export function useSoundboard() {
-  return useQuery(api.soundboard.list, {});
-}
-
 let gamePoolRequest: Promise<GameEpisode[]> | null = null;
 
 function loadGamePool() {

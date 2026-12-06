@@ -13,7 +13,6 @@ import { PhraseCounter } from "./pages/PhraseCounter.tsx";
 import { Quiz } from "./pages/Quiz.tsx";
 import { RandomMoment } from "./pages/RandomMoment.tsx";
 import { Search } from "./pages/Search.tsx";
-import { Soundboard } from "./pages/Soundboard.tsx";
 import { Timeline } from "./pages/Timeline.tsx";
 import { Vault } from "./pages/Vault.tsx";
 import { VaultModeration } from "./pages/VaultModeration.tsx";
@@ -28,7 +27,6 @@ const TITLES: Partial<Record<Route["name"], string>> = {
   random: "Losuj moment",
   quiz: "Quiz dla fanów",
   counter: "Ile razy padło",
-  soundboard: "Soundboard",
   vault: "Skarbiec",
   vaultModeration: "Moderacja skarbca",
   faq: "FAQ",
@@ -87,8 +85,6 @@ function Page({ route }: { route: Route }) {
       return <Quiz />;
     case "counter":
       return <PhraseCounter initialPhrase={route.phrase} />;
-    case "soundboard":
-      return <Soundboard />;
     case "vault":
       return <Vault />;
     case "vaultModeration":

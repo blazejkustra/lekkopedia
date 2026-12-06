@@ -19,7 +19,6 @@ import type * as phrases from "../phrases.js";
 import type * as quotes from "../quotes.js";
 import type * as schedule from "../schedule.js";
 import type * as search from "../search.js";
-import type * as soundboard from "../soundboard.js";
 import type * as text from "../text.js";
 import type * as timeline from "../timeline.js";
 import type * as vault from "../vault.js";
@@ -42,7 +41,6 @@ declare const fullApi: ApiFromModules<{
   quotes: typeof quotes;
   schedule: typeof schedule;
   search: typeof search;
-  soundboard: typeof soundboard;
   text: typeof text;
   timeline: typeof timeline;
   vault: typeof vault;

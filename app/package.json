@@ -12,7 +12,6 @@
     "import:stats": "node scripts/import_stats.ts",
     "update": "../scripts/update.sh",
     "vault": "node scripts/vault_admin.ts",
-    "upload:clips": "node scripts/upload_clips.ts",
     "preview": "vite preview"
   },
   "dependencies": {

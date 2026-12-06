@@ -344,17 +344,6 @@ button.time { border: 0; background: none; padding: 0; text-align: left; }
 .sparkline { grid-column: 1 / -1; display: flex; align-items: flex-end; gap: 2px; height: 22px; margin-top: 4px; }
 .sparkline span { flex: 1; background: var(--accent); min-height: 1px; border-radius: 1px; opacity: 0.85; }
 
-.pads { display: flex; flex-wrap: wrap; gap: 10px; }
-.pad { flex: 1 1 calc(50% - 10px); display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); overflow: hidden; }
-.pad-small { flex-basis: calc(33% - 10px); }
-.pad-wide { flex-basis: 100%; }
-.pad button { flex: 1; border: 0; background: none; text-align: left; padding: 14px 14px 6px; font-weight: 600; font-size: 16px; min-height: 64px; }
-.pad a { font-family: var(--mono); font-size: 11px; color: var(--dim); padding: 0 14px 10px; }
-.pad:hover { border-color: var(--accent); }
-.pad.is-playing { background: var(--accent); border-color: var(--accent); }
-.pad.is-playing button, .pad.is-playing a { color: var(--accent-ink); }
-.clip-frame { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; border: 0; }
-
 .vault-head { max-width: 680px; }
 .vault-layout { display: grid; gap: 32px; }
 .vault-gallery { list-style: none; margin: 0; padding: 0; columns: 2 160px; column-gap: 12px; }

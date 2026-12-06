@@ -21,7 +21,6 @@ export const timelineKind = v.union(
   v.literal("notable"),
   v.literal("gap"),
 );
-export const clipHost = v.union(v.literal("karol"), v.literal("wlodek"));
 export const vaultKind = v.union(v.literal("meme"), v.literal("fanart"));
 export const feedbackStatus = v.union(v.literal("new"), v.literal("done"));
 export const vaultStatus = v.union(v.literal("pending"), v.literal("approved"), v.literal("rejected"));
@@ -158,20 +157,6 @@ export default defineSchema({
     rank: v.number(),
     byYear: v.array(v.object({ year: v.number(), count: v.number() })),
   }).index("by_rank", ["rank"]),
-
-  soundClips: defineTable({
-    label: v.string(),
-    loreSlug: v.optional(v.string()),
-    storageId: v.id("_storage"),
-    durationSeconds: v.number(),
-    episode: episodeRef,
-    startSeconds: v.number(),
-    enabled: v.boolean(),
-    slug: v.optional(v.string()),
-    rank: v.optional(v.number()),
-    weight: v.optional(v.number()),
-    host: v.optional(clipHost),
-  }).index("by_enabled", ["enabled"]),
 
   vaultItems: defineTable({
     storageId: v.id("_storage"),

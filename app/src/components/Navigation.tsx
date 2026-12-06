@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useGamePool, useSoundboard } from "../data/content.ts";
+import { useGamePool } from "../data/content.ts";
 import { countLabel } from "../lib/format.ts";
 import { Link, paths, useRoute } from "../lib/router.tsx";
 import { FeedbackLink } from "./FeedbackLink.tsx";
@@ -23,11 +23,8 @@ const BASE_GAMES: NavItem[] = [
   { href: paths.counter(), label: "Ile razy padło", description: "Policz dowolną frazę we wszystkich odcinkach." },
 ];
 
-const SOUNDBOARD: NavItem = { href: paths.soundboard(), label: "Soundboard", description: "Najlepsze dźwięki z odcinków." };
-
 export function useGames() {
-  const clips = useSoundboard();
-  return clips && clips.length > 0 ? [...BASE_GAMES, SOUNDBOARD] : BASE_GAMES;
+  return BASE_GAMES;
 }
 
 function pathOf(href: string) {

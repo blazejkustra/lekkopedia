@@ -139,11 +139,6 @@ type Quote = { _id: string; text: string; episode: EpisodeRef; startSeconds: num
 - `phrases.top()` (**dev**) → `Array<{ slug: string; phrase: string; count: number; episodeCount: number; byYear: Array<{ year: number; count: number }> }>`, top 30 catchphrases, `slug` links to the lore entry.
 - `phrases.count({ phrase })` (**changed**: a query, was planned as an action) → `{ phrase: string; segmentCount: number; episodeCount: number; capped: boolean; byYear: Array<{ year: number; count: number }> }`. Exact phrase over folded transcript text; `capped` means the result is a lower bound.
 
-## Soundboard
-
-- `soundboard.list()` (**dev**; 78 clips uploaded to dev, all disabled, so it returns `[]`) → `Array<{ _id: string; label: string; loreSlug?: string; url: string; durationSeconds: number; episode: EpisodeRef; startSeconds: number }>`.
-  Returns only clips with `enabled: true`. All clips are disabled until the hosts consent, so expect an empty array.
-
 ## Vault (community memes and fan art)
 
 ```ts

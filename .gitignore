@@ -15,8 +15,6 @@ meta/*.bak
 __pycache__/
 meta/lore/*_candidates.json
 meta/lore/*_built.json
-meta/soundboard/clips/
 meta/lore/recall_candidates.json
-meta/soundboard/uploaded.json
 meta/fixes/candidates.json
 meta/update/
