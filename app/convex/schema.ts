@@ -172,7 +172,8 @@ export default defineSchema({
     createdAt: v.number(),
   })
     .index("by_status_created", ["status", "createdAt"])
-    .index("by_status_kind_created", ["status", "kind", "createdAt"]),
+    .index("by_status_kind_created", ["status", "kind", "createdAt"])
+    .index("by_storageId", ["storageId"]),
 
   feedback: defineTable({
     text: v.string(),

@@ -1,13 +1,17 @@
 import { paginationOptsValidator } from "convex/server";
 import { v } from "convex/values";
-import { mutation, query, type MutationCtx } from "./_generated/server";
+import { internalMutation, mutation, query, type MutationCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
+import { consumeGlobalLimit } from "./rateLimits";
 import { vaultKind } from "./schema";
 
 const ALLOWED_TYPES = new Set(["image/png", "image/jpeg", "image/webp", "image/gif"]);
 const MAX_BYTES = 5 * 1024 * 1024;
 const UPLOADS_PER_HOUR = 5;
 const HOUR_MS = 60 * 60 * 1000;
+const ORPHAN_AGE_MS = HOUR_MS;
+const ORPHAN_LOOKBACK_MS = 24 * HOUR_MS;
+const LIMIT_MESSAGE = "Limit wysyłek: spróbuj za godzinę";
 const MAX_TITLE = 120;
 const MAX_AUTHOR = 60;
 
@@ -40,8 +44,9 @@ export const generateUploadUrl = mutation({
   args: { clientKey: v.string() },
   handler: async (ctx, { clientKey }) => {
     if ((await recentUploads(ctx, clientKey)).length >= UPLOADS_PER_HOUR) {
-      throw new Error("Limit wysyłek: spróbuj za godzinę");
+      throw new Error(LIMIT_MESSAGE);
     }
+    await consumeGlobalLimit(ctx, "vaultUploadUrl", LIMIT_MESSAGE);
     return await ctx.storage.generateUploadUrl();
   },
 });
@@ -62,8 +67,9 @@ export const submit = mutation({
       throw new Error("Nie znaleziono pliku");
     }
     if ((await recentUploads(ctx, clientKey)).length >= UPLOADS_PER_HOUR) {
-      await rejectFile(ctx, storageId, "Limit wysyłek: spróbuj za godzinę");
+      await rejectFile(ctx, storageId, LIMIT_MESSAGE);
     }
+    await consumeGlobalLimit(ctx, "vaultSubmit", LIMIT_MESSAGE);
     if (!file.contentType || !ALLOWED_TYPES.has(file.contentType)) {
       await rejectFile(ctx, storageId, "Dozwolone są tylko obrazy PNG, JPEG, WebP i GIF");
     }
@@ -123,5 +129,32 @@ export const moderate = mutation({
     }
     await ctx.db.patch(id, { status: decision });
     return { id, status: decision };
+  },
+});
+
+async function isReferenced(ctx: MutationCtx, storageId: Id<"_storage">) {
+  const item = await ctx.db
+    .query("vaultItems")
+    .withIndex("by_storageId", (q) => q.eq("storageId", storageId))
+    .first();
+  return item !== null;
+}
+
+export const deleteOrphanedUploads = internalMutation({
+  args: {},
+  handler: async (ctx) => {
+    const cutoff = Date.now() - ORPHAN_AGE_MS;
+    const files = await ctx.db.system
+      .query("_storage")
+      .withIndex("by_creation_time", (q) => q.gte("_creationTime", cutoff - ORPHAN_LOOKBACK_MS).lt("_creationTime", cutoff))
+      .collect();
+    let deleted = 0;
+    for (const file of files) {
+      if (!(await isReferenced(ctx, file._id))) {
+        await ctx.storage.delete(file._id);
+        deleted += 1;
+      }
+    }
+    return { deleted };
   },
 });

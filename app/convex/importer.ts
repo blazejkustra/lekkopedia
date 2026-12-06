@@ -1,5 +1,5 @@
 import { v } from "convex/values";
-import { mutation, type MutationCtx } from "./_generated/server";
+import { internalMutation, type MutationCtx } from "./_generated/server";
 import type { Id } from "./_generated/dataModel";
 import { quote } from "./schema";
 import { foldText } from "./text";
@@ -36,13 +36,6 @@ const segmentInput = v.object({
   text: v.string(),
 });
 
-function assertSecret(secret: string) {
-  const expected = process.env.IMPORT_SECRET;
-  if (!expected || secret !== expected) {
-    throw new Error("Invalid import secret");
-  }
-}
-
 async function findEpisode(ctx: MutationCtx, videoId: string) {
   return await ctx.db
     .query("episodes")
@@ -68,10 +61,9 @@ async function replaceTopics(
   }
 }
 
-export const upsertEpisode = mutation({
-  args: { secret: v.string(), episode: episodeInput, topics: v.array(topicInput) },
-  handler: async (ctx, { secret, episode, topics }) => {
-    assertSecret(secret);
+export const upsertEpisode = internalMutation({
+  args: { episode: episodeInput, topics: v.array(topicInput) },
+  handler: async (ctx, { episode, topics }) => {
     const existing = await findEpisode(ctx, episode.videoId);
     let episodeId: Id<"episodes">;
     if (existing) {
@@ -85,10 +77,9 @@ export const upsertEpisode = mutation({
   },
 });
 
-export const clearSegments = mutation({
-  args: { secret: v.string(), episodeId: v.id("episodes") },
-  handler: async (ctx, { secret, episodeId }) => {
-    assertSecret(secret);
+export const clearSegments = internalMutation({
+  args: { episodeId: v.id("episodes") },
+  handler: async (ctx, { episodeId }) => {
     const batch = await ctx.db
       .query("transcriptSegments")
       .withIndex("by_episode_start", (q) => q.eq("episodeId", episodeId))
@@ -103,20 +94,18 @@ export const clearSegments = mutation({
   },
 });
 
-export const insertSegments = mutation({
-  args: { secret: v.string(), episodeId: v.id("episodes"), segments: v.array(segmentInput) },
-  handler: async (ctx, { secret, episodeId, segments }) => {
-    assertSecret(secret);
+export const insertSegments = internalMutation({
+  args: { episodeId: v.id("episodes"), segments: v.array(segmentInput) },
+  handler: async (ctx, { episodeId, segments }) => {
     for (const segment of segments) {
       await ctx.db.insert("transcriptSegments", { ...segment, episodeId, textFolded: foldText(segment.text) });
     }
   },
 });
 
-export const markTranscriptComplete = mutation({
-  args: { secret: v.string(), episodeId: v.id("episodes"), transcriptHash: v.string() },
-  handler: async (ctx, { secret, episodeId, transcriptHash }) => {
-    assertSecret(secret);
+export const markTranscriptComplete = internalMutation({
+  args: { episodeId: v.id("episodes"), transcriptHash: v.string() },
+  handler: async (ctx, { episodeId, transcriptHash }) => {
     await ctx.db.patch(episodeId, { transcriptHash });
   },
 });
@@ -133,10 +122,9 @@ const derivedTable = v.union(
   v.literal("faq"),
 );
 
-export const clearTable = mutation({
-  args: { secret: v.string(), table: derivedTable },
-  handler: async (ctx, { secret, table }) => {
-    assertSecret(secret);
+export const clearTable = internalMutation({
+  args: { table: derivedTable },
+  handler: async (ctx, { table }) => {
     const batch = await ctx.db.query(table).take(DELETE_BATCH);
     for (const row of batch) {
       await ctx.db.delete(row._id);
@@ -145,10 +133,9 @@ export const clearTable = mutation({
   },
 });
 
-export const insertRows = mutation({
-  args: { secret: v.string(), table: derivedTable, rows: v.array(v.any()) },
-  handler: async (ctx, { secret, table, rows }) => {
-    assertSecret(secret);
+export const insertRows = internalMutation({
+  args: { table: derivedTable, rows: v.array(v.any()) },
+  handler: async (ctx, { table, rows }) => {
     for (const row of rows) {
       await ctx.db.insert(table, row);
     }
@@ -162,10 +149,9 @@ const episodeStats = v.object({
   hasThumbnail: v.boolean(),
 });
 
-export const patchEpisodeStats = mutation({
-  args: { secret: v.string(), stats: v.array(episodeStats) },
-  handler: async (ctx, { secret, stats }) => {
-    assertSecret(secret);
+export const patchEpisodeStats = internalMutation({
+  args: { stats: v.array(episodeStats) },
+  handler: async (ctx, { stats }) => {
     for (const { videoId, ...fields } of stats) {
       const episode = await findEpisode(ctx, videoId);
       if (episode) {
@@ -175,10 +161,9 @@ export const patchEpisodeStats = mutation({
   },
 });
 
-export const deleteLoreEntry = mutation({
-  args: { secret: v.string(), slug: v.string() },
-  handler: async (ctx, { secret, slug }) => {
-    assertSecret(secret);
+export const deleteLoreEntry = internalMutation({
+  args: { slug: v.string() },
+  handler: async (ctx, { slug }) => {
     const entries = await ctx.db.query("loreEntries").withIndex("by_slug", (q) => q.eq("slug", slug)).collect();
     const occurrences = await ctx.db.query("loreOccurrences").withIndex("by_entry_date", (q) => q.eq("entrySlug", slug)).collect();
     for (const row of [...entries, ...occurrences]) {
