@@ -78,7 +78,7 @@ Built from the outlines and transcripts, imported with `npm run import:derived` 
 
 `npm run update` in `app/` (or `npm run update -- --prod`) finds new videos on the channel, fetches subtitles (Whisper the next day if YouTube still has none), outlines them with `claude -p`, applies `data/transcript_fixes.tsv`, fetches stats and thumbnails, rebuilds `data/` and imports the new episodes. It is idempotent and retries recent episodes that still lack a transcript or outline.
 
-`scripts/launchd/install.sh` installs a LaunchAgent (`com.lekkopedia.update`) that runs the prod update daily at 18:05, 19:05, 21:05 and 23:05; the log is in `~/Library/Logs/lekkopedia/update.log`. When a run changes data it commits only its own data paths and pushes to `master` (pull with rebase first, never force), which redeploys the frontend.
+`scripts/launchd/install.sh` installs a LaunchAgent (`com.lekkopedia.update`) that runs the prod update daily at 18:05, 19:05, 21:05 and 23:05; the log is in `~/Library/Logs/lekkopedia/update.log`. When a run changes data it commits only its own data paths and pushes to `main` (pull with rebase first, never force), which redeploys the frontend.
 
 ## Deploy
 
