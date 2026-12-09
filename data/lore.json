@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2251,
-   "episodeCount": 2021,
+   "count": 2252,
+   "episodeCount": 2022,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,11 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "blVME6qbGJk",
-     "title": "SZKLANKA na ulicach? NIE ROZUMIEM.",
-     "date": "2026-12-07"
+     "videoId": "sdKpO0cPxxE",
+     "title": "Poznaliśmy największą fankę naszego programu",
+     "date": "2026-12-09"
     },
-    "startSeconds": 910
+    "startSeconds": 896
    },
    "recentCount": 198,
    "homeRank": 1
@@ -112,7 +112,7 @@
     },
     "startSeconds": 91
    },
-   "recentCount": 19,
+   "recentCount": 18,
    "homeRank": 3
   },
   {
@@ -441,7 +441,7 @@
     },
     "startSeconds": 468
    },
-   "recentCount": 6,
+   "recentCount": 5,
    "homeRank": 14
   },
   {
@@ -756,7 +756,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 117
+   "homeRank": 116
   },
   {
    "slug": "raczki-jak-z-bursztynu",
@@ -1030,7 +1030,7 @@
     "startSeconds": 337
    },
    "recentCount": 0,
-   "homeRank": 123
+   "homeRank": 122
   },
   {
    "slug": "fiu-fiu-fiu-ekstra",
@@ -1449,7 +1449,7 @@
     "startSeconds": 52
    },
    "recentCount": 0,
-   "homeRank": 113
+   "homeRank": 112
   },
   {
    "slug": "niestety-panie-producencie",
@@ -1791,7 +1791,7 @@
     "startSeconds": 889
    },
    "recentCount": 0,
-   "homeRank": 153
+   "homeRank": 152
   },
   {
    "slug": "bmw-karola",
@@ -2102,7 +2102,7 @@
     "startSeconds": 828
    },
    "recentCount": 0,
-   "homeRank": 129
+   "homeRank": 128
   },
   {
    "slug": "juz-widze-ze-nudne",
@@ -2169,7 +2169,7 @@
     "startSeconds": 1593
    },
    "recentCount": 0,
-   "homeRank": 154
+   "homeRank": 153
   },
   {
    "slug": "alfa",
@@ -2234,7 +2234,7 @@
     "startSeconds": 449
    },
    "recentCount": 1,
-   "homeRank": 119
+   "homeRank": 118
   },
   {
    "slug": "mikrofon-wlodka",
@@ -2268,7 +2268,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 124
+   "homeRank": 123
   },
   {
    "slug": "wiertarka-sasiada",
@@ -2377,7 +2377,7 @@
     "startSeconds": 498
    },
    "recentCount": 0,
-   "homeRank": 172
+   "homeRank": 171
   },
   {
    "slug": "wroclaw-nie-jest-czescia-polski",
@@ -2445,7 +2445,7 @@
     "startSeconds": 6
    },
    "recentCount": 0,
-   "homeRank": 173
+   "homeRank": 172
   },
   {
    "slug": "sajonara",
@@ -2619,7 +2619,7 @@
     "startSeconds": 281
    },
    "recentCount": 0,
-   "homeRank": 163
+   "homeRank": 162
   },
   {
    "slug": "iwan-komarenko",
@@ -2653,7 +2653,7 @@
     "startSeconds": 273
    },
    "recentCount": 0,
-   "homeRank": 179
+   "homeRank": 178
   },
   {
    "slug": "uniwersytet-wroclawski",
@@ -2687,7 +2687,7 @@
     "startSeconds": 237
    },
    "recentCount": 0,
-   "homeRank": 180
+   "homeRank": 179
   },
   {
    "slug": "chatgpt-jako-trzeci-prowadzacy",
@@ -2824,7 +2824,7 @@
     "startSeconds": 192
    },
    "recentCount": 1,
-   "homeRank": 118
+   "homeRank": 117
   },
   {
    "slug": "loro-piana",
@@ -2890,7 +2890,7 @@
     "startSeconds": 715
    },
    "recentCount": 0,
-   "homeRank": 164
+   "homeRank": 163
   },
   {
    "slug": "wizja-komunizmu",
@@ -2992,7 +2992,7 @@
     "startSeconds": 225
    },
    "recentCount": 0,
-   "homeRank": 194
+   "homeRank": 193
   },
   {
    "slug": "pachnie-patologia",
@@ -3126,7 +3126,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 195
+   "homeRank": 194
   },
   {
    "slug": "kto-bogatemu-zabroni",
@@ -3197,7 +3197,7 @@
     "startSeconds": 115
    },
    "recentCount": 1,
-   "homeRank": 120
+   "homeRank": 119
   },
   {
    "slug": "bozenka",
@@ -3298,7 +3298,7 @@
     "startSeconds": 529
    },
    "recentCount": 0,
-   "homeRank": 166
+   "homeRank": 165
   },
   {
    "slug": "paroweczki-kajzereczki-i-czteropak",
@@ -3367,7 +3367,7 @@
     "startSeconds": 143
    },
    "recentCount": 0,
-   "homeRank": 167
+   "homeRank": 166
   },
   {
    "slug": "prawda-w-tiktoku-zakleta",
@@ -3429,7 +3429,7 @@
     "startSeconds": 519
    },
    "recentCount": 1,
-   "homeRank": 115
+   "homeRank": 114
   },
   {
    "slug": "montazysta-adam",
@@ -3464,7 +3464,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 198
+   "homeRank": 197
   },
   {
    "slug": "5g",
@@ -3501,7 +3501,7 @@
     "startSeconds": 255
    },
    "recentCount": 0,
-   "homeRank": 168
+   "homeRank": 167
   },
   {
    "slug": "lody-matcha-i-mleko-w-tubce",
@@ -3537,7 +3537,7 @@
     "startSeconds": 111
    },
    "recentCount": 0,
-   "homeRank": 199
+   "homeRank": 198
   },
   {
    "slug": "sweter-wlodka",
@@ -3639,7 +3639,7 @@
     "startSeconds": 294
    },
    "recentCount": 0,
-   "homeRank": 203
+   "homeRank": 202
   },
   {
    "slug": "mogli-powiedziec-ze-500",
@@ -3673,7 +3673,7 @@
     "startSeconds": 132
    },
    "recentCount": 1,
-   "homeRank": 127
+   "homeRank": 126
   },
   {
    "slug": "ola-z-montazu",
@@ -3708,7 +3708,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 174
+   "homeRank": 173
   },
   {
    "slug": "piwo-ls",
@@ -3743,7 +3743,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 204
+   "homeRank": 203
   },
   {
    "slug": "starzy-pierdziele",
@@ -3812,7 +3812,7 @@
     "startSeconds": 120
    },
    "recentCount": 0,
-   "homeRank": 175
+   "homeRank": 174
   },
   {
    "slug": "pawel-jumper",
@@ -3882,7 +3882,7 @@
     "startSeconds": 86
    },
    "recentCount": 0,
-   "homeRank": 181
+   "homeRank": 180
   },
   {
    "slug": "wagrowiec",
@@ -3949,7 +3949,7 @@
     "startSeconds": 620
    },
    "recentCount": 0,
-   "homeRank": 130
+   "homeRank": 129
   },
   {
    "slug": "zlatan-i-pewnosc-siebie",
@@ -4052,7 +4052,7 @@
     "startSeconds": 252
    },
    "recentCount": 0,
-   "homeRank": 215
+   "homeRank": 214
   },
   {
    "slug": "plaska-ziemia",
@@ -4087,7 +4087,7 @@
     "startSeconds": 903
    },
    "recentCount": 0,
-   "homeRank": 182
+   "homeRank": 181
   },
   {
    "slug": "energy-2000",
@@ -4122,7 +4122,7 @@
     "startSeconds": 1
    },
    "recentCount": 0,
-   "homeRank": 216
+   "homeRank": 215
   },
   {
    "slug": "daj-mi-przeprosic",
@@ -4156,7 +4156,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 131
+   "homeRank": 130
   },
   {
    "slug": "gala-i-tibia",
@@ -4191,7 +4191,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 217
+   "homeRank": 216
   },
   {
    "slug": "przekrecanie-nazwiska-markowicz",
@@ -4264,7 +4264,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 183
+   "homeRank": 182
   },
   {
    "slug": "turbo",
@@ -4396,7 +4396,7 @@
     "startSeconds": 5340
    },
    "recentCount": 0,
-   "homeRank": 125
+   "homeRank": 124
   },
   {
    "slug": "wodociagi-kieleckie",
@@ -4427,7 +4427,7 @@
     "startSeconds": 542
    },
    "recentCount": 0,
-   "homeRank": 155
+   "homeRank": 154
   },
   {
    "slug": "dziennik-ustaw",
@@ -4563,7 +4563,7 @@
     "startSeconds": 42
    },
    "recentCount": 0,
-   "homeRank": 196
+   "homeRank": 195
   },
   {
    "slug": "ciamkajacy-czolg",
@@ -4800,7 +4800,7 @@
     "startSeconds": 281
    },
    "recentCount": 0,
-   "homeRank": 165
+   "homeRank": 164
   },
   {
    "slug": "kim-jestes-jestes-zwyciezca",
@@ -4869,7 +4869,7 @@
     "startSeconds": 10
    },
    "recentCount": 1,
-   "homeRank": 114
+   "homeRank": 113
   },
   {
    "slug": "nie-moge-uwierzyc-naprawde",
@@ -4967,7 +4967,7 @@
     "startSeconds": 156
    },
    "recentCount": 0,
-   "homeRank": 126
+   "homeRank": 125
   },
   {
    "slug": "radiohead-i-muzyka-dla-inteligentnych",
@@ -5036,7 +5036,7 @@
     "startSeconds": 86
    },
    "recentCount": 0,
-   "homeRank": 197
+   "homeRank": 196
   },
   {
    "slug": "za-wolnosc-nasza-i-wasza",
@@ -5202,7 +5202,7 @@
     "startSeconds": 59
    },
    "recentCount": 0,
-   "homeRank": 200
+   "homeRank": 199
   },
   {
    "slug": "jedzmy-razem-prince-polo",
@@ -5337,7 +5337,7 @@
     "startSeconds": 133
    },
    "recentCount": 1,
-   "homeRank": 116
+   "homeRank": 115
   },
   {
    "slug": "daniel-craig-konczy-odcinek",
@@ -5679,7 +5679,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 201
+   "homeRank": 200
   },
   {
    "slug": "maraton-karola",
@@ -5821,7 +5821,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 202
+   "homeRank": 201
   },
   {
    "slug": "piateczek",
@@ -5891,7 +5891,7 @@
     "startSeconds": 670
    },
    "recentCount": 0,
-   "homeRank": 169
+   "homeRank": 168
   },
   {
    "slug": "termofor-thermomix",
@@ -5925,7 +5925,7 @@
     "startSeconds": 644
    },
    "recentCount": 0,
-   "homeRank": 170
+   "homeRank": 169
   },
   {
    "slug": "trololo",
@@ -6030,7 +6030,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 171
+   "homeRank": 170
   },
   {
    "slug": "gdansk",
@@ -6064,7 +6064,7 @@
     "startSeconds": 656
    },
    "recentCount": 0,
-   "homeRank": 205
+   "homeRank": 204
   },
   {
    "slug": "warszawski-inwestor",
@@ -6476,7 +6476,7 @@
     "startSeconds": 65
    },
    "recentCount": 1,
-   "homeRank": 121
+   "homeRank": 120
   },
   {
    "slug": "marriott",
@@ -6678,7 +6678,7 @@
     "startSeconds": 674
    },
    "recentCount": 0,
-   "homeRank": 156
+   "homeRank": 155
   },
   {
    "slug": "masc-na-bol-tylka",
@@ -6747,7 +6747,7 @@
     "startSeconds": 49
    },
    "recentCount": 0,
-   "homeRank": 157
+   "homeRank": 156
   },
   {
    "slug": "basia-dzwon-do-slawka",
@@ -6884,7 +6884,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 158
+   "homeRank": 157
   },
   {
    "slug": "babelki-oplywajace-jadra-radka",
@@ -6987,7 +6987,7 @@
     "startSeconds": 851
    },
    "recentCount": 1,
-   "homeRank": 122
+   "homeRank": 121
   },
   {
    "slug": "dobrze-czy-niedobrze",
@@ -7157,7 +7157,7 @@
     "startSeconds": 815
    },
    "recentCount": 0,
-   "homeRank": 159
+   "homeRank": 158
   },
   {
    "slug": "holownia-giga-czad",
@@ -7257,7 +7257,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 176
+   "homeRank": 175
   },
   {
    "slug": "jez",
@@ -7361,7 +7361,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 206
+   "homeRank": 205
   },
   {
    "slug": "karol-nigdy-nie-przeprasza",
@@ -7537,7 +7537,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 207
+   "homeRank": 206
   },
   {
    "slug": "klamiesz",
@@ -7569,7 +7569,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 177
+   "homeRank": 176
   },
   {
    "slug": "maslo-jako-sponsor",
@@ -7603,7 +7603,7 @@
     "startSeconds": 314
    },
    "recentCount": 0,
-   "homeRank": 208
+   "homeRank": 207
   },
   {
    "slug": "na-tym-polega-odpowiedzialnosc",
@@ -7705,7 +7705,7 @@
     "startSeconds": 697
    },
    "recentCount": 0,
-   "homeRank": 209
+   "homeRank": 208
   },
   {
    "slug": "niska-ogladalnosc",
@@ -7774,7 +7774,7 @@
     "startSeconds": 108
    },
    "recentCount": 0,
-   "homeRank": 160
+   "homeRank": 159
   },
   {
    "slug": "paczkomat-jako-plus-mieszkania",
@@ -7844,7 +7844,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 210
+   "homeRank": 209
   },
   {
    "slug": "pingwiny-nieloty",
@@ -8015,7 +8015,7 @@
     "startSeconds": 424
    },
    "recentCount": 0,
-   "homeRank": 178
+   "homeRank": 177
   },
   {
    "slug": "rura-musi-biegac",
@@ -8049,7 +8049,7 @@
     "startSeconds": 218
    },
    "recentCount": 1,
-   "homeRank": 128
+   "homeRank": 127
   },
   {
    "slug": "reka-mnie-swierzbi",
@@ -8082,7 +8082,7 @@
     "startSeconds": 351
    },
    "recentCount": 0,
-   "homeRank": 161
+   "homeRank": 160
   },
   {
    "slug": "sto-lat",
@@ -8116,7 +8116,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 211
+   "homeRank": 210
   },
   {
    "slug": "sydnejowo",
@@ -8147,7 +8147,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 212
+   "homeRank": 211
   },
   {
    "slug": "szczury-ze-skrzydlami",
@@ -8287,7 +8287,7 @@
     "startSeconds": 251
    },
    "recentCount": 0,
-   "homeRank": 213
+   "homeRank": 212
   },
   {
    "slug": "widzisz-widzisz",
@@ -8355,7 +8355,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 162
+   "homeRank": 161
   },
   {
    "slug": "wszystko-przez-donalda-tuska",
@@ -8495,7 +8495,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 214
+   "homeRank": 213
   },
   {
    "slug": "zolw-igor",
@@ -8631,7 +8631,7 @@
     "startSeconds": 430
    },
    "recentCount": 0,
-   "homeRank": 184
+   "homeRank": 183
   },
   {
    "slug": "chinski-red",
@@ -8699,7 +8699,7 @@
     "startSeconds": 298
    },
    "recentCount": 0,
-   "homeRank": 218
+   "homeRank": 217
   },
   {
    "slug": "trytytki",
@@ -8733,7 +8733,7 @@
     "startSeconds": 40
    },
    "recentCount": 0,
-   "homeRank": 219
+   "homeRank": 218
   },
   {
    "slug": "wladimirec-t25",
@@ -8836,7 +8836,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 220
+   "homeRank": 219
   },
   {
    "slug": "karol-paciorek-spija-wode-po-pierogach",
@@ -8870,7 +8870,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 221
+   "homeRank": 220
   },
   {
    "slug": "magnetyzer",
@@ -8971,7 +8971,7 @@
     "startSeconds": 5276
    },
    "recentCount": 0,
-   "homeRank": 185
+   "homeRank": 184
   },
   {
    "slug": "manager-kamil",
@@ -9210,7 +9210,7 @@
     "startSeconds": 734
    },
    "recentCount": 0,
-   "homeRank": 186
+   "homeRank": 185
   },
   {
    "slug": "mafia-pomoze",
@@ -9277,7 +9277,7 @@
     "startSeconds": 84
    },
    "recentCount": 0,
-   "homeRank": 187
+   "homeRank": 186
   },
   {
    "slug": "sideways-high-five",
@@ -9445,7 +9445,7 @@
     "startSeconds": 459
    },
    "recentCount": 1,
-   "homeRank": 132
+   "homeRank": 131
   },
   {
    "slug": "alleluja-i-do-przodu",
@@ -9617,7 +9617,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 222
+   "homeRank": 221
   },
   {
    "slug": "dinozaury-z-malymi-raczkami",
@@ -9753,7 +9753,7 @@
     "startSeconds": 528
    },
    "recentCount": 0,
-   "homeRank": 188
+   "homeRank": 187
   },
   {
    "slug": "fronda",
@@ -9991,7 +9991,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 189
+   "homeRank": 188
   },
   {
    "slug": "ile-miejsca-zajmuje-bilion",
@@ -10165,7 +10165,7 @@
     "startSeconds": 362
    },
    "recentCount": 0,
-   "homeRank": 223
+   "homeRank": 222
   },
   {
    "slug": "karopaciorek",
@@ -10199,7 +10199,7 @@
     "startSeconds": 82
    },
    "recentCount": 0,
-   "homeRank": 190
+   "homeRank": 189
   },
   {
    "slug": "lekko-porobiony",
@@ -10232,8 +10232,8 @@
     },
     "startSeconds": 15
    },
-   "recentCount": 1,
-   "homeRank": 151
+   "recentCount": 0,
+   "homeRank": 223
   },
   {
    "slug": "lexus-ls-460",
@@ -10368,7 +10368,7 @@
     "startSeconds": 237
    },
    "recentCount": 1,
-   "homeRank": 133
+   "homeRank": 132
   },
   {
    "slug": "moneyball",
@@ -10400,7 +10400,7 @@
     "startSeconds": 217
    },
    "recentCount": 1,
-   "homeRank": 134
+   "homeRank": 133
   },
   {
    "slug": "nie-daj-owsiakowi",
@@ -10435,7 +10435,7 @@
     "startSeconds": 599
    },
    "recentCount": 1,
-   "homeRank": 152
+   "homeRank": 151
   },
   {
    "slug": "nie-musisz-nosic-maski-na-twarzy",
@@ -10502,7 +10502,7 @@
     "startSeconds": 42
    },
    "recentCount": 0,
-   "homeRank": 191
+   "homeRank": 190
   },
   {
    "slug": "nieco-lepiej-albo-nieco-gorzej-jutro",
@@ -10677,7 +10677,7 @@
     "startSeconds": 52
    },
    "recentCount": 0,
-   "homeRank": 192
+   "homeRank": 191
   },
   {
    "slug": "papierosy-wernera-heisenberga",
@@ -11327,7 +11327,7 @@
     "startSeconds": 469
    },
    "recentCount": 1,
-   "homeRank": 135
+   "homeRank": 134
   },
   {
    "slug": "troszeczke-wolniej",
@@ -11358,8 +11358,8 @@
     },
     "startSeconds": 325
    },
-   "recentCount": 2,
-   "homeRank": 108
+   "recentCount": 1,
+   "homeRank": 135
   },
   {
    "slug": "tuba-propagandowa",
@@ -11495,7 +11495,7 @@
     "startSeconds": 302
    },
    "recentCount": 2,
-   "homeRank": 109
+   "homeRank": 108
   },
   {
    "slug": "wielblady",
@@ -11564,7 +11564,7 @@
     "startSeconds": 270
    },
    "recentCount": 2,
-   "homeRank": 110
+   "homeRank": 109
   },
   {
    "slug": "wybralem-przemoc",
@@ -11597,7 +11597,7 @@
     "startSeconds": 802
    },
    "recentCount": 2,
-   "homeRank": 111
+   "homeRank": 110
   },
   {
    "slug": "zdarta-plyta-legalnie",
@@ -11699,7 +11699,7 @@
     "startSeconds": 109
    },
    "recentCount": 2,
-   "homeRank": 112
+   "homeRank": 111
   },
   {
    "slug": "zrzutka-na-wykupienie-wlodka",
@@ -11732,7 +11732,7 @@
     "startSeconds": 847
    },
    "recentCount": 0,
-   "homeRank": 193
+   "homeRank": 192
   },
   {
    "slug": "zupa-pomidorowa",
@@ -40613,6 +40613,18 @@
    "date": "2026-12-07",
    "startSeconds": 910,
    "text": ">> wy się widujecie z Radkiem poza tymi spotkaniami? Na takie dłuższe rozmowy? >> razy w ciągu roku. >> Ale też na takie kilka godzin? >> Tak, tak, Dobrze, drodzy państwo, bardzo wam dziękujemy za oglądanie tego odcinka. Kłaniamy się wam nisko. Uważajcie na siebie na tej ślizgawce i widzimy się jutro w programie, który nazywa się Lekko Stronniczy. >> Jak ty to zrobiłeś?"
+  },
+  {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "sdKpO0cPxxE",
+   "episode": {
+    "videoId": "sdKpO0cPxxE",
+    "title": "Poznaliśmy największą fankę naszego programu",
+    "date": "2026-12-09"
+   },
+   "date": "2026-12-09",
+   "startSeconds": 896,
+   "text": "Drodzy państwo bardzo dziękujemy za oglądanie tego odcinka. Trzymajcie się, kłaniamy się wam bardzo nisko w programie, który nazywa się lekko. >> Stronniczy. >> Do widzenia. Sayonara. Kocham cię."
   },
   {
    "entrySlug": "pani-kasia",

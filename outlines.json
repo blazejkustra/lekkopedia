@@ -310631,5 +310631,131 @@
     "text": "Firmowy samochód. Firmowe paliwo dla Karoliny z dedykacją."
    }
   ]
+ },
+ {
+  "id": "sdKpO0cPxxE",
+  "title": "Poznaliśmy największą fankę naszego programu",
+  "date": "2026-12-09",
+  "duration": 913,
+  "summary": "Prowadzący zaczynają od nowych danych Kościoła: po raz pierwszy w historii więcej jest ślubów cywilnych niż kościelnych, i rozmawiają o tym, co to mówi o wierze i przynależności. Następnie przechodzą do anegdot (Michael Caine, dzwony kościelne we Francji i francuski krajobraz), wiadomości o AI w sądzie i zakazie subskrypcji w autach w Nowym Jorku. Na koniec poznają widzkę Marię, która według podsumowania YouTube jest największą fanką programu, i chcą jej coś wysłać.",
+  "topics": [
+   {
+    "start_seconds": 9,
+    "title": "Śluby cywilne wyprzedzają kościelne",
+    "summary_1_sentence": "Karol przedstawia dane z rocznika statystycznego Kościoła: w 2025 roku śluby kościelne stanowiły mniej niż 50% wszystkich zawartych w Polsce.",
+    "tags": [
+     "kościół",
+     "śluby",
+     "statystyki",
+     "polska"
+    ]
+   },
+   {
+    "start_seconds": 90,
+    "title": "Wiara, tradycja i przynależność do wspólnoty",
+    "summary_1_sentence": "Dyskutują o tym, ilu ludzi naprawdę wierzy, czy Kościół będzie mniejszy, ale bardziej żywotny, oraz o odkrywaniu wiary na własnych warunkach.",
+    "tags": [
+     "wiara",
+     "kościół",
+     "tradycja",
+     "wspólnota"
+    ]
+   },
+   {
+    "start_seconds": 244,
+    "title": "Tim Cook i siedzenie przy stole",
+    "summary_1_sentence": "Przywołują słowa Tima Cooka o wpływie na zmiany tylko z pozycji uczestnika rozmów i odnoszą je do Kościoła oraz hasła Grzegorza Rysia.",
+    "tags": [
+     "tim cook",
+     "apple",
+     "wpływ",
+     "kościół"
+    ]
+   },
+   {
+    "start_seconds": 274,
+    "title": "Anegdoty o Michaelu Caine'ie",
+    "summary_1_sentence": "Po informacji o śmierci Michaela Caine'a opowiadają dwie anegdoty z jego życia, o użyciu przeszkody w aktorstwie i o imprezie z nieproszonym gościem.",
+    "tags": [
+     "michael caine",
+     "aktorstwo",
+     "anegdoty"
+    ]
+   },
+   {
+    "start_seconds": 362,
+    "title": "Dzwony kościelne we Francji i krajobraz",
+    "summary_1_sentence": "Rozmawiają o francuskim miasteczku, którego mieszkańcy zagłosowali za zachowaniem nocnego bicia dzwonów, i o francuskim przywiązaniu do wyglądu miejscowości kosztem 5G i parkingów.",
+    "tags": [
+     "francja",
+     "dzwony",
+     "krajobraz",
+     "prowansja",
+     "5g"
+    ]
+   },
+   {
+    "start_seconds": 502,
+    "title": "Prawnik z chatbotem w sądzie",
+    "summary_1_sentence": "Sędzia w USA zakazał używania AI podczas rozpraw po tym, jak prawnik Tom Applewhite wielokrotnie sprawdzał telefon przed odpowiedzią na pytania.",
+    "tags": [
+     "ai",
+     "sąd",
+     "usa",
+     "chatbot"
+    ]
+   },
+   {
+    "start_seconds": 614,
+    "title": "Zakaz subskrypcji w autach w Nowym Jorku",
+    "summary_1_sentence": "Omawiają przepisy z Nowego Jorku zakazujące producentom aut dokładania subskrypcji po zakupie oraz płatny rejestrator w kamerach 360.",
+    "tags": [
+     "samochody",
+     "subskrypcje",
+     "nowy jork",
+     "rejestrator"
+    ]
+   },
+   {
+    "start_seconds": 716,
+    "title": "Największa fanka programu",
+    "summary_1_sentence": "Na podstawie YouTube Recap widzowie, w tym Maria, chwalą się liczbą obejrzeń programu, a prowadzący postanawiają wysłać Marii nagrodę.",
+    "tags": [
+     "fanka",
+     "youtube recap",
+     "wrapped",
+     "widzowie"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Włodek Markowicz",
+   "Tim Cook",
+   "Grzegorz Ryś",
+   "Michael Caine",
+   "Tom Applewhite",
+   "Bartłomiej",
+   "Maria"
+  ],
+  "running_jokes": [
+   "Zwracanie się do siebie „Trochę konkretniej”",
+   "Wstawki o tym, że program ukazuje się codziennie od poniedziałku do piątku o 18:00",
+   "Włożenie stówki do koperty jako nagroda"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 762,
+    "text": "Nikt na świecie nie ogląda was częściej niż ja. Mam dowód od YouTube."
+   },
+   {
+    "start_seconds": 244,
+    "text": "Nie jesteś w stanie nic zmienić, jeśli nie jesteś przy stole, w którym odbywają się rozmowy."
+   },
+   {
+    "start_seconds": 449,
+    "text": "Bardzo łatwo jest kogoś wyrzucić, trudno jest go zaprosić z powrotem."
+   }
+  ]
  }
 ]
