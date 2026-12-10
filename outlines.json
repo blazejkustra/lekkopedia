@@ -310757,5 +310757,139 @@
     "text": "Bardzo łatwo jest kogoś wyrzucić, trudno jest go zaprosić z powrotem."
    }
   ]
+ },
+ {
+  "id": "JxGi_zxR3uY",
+  "title": "Jesteś tak dobry jak Twoja ostatnia płyta",
+  "date": "2026-12-10",
+  "duration": 1006,
+  "summary": "Po kłopotach z chińską lampą prowadzący rozmawiają o kanale Drumeo, nowym teledysku Dawida Podsiadły i wspólnej płycie Sokoła i Pezeta, czytając przy tym krytyczny wpis z fanpage'a Kulturalny Sampling. Zastanawiają się, czy artysta jest tak dobry jak jego ostatnie dzieło, a na koniec czytają z tego samego fanpage'a recenzję programu \"Prawak się spłakał\".",
+  "topics": [
+   {
+    "start_seconds": 2,
+    "title": "Zepsuta chińska lampa",
+    "summary_1_sentence": "Odcinek zaczyna się od żartów z chińskiej lampy, która nagle przestała działać, prawdopodobnie przez rozładowany powerbank.",
+    "tags": [
+     "lampa",
+     "powerbank",
+     "chiny",
+     "kulisy"
+    ]
+   },
+   {
+    "start_seconds": 29,
+    "title": "Gwiazdy perkusji na Drumeo",
+    "summary_1_sentence": "Prowadzący dziwią się, że znani bębniarze na kanale Drumeo często nie znają bardzo popularnych utworów.",
+    "tags": [
+     "drumeo",
+     "perkusja",
+     "youtube",
+     "blink 182"
+    ]
+   },
+   {
+    "start_seconds": 80,
+    "title": "Czy Podsiadło musi brzmieć jak Podsiadło",
+    "summary_1_sentence": "Nowy teledysk Dawida Podsiadły prowokuje rozmowę o tym, czy artysta tworzy dla siebie, czy po to, by zadowolić publiczność.",
+    "tags": [
+     "dawid podsiadło",
+     "teledysk",
+     "sztuka",
+     "publiczność",
+     "ai"
+    ]
+   },
+   {
+    "start_seconds": 183,
+    "title": "Steve Ferrone i lekcja prostego grania",
+    "summary_1_sentence": "Na przykładzie Steve'a Ferrone'a, który nie znał utworu Evanescence, prowadzący przekonują, że by być perkusistą, wystarczy umieć dobrze zagrać piosenkę, bez wirtuozerskich popisów.",
+    "tags": [
+     "steve ferrone",
+     "drumeo",
+     "perkusja",
+     "evanescence",
+     "nauka gry"
+    ]
+   },
+   {
+    "start_seconds": 337,
+    "title": "Mars Volta i oryginalne brzmienie",
+    "summary_1_sentence": "Krótka dygresja o wyjątkowym brzmieniu zespołu The Mars Volta prowadzi z powrotem do Podsiadły, który zdaniem prowadzących był pierwszy i doczekał się wielu naśladowców.",
+    "tags": [
+     "mars volta",
+     "brzmienie",
+     "dawid podsiadło",
+     "naśladowcy"
+    ]
+   },
+   {
+    "start_seconds": 390,
+    "title": "Płyta Sokoła i Pezeta o pieniądzach",
+    "summary_1_sentence": "Prowadzący czytają i komentują surowy wpis Kulturalnego Samplingu o nowym singlu Sokoła i Pezeta, komercji w polskim rapie, limitowanym wydaniu za milion złotych i różnych podejściach obu raperów do pieniędzy.",
+    "tags": [
+     "sokół",
+     "pezet",
+     "hip-hop",
+     "pieniądze",
+     "kulturalny sampling",
+     "komercja"
+    ]
+   },
+   {
+    "start_seconds": 734,
+    "title": "Jesteś tak dobry jak twoja ostatnia płyta",
+    "summary_1_sentence": "Prowadzący zastanawiają się, czy po nieudanym dziele nadal warto śledzić ulubionego artystę, i omawiają przykład Stinga, który dzięki dawnym hitom nic już nie musi.",
+    "tags": [
+     "sting",
+     "artyści",
+     "flop",
+     "hity",
+     "twórczość"
+    ]
+   },
+   {
+    "start_seconds": 865,
+    "title": "Recenzja \"Prawak się spłakał\"",
+    "summary_1_sentence": "Prowadzący z zachwytem czytają złośliwy wpis o programie \"Prawak się spłakał\" ze Studia Seria i żegnają się z widzami.",
+    "tags": [
+     "prawak się spłakał",
+     "studio seria",
+     "polityka",
+     "recenzja",
+     "kulturalny sampling"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Steve Ferrone",
+   "Dawid Podsiadło",
+   "Tom Petty",
+   "Michael Jackson",
+   "Eric Clapton",
+   "Sokół (Wojtek Sokół)",
+   "Pezet",
+   "Obywatel GC",
+   "Sting"
+  ],
+  "running_jokes": [
+   "Powracanie do Dawida Podsiadły i tego, że jego piosenka brzmi jak Dawid Podsiadło",
+   "Zachwyty nad kolejnymi kwiecistymi, złośliwymi zdaniami z Kulturalnego Samplingu",
+   "Gra na słowie \"płakać\" przy pożegnaniu, nawiązująca do tytułu \"Prawak się spłakał\""
+  ],
+  "quotes": [
+   {
+    "start_seconds": 286,
+    "text": "You just have to learn how to play a song. If you can play a song, you'll be doing just fine."
+   },
+   {
+    "start_seconds": 604,
+    "text": "To jest kawałek o hajsie, który ma w tytule hajs, jest zrobiony dla hajsu."
+   },
+   {
+    "start_seconds": 943,
+    "text": "Od nikogo dla nikogo po nic."
+   }
+  ]
  }
 ]
