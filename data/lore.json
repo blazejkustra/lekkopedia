@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2253,
-   "episodeCount": 2023,
+   "count": 2254,
+   "episodeCount": 2024,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,11 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "JxGi_zxR3uY",
-     "title": "Jesteś tak dobry jak Twoja ostatnia płyta",
-     "date": "2026-12-10"
+     "videoId": "3FSvW0r8eFA",
+     "title": "Jak zostać PRYWATNYM DETEKTYWEM?",
+     "date": "2026-12-11"
     },
-    "startSeconds": 989
+    "startSeconds": 966
    },
    "recentCount": 198,
    "homeRank": 1
@@ -112,7 +112,7 @@
     },
     "startSeconds": 91
    },
-   "recentCount": 18,
+   "recentCount": 17,
    "homeRank": 3
   },
   {
@@ -188,7 +188,7 @@
     "startSeconds": 143
    },
    "recentCount": 4,
-   "homeRank": 24
+   "homeRank": 23
   },
   {
    "slug": "prosze-o-film",
@@ -1276,7 +1276,7 @@
     "startSeconds": null
    },
    "recentCount": 7,
-   "homeRank": 28
+   "homeRank": 27
   },
   {
    "slug": "dzis-sam-jestem-dziadkiem",
@@ -1686,7 +1686,7 @@
     "startSeconds": 227
    },
    "recentCount": 8,
-   "homeRank": 27
+   "homeRank": 26
   },
   {
    "slug": "ach-ten-wlodek",
@@ -1721,7 +1721,7 @@
     "startSeconds": 73
    },
    "recentCount": 8,
-   "homeRank": 25
+   "homeRank": 24
   },
   {
    "slug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
@@ -1756,8 +1756,8 @@
     },
     "startSeconds": 356
    },
-   "recentCount": 9,
-   "homeRank": 23
+   "recentCount": 8,
+   "homeRank": 28
   },
   {
    "slug": "sock-it-to-me",
@@ -2201,7 +2201,7 @@
     "startSeconds": 788
    },
    "recentCount": 9,
-   "homeRank": 26
+   "homeRank": 25
   },
   {
    "slug": "gaz-gaz-gaz",
@@ -40637,6 +40637,18 @@
    "date": "2026-12-10",
    "startSeconds": 989,
    "text": ">> Kłaniamy się wam nisko, drodzy państwo. Nie wy nie płaczcie. Ma, o w ogóle wiesz, że w tym tygodniu już były wybory słowaroku, już wiadomo kto wy, mam nadzieję, że płakał. Mam nadzieję, że >> A czy w Polsce? >> jest wybrany. A mam nadzieję, że w Polsce to będzie płakał. Kłaniamy się wam nisko. Trzymajcie się moi drodzy i bądźcie lekko stronniczy."
+  },
+  {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "3FSvW0r8eFA",
+   "episode": {
+    "videoId": "3FSvW0r8eFA",
+    "title": "Jak zostać PRYWATNYM DETEKTYWEM?",
+    "date": "2026-12-11"
+   },
+   "date": "2026-12-11",
+   "startSeconds": 966,
+   "text": "Trzymajcie się moi drodzy i bądźcie lekko >> Stronnicze. >> Ladies and gentlemen, the weekend."
   },
   {
    "entrySlug": "pani-kasia",

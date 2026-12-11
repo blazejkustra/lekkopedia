@@ -310891,5 +310891,140 @@
     "text": "Od nikogo dla nikogo po nic."
    }
   ]
+ },
+ {
+  "id": "3FSvW0r8eFA",
+  "title": "Jak zostać PRYWATNYM DETEKTYWEM?",
+  "date": "2026-12-11",
+  "duration": 1000,
+  "summary": "Prowadzący śmieją się z dedykacji od Mateusza Morawieckiego dla Karola i rozważają zaproszenie byłego premiera na rozmowę. Potem dyskutują o kawiarni bez laptopów i o głośnym pisaniu na klawiaturze w wagonie ciszy. Od afery ze szpiegowskimi okularami na egzaminie stomatologicznym przechodzą do przeglądania gadżetów szpiegowskich i usług prywatnych detektywów.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Dedykacja od Morawieckiego",
+    "summary_1_sentence": "Po żartobliwym przywitaniu Karol czyta dedykację z książki Mateusza Morawieckiego, który wyraża w niej uznanie za jego walkę i wytrwałość.",
+    "tags": [
+     "morawiecki",
+     "dedykacja",
+     "książka",
+     "polityka"
+    ]
+   },
+   {
+    "start_seconds": 102,
+    "title": "Zaproszenie byłego premiera",
+    "summary_1_sentence": "Prowadzący żartują, że zwlekanie z zaproszeniem Morawieckiego przypomina podryw, i wyobrażają sobie świąteczną rozmowę z nim przy polskich stołach.",
+    "tags": [
+     "morawiecki",
+     "wywiad",
+     "święta",
+     "ghosting"
+    ]
+   },
+   {
+    "start_seconds": 179,
+    "title": "Kawiarnie bez laptopów",
+    "summary_1_sentence": "Przykład poznańskiej kawiarni Bosko Bistro, która od 1 grudnia prosi o odłożenie laptopów, prowadzi do rozmowy o pracy zdalnej w lokalach i czasie offline.",
+    "tags": [
+     "kawiarnie",
+     "laptopy",
+     "offline",
+     "praca zdalna",
+     "poznań"
+    ]
+   },
+   {
+    "start_seconds": 334,
+    "title": "Klawiatura w wagonie ciszy",
+    "summary_1_sentence": "Widzka Roxana opisuje, jak w wagonie ciszy w Pendolino zwrócono jej uwagę za stukanie w klawiaturę, a prowadzący zastanawiają się, kto pisze za głośno.",
+    "tags": [
+     "pendolino",
+     "wagon ciszy",
+     "klawiatura",
+     "mail od widzów",
+     "savoir-vivre"
+    ]
+   },
+   {
+    "start_seconds": 569,
+    "title": "Szpiegowskie okulary na egzaminie",
+    "summary_1_sentence": "Dentysta zdający w Łodzi egzamin weryfikacyjny został zdyskwalifikowany za okulary przesyłające informacje, co wywołuje rozmowę o ściąganiu i niskiej zdawalności.",
+    "tags": [
+     "egzamin",
+     "stomatologia",
+     "ściąganie",
+     "okulary szpiegowskie",
+     "łódź"
+    ]
+   },
+   {
+    "start_seconds": 698,
+    "title": "Zakupy w spyshopie",
+    "summary_1_sentence": "Prowadzący przeglądają ofertę sklepu ze sprzętem szpiegowskim, od mikrofonów laserowych po kamerę ukrytą w pokrywce kubka.",
+    "tags": [
+     "spyshop",
+     "gadżety",
+     "inwigilacja",
+     "podsłuch",
+     "kamery"
+    ]
+   },
+   {
+    "start_seconds": 805,
+    "title": "Usługi prywatnego detektywa",
+    "summary_1_sentence": "Przegląd usług i cen detektywistycznych, w tym testów na ojcostwo i „śledzenia na już”, staje się pretekstem do scenek o inwigilowaniu Włodka.",
+    "tags": [
+     "detektyw",
+     "śledzenie",
+     "cennik",
+     "testy dna",
+     "szkolenia"
+    ]
+   },
+   {
+    "start_seconds": 961,
+    "title": "Pożegnanie",
+    "summary_1_sentence": "Prowadzący dziękują za oglądanie, zapowiadają poniedziałkowy odcinek i kończą serią żartów.",
+    "tags": [
+     "pożegnanie",
+     "outro",
+     "żarty"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Włodek Markowicz",
+   "Karol Paciorek",
+   "Mateusz Morawiecki",
+   "Roxana",
+   "David Carr",
+   "Jarosław Sachajko",
+   "Marcin Dalecki",
+   "Karolina",
+   "James Bond",
+   "Jason Bourne"
+  ],
+  "running_jokes": [
+   "„On widział flagi” w reakcji na dedykację Morawieckiego",
+   "Wymiana „Co?” „Gówno.”",
+   "Zaproszenie Morawieckiego rozgrywane jak podryw i ghosting",
+   "„Inwigilacja na już” i scenki o śledzeniu Włodka Markowicza",
+   "Nawiązania do Call of Duty i Jasona Bourne'a",
+   "Pożegnanie „bądźcie lekko stronniczy”"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 25,
+    "text": "Panu Karolowi Paciorkowi z wyrazami uznania za walkę i wytrwałość życzy dobrej lektury Mateusz Morawiecki."
+   },
+   {
+    "start_seconds": 444,
+    "text": "Bo kawiarnia to nie jest miejsce, w którym ja muszę być cicho, nie?"
+   },
+   {
+    "start_seconds": 857,
+    "text": "Inwigilacja na już. Do it dzisiaj."
+   }
+  ]
  }
 ]
