@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2256,
-  "episodeCount": 2025,
+  "count": 2258,
+  "episodeCount": 2026,
   "byYear": [
    {
     "year": 2011,
@@ -51,7 +51,7 @@
    },
    {
     "year": 2026,
-    "count": 197
+    "count": 199
    }
   ],
   "rank": 1
@@ -293,6 +293,23 @@
   "rank": 9
  },
  {
+  "slug": "zgadzam-sie-z-przedmowca",
+  "phrase": "Zgadzam się z przedmówcą",
+  "count": 30,
+  "episodeCount": 29,
+  "byYear": [
+   {
+    "year": 2025,
+    "count": 11
+   },
+   {
+    "year": 2026,
+    "count": 19
+   }
+  ],
+  "rank": 10
+ },
+ {
   "slug": "idziesz-do-piekla",
   "phrase": "Idziesz do piekła",
   "count": 29,
@@ -313,23 +330,6 @@
    {
     "year": 2026,
     "count": 12
-   }
-  ],
-  "rank": 10
- },
- {
-  "slug": "zgadzam-sie-z-przedmowca",
-  "phrase": "Zgadzam się z przedmówcą",
-  "count": 29,
-  "episodeCount": 28,
-  "byYear": [
-   {
-    "year": 2025,
-    "count": 11
-   },
-   {
-    "year": 2026,
-    "count": 18
    }
   ],
   "rank": 11
@@ -379,8 +379,8 @@
  {
   "slug": "niestety-panie-producencie",
   "phrase": "Niestety, panie producencie",
-  "count": 21,
-  "episodeCount": 21,
+  "count": 22,
+  "episodeCount": 22,
   "byYear": [
    {
     "year": 2024,
@@ -392,7 +392,7 @@
    },
    {
     "year": 2026,
-    "count": 9
+    "count": 10
    }
   ],
   "rank": 14
@@ -691,8 +691,8 @@
  {
   "slug": "juz-widze-ze-nudne",
   "phrase": "Już widzę, że nudne",
-  "count": 14,
-  "episodeCount": 14,
+  "count": 15,
+  "episodeCount": 15,
   "byYear": [
    {
     "year": 2025,
@@ -700,7 +700,7 @@
    },
    {
     "year": 2026,
-    "count": 6
+    "count": 7
    }
   ],
   "rank": 26
@@ -729,8 +729,8 @@
  {
   "slug": "prawda-w-tiktoku-zakleta",
   "phrase": "Prawda w TikToku zaklęta",
-  "count": 11,
-  "episodeCount": 8,
+  "count": 12,
+  "episodeCount": 9,
   "byYear": [
    {
     "year": 2023,
@@ -739,6 +739,10 @@
    {
     "year": 2025,
     "count": 5
+   },
+   {
+    "year": 2026,
+    "count": 1
    }
   ],
   "rank": 28

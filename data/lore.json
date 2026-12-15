@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2256,
-   "episodeCount": 2025,
+   "count": 2258,
+   "episodeCount": 2026,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,13 +26,13 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "18-6pc60CfY",
-     "title": "Włodek odwiedził św. Mikołaja",
-     "date": "2026-12-14"
+     "videoId": "w4tD_lWTSaY",
+     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+     "date": "2026-12-15"
     },
-    "startSeconds": 886
+    "startSeconds": 1205
    },
-   "recentCount": 197,
+   "recentCount": 198,
    "homeRank": 1
   },
   {
@@ -188,7 +188,7 @@
     "startSeconds": 143
    },
    "recentCount": 4,
-   "homeRank": 23
+   "homeRank": 24
   },
   {
    "slug": "prosze-o-film",
@@ -298,7 +298,7 @@
     "startSeconds": 284
    },
    "recentCount": 5,
-   "homeRank": 22
+   "homeRank": 23
   },
   {
    "slug": "zapytaj-lekko-stronniczych",
@@ -547,7 +547,7 @@
     "startSeconds": 411
    },
    "recentCount": 1,
-   "homeRank": 67
+   "homeRank": 68
   },
   {
    "slug": "porsche-wlodka",
@@ -652,7 +652,7 @@
     "startSeconds": 790
    },
    "recentCount": 16,
-   "homeRank": 7
+   "homeRank": 8
   },
   {
    "slug": "bogactwo-czesc-glowna",
@@ -794,6 +794,39 @@
    "homeRank": 20
   },
   {
+   "slug": "zgadzam-sie-z-przedmowca",
+   "name": "Zgadzam się z przedmówcą",
+   "aliases": [
+    "zgadzam się z przedmówcą",
+    "ja się z nim zgadzam"
+   ],
+   "kind": "joke",
+   "description": "Prowadzący żartobliwie mówią \"zgadzam się z przedmówcą\" lub \"ja się z nim zgadzam\", naśladując język zebrań.",
+   "origin": "Najwcześniej w odcinku #61 (2011-05-23), jako powiedzenie \"ja się z nim zgadzam\".",
+   "tier": 4,
+   "count": 30,
+   "episodeCount": 29,
+   "rank": 23,
+   "first": {
+    "episode": {
+     "videoId": "GGjzfGO17e4",
+     "title": "Polak zjada 125g cukru DZIENNIE",
+     "date": "2025-02-07"
+    },
+    "startSeconds": 426
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w4tD_lWTSaY",
+     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+     "date": "2026-12-15"
+    },
+    "startSeconds": 998
+   },
+   "recentCount": 18,
+   "homeRank": 7
+  },
+  {
    "slug": "idziesz-do-piekla",
    "name": "Idziesz do piekła",
    "aliases": [
@@ -806,7 +839,7 @@
    "tier": 4,
    "count": 29,
    "episodeCount": 29,
-   "rank": 23,
+   "rank": 24,
    "first": {
     "episode": {
      "videoId": "ebmdW2A_c-M",
@@ -825,39 +858,6 @@
    },
    "recentCount": 12,
    "homeRank": 10
-  },
-  {
-   "slug": "zgadzam-sie-z-przedmowca",
-   "name": "Zgadzam się z przedmówcą",
-   "aliases": [
-    "zgadzam się z przedmówcą",
-    "ja się z nim zgadzam"
-   ],
-   "kind": "joke",
-   "description": "Prowadzący żartobliwie mówią \"zgadzam się z przedmówcą\" lub \"ja się z nim zgadzam\", naśladując język zebrań.",
-   "origin": "Najwcześniej w odcinku #61 (2011-05-23), jako powiedzenie \"ja się z nim zgadzam\".",
-   "tier": 4,
-   "count": 29,
-   "episodeCount": 28,
-   "rank": 24,
-   "first": {
-    "episode": {
-     "videoId": "GGjzfGO17e4",
-     "title": "Polak zjada 125g cukru DZIENNIE",
-     "date": "2025-02-07"
-    },
-    "startSeconds": 426
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "MjWTn6WHxAk",
-     "title": "Poznaliśmy nazwisko nowego Jamesa Bonda",
-     "date": "2026-11-24"
-    },
-    "startSeconds": 67
-   },
-   "recentCount": 17,
-   "homeRank": 8
   },
   {
    "slug": "janek-spiewak",
@@ -891,7 +891,7 @@
     "startSeconds": 239
    },
    "recentCount": 4,
-   "homeRank": 21
+   "homeRank": 22
   },
   {
    "slug": "maklowicz",
@@ -1132,7 +1132,7 @@
     "startSeconds": 381
    },
    "recentCount": 0,
-   "homeRank": 78
+   "homeRank": 79
   },
   {
    "slug": "chlopa-nie-ma",
@@ -1276,7 +1276,7 @@
     "startSeconds": null
    },
    "recentCount": 7,
-   "homeRank": 27
+   "homeRank": 28
   },
   {
    "slug": "dzis-sam-jestem-dziadkiem",
@@ -1312,6 +1312,40 @@
    "homeRank": 15
   },
   {
+   "slug": "niestety-panie-producencie",
+   "name": "Niestety, panie producencie",
+   "aliases": [
+    "niestety panie producencie",
+    "niestety, panie producencie",
+    "panie producencie"
+   ],
+   "kind": "joke",
+   "description": "Udawanie przepraszającego, urzędowego tonu przy odpowiedzi, która rozmówcy się nie spodoba. Używane jako puenta lub riposta, np. gdy ktoś musi przyznać rację niewygodnej tezie.",
+   "origin": "nie wiadomo",
+   "tier": 4,
+   "count": 22,
+   "episodeCount": 22,
+   "rank": 38,
+   "first": {
+    "episode": {
+     "videoId": "OU2RhaeethU",
+     "title": "ZAĆMIENIE SŁOŃCA",
+     "date": "2024-04-09"
+    },
+    "startSeconds": 337
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w4tD_lWTSaY",
+     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+     "date": "2026-12-15"
+    },
+    "startSeconds": 114
+   },
+   "recentCount": 10,
+   "homeRank": 16
+  },
+  {
    "slug": "kuba-talar-z-bacalar",
    "name": "Kuba Talar z Bacalar",
    "aliases": [
@@ -1324,7 +1358,7 @@
    "tier": 4,
    "count": 36,
    "episodeCount": 21,
-   "rank": 38,
+   "rank": 39,
    "first": {
     "episode": {
      "videoId": "uPCeRV3nmJo",
@@ -1359,7 +1393,7 @@
    "tier": 4,
    "count": 33,
    "episodeCount": 21,
-   "rank": 39,
+   "rank": 40,
    "first": {
     "episode": {
      "videoId": "PAu4G_6BElo",
@@ -1378,7 +1412,7 @@
     "startSeconds": 182
    },
    "recentCount": 1,
-   "homeRank": 76
+   "homeRank": 77
   },
   {
    "slug": "glupie-prawa-ze-stanow",
@@ -1396,7 +1430,7 @@
    "tier": 4,
    "count": 27,
    "episodeCount": 21,
-   "rank": 40,
+   "rank": 41,
    "first": {
     "episode": {
      "videoId": "jup6Qod7L0M",
@@ -1430,7 +1464,7 @@
    "tier": 4,
    "count": 25,
    "episodeCount": 21,
-   "rank": 41,
+   "rank": 42,
    "first": {
     "episode": {
      "videoId": "ImmjLjHCu8k",
@@ -1450,40 +1484,6 @@
    },
    "recentCount": 0,
    "homeRank": 112
-  },
-  {
-   "slug": "niestety-panie-producencie",
-   "name": "Niestety, panie producencie",
-   "aliases": [
-    "niestety panie producencie",
-    "niestety, panie producencie",
-    "panie producencie"
-   ],
-   "kind": "joke",
-   "description": "Udawanie przepraszającego, urzędowego tonu przy odpowiedzi, która rozmówcy się nie spodoba. Używane jako puenta lub riposta, np. gdy ktoś musi przyznać rację niewygodnej tezie.",
-   "origin": "nie wiadomo",
-   "tier": 4,
-   "count": 21,
-   "episodeCount": 21,
-   "rank": 42,
-   "first": {
-    "episode": {
-     "videoId": "OU2RhaeethU",
-     "title": "ZAĆMIENIE SŁOŃCA",
-     "date": "2024-04-09"
-    },
-    "startSeconds": 337
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "Sa50pPC8Ls4",
-     "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
-     "date": "2026-11-17"
-    },
-    "startSeconds": 306
-   },
-   "recentCount": 9,
-   "homeRank": 16
   },
   {
    "slug": "hotel-paradise",
@@ -1686,7 +1686,7 @@
     "startSeconds": 227
    },
    "recentCount": 8,
-   "homeRank": 26
+   "homeRank": 27
   },
   {
    "slug": "ach-ten-wlodek",
@@ -1721,7 +1721,7 @@
     "startSeconds": 73
    },
    "recentCount": 8,
-   "homeRank": 24
+   "homeRank": 25
   },
   {
    "slug": "jak-sie-zyje-w-miescie-wypadaloby-wiele-rzeczy-wiedziec",
@@ -1757,7 +1757,7 @@
     "startSeconds": 356
    },
    "recentCount": 8,
-   "homeRank": 28
+   "homeRank": 29
   },
   {
    "slug": "sock-it-to-me",
@@ -1895,7 +1895,7 @@
     "startSeconds": 410
    },
    "recentCount": 1,
-   "homeRank": 74
+   "homeRank": 75
   },
   {
    "slug": "tv-wodzislaw",
@@ -2072,6 +2072,40 @@
    "homeRank": 42
   },
   {
+   "slug": "juz-widze-ze-nudne",
+   "name": "Już widzę, że nudne",
+   "aliases": [
+    "już widzę, że nudne",
+    "widzę, że nudne",
+    "już widzę że nudne"
+   ],
+   "kind": "joke",
+   "description": "Ironiczny komentarz po zapowiedzi tematu, przewidujący, że będzie nudny, często zanim okaże się inaczej. W 2026 padł też w wersji „pomyślałem, widzę, że nudne, ale teraz jest ciekawe”.",
+   "origin": "nie wiadomo",
+   "tier": 3,
+   "count": 15,
+   "episodeCount": 15,
+   "rank": 60,
+   "first": {
+    "episode": {
+     "videoId": "eOZrG0FG19o",
+     "title": "Ten człowiek zadbał o demografię jak nikt inny",
+     "date": "2025-09-26"
+    },
+    "startSeconds": 317
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w4tD_lWTSaY",
+     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+     "date": "2026-12-15"
+    },
+    "startSeconds": 31
+   },
+   "recentCount": 9,
+   "homeRank": 21
+  },
+  {
    "slug": "mariusz-max-kolonko",
    "name": "Mariusz Max Kolonko",
    "aliases": [
@@ -2083,7 +2117,7 @@
    "tier": 3,
    "count": 21,
    "episodeCount": 14,
-   "rank": 60,
+   "rank": 61,
    "first": {
     "episode": {
      "videoId": "ySoTm2tUcZo",
@@ -2103,40 +2137,6 @@
    },
    "recentCount": 0,
    "homeRank": 127
-  },
-  {
-   "slug": "juz-widze-ze-nudne",
-   "name": "Już widzę, że nudne",
-   "aliases": [
-    "już widzę, że nudne",
-    "widzę, że nudne",
-    "już widzę że nudne"
-   ],
-   "kind": "joke",
-   "description": "Ironiczny komentarz po zapowiedzi tematu, przewidujący, że będzie nudny, często zanim okaże się inaczej. W 2026 padł też w wersji „pomyślałem, widzę, że nudne, ale teraz jest ciekawe”.",
-   "origin": "nie wiadomo",
-   "tier": 3,
-   "count": 14,
-   "episodeCount": 14,
-   "rank": 61,
-   "first": {
-    "episode": {
-     "videoId": "eOZrG0FG19o",
-     "title": "Ten człowiek zadbał o demografię jak nikt inny",
-     "date": "2025-09-26"
-    },
-    "startSeconds": 317
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "Zk9DEsRKZKE",
-     "title": "Poznajcie LEKKOPEDIĘ",
-     "date": "2026-12-02"
-    },
-    "startSeconds": 467
-   },
-   "recentCount": 8,
-   "homeRank": 29
   },
   {
    "slug": "podsiadlo-kotarski-podcast",
@@ -2201,7 +2201,7 @@
     "startSeconds": 788
    },
    "recentCount": 9,
-   "homeRank": 25
+   "homeRank": 26
   },
   {
    "slug": "gaz-gaz-gaz",
@@ -2308,7 +2308,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 68
+   "homeRank": 69
   },
   {
    "slug": "koncert-zyczen-w-tv-trwam",
@@ -2588,7 +2588,7 @@
     "startSeconds": null
    },
    "recentCount": 1,
-   "homeRank": 75
+   "homeRank": 76
   },
   {
    "slug": "nintendo-switch",
@@ -2995,6 +2995,38 @@
    "homeRank": 193
   },
   {
+   "slug": "prawda-w-tiktoku-zakleta",
+   "name": "Prawda w TikToku zaklęta",
+   "aliases": [
+    "prawda w TikToku zaklęta"
+   ],
+   "kind": "joke",
+   "description": "Prowadzący rzucają żartobliwie „prawda w TikToku zaklęta”, gdy coś zasłyszanego w internecie okazuje się trafne, na przykład sposób na obieranie mandarynek.",
+   "origin": "nie wiadomo",
+   "tier": 3,
+   "count": 12,
+   "episodeCount": 9,
+   "rank": 87,
+   "first": {
+    "episode": {
+     "videoId": "fUPTkHgS4_s",
+     "title": "Jak schudnąć bez ćwiczeń?",
+     "date": "2023-10-18"
+    },
+    "startSeconds": 395
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "w4tD_lWTSaY",
+     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+     "date": "2026-12-15"
+    },
+    "startSeconds": 492
+   },
+   "recentCount": 2,
+   "homeRank": 65
+  },
+  {
    "slug": "pachnie-patologia",
    "name": "Pachnie patologią",
    "aliases": [
@@ -3006,7 +3038,7 @@
    "tier": 3,
    "count": 10,
    "episodeCount": 9,
-   "rank": 87,
+   "rank": 88,
    "first": {
     "episode": {
      "videoId": "SFJlxlzX0b8",
@@ -3038,7 +3070,7 @@
    "tier": 3,
    "count": 10,
    "episodeCount": 9,
-   "rank": 88,
+   "rank": 89,
    "first": {
     "episode": {
      "videoId": "4w2M4nj7dCM",
@@ -3073,7 +3105,7 @@
    "tier": 3,
    "count": 9,
    "episodeCount": 9,
-   "rank": 89,
+   "rank": 90,
    "first": {
     "episode": {
      "videoId": "fUPpExxqX0U",
@@ -3091,7 +3123,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 77
+   "homeRank": 78
   },
   {
    "slug": "gazeta-reporter",
@@ -3106,7 +3138,7 @@
    "tier": 3,
    "count": 9,
    "episodeCount": 9,
-   "rank": 90,
+   "rank": 91,
    "first": {
     "episode": {
      "videoId": "iJyPPuoBPmk",
@@ -3142,7 +3174,7 @@
    "tier": 3,
    "count": 9,
    "episodeCount": 9,
-   "rank": 91,
+   "rank": 92,
    "first": {
     "episode": {
      "videoId": "u34NLQtWrRs",
@@ -3178,7 +3210,7 @@
    "tier": 3,
    "count": 9,
    "episodeCount": 9,
-   "rank": 92,
+   "rank": 93,
    "first": {
     "episode": {
      "videoId": "NMjUtLOT9Ks",
@@ -3213,7 +3245,7 @@
    "tier": 3,
    "count": 17,
    "episodeCount": 8,
-   "rank": 93,
+   "rank": 94,
    "first": {
     "episode": {
      "videoId": "XE5lbzgVmlg",
@@ -3245,7 +3277,7 @@
    "tier": 3,
    "count": 16,
    "episodeCount": 8,
-   "rank": 94,
+   "rank": 95,
    "first": {
     "episode": {
      "videoId": "PMLoEqj9Gs8",
@@ -3279,7 +3311,7 @@
    "tier": 3,
    "count": 15,
    "episodeCount": 8,
-   "rank": 95,
+   "rank": 96,
    "first": {
     "episode": {
      "videoId": "9au5r3D0qS0",
@@ -3313,7 +3345,7 @@
    "tier": 3,
    "count": 14,
    "episodeCount": 8,
-   "rank": 96,
+   "rank": 97,
    "first": {
     "episode": {
      "videoId": "atPRREuuAPY",
@@ -3348,7 +3380,7 @@
    "tier": 3,
    "count": 11,
    "episodeCount": 8,
-   "rank": 97,
+   "rank": 98,
    "first": {
     "episode": {
      "videoId": "TUXomCB7PPQ",
@@ -3368,38 +3400,6 @@
    },
    "recentCount": 0,
    "homeRank": 165
-  },
-  {
-   "slug": "prawda-w-tiktoku-zakleta",
-   "name": "Prawda w TikToku zaklęta",
-   "aliases": [
-    "prawda w TikToku zaklęta"
-   ],
-   "kind": "joke",
-   "description": "Prowadzący rzucają żartobliwie „prawda w TikToku zaklęta”, gdy coś zasłyszanego w internecie okazuje się trafne, na przykład sposób na obieranie mandarynek.",
-   "origin": "nie wiadomo",
-   "tier": 3,
-   "count": 11,
-   "episodeCount": 8,
-   "rank": 98,
-   "first": {
-    "episode": {
-     "videoId": "fUPTkHgS4_s",
-     "title": "Jak schudnąć bez ćwiczeń?",
-     "date": "2023-10-18"
-    },
-    "startSeconds": 395
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "fowETPG8xi4",
-     "title": "Ile jemy w Wigilię? Liczymy świąteczne kalorie",
-     "date": "2025-12-24"
-    },
-    "startSeconds": 714
-   },
-   "recentCount": 1,
-   "homeRank": 79
   },
   {
    "slug": "ksiezna-angelika",
@@ -4016,7 +4016,7 @@
     "startSeconds": 1913
    },
    "recentCount": 2,
-   "homeRank": 72
+   "homeRank": 73
   },
   {
    "slug": "be-cringe-be-free",
@@ -4595,7 +4595,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 73
+   "homeRank": 74
   },
   {
    "slug": "czas-pokaze",
@@ -5101,7 +5101,7 @@
     "startSeconds": 3373
    },
    "recentCount": 3,
-   "homeRank": 65
+   "homeRank": 66
   },
   {
    "slug": "wyrob-czekoladopodobny",
@@ -5610,7 +5610,7 @@
     "startSeconds": 327
    },
    "recentCount": 3,
-   "homeRank": 66
+   "homeRank": 67
   },
   {
    "slug": "imponderabilia",
@@ -6577,7 +6577,7 @@
     "startSeconds": 10
    },
    "recentCount": 3,
-   "homeRank": 69
+   "homeRank": 70
   },
   {
    "slug": "departament-dzwiekow",
@@ -6780,7 +6780,7 @@
     "startSeconds": 134
    },
    "recentCount": 3,
-   "homeRank": 70
+   "homeRank": 71
   },
   {
    "slug": "betoniarka-tompolu",
@@ -8217,7 +8217,7 @@
     "startSeconds": 662
    },
    "recentCount": 3,
-   "homeRank": 71
+   "homeRank": 72
   },
   {
    "slug": "to-jest-moje-miasto",
@@ -40663,6 +40663,18 @@
    "text": "A za co trafił do więzienia? Czy nie chcesz mi zdradzać? Bo to jest początek filmu. Rozumiem. >> A co on trafił do więzienia? To nie wiem. >> Obejrzę, obejrzę, obejrzę, obejrzę. >> Ale ja bym obejrzm odcinku zdradzę państwu jakie, jakie inne >> dzieła kinematografii światowej obejrzałem. [ __ ] ale obejrzałem teraz. Drodzy państwo, bardzo dziękujemy za oglądanie dzisiejszego odcinka. lekko"
   },
   {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 1205,
+   "text": "ryja. >> A wy co myślicie o tej całej sprawie? Dajcie znać w komentarzach i napiszcie do nas maila na zapytajlekkostronniczych@gmail.com, a my go za tydzień, jak jest taka szansa, przeczytamy. >> A jak, oczywiście, jestem bardzo otwarty. Dziękujemy wam bardzo pięknie. Trzymajcie się moi drodzy i bądźcie lekko. [kaszel] >> O co tu masz?"
+  },
+  {
    "entrySlug": "pani-kasia",
    "videoId": "J34kjeeZDWQ",
    "episode": {
@@ -57884,6 +57896,354 @@
    "text": ">> zobaczymy. Czas pokaże. Czas pokażę. >> Serdecznie dzisiaj gościem >> podcast, który trwa. Podcast, który trwa 11 minut. Ciekawe. >> Bu disco polo, prawda? >> Witam. Pięknie. >> To za kurde, a czemu >> czemu to jest takie dobre? Ja też nie wiem >> czemu my nie mamy więcej pewności siebie. Karol, >> rączki jak z bursztynu. >> Mianowicie gdybym był zaproszony. Jest"
   },
   {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "GGjzfGO17e4",
+   "episode": {
+    "videoId": "GGjzfGO17e4",
+    "title": "Polak zjada 125g cukru DZIENNIE",
+    "date": "2025-02-07"
+   },
+   "date": "2025-02-07",
+   "startSeconds": 426,
+   "text": "czasu pierwsza wojna światowa to była ostatnia prawdziwa wojna Moim zdaniem potem już Call of Duty zgadzam się z przedmówca i teraz ja od razu Przepraszam wszystkich którzy by może poczują się urażeni poczekajcie aż dożyje płęty tej historii mamy Poznań A jeśli ktoś nie dożyje i się oburzy jeśli ktoś oburzy się już na samym początku i sku wyd jeżeli ktoś jest tak poal"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "seKgPdc-Gzo",
+   "episode": {
+    "videoId": "seKgPdc-Gzo",
+    "title": "Czy to koniec Pandora Gate?",
+    "date": "2025-04-22"
+   },
+   "date": "2025-04-22",
+   "startSeconds": 724,
+   "text": "To jest za dwa tygodnie już. I kiedy wyjeżdżasz? Pierwszego. To czemu nie 30? Bo mam ślub, na który muszę być 30. chciałem powiedzieć, to nie będzie pojazd po twoich znajomych, bo to idziesz. Ale ja mogę, ja nie idę na ślub. Ludzie robiący śluby w majówkę. Naprawdę, kochani, nie róbcie ich w majówkę. Do chuja. Zgadzam się z przedmówcą. W sensie dajcie ludziom mieć wolne i nawet nie ma ręce. Tak. J"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "zCRY3xJweSg",
+   "episode": {
+    "videoId": "zCRY3xJweSg",
+    "title": "Ceny w PRL: Fiat 126p vs Polonez",
+    "date": "2025-06-24"
+   },
+   "date": "2025-06-24",
+   "startSeconds": 584,
+   "text": "rzeczy, zamówił sobie słynną głowę owcy. Zobaczcie zdjęcie w załączniku dla nas. Smakuje po prostu jak bahanina. Najgorszą częścią jedzenia było oglądanie już na koniec gołej czaszki. Wiecie co, jesteście chorymi po Zgadzam się z przedmówcą. Fajnie było spróbować, żeby potem opowiadać znajomym. Z islandzkich przysmaków bardziej polecamy fermentowanego rekina. Pozdrawiamy. My"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "HXScGS0U3M8",
+   "episode": {
+    "videoId": "HXScGS0U3M8",
+    "title": "Widzimy się we wrześniu!",
+    "date": "2025-06-27"
+   },
+   "date": "2025-06-27",
+   "startSeconds": 857,
+   "text": "stolicy się pompują. Tak. To jest powszechna powszechna r Tak, że we Francji się nie lubi paryżan. Zgadzam się z przedmówcą. To z tego z czegoś też wynika w sensie, że ta mentalność ludzi mieszkająca w stolicy, bo żeby była jasność, to czyli może to nie jest kwestia stolicy, tylko tych, którzy wtedy kiedyś mieszkali na dworze. Może, a może to być też kwestia tego, że ludzie mieszkający w stolicy w"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "jVl0eegSolw",
+   "episode": {
+    "videoId": "jVl0eegSolw",
+    "title": "Jak Zduńska Wola walczy z upałami?",
+    "date": "2025-09-12"
+   },
+   "date": "2025-09-12",
+   "startSeconds": 255,
+   "text": ">> A fajnie. Tak apetycznie wygląda w ogóle ten browar. Tak że mam ochotę aż się napić. Naprawdę >> upały upałami, a żyć trzeba. Kradzić sobie z tego. Zgadzam się z przedmówcą. >> Radzą znowolanie. >> Dawaj. >> To pani raczej trudno powiedzieć. Każdemu na pewno bardzo gorąco. A poza tym no co chłodne napoje i siedzieć w cieniu. To jest najlepsza chyba recepta."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "eHR9wV9BA6U",
+   "episode": {
+    "videoId": "eHR9wV9BA6U",
+    "title": "Najpotężniejszy mandat za przekroczenie prędkości ",
+    "date": "2025-09-19"
+   },
+   "date": "2025-09-19",
+   "startSeconds": 585,
+   "text": "nowe to nowe. Pozdrawiam Bartek. O Jezu, jak miło. Dziękujemy ci Bartku, że pracowałeś nad nad NSem, czyli oglądałeś stere odcinki. Jeżeli chodzi o to, co tam pani powiedziała w tym to szczerze ja bym gwiazdka plus ode mnie to jest za taką szczerość. >> Zgadzam się z przedmówcą. >> Nie no to ja szczerze ja nie jestem za tym żeby wymazywać tutaj szczegóły tej tej opowieści, bo i tak to jest nie do "
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "HEI4YqFGTHU",
+   "episode": {
+    "videoId": "HEI4YqFGTHU",
+    "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
+    "date": "2025-09-23"
+   },
+   "date": "2025-09-23",
+   "startSeconds": 227,
+   "text": "Wszyscy o tym wiemy. >> Zgadzam się z przedmówcą. umowne. >> To to nie jest granica na pewno rozwoju biologicznego mózgu. Nie jest, to już wiemy na pewno. Mózg mężczyzny się rozwija, ma final form 25 lat. >> W naszym wieku już jest rozwinięty wystarczająco, bo ja mam wątpliwości po Alesie. >> Nie, >> nie, no bo >> nie, no bo ponoć mózg mężczyzny taką stabilność chemiczną, biologiczną,"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "nY3Aqr41DfE",
+   "episode": {
+    "videoId": "nY3Aqr41DfE",
+    "title": "Znaleźliśmy sposób na długowieczność",
+    "date": "2025-10-03"
+   },
+   "date": "2025-10-03",
+   "startSeconds": 101,
+   "text": ">> You must [ __ ] some code because I not give you [ __ ] PC [ __ ] Więc tak, uniwersytet w Berkeley w Kalifornii, to jest uniwersytet, gdzie przeprowadzono to badanie i jak twierdzi jeden z badaczy Berkeley, Alexi Maro, ludzki pociąg, to jest dlatego o tej normalizacji, że przekroczę wszelkie granice i Jezus Maria trzeba będzie krzyczyć jeszcze głośniej. >> Zgadzam się z przedmówcą."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "FLNgrTCOf8c",
+   "episode": {
+    "videoId": "FLNgrTCOf8c",
+    "title": "Dzisiaj mamy 11 listopada, tak?",
+    "date": "2025-11-11"
+   },
+   "date": "2025-11-11",
+   "startSeconds": 765,
+   "text": "wiem, nie wiem co mam ci powiedzieć. >> Skąd znąd ty je znasz? O >> nie wyobrażam sobie ich nie znać. >> Zgadzam się z przedmówcą. A to to jest znane, to jest znane to w tych flagach Polski to jest znana historia. >> Jaka to jest historia? No posłuchaj >> narodowe >> tak >> na stulecie odzysk splułeś całego swojego pompa paparskaj ze śiałem że to może tak ch tak"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "quII_1BrxEE",
+   "episode": {
+    "videoId": "quII_1BrxEE",
+    "title": "Wybieramy MŁODZIEŻOWE SŁOWO ROKU 2025",
+    "date": "2025-11-18"
+   },
+   "date": "2025-11-18",
+   "startSeconds": 300,
+   "text": ">> No co zrobić? Nie powiem tak. Nie, ja odpowiem na to. Więcej [ __ ] suwów róbcie. Więcej subwów róbcie. Więcej jeszcze róbcie suwów. >> Zgadzam się z przedmówcą. O słabo prezentuje się sytuacja, zwłaszcza Porsche. Według oficjalnych danych finansowych w trzecim kwartale 2025 roku POS prosz odnotowało stratę operacyjną wysokości 96 milionów euro, czyli 4,2 miliony miliarda złotych. To dramatyczn"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "Vse4mBGsz2k",
+   "episode": {
+    "videoId": "Vse4mBGsz2k",
+    "title": "Dlaczego czujemy się samotni?",
+    "date": "2025-12-12"
+   },
+   "date": "2025-12-12",
+   "startSeconds": 93,
+   "text": "które są singlami. >> Nie, to ja to tego tak nie czytam. Ja to czytam tak, że pan Grzegorzowski >> ma większe przekonanie niż mniejsze, >> że ma rację, >> że jest zabawny. >> Zgadzam się z przedmówcą >> i chc być zabawny. >> To już jest któryś raz. No ja nie wiem, ja nie widziałem. >> To nie jest jako żarcie. To nie jest jako >> to jest jako żarcie. >> On chce być zabawny. To jest klapa."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "QhWNmzTCy9A",
+   "episode": {
+    "videoId": "QhWNmzTCy9A",
+    "title": "Jak szybko wygrać finał Jaka to Melodia? [wideoporadnik]",
+    "date": "2026-01-23"
+   },
+   "date": "2026-01-23",
+   "startSeconds": 819,
+   "text": "też przytoczyć te historię, żeby powiedzieć, że szatanuje, że, bo wiesz jak jacy bywają dzieciaki, jakie bywają w liceum. No kurde, okrutne, nie? A tutaj młodzież zachowała się fajnie i jakby dziewczynie nie dostało się za to, co jej stara matka. Można mówić stara, bo 13 kafli. Zgadzam się z przedmówcą. >> Ale ta dziewczyna nie wie gdzie jest"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "cZ8q5ojr1o0",
+   "episode": {
+    "videoId": "cZ8q5ojr1o0",
+    "title": "Czytamy listy od widzów ",
+    "date": "2026-02-13"
+   },
+   "date": "2026-02-13",
+   "startSeconds": 454,
+   "text": ">> A ty? >> Ja lubię sobie z globa na przykład kupić jednego batona, wiesz? >> Jednego czy 40 z różnych miejsc. >> Nie, nie, jeden baton. Żeby jeden baton do mnie jechał, wiesz? Po prostu lubię patrzeć, nie praktycznie w ogóle nie robię zakupów. >> A jak przyjedzie, to wtedy wypominasz, że że długo pan jechał. >> Tak, oczywiście. I nigdy nie daje napiwku. Nie, tak zupełnie słabo. Karol z twojej st"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "H8SeMA7CWYA",
+   "episode": {
+    "videoId": "H8SeMA7CWYA",
+    "title": "Ile pijemy złotego wywaru z chmielu?",
+    "date": "2026-02-20"
+   },
+   "date": "2026-02-20",
+   "startSeconds": 704,
+   "text": "dorwać francuski z formy. Faktycznie dojebany tost z masełkiem i solą siedzi idealnie. Prawda? Prawda. Po prostu na przyszłość nie zadawajcie takich trywialnych pytań, jakbyście byli w Biedrońce, czy wam pokroją. >> Zgadzam się z przedmówcą. >> Teraz, żeby utrzymać satysfakcjonujący poziom śniadań w naszym życiu, musimy szukać dorównującego pieczywa w Poznaniu i Katowicach. Nie uda się wam tego ni"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "waO9YBWg57A",
+   "episode": {
+    "videoId": "waO9YBWg57A",
+    "title": "DEWELOPERUCH - WIELKIE STARCIE",
+    "date": "2026-03-03"
+   },
+   "date": "2026-03-03",
+   "startSeconds": 1157,
+   "text": ">> Uważ, że kobieta powinna płacić. Zgadzam się z przedmówcą. >> To jest twoja niepopularna opinia. Ja się z tobą Ja się z tobą nie zgadzam i uważam, że >> Ale tutaj wych też nie wychodzi kto kogo zaprosił na randkę, bo też często panie zaproszają chyba. >> Znaczy nie, on pisze niezależnie od tego. >> A przepraszam, nie? >> On pisze, że niezależnie od tego, kto zapraszał. Nie, nie, no to powinien "
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "BqjntHDQDoU",
+   "episode": {
+    "videoId": "BqjntHDQDoU",
+    "title": "Jak tańczy się disco polo?",
+    "date": "2026-03-17"
+   },
+   "date": "2026-03-17",
+   "startSeconds": 581,
+   "text": "właśnie coś takiego, że ja zawsze pomijam kto jakie ma koło. Mati tu się, tu się jak raz tu się zgodzimy. >> Zgadzam się z przedmówcą. Ale >> 20 tam Pimp My Ride, bo wcześniej chyba nie było takich. >> Nie, no ależ bez nie chodzi o to, żeby one były nie nie Pimp My Ride, czyli nie, że wielkie i tam się jakiś kuźwa kręci w środku bączek, nie? Po prostu"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "xW-LcprbPmE",
+   "episode": {
+    "videoId": "xW-LcprbPmE",
+    "title": "Msza święta w samochodzie",
+    "date": "2026-03-20"
+   },
+   "date": "2026-03-20",
+   "startSeconds": 869,
+   "text": "się czuję i wychodzę na hama, kiedy nic nie odpowiadam na kichanie innych ludzi. A ja mam to w dupie po prostu, jak mawiał pan Jerzy Urban. Co mnie interesuje, czy ktoś sobie kichnął. Nikomu nie jest to do niczego potrzebne, tylko nakłada społeczną presję i jakiś dziwny obowiązek na nas wszystkich. Przestańmy już. Zgadzasz się? >> Zgadzam? Tak. >> Zgadzam się z przedmówcą. >> Ty nie jakiś zabobą z"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "zp46ntSnthM",
+   "episode": {
+    "videoId": "zp46ntSnthM",
+    "title": "Szymon Majewski vs TVN",
+    "date": "2026-04-21"
+   },
+   "date": "2026-04-21",
+   "startSeconds": 823,
+   "text": "humor. >> Zgadzam się z przedmówcą. >> Znaczy ja wiem, że to jest oczywiście remik i tak dalej, ale to jest ale trzeba to znaleźć. Nie trzeba to znaleźć. Kur trzeba temu nadać trzeba temu nadać tytuł prawdziwa inteligencja. >> Po prostu kocham >> top stosunki treningi dyscyplina. O >> jest jest napis >> tam na końcu. >> Czyli tam na końcu powinno być zero."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "dWT9GO9VnsI",
+   "episode": {
+    "videoId": "dWT9GO9VnsI",
+    "title": "Gdzie się podziało paliwo do F-16?",
+    "date": "2026-04-24"
+   },
+   "date": "2026-04-24",
+   "startSeconds": 430,
+   "text": ">> Zgadzam się z przedmówcą. >> Ale ty nie wiesz kto? >> No Polak. >> Nie wiesz tego. Może Węgier? >> Dwa bratanki. >> Może Węgier? Może Czech. >> Nie nie możesz pracować chyba ani Węgier, ani Czech w polskiej armii. >> No tak. No tak. >> Karol jak Paweł Swidarski może być w radzie mediów. >> Może może. >> Masz rację. Masz rację. Na wstępie dodam tylko, że w związku z przynależnością do"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "xEUpTotxKDY",
+   "episode": {
+    "videoId": "xEUpTotxKDY",
+    "title": "Uniwersum Thermomixa jest głębsze niż myśleliśmy…",
+    "date": "2026-04-28"
+   },
+   "date": "2026-04-28",
+   "startSeconds": 429,
+   "text": "Steczkowska ma lepszy głos niż Katy Perry. Le wysoko, wysoko. >> C >> Zgadzam się z przedmówcą. >> W tłumie fanów nie zabrakło Polaków. To trochę jak z tymi jak z z katastrofami, że wśród ofiar nie było Polaków, a tu jednak wśród ofiar byli Polacy. >> Ty jesteś bezczelny. >> Nagraniem tego momentu podzielił się międzyimi innymi użytkownik TikToka o"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "1Vgwe_lgcgY",
+   "episode": {
+    "videoId": "1Vgwe_lgcgY",
+    "title": "To nie są tanie rzeczy",
+    "date": "2026-04-29"
+   },
+   "date": "2026-04-29",
+   "startSeconds": 807,
+   "text": "najnudniejsze programy są jak dwóch chłopów siedzi się ze sobą zgadza >> zgadzam się z przedmówcą >> straszne nudy paradoksalnie my się zkiem w większości rzeczy pokrywamy oczywiście poza tymi wiadomo >> najważniejszymi >> najważniejszymi ale nie jeżeli chodzi o postawy to my się z wókiem raczej ze sobą zgadzamy no ale to by był tak nudny program jakbyśmy"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "Uy0BST89CSY",
+   "episode": {
+    "videoId": "Uy0BST89CSY",
+    "title": "WITAJ MAJOWA JUTRZENKO",
+    "date": "2026-05-01"
+   },
+   "date": "2026-05-01",
+   "startSeconds": 652,
+   "text": "główna skuram >> pytałam dziewczyn co się stało adres mi pokazuje >> czekaj czekaj bo o co chodzi nie wiem właśnie o co chodzi >> to było ruchne czy co mapa papierowa no to minus jednak nie z tą z tym Audi to się przyznasz >> zgadzam się z przedmówcą"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "NiYq4miIlLw",
+   "episode": {
+    "videoId": "NiYq4miIlLw",
+    "title": "LOVE IS BLIND",
+    "date": "2026-05-19"
+   },
+   "date": "2026-05-19",
+   "startSeconds": 187,
+   "text": "wygląd. Na przykład nie mogą zapytać czy jesteś wysoki albo ile masz wzrostu, albo chyba jakim nawet masz kolor w nie można takie tylko mogą >> Ty to oglądałeś, czy ty to relacjonujesz teraz, bo ktoś in ogląda. >> Tak, tak. Nie no, ja to oglądam stary sam nie wierzę. oczu kąpiel, ale wzroku oderwać nie mogę. [ __ ] stary, >> zgadzam się z przedmówcą. >> Oni najpierw wybierają sobie te pary na blin"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "nsIuB4rG-2c",
+   "episode": {
+    "videoId": "nsIuB4rG-2c",
+    "title": "Olga Tokarczuk o AI",
+    "date": "2026-05-26"
+   },
+   "date": "2026-05-26",
+   "startSeconds": 618,
+   "text": ">> jeszcze raz to >> long >> i wszystko jasne. A pierwsza książka MRZU została wydana w 2013. Od tej pory liczba jego publikacji metodycznie >> metodycznie by nie rzec wręcz lawinowo wzrasta >> jak awaryjność BMW po przekroczeniu 200 000 km. >> Zgadzam się z przedmówcą. >> Remusz Mróz według tygodnika Wprost jest najlepiej zarabiającym pisarzem w Polsce"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "WnSDXJfaLu0",
+   "episode": {
+    "videoId": "WnSDXJfaLu0",
+    "title": "Starcie gigantów: Makłowicz vs. Książulo",
+    "date": "2026-06-26"
+   },
+   "date": "2026-06-26",
+   "startSeconds": 431,
+   "text": "i się oczyście tam no nie ale generalnie się zakochuje. No ale film jest piękny. Boże ten film jest tak wspaniały. Kocham go >> zgadzam się z przedmówcą. Uwielbiam widziałeś >> w zeszłym roku na pewno. >> O gorączkę w tym tygodniu. >> Gorączkę sobie puszczam tak w losowych momentach, jak mi się nudzi. Zamiast filmu na YouTubie włączam sobie kawałek gorączki, sobie oglądam. >> Wiecie co? Widzisz, t"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "PMLoEqj9Gs8",
+   "episode": {
+    "videoId": "PMLoEqj9Gs8",
+    "title": "iPhone Duo. Hit czy kit?",
+    "date": "2026-09-15"
+   },
+   "date": "2026-09-15",
+   "startSeconds": 560,
+   "text": "i tak dalej, że fajnie, że duży ekran w sensie zdjęcia będą ładnie wyglądać, filmy będą ładnie, ale ja mam pada mini, więc wiem jak będę wyglą. >> Ja nie mam, ale ty będziesz miał zawsze w kieszeni. A iPada mini nie masz nigdy. >> Kuszące. Ale ten multitasking to jest bullshit. To nie wiem, że to nie zadziała. >> Zgadzam się z przedmówcą. >> Zadziała. >> Zamów, zamów, zamów, zamów. Ty masz 15."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "guDZsTcubKg",
+   "episode": {
+    "videoId": "guDZsTcubKg",
+    "title": "Szukamy kół do kampera Włodka ",
+    "date": "2026-10-30"
+   },
+   "date": "2026-10-30",
+   "startSeconds": 139,
+   "text": "po prostu. To jest tylko tyle. >> Zgadzam się z przedmówcą. >> Czy ja wiem? Znaczy nie powiem panu. Na całe szczęście jest z nami też Mateusz, który będzie mógł się tutaj wypowiedzieć co myśli o kłopakach. >> Mega fajna rzecz >> tak naprawdę. To nie >> no Mati w Alfie nie chciałbyś mieć ten felg zwykłych stalowych i kopaków? Aki kur"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "MjWTn6WHxAk",
+   "episode": {
+    "videoId": "MjWTn6WHxAk",
+    "title": "Poznaliśmy nazwisko nowego Jamesa Bonda",
+    "date": "2026-11-24"
+   },
+   "date": "2026-11-24",
+   "startSeconds": 67,
+   "text": ">> Zgadzam się z przedmówcą. >> Ja miałem >> Klejemy. >> Ja miałem z Tomaszem tą definicję głębokiej przyjaźni opartą na własnej na własnych przemyśleniach, na tym, że jeśli z kimś możesz długo nie rozmawiać i czuć się z tym komfortowo, znaczy, że jesteś z kimś w głębokiej relacji. >> Ale kiedy z nim nie rozmawiasz i czujesz się komfortowo, to coś robisz, coś innego. Nie, że siedzisz Włodz, no szc"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 998,
+   "text": "ma jakieś inspo, które jest od datowane, które da się odszukać, na pewno. >> Czyli ale ty podejrzewasz, że najprawdopodobniej, że ten proces wygląda tak, że widzisz tą książkę, widzisz ten przepis, widzisz to zdjęcie, piszesz swoją książkę i myślisz sobie i zrobię tak samo? Ty też mnie pod przysięgą. >> Nie, no nie no >> Tak. Twoje przypuszczenie, że to jest >> Moje przypuszczenie jest takie, no. "
+  },
+  {
    "entrySlug": "idziesz-do-piekla",
    "videoId": "ebmdW2A_c-M",
    "episode": {
@@ -58230,342 +58590,6 @@
    "date": "2026-12-02",
    "startSeconds": 299,
    "text": ">> A nie, no jeden jeden jeden prawy. >> Co to jest? Idziesz do piekła? Gdzie jest ten szustliwe? No to to to tylko nie skumało, że z szóstakiem. No bo jednak umówmy się całą stronkę i te teksty pisało ai >> czy Błażej. Błażej jeżeli to ty napisz proszę cię. >> Jeżeli jedno jajko gotuje się trzy minuty to ile gotują się dwajka? No to egzamin gimzjalny pewnie."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "GGjzfGO17e4",
-   "episode": {
-    "videoId": "GGjzfGO17e4",
-    "title": "Polak zjada 125g cukru DZIENNIE",
-    "date": "2025-02-07"
-   },
-   "date": "2025-02-07",
-   "startSeconds": 426,
-   "text": "czasu pierwsza wojna światowa to była ostatnia prawdziwa wojna Moim zdaniem potem już Call of Duty zgadzam się z przedmówca i teraz ja od razu Przepraszam wszystkich którzy by może poczują się urażeni poczekajcie aż dożyje płęty tej historii mamy Poznań A jeśli ktoś nie dożyje i się oburzy jeśli ktoś oburzy się już na samym początku i sku wyd jeżeli ktoś jest tak poal"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "seKgPdc-Gzo",
-   "episode": {
-    "videoId": "seKgPdc-Gzo",
-    "title": "Czy to koniec Pandora Gate?",
-    "date": "2025-04-22"
-   },
-   "date": "2025-04-22",
-   "startSeconds": 724,
-   "text": "To jest za dwa tygodnie już. I kiedy wyjeżdżasz? Pierwszego. To czemu nie 30? Bo mam ślub, na który muszę być 30. chciałem powiedzieć, to nie będzie pojazd po twoich znajomych, bo to idziesz. Ale ja mogę, ja nie idę na ślub. Ludzie robiący śluby w majówkę. Naprawdę, kochani, nie róbcie ich w majówkę. Do chuja. Zgadzam się z przedmówcą. W sensie dajcie ludziom mieć wolne i nawet nie ma ręce. Tak. J"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "zCRY3xJweSg",
-   "episode": {
-    "videoId": "zCRY3xJweSg",
-    "title": "Ceny w PRL: Fiat 126p vs Polonez",
-    "date": "2025-06-24"
-   },
-   "date": "2025-06-24",
-   "startSeconds": 584,
-   "text": "rzeczy, zamówił sobie słynną głowę owcy. Zobaczcie zdjęcie w załączniku dla nas. Smakuje po prostu jak bahanina. Najgorszą częścią jedzenia było oglądanie już na koniec gołej czaszki. Wiecie co, jesteście chorymi po Zgadzam się z przedmówcą. Fajnie było spróbować, żeby potem opowiadać znajomym. Z islandzkich przysmaków bardziej polecamy fermentowanego rekina. Pozdrawiamy. My"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "HXScGS0U3M8",
-   "episode": {
-    "videoId": "HXScGS0U3M8",
-    "title": "Widzimy się we wrześniu!",
-    "date": "2025-06-27"
-   },
-   "date": "2025-06-27",
-   "startSeconds": 857,
-   "text": "stolicy się pompują. Tak. To jest powszechna powszechna r Tak, że we Francji się nie lubi paryżan. Zgadzam się z przedmówcą. To z tego z czegoś też wynika w sensie, że ta mentalność ludzi mieszkająca w stolicy, bo żeby była jasność, to czyli może to nie jest kwestia stolicy, tylko tych, którzy wtedy kiedyś mieszkali na dworze. Może, a może to być też kwestia tego, że ludzie mieszkający w stolicy w"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "jVl0eegSolw",
-   "episode": {
-    "videoId": "jVl0eegSolw",
-    "title": "Jak Zduńska Wola walczy z upałami?",
-    "date": "2025-09-12"
-   },
-   "date": "2025-09-12",
-   "startSeconds": 255,
-   "text": ">> A fajnie. Tak apetycznie wygląda w ogóle ten browar. Tak że mam ochotę aż się napić. Naprawdę >> upały upałami, a żyć trzeba. Kradzić sobie z tego. Zgadzam się z przedmówcą. >> Radzą znowolanie. >> Dawaj. >> To pani raczej trudno powiedzieć. Każdemu na pewno bardzo gorąco. A poza tym no co chłodne napoje i siedzieć w cieniu. To jest najlepsza chyba recepta."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "eHR9wV9BA6U",
-   "episode": {
-    "videoId": "eHR9wV9BA6U",
-    "title": "Najpotężniejszy mandat za przekroczenie prędkości ",
-    "date": "2025-09-19"
-   },
-   "date": "2025-09-19",
-   "startSeconds": 585,
-   "text": "nowe to nowe. Pozdrawiam Bartek. O Jezu, jak miło. Dziękujemy ci Bartku, że pracowałeś nad nad NSem, czyli oglądałeś stere odcinki. Jeżeli chodzi o to, co tam pani powiedziała w tym to szczerze ja bym gwiazdka plus ode mnie to jest za taką szczerość. >> Zgadzam się z przedmówcą. >> Nie no to ja szczerze ja nie jestem za tym żeby wymazywać tutaj szczegóły tej tej opowieści, bo i tak to jest nie do "
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "HEI4YqFGTHU",
-   "episode": {
-    "videoId": "HEI4YqFGTHU",
-    "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
-    "date": "2025-09-23"
-   },
-   "date": "2025-09-23",
-   "startSeconds": 227,
-   "text": "Wszyscy o tym wiemy. >> Zgadzam się z przedmówcą. umowne. >> To to nie jest granica na pewno rozwoju biologicznego mózgu. Nie jest, to już wiemy na pewno. Mózg mężczyzny się rozwija, ma final form 25 lat. >> W naszym wieku już jest rozwinięty wystarczająco, bo ja mam wątpliwości po Alesie. >> Nie, >> nie, no bo >> nie, no bo ponoć mózg mężczyzny taką stabilność chemiczną, biologiczną,"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "nY3Aqr41DfE",
-   "episode": {
-    "videoId": "nY3Aqr41DfE",
-    "title": "Znaleźliśmy sposób na długowieczność",
-    "date": "2025-10-03"
-   },
-   "date": "2025-10-03",
-   "startSeconds": 101,
-   "text": ">> You must [ __ ] some code because I not give you [ __ ] PC [ __ ] Więc tak, uniwersytet w Berkeley w Kalifornii, to jest uniwersytet, gdzie przeprowadzono to badanie i jak twierdzi jeden z badaczy Berkeley, Alexi Maro, ludzki pociąg, to jest dlatego o tej normalizacji, że przekroczę wszelkie granice i Jezus Maria trzeba będzie krzyczyć jeszcze głośniej. >> Zgadzam się z przedmówcą."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "FLNgrTCOf8c",
-   "episode": {
-    "videoId": "FLNgrTCOf8c",
-    "title": "Dzisiaj mamy 11 listopada, tak?",
-    "date": "2025-11-11"
-   },
-   "date": "2025-11-11",
-   "startSeconds": 765,
-   "text": "wiem, nie wiem co mam ci powiedzieć. >> Skąd znąd ty je znasz? O >> nie wyobrażam sobie ich nie znać. >> Zgadzam się z przedmówcą. A to to jest znane, to jest znane to w tych flagach Polski to jest znana historia. >> Jaka to jest historia? No posłuchaj >> narodowe >> tak >> na stulecie odzysk splułeś całego swojego pompa paparskaj ze śiałem że to może tak ch tak"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "quII_1BrxEE",
-   "episode": {
-    "videoId": "quII_1BrxEE",
-    "title": "Wybieramy MŁODZIEŻOWE SŁOWO ROKU 2025",
-    "date": "2025-11-18"
-   },
-   "date": "2025-11-18",
-   "startSeconds": 300,
-   "text": ">> No co zrobić? Nie powiem tak. Nie, ja odpowiem na to. Więcej [ __ ] suwów róbcie. Więcej subwów róbcie. Więcej jeszcze róbcie suwów. >> Zgadzam się z przedmówcą. O słabo prezentuje się sytuacja, zwłaszcza Porsche. Według oficjalnych danych finansowych w trzecim kwartale 2025 roku POS prosz odnotowało stratę operacyjną wysokości 96 milionów euro, czyli 4,2 miliony miliarda złotych. To dramatyczn"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "Vse4mBGsz2k",
-   "episode": {
-    "videoId": "Vse4mBGsz2k",
-    "title": "Dlaczego czujemy się samotni?",
-    "date": "2025-12-12"
-   },
-   "date": "2025-12-12",
-   "startSeconds": 93,
-   "text": "które są singlami. >> Nie, to ja to tego tak nie czytam. Ja to czytam tak, że pan Grzegorzowski >> ma większe przekonanie niż mniejsze, >> że ma rację, >> że jest zabawny. >> Zgadzam się z przedmówcą >> i chc być zabawny. >> To już jest któryś raz. No ja nie wiem, ja nie widziałem. >> To nie jest jako żarcie. To nie jest jako >> to jest jako żarcie. >> On chce być zabawny. To jest klapa."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "QhWNmzTCy9A",
-   "episode": {
-    "videoId": "QhWNmzTCy9A",
-    "title": "Jak szybko wygrać finał Jaka to Melodia? [wideoporadnik]",
-    "date": "2026-01-23"
-   },
-   "date": "2026-01-23",
-   "startSeconds": 819,
-   "text": "też przytoczyć te historię, żeby powiedzieć, że szatanuje, że, bo wiesz jak jacy bywają dzieciaki, jakie bywają w liceum. No kurde, okrutne, nie? A tutaj młodzież zachowała się fajnie i jakby dziewczynie nie dostało się za to, co jej stara matka. Można mówić stara, bo 13 kafli. Zgadzam się z przedmówcą. >> Ale ta dziewczyna nie wie gdzie jest"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "cZ8q5ojr1o0",
-   "episode": {
-    "videoId": "cZ8q5ojr1o0",
-    "title": "Czytamy listy od widzów ",
-    "date": "2026-02-13"
-   },
-   "date": "2026-02-13",
-   "startSeconds": 454,
-   "text": ">> A ty? >> Ja lubię sobie z globa na przykład kupić jednego batona, wiesz? >> Jednego czy 40 z różnych miejsc. >> Nie, nie, jeden baton. Żeby jeden baton do mnie jechał, wiesz? Po prostu lubię patrzeć, nie praktycznie w ogóle nie robię zakupów. >> A jak przyjedzie, to wtedy wypominasz, że że długo pan jechał. >> Tak, oczywiście. I nigdy nie daje napiwku. Nie, tak zupełnie słabo. Karol z twojej st"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "H8SeMA7CWYA",
-   "episode": {
-    "videoId": "H8SeMA7CWYA",
-    "title": "Ile pijemy złotego wywaru z chmielu?",
-    "date": "2026-02-20"
-   },
-   "date": "2026-02-20",
-   "startSeconds": 704,
-   "text": "dorwać francuski z formy. Faktycznie dojebany tost z masełkiem i solą siedzi idealnie. Prawda? Prawda. Po prostu na przyszłość nie zadawajcie takich trywialnych pytań, jakbyście byli w Biedrońce, czy wam pokroją. >> Zgadzam się z przedmówcą. >> Teraz, żeby utrzymać satysfakcjonujący poziom śniadań w naszym życiu, musimy szukać dorównującego pieczywa w Poznaniu i Katowicach. Nie uda się wam tego ni"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "waO9YBWg57A",
-   "episode": {
-    "videoId": "waO9YBWg57A",
-    "title": "DEWELOPERUCH - WIELKIE STARCIE",
-    "date": "2026-03-03"
-   },
-   "date": "2026-03-03",
-   "startSeconds": 1157,
-   "text": ">> Uważ, że kobieta powinna płacić. Zgadzam się z przedmówcą. >> To jest twoja niepopularna opinia. Ja się z tobą Ja się z tobą nie zgadzam i uważam, że >> Ale tutaj wych też nie wychodzi kto kogo zaprosił na randkę, bo też często panie zaproszają chyba. >> Znaczy nie, on pisze niezależnie od tego. >> A przepraszam, nie? >> On pisze, że niezależnie od tego, kto zapraszał. Nie, nie, no to powinien "
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "BqjntHDQDoU",
-   "episode": {
-    "videoId": "BqjntHDQDoU",
-    "title": "Jak tańczy się disco polo?",
-    "date": "2026-03-17"
-   },
-   "date": "2026-03-17",
-   "startSeconds": 581,
-   "text": "właśnie coś takiego, że ja zawsze pomijam kto jakie ma koło. Mati tu się, tu się jak raz tu się zgodzimy. >> Zgadzam się z przedmówcą. Ale >> 20 tam Pimp My Ride, bo wcześniej chyba nie było takich. >> Nie, no ależ bez nie chodzi o to, żeby one były nie nie Pimp My Ride, czyli nie, że wielkie i tam się jakiś kuźwa kręci w środku bączek, nie? Po prostu"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "xW-LcprbPmE",
-   "episode": {
-    "videoId": "xW-LcprbPmE",
-    "title": "Msza święta w samochodzie",
-    "date": "2026-03-20"
-   },
-   "date": "2026-03-20",
-   "startSeconds": 869,
-   "text": "się czuję i wychodzę na hama, kiedy nic nie odpowiadam na kichanie innych ludzi. A ja mam to w dupie po prostu, jak mawiał pan Jerzy Urban. Co mnie interesuje, czy ktoś sobie kichnął. Nikomu nie jest to do niczego potrzebne, tylko nakłada społeczną presję i jakiś dziwny obowiązek na nas wszystkich. Przestańmy już. Zgadzasz się? >> Zgadzam? Tak. >> Zgadzam się z przedmówcą. >> Ty nie jakiś zabobą z"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "zp46ntSnthM",
-   "episode": {
-    "videoId": "zp46ntSnthM",
-    "title": "Szymon Majewski vs TVN",
-    "date": "2026-04-21"
-   },
-   "date": "2026-04-21",
-   "startSeconds": 823,
-   "text": "humor. >> Zgadzam się z przedmówcą. >> Znaczy ja wiem, że to jest oczywiście remik i tak dalej, ale to jest ale trzeba to znaleźć. Nie trzeba to znaleźć. Kur trzeba temu nadać trzeba temu nadać tytuł prawdziwa inteligencja. >> Po prostu kocham >> top stosunki treningi dyscyplina. O >> jest jest napis >> tam na końcu. >> Czyli tam na końcu powinno być zero."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "dWT9GO9VnsI",
-   "episode": {
-    "videoId": "dWT9GO9VnsI",
-    "title": "Gdzie się podziało paliwo do F-16?",
-    "date": "2026-04-24"
-   },
-   "date": "2026-04-24",
-   "startSeconds": 430,
-   "text": ">> Zgadzam się z przedmówcą. >> Ale ty nie wiesz kto? >> No Polak. >> Nie wiesz tego. Może Węgier? >> Dwa bratanki. >> Może Węgier? Może Czech. >> Nie nie możesz pracować chyba ani Węgier, ani Czech w polskiej armii. >> No tak. No tak. >> Karol jak Paweł Swidarski może być w radzie mediów. >> Może może. >> Masz rację. Masz rację. Na wstępie dodam tylko, że w związku z przynależnością do"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "xEUpTotxKDY",
-   "episode": {
-    "videoId": "xEUpTotxKDY",
-    "title": "Uniwersum Thermomixa jest głębsze niż myśleliśmy…",
-    "date": "2026-04-28"
-   },
-   "date": "2026-04-28",
-   "startSeconds": 429,
-   "text": "Steczkowska ma lepszy głos niż Katy Perry. Le wysoko, wysoko. >> C >> Zgadzam się z przedmówcą. >> W tłumie fanów nie zabrakło Polaków. To trochę jak z tymi jak z z katastrofami, że wśród ofiar nie było Polaków, a tu jednak wśród ofiar byli Polacy. >> Ty jesteś bezczelny. >> Nagraniem tego momentu podzielił się międzyimi innymi użytkownik TikToka o"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "1Vgwe_lgcgY",
-   "episode": {
-    "videoId": "1Vgwe_lgcgY",
-    "title": "To nie są tanie rzeczy",
-    "date": "2026-04-29"
-   },
-   "date": "2026-04-29",
-   "startSeconds": 807,
-   "text": "najnudniejsze programy są jak dwóch chłopów siedzi się ze sobą zgadza >> zgadzam się z przedmówcą >> straszne nudy paradoksalnie my się zkiem w większości rzeczy pokrywamy oczywiście poza tymi wiadomo >> najważniejszymi >> najważniejszymi ale nie jeżeli chodzi o postawy to my się z wókiem raczej ze sobą zgadzamy no ale to by był tak nudny program jakbyśmy"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "Uy0BST89CSY",
-   "episode": {
-    "videoId": "Uy0BST89CSY",
-    "title": "WITAJ MAJOWA JUTRZENKO",
-    "date": "2026-05-01"
-   },
-   "date": "2026-05-01",
-   "startSeconds": 652,
-   "text": "główna skuram >> pytałam dziewczyn co się stało adres mi pokazuje >> czekaj czekaj bo o co chodzi nie wiem właśnie o co chodzi >> to było ruchne czy co mapa papierowa no to minus jednak nie z tą z tym Audi to się przyznasz >> zgadzam się z przedmówcą"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "NiYq4miIlLw",
-   "episode": {
-    "videoId": "NiYq4miIlLw",
-    "title": "LOVE IS BLIND",
-    "date": "2026-05-19"
-   },
-   "date": "2026-05-19",
-   "startSeconds": 187,
-   "text": "wygląd. Na przykład nie mogą zapytać czy jesteś wysoki albo ile masz wzrostu, albo chyba jakim nawet masz kolor w nie można takie tylko mogą >> Ty to oglądałeś, czy ty to relacjonujesz teraz, bo ktoś in ogląda. >> Tak, tak. Nie no, ja to oglądam stary sam nie wierzę. oczu kąpiel, ale wzroku oderwać nie mogę. [ __ ] stary, >> zgadzam się z przedmówcą. >> Oni najpierw wybierają sobie te pary na blin"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "nsIuB4rG-2c",
-   "episode": {
-    "videoId": "nsIuB4rG-2c",
-    "title": "Olga Tokarczuk o AI",
-    "date": "2026-05-26"
-   },
-   "date": "2026-05-26",
-   "startSeconds": 618,
-   "text": ">> jeszcze raz to >> long >> i wszystko jasne. A pierwsza książka MRZU została wydana w 2013. Od tej pory liczba jego publikacji metodycznie >> metodycznie by nie rzec wręcz lawinowo wzrasta >> jak awaryjność BMW po przekroczeniu 200 000 km. >> Zgadzam się z przedmówcą. >> Remusz Mróz według tygodnika Wprost jest najlepiej zarabiającym pisarzem w Polsce"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "WnSDXJfaLu0",
-   "episode": {
-    "videoId": "WnSDXJfaLu0",
-    "title": "Starcie gigantów: Makłowicz vs. Książulo",
-    "date": "2026-06-26"
-   },
-   "date": "2026-06-26",
-   "startSeconds": 431,
-   "text": "i się oczyście tam no nie ale generalnie się zakochuje. No ale film jest piękny. Boże ten film jest tak wspaniały. Kocham go >> zgadzam się z przedmówcą. Uwielbiam widziałeś >> w zeszłym roku na pewno. >> O gorączkę w tym tygodniu. >> Gorączkę sobie puszczam tak w losowych momentach, jak mi się nudzi. Zamiast filmu na YouTubie włączam sobie kawałek gorączki, sobie oglądam. >> Wiecie co? Widzisz, t"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "PMLoEqj9Gs8",
-   "episode": {
-    "videoId": "PMLoEqj9Gs8",
-    "title": "iPhone Duo. Hit czy kit?",
-    "date": "2026-09-15"
-   },
-   "date": "2026-09-15",
-   "startSeconds": 560,
-   "text": "i tak dalej, że fajnie, że duży ekran w sensie zdjęcia będą ładnie wyglądać, filmy będą ładnie, ale ja mam pada mini, więc wiem jak będę wyglą. >> Ja nie mam, ale ty będziesz miał zawsze w kieszeni. A iPada mini nie masz nigdy. >> Kuszące. Ale ten multitasking to jest bullshit. To nie wiem, że to nie zadziała. >> Zgadzam się z przedmówcą. >> Zadziała. >> Zamów, zamów, zamów, zamów. Ty masz 15."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "guDZsTcubKg",
-   "episode": {
-    "videoId": "guDZsTcubKg",
-    "title": "Szukamy kół do kampera Włodka ",
-    "date": "2026-10-30"
-   },
-   "date": "2026-10-30",
-   "startSeconds": 139,
-   "text": "po prostu. To jest tylko tyle. >> Zgadzam się z przedmówcą. >> Czy ja wiem? Znaczy nie powiem panu. Na całe szczęście jest z nami też Mateusz, który będzie mógł się tutaj wypowiedzieć co myśli o kłopakach. >> Mega fajna rzecz >> tak naprawdę. To nie >> no Mati w Alfie nie chciałbyś mieć ten felg zwykłych stalowych i kopaków? Aki kur"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "MjWTn6WHxAk",
-   "episode": {
-    "videoId": "MjWTn6WHxAk",
-    "title": "Poznaliśmy nazwisko nowego Jamesa Bonda",
-    "date": "2026-11-24"
-   },
-   "date": "2026-11-24",
-   "startSeconds": 67,
-   "text": ">> Zgadzam się z przedmówcą. >> Ja miałem >> Klejemy. >> Ja miałem z Tomaszem tą definicję głębokiej przyjaźni opartą na własnej na własnych przemyśleniach, na tym, że jeśli z kimś możesz długo nie rozmawiać i czuć się z tym komfortowo, znaczy, że jesteś z kimś w głębokiej relacji. >> Ale kiedy z nim nie rozmawiasz i czujesz się komfortowo, to coś robisz, coś innego. Nie, że siedzisz Włodz, no szc"
   },
   {
    "entrySlug": "janek-spiewak",
@@ -62692,6 +62716,270 @@
    "text": ">> Nie no nie nie będę grał. Nie będę będę grał w grę na pewno, tylko dokładnie to co mówiłem, wiedziałem, że to już jest to nie chodzi o GTA, chodzi o nas. Dlatego jest też taki hajp dla milenialsów, bo my pamiętamy te 13 lat temu. To były dlatego były te wszystkie memy, że ja jak wychodziło GTA 5 a jak wychodzi GTA 6 >> Dziś sam jestem dziadkiem. >> Im to tak pasuje popkulturowo"
   },
   {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "OU2RhaeethU",
+   "episode": {
+    "videoId": "OU2RhaeethU",
+    "title": "ZAĆMIENIE SŁOŃCA",
+    "date": "2024-04-09"
+   },
+   "date": "2024-04-09",
+   "startSeconds": 337,
+   "text": "zachowania rozumiesz wszystko dookoła cz Ja ciebie szanuję ale czasem się śmieję bo czasem k takie kocopoły że się trudno nie śmiać a co złego zrobiłem kupują z BMK Ile było śmi się z tego że jest BMK śmiałem się że jesteś BMK tak Niestety panie producencie i teraz takie nie nie znajdzie Nie chce mi się A"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "0tBZJ1LBExM",
+   "episode": {
+    "videoId": "0tBZJ1LBExM",
+    "title": "Zakaz sprzedaży alkoholu",
+    "date": "2024-05-24"
+   },
+   "date": "2024-05-24",
+   "startSeconds": 28,
+   "text": "Niestety panie producencie cam ale tylko patrzę na serduszka no wiesz no tak serduszkowo jest To mogłeś mi nie pokazywać co za wi mogłeś mi nie zerkać w diemy telefon jest obok uspokójcie się Jar śpiewak do mnie napisał i wysłał mi link do strony która jest jak mnie Mam z jego inicjatywy to on to zrobił skoro mi wysła to jak"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "tLF5NIDmUME",
+   "episode": {
+    "videoId": "tLF5NIDmUME",
+    "title": "Tylko najbogatsi mogli tam kupować",
+    "date": "2024-06-21"
+   },
+   "date": "2024-06-21",
+   "startSeconds": 452,
+   "text": "tak Niestety panie producencie i to było Ryszard Bogucki to on założył firmę to Polski przedsiębiorst gangster skazany na łączną karę 25 lat więzienia za zabójstwo w 99 roku Andrzeja kolikowskiego pseudonim Pershing Co Matko Bosko mówię zlecił Wow on zabił czy zlecił zlecił i on żyje i siedzi w"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "iADHFDkjAGk",
+   "episode": {
+    "videoId": "iADHFDkjAGk",
+    "title": "TO SIĘ DZIEJE",
+    "date": "2024-07-02"
+   },
+   "date": "2024-07-02",
+   "startSeconds": 288,
+   "text": "gierkę Otóż nie nie o ten film to jest prawdziwe tak ja nie wiem wyglą To wygląda jak reboot bajka z 95 roku Myślałem że ktoś znalazł kartę włożył po prostu do kompa i dał wy renderuj mi losowy tak mniej więcej no to jest prawdziwe No chyba tak nie tak Niestety panie producencie bo pochwalili się pierwszym zwiastunem tak nie to jest"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "YoNFVqfgTC0",
+   "episode": {
+    "videoId": "YoNFVqfgTC0",
+    "title": "Igrzyska Olimpijskie: Paryż 2024, jakie mamy szanse medalowe?",
+    "date": "2024-07-26"
+   },
+   "date": "2024-07-26",
+   "startSeconds": 376,
+   "text": "wydali miliard nie na oczyszczenie Sekwany przez lata nie tak Tak niestety panie producencie obrana w pływacką piankę hidalgo zanurzyła się w sekwan w pobliżu ratusza i katedry notam już wcześniej zapowiadała że to zrobi ale przełożyła termin względu naz nowe wybory parlamentarne od końca czerwca stan bakteriologiczny Sekwany poprawił się nie to co polskich lodów nad morzem choć wcześniej stwierdz"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "8MEF50mqe6s",
+   "episode": {
+    "videoId": "8MEF50mqe6s",
+    "title": "KANAPKA DRWALA",
+    "date": "2024-11-26"
+   },
+   "date": "2024-11-26",
+   "startSeconds": 777,
+   "text": "dobra Drodzy państwo już odcinek się skończył tak Niestety panie producencie ale z tobą mi szybko leci tak Czemu tak Pozdrawiamy serdecznie adminów fanpage Burger King adminów fanpage McDonald's KFC i wszystkich tych którzy muszą ścierać się z tymi strasznymi ludźmi którzy chcą rzeczy My was żegnamy Drodzy państwo Zobaczmy się w jutrzejszym odcinku Przypominamy że Chinka już tu"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "PMc8TwGXqXM",
+   "episode": {
+    "videoId": "PMc8TwGXqXM",
+    "title": "Rodacy Kamraci ZDELEGALIZOWANI",
+    "date": "2024-12-06"
+   },
+   "date": "2024-12-06",
+   "startSeconds": 123,
+   "text": "Zobacz czy ja mam ale ja też mam kurczę tego samego premiera co ty Pro beta Sorry beta nie popatrz nawet tutaj mam Widzisz ja też tu mam i potem tam nie mam to jest w becie tak Niestety panie producencie mogę ściągnąć betę na szybko Oczywiście jak najbardziej dobrze Drodzy państwo to tutaj się ściąga PR Pro No a my w międzyczasie Czyli co zaraz bez komputera mamy porobić jak nie ma"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "m9hxWuJDA5s",
+   "episode": {
+    "videoId": "m9hxWuJDA5s",
+    "title": "Jak odnaleźć swoich przodków?",
+    "date": "2024-12-26"
+   },
+   "date": "2024-12-26",
+   "startSeconds": 701,
+   "text": "tutaj tutaj obiadek tutaj kieliszeczek i dopiero później talerz pożywnej zupy dobrze ten barlot wygląda jakby się zatrzymał w pewnej epoce i on się totalnie nie ma ochoty ruszyć dalej jest wspaniały więc w barze Lotos śledzik wódeczka możemy to zrobić Jaki to jest odcinek czwartkowy to już jest czwartkowy tak Niestety panie producencie A kiedy będziemy oglądać"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "_3Zw6x3k-0o",
+   "episode": {
+    "videoId": "_3Zw6x3k-0o",
+    "title": "Nie rób tego w samolocie",
+    "date": "2025-01-17"
+   },
+   "date": "2025-01-17",
+   "startSeconds": 171,
+   "text": "przewietrzyć więc otworzył drzwi awaryjne i odpalił zjeżdżanie tak nie tak Niestety panie producencie jest nawet nagranie A wiesz jak leciałem teraz z mody poszedłem do toalety i stałem przy tych drzwiach właśnie tych przednich i tak se pomyślałem A co było jak pociągnął za tą wajchę Nie no to on pociągnął No właśnie czyli on poszedł krok dalej nie"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "GivoWt_kK14",
+   "episode": {
+    "videoId": "GivoWt_kK14",
+    "title": "Top miejscówki w Europie",
+    "date": "2025-06-12"
+   },
+   "date": "2025-06-12",
+   "startSeconds": 274,
+   "text": "górnikiem łęczną i mieć Krzysztofa Cukowskiego śpiewającego twój film zajebiścieą ja bym się tak dumny czuł będąc fanem Górnik Krzysztof Cgowski a jaka to liga pierwsza tak tam gdzie Wisła. Ty stary ale w ogóle warta jak niskoęczna górnikęczna warta szoruje po spodzie pierwszej ligi tak niestety panie"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "kJbzDhSdHxg",
+   "episode": {
+    "videoId": "kJbzDhSdHxg",
+    "title": "Zainwestowaliśmy w złoto",
+    "date": "2025-10-23"
+   },
+   "date": "2025-10-23",
+   "startSeconds": 96,
+   "text": ">> Nie jestem gotowy, żeby to oglądać. >> Panie, ale to nie jest koncert życzeń. >> To było tak, że tam było kilku Ty sobie właśnie beknąłeś w programie? >> Tak, niestety panie producencie. >> Widzę, że się swobodnie tutaj czujesz. Zjadłeś sobie trochę ciastek, dwa banany, już jest git. Tak, >> tak. sztary. >> Więc tam byli jurorzy między innymi na przykład sokół. Ci uczestniczy, którzy"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "_WXlDqCeRwo",
+   "episode": {
+    "videoId": "_WXlDqCeRwo",
+    "title": "Dotarliśmy do tajnych kaset Crunchips",
+    "date": "2025-11-27"
+   },
+   "date": "2025-11-27",
+   "startSeconds": 156,
+   "text": "Disneya, >> nie? >> Tak. I zarżnęli. Tak. >> Nie, nie. Action sequence cały. >> Tak. >> Nie. >> Tak. Niestety panie producencie >> nie >> tak >> nie. >> Oj stary to w lesie wygląda w ogóle lepiej. >> To wygląda fajniej i ciekawiej, bo się dzieje w lesie, a nie na wiesz CGI Dymie. O ciekawe"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "7REcgnuH4fE",
+   "episode": {
+    "videoId": "7REcgnuH4fE",
+    "title": "Co słychać w POLSKIEJ POLICJI? Podsumowanie ostatnich interwencji",
+    "date": "2026-01-09"
+   },
+   "date": "2026-01-09",
+   "startSeconds": 139,
+   "text": ">> Okej, >> mamy pierwsze doniesienie o tym, że były o przekroczanie prędkości, ale też choinkowe lampki na aucie i za to były stary mandaty. Popatrz, popatrz jak ludzie se swojego Saateleona podają. >> Tak jest. >> Ale jak auto stoi na ulicy nie może tak mieć. >> Nie w ruchu. W ruchu? Nie, >> tak. W ruchu było. >> No >> nie >> tak. Niestety panie producencie, nietypową interwencją była kontrola k"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "ScT5uJkVSUM",
+   "episode": {
+    "videoId": "ScT5uJkVSUM",
+    "title": "Stan polskiego rynku mieszkań",
+    "date": "2026-05-05"
+   },
+   "date": "2026-05-05",
+   "startSeconds": 263,
+   "text": "rzeczywistość bywa różna. >> Ciekawe. I to w ogóle nie jest na żarty, jak rozumiem. >> Nie. >> I nie usunął. >> Tak, niestety, panie producencie. >> Jak wejdziemy do pana Piotra, >> a mogę usunąć? Patrz stary, sprzedajesz mieszkanie we Wrocławiu. A to Wrocław. >> Wrocław nie jest częścią polsk. >> A zobaczmy diament do oszlifowania. Do >> oszlifowania studio w stylu industrialnym. Idealne dla arty"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "81DNm1chvqU",
+   "episode": {
+    "videoId": "81DNm1chvqU",
+    "title": "Instrukcja prania spodni i pościeli",
+    "date": "2026-06-02"
+   },
+   "date": "2026-06-02",
+   "startSeconds": 292,
+   "text": "Przez lata pościel zdobywała niczym zdobywała nowe dziury, niczym odznaczenia wojskowe. Rła się na wszystkich bogach, bokach. >> Alo w krochmalu prał. >> Poczekaj, dojdziemy do prania. A właściwie jego braku. W palecie kolorów uwidaczniał się coraz bardziej żółty. >> Nie. [odchrząknięcie] >> A gdzie? Ale dzielnie trwała przy mnie. >> Nie. >> Tak. Niestety panie producencie >> przez wszystkie lata "
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "3XWE8M9FsIM",
+   "episode": {
+    "videoId": "3XWE8M9FsIM",
+    "title": "Kto zwycięży mundial?",
+    "date": "2026-06-11"
+   },
+   "date": "2026-06-11",
+   "startSeconds": 293,
+   "text": "jestem tak ładny, jak mam tak przystojny i i mnie to boli. To też może o to chodzić. >> No jest tak. >> Tak, niestety, panie producencie. >> A Damian Kuba kojarzysz Damian Kuba? On już ma troszeczkę więcej. Nie sądzę, żebym kojarzył Damiana Kuba. >> On łapie ludzi i abstrakcyjnie rozmowę z nimi prowadzi. Ej, sorry. Wiesz może jak na złote terasy stąd, bo jestem z wednie"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "VVvX6v3wnuc",
+   "episode": {
+    "videoId": "VVvX6v3wnuc",
+    "title": "Dlaczego Robert De Niro gardzi bolesławicką ceramiką?",
+    "date": "2026-10-09"
+   },
+   "date": "2026-10-09",
+   "startSeconds": 155,
+   "text": "znalazła takie piękne talerzyki, które możes sobie >> nie >> tak, które tak >> nie tak niestety panie producencie >> zupełnie przypadkiem takie jakieś dość unikatowe, bo nie dość, że właśnie ceramika prawdopodobnie bolesławiec, ale mają napisane właśnie Julian De Niro, Robert Deiro >> fake Karol, czemu mieliby oddać coś takiego priją wzięli to, powiedzieli zrób mi fake"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "GBlnVYqO0x0",
+   "episode": {
+    "videoId": "GBlnVYqO0x0",
+    "title": "Nasze NAJLEPSZE metody na lepszy sen",
+    "date": "2026-10-23"
+   },
+   "date": "2026-10-23",
+   "startSeconds": 106,
+   "text": ">> Co ty [ __ ] robisz? >> Zdaniem przewodniczącego kep arcybiskupa Tadeusza Woj zbyt krótkie kursy nie spełniają swojej roli. Ważna jest nie tylko liczba godzin, ale także jakość i zakres porusz. >> Naprawdę zakładają, że dłuższe kursy przedmałżeńskie sprawią, że ludzie się będą rzadziej rozmawiać. >> Tak. Niestety panie producencie. Według niego pierwszy etap nauk powinien trwać około roku"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "TiA52Wox874",
+   "episode": {
+    "videoId": "TiA52Wox874",
+    "title": "Gołębie",
+    "date": "2026-11-05"
+   },
+   "date": "2026-11-05",
+   "startSeconds": 109,
+   "text": "właśnie kibicem, a drugi mail będzie bardziej kibicowski. Tutaj możecie zobaczyć sobie cały ten mail, ale generalnie chodzi o to, że przez wybryki chuligańskie, które się wydarzyły wcześniej, rozpętała się w Polsce dyskusja o używaniu sprzętu przez krakowskich kibiców. Kibice w Polsce biją się, mają ustawki. >> Tak, niestety, panie producencie. Generalnie przez incydenty doszło do tego, że dogadał"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "-koYIsnMOVY",
+   "episode": {
+    "videoId": "-koYIsnMOVY",
+    "title": "Płakał",
+    "date": "2026-11-11"
+   },
+   "date": "2026-11-11",
+   "startSeconds": 66,
+   "text": "prawdziwym ojcem. Nie moż >> prawdziwym nie, ale przybranym. Tak. >> Tak. Niestety panie producencie >> może być najwyżej moim przybranym młodszym bratem. A czy ty widziałeś serial Brothers z Woodim Harlsonem i z Matth Mcem? Oni sobie cały czas tam śmieszkują, że Woody Harrilson być może jest bratem Matthew McChey. Podobno matka Matthew Mc powiedziała, że celowo"
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "Sa50pPC8Ls4",
+   "episode": {
+    "videoId": "Sa50pPC8Ls4",
+    "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
+    "date": "2026-11-17"
+   },
+   "date": "2026-11-17",
+   "startSeconds": 306,
+   "text": ">> rentę. Szczególnie jak będą się uczyć. Jak się nie będą uczyć, to też ona będzie bardzo mała. >> Czy ten film straciłby coś bez muzyki? >> Straciłby. Tak. Stracił >> Nie byłoby tylko bagażu emocjonalnego. >> Tak. Niestety, panie producencie. Ja na przykład, ja na przykład nie dam swoim dzieciom mieszkania. Będzie se mieszkał u mnie w mieszkaniu. Tak, ale nie dostanie ode mnie tego mieszkania."
+  },
+  {
+   "entrySlug": "niestety-panie-producencie",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 114,
+   "text": ">> Ale heca. Nie ma mnie. I nie wiem, czy wy kojarzycie te dramy. Ja jestem zafascynowany nią i to nie od zeszłego tygodnia, jak większość Polski, tylko od dłuższego czasu, ponieważ historia związana z nią czy związane z plagiatowaniem przepisów >> Nie. >> Tak niestety, panie producencie. >> Bo to do tego to wszystko zmierza. Yyy >> Ale to nieudowodnione. >> wypływały yyy >> Allegedly. >> Okej, ws"
+  },
+  {
    "entrySlug": "kuba-talar-z-bacalar",
    "videoId": "uPCeRV3nmJo",
    "episode": {
@@ -63771,258 +64059,6 @@
    "date": "2025-11-05",
    "startSeconds": 52,
    "text": "Ale nie, serio, bardzo. >> A nie, już teraz nie, ale przy pierwszym otwarciu taką chemią zajechała, taką. Nie, teraz już po prostu kwaśna. Proszę. Ale takim gazem chemicznym, takim jakby Dawid myśliwiec tu był. >> Dzień dobry. >> Sweet and Sour Fruit sodagami. >> Trochę krzywią mordo. No >> kwaśne, bo posypka jest kwaśna, a"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "OU2RhaeethU",
-   "episode": {
-    "videoId": "OU2RhaeethU",
-    "title": "ZAĆMIENIE SŁOŃCA",
-    "date": "2024-04-09"
-   },
-   "date": "2024-04-09",
-   "startSeconds": 337,
-   "text": "zachowania rozumiesz wszystko dookoła cz Ja ciebie szanuję ale czasem się śmieję bo czasem k takie kocopoły że się trudno nie śmiać a co złego zrobiłem kupują z BMK Ile było śmi się z tego że jest BMK śmiałem się że jesteś BMK tak Niestety panie producencie i teraz takie nie nie znajdzie Nie chce mi się A"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "0tBZJ1LBExM",
-   "episode": {
-    "videoId": "0tBZJ1LBExM",
-    "title": "Zakaz sprzedaży alkoholu",
-    "date": "2024-05-24"
-   },
-   "date": "2024-05-24",
-   "startSeconds": 28,
-   "text": "Niestety panie producencie cam ale tylko patrzę na serduszka no wiesz no tak serduszkowo jest To mogłeś mi nie pokazywać co za wi mogłeś mi nie zerkać w diemy telefon jest obok uspokójcie się Jar śpiewak do mnie napisał i wysłał mi link do strony która jest jak mnie Mam z jego inicjatywy to on to zrobił skoro mi wysła to jak"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "tLF5NIDmUME",
-   "episode": {
-    "videoId": "tLF5NIDmUME",
-    "title": "Tylko najbogatsi mogli tam kupować",
-    "date": "2024-06-21"
-   },
-   "date": "2024-06-21",
-   "startSeconds": 452,
-   "text": "tak Niestety panie producencie i to było Ryszard Bogucki to on założył firmę to Polski przedsiębiorst gangster skazany na łączną karę 25 lat więzienia za zabójstwo w 99 roku Andrzeja kolikowskiego pseudonim Pershing Co Matko Bosko mówię zlecił Wow on zabił czy zlecił zlecił i on żyje i siedzi w"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "iADHFDkjAGk",
-   "episode": {
-    "videoId": "iADHFDkjAGk",
-    "title": "TO SIĘ DZIEJE",
-    "date": "2024-07-02"
-   },
-   "date": "2024-07-02",
-   "startSeconds": 288,
-   "text": "gierkę Otóż nie nie o ten film to jest prawdziwe tak ja nie wiem wyglą To wygląda jak reboot bajka z 95 roku Myślałem że ktoś znalazł kartę włożył po prostu do kompa i dał wy renderuj mi losowy tak mniej więcej no to jest prawdziwe No chyba tak nie tak Niestety panie producencie bo pochwalili się pierwszym zwiastunem tak nie to jest"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "YoNFVqfgTC0",
-   "episode": {
-    "videoId": "YoNFVqfgTC0",
-    "title": "Igrzyska Olimpijskie: Paryż 2024, jakie mamy szanse medalowe?",
-    "date": "2024-07-26"
-   },
-   "date": "2024-07-26",
-   "startSeconds": 376,
-   "text": "wydali miliard nie na oczyszczenie Sekwany przez lata nie tak Tak niestety panie producencie obrana w pływacką piankę hidalgo zanurzyła się w sekwan w pobliżu ratusza i katedry notam już wcześniej zapowiadała że to zrobi ale przełożyła termin względu naz nowe wybory parlamentarne od końca czerwca stan bakteriologiczny Sekwany poprawił się nie to co polskich lodów nad morzem choć wcześniej stwierdz"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "8MEF50mqe6s",
-   "episode": {
-    "videoId": "8MEF50mqe6s",
-    "title": "KANAPKA DRWALA",
-    "date": "2024-11-26"
-   },
-   "date": "2024-11-26",
-   "startSeconds": 777,
-   "text": "dobra Drodzy państwo już odcinek się skończył tak Niestety panie producencie ale z tobą mi szybko leci tak Czemu tak Pozdrawiamy serdecznie adminów fanpage Burger King adminów fanpage McDonald's KFC i wszystkich tych którzy muszą ścierać się z tymi strasznymi ludźmi którzy chcą rzeczy My was żegnamy Drodzy państwo Zobaczmy się w jutrzejszym odcinku Przypominamy że Chinka już tu"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "PMc8TwGXqXM",
-   "episode": {
-    "videoId": "PMc8TwGXqXM",
-    "title": "Rodacy Kamraci ZDELEGALIZOWANI",
-    "date": "2024-12-06"
-   },
-   "date": "2024-12-06",
-   "startSeconds": 123,
-   "text": "Zobacz czy ja mam ale ja też mam kurczę tego samego premiera co ty Pro beta Sorry beta nie popatrz nawet tutaj mam Widzisz ja też tu mam i potem tam nie mam to jest w becie tak Niestety panie producencie mogę ściągnąć betę na szybko Oczywiście jak najbardziej dobrze Drodzy państwo to tutaj się ściąga PR Pro No a my w międzyczasie Czyli co zaraz bez komputera mamy porobić jak nie ma"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "m9hxWuJDA5s",
-   "episode": {
-    "videoId": "m9hxWuJDA5s",
-    "title": "Jak odnaleźć swoich przodków?",
-    "date": "2024-12-26"
-   },
-   "date": "2024-12-26",
-   "startSeconds": 701,
-   "text": "tutaj tutaj obiadek tutaj kieliszeczek i dopiero później talerz pożywnej zupy dobrze ten barlot wygląda jakby się zatrzymał w pewnej epoce i on się totalnie nie ma ochoty ruszyć dalej jest wspaniały więc w barze Lotos śledzik wódeczka możemy to zrobić Jaki to jest odcinek czwartkowy to już jest czwartkowy tak Niestety panie producencie A kiedy będziemy oglądać"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "_3Zw6x3k-0o",
-   "episode": {
-    "videoId": "_3Zw6x3k-0o",
-    "title": "Nie rób tego w samolocie",
-    "date": "2025-01-17"
-   },
-   "date": "2025-01-17",
-   "startSeconds": 171,
-   "text": "przewietrzyć więc otworzył drzwi awaryjne i odpalił zjeżdżanie tak nie tak Niestety panie producencie jest nawet nagranie A wiesz jak leciałem teraz z mody poszedłem do toalety i stałem przy tych drzwiach właśnie tych przednich i tak se pomyślałem A co było jak pociągnął za tą wajchę Nie no to on pociągnął No właśnie czyli on poszedł krok dalej nie"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "GivoWt_kK14",
-   "episode": {
-    "videoId": "GivoWt_kK14",
-    "title": "Top miejscówki w Europie",
-    "date": "2025-06-12"
-   },
-   "date": "2025-06-12",
-   "startSeconds": 274,
-   "text": "górnikiem łęczną i mieć Krzysztofa Cukowskiego śpiewającego twój film zajebiścieą ja bym się tak dumny czuł będąc fanem Górnik Krzysztof Cgowski a jaka to liga pierwsza tak tam gdzie Wisła. Ty stary ale w ogóle warta jak niskoęczna górnikęczna warta szoruje po spodzie pierwszej ligi tak niestety panie"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "kJbzDhSdHxg",
-   "episode": {
-    "videoId": "kJbzDhSdHxg",
-    "title": "Zainwestowaliśmy w złoto",
-    "date": "2025-10-23"
-   },
-   "date": "2025-10-23",
-   "startSeconds": 96,
-   "text": ">> Nie jestem gotowy, żeby to oglądać. >> Panie, ale to nie jest koncert życzeń. >> To było tak, że tam było kilku Ty sobie właśnie beknąłeś w programie? >> Tak, niestety panie producencie. >> Widzę, że się swobodnie tutaj czujesz. Zjadłeś sobie trochę ciastek, dwa banany, już jest git. Tak, >> tak. sztary. >> Więc tam byli jurorzy między innymi na przykład sokół. Ci uczestniczy, którzy"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "_WXlDqCeRwo",
-   "episode": {
-    "videoId": "_WXlDqCeRwo",
-    "title": "Dotarliśmy do tajnych kaset Crunchips",
-    "date": "2025-11-27"
-   },
-   "date": "2025-11-27",
-   "startSeconds": 156,
-   "text": "Disneya, >> nie? >> Tak. I zarżnęli. Tak. >> Nie, nie. Action sequence cały. >> Tak. >> Nie. >> Tak. Niestety panie producencie >> nie >> tak >> nie. >> Oj stary to w lesie wygląda w ogóle lepiej. >> To wygląda fajniej i ciekawiej, bo się dzieje w lesie, a nie na wiesz CGI Dymie. O ciekawe"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "7REcgnuH4fE",
-   "episode": {
-    "videoId": "7REcgnuH4fE",
-    "title": "Co słychać w POLSKIEJ POLICJI? Podsumowanie ostatnich interwencji",
-    "date": "2026-01-09"
-   },
-   "date": "2026-01-09",
-   "startSeconds": 139,
-   "text": ">> Okej, >> mamy pierwsze doniesienie o tym, że były o przekroczanie prędkości, ale też choinkowe lampki na aucie i za to były stary mandaty. Popatrz, popatrz jak ludzie se swojego Saateleona podają. >> Tak jest. >> Ale jak auto stoi na ulicy nie może tak mieć. >> Nie w ruchu. W ruchu? Nie, >> tak. W ruchu było. >> No >> nie >> tak. Niestety panie producencie, nietypową interwencją była kontrola k"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "ScT5uJkVSUM",
-   "episode": {
-    "videoId": "ScT5uJkVSUM",
-    "title": "Stan polskiego rynku mieszkań",
-    "date": "2026-05-05"
-   },
-   "date": "2026-05-05",
-   "startSeconds": 263,
-   "text": "rzeczywistość bywa różna. >> Ciekawe. I to w ogóle nie jest na żarty, jak rozumiem. >> Nie. >> I nie usunął. >> Tak, niestety, panie producencie. >> Jak wejdziemy do pana Piotra, >> a mogę usunąć? Patrz stary, sprzedajesz mieszkanie we Wrocławiu. A to Wrocław. >> Wrocław nie jest częścią polsk. >> A zobaczmy diament do oszlifowania. Do >> oszlifowania studio w stylu industrialnym. Idealne dla arty"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "81DNm1chvqU",
-   "episode": {
-    "videoId": "81DNm1chvqU",
-    "title": "Instrukcja prania spodni i pościeli",
-    "date": "2026-06-02"
-   },
-   "date": "2026-06-02",
-   "startSeconds": 292,
-   "text": "Przez lata pościel zdobywała niczym zdobywała nowe dziury, niczym odznaczenia wojskowe. Rła się na wszystkich bogach, bokach. >> Alo w krochmalu prał. >> Poczekaj, dojdziemy do prania. A właściwie jego braku. W palecie kolorów uwidaczniał się coraz bardziej żółty. >> Nie. [odchrząknięcie] >> A gdzie? Ale dzielnie trwała przy mnie. >> Nie. >> Tak. Niestety panie producencie >> przez wszystkie lata "
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "3XWE8M9FsIM",
-   "episode": {
-    "videoId": "3XWE8M9FsIM",
-    "title": "Kto zwycięży mundial?",
-    "date": "2026-06-11"
-   },
-   "date": "2026-06-11",
-   "startSeconds": 293,
-   "text": "jestem tak ładny, jak mam tak przystojny i i mnie to boli. To też może o to chodzić. >> No jest tak. >> Tak, niestety, panie producencie. >> A Damian Kuba kojarzysz Damian Kuba? On już ma troszeczkę więcej. Nie sądzę, żebym kojarzył Damiana Kuba. >> On łapie ludzi i abstrakcyjnie rozmowę z nimi prowadzi. Ej, sorry. Wiesz może jak na złote terasy stąd, bo jestem z wednie"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "VVvX6v3wnuc",
-   "episode": {
-    "videoId": "VVvX6v3wnuc",
-    "title": "Dlaczego Robert De Niro gardzi bolesławicką ceramiką?",
-    "date": "2026-10-09"
-   },
-   "date": "2026-10-09",
-   "startSeconds": 155,
-   "text": "znalazła takie piękne talerzyki, które możes sobie >> nie >> tak, które tak >> nie tak niestety panie producencie >> zupełnie przypadkiem takie jakieś dość unikatowe, bo nie dość, że właśnie ceramika prawdopodobnie bolesławiec, ale mają napisane właśnie Julian De Niro, Robert Deiro >> fake Karol, czemu mieliby oddać coś takiego priją wzięli to, powiedzieli zrób mi fake"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "GBlnVYqO0x0",
-   "episode": {
-    "videoId": "GBlnVYqO0x0",
-    "title": "Nasze NAJLEPSZE metody na lepszy sen",
-    "date": "2026-10-23"
-   },
-   "date": "2026-10-23",
-   "startSeconds": 106,
-   "text": ">> Co ty [ __ ] robisz? >> Zdaniem przewodniczącego kep arcybiskupa Tadeusza Woj zbyt krótkie kursy nie spełniają swojej roli. Ważna jest nie tylko liczba godzin, ale także jakość i zakres porusz. >> Naprawdę zakładają, że dłuższe kursy przedmałżeńskie sprawią, że ludzie się będą rzadziej rozmawiać. >> Tak. Niestety panie producencie. Według niego pierwszy etap nauk powinien trwać około roku"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "TiA52Wox874",
-   "episode": {
-    "videoId": "TiA52Wox874",
-    "title": "Gołębie",
-    "date": "2026-11-05"
-   },
-   "date": "2026-11-05",
-   "startSeconds": 109,
-   "text": "właśnie kibicem, a drugi mail będzie bardziej kibicowski. Tutaj możecie zobaczyć sobie cały ten mail, ale generalnie chodzi o to, że przez wybryki chuligańskie, które się wydarzyły wcześniej, rozpętała się w Polsce dyskusja o używaniu sprzętu przez krakowskich kibiców. Kibice w Polsce biją się, mają ustawki. >> Tak, niestety, panie producencie. Generalnie przez incydenty doszło do tego, że dogadał"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "-koYIsnMOVY",
-   "episode": {
-    "videoId": "-koYIsnMOVY",
-    "title": "Płakał",
-    "date": "2026-11-11"
-   },
-   "date": "2026-11-11",
-   "startSeconds": 66,
-   "text": "prawdziwym ojcem. Nie moż >> prawdziwym nie, ale przybranym. Tak. >> Tak. Niestety panie producencie >> może być najwyżej moim przybranym młodszym bratem. A czy ty widziałeś serial Brothers z Woodim Harlsonem i z Matth Mcem? Oni sobie cały czas tam śmieszkują, że Woody Harrilson być może jest bratem Matthew McChey. Podobno matka Matthew Mc powiedziała, że celowo"
-  },
-  {
-   "entrySlug": "niestety-panie-producencie",
-   "videoId": "Sa50pPC8Ls4",
-   "episode": {
-    "videoId": "Sa50pPC8Ls4",
-    "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
-    "date": "2026-11-17"
-   },
-   "date": "2026-11-17",
-   "startSeconds": 306,
-   "text": ">> rentę. Szczególnie jak będą się uczyć. Jak się nie będą uczyć, to też ona będzie bardzo mała. >> Czy ten film straciłby coś bez muzyki? >> Straciłby. Tak. Stracił >> Nie byłoby tylko bagażu emocjonalnego. >> Tak. Niestety, panie producencie. Ja na przykład, ja na przykład nie dam swoim dzieciom mieszkania. Będzie se mieszkał u mnie w mieszkaniu. Tak, ale nie dostanie ode mnie tego mieszkania."
   },
   {
    "entrySlug": "hotel-paradise",
@@ -67668,6 +67704,186 @@
    "text": "Podejrzewam, że to format bardziej trafiający do kobiet niż do mężczyzn, ale jak to mówił Karol, to kino klasy B. Na pewno nie powiedziałem, że klasy B. No właśnie. Ch, >> raczej dalej, >> ale się mega wciąga, bo widzisz, że to jest wszystko takie klasy B, klasy B, klasy C. >> Jeden rabin powie tak, a inny powie nie. >> I koniec końców raczej się nie opłaca. Mnie po prostu było szkoda pieniędzy, c"
   },
   {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "eOZrG0FG19o",
+   "episode": {
+    "videoId": "eOZrG0FG19o",
+    "title": "Ten człowiek zadbał o demografię jak nikt inny",
+    "date": "2025-09-26"
+   },
+   "date": "2025-09-26",
+   "startSeconds": 317,
+   "text": ">> Jean-Claude Van w filmie nie Kudde >> już widzę, że nudne >> nie no tak no tak. >> How to Cheated International Stones Kaming Championship. >> Otóż odbyły się międzynarodowe mistrzostwa w tłumacząc na polski wpuszczaniu kaczek na wodzie. Tak. No tak było. >> I teraz pomyślelibyście, no dobra, to kurczę fajna sprawa, ktoś sobie przyjeżdża i tak dalej. No ale jak się okazuje, nawet na tego typu s"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "pqw5nl1uCIQ",
+   "episode": {
+    "videoId": "pqw5nl1uCIQ",
+    "title": "Jak powstały piramidy?",
+    "date": "2025-10-22"
+   },
+   "date": "2025-10-22",
+   "startSeconds": 477,
+   "text": "jest to jest OG. Piramidy jest the goat. >> Da się dla głazów rzędu 100 ton. Robię to w trzech etapach. Zawsze na saniach i z dźwigniami bez cudu. >> Nie chcę tego czytać. No już widzę, że nudne. Czy ktoś kto się zna na budownictwie mógłby to przeczytać i napisać w komentarzu, czy to ma sens to skamienie wojnł nad koło jest kasanie, droga ślizgowa, ciąg. Czy to czy to ma sens to co on tutaj pisze?"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "_5QIjCvk_Gc",
+   "episode": {
+    "videoId": "_5QIjCvk_Gc",
+    "title": "Kontrowersje wokół Tańca z Gwiazdami",
+    "date": "2025-11-05"
+   },
+   "date": "2025-11-05",
+   "startSeconds": 239,
+   "text": "w jego przypadku się tak nie wydarzyło, że po prostu pracownik powiedział, >> no właśnie jeszcze nie wiadomo. Wiem, że IKEA ma nagranie z monitoringu i po lodzie może nie wiemy co się stało, >> żeby była też sprawiedliwość oddana. On przyjął mandat. >> Uf. >> On przyjął mandat. Dziękujemy. Całe sklep wydał oświadczenie. O poka. >> Już widzę, że nudne. >> Sklep wydał oficjalne oświadczenie informuj"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "ApBtao4ZoCY",
+   "episode": {
+    "videoId": "ApBtao4ZoCY",
+    "title": "Uniwersum Makówka Music ",
+    "date": "2025-11-14"
+   },
+   "date": "2025-11-14",
+   "startSeconds": 470,
+   "text": ">> Czyli to ty pominąłeś tyle maili o makówce. No na szczęście macie mnie, bo to po prostu jest >> to jest nudne. Karol, >> to nie jest nudne. To nie jest nudne. >> Mati dajów, >> daj daj tutaj na krystal tam mnie. Już widzę, że nudne. Makówkę ogląda więcej ludzi niż ciebie. >> Ale to o czym to świadczy? O makówce. że jest interesujące, bo ty powiedziałeś, że jest nudne. Ja mówię, ja nie mówię,"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "lk-DckXE-8Y",
+   "episode": {
+    "videoId": "lk-DckXE-8Y",
+    "title": "Wybieramy sofę do salonu Włodka",
+    "date": "2025-11-19"
+   },
+   "date": "2025-11-19",
+   "startSeconds": 643,
+   "text": ">> Cieszyłem się, cieszyłem się. >> Lubisz chodzić po sklepach? >> Nienawidzę. Jest to dla mnie ciekawe zjawisko, że czułem się tak staro. W sensie jak wszedłem do Mercury Market i pomyślałem: \"Ja pierdzielę, mam wrażenie, że nawet jak będę miał 80 lat, nadal nie będę mógł chodzić, żeby będę się źle czuł. Jakie to jest nudne. Już widzę, że nudne. To jest Mercury Market. To wygląda jak jakaś fabryk"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "M09_1E4yCF4",
+   "episode": {
+    "videoId": "M09_1E4yCF4",
+    "title": "Jak Chiny patrzyły na Karola",
+    "date": "2025-11-24"
+   },
+   "date": "2025-11-24",
+   "startSeconds": 388,
+   "text": "o mruczy. Dobry miść, to wszystko będzie w porządku, moim zdaniem. On się fajnie zaczyna, ale to nie nie spoilujmy to jutro. Początek widziałem >> to jutro. A widzisz. No to kurde >> obejrzałem początek i potem se w głowie pośłem już widzę, że nudne >> czemu? >> No bo już myślę, że to będzie grubsze to samo co w wywiadach z Remiguszem Razem. Jak >> o Jezu, ale ty jesteś. A o czym są z tobą wywiady"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "lxNFos6FrDk",
+   "episode": {
+    "videoId": "lxNFos6FrDk",
+    "title": "Najwyższy JARMARK BOŻONARODZENIOWY w Polsce",
+    "date": "2025-12-23"
+   },
+   "date": "2025-12-23",
+   "startSeconds": 124,
+   "text": "Naprawdę >> już widzę, że nudne. W 2015 pojawiło się coś, co się nazywa MQA. Masters qualified authenticated. Format takiej wysokiej jakości dźwięku. >> Lepszy niż flak. >> Lepszy niż flag. Mhm. >> Coś porównywalnego do tego High Flaka czy tam 192 kHz. >> Świetnie brzmi na słuchawkach dołączają do iPhona. >> Tak. Wymyślili sobie coś takiego, że"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "Iwdp6oXnTxY",
+   "episode": {
+    "videoId": "Iwdp6oXnTxY",
+    "title": "Ostatni odcinek przed fajerwerkami",
+    "date": "2025-12-31"
+   },
+   "date": "2025-12-31",
+   "startSeconds": 325,
+   "text": "John Rubinstein i on był twórcą Karol Palma Prix tego co kiedyś miałem. Już widzę, że nudne. Wow, ale ciekawe. Opowiedz mi więcej. >> Nieważne. >> Proszę się obudzić. No więc byłem ciekaw co to za sklepy ten Sharp Image i okazuje się, że w tym sklepie było mnóstwo rzeczy takiego dziadostwa, które oni sami wykreowywali zapotrzebowanie na"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "rriKOb9T97c",
+   "episode": {
+    "videoId": "rriKOb9T97c",
+    "title": "XDˣᴰ",
+    "date": "2026-01-07"
+   },
+   "date": "2026-01-07",
+   "startSeconds": 28,
+   "text": "Słyszałeś wersję Red? Już widzę, że nudne. >> Tak, nie słyszałem. Dawaj."
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "T4EBNN9gCWg",
+   "episode": {
+    "videoId": "T4EBNN9gCWg",
+    "title": "Odcinamy się od telefonów ",
+    "date": "2026-01-16"
+   },
+   "date": "2026-01-16",
+   "startSeconds": 637,
+   "text": "tempo, bo jest o proś życia. >> Okej, >> więc ten film polecam tak, ten ojciec, matka, syn, córka polecam tak fanom Jarmusa. >> Myślę, że się spodoba, ale >> ale >> może być różnie, >> ale drugi film, na który poszedłem trochę znienacka wpatrując się w słońce. O [ __ ] stary, >> ten brzmi jeszcze nudniej. Już widzę, że"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "7xwmXs-aLZw",
+   "episode": {
+    "videoId": "7xwmXs-aLZw",
+    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
+    "date": "2026-03-04"
+   },
+   "date": "2026-03-04",
+   "startSeconds": 30,
+   "text": ">> Z ciekawostek, Karol, to ci może jakby ja cię wprowadzę trochę w w takie jakby wiesz co się na świecie dzieje. W Blue Cash wypłacisz 4000 zł. Teraz >> już widzę, że nudne. >> Ważne zmiany. >> Nie, to nie >> od 2 marca. Nie, >> bo ja ja realnie czasem jak potrzebuję wybrać pieniądze, siedzę przy tych bankomatach. 800 zł 800 zł, 800 zł, a po co potrzebujesz wypłacić 4000 zł? >> To twoja sprawa,"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "13CVH-Xrl9Q",
+   "episode": {
+    "videoId": "13CVH-Xrl9Q",
+    "title": "Jaki będzie film (albo serial) Lalka?",
+    "date": "2026-09-09"
+   },
+   "date": "2026-09-09",
+   "startSeconds": 26,
+   "text": "Historia Pittsburga jest taka, już widzę, że nudne. To miasto sobie naprawdę świetnie, świetnie radziło, żyło z tego, że produkowali Stal na potrzeby praktycznie całych Stanów i w okolicach 1950 już przestała być tak potrzebna ta Stal. >> Ale oficjalne NFL, >> nie? To nie jest oficjalna podróba, ale to dostałem. Chyba podróba mam nadzieję. A wygląda spoko. >> Czy oni potrafią skończyć jeden wątek?"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "Sa50pPC8Ls4",
+   "episode": {
+    "videoId": "Sa50pPC8Ls4",
+    "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
+    "date": "2026-11-17"
+   },
+   "date": "2026-11-17",
+   "startSeconds": 179,
+   "text": ">> jest ciekawy, >> pomyślałem, widzę, że nudne, >> ale ale teraz jak dobrze >> jest ciekaw jest ciekawe. >> Już widzę, że nudne. >> Otóż Karol Frz Wiśniewski teraz promuje swój najnowszy serial >> na Prime Wideo. >> Na Prime Wideo, gdzie chyba po Stanach Zjednoczonych jeździ ze swoją partnerką oraz ze swoimi dziećmi. Tam podobno jest wielka tajemnica, że oni wcześniej nie ujawniali imienia swojeg"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "Zk9DEsRKZKE",
+   "episode": {
+    "videoId": "Zk9DEsRKZKE",
+    "title": "Poznajcie LEKKOPEDIĘ",
+    "date": "2026-12-02"
+   },
+   "date": "2026-12-02",
+   "startSeconds": 467,
+   "text": ">> Tak >> już widzę, że nudne w sensie nie >> już są film. On właśnie się niby zna. On się zna. >> Nie, nie, >> nie, >> nie. Dajmy, dajmy młodym. Weźmy kogoś świeżego, a nie bierzmy ciągle kogoś, k wszyscy go znają. >> Wiem. Wszyscy go znają i kochają. Nie, nie, ja mówię od razu nie. Właśnie Grand"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 31,
+   "text": ">> Są dramy i są dramki. Są historie i są historyjki, ale ta drama >> No nie. >> jest ciekawa. >> No nie. >> Ta drama, o której chciałem ci opowiedzieć jest ciekawa. >> Już widzę, że nudne! Zakładam, że będziesz mówił o makówce, a już >> Nie, w ogóle nie będę mówił. Nie interesują mnie dramy, które są nieinteresujące. >> No ale przecież jest jakaś drama o makówce, nie? >> No tak, powiedziałem ci t"
+  },
+  {
    "entrySlug": "mariusz-max-kolonko",
    "videoId": "ySoTm2tUcZo",
    "episode": {
@@ -67846,174 +68062,6 @@
    "date": "2024-10-09",
    "startSeconds": 828,
    "text": "and Only Marius Max Kolonko to jedna z ikon lekk stronniczych z racji że od paru lat Mieszkam za wielką wodą w dobrze znanym nam wszystkim Dzięki Panu Kolonko mieście postanowiłam podjechać pod historyczny budynek jednej z jego kultowych reklam właśnie pan zobaczy Proszę o film jesteśmy w Bostonie to właśnie tu ma"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "eOZrG0FG19o",
-   "episode": {
-    "videoId": "eOZrG0FG19o",
-    "title": "Ten człowiek zadbał o demografię jak nikt inny",
-    "date": "2025-09-26"
-   },
-   "date": "2025-09-26",
-   "startSeconds": 317,
-   "text": ">> Jean-Claude Van w filmie nie Kudde >> już widzę, że nudne >> nie no tak no tak. >> How to Cheated International Stones Kaming Championship. >> Otóż odbyły się międzynarodowe mistrzostwa w tłumacząc na polski wpuszczaniu kaczek na wodzie. Tak. No tak było. >> I teraz pomyślelibyście, no dobra, to kurczę fajna sprawa, ktoś sobie przyjeżdża i tak dalej. No ale jak się okazuje, nawet na tego typu s"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "pqw5nl1uCIQ",
-   "episode": {
-    "videoId": "pqw5nl1uCIQ",
-    "title": "Jak powstały piramidy?",
-    "date": "2025-10-22"
-   },
-   "date": "2025-10-22",
-   "startSeconds": 477,
-   "text": "jest to jest OG. Piramidy jest the goat. >> Da się dla głazów rzędu 100 ton. Robię to w trzech etapach. Zawsze na saniach i z dźwigniami bez cudu. >> Nie chcę tego czytać. No już widzę, że nudne. Czy ktoś kto się zna na budownictwie mógłby to przeczytać i napisać w komentarzu, czy to ma sens to skamienie wojnł nad koło jest kasanie, droga ślizgowa, ciąg. Czy to czy to ma sens to co on tutaj pisze?"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "_5QIjCvk_Gc",
-   "episode": {
-    "videoId": "_5QIjCvk_Gc",
-    "title": "Kontrowersje wokół Tańca z Gwiazdami",
-    "date": "2025-11-05"
-   },
-   "date": "2025-11-05",
-   "startSeconds": 239,
-   "text": "w jego przypadku się tak nie wydarzyło, że po prostu pracownik powiedział, >> no właśnie jeszcze nie wiadomo. Wiem, że IKEA ma nagranie z monitoringu i po lodzie może nie wiemy co się stało, >> żeby była też sprawiedliwość oddana. On przyjął mandat. >> Uf. >> On przyjął mandat. Dziękujemy. Całe sklep wydał oświadczenie. O poka. >> Już widzę, że nudne. >> Sklep wydał oficjalne oświadczenie informuj"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "ApBtao4ZoCY",
-   "episode": {
-    "videoId": "ApBtao4ZoCY",
-    "title": "Uniwersum Makówka Music ",
-    "date": "2025-11-14"
-   },
-   "date": "2025-11-14",
-   "startSeconds": 470,
-   "text": ">> Czyli to ty pominąłeś tyle maili o makówce. No na szczęście macie mnie, bo to po prostu jest >> to jest nudne. Karol, >> to nie jest nudne. To nie jest nudne. >> Mati dajów, >> daj daj tutaj na krystal tam mnie. Już widzę, że nudne. Makówkę ogląda więcej ludzi niż ciebie. >> Ale to o czym to świadczy? O makówce. że jest interesujące, bo ty powiedziałeś, że jest nudne. Ja mówię, ja nie mówię,"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "lk-DckXE-8Y",
-   "episode": {
-    "videoId": "lk-DckXE-8Y",
-    "title": "Wybieramy sofę do salonu Włodka",
-    "date": "2025-11-19"
-   },
-   "date": "2025-11-19",
-   "startSeconds": 643,
-   "text": ">> Cieszyłem się, cieszyłem się. >> Lubisz chodzić po sklepach? >> Nienawidzę. Jest to dla mnie ciekawe zjawisko, że czułem się tak staro. W sensie jak wszedłem do Mercury Market i pomyślałem: \"Ja pierdzielę, mam wrażenie, że nawet jak będę miał 80 lat, nadal nie będę mógł chodzić, żeby będę się źle czuł. Jakie to jest nudne. Już widzę, że nudne. To jest Mercury Market. To wygląda jak jakaś fabryk"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "M09_1E4yCF4",
-   "episode": {
-    "videoId": "M09_1E4yCF4",
-    "title": "Jak Chiny patrzyły na Karola",
-    "date": "2025-11-24"
-   },
-   "date": "2025-11-24",
-   "startSeconds": 388,
-   "text": "o mruczy. Dobry miść, to wszystko będzie w porządku, moim zdaniem. On się fajnie zaczyna, ale to nie nie spoilujmy to jutro. Początek widziałem >> to jutro. A widzisz. No to kurde >> obejrzałem początek i potem se w głowie pośłem już widzę, że nudne >> czemu? >> No bo już myślę, że to będzie grubsze to samo co w wywiadach z Remiguszem Razem. Jak >> o Jezu, ale ty jesteś. A o czym są z tobą wywiady"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "lxNFos6FrDk",
-   "episode": {
-    "videoId": "lxNFos6FrDk",
-    "title": "Najwyższy JARMARK BOŻONARODZENIOWY w Polsce",
-    "date": "2025-12-23"
-   },
-   "date": "2025-12-23",
-   "startSeconds": 124,
-   "text": "Naprawdę >> już widzę, że nudne. W 2015 pojawiło się coś, co się nazywa MQA. Masters qualified authenticated. Format takiej wysokiej jakości dźwięku. >> Lepszy niż flak. >> Lepszy niż flag. Mhm. >> Coś porównywalnego do tego High Flaka czy tam 192 kHz. >> Świetnie brzmi na słuchawkach dołączają do iPhona. >> Tak. Wymyślili sobie coś takiego, że"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "Iwdp6oXnTxY",
-   "episode": {
-    "videoId": "Iwdp6oXnTxY",
-    "title": "Ostatni odcinek przed fajerwerkami",
-    "date": "2025-12-31"
-   },
-   "date": "2025-12-31",
-   "startSeconds": 325,
-   "text": "John Rubinstein i on był twórcą Karol Palma Prix tego co kiedyś miałem. Już widzę, że nudne. Wow, ale ciekawe. Opowiedz mi więcej. >> Nieważne. >> Proszę się obudzić. No więc byłem ciekaw co to za sklepy ten Sharp Image i okazuje się, że w tym sklepie było mnóstwo rzeczy takiego dziadostwa, które oni sami wykreowywali zapotrzebowanie na"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "rriKOb9T97c",
-   "episode": {
-    "videoId": "rriKOb9T97c",
-    "title": "XDˣᴰ",
-    "date": "2026-01-07"
-   },
-   "date": "2026-01-07",
-   "startSeconds": 28,
-   "text": "Słyszałeś wersję Red? Już widzę, że nudne. >> Tak, nie słyszałem. Dawaj."
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "T4EBNN9gCWg",
-   "episode": {
-    "videoId": "T4EBNN9gCWg",
-    "title": "Odcinamy się od telefonów ",
-    "date": "2026-01-16"
-   },
-   "date": "2026-01-16",
-   "startSeconds": 637,
-   "text": "tempo, bo jest o proś życia. >> Okej, >> więc ten film polecam tak, ten ojciec, matka, syn, córka polecam tak fanom Jarmusa. >> Myślę, że się spodoba, ale >> ale >> może być różnie, >> ale drugi film, na który poszedłem trochę znienacka wpatrując się w słońce. O [ __ ] stary, >> ten brzmi jeszcze nudniej. Już widzę, że"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "7xwmXs-aLZw",
-   "episode": {
-    "videoId": "7xwmXs-aLZw",
-    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
-    "date": "2026-03-04"
-   },
-   "date": "2026-03-04",
-   "startSeconds": 30,
-   "text": ">> Z ciekawostek, Karol, to ci może jakby ja cię wprowadzę trochę w w takie jakby wiesz co się na świecie dzieje. W Blue Cash wypłacisz 4000 zł. Teraz >> już widzę, że nudne. >> Ważne zmiany. >> Nie, to nie >> od 2 marca. Nie, >> bo ja ja realnie czasem jak potrzebuję wybrać pieniądze, siedzę przy tych bankomatach. 800 zł 800 zł, 800 zł, a po co potrzebujesz wypłacić 4000 zł? >> To twoja sprawa,"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "13CVH-Xrl9Q",
-   "episode": {
-    "videoId": "13CVH-Xrl9Q",
-    "title": "Jaki będzie film (albo serial) Lalka?",
-    "date": "2026-09-09"
-   },
-   "date": "2026-09-09",
-   "startSeconds": 26,
-   "text": "Historia Pittsburga jest taka, już widzę, że nudne. To miasto sobie naprawdę świetnie, świetnie radziło, żyło z tego, że produkowali Stal na potrzeby praktycznie całych Stanów i w okolicach 1950 już przestała być tak potrzebna ta Stal. >> Ale oficjalne NFL, >> nie? To nie jest oficjalna podróba, ale to dostałem. Chyba podróba mam nadzieję. A wygląda spoko. >> Czy oni potrafią skończyć jeden wątek?"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "Sa50pPC8Ls4",
-   "episode": {
-    "videoId": "Sa50pPC8Ls4",
-    "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
-    "date": "2026-11-17"
-   },
-   "date": "2026-11-17",
-   "startSeconds": 179,
-   "text": ">> jest ciekawy, >> pomyślałem, widzę, że nudne, >> ale ale teraz jak dobrze >> jest ciekaw jest ciekawe. >> Już widzę, że nudne. >> Otóż Karol Frz Wiśniewski teraz promuje swój najnowszy serial >> na Prime Wideo. >> Na Prime Wideo, gdzie chyba po Stanach Zjednoczonych jeździ ze swoją partnerką oraz ze swoimi dziećmi. Tam podobno jest wielka tajemnica, że oni wcześniej nie ujawniali imienia swojeg"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "Zk9DEsRKZKE",
-   "episode": {
-    "videoId": "Zk9DEsRKZKE",
-    "title": "Poznajcie LEKKOPEDIĘ",
-    "date": "2026-12-02"
-   },
-   "date": "2026-12-02",
-   "startSeconds": 467,
-   "text": ">> Tak >> już widzę, że nudne w sensie nie >> już są film. On właśnie się niby zna. On się zna. >> Nie, nie, >> nie, >> nie. Dajmy, dajmy młodym. Weźmy kogoś świeżego, a nie bierzmy ciągle kogoś, k wszyscy go znają. >> Wiem. Wszyscy go znają i kochają. Nie, nie, ja mówię od razu nie. Właśnie Grand"
   },
   {
    "entrySlug": "podsiadlo-kotarski-podcast",
@@ -71391,6 +71439,114 @@
    "text": "kto ma przejść na przykład blokują technicznie linie że ktoś wysyła smsy i dostaje później zwrot że no twój SMS nie dotarł awaria techniczna Wyślij go jeszcze raz Co tam to mówi wie o czymś mała grupka ludzi ty Illuminati znaczy to wszystko co mówiłeś było bardzo interesujące Wiesz co tak sobie popatrzyłem po po tutaj zgromadzonej publiczności bo zawsze chciałem zobaczyć jak to wygląda kiedy"
   },
   {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "fUPTkHgS4_s",
+   "episode": {
+    "videoId": "fUPTkHgS4_s",
+    "title": "Jak schudnąć bez ćwiczeń?",
+    "date": "2023-10-18"
+   },
+   "date": "2023-10-18",
+   "startSeconds": 395,
+   "text": "Aha że pij w ogóle do picia alkoholu tak tak tak tak tak tak dziękuję i usłyszałem takie takie hasło jakąś taką prawdą życiową prawda prawda w tiktoku Zaklęta duża wielka prawda jest tiktok zaklęte No Pozwól że ci J przybliżę bardzo proszę to był taki pan który też się często na tiktoku pojawiał taki i mówi że że the"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "Wf4KdN5pvn0",
+   "episode": {
+    "videoId": "Wf4KdN5pvn0",
+    "title": "Test jedzenia: owoce morza",
+    "date": "2023-10-25"
+   },
+   "date": "2023-10-25",
+   "startSeconds": 654,
+   "text": "chodziło o Żryj mnie i waż mniej w sensie że unikasz robienia czegoś co wies że powi robić o to chodziło w tej prawdzie No pamiętam że była prawda w tiktoku Zaklęta którą mi od tłumaczyła nie pokazałeś mi jej No bo nie mogłem znaleźć ale była w odcinku Proszę o film przykładowo ludzie często boją się nawet małych zmian i podchodzą do do nich w pierwszej kolejności od strony"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "_EMDZICIJpw",
+   "episode": {
+    "videoId": "_EMDZICIJpw",
+    "title": "Jak zostać dresem?",
+    "date": "2023-10-26"
+   },
+   "date": "2023-10-26",
+   "startSeconds": 395,
+   "text": "to no ale trochę prawdy w tym jest dlatego jest śmieszne bo prawda w tiktoku Zaklęta wczk ostatnio dobry widziałeś film No może być serial Bez"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "5YWQUktNaec",
+   "episode": {
+    "videoId": "5YWQUktNaec",
+    "title": "Już po nas",
+    "date": "2025-06-26"
+   },
+   "date": "2025-06-26",
+   "startSeconds": 934,
+   "text": "znowu prawda w Tiktoku zaklęta, nie, że A1, B2 i tak dalej, ale to dość tak obrazowo pokazuje, nie, że okej, skupiasz się teraz na liczeniu, a teraz na literowaniu alfabetu, nie? No i kurczę, nawet jak sobie zrobimy ten taki eksperyment myślowy, no to faktycznie można poczuć jak mózg się przełącza z jednego na drugie, nie? Tak, tak, tak, tak, tak. No więc na czym jest innym jest multitasking w tak"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "9Bih8aaGBr0",
+   "episode": {
+    "videoId": "9Bih8aaGBr0",
+    "title": "Co daje kreatyna?",
+    "date": "2025-09-16"
+   },
+   "date": "2025-09-16",
+   "startSeconds": 413,
+   "text": ">> To jest niestety wiem, to jest w ogóle Juszczyk. Przecież Piotrek Piotrek Jzczyk. 100% >> 100% ale jestem zwyci. Ale Barcelonka wygrała. Ale Barcelonia nie >> zdecydowanie. >> Pamiętajmy, że jest to prawda w TikToku zaklęta, więc zawsze to trzebać przez pół albo nawet na na na więcej części. >> Nie wycofaj to co powiedziałem."
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "gui8MvQqlAs",
+   "episode": {
+    "videoId": "gui8MvQqlAs",
+    "title": "Dla kogo są nowe okulary Meta?",
+    "date": "2025-09-24"
+   },
+   "date": "2025-09-24",
+   "startSeconds": 726,
+   "text": ">> Ty synek nie wchodźciorsze. Nie najgorsze znaczy nieważne czy były jakiekolwiek rewolucje zządkowe, ale nie było. Najgorsze w tym wszystkim jest to, >> czy byłeś limitless. >> Właśnie ani nic się nie czułem, żeby cokolwiek cokolwiek. A dwa w ogóle nie zmniejszyło to tego uczucia niewyspania. to co miało zrobić jeden first place, czyli prawda w Tiktoku zaklęta nie działa. >> Wiem, że nie działa,"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "2-0MwPBceWQ",
+   "episode": {
+    "videoId": "2-0MwPBceWQ",
+    "title": "Alfa Romeo i BMW to nie wszystko co chcemy",
+    "date": "2025-11-28"
+   },
+   "date": "2025-11-28",
+   "startSeconds": 729,
+   "text": "w wyczekiwaniu. >> Tak. >> Dziękujemy za yyy mediację nad tym, kiedy kolejne wypłaty będą następować. Nie jesteśmy tylko startupem, jesteśmy ruchem. >> Wow. >> Jeżeli to jest prawdziwy mail, wiadomo jak to jest, nie prawda w TikToku zaklęta czy w jakimś innym screenshocie, ale jeżeli to jest prawdziwy mail, myślę, że prawdziwy >> Founder and Chief to napisał. Chciałbym,"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "fowETPG8xi4",
+   "episode": {
+    "videoId": "fowETPG8xi4",
+    "title": "Ile jemy w Wigilię? Liczymy świąteczne kalorie",
+    "date": "2025-12-24"
+   },
+   "date": "2025-12-24",
+   "startSeconds": 714,
+   "text": "które chcą się tak obierać, >> że ta skórka faktycznie odchodzi, ale są takie kuźwa, co mają tyle tego białego w środku. Czy >> prawda w TikToku zaklęta ta była. >> No. >> Czego chciałbyś mi życzyć? >> Wydaje mi się, że chciałabym ci życzyć chyba. To będzie bardzo proste. Chyba po prostu chciałbym ci życzyć spokoju. >> O, to się przyda. A jak to się ma wydarzyć? >> Ja nie spełniam życzeń, ja tylko"
+  },
+  {
+   "entrySlug": "prawda-w-tiktoku-zakleta",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 492,
+   "text": "czymś tam. >> Pamiętajmy, że jest to prawda w TikToku zaklęta, więc zawsze to trzeba dzielić przez pół albo na na na na więcej części. >> To było w zupełnie innej sprawie powiedziane, ale bardzo mądrze i to jest w ogóle dobra rada dla nas wszystkich. Na naprawdę, że w obecnych czasach jest taki problem z AI, że ludzie oddają pracę do pracy AI zrobione, na uczelnię."
+  },
+  {
    "entrySlug": "pachnie-patologia",
    "videoId": "SFJlxlzX0b8",
    "episode": {
@@ -72555,102 +72711,6 @@
    "date": "2024-02-22",
    "startSeconds": 143,
    "text": "bo jest życie ostre jak maczeta. Czyli to jest tylko na potrzeby teledysku tak naprawdę na co dzień nie jeżdżą z maczetami. No tego panu nie powiem. To zależy. No bo jak jadą na robotę stąc na pikupie. A na jaką robotę? Co oni jadą robić? Na budowę czy odrąbać komuś łeb na przykład. No to jest robota nie jak waży to nie jest robota jak każda inna nie to nie jest robota jak każda [odchrząknięcie] i"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "fUPTkHgS4_s",
-   "episode": {
-    "videoId": "fUPTkHgS4_s",
-    "title": "Jak schudnąć bez ćwiczeń?",
-    "date": "2023-10-18"
-   },
-   "date": "2023-10-18",
-   "startSeconds": 395,
-   "text": "Aha że pij w ogóle do picia alkoholu tak tak tak tak tak tak dziękuję i usłyszałem takie takie hasło jakąś taką prawdą życiową prawda prawda w tiktoku Zaklęta duża wielka prawda jest tiktok zaklęte No Pozwól że ci J przybliżę bardzo proszę to był taki pan który też się często na tiktoku pojawiał taki i mówi że że the"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "Wf4KdN5pvn0",
-   "episode": {
-    "videoId": "Wf4KdN5pvn0",
-    "title": "Test jedzenia: owoce morza",
-    "date": "2023-10-25"
-   },
-   "date": "2023-10-25",
-   "startSeconds": 654,
-   "text": "chodziło o Żryj mnie i waż mniej w sensie że unikasz robienia czegoś co wies że powi robić o to chodziło w tej prawdzie No pamiętam że była prawda w tiktoku Zaklęta którą mi od tłumaczyła nie pokazałeś mi jej No bo nie mogłem znaleźć ale była w odcinku Proszę o film przykładowo ludzie często boją się nawet małych zmian i podchodzą do do nich w pierwszej kolejności od strony"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "_EMDZICIJpw",
-   "episode": {
-    "videoId": "_EMDZICIJpw",
-    "title": "Jak zostać dresem?",
-    "date": "2023-10-26"
-   },
-   "date": "2023-10-26",
-   "startSeconds": 395,
-   "text": "to no ale trochę prawdy w tym jest dlatego jest śmieszne bo prawda w tiktoku Zaklęta wczk ostatnio dobry widziałeś film No może być serial Bez"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "5YWQUktNaec",
-   "episode": {
-    "videoId": "5YWQUktNaec",
-    "title": "Już po nas",
-    "date": "2025-06-26"
-   },
-   "date": "2025-06-26",
-   "startSeconds": 934,
-   "text": "znowu prawda w Tiktoku zaklęta, nie, że A1, B2 i tak dalej, ale to dość tak obrazowo pokazuje, nie, że okej, skupiasz się teraz na liczeniu, a teraz na literowaniu alfabetu, nie? No i kurczę, nawet jak sobie zrobimy ten taki eksperyment myślowy, no to faktycznie można poczuć jak mózg się przełącza z jednego na drugie, nie? Tak, tak, tak, tak, tak. No więc na czym jest innym jest multitasking w tak"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "9Bih8aaGBr0",
-   "episode": {
-    "videoId": "9Bih8aaGBr0",
-    "title": "Co daje kreatyna?",
-    "date": "2025-09-16"
-   },
-   "date": "2025-09-16",
-   "startSeconds": 413,
-   "text": ">> To jest niestety wiem, to jest w ogóle Juszczyk. Przecież Piotrek Piotrek Jzczyk. 100% >> 100% ale jestem zwyci. Ale Barcelonka wygrała. Ale Barcelonia nie >> zdecydowanie. >> Pamiętajmy, że jest to prawda w TikToku zaklęta, więc zawsze to trzebać przez pół albo nawet na na na więcej części. >> Nie wycofaj to co powiedziałem."
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "gui8MvQqlAs",
-   "episode": {
-    "videoId": "gui8MvQqlAs",
-    "title": "Dla kogo są nowe okulary Meta?",
-    "date": "2025-09-24"
-   },
-   "date": "2025-09-24",
-   "startSeconds": 726,
-   "text": ">> Ty synek nie wchodźciorsze. Nie najgorsze znaczy nieważne czy były jakiekolwiek rewolucje zządkowe, ale nie było. Najgorsze w tym wszystkim jest to, >> czy byłeś limitless. >> Właśnie ani nic się nie czułem, żeby cokolwiek cokolwiek. A dwa w ogóle nie zmniejszyło to tego uczucia niewyspania. to co miało zrobić jeden first place, czyli prawda w Tiktoku zaklęta nie działa. >> Wiem, że nie działa,"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "2-0MwPBceWQ",
-   "episode": {
-    "videoId": "2-0MwPBceWQ",
-    "title": "Alfa Romeo i BMW to nie wszystko co chcemy",
-    "date": "2025-11-28"
-   },
-   "date": "2025-11-28",
-   "startSeconds": 729,
-   "text": "w wyczekiwaniu. >> Tak. >> Dziękujemy za yyy mediację nad tym, kiedy kolejne wypłaty będą następować. Nie jesteśmy tylko startupem, jesteśmy ruchem. >> Wow. >> Jeżeli to jest prawdziwy mail, wiadomo jak to jest, nie prawda w TikToku zaklęta czy w jakimś innym screenshocie, ale jeżeli to jest prawdziwy mail, myślę, że prawdziwy >> Founder and Chief to napisał. Chciałbym,"
-  },
-  {
-   "entrySlug": "prawda-w-tiktoku-zakleta",
-   "videoId": "fowETPG8xi4",
-   "episode": {
-    "videoId": "fowETPG8xi4",
-    "title": "Ile jemy w Wigilię? Liczymy świąteczne kalorie",
-    "date": "2025-12-24"
-   },
-   "date": "2025-12-24",
-   "startSeconds": 714,
-   "text": "które chcą się tak obierać, >> że ta skórka faktycznie odchodzi, ale są takie kuźwa, co mają tyle tego białego w środku. Czy >> prawda w TikToku zaklęta ta była. >> No. >> Czego chciałbyś mi życzyć? >> Wydaje mi się, że chciałabym ci życzyć chyba. To będzie bardzo proste. Chyba po prostu chciałbym ci życzyć spokoju. >> O, to się przyda. A jak to się ma wydarzyć? >> Ja nie spełniam życzeń, ja tylko"
   },
   {
    "entrySlug": "ksiezna-angelika",
