@@ -1,4 +1,5 @@
 import { Stack, useLocalSearchParams } from "expo-router";
+import { useHeaderHeight } from "expo-router/react-navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FlatList, Share, StyleSheet, View } from "react-native";
 import { ChlopaNieMa } from "@/components/ChlopaNieMa";
@@ -95,6 +96,7 @@ function EmptyView({ view, loading }: { view: EpisodeView; loading: boolean }) {
 
 function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topics: Topic[]; startSeconds: number | null }) {
   const colors = useColors();
+  const headerHeight = useHeaderHeight();
   const { webViewRef, currentTime, setCurrentTime, seek } = usePlayer(startSeconds);
   const [view, setView] = useState<EpisodeView>("topics");
   const [transcriptOpened, setTranscriptOpened] = useState(false);
@@ -138,7 +140,7 @@ function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topi
   };
 
   return (
-    <View style={[styles.screen, { backgroundColor: colors.bg }]}>
+    <View style={[styles.screen, { backgroundColor: colors.bg, paddingTop: headerHeight }]}>
       <ShareButton videoId={episode.videoId} seconds={currentTime} />
       <Player
         videoId={episode.videoId}

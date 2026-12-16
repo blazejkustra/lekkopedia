@@ -91,7 +91,7 @@ export function Player({ videoId, startSeconds, currentTime, webViewRef, onTime 
 function PlayerFallback({ videoId, seconds }: { videoId: string; seconds: number }) {
   return (
     <Pressable
-      style={styles.frame}
+      style={[styles.frame, styles.centered]}
       onPress={() => openYouTube(videoId, seconds)}
       accessibilityRole="button"
       accessibilityLabel="Odtwórz w YouTube"
@@ -105,8 +105,9 @@ function PlayerFallback({ videoId, seconds }: { videoId: string; seconds: number
 }
 
 const styles = StyleSheet.create({
-  frame: { width: "100%", aspectRatio: 16 / 9, backgroundColor: "#000", alignItems: "center", justifyContent: "center" },
-  webView: { flex: 1, width: "100%", backgroundColor: "#000" },
+  frame: { width: "100%", aspectRatio: 16 / 9, backgroundColor: "#000" },
+  centered: { alignItems: "center", justifyContent: "center" },
+  webView: { flex: 1, backgroundColor: "#000" },
   playOverlay: {
     width: 64,
     height: 64,
