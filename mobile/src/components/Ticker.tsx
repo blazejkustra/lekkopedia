@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Pressable, StyleSheet, View } from "react-native";
-import Animated, { cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming } from "react-native-reanimated";
+import { Animated, Easing, Pressable, StyleSheet, View } from "react-native";
 import { useQuoteSample } from "@/data/content";
 import { useNav } from "@/lib/nav";
 import { querySeed } from "@/lib/random";
@@ -21,24 +20,26 @@ export function Ticker() {
   const seed = useMemo(() => querySeed(daySeed()), []);
   const quotes = useQuoteSample(QUOTE_COUNT, seed, true);
   const [trackWidth, setTrackWidth] = useState(0);
-  const offset = useSharedValue(0);
+  const [offset] = useState(() => new Animated.Value(0));
   useEffect(() => {
     if (trackWidth === 0) {
       return;
     }
     const loopWidth = trackWidth / 2;
-    offset.value = 0;
-    offset.value = withRepeat(withTiming(-loopWidth, { duration: (loopWidth / PIXELS_PER_SECOND) * 1000, easing: Easing.linear }), -1);
-    return () => cancelAnimation(offset);
+    offset.setValue(0);
+    const marquee = Animated.loop(
+      Animated.timing(offset, { toValue: -loopWidth, duration: (loopWidth / PIXELS_PER_SECOND) * 1000, easing: Easing.linear, useNativeDriver: true }),
+    );
+    marquee.start();
+    return () => marquee.stop();
   }, [trackWidth, offset]);
-  const trackStyle = useAnimatedStyle(() => ({ transform: [{ translateX: offset.value }] }));
   if (!quotes || quotes.length === 0) {
     return <View style={[styles.ticker, { backgroundColor: colors.panel, borderColor: colors.line }]} />;
   }
   const loop = [...quotes, ...quotes];
   return (
     <View style={[styles.ticker, { backgroundColor: colors.panel, borderColor: colors.line }]} accessibilityLabel="Cytaty z odcinków">
-      <Animated.View style={[styles.track, trackStyle]} onLayout={(event) => setTrackWidth(event.nativeEvent.layout.width)}>
+      <Animated.View style={[styles.track, { transform: [{ translateX: offset }] }]} onLayout={(event) => setTrackWidth(event.nativeEvent.layout.width)}>
         {loop.map((quote, index) => (
           <Pressable key={`${quote._id}-${index}`} onPress={() => nav.episode(quote.episode.videoId, quote.startSeconds)}>
             <Text size={13} tone="soft" numberOfLines={1}>
