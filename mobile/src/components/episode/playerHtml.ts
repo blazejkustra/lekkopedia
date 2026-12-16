@@ -8,7 +8,7 @@ export type PlayerMessage =
   | { type: "error"; code: number };
 
 export function seekScript(seconds: number) {
-  return `window.seekAndPlay(${Math.floor(seconds)}); true;`;
+  return `if (window.seekAndPlay) { window.seekAndPlay(${Math.floor(seconds)}); } true;`;
 }
 
 export function playerHtml(videoId: string, startSeconds: number) {
