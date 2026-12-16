@@ -32,6 +32,7 @@ function Tabs() {
       minimizeBehavior="onScrollDown"
       backgroundColor={Platform.OS === "android" ? colors.panel : undefined}
       indicatorColor={Platform.OS === "android" ? colors.markBg : undefined}
+      iconColor={Platform.OS === "android" ? { selected: colors.markInk } : undefined}
     >
       <NativeTabs.Trigger name="(home)">
         <NativeTabs.Trigger.Label>Start</NativeTabs.Trigger.Label>
