@@ -1,10 +1,11 @@
+import { GameTeasers, useTeaserSeed } from "@/components/GameTeasers";
 import { Screen } from "@/components/Screen";
-import { Text } from "@/components/Text";
 
-export default function Placeholder() {
+export default function Games() {
+  const { seed, reseed } = useTeaserSeed();
   return (
-    <Screen>
-      <Text tone="dim">Zagraj: wkrótce</Text>
+    <Screen onRefresh={reseed}>
+      <GameTeasers seed={seed} />
     </Screen>
   );
 }
