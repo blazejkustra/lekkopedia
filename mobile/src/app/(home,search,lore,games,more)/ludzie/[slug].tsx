@@ -81,7 +81,7 @@ export default function PersonScreen() {
           </View>
         )}
         ListHeaderComponent={record ? <PersonHeader person={record.person} shownCount={record.appearances.length} /> : <Loading />}
-        stickySectionHeadersEnabled
+        stickySectionHeadersEnabled={false}
         contentInsetAdjustmentBehavior="automatic"
         style={{ backgroundColor: colors.bg }}
         contentContainerStyle={styles.content}
