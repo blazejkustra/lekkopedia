@@ -1,14 +1,211 @@
-import { useLocalSearchParams } from "expo-router";
-import { Screen } from "@/components/Screen";
+import { Stack, useLocalSearchParams } from "expo-router";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { FlatList, Share, StyleSheet, View } from "react-native";
+import { ChlopaNieMa } from "@/components/ChlopaNieMa";
+import { EpisodeIntro } from "@/components/episode/EpisodeIntro";
+import { Player, usePlayer } from "@/components/episode/Player";
+import { QuoteRow, SegmentRow, TopicRow, type Quote } from "@/components/episode/Rows";
+import type { EpisodeView } from "@/components/episode/ViewSwitch";
+import { Loading } from "@/components/Screen";
 import { Text } from "@/components/Text";
+import { activeIndex, useEpisode, useFullTranscript, type Episode, type Segment, type Topic } from "@/data/archive";
+import { siteEpisodeUrl } from "@/lib/site";
+import { gutter, useColors } from "@/theme";
 
-export default function EpisodePlaceholder() {
-  const { id, t } = useLocalSearchParams<{ id: string; t?: string }>();
+type Row =
+  | { kind: "topic"; key: string; topic: Topic; index: number }
+  | { kind: "quote"; key: string; quote: Quote }
+  | { kind: "segment"; key: string; segment: Segment; index: number };
+
+const SCROLL_POSITION = 0.25;
+
+function parseSeconds(value: string | undefined) {
+  const seconds = Number(value);
+  return value && Number.isFinite(seconds) && seconds >= 0 ? Math.floor(seconds) : null;
+}
+
+function buildRows(view: EpisodeView, topics: Topic[], quotes: Quote[], segments: Segment[]): Row[] {
+  if (view === "topics") {
+    return topics.map((topic, index) => ({ kind: "topic", key: topic._id, topic, index }));
+  }
+  if (view === "quotes") {
+    return quotes.map((quote, index) => ({ kind: "quote", key: `${quote.startSeconds}-${index}`, quote }));
+  }
+  return segments.map((segment, index) => ({ kind: "segment", key: segment._id, segment, index }));
+}
+
+function useScrollToRow(listRef: React.RefObject<FlatList<Row> | null>) {
+  const scrollTo = useCallback(
+    (index: number) => {
+      if (index >= 0) {
+        listRef.current?.scrollToIndex({ index, viewPosition: SCROLL_POSITION, animated: true });
+      }
+    },
+    [listRef],
+  );
+  const onScrollToIndexFailed = useCallback(
+    ({ index, averageItemLength }: { index: number; averageItemLength: number }) => {
+      listRef.current?.scrollToOffset({ offset: index * averageItemLength, animated: false });
+      setTimeout(() => scrollTo(index), 100);
+    },
+    [listRef, scrollTo],
+  );
+  return { scrollTo, onScrollToIndexFailed };
+}
+
+function useSeekOnParamChange(seconds: number | null, seek: (seconds: number) => void) {
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    if (seconds !== null) {
+      seek(seconds);
+    }
+  }, [seconds, seek]);
+}
+
+function ShareButton({ videoId, seconds }: { videoId: string; seconds: number | null }) {
+  const share = () => Share.share({ url: siteEpisodeUrl(videoId, seconds) });
   return (
-    <Screen>
-      <Text tone="dim">
-        Odcinek {id} {t ? `od ${t} s` : ""}
-      </Text>
-    </Screen>
+    <Stack.Toolbar placement="right">
+      <Stack.Toolbar.Button icon="square.and.arrow.up" accessibilityLabel="Udostępnij" onPress={share} />
+    </Stack.Toolbar>
   );
 }
+
+function EmptyView({ view, loading }: { view: EpisodeView; loading: boolean }) {
+  if (loading) {
+    return <Loading />;
+  }
+  if (view === "transcript") {
+    return (
+      <View style={styles.empty}>
+        <ChlopaNieMa title="Transkrypcji nie ma." />
+      </View>
+    );
+  }
+  return (
+    <Text tone="dim" style={styles.emptyText}>
+      {view === "quotes" ? "W tym odcinku nie ma zapisanych cytatów." : "Ten odcinek nie ma jeszcze tematów."}
+    </Text>
+  );
+}
+
+function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topics: Topic[]; startSeconds: number | null }) {
+  const colors = useColors();
+  const { webViewRef, currentTime, setCurrentTime, seek } = usePlayer(startSeconds);
+  const [view, setView] = useState<EpisodeView>("topics");
+  const [transcriptOpened, setTranscriptOpened] = useState(false);
+  const [follow, setFollow] = useState(true);
+  const { segments, loading } = useFullTranscript(transcriptOpened ? episode._id : null);
+  const listRef = useRef<FlatList<Row>>(null);
+  const { scrollTo, onScrollToIndexFailed } = useScrollToRow(listRef);
+  useSeekOnParamChange(startSeconds, seek);
+
+  const selectView = (next: EpisodeView) => {
+    setView(next);
+    if (next === "transcript") {
+      setTranscriptOpened(true);
+    }
+  };
+
+  const activeTopic = activeIndex(topics, currentTime);
+  const activeSegment = activeIndex(segments, currentTime);
+  const rows = useMemo(() => buildRows(view, topics, episode.quotes, segments), [view, topics, episode.quotes, segments]);
+
+  const initialTopic = useRef(startSeconds === null ? -1 : activeIndex(topics, startSeconds));
+  useEffect(() => {
+    const timer = setTimeout(() => scrollTo(initialTopic.current), 400);
+    return () => clearTimeout(timer);
+  }, [scrollTo]);
+
+  useEffect(() => {
+    if (view === "transcript" && follow) {
+      scrollTo(activeSegment);
+    }
+  }, [view, follow, activeSegment, scrollTo]);
+
+  const renderItem = ({ item }: { item: Row }) => {
+    if (item.kind === "topic") {
+      return <TopicRow topic={item.topic} active={item.index === activeTopic} onSeek={seek} />;
+    }
+    if (item.kind === "quote") {
+      return <QuoteRow quote={item.quote} onSeek={seek} />;
+    }
+    return <SegmentRow segment={item.segment} active={item.index === activeSegment} onSeek={seek} />;
+  };
+
+  return (
+    <View style={[styles.screen, { backgroundColor: colors.bg }]}>
+      <ShareButton videoId={episode.videoId} seconds={currentTime} />
+      <Player
+        videoId={episode.videoId}
+        startSeconds={startSeconds}
+        currentTime={currentTime}
+        webViewRef={webViewRef}
+        onTime={setCurrentTime}
+      />
+      <FlatList
+        ref={listRef}
+        data={rows}
+        keyExtractor={(row) => row.key}
+        renderItem={renderItem}
+        extraData={view === "transcript" ? activeSegment : activeTopic}
+        initialNumToRender={Math.max(20, topics.length)}
+        windowSize={11}
+        onScrollToIndexFailed={onScrollToIndexFailed}
+        ListHeaderComponent={
+          <EpisodeIntro
+            episode={episode}
+            topics={topics}
+            activeTopic={activeTopic}
+            currentTime={currentTime}
+            view={view}
+            onViewChange={selectView}
+            follow={follow}
+            onFollowChange={setFollow}
+            onSeek={seek}
+          />
+        }
+        ListEmptyComponent={<EmptyView view={view} loading={view === "transcript" && loading} />}
+        contentContainerStyle={styles.listContent}
+        contentInsetAdjustmentBehavior="automatic"
+      />
+    </View>
+  );
+}
+
+export default function EpisodeScreen() {
+  const { id, t } = useLocalSearchParams<{ id: string; t?: string }>();
+  const data = useEpisode(id ?? null);
+  const colors = useColors();
+  const startSeconds = parseSeconds(t);
+  return (
+    <>
+      <Stack.Screen options={{ title: "Odcinek" }} />
+      {data === undefined && (
+        <View style={[styles.screen, { backgroundColor: colors.bg }]}>
+          <Loading />
+        </View>
+      )}
+      {data === null && (
+        <View style={[styles.screen, styles.notFound, { backgroundColor: colors.bg }]}>
+          <ChlopaNieMa title="Odcinka nie ma.">
+            <Text tone="soft">Tego odcinka nie ma w archiwum. Może link jest ucięty.</Text>
+          </ChlopaNieMa>
+        </View>
+      )}
+      {data && <EpisodeBody key={data.episode.videoId} episode={data.episode} topics={data.topics} startSeconds={startSeconds} />}
+    </>
+  );
+}
+
+const styles = StyleSheet.create({
+  screen: { flex: 1 },
+  notFound: { paddingHorizontal: gutter, paddingTop: 16 },
+  listContent: { paddingBottom: 48 },
+  empty: { paddingHorizontal: gutter },
+  emptyText: { paddingHorizontal: gutter, paddingVertical: 16 },
+});
