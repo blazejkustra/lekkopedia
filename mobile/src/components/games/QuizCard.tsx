@@ -72,7 +72,7 @@ function OptionButton({ option, chosen, onChoose }: OptionButtonProps) {
     >
       {option.thumb && <Thumb videoId={option.thumb.videoId} title={option.thumb.title} />}
       <View style={styles.optionBody}>
-        <Text size={option.thumb ? 14 : 16} weight={marked ? "semibold" : "regular"} style={styles.optionLabel} numberOfLines={option.thumb ? 3 : undefined}>
+        <Text size={option.thumb ? 14 : 16} weight={marked ? "semibold" : "regular"} style={styles.optionLabel}>
           {option.label}
         </Text>
         <RevealMark reveal={reveal} />
