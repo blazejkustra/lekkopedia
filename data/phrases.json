@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2258,
-  "episodeCount": 2026,
+  "count": 2259,
+  "episodeCount": 2027,
   "byYear": [
    {
     "year": 2011,
@@ -51,7 +51,7 @@
    },
    {
     "year": 2026,
-    "count": 199
+    "count": 200
    }
   ],
   "rank": 1
@@ -581,6 +581,23 @@
   "rank": 21
  },
  {
+  "slug": "juz-widze-ze-nudne",
+  "phrase": "Już widzę, że nudne",
+  "count": 16,
+  "episodeCount": 16,
+  "byYear": [
+   {
+    "year": 2025,
+    "count": 8
+   },
+   {
+    "year": 2026,
+    "count": 8
+   }
+  ],
+  "rank": 22
+ },
+ {
   "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
   "phrase": "jeden rabin powie tak",
   "count": 16,
@@ -607,7 +624,7 @@
     "count": 3
    }
   ],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "gaz-gaz-gaz",
@@ -632,7 +649,7 @@
     "count": 3
    }
   ],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "wroclaw-nie-jest-czescia-polski",
@@ -665,7 +682,7 @@
     "count": 4
    }
   ],
-  "rank": 24
+  "rank": 25
  },
  {
   "slug": "wizja-komunizmu",
@@ -684,23 +701,6 @@
    {
     "year": 2026,
     "count": 3
-   }
-  ],
-  "rank": 25
- },
- {
-  "slug": "juz-widze-ze-nudne",
-  "phrase": "Już widzę, że nudne",
-  "count": 15,
-  "episodeCount": 15,
-  "byYear": [
-   {
-    "year": 2025,
-    "count": 8
-   },
-   {
-    "year": 2026,
-    "count": 7
    }
   ],
   "rank": 26

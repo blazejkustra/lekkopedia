@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2258,
-   "episodeCount": 2026,
+   "count": 2259,
+   "episodeCount": 2027,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,11 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "w4tD_lWTSaY",
-     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
-     "date": "2026-12-15"
+     "videoId": "ssnDr35iEQE",
+     "title": "Czego szukaliśmy w 2026 roku?",
+     "date": "2026-12-16"
     },
-    "startSeconds": 1205
+    "startSeconds": 885
    },
    "recentCount": 198,
    "homeRank": 1
@@ -148,7 +148,7 @@
     "startSeconds": 7
    },
    "recentCount": 4,
-   "homeRank": 17
+   "homeRank": 18
   },
   {
    "slug": "lapka-w-gore",
@@ -332,7 +332,7 @@
     "startSeconds": 809
    },
    "recentCount": 3,
-   "homeRank": 36
+   "homeRank": 35
   },
   {
    "slug": "dzien-dobry-tvn",
@@ -406,7 +406,7 @@
     "startSeconds": 361
    },
    "recentCount": 6,
-   "homeRank": 19
+   "homeRank": 20
   },
   {
    "slug": "rafal-trzaskowski",
@@ -791,7 +791,7 @@
     "startSeconds": 118
    },
    "recentCount": 6,
-   "homeRank": 20
+   "homeRank": 21
   },
   {
    "slug": "zgadzam-sie-z-przedmowca",
@@ -1066,7 +1066,7 @@
     "startSeconds": 256
    },
    "recentCount": 8,
-   "homeRank": 18
+   "homeRank": 19
   },
   {
    "slug": "zenada-na-maksa",
@@ -1581,8 +1581,8 @@
     },
     "startSeconds": 581
    },
-   "recentCount": 4,
-   "homeRank": 35
+   "recentCount": 3,
+   "homeRank": 38
   },
   {
    "slug": "szkoda-strzepic-ryja",
@@ -1931,6 +1931,40 @@
    "homeRank": 97
   },
   {
+   "slug": "juz-widze-ze-nudne",
+   "name": "Już widzę, że nudne",
+   "aliases": [
+    "już widzę, że nudne",
+    "widzę, że nudne",
+    "już widzę że nudne"
+   ],
+   "kind": "joke",
+   "description": "Ironiczny komentarz po zapowiedzi tematu, przewidujący, że będzie nudny, często zanim okaże się inaczej. W 2026 padł też w wersji „pomyślałem, widzę, że nudne, ale teraz jest ciekawe”.",
+   "origin": "nie wiadomo",
+   "tier": 4,
+   "count": 16,
+   "episodeCount": 16,
+   "rank": 56,
+   "first": {
+    "episode": {
+     "videoId": "eOZrG0FG19o",
+     "title": "Ten człowiek zadbał o demografię jak nikt inny",
+     "date": "2025-09-26"
+    },
+    "startSeconds": 317
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "ssnDr35iEQE",
+     "title": "Czego szukaliśmy w 2026 roku?",
+     "date": "2026-12-16"
+    },
+    "startSeconds": 442
+   },
+   "recentCount": 10,
+   "homeRank": 17
+  },
+  {
    "slug": "wieliczka",
    "name": "Wieliczka",
    "aliases": [
@@ -1945,7 +1979,7 @@
    "tier": 3,
    "count": 92,
    "episodeCount": 15,
-   "rank": 56,
+   "rank": 57,
    "first": {
     "episode": {
      "videoId": "dh-lMpYAFAc",
@@ -1980,7 +2014,7 @@
    "tier": 3,
    "count": 42,
    "episodeCount": 15,
-   "rank": 57,
+   "rank": 58,
    "first": {
     "episode": {
      "videoId": "MfndUoOA9Pk",
@@ -2016,7 +2050,7 @@
    "tier": 3,
    "count": 25,
    "episodeCount": 15,
-   "rank": 58,
+   "rank": 59,
    "first": {
     "episode": {
      "videoId": "vHKK2v_mqmY",
@@ -2050,7 +2084,7 @@
    "tier": 3,
    "count": 16,
    "episodeCount": 15,
-   "rank": 59,
+   "rank": 60,
    "first": {
     "episode": {
      "videoId": "v4T-BVBXVbU",
@@ -2070,40 +2104,6 @@
    },
    "recentCount": 4,
    "homeRank": 42
-  },
-  {
-   "slug": "juz-widze-ze-nudne",
-   "name": "Już widzę, że nudne",
-   "aliases": [
-    "już widzę, że nudne",
-    "widzę, że nudne",
-    "już widzę że nudne"
-   ],
-   "kind": "joke",
-   "description": "Ironiczny komentarz po zapowiedzi tematu, przewidujący, że będzie nudny, często zanim okaże się inaczej. W 2026 padł też w wersji „pomyślałem, widzę, że nudne, ale teraz jest ciekawe”.",
-   "origin": "nie wiadomo",
-   "tier": 3,
-   "count": 15,
-   "episodeCount": 15,
-   "rank": 60,
-   "first": {
-    "episode": {
-     "videoId": "eOZrG0FG19o",
-     "title": "Ten człowiek zadbał o demografię jak nikt inny",
-     "date": "2025-09-26"
-    },
-    "startSeconds": 317
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "w4tD_lWTSaY",
-     "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
-     "date": "2026-12-15"
-    },
-    "startSeconds": 31
-   },
-   "recentCount": 9,
-   "homeRank": 21
   },
   {
    "slug": "mariusz-max-kolonko",
@@ -3056,7 +3056,7 @@
     "startSeconds": 419
    },
    "recentCount": 8,
-   "homeRank": 37
+   "homeRank": 36
   },
   {
    "slug": "robert-pasut",
@@ -3295,7 +3295,7 @@
     "startSeconds": 628
    },
    "recentCount": 8,
-   "homeRank": 38
+   "homeRank": 37
   },
   {
    "slug": "hrabia-potocki",
@@ -40675,6 +40675,18 @@
    "text": "ryja. >> A wy co myślicie o tej całej sprawie? Dajcie znać w komentarzach i napiszcie do nas maila na zapytajlekkostronniczych@gmail.com, a my go za tydzień, jak jest taka szansa, przeczytamy. >> A jak, oczywiście, jestem bardzo otwarty. Dziękujemy wam bardzo pięknie. Trzymajcie się moi drodzy i bądźcie lekko. [kaszel] >> O co tu masz?"
   },
   {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "ssnDr35iEQE",
+   "episode": {
+    "videoId": "ssnDr35iEQE",
+    "title": "Czego szukaliśmy w 2026 roku?",
+    "date": "2026-12-16"
+   },
+   "date": "2026-12-16",
+   "startSeconds": 885,
+   "text": "jaj, >> da. Spaliłby się. Doszłoby do zwarcia, >> ale potem jednak jednak więcej czasu nie dawali. Doszłoby do zwarcia. Dobrze, kłaniamy się wam nisko. Bardzo dziękujemy za ten odcinek. Trzymajcie się i bądźcie lekko >> stronniczy. >> Do widzeniaara."
+  },
+  {
    "entrySlug": "pani-kasia",
    "videoId": "J34kjeeZDWQ",
    "episode": {
@@ -66947,6 +66959,198 @@
    "text": "TV Włodzisław i wstawki w stylu telewizji"
   },
   {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "eOZrG0FG19o",
+   "episode": {
+    "videoId": "eOZrG0FG19o",
+    "title": "Ten człowiek zadbał o demografię jak nikt inny",
+    "date": "2025-09-26"
+   },
+   "date": "2025-09-26",
+   "startSeconds": 317,
+   "text": ">> Jean-Claude Van w filmie nie Kudde >> już widzę, że nudne >> nie no tak no tak. >> How to Cheated International Stones Kaming Championship. >> Otóż odbyły się międzynarodowe mistrzostwa w tłumacząc na polski wpuszczaniu kaczek na wodzie. Tak. No tak było. >> I teraz pomyślelibyście, no dobra, to kurczę fajna sprawa, ktoś sobie przyjeżdża i tak dalej. No ale jak się okazuje, nawet na tego typu s"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "pqw5nl1uCIQ",
+   "episode": {
+    "videoId": "pqw5nl1uCIQ",
+    "title": "Jak powstały piramidy?",
+    "date": "2025-10-22"
+   },
+   "date": "2025-10-22",
+   "startSeconds": 477,
+   "text": "jest to jest OG. Piramidy jest the goat. >> Da się dla głazów rzędu 100 ton. Robię to w trzech etapach. Zawsze na saniach i z dźwigniami bez cudu. >> Nie chcę tego czytać. No już widzę, że nudne. Czy ktoś kto się zna na budownictwie mógłby to przeczytać i napisać w komentarzu, czy to ma sens to skamienie wojnł nad koło jest kasanie, droga ślizgowa, ciąg. Czy to czy to ma sens to co on tutaj pisze?"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "_5QIjCvk_Gc",
+   "episode": {
+    "videoId": "_5QIjCvk_Gc",
+    "title": "Kontrowersje wokół Tańca z Gwiazdami",
+    "date": "2025-11-05"
+   },
+   "date": "2025-11-05",
+   "startSeconds": 239,
+   "text": "w jego przypadku się tak nie wydarzyło, że po prostu pracownik powiedział, >> no właśnie jeszcze nie wiadomo. Wiem, że IKEA ma nagranie z monitoringu i po lodzie może nie wiemy co się stało, >> żeby była też sprawiedliwość oddana. On przyjął mandat. >> Uf. >> On przyjął mandat. Dziękujemy. Całe sklep wydał oświadczenie. O poka. >> Już widzę, że nudne. >> Sklep wydał oficjalne oświadczenie informuj"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "ApBtao4ZoCY",
+   "episode": {
+    "videoId": "ApBtao4ZoCY",
+    "title": "Uniwersum Makówka Music ",
+    "date": "2025-11-14"
+   },
+   "date": "2025-11-14",
+   "startSeconds": 470,
+   "text": ">> Czyli to ty pominąłeś tyle maili o makówce. No na szczęście macie mnie, bo to po prostu jest >> to jest nudne. Karol, >> to nie jest nudne. To nie jest nudne. >> Mati dajów, >> daj daj tutaj na krystal tam mnie. Już widzę, że nudne. Makówkę ogląda więcej ludzi niż ciebie. >> Ale to o czym to świadczy? O makówce. że jest interesujące, bo ty powiedziałeś, że jest nudne. Ja mówię, ja nie mówię,"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "lk-DckXE-8Y",
+   "episode": {
+    "videoId": "lk-DckXE-8Y",
+    "title": "Wybieramy sofę do salonu Włodka",
+    "date": "2025-11-19"
+   },
+   "date": "2025-11-19",
+   "startSeconds": 643,
+   "text": ">> Cieszyłem się, cieszyłem się. >> Lubisz chodzić po sklepach? >> Nienawidzę. Jest to dla mnie ciekawe zjawisko, że czułem się tak staro. W sensie jak wszedłem do Mercury Market i pomyślałem: \"Ja pierdzielę, mam wrażenie, że nawet jak będę miał 80 lat, nadal nie będę mógł chodzić, żeby będę się źle czuł. Jakie to jest nudne. Już widzę, że nudne. To jest Mercury Market. To wygląda jak jakaś fabryk"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "M09_1E4yCF4",
+   "episode": {
+    "videoId": "M09_1E4yCF4",
+    "title": "Jak Chiny patrzyły na Karola",
+    "date": "2025-11-24"
+   },
+   "date": "2025-11-24",
+   "startSeconds": 388,
+   "text": "o mruczy. Dobry miść, to wszystko będzie w porządku, moim zdaniem. On się fajnie zaczyna, ale to nie nie spoilujmy to jutro. Początek widziałem >> to jutro. A widzisz. No to kurde >> obejrzałem początek i potem se w głowie pośłem już widzę, że nudne >> czemu? >> No bo już myślę, że to będzie grubsze to samo co w wywiadach z Remiguszem Razem. Jak >> o Jezu, ale ty jesteś. A o czym są z tobą wywiady"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "lxNFos6FrDk",
+   "episode": {
+    "videoId": "lxNFos6FrDk",
+    "title": "Najwyższy JARMARK BOŻONARODZENIOWY w Polsce",
+    "date": "2025-12-23"
+   },
+   "date": "2025-12-23",
+   "startSeconds": 124,
+   "text": "Naprawdę >> już widzę, że nudne. W 2015 pojawiło się coś, co się nazywa MQA. Masters qualified authenticated. Format takiej wysokiej jakości dźwięku. >> Lepszy niż flak. >> Lepszy niż flag. Mhm. >> Coś porównywalnego do tego High Flaka czy tam 192 kHz. >> Świetnie brzmi na słuchawkach dołączają do iPhona. >> Tak. Wymyślili sobie coś takiego, że"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "Iwdp6oXnTxY",
+   "episode": {
+    "videoId": "Iwdp6oXnTxY",
+    "title": "Ostatni odcinek przed fajerwerkami",
+    "date": "2025-12-31"
+   },
+   "date": "2025-12-31",
+   "startSeconds": 325,
+   "text": "John Rubinstein i on był twórcą Karol Palma Prix tego co kiedyś miałem. Już widzę, że nudne. Wow, ale ciekawe. Opowiedz mi więcej. >> Nieważne. >> Proszę się obudzić. No więc byłem ciekaw co to za sklepy ten Sharp Image i okazuje się, że w tym sklepie było mnóstwo rzeczy takiego dziadostwa, które oni sami wykreowywali zapotrzebowanie na"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "rriKOb9T97c",
+   "episode": {
+    "videoId": "rriKOb9T97c",
+    "title": "XDˣᴰ",
+    "date": "2026-01-07"
+   },
+   "date": "2026-01-07",
+   "startSeconds": 28,
+   "text": "Słyszałeś wersję Red? Już widzę, że nudne. >> Tak, nie słyszałem. Dawaj."
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "T4EBNN9gCWg",
+   "episode": {
+    "videoId": "T4EBNN9gCWg",
+    "title": "Odcinamy się od telefonów ",
+    "date": "2026-01-16"
+   },
+   "date": "2026-01-16",
+   "startSeconds": 637,
+   "text": "tempo, bo jest o proś życia. >> Okej, >> więc ten film polecam tak, ten ojciec, matka, syn, córka polecam tak fanom Jarmusa. >> Myślę, że się spodoba, ale >> ale >> może być różnie, >> ale drugi film, na który poszedłem trochę znienacka wpatrując się w słońce. O [ __ ] stary, >> ten brzmi jeszcze nudniej. Już widzę, że"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "7xwmXs-aLZw",
+   "episode": {
+    "videoId": "7xwmXs-aLZw",
+    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
+    "date": "2026-03-04"
+   },
+   "date": "2026-03-04",
+   "startSeconds": 30,
+   "text": ">> Z ciekawostek, Karol, to ci może jakby ja cię wprowadzę trochę w w takie jakby wiesz co się na świecie dzieje. W Blue Cash wypłacisz 4000 zł. Teraz >> już widzę, że nudne. >> Ważne zmiany. >> Nie, to nie >> od 2 marca. Nie, >> bo ja ja realnie czasem jak potrzebuję wybrać pieniądze, siedzę przy tych bankomatach. 800 zł 800 zł, 800 zł, a po co potrzebujesz wypłacić 4000 zł? >> To twoja sprawa,"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "13CVH-Xrl9Q",
+   "episode": {
+    "videoId": "13CVH-Xrl9Q",
+    "title": "Jaki będzie film (albo serial) Lalka?",
+    "date": "2026-09-09"
+   },
+   "date": "2026-09-09",
+   "startSeconds": 26,
+   "text": "Historia Pittsburga jest taka, już widzę, że nudne. To miasto sobie naprawdę świetnie, świetnie radziło, żyło z tego, że produkowali Stal na potrzeby praktycznie całych Stanów i w okolicach 1950 już przestała być tak potrzebna ta Stal. >> Ale oficjalne NFL, >> nie? To nie jest oficjalna podróba, ale to dostałem. Chyba podróba mam nadzieję. A wygląda spoko. >> Czy oni potrafią skończyć jeden wątek?"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "Sa50pPC8Ls4",
+   "episode": {
+    "videoId": "Sa50pPC8Ls4",
+    "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
+    "date": "2026-11-17"
+   },
+   "date": "2026-11-17",
+   "startSeconds": 179,
+   "text": ">> jest ciekawy, >> pomyślałem, widzę, że nudne, >> ale ale teraz jak dobrze >> jest ciekaw jest ciekawe. >> Już widzę, że nudne. >> Otóż Karol Frz Wiśniewski teraz promuje swój najnowszy serial >> na Prime Wideo. >> Na Prime Wideo, gdzie chyba po Stanach Zjednoczonych jeździ ze swoją partnerką oraz ze swoimi dziećmi. Tam podobno jest wielka tajemnica, że oni wcześniej nie ujawniali imienia swojeg"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "Zk9DEsRKZKE",
+   "episode": {
+    "videoId": "Zk9DEsRKZKE",
+    "title": "Poznajcie LEKKOPEDIĘ",
+    "date": "2026-12-02"
+   },
+   "date": "2026-12-02",
+   "startSeconds": 467,
+   "text": ">> Tak >> już widzę, że nudne w sensie nie >> już są film. On właśnie się niby zna. On się zna. >> Nie, nie, >> nie, >> nie. Dajmy, dajmy młodym. Weźmy kogoś świeżego, a nie bierzmy ciągle kogoś, k wszyscy go znają. >> Wiem. Wszyscy go znają i kochają. Nie, nie, ja mówię od razu nie. Właśnie Grand"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 31,
+   "text": ">> Są dramy i są dramki. Są historie i są historyjki, ale ta drama >> No nie. >> jest ciekawa. >> No nie. >> Ta drama, o której chciałem ci opowiedzieć jest ciekawa. >> Już widzę, że nudne! Zakładam, że będziesz mówił o makówce, a już >> Nie, w ogóle nie będę mówił. Nie interesują mnie dramy, które są nieinteresujące. >> No ale przecież jest jakaś drama o makówce, nie? >> No tak, powiedziałem ci t"
+  },
+  {
+   "entrySlug": "juz-widze-ze-nudne",
+   "videoId": "ssnDr35iEQE",
+   "episode": {
+    "videoId": "ssnDr35iEQE",
+    "title": "Czego szukaliśmy w 2026 roku?",
+    "date": "2026-12-16"
+   },
+   "date": "2026-12-16",
+   "startSeconds": 442,
+   "text": ">> no może ona wygrała nawet, [parsknięcie] >> albo nie, to jest chyba jej konto. >> To też, ale inne może mniej. No w każdym razie no golfik, >> czerwona szminka mocna, biał crazy e trzeba mieć. Widziałeś Karolu rok 2026 wyszukiwarce? Już widzę, że nudne. Chcesz zobaczyć? Takwno >> też jeszcze nie patrzyłem. Chciałem zobaczyć. >> Kukiryniarze na pewno tam są. Muszą być."
+  },
+  {
    "entrySlug": "wieliczka",
    "videoId": "dh-lMpYAFAc",
    "episode": {
@@ -67702,186 +67906,6 @@
    "date": "2026-11-06",
    "startSeconds": 772,
    "text": "Podejrzewam, że to format bardziej trafiający do kobiet niż do mężczyzn, ale jak to mówił Karol, to kino klasy B. Na pewno nie powiedziałem, że klasy B. No właśnie. Ch, >> raczej dalej, >> ale się mega wciąga, bo widzisz, że to jest wszystko takie klasy B, klasy B, klasy C. >> Jeden rabin powie tak, a inny powie nie. >> I koniec końców raczej się nie opłaca. Mnie po prostu było szkoda pieniędzy, c"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "eOZrG0FG19o",
-   "episode": {
-    "videoId": "eOZrG0FG19o",
-    "title": "Ten człowiek zadbał o demografię jak nikt inny",
-    "date": "2025-09-26"
-   },
-   "date": "2025-09-26",
-   "startSeconds": 317,
-   "text": ">> Jean-Claude Van w filmie nie Kudde >> już widzę, że nudne >> nie no tak no tak. >> How to Cheated International Stones Kaming Championship. >> Otóż odbyły się międzynarodowe mistrzostwa w tłumacząc na polski wpuszczaniu kaczek na wodzie. Tak. No tak było. >> I teraz pomyślelibyście, no dobra, to kurczę fajna sprawa, ktoś sobie przyjeżdża i tak dalej. No ale jak się okazuje, nawet na tego typu s"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "pqw5nl1uCIQ",
-   "episode": {
-    "videoId": "pqw5nl1uCIQ",
-    "title": "Jak powstały piramidy?",
-    "date": "2025-10-22"
-   },
-   "date": "2025-10-22",
-   "startSeconds": 477,
-   "text": "jest to jest OG. Piramidy jest the goat. >> Da się dla głazów rzędu 100 ton. Robię to w trzech etapach. Zawsze na saniach i z dźwigniami bez cudu. >> Nie chcę tego czytać. No już widzę, że nudne. Czy ktoś kto się zna na budownictwie mógłby to przeczytać i napisać w komentarzu, czy to ma sens to skamienie wojnł nad koło jest kasanie, droga ślizgowa, ciąg. Czy to czy to ma sens to co on tutaj pisze?"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "_5QIjCvk_Gc",
-   "episode": {
-    "videoId": "_5QIjCvk_Gc",
-    "title": "Kontrowersje wokół Tańca z Gwiazdami",
-    "date": "2025-11-05"
-   },
-   "date": "2025-11-05",
-   "startSeconds": 239,
-   "text": "w jego przypadku się tak nie wydarzyło, że po prostu pracownik powiedział, >> no właśnie jeszcze nie wiadomo. Wiem, że IKEA ma nagranie z monitoringu i po lodzie może nie wiemy co się stało, >> żeby była też sprawiedliwość oddana. On przyjął mandat. >> Uf. >> On przyjął mandat. Dziękujemy. Całe sklep wydał oświadczenie. O poka. >> Już widzę, że nudne. >> Sklep wydał oficjalne oświadczenie informuj"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "ApBtao4ZoCY",
-   "episode": {
-    "videoId": "ApBtao4ZoCY",
-    "title": "Uniwersum Makówka Music ",
-    "date": "2025-11-14"
-   },
-   "date": "2025-11-14",
-   "startSeconds": 470,
-   "text": ">> Czyli to ty pominąłeś tyle maili o makówce. No na szczęście macie mnie, bo to po prostu jest >> to jest nudne. Karol, >> to nie jest nudne. To nie jest nudne. >> Mati dajów, >> daj daj tutaj na krystal tam mnie. Już widzę, że nudne. Makówkę ogląda więcej ludzi niż ciebie. >> Ale to o czym to świadczy? O makówce. że jest interesujące, bo ty powiedziałeś, że jest nudne. Ja mówię, ja nie mówię,"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "lk-DckXE-8Y",
-   "episode": {
-    "videoId": "lk-DckXE-8Y",
-    "title": "Wybieramy sofę do salonu Włodka",
-    "date": "2025-11-19"
-   },
-   "date": "2025-11-19",
-   "startSeconds": 643,
-   "text": ">> Cieszyłem się, cieszyłem się. >> Lubisz chodzić po sklepach? >> Nienawidzę. Jest to dla mnie ciekawe zjawisko, że czułem się tak staro. W sensie jak wszedłem do Mercury Market i pomyślałem: \"Ja pierdzielę, mam wrażenie, że nawet jak będę miał 80 lat, nadal nie będę mógł chodzić, żeby będę się źle czuł. Jakie to jest nudne. Już widzę, że nudne. To jest Mercury Market. To wygląda jak jakaś fabryk"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "M09_1E4yCF4",
-   "episode": {
-    "videoId": "M09_1E4yCF4",
-    "title": "Jak Chiny patrzyły na Karola",
-    "date": "2025-11-24"
-   },
-   "date": "2025-11-24",
-   "startSeconds": 388,
-   "text": "o mruczy. Dobry miść, to wszystko będzie w porządku, moim zdaniem. On się fajnie zaczyna, ale to nie nie spoilujmy to jutro. Początek widziałem >> to jutro. A widzisz. No to kurde >> obejrzałem początek i potem se w głowie pośłem już widzę, że nudne >> czemu? >> No bo już myślę, że to będzie grubsze to samo co w wywiadach z Remiguszem Razem. Jak >> o Jezu, ale ty jesteś. A o czym są z tobą wywiady"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "lxNFos6FrDk",
-   "episode": {
-    "videoId": "lxNFos6FrDk",
-    "title": "Najwyższy JARMARK BOŻONARODZENIOWY w Polsce",
-    "date": "2025-12-23"
-   },
-   "date": "2025-12-23",
-   "startSeconds": 124,
-   "text": "Naprawdę >> już widzę, że nudne. W 2015 pojawiło się coś, co się nazywa MQA. Masters qualified authenticated. Format takiej wysokiej jakości dźwięku. >> Lepszy niż flak. >> Lepszy niż flag. Mhm. >> Coś porównywalnego do tego High Flaka czy tam 192 kHz. >> Świetnie brzmi na słuchawkach dołączają do iPhona. >> Tak. Wymyślili sobie coś takiego, że"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "Iwdp6oXnTxY",
-   "episode": {
-    "videoId": "Iwdp6oXnTxY",
-    "title": "Ostatni odcinek przed fajerwerkami",
-    "date": "2025-12-31"
-   },
-   "date": "2025-12-31",
-   "startSeconds": 325,
-   "text": "John Rubinstein i on był twórcą Karol Palma Prix tego co kiedyś miałem. Już widzę, że nudne. Wow, ale ciekawe. Opowiedz mi więcej. >> Nieważne. >> Proszę się obudzić. No więc byłem ciekaw co to za sklepy ten Sharp Image i okazuje się, że w tym sklepie było mnóstwo rzeczy takiego dziadostwa, które oni sami wykreowywali zapotrzebowanie na"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "rriKOb9T97c",
-   "episode": {
-    "videoId": "rriKOb9T97c",
-    "title": "XDˣᴰ",
-    "date": "2026-01-07"
-   },
-   "date": "2026-01-07",
-   "startSeconds": 28,
-   "text": "Słyszałeś wersję Red? Już widzę, że nudne. >> Tak, nie słyszałem. Dawaj."
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "T4EBNN9gCWg",
-   "episode": {
-    "videoId": "T4EBNN9gCWg",
-    "title": "Odcinamy się od telefonów ",
-    "date": "2026-01-16"
-   },
-   "date": "2026-01-16",
-   "startSeconds": 637,
-   "text": "tempo, bo jest o proś życia. >> Okej, >> więc ten film polecam tak, ten ojciec, matka, syn, córka polecam tak fanom Jarmusa. >> Myślę, że się spodoba, ale >> ale >> może być różnie, >> ale drugi film, na który poszedłem trochę znienacka wpatrując się w słońce. O [ __ ] stary, >> ten brzmi jeszcze nudniej. Już widzę, że"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "7xwmXs-aLZw",
-   "episode": {
-    "videoId": "7xwmXs-aLZw",
-    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
-    "date": "2026-03-04"
-   },
-   "date": "2026-03-04",
-   "startSeconds": 30,
-   "text": ">> Z ciekawostek, Karol, to ci może jakby ja cię wprowadzę trochę w w takie jakby wiesz co się na świecie dzieje. W Blue Cash wypłacisz 4000 zł. Teraz >> już widzę, że nudne. >> Ważne zmiany. >> Nie, to nie >> od 2 marca. Nie, >> bo ja ja realnie czasem jak potrzebuję wybrać pieniądze, siedzę przy tych bankomatach. 800 zł 800 zł, 800 zł, a po co potrzebujesz wypłacić 4000 zł? >> To twoja sprawa,"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "13CVH-Xrl9Q",
-   "episode": {
-    "videoId": "13CVH-Xrl9Q",
-    "title": "Jaki będzie film (albo serial) Lalka?",
-    "date": "2026-09-09"
-   },
-   "date": "2026-09-09",
-   "startSeconds": 26,
-   "text": "Historia Pittsburga jest taka, już widzę, że nudne. To miasto sobie naprawdę świetnie, świetnie radziło, żyło z tego, że produkowali Stal na potrzeby praktycznie całych Stanów i w okolicach 1950 już przestała być tak potrzebna ta Stal. >> Ale oficjalne NFL, >> nie? To nie jest oficjalna podróba, ale to dostałem. Chyba podróba mam nadzieję. A wygląda spoko. >> Czy oni potrafią skończyć jeden wątek?"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "Sa50pPC8Ls4",
-   "episode": {
-    "videoId": "Sa50pPC8Ls4",
-    "title": "Ile warte jest dzieciństwo na YouTube? Friz i sharenting",
-    "date": "2026-11-17"
-   },
-   "date": "2026-11-17",
-   "startSeconds": 179,
-   "text": ">> jest ciekawy, >> pomyślałem, widzę, że nudne, >> ale ale teraz jak dobrze >> jest ciekaw jest ciekawe. >> Już widzę, że nudne. >> Otóż Karol Frz Wiśniewski teraz promuje swój najnowszy serial >> na Prime Wideo. >> Na Prime Wideo, gdzie chyba po Stanach Zjednoczonych jeździ ze swoją partnerką oraz ze swoimi dziećmi. Tam podobno jest wielka tajemnica, że oni wcześniej nie ujawniali imienia swojeg"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "Zk9DEsRKZKE",
-   "episode": {
-    "videoId": "Zk9DEsRKZKE",
-    "title": "Poznajcie LEKKOPEDIĘ",
-    "date": "2026-12-02"
-   },
-   "date": "2026-12-02",
-   "startSeconds": 467,
-   "text": ">> Tak >> już widzę, że nudne w sensie nie >> już są film. On właśnie się niby zna. On się zna. >> Nie, nie, >> nie, >> nie. Dajmy, dajmy młodym. Weźmy kogoś świeżego, a nie bierzmy ciągle kogoś, k wszyscy go znają. >> Wiem. Wszyscy go znają i kochają. Nie, nie, ja mówię od razu nie. Właśnie Grand"
-  },
-  {
-   "entrySlug": "juz-widze-ze-nudne",
-   "videoId": "w4tD_lWTSaY",
-   "episode": {
-    "videoId": "w4tD_lWTSaY",
-    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
-    "date": "2026-12-15"
-   },
-   "date": "2026-12-15",
-   "startSeconds": 31,
-   "text": ">> Są dramy i są dramki. Są historie i są historyjki, ale ta drama >> No nie. >> jest ciekawa. >> No nie. >> Ta drama, o której chciałem ci opowiedzieć jest ciekawa. >> Już widzę, że nudne! Zakładam, że będziesz mówił o makówce, a już >> Nie, w ogóle nie będę mówił. Nie interesują mnie dramy, które są nieinteresujące. >> No ale przecież jest jakaś drama o makówce, nie? >> No tak, powiedziałem ci t"
   },
   {
    "entrySlug": "mariusz-max-kolonko",
