@@ -10,11 +10,11 @@ const ROOT_SCREENS: Record<string, { name: string; title: string }> = {
 };
 
 export const unstable_settings = {
-  "(home)": { initialRouteName: "index" },
-  "(search)": { initialRouteName: "szukaj" },
-  "(lore)": { initialRouteName: "lekkopedia" },
-  "(games)": { initialRouteName: "zagraj" },
-  "(more)": { initialRouteName: "wiecej" },
+  home: { anchor: "index" },
+  search: { anchor: "szukaj" },
+  lore: { anchor: "lekkopedia" },
+  games: { anchor: "zagraj" },
+  more: { anchor: "wiecej" },
 };
 
 export default function TabStack({ segment }: { segment: string }) {
