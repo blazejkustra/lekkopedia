@@ -11,10 +11,7 @@
       "bundleIdentifier": "com.blazejkustra.lekkopedia",
       "supportsTablet": false,
       "infoPlist": {
-        "CFBundleDevelopmentRegion": "pl",
-        "LSApplicationQueriesSchemes": [
-          "youtube"
-        ]
+        "CFBundleDevelopmentRegion": "pl"
       }
     },
     "android": {
