@@ -1,6 +1,4 @@
-import { Host, Picker, Text } from "@expo/ui/swift-ui";
-import { pickerStyle, tag } from "@expo/ui/swift-ui/modifiers";
-import { useColorScheme } from "react-native";
+import SegmentedControl from "@expo/ui/community/segmented-control";
 import { ROLE_LABELS, type RoleFilterValue } from "./roles";
 
 const OPTIONS: Array<{ value: RoleFilterValue; label: string }> = [
@@ -13,16 +11,12 @@ const OPTIONS: Array<{ value: RoleFilterValue; label: string }> = [
 type RoleFilterProps = { value: RoleFilterValue; onChange: (value: RoleFilterValue) => void };
 
 export function RoleFilter({ value, onChange }: RoleFilterProps) {
-  const scheme = useColorScheme() === "dark" ? "dark" : "light";
   return (
-    <Host matchContents={{ vertical: true }} colorScheme={scheme} style={{ width: "100%" }}>
-      <Picker<RoleFilterValue> selection={value} onSelectionChange={onChange} modifiers={[pickerStyle("segmented")]}>
-        {OPTIONS.map((option) => (
-          <Text key={option.value} modifiers={[tag(option.value)]}>
-            {option.label}
-          </Text>
-        ))}
-      </Picker>
-    </Host>
+    <SegmentedControl
+      values={OPTIONS.map((option) => option.label)}
+      selectedIndex={OPTIONS.findIndex((option) => option.value === value)}
+      onChange={(event) => onChange(OPTIONS[event.nativeEvent.selectedSegmentIndex].value)}
+      accessibilityLabel="Rola"
+    />
   );
 }

@@ -1,6 +1,4 @@
-import { Host, Picker, Text } from "@expo/ui/swift-ui";
-import { pickerStyle, tag } from "@expo/ui/swift-ui/modifiers";
-import { useColorScheme } from "react-native";
+import SegmentedControl from "@expo/ui/community/segmented-control";
 
 export type EpisodeView = "topics" | "quotes" | "transcript";
 
@@ -13,16 +11,12 @@ const LABELS: Record<EpisodeView, string> = {
 const VIEWS = Object.keys(LABELS) as EpisodeView[];
 
 export function ViewSwitch({ value, onChange }: { value: EpisodeView; onChange: (view: EpisodeView) => void }) {
-  const scheme = useColorScheme() === "dark" ? "dark" : "light";
   return (
-    <Host matchContents={{ vertical: true }} colorScheme={scheme} style={{ width: "100%" }}>
-      <Picker<EpisodeView> selection={value} onSelectionChange={onChange} modifiers={[pickerStyle("segmented")]}>
-        {VIEWS.map((view) => (
-          <Text key={view} modifiers={[tag(view)]}>
-            {LABELS[view]}
-          </Text>
-        ))}
-      </Picker>
-    </Host>
+    <SegmentedControl
+      values={VIEWS.map((view) => LABELS[view])}
+      selectedIndex={VIEWS.indexOf(value)}
+      onChange={(event) => onChange(VIEWS[event.nativeEvent.selectedSegmentIndex])}
+      accessibilityLabel="Widok odcinka"
+    />
   );
 }
