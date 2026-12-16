@@ -7,6 +7,7 @@ import { EpisodeIntro } from "@/components/episode/EpisodeIntro";
 import { Player, usePlayer } from "@/components/episode/Player";
 import { QuoteRow, SegmentRow, TopicRow, type Quote } from "@/components/episode/Rows";
 import type { EpisodeView } from "@/components/episode/ViewSwitch";
+import { HeaderButton } from "@/components/HeaderButton";
 import { Loading } from "@/components/Screen";
 import { Text } from "@/components/Text";
 import { activeIndex, useEpisode, useFullTranscript, type Episode, type Segment, type Topic } from "@/data/archive";
@@ -67,16 +68,13 @@ function useSeekOnParamChange(seconds: number | null, seek: (seconds: number) =>
   }, [seconds, seek]);
 }
 
+function shareUrl(url: string) {
+  return Share.share(Platform.OS === "android" ? { message: url } : { url });
+}
+
 function ShareButton({ videoId, seconds }: { videoId: string; seconds: number | null }) {
-  const share = () => Share.share({ url: siteEpisodeUrl(videoId, seconds) });
-  if (Platform.OS !== "ios") {
-    return null;
-  }
-  return (
-    <Stack.Toolbar placement="right">
-      <Stack.Toolbar.Button icon="square.and.arrow.up" accessibilityLabel="Udostępnij" onPress={share} />
-    </Stack.Toolbar>
-  );
+  const share = () => shareUrl(siteEpisodeUrl(videoId, seconds));
+  return <HeaderButton sf="square.and.arrow.up" md="share" label="Udostępnij" onPress={share} />;
 }
 
 function EmptyView({ view, loading }: { view: EpisodeView; loading: boolean }) {

@@ -1,8 +1,9 @@
 import SegmentedControl from "@expo/ui/community/segmented-control";
 import { Stack } from "expo-router";
 import { useState } from "react";
-import { Platform, SectionList, StyleSheet, View } from "react-native";
+import { SectionList, StyleSheet, View } from "react-native";
 import { ChlopaNieMa } from "@/components/ChlopaNieMa";
+import { HeaderButton } from "@/components/HeaderButton";
 import { LoreRow } from "@/components/lore/LoreRow";
 import { ShowMore } from "@/components/lore/ShowMore";
 import { TierHeader } from "@/components/lore/TierHeader";
@@ -77,11 +78,7 @@ export default function LoreIndex() {
         onCancelButtonPress={() => setQuery("")}
         tintColor={colors.accent}
       />
-      {Platform.OS === "ios" && (
-        <Stack.Toolbar placement="right">
-          <Stack.Toolbar.Button icon="chart.bar" onPress={() => nav.push(paths.ranking())} accessibilityLabel="Ranking" />
-        </Stack.Toolbar>
-      )}
+      <HeaderButton sf="chart.bar" md="leaderboard" label="Ranking" onPress={() => nav.push(paths.ranking())} />
       <SectionList
         style={{ backgroundColor: colors.bg }}
         contentContainerStyle={styles.content}
