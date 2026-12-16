@@ -7,7 +7,7 @@ import { NativeTabs } from "expo-router/native-tabs";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { useEffect } from "react";
-import { useColorScheme } from "react-native";
+import { Platform, useColorScheme } from "react-native";
 import { convex } from "@/lib/convex";
 import { palettes } from "@/theme";
 
@@ -26,26 +26,31 @@ function Tabs() {
   const scheme = useColorScheme() === "dark" ? "dark" : "light";
   const colors = palettes[scheme];
   return (
-    <NativeTabs tintColor={colors.accent} minimizeBehavior="onScrollDown">
+    <NativeTabs
+      tintColor={colors.accent}
+      minimizeBehavior="onScrollDown"
+      backgroundColor={Platform.OS === "android" ? colors.panel : undefined}
+      indicatorColor={Platform.OS === "android" ? colors.markBg : undefined}
+    >
       <NativeTabs.Trigger name="(home)">
         <NativeTabs.Trigger.Label>Start</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf={{ default: "house", selected: "house.fill" }} />
+        <NativeTabs.Trigger.Icon sf={{ default: "house", selected: "house.fill" }} md="home" />
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="(lore)">
         <NativeTabs.Trigger.Label>Lekkopedia</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf={{ default: "book", selected: "book.fill" }} />
+        <NativeTabs.Trigger.Icon sf={{ default: "book", selected: "book.fill" }} md="menu_book" />
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="(games)">
         <NativeTabs.Trigger.Label>Zagraj</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf={{ default: "gamecontroller", selected: "gamecontroller.fill" }} />
+        <NativeTabs.Trigger.Icon sf={{ default: "gamecontroller", selected: "gamecontroller.fill" }} md="sports_esports" />
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="(more)">
         <NativeTabs.Trigger.Label>Więcej</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf="ellipsis.circle" />
+        <NativeTabs.Trigger.Icon sf="ellipsis.circle" md="more_horiz" />
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="(search)" role="search">
         <NativeTabs.Trigger.Label>Szukaj</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf="magnifyingglass" />
+        <NativeTabs.Trigger.Icon sf="magnifyingglass" md="search" />
       </NativeTabs.Trigger>
     </NativeTabs>
   );
