@@ -1,4 +1,4 @@
-import { Stack, useLocalSearchParams, useRouter } from "expo-router";
+import { Stack, useLocalSearchParams, useNavigation, type NativeStackNavigationProp } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { Pressable, SectionList, StyleSheet, View } from "react-native";
 import type { SearchBarCommands } from "react-native-screens";
@@ -17,7 +17,7 @@ import { gutter, useColors } from "@/theme";
 const DEBOUNCE_MS = 250;
 
 function useSearchTerm() {
-  const router = useRouter();
+  const navigation = useNavigation<NativeStackNavigationProp<{ szukaj: { q?: string } }>>();
   const { q = "" } = useLocalSearchParams<{ q?: string }>();
   const barRef = useRef<SearchBarCommands>(null);
   const syncedQuery = useRef<string | null>(null);
@@ -40,9 +40,9 @@ function useSearchTerm() {
     const trimmed = debounced.trim();
     if (trimmed !== syncedQuery.current) {
       syncedQuery.current = trimmed;
-      router.setParams({ q: trimmed });
+      navigation.setParams({ q: trimmed });
     }
-  }, [debounced, router]);
+  }, [debounced, navigation]);
 
   return { term, setTerm, fill, debounced, barRef };
 }
