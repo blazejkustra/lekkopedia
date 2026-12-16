@@ -7,11 +7,12 @@ import { NativeTabs } from "expo-router/native-tabs";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { useEffect } from "react";
-import { Platform, useColorScheme } from "react-native";
+import { LogBox, Platform, useColorScheme } from "react-native";
 import { convex } from "@/lib/convex";
 import { palettes } from "@/theme";
 
 SplashScreen.preventAutoHideAsync();
+LogBox.ignoreLogs(["Sending `onAnimatedValueUpdate` with no listeners registered"]);
 
 function navigationTheme(scheme: "light" | "dark") {
   const base = scheme === "dark" ? DarkTheme : DefaultTheme;
