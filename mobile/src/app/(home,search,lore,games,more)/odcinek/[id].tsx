@@ -1,7 +1,7 @@
 import { Stack, useLocalSearchParams } from "expo-router";
 import { useHeaderHeight } from "expo-router/react-navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { FlatList, Share, StyleSheet, View } from "react-native";
+import { FlatList, Platform, Share, StyleSheet, View } from "react-native";
 import { ChlopaNieMa } from "@/components/ChlopaNieMa";
 import { EpisodeIntro } from "@/components/episode/EpisodeIntro";
 import { Player, usePlayer } from "@/components/episode/Player";
@@ -69,6 +69,9 @@ function useSeekOnParamChange(seconds: number | null, seek: (seconds: number) =>
 
 function ShareButton({ videoId, seconds }: { videoId: string; seconds: number | null }) {
   const share = () => Share.share({ url: siteEpisodeUrl(videoId, seconds) });
+  if (Platform.OS !== "ios") {
+    return null;
+  }
   return (
     <Stack.Toolbar placement="right">
       <Stack.Toolbar.Button icon="square.and.arrow.up" accessibilityLabel="Udostępnij" onPress={share} />
@@ -185,7 +188,7 @@ export default function EpisodeScreen() {
   const headerHeight = useHeaderHeight();
   const startSeconds = parseSeconds(t);
   return (
-    <View style={[styles.screen, { backgroundColor: colors.bg, paddingTop: headerHeight }]}>
+    <View style={[styles.screen, { backgroundColor: colors.bg, paddingTop: Platform.OS === "ios" ? headerHeight : 0 }]}>
       <Stack.Screen options={{ title: "Odcinek" }} />
       {data === undefined && <Loading />}
       {data === null && (
