@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Animated, Easing, Pressable, StyleSheet, View } from "react-native";
+import { useReducedMotion } from "react-native-reanimated";
 import { useQuoteSample } from "@/data/content";
 import { useNav } from "@/lib/nav";
 import { querySeed } from "@/lib/random";
@@ -21,8 +22,9 @@ export function Ticker() {
   const quotes = useQuoteSample(QUOTE_COUNT, seed, true);
   const [trackWidth, setTrackWidth] = useState(0);
   const [offset] = useState(() => new Animated.Value(0));
+  const reduceMotion = useReducedMotion();
   useEffect(() => {
-    if (trackWidth === 0) {
+    if (trackWidth === 0 || reduceMotion) {
       return;
     }
     const loopWidth = trackWidth / 2;
@@ -32,7 +34,7 @@ export function Ticker() {
     );
     marquee.start();
     return () => marquee.stop();
-  }, [trackWidth, offset]);
+  }, [trackWidth, offset, reduceMotion]);
   if (!quotes || quotes.length === 0) {
     return <View style={[styles.ticker, { backgroundColor: colors.panel, borderColor: colors.line }]} />;
   }
