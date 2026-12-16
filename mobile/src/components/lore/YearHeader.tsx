@@ -5,7 +5,7 @@ import { useColors } from "@/theme";
 export function YearHeader({ year }: { year: string }) {
   const colors = useColors();
   return (
-    <View style={[styles.header, { backgroundColor: colors.bg, borderBottomColor: colors.line }]} accessibilityRole="header">
+    <View style={[styles.header, { borderBottomColor: colors.line }]} accessibilityRole="header">
       <Text mono size={17} tone="dim">
         {year}
       </Text>

@@ -84,6 +84,7 @@ export default function LoreIndex() {
         style={{ backgroundColor: colors.bg }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"
+        stickySectionHeadersEnabled={false}
         keyboardDismissMode="on-drag"
         sections={sections}
         keyExtractor={(entry) => entry.slug}

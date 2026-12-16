@@ -6,7 +6,7 @@ import { useColors } from "@/theme";
 export function TierHeader({ tier, count }: { tier: number; count: number }) {
   const colors = useColors();
   return (
-    <View style={[styles.header, { backgroundColor: colors.bg, borderBottomColor: colors.line }]} accessibilityRole="header">
+    <View style={[styles.header, { borderBottomColor: colors.line }]} accessibilityRole="header">
       <Tier tier={tier} />
       <Text mono size={12} tone="dim">
         {count}

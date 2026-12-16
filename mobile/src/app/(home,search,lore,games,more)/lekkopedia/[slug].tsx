@@ -129,6 +129,7 @@ export default function LoreEntryScreen() {
         style={{ backgroundColor: colors.bg }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"
+        stickySectionHeadersEnabled={false}
         onScroll={onScroll}
         scrollEventThrottle={32}
         sections={groupOccurrencesByYear(occurrences)}
