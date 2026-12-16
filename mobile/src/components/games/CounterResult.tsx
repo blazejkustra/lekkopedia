@@ -8,6 +8,8 @@ import { countLabel, inEpisodesLabel } from "@/lib/format";
 import { useNav } from "@/lib/nav";
 import { CounterYearChart } from "./CounterYearChart";
 
+type PhraseCount = NonNullable<ReturnType<typeof usePhraseCount>>;
+
 function timesLabel(count: number) {
   return countLabel(count, "raz", "razy", "razy");
 }
@@ -16,11 +18,12 @@ function foldPhrase(value: string) {
   return value.trim().toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/\p{M}/gu, "");
 }
 
-function yearsFor(phrase: string, counted: PhraseStat["byYear"] | undefined, top: PhraseStat[] | undefined) {
-  if (counted && counted.length > 0) {
-    return counted;
+function yearsFor(phrase: string, result: PhraseCount, top: PhraseStat[] | undefined) {
+  const known = top?.find((item) => foldPhrase(item.phrase) === foldPhrase(phrase));
+  if (known) {
+    return known.byYear;
   }
-  return top?.find((item) => foldPhrase(item.phrase) === foldPhrase(phrase))?.byYear;
+  return !result.capped && result.byYear.length > 0 ? result.byYear : undefined;
 }
 
 export function CounterResult({ phrase, top }: { phrase: string; top: PhraseStat[] | undefined }) {
@@ -36,17 +39,19 @@ export function CounterResult({ phrase, top }: { phrase: string; top: PhraseStat
       </ChlopaNieMa>
     );
   }
-  const byYear = yearsFor(phrase, result.byYear, top);
+  const byYear = yearsFor(phrase, result, top);
   return (
     <View style={styles.result}>
-      <Text weight="bold" size={44} style={styles.big} accessibilityRole="header">
+      <View style={styles.headline} accessibilityRole="header">
         {result.capped && (
           <Text weight="medium" size={20} tone="dim">
-            co najmniej{" "}
+            co najmniej
           </Text>
         )}
-        {timesLabel(result.segmentCount)}
-      </Text>
+        <Text weight="bold" size={44} style={styles.big}>
+          {timesLabel(result.segmentCount)}
+        </Text>
+      </View>
       <Text tone="soft">
         „{result.phrase}” {inEpisodesLabel(result.episodeCount)}.{" "}
         <Text tone="accent" weight="semibold" onPress={() => nav.search(phrase)} accessibilityRole="link">
@@ -66,6 +71,7 @@ export function CounterResult({ phrase, top }: { phrase: string; top: PhraseStat
 
 const styles = StyleSheet.create({
   result: { paddingVertical: 20, gap: 4 },
+  headline: { flexDirection: "row", alignItems: "baseline", gap: 6, flexWrap: "wrap" },
   big: { letterSpacing: -1.3, lineHeight: 52 },
   note: { marginTop: 8 },
 });

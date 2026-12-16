@@ -38,6 +38,7 @@ function SpinButton({ spinning, onPress }: { spinning: boolean; onPress: () => v
       onPress={onPress}
       disabled={spinning}
       accessibilityRole="button"
+      accessibilityLabel="Kręć"
       accessibilityState={{ disabled: spinning }}
       style={({ pressed }) => [
         styles.spin,

@@ -1,7 +1,7 @@
 import * as Haptics from "expo-haptics";
 import { Stack, useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ScrollView, StyleSheet, TextInput, View, type ScrollViewInstance } from "react-native";
+import { ScrollView, StyleSheet, TextInput, View, type NativeScrollEvent, type NativeSyntheticEvent, type ScrollViewInstance } from "react-native";
 import { CounterPhraseRow } from "@/components/games/CounterPhraseRow";
 import { CounterResult } from "@/components/games/CounterResult";
 import { Label } from "@/components/Section";
@@ -19,6 +19,17 @@ function useInitialPhrase() {
     }
   }, [fraza]);
   return [phrase, setPhrase] as const;
+}
+
+/** The header inset makes the resting offset negative; the first drag always starts from it. */
+function useScrollToTop() {
+  const scroll = useRef<ScrollViewInstance>(null);
+  const restingOffset = useRef<number | null>(null);
+  const onScrollBeginDrag = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
+    restingOffset.current ??= event.nativeEvent.contentOffset.y;
+  };
+  const scrollToTop = () => scroll.current?.scrollTo({ y: restingOffset.current ?? 0, animated: true });
+  return { scroll, onScrollBeginDrag, scrollToTop };
 }
 
 function PhraseField({ value, onChange }: { value: string; onChange: (value: string) => void }) {
@@ -47,7 +58,7 @@ function PhraseField({ value, onChange }: { value: string; onChange: (value: str
 
 export default function PhraseCounter() {
   const colors = useColors();
-  const scroll = useRef<ScrollViewInstance>(null);
+  const { scroll, onScrollBeginDrag, scrollToTop } = useScrollToTop();
   const [phrase, setPhrase] = useInitialPhrase();
   const debounced = useDebounced(phrase, 300).trim();
   const top = usePhrasesTop();
@@ -56,17 +67,19 @@ export default function PhraseCounter() {
   const choose = (next: string) => {
     Haptics.selectionAsync();
     setPhrase(next);
-    scroll.current?.scrollTo({ y: 0, animated: true });
+    scrollToTop();
   };
 
   return (
     <ScrollView
       ref={scroll}
+      onScrollBeginDrag={onScrollBeginDrag}
       style={{ backgroundColor: colors.bg }}
       contentContainerStyle={styles.content}
       contentInsetAdjustmentBehavior="automatic"
       keyboardDismissMode="on-drag"
       keyboardShouldPersistTaps="handled"
+      scrollToOverflowEnabled
     >
       <Stack.Screen options={{ title: "Ile razy padło…", headerLargeTitle: true }} />
       <Text size={17} tone="soft" style={styles.lead}>

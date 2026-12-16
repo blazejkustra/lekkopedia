@@ -34,6 +34,7 @@ export function RandomResult({ episode, topic, intro }: RandomResultProps) {
         <Pressable
           onPress={() => nav.episode(episode.videoId, topic.startSeconds)}
           accessibilityRole="link"
+          accessibilityLabel={`Oglądaj od ${timestamp}`}
           style={({ pressed }) => [styles.action, { backgroundColor: colors.accent, opacity: pressed ? 0.8 : 1 }]}
         >
           <SymbolView name="play.fill" size={14} tintColor={colors.accentInk} />
@@ -44,6 +45,7 @@ export function RandomResult({ episode, topic, intro }: RandomResultProps) {
         <Pressable
           onPress={() => openYouTube(episode.videoId, topic.startSeconds)}
           accessibilityRole="link"
+          accessibilityLabel="YouTube"
           style={({ pressed }) => [styles.action, { borderColor: colors.line, borderWidth: 1, opacity: pressed ? 0.6 : 1 }]}
         >
           <SymbolView name="arrow.up.right.square" size={15} tintColor={colors.text} />

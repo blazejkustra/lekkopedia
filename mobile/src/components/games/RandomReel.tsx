@@ -17,7 +17,7 @@ function tick() {
 }
 
 export function prefetchFrames(frames: GameEpisode[]) {
-  Image.prefetch(frames.map((frame) => thumbUrl(frame.videoId)));
+  Image.prefetch(frames.map((frame) => thumbUrl(frame.videoId, 640)));
 }
 
 /** A vertical strip of thumbnails that scrolls past the stage and stops on the last frame. */
@@ -47,7 +47,7 @@ export function RandomReel({ frames, height, onDone }: RandomReelProps) {
     <View style={[styles.window, { height }]} accessibilityLabel="losuję…">
       <Animated.View style={stripStyle}>
         {frames.map((frame, index) => (
-          <Thumb key={`${frame.videoId}-${index}`} videoId={frame.videoId} style={[styles.frame, { height }]} />
+          <Thumb key={`${frame.videoId}-${index}`} videoId={frame.videoId} large style={[styles.frame, { height }]} />
         ))}
       </Animated.View>
     </View>
