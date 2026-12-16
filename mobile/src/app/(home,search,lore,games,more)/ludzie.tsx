@@ -46,6 +46,8 @@ export default function PeopleIndex() {
           headerSearchBarOptions: {
             placeholder: "Szukaj osoby",
             autoCapitalize: "none",
+            hideWhenScrolling: false,
+            placement: "stacked",
             onChangeText: (event) => setQuery(event.nativeEvent.text),
             onCancelButtonPress: () => setQuery(""),
           },

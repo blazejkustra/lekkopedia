@@ -49,14 +49,6 @@ export default function PersonScreen() {
   const colors = useColors();
   const sections = useMemo(() => (record ? groupByYear(record.appearances) : []), [record]);
 
-  if (record === undefined) {
-    return (
-      <>
-        <Stack.Screen options={{ title: "" }} />
-        <Loading />
-      </>
-    );
-  }
   if (record === null) {
     return (
       <>
@@ -66,10 +58,9 @@ export default function PersonScreen() {
     );
   }
 
-  const { person, appearances } = record;
   return (
     <>
-      <Stack.Screen options={{ title: person.name, headerLargeTitle: true }} />
+      <Stack.Screen options={{ title: record?.person.name ?? "", headerLargeTitle: true }} />
       <SectionList
         sections={sections}
         keyExtractor={(appearance) => appearance.episode.videoId}
@@ -89,7 +80,7 @@ export default function PersonScreen() {
             </Text>
           </View>
         )}
-        ListHeaderComponent={<PersonHeader person={person} shownCount={appearances.length} />}
+        ListHeaderComponent={record ? <PersonHeader person={record.person} shownCount={record.appearances.length} /> : <Loading />}
         stickySectionHeadersEnabled
         contentInsetAdjustmentBehavior="automatic"
         style={{ backgroundColor: colors.bg }}
