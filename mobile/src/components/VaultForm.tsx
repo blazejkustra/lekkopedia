@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { Pressable, StyleSheet, Switch, TextInput, View } from "react-native";
+import { Platform, Pressable, StyleSheet, Switch, TextInput, View } from "react-native";
 import type { VaultKind } from "@/data/types";
-import { fonts, useColors } from "@/theme";
+import { fonts, useColors, type Colors } from "@/theme";
 import { Segmented } from "./Segmented";
 import { Text } from "./Text";
 import { VAULT_KIND_LABELS } from "./VaultGallery";
@@ -20,11 +20,20 @@ function Field({ label, value, onChange, placeholder, maxLength }: { label: stri
         onChangeText={onChange}
         placeholder={placeholder}
         placeholderTextColor={colors.dim}
+        cursorColor={colors.accent}
+        selectionHandleColor={colors.accent}
         maxLength={maxLength}
         style={[styles.input, { borderColor: colors.line, color: colors.text, backgroundColor: colors.bg, fontFamily: fonts.regular }]}
       />
     </View>
   );
+}
+
+function androidThumbColor(on: boolean, colors: Colors) {
+  if (Platform.OS !== "android") {
+    return undefined;
+  }
+  return on ? colors.accentInk : colors.bg;
 }
 
 export function VaultForm() {
@@ -55,7 +64,7 @@ export function VaultForm() {
       </View>
       <Field label="Podpis autora (opcjonalnie)" value={author} onChange={setAuthor} placeholder="nick albo imię" maxLength={40} />
       <View style={styles.check}>
-        <Switch value={rights} onValueChange={setRights} trackColor={{ true: colors.accent }} />
+        <Switch value={rights} onValueChange={setRights} trackColor={{ true: colors.accent }} thumbColor={androidThumbColor(rights, colors)} />
         <Text size={14} style={styles.checkText}>
           To moja praca albo mam zgodę autora na publikację.
         </Text>
