@@ -96,7 +96,6 @@ function EmptyView({ view, loading }: { view: EpisodeView; loading: boolean }) {
 
 function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topics: Topic[]; startSeconds: number | null }) {
   const colors = useColors();
-  const headerHeight = useHeaderHeight();
   const { webViewRef, currentTime, setCurrentTime, seek } = usePlayer(startSeconds);
   const [view, setView] = useState<EpisodeView>("topics");
   const [transcriptOpened, setTranscriptOpened] = useState(false);
@@ -140,7 +139,7 @@ function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topi
   };
 
   return (
-    <View style={[styles.screen, { backgroundColor: colors.bg, paddingTop: headerHeight }]}>
+    <View style={[styles.screen, { backgroundColor: colors.bg }]}>
       <ShareButton videoId={episode.videoId} seconds={currentTime} />
       <Player
         videoId={episode.videoId}
@@ -183,24 +182,21 @@ export default function EpisodeScreen() {
   const { id, t } = useLocalSearchParams<{ id: string; t?: string }>();
   const data = useEpisode(id ?? null);
   const colors = useColors();
+  const headerHeight = useHeaderHeight();
   const startSeconds = parseSeconds(t);
   return (
-    <>
+    <View style={[styles.screen, { backgroundColor: colors.bg, paddingTop: headerHeight }]}>
       <Stack.Screen options={{ title: "Odcinek" }} />
-      {data === undefined && (
-        <View style={[styles.screen, { backgroundColor: colors.bg }]}>
-          <Loading />
-        </View>
-      )}
+      {data === undefined && <Loading />}
       {data === null && (
-        <View style={[styles.screen, styles.notFound, { backgroundColor: colors.bg }]}>
+        <View style={styles.notFound}>
           <ChlopaNieMa title="Odcinka nie ma.">
             <Text tone="soft">Tego odcinka nie ma w archiwum. Może link jest ucięty.</Text>
           </ChlopaNieMa>
         </View>
       )}
       {data && <EpisodeBody key={data.episode.videoId} episode={data.episode} topics={data.topics} startSeconds={startSeconds} />}
-    </>
+    </View>
   );
 }
 
