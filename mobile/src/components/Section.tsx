@@ -24,7 +24,6 @@ export function Section({ title, action, onAction, children, first = false }: Se
   );
 }
 
-/** The web's mono `.label` heading: "Tematy 12". */
 export function Label({ children, count }: { children: string; count?: number }) {
   return (
     <View style={styles.label}>

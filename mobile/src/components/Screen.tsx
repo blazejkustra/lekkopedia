@@ -7,7 +7,6 @@ type ScreenProps = { children: ReactNode; onRefresh?: () => void };
 
 const REFRESH_SPIN_MS = 600;
 
-/** Scrollable page body under a native large-title header. */
 export function Screen({ children, onRefresh }: ScreenProps) {
   const colors = useColors();
   const [refreshing, setRefreshing] = useState(false);

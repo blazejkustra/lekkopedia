@@ -59,7 +59,6 @@ function matchRanges(text: string, term: string): Range[] {
   return phrases.length > 0 ? phrases : wordRanges(tokens, termWords);
 }
 
-/** Nested inside a <Text>; marks the parts of `text` that match the search term. */
 export function Highlight({ text, term }: { text: string; term: string }) {
   const colors = useColors();
   const ranges = matchRanges(text, term);

@@ -8,7 +8,6 @@ import { Text } from "./Text";
 
 type ChlopaNieMaProps = { title?: string; children?: ReactNode };
 
-/** The site's empty state, named after the running joke. */
 export function ChlopaNieMa({ title = "Chłopa nie ma.", children }: ChlopaNieMaProps) {
   const colors = useColors();
   const nav = useNav();
