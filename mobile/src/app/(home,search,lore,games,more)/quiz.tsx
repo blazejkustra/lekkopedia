@@ -1,9 +1,9 @@
-import SegmentedControl from "@expo/ui/community/segmented-control";
 import { Stack } from "expo-router";
 import { useRef, useState, type RefObject } from "react";
 import { ScrollView, StyleSheet, View, type HostInstance, type ScrollViewInstance } from "react-native";
 import { QuizRun } from "@/components/games/QuizRun";
 import type { Difficulty } from "@/components/games/QuizHooks";
+import SegmentedControl from "@/components/SegmentedControl";
 import { Text } from "@/components/Text";
 import { gutter, useColors } from "@/theme";
 

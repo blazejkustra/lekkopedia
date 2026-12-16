@@ -4,6 +4,13 @@ export const ROLE_LABELS: Record<PersonRole, string> = { host: "prowadzący", gu
 
 export type RoleFilterValue = PersonRole | "all";
 
+export const ROLE_OPTIONS: Array<{ value: RoleFilterValue; label: string }> = [
+  { value: "all", label: "wszyscy" },
+  { value: "host", label: ROLE_LABELS.host },
+  { value: "guest", label: ROLE_LABELS.guest },
+  { value: "mentioned", label: ROLE_LABELS.mentioned },
+];
+
 export function foldName(value: string) {
   return value
     .toLowerCase()

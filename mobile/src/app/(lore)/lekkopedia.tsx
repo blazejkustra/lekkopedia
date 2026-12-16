@@ -1,4 +1,3 @@
-import SegmentedControl from "@expo/ui/community/segmented-control";
 import { Stack } from "expo-router";
 import { useState } from "react";
 import { SectionList, StyleSheet, View } from "react-native";
@@ -9,6 +8,7 @@ import { ShowMore } from "@/components/lore/ShowMore";
 import { TierHeader } from "@/components/lore/TierHeader";
 import { byLastSeen, KIND_LABELS, KINDS, matchesQuery, type LoreKind } from "@/components/lore/filter";
 import { Loading } from "@/components/Screen";
+import SegmentedControl from "@/components/SegmentedControl";
 import { Text } from "@/components/Text";
 import { useLoreList } from "@/data/lore";
 import type { LoreEntry } from "@/data/types";

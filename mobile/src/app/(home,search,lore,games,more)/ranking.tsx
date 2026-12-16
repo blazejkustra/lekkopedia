@@ -1,9 +1,9 @@
-import SegmentedControl from "@expo/ui/community/segmented-control";
 import { Stack } from "expo-router";
 import { useState } from "react";
 import { FlatList, StyleSheet, View } from "react-native";
 import { RankingRow } from "@/components/lore/RankingRow";
 import { Loading } from "@/components/Screen";
+import SegmentedControl from "@/components/SegmentedControl";
 import { Text } from "@/components/Text";
 import { useLoreList, useLoreTrending } from "@/data/lore";
 import type { LoreEntry } from "@/data/types";

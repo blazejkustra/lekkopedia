@@ -1,4 +1,4 @@
-import SegmentedControl from "@expo/ui/community/segmented-control";
+import SegmentedControl from "@/components/SegmentedControl";
 
 export type EpisodeView = "topics" | "quotes" | "transcript";
 
