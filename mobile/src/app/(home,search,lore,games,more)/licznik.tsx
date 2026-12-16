@@ -28,7 +28,11 @@ function useScrollToTop() {
   const onScrollBeginDrag = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
     restingOffset.current ??= event.nativeEvent.contentOffset.y;
   };
-  const scrollToTop = () => scroll.current?.scrollTo({ y: restingOffset.current ?? 0, animated: true });
+  const scrollToTop = () => {
+    if (restingOffset.current !== null) {
+      scroll.current?.scrollTo({ y: restingOffset.current, animated: true });
+    }
+  };
   return { scroll, onScrollBeginDrag, scrollToTop };
 }
 

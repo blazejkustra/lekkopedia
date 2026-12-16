@@ -20,7 +20,6 @@ export function prefetchFrames(frames: GameEpisode[]) {
   Image.prefetch(frames.map((frame) => thumbUrl(frame.videoId, 640)));
 }
 
-/** A vertical strip of thumbnails that scrolls past the stage and stops on the last frame. */
 export function RandomReel({ frames, height, onDone }: RandomReelProps) {
   const offset = useSharedValue(0);
   const distance = (frames.length - 1) * height;
