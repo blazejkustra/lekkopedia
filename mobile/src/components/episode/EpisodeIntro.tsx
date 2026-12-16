@@ -31,7 +31,7 @@ function YouTubeButton({ videoId, seconds }: { videoId: string; seconds: number 
       accessibilityRole="link"
       accessibilityLabel="Otwórz w YouTube"
     >
-      <SymbolView name="play.rectangle.fill" size={18} tintColor={colors.accent} />
+      <SymbolView name={{ ios: "play.rectangle.fill", android: "smart_display" }} size={18} tintColor={colors.accent} />
       <Text size={14} weight="semibold">
         YouTube
       </Text>

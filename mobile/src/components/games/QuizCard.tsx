@@ -39,10 +39,10 @@ function pairs<T>(items: T[]) {
 function RevealMark({ reveal }: { reveal: Reveal }) {
   const colors = useColors();
   if (reveal === "correct") {
-    return <SymbolView name="checkmark.circle.fill" tintColor={colors.good} size={22} />;
+    return <SymbolView name={{ ios: "checkmark.circle.fill", android: "check_circle" }} tintColor={colors.good} size={22} />;
   }
   if (reveal === "wrong") {
-    return <SymbolView name="xmark.circle.fill" tintColor={colors.bad} size={22} />;
+    return <SymbolView name={{ ios: "xmark.circle.fill", android: "cancel" }} tintColor={colors.bad} size={22} />;
   }
   return null;
 }
@@ -126,7 +126,7 @@ function After({ question, chosen, onNext, onShown }: AfterProps) {
         )}
       </Pressable>
       <View style={styles.next}>
-        <QuizButton label="Dalej" icon="arrow.right" onPress={onNext} />
+        <QuizButton label="Dalej" icon={{ ios: "arrow.right", android: "arrow_forward" }} onPress={onNext} />
       </View>
     </View>
   );

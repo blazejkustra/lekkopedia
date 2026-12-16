@@ -26,18 +26,18 @@ export default function More() {
   return (
     <Screen>
       <GroupedList header="Archiwum">
-        <GroupedRow icon="person.2" title="Ludzie" subtitle="Kto bywa w odcinkach" onPress={() => nav.push(paths.people())} />
-        <GroupedRow icon="calendar" title="Historia" subtitle="Historia kanału" onPress={() => nav.push(paths.timeline())} />
-        <GroupedRow icon="trophy" title="Ranking" onPress={() => nav.push(paths.ranking())} />
-        <GroupedRow icon="photo.on.rectangle" title="Skarbiec" subtitle="Memy i fanarty" onPress={() => nav.push(paths.vault())} />
-        <GroupedRow icon="questionmark.circle" title="FAQ" subtitle="Co ludzie googlują" onPress={() => nav.push(paths.faq())} />
+        <GroupedRow icon={{ ios: "person.2", android: "group" }} title="Ludzie" subtitle="Kto bywa w odcinkach" onPress={() => nav.push(paths.people())} />
+        <GroupedRow icon={{ ios: "calendar", android: "calendar_month" }} title="Historia" subtitle="Historia kanału" onPress={() => nav.push(paths.timeline())} />
+        <GroupedRow icon={{ ios: "trophy", android: "trophy" }} title="Ranking" onPress={() => nav.push(paths.ranking())} />
+        <GroupedRow icon={{ ios: "photo.on.rectangle", android: "photo_library" }} title="Skarbiec" subtitle="Memy i fanarty" onPress={() => nav.push(paths.vault())} />
+        <GroupedRow icon={{ ios: "questionmark.circle", android: "help" }} title="FAQ" subtitle="Co ludzie googlują" onPress={() => nav.push(paths.faq())} />
       </GroupedList>
       <GroupedList
         header="Lekkopedia"
         footer="Zgłaszanie uwag działa na stronie. W aplikacji archiwum jest tylko do czytania."
       >
-        <GroupedRow icon="safari" title="Otwórz stronę" subtitle="lekkopedia.blazejkustra.com" onPress={() => WebBrowser.openBrowserAsync(SITE_URL)} />
-        <GroupedRow icon="exclamationmark.bubble" title="Zgłoś uwagę albo błąd" disabled />
+        <GroupedRow icon={{ ios: "safari", android: "public" }} title="Otwórz stronę" subtitle="lekkopedia.blazejkustra.com" onPress={() => WebBrowser.openBrowserAsync(SITE_URL)} />
+        <GroupedRow icon={{ ios: "exclamationmark.bubble", android: "feedback" }} title="Zgłoś uwagę albo błąd" disabled />
       </GroupedList>
       <View style={styles.about}>
         <Sticker name="smiech-mikrofon" height={110} tilt={-4} />

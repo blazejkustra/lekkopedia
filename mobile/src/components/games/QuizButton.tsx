@@ -1,10 +1,9 @@
-import type { SFSymbol } from "expo-symbols";
-import { SymbolView } from "expo-symbols";
+import { SymbolView, type SymbolViewProps } from "expo-symbols";
 import { Pressable, StyleSheet } from "react-native";
 import { Text } from "@/components/Text";
 import { useColors } from "@/theme";
 
-type QuizButtonProps = { label: string; onPress: () => void; icon?: SFSymbol; accessibilityLabel?: string };
+type QuizButtonProps = { label: string; onPress: () => void; icon?: SymbolViewProps["name"]; accessibilityLabel?: string };
 
 export function QuizButton({ label, onPress, icon, accessibilityLabel }: QuizButtonProps) {
   const colors = useColors();

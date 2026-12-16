@@ -41,7 +41,7 @@ function MomentRow({ videoId, moment, term }: MomentRowProps) {
         accessibilityRole="button"
         accessibilityLabel={`Otwórz w YouTube od ${time}`}
       >
-        <SymbolView name="play.rectangle" size={18} tintColor={colors.dim} />
+        <SymbolView name={{ ios: "play.rectangle", android: "smart_display" }} size={18} tintColor={colors.dim} />
       </Pressable>
     </View>
   );

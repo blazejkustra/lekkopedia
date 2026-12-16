@@ -37,7 +37,7 @@ export function RandomResult({ episode, topic, intro }: RandomResultProps) {
           accessibilityLabel={`Oglądaj od ${timestamp}`}
           style={({ pressed }) => [styles.action, { backgroundColor: colors.accent, opacity: pressed ? 0.8 : 1 }]}
         >
-          <SymbolView name="play.fill" size={14} tintColor={colors.accentInk} />
+          <SymbolView name={{ ios: "play.fill", android: "play_arrow" }} size={14} tintColor={colors.accentInk} />
           <Text weight="semibold" size={15} style={{ color: colors.accentInk }}>
             Oglądaj od {timestamp}
           </Text>
@@ -48,7 +48,7 @@ export function RandomResult({ episode, topic, intro }: RandomResultProps) {
           accessibilityLabel="YouTube"
           style={({ pressed }) => [styles.action, { borderColor: colors.line, borderWidth: 1, opacity: pressed ? 0.6 : 1 }]}
         >
-          <SymbolView name="arrow.up.right.square" size={15} tintColor={colors.text} />
+          <SymbolView name={{ ios: "arrow.up.right.square", android: "open_in_new" }} size={15} tintColor={colors.text} />
           <Text weight="semibold" size={15}>
             YouTube
           </Text>

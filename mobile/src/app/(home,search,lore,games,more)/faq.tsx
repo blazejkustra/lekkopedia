@@ -58,7 +58,7 @@ function Question({ entry, open, onToggle }: { entry: FaqEntry; open: boolean; o
         <Text weight="semibold" size={17} style={styles.question}>
           {entry.question}
         </Text>
-        <SymbolView name={open ? "chevron.up" : "chevron.down"} tintColor={colors.dim} size={14} />
+        <SymbolView name={open ? { ios: "chevron.up", android: "expand_less" } : { ios: "chevron.down", android: "expand_more" }} tintColor={colors.dim} size={14} />
       </Pressable>
       {open && (
         <View style={styles.answer}>

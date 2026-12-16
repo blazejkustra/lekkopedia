@@ -45,7 +45,7 @@ function SpinButton({ spinning, onPress }: { spinning: boolean; onPress: () => v
         { backgroundColor: colors.accent, opacity: spinning ? 0.6 : 1, transform: [{ scale: pressed ? 0.97 : 1 }] },
       ]}
     >
-      <SymbolView name="dice.fill" size={22} tintColor={colors.accentInk} />
+      <SymbolView name={{ ios: "dice.fill", android: "casino" }} size={22} tintColor={colors.accentInk} />
       <Text weight="bold" size={20} style={{ color: colors.accentInk, lineHeight: 26 }}>
         Kręć
       </Text>

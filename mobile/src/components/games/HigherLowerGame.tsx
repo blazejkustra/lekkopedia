@@ -67,7 +67,7 @@ function GameOver({ score, onRestart }: { score: number; onRestart: () => void }
         Chłopa nie ma. Koniec przy wyniku {score}.
       </Text>
       <View style={styles.buttons}>
-        <QuizButton label="Jeszcze raz" icon="arrow.clockwise" onPress={onRestart} />
+        <QuizButton label="Jeszcze raz" icon={{ ios: "arrow.clockwise", android: "refresh" }} onPress={onRestart} />
       </View>
     </Animated.View>
   );
@@ -77,7 +77,7 @@ function RightVerdict() {
   const colors = useColors();
   return (
     <Animated.View entering={ZoomIn.duration(200)} style={styles.right}>
-      <SymbolView name="checkmark.circle.fill" tintColor={colors.good} size={22} />
+      <SymbolView name={{ ios: "checkmark.circle.fill", android: "check_circle" }} tintColor={colors.good} size={22} />
       <Text weight="semibold" size={17} tone="good">
         Zgadza się.
       </Text>
@@ -159,8 +159,8 @@ export function HigherLowerGame({ pool }: { pool: GameEpisode[] }) {
         </Text>
         {phase === "guessing" && (
           <View style={styles.buttons}>
-            <QuizButton label="Więcej" icon="arrow.up" onPress={() => guess("higher")} />
-            <QuizButton label="Mniej" icon="arrow.down" onPress={() => guess("lower")} />
+            <QuizButton label="Więcej" icon={{ ios: "arrow.up", android: "arrow_upward" }} onPress={() => guess("higher")} />
+            <QuizButton label="Mniej" icon={{ ios: "arrow.down", android: "arrow_downward" }} onPress={() => guess("lower")} />
           </View>
         )}
         {phase === "right" && <RightVerdict />}

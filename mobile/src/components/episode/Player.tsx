@@ -98,7 +98,7 @@ function PlayerFallback({ videoId, seconds }: { videoId: string; seconds: number
     >
       <Image source={{ uri: thumbUrl(videoId, 640) }} style={StyleSheet.absoluteFill} contentFit="cover" />
       <View style={styles.playOverlay}>
-        <SymbolView name="play.fill" size={28} tintColor="#fff" />
+        <SymbolView name={{ ios: "play.fill", android: "play_arrow" }} size={28} tintColor="#fff" />
       </View>
     </Pressable>
   );

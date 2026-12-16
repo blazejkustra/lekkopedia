@@ -35,7 +35,7 @@ export function QuizResult({ score, onRestart }: { score: number; onRestart: () 
         {rating.text}
       </Text>
       <View style={styles.again}>
-        <QuizButton label="Jeszcze raz" icon="arrow.clockwise" onPress={onRestart} />
+        <QuizButton label="Jeszcze raz" icon={{ ios: "arrow.clockwise", android: "refresh" }} onPress={onRestart} />
       </View>
     </View>
   );
