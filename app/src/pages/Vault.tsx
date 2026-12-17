@@ -57,7 +57,7 @@ function Gallery({ items }: { items: VaultItem[] }) {
               <span className="row-title">{item.title}</span>
               <span className="row-meta">
                 {KIND_LABELS[item.kind]}
-                {item.author && ` · ${item.author}`} · {formatDate(new Date(item.createdAt).toISOString().slice(0, 10))}
+                {item.author && `, autor: ${item.author}`}, {formatDate(new Date(item.createdAt).toISOString().slice(0, 10))}
               </span>
               {item.loreSlug && <Link href={paths.loreEntry(item.loreSlug)}>hasło w Lekkopedii</Link>}
             </figcaption>
@@ -99,7 +99,7 @@ function DropZone({ file, onFile }: { file: File | null; onFile: (file: File) =>
           }
         }}
       />
-      {preview ? <img src={preview} alt="Podgląd wybranego obrazka" /> : <span>Przeciągnij obrazek albo kliknij, żeby wybrać. Do 5 MB.</span>}
+      {preview ? <img src={preview} alt="Podgląd wybranego obrazka" /> : <span>Przeciągnij obrazek albo kliknij, żeby wybrać. PNG, JPG, WebP albo GIF, do 5 MB.</span>}
     </label>
   );
 }
@@ -114,10 +114,12 @@ function UploadForm() {
   const [loreSlug, setLoreSlug] = useState("");
   const [rights, setRights] = useState(false);
   const [status, setStatus] = useState<Status>({ kind: "idle" });
+  const [fileError, setFileError] = useState<string | null>(null);
 
   const pickFile = (picked: File) => {
     const problem = fileProblem(picked);
-    setStatus(problem ? { kind: "error", message: problem } : { kind: "idle" });
+    setFileError(problem);
+    setStatus({ kind: "idle" });
     setFile(problem ? null : picked);
   };
 
@@ -139,38 +141,54 @@ function UploadForm() {
 
   const ready = file !== null && title.trim().length >= 3 && rights && status.kind !== "sending";
   return (
-    <form className="vault-form" onSubmit={(event) => void send(event)}>
-      <h2>Dorzuć coś do skarbca</h2>
-      <p className="dim">Każde zgłoszenie oglądamy przed publikacją. Widać tylko zatwierdzone.</p>
-      <DropZone file={file} onFile={pickFile} />
+    <form className="form vault-form" onSubmit={(event) => void send(event)}>
+      <div className="vault-form-head">
+        <h2>Dorzuć coś do skarbca</h2>
+        <p className="meta">Każde zgłoszenie oglądamy przed publikacją. Widać tylko zatwierdzone.</p>
+      </div>
+      <div className="field">
+        <DropZone file={file} onFile={pickFile} />
+        {fileError && (
+          <p className="form-error" role="alert">
+            {fileError}
+          </p>
+        )}
+      </div>
       <label className="field">
-        <span>Tytuł</span>
-        <input value={title} onChange={(event) => setTitle(event.target.value)} maxLength={80} placeholder="Na przykład: Pani Kasia w 2026" required />
+        <span className="field-label">Tytuł</span>
+        <input className="input" value={title} onChange={(event) => setTitle(event.target.value)} maxLength={80} placeholder="Na przykład: Pani Kasia w 2026" required />
       </label>
       <fieldset className="field">
-        <legend>Rodzaj</legend>
-        <div className="segmented">
+        <legend className="field-label">Rodzaj</legend>
+        <div className="choices">
           {(Object.keys(KIND_LABELS) as VaultKind[]).map((option) => (
-            <button key={option} type="button" aria-pressed={kind === option} onClick={() => setKind(option)}>
+            <label key={option} className="check">
+              <input type="radio" name="vault-kind" value={option} checked={kind === option} onChange={() => setKind(option)} />
               {KIND_LABELS[option]}
-            </button>
+            </label>
           ))}
         </div>
       </fieldset>
       <label className="field">
-        <span>Podpis autora (opcjonalnie)</span>
-        <input value={author} onChange={(event) => setAuthor(event.target.value)} maxLength={40} placeholder="nick albo imię" />
+        <span className="field-label">
+          Podpis autora <span className="field-optional">(opcjonalnie)</span>
+        </span>
+        <input className="input" value={author} onChange={(event) => setAuthor(event.target.value)} maxLength={40} placeholder="nick albo imię" />
       </label>
       <label className="field">
-        <span>Hasło z Lekkopedii (opcjonalnie)</span>
-        <select value={loreSlug} onChange={(event) => setLoreSlug(event.target.value)}>
-          <option value="">bez hasła</option>
-          {(lore ?? []).map((entry) => (
-            <option key={entry.slug} value={entry.slug}>
-              {entry.name}
-            </option>
-          ))}
-        </select>
+        <span className="field-label">
+          Hasło z Lekkopedii <span className="field-optional">(opcjonalnie)</span>
+        </span>
+        <span className="select">
+          <select className="input" value={loreSlug} onChange={(event) => setLoreSlug(event.target.value)}>
+            <option value="">bez hasła</option>
+            {(lore ?? []).map((entry) => (
+              <option key={entry.slug} value={entry.slug}>
+                {entry.name}
+              </option>
+            ))}
+          </select>
+        </span>
       </label>
       <label className="check">
         <input type="checkbox" checked={rights} onChange={(event) => setRights(event.target.checked)} />
@@ -179,8 +197,16 @@ function UploadForm() {
       <button type="submit" className="button-primary" disabled={!ready}>
         {status.kind === "sending" ? "Wysyłam…" : "Wyślij do moderacji"}
       </button>
-      {status.kind === "sent" && <p className="notice">Dzięki. Pojawi się, kiedy ktoś je zatwierdzi.</p>}
-      {status.kind === "error" && <p className="notice notice-error">{status.message}</p>}
+      {status.kind === "sent" && (
+        <p className="form-status" role="status">
+          Dzięki. Pojawi się, kiedy ktoś je zatwierdzi.
+        </p>
+      )}
+      {status.kind === "error" && (
+        <p className="form-error" role="alert">
+          {status.message}
+        </p>
+      )}
     </form>
   );
 }
@@ -189,14 +215,12 @@ export function Vault() {
   const [filter, setFilter] = useState<VaultKind | null>(null);
   const items = useVaultApproved(filter);
   return (
-    <div className="page page-vault">
-      <div className="vault-head">
-        <h1>Skarbiec</h1>
-        <p className="lead">Memy i fan-arty od widzów. Pani Kasia w każdej możliwej formie mile widziana.</p>
-      </div>
+    <div className="page">
+      <h1>Skarbiec</h1>
+      <p className="lead">Memy i fan-arty od widzów. Pani Kasia w każdej możliwej formie mile widziana.</p>
       <div className="vault-layout">
-        <section className="vault-items">
-          <div className="segmented" role="tablist">
+        <section className="vault-items" aria-label="Galeria">
+          <div className="tabs" role="tablist">
             {FILTERS.map((option) => (
               <button key={option.label} type="button" role="tab" aria-selected={filter === option.value} onClick={() => setFilter(option.value)}>
                 {option.label}

@@ -1,0 +1,227 @@
+.feedback-form { max-width: var(--reading); }
+
+.feedback-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.feedback-sent {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  max-width: var(--reading);
+  border-top: 2px solid var(--ink);
+  padding-top: var(--space-5);
+}
+
+.feedback-sent p { margin: 0; }
+.feedback-sent .actions { margin-top: var(--space-2); }
+
+.vault-layout {
+  display: grid;
+  gap: var(--space-8);
+  margin-top: var(--space-6);
+}
+
+.vault-items .tabs { margin-bottom: var(--space-4); }
+
+.vault-gallery {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 160px;
+  column-gap: var(--space-4);
+}
+
+.vault-gallery li {
+  break-inside: avoid;
+  margin-bottom: var(--space-5);
+}
+
+.vault-gallery figure { margin: 0; }
+
+.vault-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+}
+
+.vault-gallery figcaption {
+  display: grid;
+  gap: var(--space-1);
+  padding-top: var(--space-2);
+}
+
+.vault-gallery figcaption a {
+  font-size: var(--size-meta);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+@media (pointer: coarse) {
+  .vault-gallery figcaption a { display: flex; align-items: center; min-height: 44px; justify-self: start; }
+}
+
+.vault-form {
+  border-top: 2px solid var(--ink);
+  padding-top: var(--space-5);
+}
+
+.vault-form-head { display: grid; gap: var(--space-2); }
+
+.dropzone {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  border: 2px solid var(--ink);
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.dropzone:focus-within,
+.dropzone.is-dragging {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.dropzone input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.dropzone img {
+  max-width: 100%;
+  max-height: 220px;
+}
+
+.select {
+  position: relative;
+  display: block;
+}
+
+.select::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: var(--space-4);
+  width: 8px;
+  height: 8px;
+  border: solid var(--ink);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-75%) rotate(45deg);
+  pointer-events: none;
+}
+
+.select .input { padding-right: var(--space-7); }
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-6);
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-2) 0;
+  line-height: 1.45;
+}
+
+.check input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+}
+
+.moderation-login {
+  max-width: 420px;
+  margin-top: var(--space-5);
+}
+
+.moderation-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-5) 0 var(--space-2);
+}
+
+.moderation-count strong {
+  font-size: var(--size-h2);
+  line-height: 1.25;
+}
+
+.moderation-count .text-button { margin-left: auto; }
+.moderation-tabs { margin-bottom: var(--space-4); }
+
+.moderation-item {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5) 0;
+}
+
+.moderation-item img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  background: var(--surface);
+}
+
+.moderation-missing {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+  background: var(--surface);
+  color: var(--ink-2);
+}
+
+.moderation-details p { margin: 0 0 var(--space-1); }
+
+.moderation-error {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.load-more { margin-top: var(--space-3); }
+.is-hidden { display: none; }
+
+.feedback-status { margin-bottom: var(--space-3); }
+
+.feedback-item {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) 0;
+}
+
+.feedback-item p { margin: 0; }
+
+.feedback-text {
+  max-width: var(--reading);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.feedback-item .actions { margin-top: var(--space-2); }
+
+@media (min-width: 960px) {
+  .vault-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+    align-items: start;
+    gap: var(--space-7);
+  }
+
+  .vault-gallery { columns: 3 200px; }
+}

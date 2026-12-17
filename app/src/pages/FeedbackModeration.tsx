@@ -59,16 +59,16 @@ function FeedbackCard({ item, secret }: { item: FeedbackItem; secret: string }) 
     <li className="feedback-item">
       <p className="feedback-text">{item.text}</p>
       <p className="row-meta">
-        {itemDate(item.createdAt)} · {item.contact ? `kontakt: ${item.contact}` : "bez kontaktu"}
+        {itemDate(item.createdAt)}, {item.contact ? `kontakt: ${item.contact}` : "bez kontaktu"}
       </p>
       <p className="row-meta">
         Ze strony: {isInternal(item.path) ? <Link href={item.path}>{readablePath(item.path)}</Link> : item.path}
       </p>
-      <div className="moderation-actions">
+      <div className="actions">
         <button type="button" className="button-primary" disabled={busy} onClick={() => void toggle()}>
           {item.status === "new" ? "Załatwione" : "Przywróć jako nowe"}
         </button>
-        <button type="button" className="button-danger" disabled={busy} onClick={destroy}>
+        <button type="button" className="button-secondary" disabled={busy} onClick={destroy}>
           Usuń
         </button>
       </div>
@@ -81,7 +81,7 @@ export function FeedbackList({ secret }: { secret: string }) {
   const shown = useQuery(api.feedback.list, { secret, status });
   return (
     <>
-      <div className="segmented feedback-status" role="tablist" aria-label="Status zgłoszeń">
+      <div className="tabs feedback-status" role="tablist" aria-label="Status zgłoszeń">
         <button type="button" role="tab" aria-selected={status === "new"} onClick={() => setStatus("new")}>
           Nowe
         </button>
@@ -90,9 +90,9 @@ export function FeedbackList({ secret }: { secret: string }) {
         </button>
       </div>
       {!shown && <p className="dim">wczytywanie…</p>}
-      {shown && shown.length === 0 && <p className="notice">{status === "new" ? "Nic nowego. Widzowie są zadowoleni." : "Nic jeszcze nie załatwiono."}</p>}
+      {shown && shown.length === 0 && <p>{status === "new" ? "Nic nowego. Widzowie są zadowoleni." : "Nic jeszcze nie załatwiono."}</p>}
       {shown && shown.length > 0 && (
-        <ul className="feedback-list">
+        <ul className="rows">
           {shown.map((item) => (
             <FeedbackCard key={item._id} item={item} secret={secret} />
           ))}

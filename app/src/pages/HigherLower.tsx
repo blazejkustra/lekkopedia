@@ -79,17 +79,17 @@ function Game({ pool }: { pool: GameEpisode[] }) {
 
   return (
     <div className="hl-game">
-      <p className="hl-score">
-        Wynik <strong>{score}</strong> · rekord <strong>{best}</strong>
+      <p className="game-meta">
+        Wynik <strong>{score}</strong>, rekord <strong>{best}</strong>
       </p>
       <div className="hl-board">
         <EpisodeSide episode={left} hidden={false} />
         <div className="hl-middle">
           <p>
-            Ten po prawej <span className="hl-question">ma więcej czy mniej wyświetleń?</span>
+            Drugi odcinek <span className="hl-question">ma więcej czy mniej wyświetleń?</span>
           </p>
           {phase === "guessing" && (
-            <div className="hl-buttons">
+            <div className="actions hl-buttons">
               <button type="button" className="button-primary" onClick={() => guess("higher")}>
                 Więcej
               </button>
@@ -98,10 +98,10 @@ function Game({ pool }: { pool: GameEpisode[] }) {
               </button>
             </div>
           )}
-          {phase === "right" && <p className="hl-verdict hl-right">Zgadza się.</p>}
+          {phase === "right" && <p className="verdict-good">Zgadza się.</p>}
           {phase === "wrong" && (
-            <div className="hl-verdict hl-wrong">
-              <p>Chłopa nie ma. Koniec przy wyniku {score}.</p>
+            <div className="hl-wrong">
+              <p className="verdict-bad">Chłopa nie ma. Koniec przy wyniku {score}.</p>
               <button type="button" className="button-primary" onClick={restart}>
                 Jeszcze raz
               </button>
@@ -111,7 +111,7 @@ function Game({ pool }: { pool: GameEpisode[] }) {
         <EpisodeSide episode={right} hidden={phase === "guessing"} />
       </div>
       {phase !== "guessing" && (
-        <p className="dim hl-links">
+        <p className="hl-link">
           <Link href={paths.episode(right.videoId)}>Otwórz „{right.title}”</Link>
         </p>
       )}

@@ -1,0 +1,203 @@
+.list-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+  margin-bottom: var(--space-6);
+}
+
+.list-controls .input { flex: 1 1 240px; max-width: 360px; }
+
+.tier-section { margin-top: var(--space-7); }
+
+.tier-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.tier-heading .tier {
+  font-size: inherit;
+  line-height: inherit;
+  padding: 0.1em 0.35em;
+}
+
+.tier-heading .tier-2,
+.tier-heading .tier-1 { padding: 0; }
+
+.tier-heading .meta,
+.section-title .meta {
+  font-weight: 400;
+}
+
+.lore-rows a,
+.people-rows a { padding: var(--space-3) 0; }
+
+.lore-rows .row-text,
+.lore-rows .row-meta,
+.people-rows .row-meta { margin-top: var(--space-1); }
+
+.lore-rows .row-text { max-width: var(--reading); }
+
+.tier-more { margin-top: var(--space-1); }
+
+.entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-3) 0 var(--space-5);
+}
+
+.entry-appearances { margin-top: var(--space-6); }
+
+.section-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.occurrence-rows .timed-link { padding: var(--space-3) 0; }
+
+.occurrence-rows .row-text {
+  max-width: var(--reading);
+  overflow-wrap: anywhere;
+}
+
+.occurrence-rows .row-meta { margin-top: var(--space-1); }
+
+.ranking-columns { display: grid; gap: 0 var(--space-7); }
+.ranking { margin-top: var(--space-6); }
+.ranking-note { margin: var(--space-1) 0 var(--space-3); }
+.ranking-row { grid-template-columns: 40px minmax(0, 1fr) auto; }
+
+.ranking-place {
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.person-search { margin: 0 0 var(--space-3); }
+
+.timeline { margin-top: var(--section-gap); }
+
+.event {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  padding: var(--space-4) 0;
+}
+
+.event-date {
+  margin: 0;
+  font-size: var(--size-meta);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.event-uncertain { font-weight: 400; }
+
+.event-description {
+  max-width: var(--reading);
+  margin: var(--space-1) 0 0;
+}
+
+.event-episode {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+  text-decoration: none;
+}
+
+.event-episode:hover { text-decoration: none; }
+
+.event-episode-title {
+  display: block;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.event-episode:hover .event-episode-title { text-decoration-thickness: 2px; }
+
+.event-more {
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--size-meta);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.event-more li { padding: var(--space-1) 0; }
+
+.faq {
+  margin-top: var(--space-6);
+  border-top: 2px solid var(--ink);
+}
+
+.faq details + details { border-top: 1px solid var(--line); }
+.faq details[open] { padding-bottom: var(--space-4); }
+
+.faq summary {
+  padding: var(--space-3) 0;
+  font-size: var(--size-h3);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.faq summary:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.faq-answer {
+  max-width: var(--reading);
+  margin: 0 0 var(--space-2);
+}
+
+.page-404 { padding-top: var(--space-6); }
+
+.head-404 {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.code-404 {
+  margin: 0 0 var(--space-2);
+  color: var(--ink-2);
+}
+
+.head-404 .sticker { flex-shrink: 0; width: auto; height: 120px; }
+
+@media (pointer: coarse) {
+  .crumbs a,
+  .event-more a,
+  .faq .row-meta a,
+  .person-search a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+@media (min-width: 720px) {
+  .event { grid-template-columns: 176px minmax(0, 1fr); }
+  .event-date { padding-top: 3px; }
+
+  .event-episode {
+    grid-template-columns: 192px minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
+  .head-404 .sticker { height: 160px; }
+}
+
+@media (min-width: 960px) {
+  .ranking-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}

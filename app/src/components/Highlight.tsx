@@ -70,6 +70,31 @@ function splitByRanges(text: string, ranges: Range[]) {
   return parts;
 }
 
+function withoutOverlaps(ranges: Range[]) {
+  const kept: Range[] = [];
+  for (const range of ranges) {
+    const last = kept[kept.length - 1];
+    if (!last || range.start >= last.end) {
+      kept.push(range);
+    }
+  }
+  return kept;
+}
+
+function exactRanges(text: string, phrases: string[]) {
+  const tokens = tokenize(text);
+  const ranges = phrases
+    .map((phrase) => tokenize(phrase).map((token) => token.word))
+    .filter((words) => words.length > 0)
+    .flatMap((words) => phraseRanges(tokens, words))
+    .sort((a, b) => a.start - b.start);
+  return withoutOverlaps(ranges);
+}
+
 export function Highlight({ text, term }: { text: string; term: string }) {
   return <>{splitByRanges(text, matchRanges(text, term))}</>;
+}
+
+export function PhraseHighlight({ text, phrases }: { text: string; phrases: string[] }) {
+  return <>{splitByRanges(text, exactRanges(text, phrases))}</>;
 }

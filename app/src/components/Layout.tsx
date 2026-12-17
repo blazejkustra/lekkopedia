@@ -2,8 +2,7 @@ import { useEffect, type ReactNode } from "react";
 import { Link } from "../lib/router.tsx";
 import { FeedbackLink } from "./FeedbackLink.tsx";
 import { useTheme, type Theme } from "../lib/theme.ts";
-import { SECTIONS, TopBar, useGames, type NavItem } from "./Navigation.tsx";
-import { Ticker } from "./Ticker.tsx";
+import { ArchiveCount, SECTIONS, TopBar, useGames, type NavItem } from "./Navigation.tsx";
 
 function FooterList({ title, items }: { title: string; items: NavItem[] }) {
   return (
@@ -19,7 +18,6 @@ function FooterList({ title, items }: { title: string; items: NavItem[] }) {
     </div>
   );
 }
-
 
 function MoonIcon() {
   return (
@@ -46,8 +44,9 @@ function SunIcon() {
 function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
   const label = theme === "light" ? "Przełącz na ciemny motyw" : "Przełącz na jasny motyw";
   return (
-    <button type="button" className="theme-toggle" onClick={onToggle} aria-label={label} title={label}>
+    <button type="button" className="text-button theme-toggle" onClick={onToggle} aria-label={label}>
       {theme === "light" ? <MoonIcon /> : <SunIcon />}
+      {theme === "light" ? "Ciemny motyw" : "Jasny motyw"}
     </button>
   );
 }
@@ -61,11 +60,14 @@ function Footer({ theme, onToggleTheme }: { theme: Theme; onToggleTheme: () => v
         <FooterList title="Zagraj" items={games} />
       </div>
       <div className="footer-bottom">
-        <span>
+        <p className="footer-note">
           Archiwum fanowskie Lekko Stronniczego. Transkrypcje z automatycznych napisów YouTube, więc chłop czasem przekręci słowo.{" "}
           <FeedbackLink className="footer-feedback">Zgłoś uwagę</FeedbackLink>
-        </span>
-        <ThemeToggle theme={theme} onToggle={onToggleTheme} />
+        </p>
+        <div className="footer-end">
+          <ArchiveCount />
+          <ThemeToggle theme={theme} onToggle={onToggleTheme} />
+        </div>
       </div>
     </footer>
   );
@@ -78,7 +80,6 @@ export function Layout({ children }: { children: ReactNode }) {
   }, [theme]);
   return (
     <div className="app">
-      <Ticker />
       <TopBar />
       <main className="main">{children}</main>
       <Footer theme={theme} onToggleTheme={toggle} />

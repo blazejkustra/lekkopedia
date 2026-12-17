@@ -6,6 +6,7 @@ import { SearchBox } from "../components/SearchBox.tsx";
 import { Thumb } from "../components/Thumb.tsx";
 import { useDebounced, useSearch, type SearchResult, type SegmentHit, type TopicHit } from "../data/archive.ts";
 import type { EpisodeRef } from "../data/types.ts";
+import { excerptAround } from "../lib/excerpt.ts";
 import { formatDate, formatTimestamp } from "../lib/format.ts";
 import { parseEpisodeNumber, useEpisodeNumberLookup, type NumberLookup } from "../data/episodeNumbers.ts";
 import { useSearchChips } from "../data/searchChips.ts";
@@ -16,26 +17,6 @@ type EpisodeGroup = { episode: EpisodeRef; moments: Moment[] };
 
 function topicMoment(topic: TopicHit): Moment {
   return { key: topic._id, startSeconds: topic.startSeconds, title: topic.title, text: topic.summary };
-}
-
-const EXCERPT_BEFORE = 90;
-const EXCERPT_LENGTH = 260;
-
-function foldForSearch(text: string) {
-  return text.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/\p{M}/gu, "");
-}
-
-function excerptAround(text: string, term: string) {
-  if (text.length <= EXCERPT_LENGTH) {
-    return text;
-  }
-  const folded = foldForSearch(text);
-  const phraseAt = folded.indexOf(foldForSearch(term.trim()));
-  const wordAt = folded.indexOf(foldForSearch(term.trim().split(/\s+/)[0] ?? ""));
-  const position = phraseAt >= 0 ? phraseAt : wordAt;
-  const start = Math.max(0, position - EXCERPT_BEFORE);
-  const end = Math.min(text.length, start + EXCERPT_LENGTH);
-  return `${start > 0 ? "…" : ""}${text.slice(start, end).trim()}${end < text.length ? "…" : ""}`;
 }
 
 function segmentMoment(segment: SegmentHit, term: string): Moment {
@@ -79,30 +60,32 @@ function GroupRow({ group, term }: { group: EpisodeGroup; term: string }) {
   return (
     <li className="hit-group">
       <Link className="hit-thumb" href={paths.episode(episode.videoId, first.startSeconds)} tabIndex={-1} aria-hidden="true">
-        <Thumb videoId={episode.videoId} title={episode.title} badge={formatTimestamp(first.startSeconds)} sizes="(max-width: 640px) 112px, 176px" />
+        <Thumb videoId={episode.videoId} title={episode.title} badge={formatTimestamp(first.startSeconds)} sizes="(max-width: 720px) 128px, 192px" />
       </Link>
       <div className="hit-head">
-        <Link className="hit-episode" href={paths.episode(episode.videoId)}>
-          {episode.title}
-        </Link>
+        <h3>
+          <Link className="hit-episode" href={paths.episode(episode.videoId)}>
+            {episode.title}
+          </Link>
+        </h3>
         <span className="row-meta">{formatDate(episode.date)}</span>
       </div>
       <ul className="hit-moments">
-          {moments.map((moment) => (
-            <li key={moment.key}>
-              <Link href={paths.episode(episode.videoId, moment.startSeconds)}>
-                <span className="time">{formatTimestamp(moment.startSeconds)}</span>
-                <span className="hit-text">
-                  {moment.title && (
-                    <strong>
-                      <Highlight text={moment.title} term={term} />{" "}
-                    </strong>
-                  )}
-                  <Highlight text={moment.text} term={term} />
-                </span>
-              </Link>
-            </li>
-          ))}
+        {moments.map((moment) => (
+          <li key={moment.key}>
+            <Link className="timed-link" href={paths.episode(episode.videoId, moment.startSeconds)}>
+              <span className="time">{formatTimestamp(moment.startSeconds)}</span>
+              <span className="hit-text">
+                {moment.title && (
+                  <strong>
+                    <Highlight text={moment.title} term={term} />{" "}
+                  </strong>
+                )}
+                <Highlight text={moment.text} term={term} />
+              </span>
+            </Link>
+          </li>
+        ))}
       </ul>
     </li>
   );
@@ -126,13 +109,13 @@ function MissingNumber({ lookup }: { lookup: NumberLookup }) {
 function NumberMatches({ lookup }: { lookup: NumberLookup }) {
   return (
     <section className="number-matches">
-      <h2 className="label">
-        Odcinek #{lookup.number} <span>{lookup.matches.length}</span>
+      <h2 className="results-heading">
+        Odcinek #{lookup.number} <span className="meta">{lookup.matches.length}</span>
       </h2>
       <ul className="episode-rows">
         {lookup.matches.map((episode) => (
           <li key={episode.videoId}>
-            <Link href={paths.episode(episode.videoId)}>
+            <Link className="row-link" href={paths.episode(episode.videoId)}>
               <Thumb videoId={episode.videoId} title={episode.title} sizes="(max-width: 640px) 132px, 176px" eager />
               <span>
                 <span className="row-title">{episode.title}</span>
@@ -176,15 +159,15 @@ function Results({ term, lookup }: { term: string; lookup: NumberLookup | null |
   }
   return (
     <div className="results">
-      <p className="results-head">
+      <p className="results-head meta">
         <Link href={paths.counter(term)}>ile razy padło</Link>
       </p>
       {sections.map((section) => (
-        <section key={section.label}>
-          <h2 className="label">
-            {section.label} <span>{momentCount(section.groups)}</span>
+        <section key={section.label} className="results-section">
+          <h2 className="results-heading">
+            {section.label} <span className="meta">{momentCount(section.groups)}</span>
           </h2>
-          <ul className="hit-groups">
+          <ul className="rows hit-groups">
             {section.groups.map((group) => (
               <GroupRow key={group.episode.videoId} group={group} term={term} />
             ))}
@@ -230,10 +213,10 @@ export function Search({ initialTerm }: { initialTerm: string }) {
         <Results term={debounced} lookup={debouncedLookup} />
       ) : (
         <div className="search-empty">
-          <p className="label">Spróbuj</p>
+          <p className="meta">Spróbuj</p>
           <div className="chips">
             {chips.map((example) => (
-              <button key={example} type="button" onClick={() => setTerm(example)}>
+              <button key={example} type="button" className="chip" onClick={() => setTerm(example)}>
                 {example}
               </button>
             ))}

@@ -50,7 +50,7 @@ export function Faq() {
         {entries.map((entry, index) => (
           <details key={entry.question} open={index === 0}>
             <summary>{entry.question}</summary>
-            <p>{entry.answer}</p>
+            <p className="faq-answer">{entry.answer}</p>
             <Sources entry={entry} />
           </details>
         ))}

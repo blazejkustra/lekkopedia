@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Layout } from "./components/Layout.tsx";
 import { useRoute, type Route } from "./lib/router.tsx";
+import { documentTitle } from "./lib/title.ts";
 import { Episode } from "./pages/Episode.tsx";
 import { Faq } from "./pages/Faq.tsx";
 import { Feedback } from "./pages/Feedback.tsx";
@@ -19,7 +20,7 @@ import { VaultModeration } from "./pages/VaultModeration.tsx";
 
 const TITLES: Partial<Record<Route["name"], string>> = {
   search: "Szukaj",
-  lore: "Lekkopedia",
+  lore: "Hasła",
   ranking: "Ranking",
   timeline: "Historia kanału",
   people: "Ludzie",
@@ -46,8 +47,7 @@ function pageKey(route: Route) {
 
 function useDocumentTitle(route: Route) {
   useEffect(() => {
-    const title = TITLES[route.name];
-    document.title = title ? `${title} · Lekkopedia` : "Lekkopedia: archiwum Lekko Stronniczego";
+    document.title = documentTitle(TITLES[route.name]);
   }, [route.name]);
 }
 

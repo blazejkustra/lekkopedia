@@ -5,6 +5,7 @@ import type { Id } from "../../convex/_generated/dataModel";
 import { formatDate } from "../lib/format.ts";
 import { Link, paths } from "../lib/router.tsx";
 import { readStored, writeStored } from "../lib/storage.ts";
+import { documentTitle } from "../lib/title.ts";
 import { FeedbackList, useNewFeedbackCount } from "./FeedbackModeration.tsx";
 
 const SECRET_KEY = "lekkopedia-skarbiec-admin";
@@ -49,8 +50,10 @@ class SecretBoundary extends Component<{ onLogout: () => void; children: ReactNo
       ? "Serwer nie przyjął tego sekretu. Sprawdź, czy wklejasz sekret z właściwego środowiska."
       : "Nie udało się pobrać zgłoszeń. Spróbuj odświeżyć stronę.";
     return (
-      <div className="notice notice-error moderation-error">
-        <p>{message}</p>
+      <div className="moderation-error">
+        <p className="form-error" role="alert">
+          {message}
+        </p>
         <button type="button" className="button-primary" onClick={this.props.onLogout}>
           Wpisz sekret jeszcze raz
         </button>
@@ -68,15 +71,15 @@ function SecretForm({ onSubmit }: { onSubmit: (secret: string) => void }) {
     }
   };
   return (
-    <form className="moderation-login" onSubmit={submit}>
+    <form className="form moderation-login" onSubmit={submit}>
       <label className="field">
-        <span>Sekret administratora skarbca</span>
-        <input type="password" autoComplete="current-password" value={value} onChange={(event) => setValue(event.target.value)} />
+        <span className="field-label">Sekret administratora skarbca</span>
+        <input className="input" type="password" autoComplete="current-password" value={value} onChange={(event) => setValue(event.target.value)} />
       </label>
       <button type="submit" className="button-primary" disabled={!value.trim()}>
         Zaloguj
       </button>
-      <p className="row-meta">Sekret zostaje tylko w tej przeglądarce i sprawdza go serwer.</p>
+      <p className="meta">Sekret zostaje tylko w tej przeglądarce i sprawdza go serwer.</p>
     </form>
   );
 }
@@ -91,7 +94,7 @@ function ItemDetails({ item }: { item: ModerationItem }) {
     <div className="moderation-details">
       <p className="row-title">{item.title}</p>
       <p className="row-meta">
-        {KIND_LABELS[item.kind]} · {item.author ?? "anonim"} · {itemDate(item.createdAt)}
+        {KIND_LABELS[item.kind]}, autor: {item.author ?? "anonim"}, {itemDate(item.createdAt)}
       </p>
       {item.loreSlug && (
         <p className="row-meta">
@@ -130,7 +133,7 @@ function ItemCard({ item, actions }: { item: ModerationItem; actions: ReactNode 
     <li className="moderation-item">
       {item.url ? <img src={item.url} alt={item.title} loading="lazy" /> : <div className="moderation-missing">Brak pliku</div>}
       <ItemDetails item={item} />
-      <div className="moderation-actions">{actions}</div>
+      <div className="actions">{actions}</div>
     </li>
   );
 }
@@ -147,7 +150,7 @@ function PendingList({ secret, onCount }: { secret: string; onCount: (count: num
     return <p className="dim">wczytywanie…</p>;
   }
   if (items.length === 0) {
-    return <p className="notice">Nic nie czeka na moderację.</p>;
+    return <p>Nic nie czeka na moderację.</p>;
   }
   const reject = (item: ModerationItem) => {
     if (confirmRemoval(item.title)) {
@@ -155,7 +158,7 @@ function PendingList({ secret, onCount }: { secret: string; onCount: (count: num
     }
   };
   return (
-    <ul className="moderation-list">
+    <ul className="rows">
       {items.map((item) => (
         <ItemCard
           key={item._id}
@@ -165,7 +168,7 @@ function PendingList({ secret, onCount }: { secret: string; onCount: (count: num
               <button type="button" className="button-primary" disabled={busy === item._id} onClick={() => void decide(item._id, "approved")}>
                 Zatwierdź
               </button>
-              <button type="button" className="button-danger" disabled={busy === item._id} onClick={() => reject(item)}>
+              <button type="button" className="button-secondary" disabled={busy === item._id} onClick={() => reject(item)}>
                 Odrzuć
               </button>
             </>
@@ -183,7 +186,7 @@ function ApprovedList({ secret }: { secret: string }) {
     return <p className="dim">wczytywanie…</p>;
   }
   if (results.length === 0) {
-    return <p className="notice">W galerii nic jeszcze nie ma.</p>;
+    return <p>W galerii nic jeszcze nie ma.</p>;
   }
   const remove = (item: ModerationItem) => {
     if (confirmRemoval(item.title)) {
@@ -192,13 +195,13 @@ function ApprovedList({ secret }: { secret: string }) {
   };
   return (
     <>
-      <ul className="moderation-list">
+      <ul className="rows">
         {results.map((item) => (
           <ItemCard
             key={item._id}
             item={item}
             actions={
-              <button type="button" className="button-danger" disabled={busy === item._id} onClick={() => remove(item)}>
+              <button type="button" className="button-secondary" disabled={busy === item._id} onClick={() => remove(item)}>
                 Usuń z galerii
               </button>
             }
@@ -206,7 +209,7 @@ function ApprovedList({ secret }: { secret: string }) {
         ))}
       </ul>
       {status === "CanLoadMore" && (
-        <button type="button" className="show-more" onClick={() => loadMore(APPROVED_PAGE)}>
+        <button type="button" className="text-button load-more" onClick={() => loadMore(APPROVED_PAGE)}>
           Pokaż więcej
         </button>
       )}
@@ -217,7 +220,7 @@ function ApprovedList({ secret }: { secret: string }) {
 function usePendingTitle(count: number | null) {
   useEffect(() => {
     if (count !== null) {
-      document.title = `(${count}) Moderacja skarbca · Lekkopedia`;
+      document.title = `(${count}) ${documentTitle("Moderacja skarbca")}`;
     }
   }, [count]);
 }
@@ -231,11 +234,11 @@ function Moderation({ secret, onLogout }: { secret: string; onLogout: () => void
     <>
       <p className="moderation-count">
         <strong>{pendingCount ?? "…"}</strong> {pendingCount === 1 ? "zgłoszenie czeka" : "zgłoszeń czeka"} na decyzję
-        <button type="button" className="link-button" onClick={onLogout}>
+        <button type="button" className="text-button" onClick={onLogout}>
           wyloguj
         </button>
       </p>
-      <div className="segmented" role="tablist">
+      <div className="tabs moderation-tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === "pending"} onClick={() => setTab("pending")}>
           Oczekujące{pendingCount !== null ? ` (${pendingCount})` : ""}
         </button>

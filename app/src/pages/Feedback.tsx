@@ -30,13 +30,13 @@ function safeReturnPath(from: string) {
 function Sent({ from, onAnother }: { from: string; onAnother: () => void }) {
   return (
     <div className="feedback-sent">
-      <p className="feedback-sent-title">Dzięki, dotarło.</p>
+      <h2>Dzięki, dotarło.</h2>
       <p>Każde zgłoszenie czytamy. Jeśli podałeś kontakt, odezwiemy się, gdy coś poprawimy.</p>
-      <div className="sb-actions">
+      <div className="actions">
         <Link className="button-primary" href={safeReturnPath(from)}>
           Wróć tam, gdzie byłeś
         </Link>
-        <button type="button" className="show-more" onClick={onAnother}>
+        <button type="button" className="button-secondary" onClick={onAnother}>
           Zgłoś coś jeszcze
         </button>
       </div>
@@ -75,10 +75,11 @@ export function Feedback({ initialText, from }: { initialText: string; from: str
       {status.kind === "sent" ? (
         <Sent from={from} onAnother={startOver} />
       ) : (
-        <form className="feedback-form" onSubmit={(event) => void send(event)}>
+        <form className="form feedback-form" onSubmit={(event) => void send(event)}>
           <label className="field">
-            <span>Co się stało?</span>
+            <span className="field-label">Co się stało?</span>
             <textarea
+              className="input"
               value={text}
               onChange={(event) => setText(event.target.value)}
               maxLength={MAX_TEXT}
@@ -88,18 +89,24 @@ export function Feedback({ initialText, from }: { initialText: string; from: str
             />
           </label>
           <label className="field">
-            <span>Kontakt, jeśli chcesz odpowiedzi (opcjonalnie)</span>
-            <input value={contact} onChange={(event) => setContact(event.target.value)} maxLength={120} placeholder="e-mail albo nick" />
+            <span className="field-label">
+              Kontakt, jeśli chcesz odpowiedzi <span className="field-optional">(opcjonalnie)</span>
+            </span>
+            <input className="input" value={contact} onChange={(event) => setContact(event.target.value)} maxLength={120} placeholder="e-mail albo nick" />
           </label>
           <label className="feedback-trap" aria-hidden="true">
             Strona
             <input tabIndex={-1} autoComplete="off" value={website} onChange={(event) => setWebsite(event.target.value)} />
           </label>
-          {from && <p className="row-meta">Wysyłasz ze strony {readablePath(from)}</p>}
+          {from && <p className="meta">Wysyłasz ze strony {readablePath(from)}</p>}
           <button type="submit" className="button-primary" disabled={!ready}>
             {status.kind === "sending" ? "Wysyłam…" : "Wyślij"}
           </button>
-          {status.kind === "error" && <p className="notice notice-error">{status.message}</p>}
+          {status.kind === "error" && (
+            <p className="form-error" role="alert">
+              {status.message}
+            </p>
+          )}
         </form>
       )}
     </div>

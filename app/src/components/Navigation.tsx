@@ -86,9 +86,9 @@ function GameList({ games, onPick }: { games: NavItem[]; onPick: () => void }) {
     <ul className="game-list">
       {games.map((game) => (
         <li key={game.href}>
-          <Link href={game.href} onClick={onPick}>
-            <strong>{game.label}</strong>
-            <span>{game.description}</span>
+          <Link className="row-link" href={game.href} onClick={onPick}>
+            <span className="row-title">{game.label}</span>
+            <span className="row-meta">{game.description}</span>
           </Link>
         </li>
       ))}
@@ -114,17 +114,16 @@ function MobileMenu({ current, onPick }: { current: string; onPick: () => void }
       <FeedbackLink className="mobile-feedback" onClick={onPick}>
         Zgłoś uwagę albo błąd
       </FeedbackLink>
-      <ArchiveCount />
     </div>
   );
 }
 
-function ArchiveCount() {
+export function ArchiveCount() {
   const pool = useGamePool();
   if (!pool) {
     return null;
   }
-  return <span className="topbar-stats">{countLabel(pool.length, "film", "filmy", "filmów")} w archiwum</span>;
+  return <span className="archive-count">{countLabel(pool.length, "film", "filmy", "filmów")} w archiwum</span>;
 }
 
 export function TopBar() {
@@ -141,7 +140,7 @@ export function TopBar() {
   return (
     <header className="topbar" ref={ref}>
       <div className="topbar-row">
-        <Link className="brand" href={paths.home()} onClick={close}>
+        <Link className="wordmark caption" href={paths.home()} onClick={close}>
           lekkopedia
         </Link>
         <nav className="topbar-links" aria-label="Główne">
@@ -152,7 +151,6 @@ export function TopBar() {
           ))}
         </nav>
         <div className="topbar-end">
-          <ArchiveCount />
           <button
             type="button"
             className={gamesActive ? "play-button is-current" : "play-button"}

@@ -84,3 +84,10 @@ export function minutesLabel(seconds: number) {
 export function yearOf(date: string | undefined) {
   return date ? Number(date.slice(0, 4)) : null;
 }
+
+export function formatLongDate(date: string | undefined) {
+  if (!date || date.length < 10) {
+    return formatDate(date);
+  }
+  return new Date(`${date.slice(0, 10)}T12:00:00`).toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" });
+}

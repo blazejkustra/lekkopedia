@@ -112,22 +112,31 @@ function ratingFor(score: number) {
   return RATINGS.find((rating) => score >= rating.min) ?? RATINGS[RATINGS.length - 1];
 }
 
-function optionState(option: Option, chosen: Option | null) {
-  if (!chosen) {
-    return "";
+type OptionState = { className: string; label: string } | null;
+
+function optionState(option: Option, chosen: Option | null): OptionState {
+  if (chosen && option.correct) {
+    return { className: "is-correct", label: "Dobra odpowiedź" };
   }
-  if (option.correct) {
-    return "is-correct";
+  if (chosen && option === chosen) {
+    return { className: "is-wrong", label: "Twoja odpowiedź" };
   }
-  return option === chosen ? "is-wrong" : "";
+  return null;
 }
 
 function OptionButton({ option, chosen, onChoose }: { option: Option; chosen: Option | null; onChoose: (option: Option) => void }) {
+  const state = optionState(option, chosen);
   return (
     <li>
-      <button type="button" className={optionState(option, chosen)} disabled={chosen !== null} onClick={() => onChoose(option)}>
+      <button
+        type="button"
+        className={state ? `quiz-option ${state.className}` : "quiz-option"}
+        disabled={chosen !== null}
+        onClick={() => onChoose(option)}
+      >
         {option.thumb && <Thumb videoId={option.thumb.videoId} title={option.thumb.title} sizes="(max-width: 640px) 45vw, 240px" />}
-        <span>{option.label}</span>
+        <span className="quiz-option-label">{option.label}</span>
+        {state && <span className="quiz-option-state">{state.label}</span>}
       </button>
     </li>
   );
@@ -144,6 +153,11 @@ function QuestionCard({ question, onAnswer }: { question: Question; onAnswer: (c
           <Thumb videoId={question.detailThumb.videoId} title={question.detailThumb.title} sizes="(max-width: 640px) 100vw, 420px" eager />
         </div>
       )}
+      {question.quote && (
+        <p className="spoken quiz-quote">
+          <span className="caption">{question.quote}</span>
+        </p>
+      )}
       {question.detail && <p className="quiz-detail">{question.detail}</p>}
       <ul className={withThumbs ? "quiz-options quiz-options-thumbs" : "quiz-options"}>
         {question.options.map((option) => (
@@ -152,7 +166,7 @@ function QuestionCard({ question, onAnswer }: { question: Question; onAnswer: (c
       </ul>
       {chosen && (
         <div className="quiz-after">
-          <p className={chosen.correct ? "quiz-verdict is-correct" : "quiz-verdict is-wrong"}>{chosen.correct ? "Dobrze." : "Pudło."}</p>
+          <p className={chosen.correct ? "verdict-good" : "verdict-bad"}>{chosen.correct ? "Dobrze." : "Pudło."}</p>
           <p>
             {question.explanation.text} <Link href={question.explanation.href}>Zobacz ten moment: {question.explanation.label}</Link>
           </p>
@@ -186,15 +200,17 @@ function Result({ score, onRestart }: { score: number; onRestart: () => void }) 
   const rating = ratingFor(score);
   return (
     <div className="quiz-result">
+      <div>
+        <p className="display">
+          {score} / {QUESTION_COUNT}
+        </p>
+        <h2>{rating.title}</h2>
+        <p>{rating.text}</p>
+        <button type="button" className="button-primary" onClick={onRestart}>
+          Jeszcze raz
+        </button>
+      </div>
       <Sticker name={rating.sticker} height={160} tilt={-5} eager />
-      <p className="quiz-score">
-        {score} / {QUESTION_COUNT}
-      </p>
-      <h2>{rating.title}</h2>
-      <p>{rating.text}</p>
-      <button type="button" className="button-primary" onClick={onRestart}>
-        Jeszcze raz
-      </button>
     </div>
   );
 }
@@ -218,8 +234,8 @@ function QuizRun({ difficulty }: { difficulty: Difficulty }) {
   const Question = difficulty === "easy" ? EasyQuestion : HardQuestion;
   return (
     <>
-      <p className="quiz-progress">
-        Pytanie {index + 1} z {QUESTION_COUNT} · wynik {score}
+      <p className="game-meta">
+        Pytanie {index + 1} z {QUESTION_COUNT}, wynik {score}
       </p>
       <Question index={index} seed={seed} onAnswer={answer} />
     </>
@@ -232,7 +248,7 @@ export function Quiz() {
     <div className="page page-narrow">
       <h1>Jesteś prawdziwym fanem LS?</h1>
       <p className="lead">{DIFFICULTY_COPY[difficulty].lead}</p>
-      <div className="segmented" role="tablist" aria-label="Poziom trudności">
+      <div className="tabs quiz-tabs" role="tablist" aria-label="Poziom trudności">
         {(Object.keys(DIFFICULTY_COPY) as Difficulty[]).map((option) => (
           <button key={option} type="button" role="tab" aria-selected={difficulty === option} onClick={() => setDifficulty(option)}>
             {DIFFICULTY_COPY[option].tab}

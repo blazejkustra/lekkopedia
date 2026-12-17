@@ -1,0 +1,269 @@
+.page-home { padding-top: 0; }
+
+.home-band {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-main,
+.home-side { display: contents; }
+
+.home-frame { order: 1; }
+.home-next { order: 2; }
+.home-latest { order: 3; }
+.home-search { order: 4; }
+.home-games { order: 1; }
+.home-lore { order: 2; }
+.home-episodes { order: 3; }
+
+.home-frame { margin: 0 calc(-1 * var(--gutter)); }
+
+.frame-link {
+  display: block;
+  background: var(--caption);
+  color: var(--caption-ink);
+  text-decoration: none;
+}
+
+.frame-link:hover { text-decoration: none; }
+
+.frame-image {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.frame-image .thumb {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.frame-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(2lh + var(--space-3) + var(--space-2));
+  padding: var(--space-3) var(--space-4) var(--space-2);
+  background: var(--caption);
+  font-size: var(--size-h3);
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.frame-caption .caption { padding: 0; }
+
+.frame-caption:empty { background: var(--surface); }
+
+.frame-strip {
+  position: relative;
+  display: block;
+  height: 48px;
+  background: var(--caption);
+}
+
+.frame-strip:empty { background: var(--surface); }
+
+.frame-bar {
+  position: absolute;
+  top: 6px;
+  left: var(--space-3);
+  right: var(--space-3);
+  height: 4px;
+  background: color-mix(in srgb, var(--caption-ink) 35%, var(--caption));
+}
+
+.frame-progress {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--yellow);
+}
+
+.frame-progress::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  right: -2px;
+  width: 4px;
+  height: 12px;
+  background: var(--yellow);
+}
+
+.frame-controls {
+  position: absolute;
+  left: var(--space-3);
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 34px;
+  font-size: var(--size-meta);
+  line-height: 1.45;
+}
+
+.frame-link:hover .frame-controls .tabular {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.frame-source {
+  display: block;
+  margin-top: var(--space-2);
+  padding: 0 var(--gutter);
+}
+
+.home-next {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--line);
+}
+
+.home-next-title,
+.home-next-overdue { grid-column: 1 / -1; }
+
+.home-next-title { font-size: var(--size-h3); line-height: 1.35; }
+.home-next-overdue { font-size: var(--size-h2); }
+.home-next-loading { min-height: 110px; border-bottom: 0; }
+
+.countdown {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+}
+
+.countdown-part {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown-part + .countdown-part { margin-left: var(--space-3); }
+
+.countdown-value,
+.countdown-colon {
+  font-size: var(--size-display);
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-colon { padding: 0 2px; }
+
+.countdown-unit {
+  font-size: var(--size-meta);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.home-next-note {
+  margin: 0;
+  font-size: var(--size-meta);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.home-next-overdue + .home-next-note { grid-column: 1 / -1; }
+
+.home-latest { padding-top: var(--space-3); }
+
+.home-latest-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-2);
+}
+
+.home-latest-head h2 { font-size: var(--size-body); line-height: 1.45; }
+
+.home-latest-link {
+  display: block;
+  margin-top: var(--space-1);
+  font-size: var(--size-h3);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.home-latest-topics { display: none; }
+
+.home-search { margin-top: var(--space-6); }
+.home-search h1 { margin-bottom: var(--space-4); }
+.home-search .chips { margin-top: var(--space-3); }
+
+.home-lower { margin-top: var(--section-gap); }
+.home-lore, .home-episodes { margin-top: var(--section-gap); }
+
+.game-rows a { padding: var(--space-3) 0; }
+.game-rows .row-text { margin-top: var(--space-1); }
+
+.lore-teaser a { padding: var(--space-3) 0; }
+
+.lore-teaser-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+
+.lore-teaser .row-meta { margin-top: var(--space-1); }
+
+@media (pointer: coarse) {
+  .frame-source a { position: relative; padding: 8px 0 18px; }
+  .home-latest-link { position: relative; }
+  .home-latest-link::before { content: ""; position: absolute; inset: -11px 0; }
+}
+
+@media (min-width: 720px) {
+  .frame-caption { font-size: var(--size-h2); }
+  .frame-bar { left: var(--space-4); right: var(--space-4); }
+  .frame-controls { left: var(--space-4); }
+}
+
+@media (min-width: 960px) {
+  .page-home { padding-top: var(--space-2); }
+
+  .home-band {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 336px;
+    align-items: start;
+    gap: 0 var(--space-7);
+  }
+
+  .home-main,
+  .home-side { display: block; }
+
+  .home-frame { margin: 0; }
+  .frame-source { padding: 0; }
+
+  .home-next {
+    display: block;
+    margin-top: 0;
+    padding-bottom: var(--space-5);
+  }
+
+  .countdown { margin-top: var(--space-2); }
+  .home-next-note { margin-top: var(--space-2); }
+
+  .home-latest { padding-top: var(--space-5); }
+  .home-latest-head { display: block; }
+  .home-latest-head h2 { font-size: var(--size-h3); line-height: 1.35; }
+  .home-latest-head .meta { display: block; }
+  .home-latest-link { margin-top: var(--space-2); font-size: var(--size-h2); line-height: 1.25; }
+  .home-latest-topics { display: block; margin-top: var(--space-4); }
+
+  .home-search { margin-top: var(--space-7); }
+
+  .home-lore { margin-top: var(--space-7); }
+  .home-episodes { margin-top: 0; }
+}
+
+.home-latest-topics .timed-link { padding: var(--space-2) 0; font-size: var(--size-meta); line-height: 1.45; }

@@ -11,7 +11,7 @@ import {
   type Topic,
 } from "../data/archive.ts";
 import { useLoreForEpisode } from "../data/lore.ts";
-import { formatDate, formatTimestamp, youtubeUrl } from "../lib/format.ts";
+import { countLabel, formatDate, formatTimestamp, minutesLabel, youtubeUrl } from "../lib/format.ts";
 import { tierName } from "../lib/lore.ts";
 import { absoluteUrl, Link, paths } from "../lib/router.tsx";
 
@@ -32,7 +32,7 @@ function useSeekOnRouteChange(seconds: number | null, seek: Seek) {
 
 function TopicStrip({ topics, duration, active, seek }: { topics: Topic[]; duration: number; active: number; seek: Seek }) {
   return (
-    <div className="strip" role="list" aria-label="Mapa tematów">
+    <div className="topic-strip" role="list" aria-label="Mapa tematów">
       {topics.map((topic, index) => {
         const end = topics[index + 1]?.startSeconds ?? duration;
         return (
@@ -54,13 +54,13 @@ function TopicStrip({ topics, duration, active, seek }: { topics: Topic[]; durat
 
 function TopicList({ topics, active, seek }: { topics: Topic[]; active: number; seek: Seek }) {
   return (
-    <ol className="topics">
+    <ol className="rows topics">
       {topics.map((topic, index) => (
         <li key={topic._id} className={index === active ? "is-active" : undefined}>
           <button type="button" onClick={() => seek(topic.startSeconds)}>
             <span className="time">{formatTimestamp(topic.startSeconds)}</span>
             <span>
-              <strong>{topic.title}</strong>
+              <span className="topic-title">{topic.title}</span>
               <span className="topic-summary">{topic.summary}</span>
             </span>
           </button>
@@ -91,22 +91,65 @@ function CopyMoment({ videoId, seconds }: { videoId: string; seconds: number }) 
     void navigator.clipboard.writeText(absoluteUrl(paths.episode(videoId, seconds))).then(() => setCopied(true));
   };
   return (
-    <button type="button" className="copy" onClick={copy}>
+    <button type="button" className="copy" onClick={copy} aria-label={`Kopiuj link do chwili ${formatTimestamp(seconds)}`}>
       {copied ? "skopiowano" : "link"}
     </button>
   );
 }
 
-function TranscriptPanel({ episode, currentTime, seek }: { episode: EpisodeDoc; currentTime: number | null; seek: Seek }) {
+type Line = { segment: Segment; index: number };
+type TopicLines = { topic: Topic | null; lines: Line[] };
+
+function groupByTopic(topics: Topic[], segments: Segment[]): TopicLines[] {
+  const lines = segments.map((segment, index) => ({ segment, index }));
+  if (topics.length === 0) {
+    return [{ topic: null, lines }];
+  }
+  const groups: TopicLines[] = topics.map((topic) => ({ topic, lines: [] }));
+  for (const line of lines) {
+    const at = Math.max(0, activeIndex(topics, line.segment.startSeconds));
+    groups[at].lines.push(line);
+  }
+  return groups;
+}
+
+function TranscriptLine({ line, active, videoId, seek }: { line: Line; active: boolean; videoId: string; seek: Seek }) {
+  const { segment, index } = line;
+  return (
+    <p data-index={index} className={active ? "line is-active" : "line"}>
+      <button type="button" className="time" onClick={() => seek(segment.startSeconds)}>
+        {formatTimestamp(segment.startSeconds)}
+      </button>
+      <span className="line-text">
+        <span className={active ? "caption" : undefined}>{segment.text}</span>
+      </span>
+      <CopyMoment videoId={videoId} seconds={segment.startSeconds} />
+    </p>
+  );
+}
+
+function TopicHeading({ topic, seek }: { topic: Topic; seek: Seek }) {
+  return (
+    <h3 className="line line-topic">
+      <button type="button" className="time" onClick={() => seek(topic.startSeconds)}>
+        {formatTimestamp(topic.startSeconds)}
+      </button>
+      <span className="line-text">{topic.title}</span>
+    </h3>
+  );
+}
+
+function TranscriptPanel({ episode, topics, currentTime, seek }: { episode: EpisodeDoc; topics: Topic[]; currentTime: number | null; seek: Seek }) {
   const { segments, loading } = useFullTranscript(episode._id);
   const [follow, setFollow] = useState(true);
   const containerRef = useRef<HTMLDivElement>(null);
+  const groups = useMemo(() => groupByTopic(topics, segments), [topics, segments]);
   const active = activeIndex<Segment>(segments, currentTime);
   useFollow(containerRef, active, follow);
   return (
     <section className="transcript">
       <div className="transcript-head">
-        <h2 className="label">Transkrypcja</h2>
+        <h2>Transkrypcja</h2>
         <label className="follow">
           <input type="checkbox" checked={follow} onChange={(event) => setFollow(event.target.checked)} />
           podążaj za odtwarzaniem
@@ -115,14 +158,13 @@ function TranscriptPanel({ episode, currentTime, seek }: { episode: EpisodeDoc; 
       <div className="transcript-body" ref={containerRef}>
         {loading && <p className="dim">wczytywanie…</p>}
         {!loading && segments.length === 0 && <ChlopaNieMa title="Transkrypcji nie ma." />}
-        {segments.map((segment, index) => (
-          <p key={segment._id} data-index={index} className={index === active ? "is-active" : undefined}>
-            <button type="button" className="time" onClick={() => seek(segment.startSeconds)}>
-              {formatTimestamp(segment.startSeconds)}
-            </button>
-            <span>{segment.text}</span>
-            <CopyMoment videoId={episode.videoId} seconds={segment.startSeconds} />
-          </p>
+        {groups.map((group) => (
+          <div key={group.topic?._id ?? "all"} className="transcript-topic">
+            {group.topic && group.lines.length > 0 && <TopicHeading topic={group.topic} seek={seek} />}
+            {group.lines.map((line) => (
+              <TranscriptLine key={line.segment._id} line={line} active={line.index === active} videoId={episode.videoId} seek={seek} />
+            ))}
+          </div>
         ))}
       </div>
     </section>
@@ -135,10 +177,13 @@ function ReadingMode({ episode, topics, seek }: { episode: EpisodeDoc; topics: T
   return (
     <article className="reading">
       {episode.quotes.length > 0 && (
-        <aside className="reading-quotes">
+        <aside className="reading-quotes" aria-label="Cytaty z odcinka">
           {episode.quotes.map((quote) => (
             <button key={quote.startSeconds} type="button" onClick={() => seek(quote.startSeconds)}>
-              „{quote.text}” <span className="time">{formatTimestamp(quote.startSeconds)}</span>
+              <span className="time">{formatTimestamp(quote.startSeconds)}</span>
+              <span className="reading-quote">
+                <span className="caption">{quote.text}</span>
+              </span>
             </button>
           ))}
         </aside>
@@ -168,20 +213,22 @@ function LoreChips({ videoId, seek }: { videoId: string; seek: Seek }) {
     return null;
   }
   return (
-    <div className="lore-chips">
-      <span className="dim">W tym odcinku:</span>
-      {lore.map((item) => (
-        <span key={item.slug} className="lore-chip">
-          <Link href={paths.loreEntry(item.slug)} title={tierName(item.tier)}>
-            {item.name}
-          </Link>
-          {item.startSeconds !== null && (
-            <button type="button" className="time" onClick={() => seek(item.startSeconds ?? 0)}>
-              {formatTimestamp(item.startSeconds)}
-            </button>
-          )}
-        </span>
-      ))}
+    <div className="episode-lore">
+      <h2 className="meta">W tym odcinku</h2>
+      <ul>
+        {lore.map((item) => (
+          <li key={item.slug}>
+            <Link href={paths.loreEntry(item.slug)} title={tierName(item.tier)}>
+              {item.name}
+            </Link>
+            {item.startSeconds !== null && (
+              <button type="button" className="time" onClick={() => seek(item.startSeconds ?? 0)}>
+                {formatTimestamp(item.startSeconds)}
+              </button>
+            )}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -190,14 +237,14 @@ type Tab = "topics" | "transcript";
 
 function ModeSwitch({ videoId, reading }: { videoId: string; reading: boolean }) {
   return (
-    <div className="mode-switch" role="group" aria-label="Widok">
+    <nav className="tabs view-switch" aria-label="Widok">
       <Link href={paths.episode(videoId)} aria-current={!reading ? "page" : undefined}>
         Tematy i transkrypcja
       </Link>
       <Link href={paths.reading(videoId)} aria-current={reading ? "page" : undefined}>
         Tryb czytania
       </Link>
-    </div>
+    </nav>
   );
 }
 
@@ -223,12 +270,12 @@ export function Episode({ videoId, seconds, reading }: { videoId: string; second
   return (
     <div className={reading ? "episode episode-reading" : "episode"} data-tab={tab}>
       <div className="episode-main">
-        <Player className="player" videoId={videoId} startSeconds={seconds} iframeRef={iframeRef} onLoad={startListening} />
+        <Player className="player episode-player" videoId={videoId} startSeconds={seconds} iframeRef={iframeRef} onLoad={startListening} />
         <h1>{episode.title}</h1>
-        <p className="dim episode-meta">
-          {formatDate(episode.date)} · {formatTimestamp(episode.durationSeconds)} · {topics.length} tematów ·{" "}
+        <p className="meta episode-meta">
+          {formatDate(episode.date)}, {minutesLabel(episode.durationSeconds)}, {countLabel(topics.length, "temat", "tematy", "tematów")}.{" "}
           <a href={youtubeUrl(videoId, currentTime ?? 0)} target="_blank" rel="noreferrer">
-            YouTube
+            Obejrzyj na YouTube
           </a>
         </p>
         <LoreChips videoId={videoId} seek={seek} />
@@ -236,7 +283,7 @@ export function Episode({ videoId, seconds, reading }: { videoId: string; second
         <ModeSwitch videoId={videoId} reading={reading} />
         {!reading && (
           <>
-            <div className="tabs" role="tablist">
+            <div className="tabs episode-tabs" role="tablist">
               <button type="button" role="tab" aria-selected={tab === "topics"} onClick={() => setTab("topics")}>
                 Tematy
               </button>
@@ -253,7 +300,7 @@ export function Episode({ videoId, seconds, reading }: { videoId: string; second
       {reading ? (
         <ReadingMode episode={episode} topics={topics} seek={seek} />
       ) : (
-        <TranscriptPanel episode={episode} currentTime={currentTime} seek={seek} />
+        <TranscriptPanel episode={episode} topics={topics} currentTime={currentTime} seek={seek} />
       )}
     </div>
   );

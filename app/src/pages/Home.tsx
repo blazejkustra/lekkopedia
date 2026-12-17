@@ -1,15 +1,18 @@
 import { useEffect, useState } from "react";
 import { GameTeasers } from "../components/GameTeasers.tsx";
+import { HomeFrame } from "../components/HomeFrame.tsx";
 import { Thumb } from "../components/Thumb.tsx";
 import { SearchBox } from "../components/SearchBox.tsx";
-import { useLatestEpisodes } from "../data/archive.ts";
+import { useEpisode, useLatestEpisodes } from "../data/archive.ts";
 import { useLoreFeatured } from "../data/lore.ts";
 import { useNextEpisodeEstimate } from "../data/content.ts";
 import type { NextEpisodeEstimate } from "../data/types.ts";
-import { formatAgo, formatDate, formatTimestamp, splitDuration } from "../lib/format.ts";
+import { episodesLabel, formatAgo, formatDate, formatTimestamp, splitDuration } from "../lib/format.ts";
 import { tierName } from "../lib/lore.ts";
 import { useSearchChips } from "../data/searchChips.ts";
 import { Link, navigate, paths } from "../lib/router.tsx";
+
+const LATEST_TOPICS = 6;
 
 function useNow(intervalMs: number) {
   const [now, setNow] = useState(Date.now);
@@ -48,11 +51,23 @@ function isOverdue(estimate: NextEpisodeEstimate, now: number) {
   return slot !== null && slot <= now && estimate.latest.publishedAt < slot;
 }
 
-function CountdownUnit({ value, label }: { value: number; label: string }) {
+function twoDigits(value: number) {
+  return String(value).padStart(2, "0");
+}
+
+function CountdownPart({ value, unit }: { value: string; unit: string }) {
   return (
-    <span className="countdown-unit">
-      <strong>{String(value).padStart(2, "0")}</strong>
-      <span>{label}</span>
+    <span className="countdown-part">
+      <span className="countdown-value">{value}</span>
+      <span className="countdown-unit">{unit}</span>
+    </span>
+  );
+}
+
+function Colon() {
+  return (
+    <span className="countdown-colon" aria-hidden="true">
+      :
     </span>
   );
 }
@@ -61,10 +76,12 @@ function Countdown({ target, now }: { target: number; now: number }) {
   const { days, hours, minutes, seconds } = splitDuration(target - now);
   return (
     <p className="countdown" role="timer" aria-label="Czas do następnego odcinka">
-      {days > 0 && <CountdownUnit value={days} label="dni" />}
-      <CountdownUnit value={hours} label="godz" />
-      <CountdownUnit value={minutes} label="min" />
-      <CountdownUnit value={seconds} label="sek" />
+      {days > 0 && <CountdownPart value={String(days)} unit={days === 1 ? "dzień" : "dni"} />}
+      <CountdownPart value={String(hours)} unit="godz" />
+      <Colon />
+      <CountdownPart value={twoDigits(minutes)} unit="min" />
+      <Colon />
+      <CountdownPart value={twoDigits(seconds)} unit="sek" />
     </p>
   );
 }
@@ -72,41 +89,99 @@ function Countdown({ target, now }: { target: number; now: number }) {
 function NextEpisode({ estimate, now }: { estimate: NextEpisodeEstimate; now: number }) {
   if (isOverdue(estimate, now)) {
     return (
-      <div className="hero-next">
-        <p className="hero-headline">Kacper jeszcze nie kliknął.</p>
-        <p className="hero-schedule">Miało być o {estimate.typicalTime}. Palec już nad przyciskiem, chyba.</p>
-      </div>
+      <section className="home-next" aria-labelledby="home-next-title">
+        <h2 id="home-next-title" className="home-next-overdue">
+          Kacper jeszcze nie kliknął.
+        </h2>
+        <p className="home-next-note">Miało być o {estimate.typicalTime}. Palec już nad przyciskiem, chyba.</p>
+      </section>
     );
   }
+  const slot = nextSlot(estimate, now);
   return (
-    <div className="hero-next">
-      <p className="hero-headline">Kolejny odcinek za<span className="hero-star">*</span></p>
-      {nextSlot(estimate, now) !== null && <Countdown target={nextSlot(estimate, now) ?? now} now={now} />}
-      <p className="hero-schedule"><span className="hero-star">*</span>jak Kacper kliknie „Opublikuj”. {scheduleLabel(estimate)}</p>
-    </div>
+    <section className="home-next" aria-labelledby="home-next-title">
+      <h2 id="home-next-title" className="home-next-title">
+        Kolejny odcinek za*
+      </h2>
+      {slot !== null && <Countdown target={slot} now={now} />}
+      <p className="home-next-note">*jak Kacper kliknie „Opublikuj”. {scheduleLabel(estimate)}</p>
+    </section>
   );
 }
 
-function Hero() {
+function LatestTopics({ videoId }: { videoId: string }) {
+  const data = useEpisode(videoId);
+  if (!data || data.topics.length === 0) {
+    return null;
+  }
+  return (
+    <ol className="rows home-latest-topics">
+      {data.topics.slice(0, LATEST_TOPICS).map((topic) => (
+        <li key={topic._id}>
+          <Link className="timed-link" href={paths.episode(videoId, topic.startSeconds)}>
+            <span className="time">{formatTimestamp(topic.startSeconds)}</span>
+            <span className="row-text">{topic.title}</span>
+          </Link>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function LatestEpisode({ latest, now }: { latest: NextEpisodeEstimate["latest"]; now: number }) {
+  return (
+    <section className="home-latest" aria-labelledby="home-latest-title">
+      <div className="home-latest-head">
+        <h2 id="home-latest-title">Ostatni odcinek</h2>
+        <span className="meta">{formatAgo(now - latest.publishedAt)}</span>
+      </div>
+      <Link className="home-latest-link" href={paths.episode(latest.videoId)}>
+        {latest.title}
+      </Link>
+      <LatestTopics videoId={latest.videoId} />
+    </section>
+  );
+}
+
+function Schedule() {
   const estimate = useNextEpisodeEstimate();
   const now = useNow(1000);
   if (estimate === undefined) {
-    return <section className="hero hero-loading" />;
+    return <div className="home-next home-next-loading" />;
   }
   if (estimate === null) {
     return null;
   }
-  const { latest } = estimate;
   return (
-    <section className="hero">
+    <>
       <NextEpisode estimate={estimate} now={now} />
-      <Link className="hero-latest" href={paths.episode(latest.videoId)}>
-        <Thumb videoId={latest.videoId} title={latest.title} sizes="(max-width: 640px) 40vw, 200px" eager />
-        <span>
-          <span className="hero-latest-when">Ostatni odcinek {formatAgo(now - latest.publishedAt)}</span>
-          <span className="hero-latest-title">{latest.title}</span>
-        </span>
-      </Link>
+      <LatestEpisode latest={estimate.latest} now={now} />
+    </>
+  );
+}
+
+function HomeSearch() {
+  const [term, setTerm] = useState("");
+  const chips = useSearchChips();
+  const goToSearch = (value: string) => navigate(paths.search(value));
+  useEffect(() => {
+    if (term.trim().length >= 2) {
+      navigate(paths.search(term), { replace: false });
+    }
+  }, [term]);
+  return (
+    <section className="home-search" aria-labelledby="home-question">
+      <h1 id="home-question" className="display">
+        Co pamiętasz z odcinka?
+      </h1>
+      <SearchBox value={term} onChange={setTerm} onSubmit={goToSearch} />
+      <div className="chips">
+        {chips.map((example) => (
+          <Link key={example} className="chip" href={paths.search(example)}>
+            {example}
+          </Link>
+        ))}
+      </div>
     </section>
   );
 }
@@ -117,19 +192,21 @@ function LoreTeaser() {
     return null;
   }
   return (
-    <section className="home-section">
+    <section className="home-lore" aria-labelledby="home-lore-title">
       <div className="section-head">
-        <h2>Lekkopedia</h2>
+        <h2 id="home-lore-title">Lekkopedia</h2>
         <Link href={paths.lore()}>wszystkie hasła</Link>
       </div>
-      <ol className="lore-teaser">
+      <ol className="rows lore-teaser">
         {lore.map((entry) => (
           <li key={entry.slug}>
-            <Link href={paths.loreEntry(entry.slug)}>
-              <span className="lore-name">{entry.name}</span>
-              <span className={`tier tier-${entry.tier}`}>{tierName(entry.tier)}</span>
-              <span className="dim">
-                {entry.episodeCount} odc. · ostatnio {formatDate(entry.lastSeen.episode.date)}
+            <Link className="row-link" href={paths.loreEntry(entry.slug)}>
+              <span className="lore-teaser-name">
+                <span className="row-title">{entry.name}</span>
+                <span className={`tier tier-${entry.tier}`}>{tierName(entry.tier)}</span>
+              </span>
+              <span className="row-meta">
+                {episodesLabel(entry.episodeCount)}, ostatnio {formatDate(entry.lastSeen.episode.date)}
               </span>
             </Link>
           </li>
@@ -142,15 +219,15 @@ function LoreTeaser() {
 function LatestEpisodes() {
   const episodes = useLatestEpisodes(6);
   return (
-    <section className="home-section">
+    <section className="home-episodes" aria-labelledby="home-episodes-title">
       <div className="section-head">
-        <h2>Najnowsze odcinki</h2>
+        <h2 id="home-episodes-title">Najnowsze odcinki</h2>
       </div>
       <ul className="episode-rows">
         {(episodes ?? []).map((episode) => (
           <li key={episode._id}>
             <Link href={paths.episode(episode.videoId)}>
-              <Thumb videoId={episode.videoId} title={episode.title} badge={formatTimestamp(episode.durationSeconds)} />
+              <Thumb videoId={episode.videoId} title={episode.title} badge={formatTimestamp(episode.durationSeconds)} sizes="(max-width: 720px) 128px, 192px" />
               <span>
                 <span className="row-title">{episode.title}</span>
                 <span className="row-meta">{formatDate(episode.date)}</span>
@@ -165,31 +242,26 @@ function LatestEpisodes() {
 }
 
 export function Home() {
-  const [term, setTerm] = useState("");
-  const chips = useSearchChips();
-  const goToSearch = (value: string) => navigate(paths.search(value));
-  useEffect(() => {
-    if (term.trim().length >= 2) {
-      navigate(paths.search(term), { replace: false });
-    }
-  }, [term]);
   return (
     <div className="page page-home">
-      <Hero />
-      <section className="home-search">
-        <h1>Co pamiętasz z odcinka?</h1>
-        <SearchBox value={term} onChange={setTerm} onSubmit={goToSearch} />
-        <div className="chips">
-          {chips.map((example) => (
-            <Link key={example} href={paths.search(example)}>
-              {example}
-            </Link>
-          ))}
+      <div className="home-band home-top">
+        <div className="home-main">
+          <HomeFrame />
+          <HomeSearch />
         </div>
-      </section>
-      <GameTeasers />
-      <LoreTeaser />
-      <LatestEpisodes />
+        <div className="home-side">
+          <Schedule />
+        </div>
+      </div>
+      <div className="home-band home-lower">
+        <div className="home-main">
+          <LatestEpisodes />
+        </div>
+        <div className="home-side">
+          <GameTeasers />
+          <LoreTeaser />
+        </div>
+      </div>
     </div>
   );
 }

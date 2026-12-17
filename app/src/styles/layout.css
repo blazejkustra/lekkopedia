@@ -1,0 +1,223 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main { flex: 1; }
+
+.topbar {
+  position: relative;
+  z-index: 10;
+  background: var(--page);
+}
+
+.topbar-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  height: 64px;
+  max-width: calc(var(--content) + 2 * var(--gutter));
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.wordmark {
+  flex-shrink: 0;
+  font-size: var(--size-h2);
+  font-weight: 700;
+  line-height: 1.25;
+  padding: 0.1em 0.35em;
+}
+
+.topbar-links {
+  display: none;
+  gap: var(--space-5);
+}
+
+.topbar-links a,
+.play-button,
+.menu-button,
+.mobile-sections a {
+  font-weight: 700;
+  text-decoration: none;
+  text-underline-offset: 6px;
+}
+
+.topbar-links a:hover,
+.play-button:hover,
+.menu-button:hover,
+.mobile-sections a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.topbar-links a[aria-current="page"],
+.play-button.is-current,
+.play-button[aria-expanded="true"],
+.menu-button[aria-expanded="true"],
+.mobile-sections a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.topbar-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.topbar-end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  margin-left: auto;
+}
+
+.play-button,
+.menu-button {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  padding: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.games-panel-frame {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  padding: 0 var(--gutter);
+  pointer-events: none;
+}
+
+.games-panel {
+  max-width: var(--content);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--line);
+  background: var(--page);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.2);
+  pointer-events: auto;
+}
+
+.game-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game-list li + li { border-top: 1px solid var(--line); }
+.game-list a { padding: var(--space-3) 0; }
+
+.mobile-menu { padding: 0 var(--gutter) var(--space-6); }
+
+.mobile-sections {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--ink);
+}
+
+.mobile-sections li + li { border-top: 1px solid var(--line); }
+
+.mobile-sections a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  font-size: var(--size-h3);
+}
+
+.mobile-games-title { margin: var(--space-6) 0 var(--space-2); }
+
+.mobile-menu .game-list { border-top: 2px solid var(--ink); }
+
+.mobile-feedback {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: var(--space-3);
+}
+
+.footer { padding: 0 var(--gutter) var(--space-7); }
+
+.footer-links,
+.footer-bottom {
+  max-width: var(--content);
+  margin: 0 auto;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  margin-top: var(--section-gap);
+  padding-top: var(--space-6);
+  border-top: 2px solid var(--ink);
+}
+
+.footer-group h2 {
+  margin-bottom: var(--space-2);
+  font-size: var(--size-h3);
+  line-height: 1.35;
+}
+
+.footer-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-group a {
+  display: inline-block;
+  padding: var(--space-1) 0;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  margin-top: var(--space-6);
+  font-size: var(--size-meta);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.footer-note {
+  max-width: var(--reading);
+  margin: 0;
+}
+
+.footer-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-5);
+}
+
+
+.theme-toggle { color: var(--ink); }
+
+@media (pointer: coarse) {
+  .wordmark { position: relative; }
+  .wordmark::before { content: ""; position: absolute; inset: -7px 0; }
+  .footer-group a { padding: 10px 0; }
+  .footer-feedback { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+@media (min-width: 720px) {
+  .footer-links { grid-template-columns: repeat(2, minmax(0, 240px)); }
+}
+
+@media (min-width: 1080px) {
+  .topbar-links { display: flex; }
+  .menu-button, .mobile-menu { display: none; }
+  .games-panel-frame { max-width: calc(var(--content) + 2 * var(--gutter)); margin: 0 auto; }
+  .games-panel { width: 360px; margin: 0 0 0 auto; }
+}

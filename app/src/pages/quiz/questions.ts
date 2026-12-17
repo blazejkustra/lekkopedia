@@ -8,6 +8,7 @@ export type Option = { key: string; label: string; correct: boolean; thumb?: { v
 
 export type Question = {
   prompt: string;
+  quote?: string;
   detail?: string;
   detailThumb?: { videoId: string; title: string };
   options: Option[];
@@ -97,7 +98,7 @@ export function easyQuoteQuestion(quote: Quote, popular: GameEpisode[], random: 
   const options = shuffled([episodeOption(quote.episode, true), ...distractors.map((episode) => episodeOption(episode, false))], random);
   return {
     prompt: "Z którego odcinka jest ten cytat?",
-    detail: `„${quote.text}”`,
+    quote: quote.text,
     options,
     explanation: {
       text: `Padło w ${formatTimestamp(quote.startSeconds)} odcinka z ${formatDate(quote.episode.date)}.`,
@@ -190,7 +191,7 @@ function yearOptionList(correctYear: number, random: Random): Option[] {
 export function hardQuoteQuestion({ quote, options }: QuizQuote): Question {
   return {
     prompt: "Z którego odcinka jest ten cytat?",
-    detail: `„${quote.text}”`,
+    quote: quote.text,
     options: options.map((episode: EpisodeRef) => ({ key: episode.videoId, label: episode.title, correct: episode.videoId === quote.episode.videoId })),
     explanation: {
       text: `Padło w ${formatTimestamp(quote.startSeconds)} odcinka z ${formatDate(quote.episode.date)}.`,
