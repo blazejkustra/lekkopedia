@@ -23,6 +23,7 @@ export function Screen({ children, onRefresh, testID }: ScreenProps) {
       contentInsetAdjustmentBehavior="automatic"
       keyboardDismissMode="on-drag"
       keyboardShouldPersistTaps="handled"
+      automaticallyAdjustKeyboardInsets
       refreshControl={
         onRefresh ? (
           <RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={colors.ink} colors={[colors.page]} progressBackgroundColor={colors.ink} />
