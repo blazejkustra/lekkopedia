@@ -1,9 +1,8 @@
 import * as Haptics from "expo-haptics";
-import { SymbolView } from "expo-symbols";
 import { useEffect, useState } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
-import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
-import { Sticker } from "@/components/Sticker";
+import Animated, { FadeIn } from "react-native-reanimated";
+import { Button } from "@/components/Button";
 import { Text } from "@/components/Text";
 import { Thumb } from "@/components/Thumb";
 import type { GameEpisode } from "@/data/types";
@@ -11,7 +10,6 @@ import { useNav } from "@/lib/nav";
 import { pick } from "@/lib/random";
 import { readStoredNumber, writeStored } from "@/lib/storage";
 import { useColors } from "@/theme";
-import { QuizButton } from "./QuizButton";
 import { HigherLowerCount, type CountState } from "./HigherLowerCount";
 
 type Guess = "higher" | "lower";
@@ -36,7 +34,7 @@ function EpisodeSide({ episode, state }: { episode: GameEpisode; state: CountSta
       <Pressable onPress={() => nav.episode(episode.videoId)} disabled={state === "hidden"} accessibilityRole="link" accessibilityLabel={episode.title}>
         <Thumb videoId={episode.videoId} title={episode.title} />
       </Pressable>
-      <Text weight="semibold" size={15} numberOfLines={3} style={styles.title}>
+      <Text variant="h3" numberOfLines={3} style={styles.title}>
         {episode.title}
       </Text>
       <HigherLowerCount count={episode.viewCount} state={state} />
@@ -46,13 +44,13 @@ function EpisodeSide({ episode, state }: { episode: GameEpisode; state: CountSta
 
 function Score({ score, best }: { score: number; best: number }) {
   return (
-    <Text mono size={14} tone="dim">
+    <Text variant="meta" tone="ink2">
       Wynik{" "}
-      <Text mono weight="bold" size={14}>
+      <Text variant="meta" weight="bold" tone="ink">
         {score}
-      </Text>{" "}
-      · rekord{" "}
-      <Text mono weight="bold" size={14}>
+      </Text>
+      , rekord{" "}
+      <Text variant="meta" weight="bold" tone="ink">
         {best}
       </Text>
     </Text>
@@ -61,26 +59,11 @@ function Score({ score, best }: { score: number; best: number }) {
 
 function GameOver({ score, onRestart }: { score: number; onRestart: () => void }) {
   return (
-    <Animated.View entering={ZoomIn.duration(250)} style={styles.verdict}>
-      <Sticker name="reka-na-czole" height={120} tilt={-4} />
-      <Text weight="semibold" size={17} tone="bad" style={styles.center}>
+    <Animated.View entering={FadeIn.duration(200)} style={styles.verdict}>
+      <Text weight="bold" tone="bad">
         Chłopa nie ma. Koniec przy wyniku {score}.
       </Text>
-      <View style={styles.buttons}>
-        <QuizButton label="Jeszcze raz" icon={{ ios: "arrow.clockwise", android: "refresh" }} onPress={onRestart} />
-      </View>
-    </Animated.View>
-  );
-}
-
-function RightVerdict() {
-  const colors = useColors();
-  return (
-    <Animated.View entering={ZoomIn.duration(200)} style={styles.right}>
-      <SymbolView name={{ ios: "checkmark.circle.fill", android: "check_circle" }} tintColor={colors.good} size={22} />
-      <Text weight="semibold" size={17} tone="good">
-        Zgadza się.
-      </Text>
+      <Button label="Jeszcze raz" onPress={onRestart} style={styles.restart} />
     </Animated.View>
   );
 }
@@ -88,12 +71,12 @@ function RightVerdict() {
 function OpenLink({ episode }: { episode: GameEpisode }) {
   const nav = useNav();
   return (
-    <Pressable onPress={() => nav.episode(episode.videoId)} accessibilityRole="link" hitSlop={8} style={styles.link}>
-      {({ pressed }) => (
-        <Text size={14} tone="accent" style={[styles.center, { opacity: pressed ? 0.6 : 1 }]}>
+    <Pressable onPress={() => nav.episode(episode.videoId)} accessibilityRole="link" style={styles.link}>
+      <Text variant="meta" tone="ink2">
+        <Text variant="meta" underline>
           Otwórz „{episode.title}”
         </Text>
-      )}
+      </Text>
     </Pressable>
   );
 }
@@ -145,25 +128,29 @@ export function HigherLowerGame({ pool }: { pool: GameEpisode[] }) {
   return (
     <View style={styles.game}>
       <Score score={score} best={best} />
-      <View style={styles.board}>
+      <View style={[styles.board, { borderTopColor: colors.ink }]}>
         <EpisodeSide key={`left-${left.videoId}`} episode={left} state="known" />
         <View style={[styles.divider, { backgroundColor: colors.line }]} />
         <EpisodeSide key={`right-${right.videoId}`} episode={right} state={phase === "guessing" ? "hidden" : "revealed"} />
       </View>
       <View style={styles.middle}>
-        <Text size={16} style={styles.center}>
-          Ten po prawej{"\n"}
-          <Text weight="semibold" size={16}>
-            ma więcej czy mniej wyświetleń?
-          </Text>
+        <Text>
+          Drugi odcinek{"\n"}
+          <Text weight="bold">ma więcej czy mniej wyświetleń?</Text>
         </Text>
         {phase === "guessing" && (
           <View style={styles.buttons}>
-            <QuizButton label="Więcej" icon={{ ios: "arrow.up", android: "arrow_upward" }} onPress={() => guess("higher")} />
-            <QuizButton label="Mniej" icon={{ ios: "arrow.down", android: "arrow_downward" }} onPress={() => guess("lower")} />
+            <Button label="Więcej" onPress={() => guess("higher")} style={styles.choice} />
+            <Button label="Mniej" onPress={() => guess("lower")} style={styles.choice} />
           </View>
         )}
-        {phase === "right" && <RightVerdict />}
+        {phase === "right" && (
+          <Animated.View entering={FadeIn.duration(200)} style={styles.right}>
+            <Text weight="bold" tone="good">
+              Zgadza się.
+            </Text>
+          </Animated.View>
+        )}
         {phase === "wrong" && <GameOver score={score} onRestart={restart} />}
       </View>
       {phase !== "guessing" && <OpenLink episode={right} />}
@@ -173,14 +160,15 @@ export function HigherLowerGame({ pool }: { pool: GameEpisode[] }) {
 
 const styles = StyleSheet.create({
   game: { gap: 16 },
-  board: { flexDirection: "row", gap: 12 },
+  board: { flexDirection: "row", gap: 12, borderTopWidth: 2, paddingTop: 16 },
   side: { flex: 1, gap: 8 },
-  title: { minHeight: 63 },
-  divider: { width: StyleSheet.hairlineWidth },
-  middle: { gap: 14, alignItems: "stretch" },
+  title: { minHeight: 69 },
+  divider: { width: 1 },
+  middle: { gap: 12 },
   buttons: { flexDirection: "row", gap: 12 },
-  right: { flexDirection: "row", gap: 8, alignItems: "center", justifyContent: "center", minHeight: 52 },
-  verdict: { alignItems: "center", gap: 10 },
-  center: { textAlign: "center" },
-  link: { alignSelf: "center" },
+  choice: { flex: 1 },
+  right: { minHeight: 44, justifyContent: "center" },
+  verdict: { gap: 12 },
+  restart: { alignSelf: "flex-start" },
+  link: { minHeight: 44, justifyContent: "center", alignSelf: "flex-start" },
 });

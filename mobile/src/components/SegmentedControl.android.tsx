@@ -4,12 +4,12 @@ import { fonts, useColors, type Colors } from "@/theme";
 
 function buttonColors(colors: Colors) {
   return {
-    activeContainerColor: colors.accent,
-    activeContentColor: colors.accentInk,
-    activeBorderColor: colors.line,
-    inactiveContainerColor: colors.bg,
-    inactiveContentColor: colors.text,
-    inactiveBorderColor: colors.line,
+    activeContainerColor: colors.ink,
+    activeContentColor: colors.page,
+    activeBorderColor: colors.ink,
+    inactiveContainerColor: colors.page,
+    inactiveContentColor: colors.ink,
+    inactiveBorderColor: colors.ink,
   };
 }
 
@@ -26,7 +26,7 @@ export default function SegmentedControl({ values = [], selectedIndex, enabled =
         {values.map((label, index) => (
           <SegmentedButton key={label} selected={index === selectedIndex} enabled={enabled} colors={buttonColors(colors)} onClick={() => select(index)}>
             <SegmentedButton.Label>
-              <Text maxLines={1} overflow="ellipsis" style={{ fontFamily: fonts.medium, fontSize: 13 }}>
+              <Text maxLines={1} overflow="ellipsis" style={{ fontFamily: fonts.bold, fontSize: 14 }}>
                 {label}
               </Text>
             </SegmentedButton.Label>

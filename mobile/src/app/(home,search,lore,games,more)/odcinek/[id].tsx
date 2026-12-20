@@ -5,7 +5,7 @@ import { FlatList, Platform, Share, StyleSheet, View } from "react-native";
 import { ChlopaNieMa } from "@/components/ChlopaNieMa";
 import { EpisodeIntro } from "@/components/episode/EpisodeIntro";
 import { Player, usePlayer } from "@/components/episode/Player";
-import { QuoteRow, SegmentRow, TopicRow, type Quote } from "@/components/episode/Rows";
+import { QuoteRow, SegmentRow, TopicHeadingRow, TopicRow, TopicSeparator, type Quote } from "@/components/episode/Rows";
 import type { EpisodeView } from "@/components/episode/ViewSwitch";
 import { HeaderButton } from "@/components/HeaderButton";
 import { Loading } from "@/components/Screen";
@@ -17,7 +17,8 @@ import { gutter, useColors } from "@/theme";
 type Row =
   | { kind: "topic"; key: string; topic: Topic; index: number }
   | { kind: "quote"; key: string; quote: Quote }
-  | { kind: "segment"; key: string; segment: Segment; index: number };
+  | { kind: "segment"; key: string; segment: Segment; index: number }
+  | { kind: "heading"; key: string; topic: Topic };
 
 const SCROLL_POSITION = 0.25;
 
@@ -33,7 +34,25 @@ function buildRows(view: EpisodeView, topics: Topic[], quotes: Quote[], segments
   if (view === "quotes") {
     return quotes.map((quote, index) => ({ kind: "quote", key: `${quote.startSeconds}-${index}`, quote }));
   }
-  return segments.map((segment, index) => ({ kind: "segment", key: segment._id, segment, index }));
+  return transcriptRows(topics, segments);
+}
+
+function transcriptRows(topics: Topic[], segments: Segment[]): Row[] {
+  const rows: Row[] = [];
+  let heading = -1;
+  segments.forEach((segment, index) => {
+    const topicIndex = activeIndex(topics, segment.startSeconds);
+    if (topicIndex > heading) {
+      heading = topicIndex;
+      rows.push({ kind: "heading", key: `heading-${topics[topicIndex]._id}`, topic: topics[topicIndex] });
+    }
+    rows.push({ kind: "segment", key: segment._id, segment, index });
+  });
+  return rows;
+}
+
+function rowOfSegment(rows: Row[], segmentIndex: number) {
+  return rows.findIndex((row) => row.kind === "segment" && row.index === segmentIndex);
 }
 
 function useScrollToRow(listRef: React.RefObject<FlatList<Row> | null>) {
@@ -89,7 +108,7 @@ function EmptyView({ view, loading }: { view: EpisodeView; loading: boolean }) {
     );
   }
   return (
-    <Text tone="dim" style={styles.emptyText}>
+    <Text tone="ink2" style={styles.emptyText}>
       {view === "quotes" ? "W tym odcinku nie ma zapisanych cytatów." : "Ten odcinek nie ma jeszcze tematów."}
     </Text>
   );
@@ -125,9 +144,9 @@ function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topi
 
   useEffect(() => {
     if (view === "transcript" && follow) {
-      scrollTo(activeSegment);
+      scrollTo(rowOfSegment(rows, activeSegment));
     }
-  }, [view, follow, activeSegment, scrollTo]);
+  }, [view, follow, activeSegment, rows, scrollTo]);
 
   const renderItem = ({ item }: { item: Row }) => {
     if (item.kind === "topic") {
@@ -136,11 +155,14 @@ function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topi
     if (item.kind === "quote") {
       return <QuoteRow quote={item.quote} onSeek={seek} />;
     }
+    if (item.kind === "heading") {
+      return <TopicHeadingRow topic={item.topic} onSeek={seek} />;
+    }
     return <SegmentRow segment={item.segment} active={item.index === activeSegment} onSeek={seek} />;
   };
 
   return (
-    <View style={[styles.screen, { backgroundColor: colors.bg }]}>
+    <View style={[styles.screen, { backgroundColor: colors.page }]}>
       <ShareButton videoId={episode.videoId} seconds={currentTime} />
       <Player
         videoId={episode.videoId}
@@ -158,6 +180,7 @@ function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topi
         initialNumToRender={Math.max(20, topics.length)}
         windowSize={11}
         onScrollToIndexFailed={onScrollToIndexFailed}
+        ItemSeparatorComponent={view === "topics" ? TopicSeparator : undefined}
         ListHeaderComponent={
           <EpisodeIntro
             episode={episode}
@@ -186,13 +209,13 @@ export default function EpisodeScreen() {
   const headerHeight = useHeaderHeight();
   const startSeconds = parseSeconds(t);
   return (
-    <View style={[styles.screen, { backgroundColor: colors.bg, paddingTop: Platform.OS === "ios" ? headerHeight : 0 }]}>
+    <View style={[styles.screen, { backgroundColor: colors.page, paddingTop: Platform.OS === "ios" ? headerHeight : 0 }]}>
       <Stack.Screen options={{ title: "Odcinek" }} />
       {data === undefined && <Loading />}
       {data === null && (
         <View style={styles.notFound}>
           <ChlopaNieMa title="Odcinka nie ma.">
-            <Text tone="soft">Tego odcinka nie ma w archiwum. Może link jest ucięty.</Text>
+            <Text>Tego odcinka nie ma w archiwum. Może link jest ucięty.</Text>
           </ChlopaNieMa>
         </View>
       )}

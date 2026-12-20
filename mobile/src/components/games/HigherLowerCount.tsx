@@ -31,13 +31,13 @@ function useCountUp(target: number) {
 function CountLines({ value, accessibilityLabel }: { value: string; accessibilityLabel: string }) {
   return (
     <View style={styles.value} accessible accessibilityLabel={accessibilityLabel}>
-      <Text size={13} tone="dim">
+      <Text variant="meta" tone="ink2">
         około
       </Text>
-      <Text mono weight="bold" size={22} tone="accent" style={styles.number}>
+      <Text variant="h2" tabular>
         {value}
       </Text>
-      <Text size={13} tone="dim">
+      <Text variant="meta" tone="ink2">
         wyświetleń
       </Text>
     </View>
@@ -55,7 +55,7 @@ export function HigherLowerCount({ count, state }: { count: number; state: Count
   if (state === "hidden") {
     return (
       <View style={styles.value} accessible accessibilityLabel="Ukryta liczba wyświetleń">
-        <Text mono weight="bold" size={40} tone="dim" style={styles.hidden}>
+        <Text variant="h2" tone="ink2">
           ?
         </Text>
       </View>
@@ -69,6 +69,4 @@ export function HigherLowerCount({ count, state }: { count: number; state: Count
 
 const styles = StyleSheet.create({
   value: { minHeight: 76, justifyContent: "center" },
-  number: { lineHeight: 28, fontVariant: ["tabular-nums"] },
-  hidden: { lineHeight: 48 },
 });

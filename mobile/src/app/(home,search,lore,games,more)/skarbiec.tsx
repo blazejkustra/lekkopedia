@@ -1,9 +1,9 @@
 import { Stack } from "expo-router";
 import { useState } from "react";
-import { StyleSheet, View } from "react-native";
+import { StyleSheet } from "react-native";
 import { ChlopaNieMa } from "@/components/ChlopaNieMa";
-import { Loading, Screen } from "@/components/Screen";
-import { Segmented } from "@/components/Segmented";
+import { Lead, Loading, Screen } from "@/components/Screen";
+import SegmentedControl from "@/components/SegmentedControl";
 import { Text } from "@/components/Text";
 import { VaultForm } from "@/components/VaultForm";
 import { VaultGallery } from "@/components/VaultGallery";
@@ -24,7 +24,7 @@ function Items({ kind }: { kind: VaultKind | null }) {
   if (items.length === 0) {
     return (
       <ChlopaNieMa title="Na razie pusto. Chłopa nie ma.">
-        <Text tone="soft">Skarbiec czeka na pierwszy mem. Może twój?</Text>
+        <Text>Skarbiec czeka na pierwszy mem. Może twój?</Text>
       </ChlopaNieMa>
     );
   }
@@ -36,12 +36,14 @@ export default function Vault() {
   return (
     <Screen>
       <Stack.Screen options={{ title: "Skarbiec", headerLargeTitle: true }} />
-      <Text size={17} tone="soft" style={styles.lead}>
-        Memy i fan-arty od widzów. Pani Kasia w każdej możliwej formie mile widziana.
-      </Text>
-      <View style={styles.filters}>
-        <Segmented options={FILTERS} value={kind} onChange={setKind} />
-      </View>
+      <Lead>Memy i fan-arty od widzów. Pani Kasia w każdej możliwej formie mile widziana.</Lead>
+      <SegmentedControl
+        values={FILTERS.map((filter) => filter.label)}
+        selectedIndex={FILTERS.findIndex((filter) => filter.value === kind)}
+        onChange={(event) => setKind(FILTERS[event.nativeEvent.selectedSegmentIndex].value)}
+        accessibilityLabel="Rodzaj"
+        style={styles.filters}
+      />
       <Items kind={kind} />
       <VaultForm />
     </Screen>
@@ -49,6 +51,5 @@ export default function Vault() {
 }
 
 const styles = StyleSheet.create({
-  lead: { marginBottom: 16 },
-  filters: { marginBottom: 12 },
+  filters: { marginBottom: 24 },
 });

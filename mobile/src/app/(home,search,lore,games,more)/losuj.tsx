@@ -1,11 +1,11 @@
 import * as Haptics from "expo-haptics";
 import { Stack } from "expo-router";
-import { SymbolView } from "expo-symbols";
 import { useCallback, useMemo, useState } from "react";
 import { Pressable, StyleSheet, View, useWindowDimensions } from "react-native";
+import { Button } from "@/components/Button";
 import { RandomReel, prefetchFrames } from "@/components/games/RandomReel";
 import { RandomResult } from "@/components/games/RandomResult";
-import { Loading, Screen } from "@/components/Screen";
+import { Lead, Loading, Screen } from "@/components/Screen";
 import { Text } from "@/components/Text";
 import { Thumb } from "@/components/Thumb";
 import { useEpisode, type Topic } from "@/data/archive";
@@ -14,7 +14,7 @@ import type { GameEpisode } from "@/data/types";
 import { formatTimestamp } from "@/lib/format";
 import { useNav } from "@/lib/nav";
 import { newSeed, pick, seededRandom, shuffled } from "@/lib/random";
-import { gutter, useColors } from "@/theme";
+import { gutter } from "@/theme";
 
 const INTROS = [
   "Prosto z archiwum, bez kontekstu.",
@@ -29,28 +29,6 @@ const REEL_FRAMES = 9;
 function reelFrames(pool: GameEpisode[], winner: GameEpisode, seed: number) {
   const others = shuffled(pool, seededRandom(seed + 2)).filter((episode) => episode.videoId !== winner.videoId);
   return [...others.slice(0, REEL_FRAMES - 1), winner];
-}
-
-function SpinButton({ spinning, onPress }: { spinning: boolean; onPress: () => void }) {
-  const colors = useColors();
-  return (
-    <Pressable
-      onPress={onPress}
-      disabled={spinning}
-      accessibilityRole="button"
-      accessibilityLabel="Kręć"
-      accessibilityState={{ disabled: spinning }}
-      style={({ pressed }) => [
-        styles.spin,
-        { backgroundColor: colors.accent, opacity: spinning ? 0.6 : 1, transform: [{ scale: pressed ? 0.97 : 1 }] },
-      ]}
-    >
-      <SymbolView name={{ ios: "dice.fill", android: "casino" }} size={22} tintColor={colors.accentInk} />
-      <Text weight="bold" size={20} style={{ color: colors.accentInk, lineHeight: 26 }}>
-        Kręć
-      </Text>
-    </Pressable>
-  );
 }
 
 function useStageHeight() {
@@ -89,10 +67,8 @@ export default function RandomMoment() {
   return (
     <Screen>
       <Stack.Screen options={{ title: "Losuj moment", headerLargeTitle: true }} />
-      <Text size={17} tone="soft" style={styles.lead}>
-        Jeden temat z jednego z {pool ? pool.length : 2825} odcinków. Klikasz i oglądasz od tej minuty.
-      </Text>
-      <SpinButton spinning={spinning} onPress={spin} />
+      <Lead>Jeden temat z jednego z {pool ? pool.length : 2825} odcinków. Klikasz i oglądasz od tej minuty.</Lead>
+      <Button label="Losuj jeszcze raz" onPress={spin} disabled={spinning} style={styles.spin} />
       <View style={styles.stage}>
         {frames ? (
           <RandomReel frames={frames} height={stageHeight} onDone={land} />
@@ -131,27 +107,17 @@ function MomentBody({ data, topic, seed }: MomentBodyProps) {
   }
   if (!data || !topic) {
     return (
-      <Text tone="dim" style={styles.empty}>
+      <Text tone="ink2" style={styles.empty}>
         Ten odcinek nie ma spisu treści. Losuj jeszcze raz.
       </Text>
     );
   }
-  return <RandomResult key={`${data.episode.videoId}-${topic._id}`} episode={data.episode} topic={topic} intro={pick(INTROS, seededRandom(seed + 1))} />;
+  return <RandomResult key={`${data.episode.videoId}-${topic._id}`} episode={data.episode} topics={data.topics} topic={topic} intro={pick(INTROS, seededRandom(seed + 1))} />;
 }
 
 const styles = StyleSheet.create({
-  lead: { paddingTop: 4 },
-  spin: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 10,
-    borderRadius: 14,
-    borderCurve: "continuous",
-    paddingVertical: 16,
-    marginTop: 16,
-  },
-  stage: { marginTop: 16 },
-  stageThumb: { aspectRatio: undefined, borderRadius: 12 },
+  spin: { alignSelf: "flex-start" },
+  stage: { marginTop: 24 },
+  stageThumb: { aspectRatio: undefined },
   empty: { paddingTop: 16 },
 });

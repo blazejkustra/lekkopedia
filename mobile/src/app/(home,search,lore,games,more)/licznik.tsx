@@ -1,23 +1,27 @@
 import * as Haptics from "expo-haptics";
 import { Stack, useLocalSearchParams } from "expo-router";
-import { useEffect, useMemo, useRef, useState } from "react";
-import { ScrollView, StyleSheet, TextInput, View, type NativeScrollEvent, type NativeSyntheticEvent, type ScrollViewInstance } from "react-native";
+import { useMemo, useRef, useState } from "react";
+import { Keyboard, ScrollView, StyleSheet, View, type NativeScrollEvent, type NativeSyntheticEvent, type ScrollViewInstance } from "react-native";
 import { CounterPhraseRow } from "@/components/games/CounterPhraseRow";
 import { CounterResult } from "@/components/games/CounterResult";
-import { Label } from "@/components/Section";
-import { Text } from "@/components/Text";
+import { CaptionField } from "@/components/CaptionField";
+import { Lead } from "@/components/Screen";
+import { Rows, SectionHead } from "@/components/Section";
 import { useDebounced } from "@/data/archive";
+import { foldForSearch } from "@/lib/excerpt";
 import { usePhrasesTop } from "@/data/content";
-import { fonts, gutter, useColors } from "@/theme";
+import { gutter, useColors } from "@/theme";
 
 function useInitialPhrase() {
   const { fraza } = useLocalSearchParams<{ fraza?: string }>();
   const [phrase, setPhrase] = useState(fraza ?? "");
-  useEffect(() => {
+  const [linkedPhrase, setLinkedPhrase] = useState(fraza);
+  if (fraza !== linkedPhrase) {
+    setLinkedPhrase(fraza);
     if (fraza !== undefined) {
       setPhrase(fraza);
     }
-  }, [fraza]);
+  }
   return [phrase, setPhrase] as const;
 }
 
@@ -36,28 +40,8 @@ function useScrollToTop() {
   return { scroll, onScrollBeginDrag, scrollToTop };
 }
 
-function PhraseField({ value, onChange }: { value: string; onChange: (value: string) => void }) {
-  const colors = useColors();
-  return (
-    <View style={[styles.field, { backgroundColor: colors.panel, borderColor: colors.line }]}>
-      <Text mono size={20} tone="accent">
-        /
-      </Text>
-      <TextInput
-        value={value}
-        onChangeText={onChange}
-        placeholder="na przykład: okej"
-        placeholderTextColor={colors.dim}
-        autoCapitalize="none"
-        autoCorrect={false}
-        returnKeyType="search"
-        clearButtonMode="while-editing"
-        accessibilityLabel="Fraza"
-        selectionColor={colors.accent}
-        style={[styles.input, { color: colors.text }]}
-      />
-    </View>
-  );
+function samePhrase(a: string, b: string) {
+  return foldForSearch(a.trim()) === foldForSearch(b.trim());
 }
 
 export default function PhraseCounter() {
@@ -78,7 +62,7 @@ export default function PhraseCounter() {
     <ScrollView
       ref={scroll}
       onScrollBeginDrag={onScrollBeginDrag}
-      style={{ backgroundColor: colors.bg }}
+      style={{ backgroundColor: colors.page }}
       contentContainerStyle={styles.content}
       contentInsetAdjustmentBehavior="automatic"
       keyboardDismissMode="on-drag"
@@ -86,33 +70,29 @@ export default function PhraseCounter() {
       scrollToOverflowEnabled
     >
       <Stack.Screen options={{ title: "Ile razy padło…", headerLargeTitle: true }} />
-      <Text size={17} tone="soft" style={styles.lead}>
-        Wpisz frazę, policzymy ją w transkrypcjach wszystkich odcinków.
-      </Text>
-      <PhraseField value={phrase} onChange={setPhrase} />
+      <Lead>Wpisz frazę, policzymy ją w transkrypcjach wszystkich odcinków.</Lead>
+      <CaptionField
+        value={phrase}
+        onChange={setPhrase}
+        onSubmit={Keyboard.dismiss}
+        placeholder="na przykład: okej"
+        label="Fraza do policzenia"
+        submitLabel="Policz"
+      />
       {debounced.length >= 2 && <CounterResult phrase={debounced} top={top} />}
-      <Label>Najczęstsze</Label>
-      <View style={[styles.list, { borderTopColor: colors.line }]}>
-        {sorted.map((item) => (
-          <CounterPhraseRow key={item.slug} item={item} onPress={() => choose(item.phrase)} />
-        ))}
+      <View style={styles.top}>
+        <SectionHead title="Najczęstsze" />
+        <Rows>
+          {sorted.map((item) => (
+            <CounterPhraseRow key={item.slug} item={item} selected={samePhrase(item.phrase, debounced)} onPress={() => choose(item.phrase)} />
+          ))}
+        </Rows>
       </View>
     </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  content: { paddingHorizontal: gutter, paddingTop: 8, paddingBottom: 48 },
-  lead: { paddingTop: 4, paddingBottom: 16 },
-  field: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 12,
-    borderRadius: 12,
-    borderCurve: "continuous",
-    borderWidth: 1,
-    paddingHorizontal: 16,
-  },
-  input: { flex: 1, fontFamily: fonts.regular, fontSize: 17, paddingVertical: 14 },
-  list: { borderTopWidth: StyleSheet.hairlineWidth },
+  content: { paddingHorizontal: gutter, paddingTop: 8, paddingBottom: 64 },
+  top: { marginTop: 48 },
 });

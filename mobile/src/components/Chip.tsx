@@ -2,20 +2,15 @@ import { Pressable, StyleSheet, View } from "react-native";
 import { useColors } from "@/theme";
 import { Text } from "./Text";
 
-export function Chip({ label, onPress, selected = false }: { label: string; onPress?: () => void; selected?: boolean }) {
+export function Chip({ label, onPress }: { label: string; onPress: () => void }) {
   const colors = useColors();
   return (
-    <Pressable
-      onPress={onPress}
-      accessibilityRole="button"
-      style={({ pressed }) => [
-        styles.chip,
-        { borderColor: selected || pressed ? colors.accent : colors.line, backgroundColor: selected ? colors.accent : "transparent" },
-      ]}
-    >
-      <Text size={14} weight={selected ? "semibold" : "regular"} style={selected ? { color: colors.accentInk } : undefined}>
-        {label}
-      </Text>
+    <Pressable onPress={onPress} accessibilityRole="button" hitSlop={{ top: 8, bottom: 8 }} style={[styles.chip, { backgroundColor: colors.caption }]}>
+      {({ pressed }) => (
+        <Text variant="meta" weight="bold" style={{ color: pressed ? colors.yellow : colors.captionInk }}>
+          {label}
+        </Text>
+      )}
     </Pressable>
   );
 }
@@ -25,6 +20,6 @@ export function Chips({ children }: { children: React.ReactNode }) {
 }
 
 const styles = StyleSheet.create({
-  chip: { borderWidth: 1, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 5 },
+  chip: { paddingHorizontal: 8, paddingVertical: 4 },
   row: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
 });

@@ -1,30 +1,11 @@
 import type { SearchResult, SegmentHit, TopicHit } from "@/data/archive";
 import { parseEpisodeNumber } from "@/data/episodeNumbers";
 import type { EpisodeRef } from "@/data/types";
+import { excerptAround } from "@/lib/excerpt";
 
 export type Moment = { key: string; startSeconds: number; title: string | null; text: string };
 export type EpisodeGroup = { episode: EpisodeRef; moments: Moment[] };
 export type HitSection = { label: string; count: number; data: EpisodeGroup[] };
-
-const EXCERPT_BEFORE = 90;
-const EXCERPT_LENGTH = 260;
-
-function foldForSearch(text: string) {
-  return text.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/\p{M}/gu, "");
-}
-
-function excerptAround(text: string, term: string) {
-  if (text.length <= EXCERPT_LENGTH) {
-    return text;
-  }
-  const folded = foldForSearch(text);
-  const phraseAt = folded.indexOf(foldForSearch(term.trim()));
-  const wordAt = folded.indexOf(foldForSearch(term.trim().split(/\s+/)[0] ?? ""));
-  const position = phraseAt >= 0 ? phraseAt : wordAt;
-  const start = Math.max(0, position - EXCERPT_BEFORE);
-  const end = Math.min(text.length, start + EXCERPT_LENGTH);
-  return `${start > 0 ? "…" : ""}${text.slice(start, end).trim()}${end < text.length ? "…" : ""}`;
-}
 
 function topicMoment(topic: TopicHit): Moment {
   return { key: topic._id, startSeconds: topic.startSeconds, title: topic.title, text: topic.summary };

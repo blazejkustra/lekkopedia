@@ -34,5 +34,5 @@ export function yearsLabel(person: Person) {
   if (!first || !last) {
     return first ?? last ?? "";
   }
-  return first === last ? first : `${first} do ${last}`;
+  return first === last ? first : `${first}–${last}`;
 }

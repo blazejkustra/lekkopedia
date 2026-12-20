@@ -1,7 +1,8 @@
 import { SymbolView, type SymbolViewProps } from "expo-symbols";
-import { Children, Fragment, type ReactNode } from "react";
+import { Children, type ReactNode } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 import { useColors } from "@/theme";
+import { Rows } from "./Section";
 import { Text } from "./Text";
 
 type RowProps = {
@@ -21,47 +22,40 @@ export function GroupedRow({ title, subtitle, icon, onPress, disabled = false, t
       disabled={disabled || !onPress}
       accessibilityRole="button"
       accessibilityState={{ disabled }}
-      style={({ pressed }) => [styles.row, { backgroundColor: pressed ? colors.line : colors.panel, opacity: disabled ? 0.5 : 1 }]}
+      style={({ pressed }) => [styles.row, { opacity: disabled ? 0.4 : pressed ? 0.6 : 1 }]}
     >
-      {icon && <SymbolView name={icon} tintColor={colors.accent} size={22} style={styles.icon} />}
+      {icon && <SymbolView name={icon} tintColor={colors.ink} size={22} style={styles.icon} />}
       <View style={styles.body}>
-        <Text size={17}>{title}</Text>
+        <Text variant="h3" weight="regular">
+          {title}
+        </Text>
         {subtitle && (
-          <Text size={13} tone="dim">
+          <Text variant="meta" tone="ink2">
             {subtitle}
           </Text>
         )}
       </View>
       {trailing && (
-        <Text mono size={13} tone="dim">
+        <Text variant="meta" tone="ink2">
           {trailing}
         </Text>
       )}
-      {onPress && !disabled && <SymbolView name="chevron.right" tintColor={colors.dim} size={14} />}
+      {onPress && !disabled && <SymbolView name={{ ios: "chevron.right", android: "chevron_right" }} tintColor={colors.ink2} size={14} />}
     </Pressable>
   );
 }
 
 export function GroupedList({ header, footer, children }: { header?: string; footer?: string; children: ReactNode }) {
-  const colors = useColors();
-  const rows = Children.toArray(children);
   return (
     <View style={styles.group}>
       {header && (
-        <Text size={13} tone="dim" style={styles.header}>
+        <Text variant="h2" accessibilityRole="header" style={styles.header}>
           {header}
         </Text>
       )}
-      <View style={[styles.card, { backgroundColor: colors.panel }]}>
-        {rows.map((row, index) => (
-          <Fragment key={index}>
-            {index > 0 && <View style={[styles.separator, { backgroundColor: colors.line }]} />}
-            {row}
-          </Fragment>
-        ))}
-      </View>
+      <Rows>{Children.toArray(children)}</Rows>
       {footer && (
-        <Text size={13} tone="dim" style={styles.footer}>
+        <Text variant="meta" tone="ink2" style={styles.footer}>
           {footer}
         </Text>
       )}
@@ -70,12 +64,10 @@ export function GroupedList({ header, footer, children }: { header?: string; foo
 }
 
 const styles = StyleSheet.create({
-  group: { marginTop: 24 },
-  header: { marginHorizontal: 16, marginBottom: 6 },
-  footer: { marginHorizontal: 16, marginTop: 6 },
-  card: { borderRadius: 14, borderCurve: "continuous", overflow: "hidden" },
-  row: { flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 16, paddingVertical: 12, minHeight: 52 },
+  group: { marginTop: 32 },
+  header: { marginBottom: 12 },
+  footer: { marginTop: 8 },
+  row: { flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 12, minHeight: 56 },
   icon: { width: 26, height: 26 },
-  body: { flex: 1, gap: 1 },
-  separator: { height: StyleSheet.hairlineWidth, marginLeft: 54 },
+  body: { flex: 1, gap: 2 },
 });

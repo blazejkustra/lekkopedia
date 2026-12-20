@@ -3,7 +3,6 @@ import { StyleSheet, View } from "react-native";
 import { Loading } from "@/components/Screen";
 import { Text } from "@/components/Text";
 import { newSeed } from "@/lib/random";
-import { useColors } from "@/theme";
 import { QuizCard } from "./QuizCard";
 import { QUESTION_COUNT, useEasyQuestion, useHardQuestion, type Difficulty } from "./QuizHooks";
 import type { Question } from "./QuizQuestions";
@@ -29,16 +28,10 @@ function HardQuestion(props: QuestionProps) {
 }
 
 function Progress({ index, score }: { index: number; score: number }) {
-  const colors = useColors();
   return (
-    <View style={styles.progress}>
-      <Text mono size={13} tone="dim">
-        Pytanie {index + 1} z {QUESTION_COUNT} · wynik {score}
-      </Text>
-      <View style={[styles.track, { backgroundColor: colors.line }]}>
-        <View style={[styles.fill, { backgroundColor: colors.accent, width: `${((index + 1) / QUESTION_COUNT) * 100}%` }]} />
-      </View>
-    </View>
+    <Text variant="meta" tone="ink2">
+      Pytanie {index + 1} z {QUESTION_COUNT}, wynik {score}
+    </Text>
   );
 }
 
@@ -70,8 +63,5 @@ export function QuizRun({ difficulty, onReveal, onAdvance }: { difficulty: Diffi
 }
 
 const styles = StyleSheet.create({
-  run: { gap: 16 },
-  progress: { gap: 6 },
-  track: { height: 3, borderRadius: 2, overflow: "hidden" },
-  fill: { height: 3 },
+  run: { gap: 12 },
 });

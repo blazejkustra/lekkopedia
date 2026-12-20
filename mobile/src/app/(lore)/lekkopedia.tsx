@@ -9,6 +9,7 @@ import { TierHeader } from "@/components/lore/TierHeader";
 import { byLastSeen, KIND_LABELS, KINDS, matchesQuery, type LoreKind } from "@/components/lore/filter";
 import { Loading } from "@/components/Screen";
 import SegmentedControl from "@/components/SegmentedControl";
+import { RowSeparator } from "@/components/Section";
 import { Text } from "@/components/Text";
 import { useLoreList } from "@/data/lore";
 import type { LoreEntry } from "@/data/types";
@@ -35,9 +36,9 @@ function Intro({ kind, onKindChange }: { kind: LoreKind; onKindChange: (kind: Lo
   const nav = useNav();
   return (
     <View style={styles.intro}>
-      <Text size={17} tone="soft">
+      <Text>
         Hasła, bez których żaden widz nie zrozumie komentarzy. Każde z pierwszym wystąpieniem i listą wszystkich momentów. Najczęstsze są w{" "}
-        <Text size={17} tone="accent" weight="semibold" onPress={() => nav.push(paths.ranking())} accessibilityRole="link">
+        <Text underline onPress={() => nav.push(paths.ranking())} accessibilityRole="link">
           rankingu
         </Text>
         .
@@ -76,11 +77,11 @@ export default function LoreIndex() {
         hideWhenScrolling={false}
         onChangeText={(event) => setQuery(event.nativeEvent.text)}
         onCancelButtonPress={() => setQuery("")}
-        tintColor={colors.accent}
+        tintColor={colors.ink}
       />
       <HeaderButton sf="chart.bar" md="leaderboard" label="Ranking" onPress={() => nav.push(paths.ranking())} />
       <SectionList
-        style={{ backgroundColor: colors.bg }}
+        style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"
         stickySectionHeadersEnabled={false}
@@ -94,6 +95,7 @@ export default function LoreIndex() {
           section.data.length < section.total ? <ShowMore total={section.total} onPress={() => expandTier(section.tier)} /> : null
         }
         renderItem={({ item }) => <LoreRow entry={item} onPress={() => nav.loreEntry(item.slug)} />}
+        ItemSeparatorComponent={RowSeparator}
       />
     </>
   );
@@ -101,5 +103,5 @@ export default function LoreIndex() {
 
 const styles = StyleSheet.create({
   content: { paddingHorizontal: gutter, paddingBottom: 48 },
-  intro: { gap: 16, paddingTop: 8, paddingBottom: 4 },
+  intro: { gap: 16, paddingTop: 8 },
 });

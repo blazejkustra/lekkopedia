@@ -110,9 +110,8 @@ const styles = StyleSheet.create({
   webView: { flex: 1, backgroundColor: "#000" },
   playOverlay: {
     width: 64,
-    height: 64,
-    borderRadius: 32,
-    backgroundColor: "rgba(0,0,0,0.6)",
+    height: 48,
+    backgroundColor: "#000",
     alignItems: "center",
     justifyContent: "center",
   },

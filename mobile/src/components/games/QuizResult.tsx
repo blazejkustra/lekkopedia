@@ -3,7 +3,8 @@ import { useEffect } from "react";
 import { StyleSheet, View } from "react-native";
 import { Sticker, type StickerName } from "@/components/Sticker";
 import { Text } from "@/components/Text";
-import { QuizButton } from "./QuizButton";
+import { Button } from "@/components/Button";
+import { useColors } from "@/theme";
 import { QUESTION_COUNT } from "./QuizHooks";
 
 const RATINGS: Array<{ min: number; title: string; text: string; sticker: StickerName }> = [
@@ -18,33 +19,30 @@ function ratingFor(score: number) {
 }
 
 export function QuizResult({ score, onRestart }: { score: number; onRestart: () => void }) {
+  const colors = useColors();
   const rating = ratingFor(score);
   useEffect(() => {
     Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
   }, []);
   return (
-    <View style={styles.result}>
-      <Sticker name={rating.sticker} height={160} tilt={-5} />
-      <Text mono weight="bold" size={56} tone="accent" style={styles.score} accessibilityLabel={`Wynik ${score} na ${QUESTION_COUNT}`}>
-        {score} / {QUESTION_COUNT}
-      </Text>
-      <Text weight="bold" size={28} style={styles.title} accessibilityRole="header">
-        {rating.title}
-      </Text>
-      <Text size={17} tone="soft" style={styles.center}>
-        {rating.text}
-      </Text>
-      <View style={styles.again}>
-        <QuizButton label="Jeszcze raz" icon={{ ios: "arrow.clockwise", android: "refresh" }} onPress={onRestart} />
+    <View style={[styles.result, { borderTopColor: colors.ink }]}>
+      <View style={styles.text}>
+        <Text variant="display" accessibilityLabel={`Wynik ${score} na ${QUESTION_COUNT}`}>
+          {score} / {QUESTION_COUNT}
+        </Text>
+        <Text variant="h2" accessibilityRole="header">
+          {rating.title}
+        </Text>
+        <Text>{rating.text}</Text>
+        <Button label="Jeszcze raz" onPress={onRestart} style={styles.again} />
       </View>
+      <Sticker name={rating.sticker} height={112} tilt={-5} />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  result: { alignItems: "center", paddingVertical: 24, gap: 4 },
-  score: { lineHeight: 66, fontVariant: ["tabular-nums"] },
-  title: { textAlign: "center", lineHeight: 34 },
-  center: { textAlign: "center" },
-  again: { flexDirection: "row", alignSelf: "stretch", marginTop: 20 },
+  result: { flexDirection: "row", alignItems: "flex-start", gap: 16, borderTopWidth: 2, paddingTop: 24 },
+  text: { flex: 1, gap: 8 },
+  again: { alignSelf: "flex-start", marginTop: 8 },
 });

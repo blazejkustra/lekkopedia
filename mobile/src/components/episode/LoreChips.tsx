@@ -4,35 +4,32 @@ import { useLoreForEpisode } from "@/data/lore";
 import { formatTimestamp } from "@/lib/format";
 import { tierName } from "@/lib/lore";
 import { useNav } from "@/lib/nav";
-import { useColors } from "@/theme";
+import { touchTarget } from "@/theme";
 
 export function LoreChips({ videoId, onSeek }: { videoId: string; onSeek: (seconds: number) => void }) {
   const lore = useLoreForEpisode(videoId);
   const nav = useNav();
-  const colors = useColors();
   if (!lore || lore.length === 0) {
     return null;
   }
   return (
     <View style={styles.row}>
-      <Text size={14} tone="dim">
-        W tym odcinku:
+      <Text variant="meta" tone="ink2" style={styles.label}>
+        W tym odcinku
       </Text>
       {lore.map((item, index) => (
-        <View key={`${item.slug}-${index}`} style={[styles.chip, { borderColor: colors.line }]}>
-          <Pressable
-            onPress={() => nav.loreEntry(item.slug)}
-            accessibilityRole="link"
-            accessibilityHint={tierName(item.tier)}
-            hitSlop={{ top: 10, bottom: 10 }}
-          >
-            <Text size={14} weight="semibold">
-              {item.name}
-            </Text>
+        <View key={`${item.slug}-${index}`} style={styles.item}>
+          <Pressable onPress={() => nav.loreEntry(item.slug)} accessibilityRole="link" accessibilityHint={tierName(item.tier)} style={styles.target}>
+            <Text underline>{item.name}</Text>
           </Pressable>
           {item.startSeconds !== null && (
-            <Pressable onPress={() => onSeek(item.startSeconds ?? 0)} accessibilityRole="button" hitSlop={10}>
-              <Text mono size={12} tone="accent">
+            <Pressable
+              onPress={() => onSeek(item.startSeconds ?? 0)}
+              accessibilityRole="button"
+              accessibilityLabel={`${item.name}, przewiń do ${formatTimestamp(item.startSeconds)}`}
+              style={styles.target}
+            >
+              <Text variant="meta" tone="ink2" underline>
                 {formatTimestamp(item.startSeconds)}
               </Text>
             </Pressable>
@@ -44,14 +41,8 @@ export function LoreChips({ videoId, onSeek }: { videoId: string; onSeek: (secon
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: 8 },
-  chip: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-    borderWidth: 1,
-    borderRadius: 999,
-    paddingHorizontal: 12,
-    minHeight: 36,
-  },
+  row: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: 16 },
+  label: { lineHeight: touchTarget },
+  item: { flexDirection: "row", alignItems: "center", gap: 8 },
+  target: { minHeight: touchTarget, justifyContent: "center" },
 });

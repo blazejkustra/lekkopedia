@@ -54,6 +54,6 @@ export function RandomReel({ frames, height, onDone }: RandomReelProps) {
 }
 
 const styles = StyleSheet.create({
-  window: { overflow: "hidden", borderRadius: 12, borderCurve: "continuous" },
+  window: { overflow: "hidden" },
   frame: { borderRadius: 0, aspectRatio: undefined },
 });

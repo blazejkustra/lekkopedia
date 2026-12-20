@@ -3,7 +3,8 @@ import { Stack } from "expo-router";
 import { useState } from "react";
 import { LayoutAnimation, Pressable, StyleSheet, View } from "react-native";
 import { SymbolView } from "expo-symbols";
-import { Loading, Screen } from "@/components/Screen";
+import { Lead, Loading, Screen } from "@/components/Screen";
+import { ListStart } from "@/components/Section";
 import { Text } from "@/components/Text";
 import { useFaq } from "@/data/content";
 import type { FaqEntry } from "@/data/types";
@@ -18,7 +19,7 @@ function episodeMoment(url: string) {
   return moment ? { videoId: moment[1], seconds: moment[2] === undefined ? null : Number(moment[2]) } : null;
 }
 
-function Source({ url, title }: { url: string; title: string }) {
+function Source({ url, title, last }: { url: string; title: string; last: boolean }) {
   const nav = useNav();
   const open = () => {
     const moment = episodeMoment(url);
@@ -29,40 +30,48 @@ function Source({ url, title }: { url: string; title: string }) {
     }
   };
   return (
-    <Text size={13} tone="accent" onPress={open} accessibilityRole="link">
-      {title}
-    </Text>
+    <Pressable onPress={open} accessibilityRole="link" accessibilityLabel={title} style={styles.source}>
+      <Text variant="meta" tone="ink2">
+        <Text variant="meta" tone="ink2" underline>
+          {title}
+        </Text>
+        {last ? "" : ","}
+      </Text>
+    </Pressable>
   );
 }
 
 function Sources({ entry }: { entry: FaqEntry }) {
   const sources = [{ url: entry.sourceUrl, title: entry.sourceTitle }, ...(entry.moreSources ?? [])];
   return (
-    <Text size={13} tone="dim">
-      {sources.length > 1 ? "Źródła: " : "Źródło: "}
+    <View style={styles.sources}>
+      <Text variant="meta" tone="ink2">
+        {sources.length > 1 ? "Źródła:" : "Źródło:"}
+      </Text>
       {sources.map((source, index) => (
-        <Text key={source.url} size={13} tone="dim">
-          {index > 0 && ", "}
-          <Source url={source.url} title={source.title} />
-        </Text>
+        <Source key={source.url} url={source.url} title={source.title} last={index === sources.length - 1} />
       ))}
-    </Text>
+    </View>
   );
 }
 
-function Question({ entry, open, onToggle }: { entry: FaqEntry; open: boolean; onToggle: () => void }) {
+function Question({ entry, open, onToggle, first }: { entry: FaqEntry; open: boolean; onToggle: () => void; first: boolean }) {
   const colors = useColors();
   return (
-    <View style={[styles.item, { borderBottomColor: colors.line }]}>
+    <View style={[styles.item, !first && { borderTopWidth: 1, borderTopColor: colors.line }]}>
       <Pressable onPress={onToggle} style={styles.summary} accessibilityRole="button" accessibilityState={{ expanded: open }}>
-        <Text weight="semibold" size={17} style={styles.question}>
-          {entry.question}
-        </Text>
-        <SymbolView name={open ? { ios: "chevron.up", android: "expand_less" } : { ios: "chevron.down", android: "expand_more" }} tintColor={colors.dim} size={14} />
+        {({ pressed }) => (
+          <>
+            <Text variant="h3" underline={pressed} style={styles.question}>
+              {entry.question}
+            </Text>
+            <SymbolView name={open ? { ios: "chevron.up", android: "expand_less" } : { ios: "chevron.down", android: "expand_more" }} tintColor={colors.ink2} size={14} />
+          </>
+        )}
       </Pressable>
       {open && (
         <View style={styles.answer}>
-          <Text tone="soft">{entry.answer}</Text>
+          <Text>{entry.answer}</Text>
           <Sources entry={entry} />
         </View>
       )}
@@ -72,7 +81,6 @@ function Question({ entry, open, onToggle }: { entry: FaqEntry; open: boolean; o
 
 export default function Faq() {
   const entries = useFaq();
-  const colors = useColors();
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const toggle = (index: number) => {
     LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut);
@@ -81,24 +89,21 @@ export default function Faq() {
   return (
     <Screen>
       <Stack.Screen options={{ title: "Co ludzie googlują", headerLargeTitle: true }} />
-      <Text size={17} tone="soft" style={styles.lead}>
-        Najczęstsze pytania o Lekko Stronniczego. Każda odpowiedź ma źródło, zwykle konkretny moment w odcinku.
-      </Text>
+      <Lead>Najczęstsze pytania o Lekko Stronniczego. Każda odpowiedź ma źródło, zwykle konkretny moment w odcinku.</Lead>
       {entries === undefined && <Loading />}
-      <View style={[styles.list, { borderTopColor: colors.line }]}>
-        {(entries ?? []).map((entry, index) => (
-          <Question key={entry.question} entry={entry} open={openIndex === index} onToggle={() => toggle(index)} />
-        ))}
-      </View>
+      <ListStart />
+      {(entries ?? []).map((entry, index) => (
+        <Question key={entry.question} entry={entry} open={openIndex === index} onToggle={() => toggle(index)} first={index === 0} />
+      ))}
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
-  lead: { marginBottom: 16 },
-  list: { borderTopWidth: StyleSheet.hairlineWidth },
-  item: { borderBottomWidth: StyleSheet.hairlineWidth, paddingVertical: 14 },
-  summary: { flexDirection: "row", alignItems: "center", gap: 12 },
+  item: { paddingBottom: 4 },
+  summary: { flexDirection: "row", alignItems: "center", gap: 12, minHeight: 56, paddingVertical: 12 },
   question: { flex: 1 },
-  answer: { gap: 8, marginTop: 8 },
+  answer: { gap: 4, paddingBottom: 12 },
+  sources: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: 6 },
+  source: { minHeight: 44, justifyContent: "center" },
 });

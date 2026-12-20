@@ -1,18 +1,23 @@
 import { StyleSheet, View } from "react-native";
+import { ListStart } from "@/components/Section";
 import { Text } from "@/components/Text";
-import { useColors } from "@/theme";
 
-export function YearHeader({ year }: { year: string }) {
-  const colors = useColors();
+export function YearHeader({ year, count }: { year: string; count: number }) {
   return (
-    <View style={[styles.header, { borderBottomColor: colors.line }]} accessibilityRole="header">
-      <Text mono size={17} tone="dim">
+    <View style={styles.wrap}>
+      <Text variant="h3" accessibilityRole="header" style={styles.title}>
         {year}
+        <Text variant="meta" weight="regular" tone="ink2">
+          {"  "}
+          {count}
+        </Text>
       </Text>
+      <ListStart />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  header: { paddingTop: 16, paddingBottom: 4, borderBottomWidth: StyleSheet.hairlineWidth },
+  wrap: { paddingTop: 32 },
+  title: { marginBottom: 8 },
 });

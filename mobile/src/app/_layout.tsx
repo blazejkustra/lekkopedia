@@ -1,5 +1,8 @@
-import { InterTight_400Regular, InterTight_500Medium, InterTight_600SemiBold, InterTight_700Bold } from "@expo-google-fonts/inter-tight";
-import { JetBrainsMono_400Regular, JetBrainsMono_600SemiBold } from "@expo-google-fonts/jetbrains-mono";
+import {
+  AtkinsonHyperlegibleNext_400Regular,
+  AtkinsonHyperlegibleNext_400Regular_Italic,
+  AtkinsonHyperlegibleNext_700Bold,
+} from "@expo-google-fonts/atkinson-hyperlegible-next";
 import { ConvexProvider } from "convex/react";
 import { useFonts } from "expo-font";
 import { DarkTheme, DefaultTheme, ThemeProvider } from "expo-router";
@@ -19,7 +22,7 @@ function navigationTheme(scheme: "light" | "dark") {
   const colors = palettes[scheme];
   return {
     ...base,
-    colors: { ...base.colors, primary: colors.accent, background: colors.bg, card: colors.bg, text: colors.text, border: colors.line },
+    colors: { ...base.colors, primary: colors.ink, background: colors.page, card: colors.page, text: colors.ink, border: colors.line },
   };
 }
 
@@ -28,11 +31,11 @@ function Tabs() {
   const colors = palettes[scheme];
   return (
     <NativeTabs
-      tintColor={colors.accent}
+      tintColor={colors.ink}
       minimizeBehavior="onScrollDown"
-      backgroundColor={Platform.OS === "android" ? colors.panel : undefined}
-      indicatorColor={Platform.OS === "android" ? colors.markBg : undefined}
-      iconColor={Platform.OS === "android" ? { selected: colors.markInk } : undefined}
+      backgroundColor={Platform.OS === "android" ? colors.surface : undefined}
+      indicatorColor={Platform.OS === "android" ? colors.ink : undefined}
+      iconColor={Platform.OS === "android" ? { selected: colors.page } : undefined}
     >
       <NativeTabs.Trigger name="(home)">
         <NativeTabs.Trigger.Label>Start</NativeTabs.Trigger.Label>
@@ -61,12 +64,9 @@ function Tabs() {
 export default function RootLayout() {
   const scheme = useColorScheme() === "dark" ? "dark" : "light";
   const [fontsLoaded, fontError] = useFonts({
-    InterTight_400Regular,
-    InterTight_500Medium,
-    InterTight_600SemiBold,
-    InterTight_700Bold,
-    JetBrainsMono_400Regular,
-    JetBrainsMono_600SemiBold,
+    AtkinsonHyperlegibleNext_400Regular,
+    AtkinsonHyperlegibleNext_400Regular_Italic,
+    AtkinsonHyperlegibleNext_700Bold,
   });
   const ready = fontsLoaded || fontError !== null;
   useEffect(() => {

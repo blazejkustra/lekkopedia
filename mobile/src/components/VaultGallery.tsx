@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import type { VaultItem, VaultKind } from "@/data/types";
 import { formatDate } from "@/lib/format";
 import { useNav } from "@/lib/nav";
+import { touchTarget, useColors } from "@/theme";
 import { Text } from "./Text";
 
 export const VAULT_KIND_LABELS: Record<VaultKind, string> = { meme: "Mem", fanart: "Fan-art" };
@@ -19,7 +20,8 @@ function hasImage(item: VaultItem): item is ShownItem {
 
 function metaLine(item: VaultItem) {
   const date = formatDate(new Date(item.createdAt).toISOString().slice(0, 10));
-  return [VAULT_KIND_LABELS[item.kind], item.author, date].filter(Boolean).join(" · ");
+  const author = item.author ? `autor: ${item.author}` : null;
+  return [VAULT_KIND_LABELS[item.kind], author, date].filter(Boolean).join(", ");
 }
 
 function splitColumns(items: ShownItem[]) {
@@ -28,28 +30,29 @@ function splitColumns(items: ShownItem[]) {
 
 function Tile({ item, onOpen }: { item: ShownItem; onOpen: () => void }) {
   const nav = useNav();
+  const colors = useColors();
   const [ratio, setRatio] = useState(DEFAULT_RATIO);
   return (
     <View style={styles.tile}>
       <Pressable onPress={onOpen} accessibilityRole="imagebutton" accessibilityLabel={item.title}>
         <Image
           source={{ uri: item.url }}
-          style={[styles.image, { aspectRatio: ratio }]}
+          style={[styles.image, { aspectRatio: ratio, backgroundColor: colors.surface }]}
           contentFit="cover"
           transition={150}
           onLoad={(event) => setRatio(event.source.width / event.source.height)}
         />
       </Pressable>
-      <Text weight="semibold" size={14}>
-        {item.title}
-      </Text>
-      <Text size={13} tone="dim">
+      <Text weight="bold">{item.title}</Text>
+      <Text variant="meta" tone="ink2">
         {metaLine(item)}
       </Text>
       {item.loreSlug && (
-        <Text size={13} tone="accent" onPress={() => nav.loreEntry(item.loreSlug ?? "")}>
-          hasło w Lekkopedii
-        </Text>
+        <Pressable onPress={() => nav.loreEntry(item.loreSlug ?? "")} accessibilityRole="link" style={styles.loreLink}>
+          <Text variant="meta" tone="ink2" underline>
+            hasło w Lekkopedii
+          </Text>
+        </Pressable>
       )}
     </View>
   );
@@ -63,7 +66,7 @@ function Viewer({ item, onClose }: { item: ShownItem | null; onClose: () => void
         {item && (
           <>
             <Image source={{ uri: item.url }} style={styles.viewerImage} contentFit="contain" />
-            <Text weight="semibold" style={styles.viewerText}>
+            <Text weight="bold" style={styles.viewerText}>
               {item.title}
             </Text>
           </>
@@ -91,11 +94,12 @@ export function VaultGallery({ items }: { items: VaultItem[] }) {
 }
 
 const styles = StyleSheet.create({
-  columns: { flexDirection: "row", gap: 12 },
-  column: { flex: 1, gap: 16 },
-  tile: { gap: 2 },
-  image: { width: "100%", borderRadius: 10, borderCurve: "continuous", marginBottom: 6 },
-  viewer: { flex: 1, backgroundColor: "rgba(0,0,0,0.92)", justifyContent: "center", alignItems: "center", gap: 12 },
+  columns: { flexDirection: "row", gap: 16 },
+  column: { flex: 1, gap: 24 },
+  tile: { gap: 4 },
+  image: { width: "100%", marginBottom: 4 },
+  loreLink: { minHeight: touchTarget, justifyContent: "center", alignSelf: "flex-start" },
+  viewer: { flex: 1, backgroundColor: "#000", justifyContent: "center", alignItems: "center", gap: 12 },
   viewerImage: { width: "100%", flex: 1 },
   viewerText: { color: "#fff", paddingHorizontal: 16, paddingBottom: 16 },
 });

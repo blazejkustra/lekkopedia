@@ -1,5 +1,5 @@
-import { Text as NativeText } from "react-native";
-import { useColors } from "@/theme";
+import type { ReactNode } from "react";
+import { Caption } from "./Caption";
 
 const FALLBACK_MIN_LENGTH = 3;
 const WORD = /[\p{L}\p{N}]+/gu;
@@ -59,20 +59,47 @@ function matchRanges(text: string, term: string): Range[] {
   return phrases.length > 0 ? phrases : wordRanges(tokens, termWords);
 }
 
-export function Highlight({ text, term }: { text: string; term: string }) {
-  const colors = useColors();
-  const ranges = matchRanges(text, term);
-  const parts: React.ReactNode[] = [];
+function splitByRanges(text: string, ranges: Range[]) {
+  const parts: ReactNode[] = [];
   let cursor = 0;
   ranges.forEach((range, index) => {
     parts.push(text.slice(cursor, range.start));
     parts.push(
-      <NativeText key={index} style={{ backgroundColor: colors.markBg, color: colors.markInk }}>
+      <Caption key={index} tone="yellow">
         {text.slice(range.start, range.end)}
-      </NativeText>,
+      </Caption>,
     );
     cursor = range.end;
   });
   parts.push(text.slice(cursor));
-  return <>{parts}</>;
+  return parts;
+}
+
+function withoutOverlaps(ranges: Range[]) {
+  const kept: Range[] = [];
+  for (const range of ranges) {
+    const last = kept[kept.length - 1];
+    if (!last || range.start >= last.end) {
+      kept.push(range);
+    }
+  }
+  return kept;
+}
+
+function exactRanges(text: string, phrases: string[]) {
+  const tokens = tokenize(text);
+  const ranges = phrases
+    .map((phrase) => tokenize(phrase).map((token) => token.word))
+    .filter((words) => words.length > 0)
+    .flatMap((words) => phraseRanges(tokens, words))
+    .sort((a, b) => a.start - b.start);
+  return withoutOverlaps(ranges);
+}
+
+export function Highlight({ text, term }: { text: string; term: string }) {
+  return <>{splitByRanges(text, matchRanges(text, term))}</>;
+}
+
+export function PhraseHighlight({ text, phrases }: { text: string; phrases: string[] }) {
+  return <>{splitByRanges(text, exactRanges(text, phrases))}</>;
 }

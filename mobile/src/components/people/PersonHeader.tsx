@@ -1,4 +1,5 @@
-import { Pressable, StyleSheet, View } from "react-native";
+import { StyleSheet, View } from "react-native";
+import { TextLink } from "@/components/Button";
 import { Text } from "@/components/Text";
 import type { Person } from "@/data/types";
 import { episodesLabel, formatDate } from "@/lib/format";
@@ -20,17 +21,11 @@ export function PersonHeader({ person, shownCount }: PersonHeaderProps) {
   const shownAll = shownCount === person.episodeCount;
   return (
     <View style={styles.header}>
-      <Text size={17} tone="soft">
-        {leadLabel(person)}
-      </Text>
-      {person.description ? <Text size={16}>{person.description}</Text> : null}
-      <Pressable onPress={() => nav.search(person.name)} hitSlop={8} accessibilityRole="link" style={styles.link}>
-        <Text tone="accent" weight="semibold" size={16}>
-          Szukaj momentów z tą osobą
-        </Text>
-      </Pressable>
+      <Text>{leadLabel(person)}</Text>
+      {person.description ? <Text>{person.description}</Text> : null}
+      <TextLink label="Szukaj momentów z tą osobą" onPress={() => nav.search(person.name)} />
       {!shownAll && (
-        <Text size={14} tone="dim">
+        <Text variant="meta" tone="ink2">
           Pokazujemy pierwszy odcinek i ostatnie {shownCount - 1}.
         </Text>
       )}
@@ -39,6 +34,5 @@ export function PersonHeader({ person, shownCount }: PersonHeaderProps) {
 }
 
 const styles = StyleSheet.create({
-  header: { gap: 10, paddingTop: 8, paddingBottom: 8 },
-  link: { alignSelf: "flex-start", minHeight: 32, justifyContent: "center" },
+  header: { gap: 12, paddingTop: 8 },
 });

@@ -17,11 +17,15 @@ export function Screen({ children, onRefresh }: ScreenProps) {
   };
   return (
     <ScrollView
-      style={{ backgroundColor: colors.bg }}
+      style={{ backgroundColor: colors.page }}
       contentContainerStyle={styles.content}
       contentInsetAdjustmentBehavior="automatic"
       keyboardDismissMode="on-drag"
-      refreshControl={onRefresh ? <RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={colors.accent} colors={[colors.accent]} progressBackgroundColor={colors.panel} /> : undefined}
+      refreshControl={
+        onRefresh ? (
+          <RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={colors.ink} colors={[colors.page]} progressBackgroundColor={colors.ink} />
+        ) : undefined
+      }
     >
       {children}
     </ScrollView>
@@ -32,15 +36,20 @@ export function Loading({ label = "wczytywanie…" }: { label?: string }) {
   const colors = useColors();
   return (
     <View style={styles.loading}>
-      <ActivityIndicator color={colors.accent} />
-      <Text tone="dim" size={14}>
+      <ActivityIndicator color={colors.ink2} />
+      <Text variant="meta" tone="ink2">
         {label}
       </Text>
     </View>
   );
 }
 
+export function Lead({ children }: { children: ReactNode }) {
+  return <Text style={styles.lead}>{children}</Text>;
+}
+
 const styles = StyleSheet.create({
-  content: { paddingHorizontal: gutter, paddingTop: 8, paddingBottom: 48 },
-  loading: { flexDirection: "row", gap: 10, alignItems: "center", paddingVertical: 24, justifyContent: "center" },
+  content: { paddingHorizontal: gutter, paddingTop: 8, paddingBottom: 64 },
+  loading: { flexDirection: "row", gap: 10, alignItems: "center", paddingVertical: 24 },
+  lead: { marginBottom: 24 },
 });

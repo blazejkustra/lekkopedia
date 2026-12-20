@@ -1,11 +1,13 @@
 import { Stack } from "expo-router";
 import { useState } from "react";
 import { FlatList, StyleSheet, View } from "react-native";
-import { RankingRow } from "@/components/lore/RankingRow";
+import { RankedRow } from "@/components/RankedRow";
 import { Loading } from "@/components/Screen";
+import { ListStart, RowSeparator } from "@/components/Section";
 import SegmentedControl from "@/components/SegmentedControl";
 import { Text } from "@/components/Text";
 import { useLoreList, useLoreTrending } from "@/data/lore";
+import { episodesLabel } from "@/lib/format";
 import type { LoreEntry } from "@/data/types";
 import { useNav } from "@/lib/nav";
 import { gutter, useColors } from "@/theme";
@@ -35,7 +37,7 @@ function BoardIntro({ boards, selected, onSelect }: { boards: Board[]; selected:
   const board = boards[selected];
   return (
     <View style={styles.intro}>
-      <Text size={17} tone="soft">
+      <Text>
         Policzone po liczbie odcinków, w których coś padło. Na czasie liczy tylko ostatnie 12 miesięcy.
       </Text>
       <SegmentedControl
@@ -45,15 +47,16 @@ function BoardIntro({ boards, selected, onSelect }: { boards: Board[]; selected:
         accessibilityLabel="Ranking"
       />
       <View style={styles.head}>
-        <Text weight="bold" size={20} accessibilityRole="header">
+        <Text variant="h2" accessibilityRole="header">
           {board.title}
         </Text>
         {board.note && (
-          <Text size={13} tone="dim">
+          <Text variant="meta" tone="ink2">
             {board.note}
           </Text>
         )}
       </View>
+      <ListStart />
     </View>
   );
 }
@@ -70,15 +73,23 @@ export default function Ranking() {
     <>
       <Stack.Screen options={{ title: "Ranking", headerLargeTitle: true }} />
       <FlatList
-        style={{ backgroundColor: colors.bg }}
+        style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"
         data={entries ?? []}
         keyExtractor={(entry) => entry.slug}
         ListHeaderComponent={<BoardIntro boards={boards} selected={selected} onSelect={setSelected} />}
         ListEmptyComponent={entries ? undefined : <Loading />}
+        ItemSeparatorComponent={RowSeparator}
         renderItem={({ item, index }) => (
-          <RankingRow place={index + 1} name={item.name} count={countOf(item)} max={max} onPress={() => nav.loreEntry(item.slug)} />
+          <RankedRow
+            place={index + 1}
+            title={item.name}
+            count={countOf(item)}
+            countLabel={episodesLabel(countOf(item))}
+            share={countOf(item) / max}
+            onPress={() => nav.loreEntry(item.slug)}
+          />
         )}
       />
     </>
@@ -86,7 +97,7 @@ export default function Ranking() {
 }
 
 const styles = StyleSheet.create({
-  content: { paddingHorizontal: gutter, paddingBottom: 48 },
+  content: { paddingHorizontal: gutter, paddingBottom: 64 },
   intro: { gap: 16, paddingTop: 8 },
-  head: { gap: 2, paddingTop: 8, paddingBottom: 4 },
+  head: { gap: 4, paddingTop: 16 },
 });

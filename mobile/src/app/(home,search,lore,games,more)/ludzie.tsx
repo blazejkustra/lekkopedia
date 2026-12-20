@@ -6,6 +6,7 @@ import { PersonRow } from "@/components/people/PersonRow";
 import { RoleFilter } from "@/components/people/RoleFilter";
 import { matchesQuery, matchesRole, type RoleFilterValue } from "@/components/people/roles";
 import { Loading } from "@/components/Screen";
+import { ListStart, RowSeparator } from "@/components/Section";
 import { Text } from "@/components/Text";
 import { usePeopleList } from "@/data/content";
 import type { Person } from "@/data/types";
@@ -29,11 +30,10 @@ export default function PeopleIndex() {
   const max = maxGuestCount(visible);
 
   const header = (
-    <View style={[styles.header, { borderBottomColor: colors.line }]}>
-      <Text size={17} tone="soft">
-        Kto pada w odcinkach najczęściej. Liczymy odcinki, w których ktoś się pojawia albo jest wspominany.
-      </Text>
+    <View style={styles.header}>
+      <Text>Kto pada w odcinkach najczęściej. Liczymy odcinki, w których ktoś się pojawia albo jest wspominany.</Text>
       <RoleFilter value={role} onChange={setRole} />
+      <ListStart />
     </View>
   );
 
@@ -59,16 +59,17 @@ export default function PeopleIndex() {
         renderItem={({ item }) => (
           <PersonRow
             person={item}
-            barRatio={item.role === "host" ? null : item.episodeCount / max}
+            share={item.role === "host" ? null : item.episodeCount / max}
             onPress={() => nav.person(item.slug)}
           />
         )}
+        ItemSeparatorComponent={RowSeparator}
         ListHeaderComponent={header}
         ListEmptyComponent={people ? <ChlopaNieMa title="Takiego chłopa nie ma." /> : <Loading />}
         contentInsetAdjustmentBehavior="automatic"
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
-        style={{ backgroundColor: colors.bg }}
+        style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
         initialNumToRender={20}
       />
@@ -77,6 +78,6 @@ export default function PeopleIndex() {
 }
 
 const styles = StyleSheet.create({
-  content: { paddingHorizontal: gutter, paddingBottom: 48 },
-  header: { gap: 16, paddingTop: 8, paddingBottom: 16, borderBottomWidth: StyleSheet.hairlineWidth },
+  content: { paddingHorizontal: gutter, paddingBottom: 64 },
+  header: { gap: 16, paddingTop: 8 },
 });

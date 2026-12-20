@@ -1,34 +1,30 @@
 import { Pressable, StyleSheet, View } from "react-native";
+import { PhraseHighlight } from "@/components/Highlight";
 import { Text } from "@/components/Text";
-import { Thumb } from "@/components/Thumb";
 import type { LoreOccurrence } from "@/data/types";
+import { excerptAround, foldForSearch } from "@/lib/excerpt";
 import { formatDate, formatTimestamp } from "@/lib/format";
-import { useColors } from "@/theme";
 
-export function OccurrenceRow({ occurrence, onPress }: { occurrence: LoreOccurrence; onPress: () => void }) {
-  const colors = useColors();
-  const { episode, startSeconds } = occurrence;
+function firstSpokenPhrase(text: string, phrases: string[]) {
+  const folded = foldForSearch(text);
+  return phrases.find((phrase) => folded.includes(foldForSearch(phrase))) ?? phrases[0];
+}
+
+type OccurrenceRowProps = { occurrence: LoreOccurrence; phrases: string[]; onPress: () => void };
+
+export function OccurrenceRow({ occurrence, phrases, onPress }: OccurrenceRowProps) {
+  const { episode, startSeconds, text } = occurrence;
   return (
-    <Pressable
-      onPress={onPress}
-      accessibilityRole="link"
-      style={({ pressed }) => [styles.row, { borderBottomColor: colors.line, opacity: pressed ? 0.6 : 1 }]}
-    >
-      <View style={styles.side}>
-        <Thumb videoId={episode.videoId} title={episode.title} width={96} />
-        <Text mono size={12} tone="accent">
-          {startSeconds === null ? "odcinek" : formatTimestamp(startSeconds)}
+    <Pressable onPress={onPress} accessibilityRole="link" style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
+      <Text variant="meta" tone="ink2" tabular underline style={styles.time}>
+        {startSeconds === null ? "odcinek" : formatTimestamp(startSeconds)}
+      </Text>
+      <View style={styles.body}>
+        <Text>
+          <PhraseHighlight text={excerptAround(text, firstSpokenPhrase(text, phrases))} phrases={phrases} />
         </Text>
-      </View>
-      <View style={styles.text}>
-        <Text weight="semibold" size={15} numberOfLines={2}>
-          {episode.title}
-        </Text>
-        <Text size={14} tone="soft" numberOfLines={2}>
-          {occurrence.text}
-        </Text>
-        <Text size={13} tone="dim">
-          {formatDate(episode.date)}
+        <Text variant="meta" tone="ink2">
+          {episode.title} ({formatDate(episode.date)})
         </Text>
       </View>
     </Pressable>
@@ -36,7 +32,8 @@ export function OccurrenceRow({ occurrence, onPress }: { occurrence: LoreOccurre
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: "row", gap: 12, paddingVertical: 10, borderBottomWidth: StyleSheet.hairlineWidth },
-  side: { gap: 4 },
-  text: { flex: 1, gap: 2 },
+  row: { flexDirection: "row", alignItems: "baseline", gap: 12, paddingVertical: 12 },
+  pressed: { opacity: 0.6 },
+  time: { width: 56 },
+  body: { flex: 1, gap: 4 },
 });

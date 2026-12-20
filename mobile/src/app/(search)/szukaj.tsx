@@ -2,7 +2,7 @@ import { Stack, useLocalSearchParams, useNavigation, type NativeStackNavigationP
 import { useEffect, useRef, useState } from "react";
 import { Pressable, SectionList, StyleSheet, View } from "react-native";
 import type { SearchBarCommands } from "react-native-screens";
-import { Label } from "@/components/Section";
+import { ListStart, RowSeparator, SectionHead } from "@/components/Section";
 import { Text } from "@/components/Text";
 import { HitGroup } from "@/components/search/HitGroup";
 import { NumberLookupResults } from "@/components/search/NumberLookupResults";
@@ -53,8 +53,8 @@ function ResultsHead({ lookup, term, showCounter }: { lookup: NumberLookup | nul
     <View>
       {lookup && <NumberLookupResults lookup={lookup} />}
       {showCounter && (
-        <Pressable onPress={() => nav.push(paths.counter(term))} hitSlop={12} style={styles.counter} accessibilityRole="link">
-          <Text mono size={12} tone="accent">
+        <Pressable onPress={() => nav.push(paths.counter(term))} style={styles.counter} accessibilityRole="link">
+          <Text variant="meta" underline>
             ile razy padło
           </Text>
         </Pressable>
@@ -100,8 +100,8 @@ export default function Search() {
         placeholder="słowo, które padło, osoba, temat"
         autoCapitalize="none"
         hideWhenScrolling={false}
-        tintColor={colors.accent}
-        textColor={colors.text}
+        tintColor={colors.ink}
+        textColor={colors.ink}
         onChangeText={(event) => setTerm(event.nativeEvent.text)}
         onCancelButtonPress={() => setTerm("")}
         onSearchButtonPress={openSingleMatch}
@@ -111,10 +111,12 @@ export default function Search() {
         keyExtractor={(group) => group.episode.videoId}
         renderItem={({ item }) => <HitGroup group={item} term={debounced} />}
         renderSectionHeader={({ section }) => (
-          <View style={[styles.sectionHead, { borderBottomColor: colors.line }]}>
-            <Label count={section.count}>{section.label}</Label>
+          <View style={styles.sectionHead}>
+            <SectionHead title={section.label} count={section.count} />
+            <ListStart />
           </View>
         )}
+        ItemSeparatorComponent={RowSeparator}
         ListHeaderComponent={<ResultsHead lookup={lookup} term={debounced.trim()} showCounter={sections.length > 0} />}
         ListEmptyComponent={
           <EmptyState term={debounced} lookup={lookup} loading={searchingText && result === undefined} chips={chips} onPick={fill} />
@@ -123,7 +125,7 @@ export default function Search() {
         contentInsetAdjustmentBehavior="automatic"
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
-        style={{ backgroundColor: colors.bg }}
+        style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
       />
     </>
@@ -132,6 +134,6 @@ export default function Search() {
 
 const styles = StyleSheet.create({
   content: { paddingHorizontal: gutter, paddingBottom: 48 },
-  counter: { alignSelf: "flex-end", marginTop: 14 },
-  sectionHead: { borderBottomWidth: StyleSheet.hairlineWidth },
+  counter: { alignSelf: "flex-end", minHeight: 44, justifyContent: "center", marginTop: 4 },
+  sectionHead: { marginTop: 32 },
 });

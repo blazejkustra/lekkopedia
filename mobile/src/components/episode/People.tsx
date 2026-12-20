@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, View } from "react-native";
 import { Text } from "@/components/Text";
 import { usePeopleList } from "@/data/content";
 import { useNav } from "@/lib/nav";
+import { touchTarget } from "@/theme";
 
 type PersonLike = { slug: string; name: string; aliases: string[] };
 
@@ -25,28 +26,21 @@ export function People({ names }: { names: string[] }) {
   }
   return (
     <View style={styles.row}>
-      <Text size={14} tone="dim">
-        Ludzie:
+      <Text variant="meta" tone="ink2">
+        Ludzie
       </Text>
-      {names.map((name, index) => {
+      {names.map((name) => {
         const slug = slugs.get(name.toLowerCase());
-        const separator = index < names.length - 1 ? "," : "";
         if (!slug) {
           return (
-            <Text key={name} size={14} tone="soft">
-              {name}
-              {separator}
-            </Text>
+            <View key={name} style={styles.name}>
+              <Text>{name}</Text>
+            </View>
           );
         }
         return (
-          <Pressable key={name} onPress={() => nav.person(slug)} accessibilityRole="link" hitSlop={{ top: 10, bottom: 10 }}>
-            <Text size={14}>
-              <Text size={14} weight="semibold" tone="accent">
-                {name}
-              </Text>
-              {separator}
-            </Text>
+          <Pressable key={name} onPress={() => nav.person(slug)} accessibilityRole="link" style={styles.name}>
+            <Text underline>{name}</Text>
           </Pressable>
         );
       })}
@@ -55,5 +49,6 @@ export function People({ names }: { names: string[] }) {
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: 6, rowGap: 4 },
+  row: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: 16 },
+  name: { minHeight: touchTarget, justifyContent: "center" },
 });

@@ -40,19 +40,17 @@ export default function QuizScreen() {
   return (
     <ScrollView
       ref={scroll}
-      style={{ backgroundColor: colors.bg }}
+      style={{ backgroundColor: colors.page }}
       contentContainerStyle={styles.content}
       contentInsetAdjustmentBehavior="automatic"
       scrollToOverflowEnabled
     >
       <Stack.Screen options={{ title: "Quiz dla fanów" }} />
       <View ref={anchor} style={styles.intro} onLayout={measure}>
-        <Text weight="bold" size={28} style={styles.title} accessibilityRole="header">
+        <Text variant="h1" accessibilityRole="header">
           Jesteś prawdziwym fanem LS?
         </Text>
-        <Text size={16} tone="soft">
-          {DIFFICULTY_COPY[difficulty].lead}
-        </Text>
+        <Text>{DIFFICULTY_COPY[difficulty].lead}</Text>
         <SegmentedControl
           values={DIFFICULTIES.map((option) => DIFFICULTY_COPY[option].tab)}
           selectedIndex={DIFFICULTIES.indexOf(difficulty)}
@@ -66,7 +64,6 @@ export default function QuizScreen() {
 }
 
 const styles = StyleSheet.create({
-  content: { paddingHorizontal: gutter, paddingTop: CONTENT_TOP, paddingBottom: 120, gap: 20 },
-  intro: { gap: 12 },
-  title: { letterSpacing: -0.6, lineHeight: 34 },
+  content: { paddingHorizontal: gutter, paddingTop: CONTENT_TOP, paddingBottom: 120, gap: 24 },
+  intro: { gap: 16 },
 });

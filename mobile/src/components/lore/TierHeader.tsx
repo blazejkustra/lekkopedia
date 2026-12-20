@@ -1,27 +1,23 @@
 import { StyleSheet, View } from "react-native";
+import { ListStart } from "@/components/Section";
 import { Text } from "@/components/Text";
 import { Tier } from "@/components/Tier";
-import { useColors } from "@/theme";
 
 export function TierHeader({ tier, count }: { tier: number; count: number }) {
-  const colors = useColors();
   return (
-    <View style={[styles.header, { borderBottomColor: colors.line }]} accessibilityRole="header">
-      <Tier tier={tier} />
-      <Text mono size={12} tone="dim">
-        {count}
-      </Text>
+    <View style={styles.wrap}>
+      <View style={styles.header} accessibilityRole="header">
+        <Tier tier={tier} variant="h2" />
+        <Text variant="meta" tone="ink2">
+          {count}
+        </Text>
+      </View>
+      <ListStart />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  header: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-    paddingTop: 20,
-    paddingBottom: 8,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-  },
+  wrap: { paddingTop: 48 },
+  header: { flexDirection: "row", alignItems: "center", gap: 12, marginBottom: 12 },
 });

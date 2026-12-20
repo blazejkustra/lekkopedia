@@ -11,6 +11,7 @@ export type Explanation = { text: string; videoId: string; startSeconds?: number
 
 export type Question = {
   prompt: string;
+  quote?: string;
   detail?: string;
   detailThumb?: Thumbnail;
   options: Option[];
@@ -110,7 +111,7 @@ export function easyQuoteQuestion(quote: Quote, popular: GameEpisode[], random: 
   const options = shuffled([episodeOption(quote.episode, true), ...distractors.map((episode) => episodeOption(episode, false))], random);
   return {
     prompt: "Z którego odcinka jest ten cytat?",
-    detail: `„${quote.text}”`,
+    quote: quote.text,
     options,
     explanation: quoteExplanation(quote),
   };
@@ -202,7 +203,7 @@ function yearOptionList(correctYear: number, random: Random): Option[] {
 export function hardQuoteQuestion({ quote, options }: QuizQuote): Question {
   return {
     prompt: "Z którego odcinka jest ten cytat?",
-    detail: `„${quote.text}”`,
+    quote: quote.text,
     options: options.map((episode: EpisodeRef) => ({ key: episode.videoId, label: episode.title, correct: episode.videoId === quote.episode.videoId })),
     explanation: quoteExplanation(quote),
   };

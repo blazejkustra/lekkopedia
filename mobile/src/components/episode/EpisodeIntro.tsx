@@ -1,8 +1,8 @@
-import { SymbolView } from "expo-symbols";
-import { Pressable, StyleSheet, Switch, View } from "react-native";
+import { StyleSheet, Switch, View } from "react-native";
+import { ListStart } from "@/components/Section";
 import { Text } from "@/components/Text";
 import type { Episode, Topic } from "@/data/archive";
-import { formatDate, formatTimestamp } from "@/lib/format";
+import { countLabel, formatDate, minutesLabel } from "@/lib/format";
 import { openYouTube } from "@/lib/youtube";
 import { gutter, useColors } from "@/theme";
 import { LoreChips } from "./LoreChips";
@@ -22,37 +22,26 @@ type EpisodeIntroProps = {
   onSeek: (seconds: number) => void;
 };
 
-function YouTubeButton({ videoId, seconds }: { videoId: string; seconds: number | null }) {
-  const colors = useColors();
-  return (
-    <Pressable
-      onPress={() => openYouTube(videoId, seconds ?? 0)}
-      style={({ pressed }) => [styles.youtube, { borderColor: colors.line, opacity: pressed ? 0.6 : 1 }]}
-      accessibilityRole="link"
-      accessibilityLabel="Otwórz w YouTube"
-    >
-      <SymbolView name={{ ios: "play.rectangle.fill", android: "smart_display" }} size={18} tintColor={colors.accent} />
-      <Text size={14} weight="semibold">
-        YouTube
-      </Text>
-      {seconds !== null && seconds > 0 && (
-        <Text mono size={12} tone="dim">
-          od {formatTimestamp(seconds)}
-        </Text>
-      )}
-    </Pressable>
-  );
-}
-
 function FollowToggle({ value, onChange }: { value: boolean; onChange: (value: boolean) => void }) {
   const colors = useColors();
   return (
     <View style={styles.follow}>
-      <Text size={14} tone="dim">
+      <Text variant="meta" tone="ink2">
         podążaj za odtwarzaniem
       </Text>
-      <Switch value={value} onValueChange={onChange} trackColor={{ true: colors.accent }} />
+      <Switch value={value} onValueChange={onChange} trackColor={{ true: colors.ink, false: colors.line }} thumbColor={colors.page} ios_backgroundColor={colors.line} />
     </View>
+  );
+}
+
+function EpisodeMeta({ episode, topicCount, currentTime }: { episode: Episode; topicCount: number; currentTime: number | null }) {
+  return (
+    <Text variant="meta" tone="ink2">
+      {formatDate(episode.date)}, {minutesLabel(episode.durationSeconds)}, {countLabel(topicCount, "temat", "tematy", "tematów")}.{" "}
+      <Text underline onPress={() => openYouTube(episode.videoId, currentTime ?? 0)} accessibilityRole="link">
+        Obejrzyj na YouTube
+      </Text>
+    </Text>
   );
 }
 
@@ -60,41 +49,24 @@ export function EpisodeIntro(props: EpisodeIntroProps) {
   const { episode, topics, activeTopic, currentTime, view, onViewChange, follow, onFollowChange, onSeek } = props;
   return (
     <View style={styles.intro}>
-      <Text weight="bold" size={22} style={styles.title} accessibilityRole="header">
+      <Text variant="h1" accessibilityRole="header">
         {episode.title}
       </Text>
-      <Text size={14} tone="dim">
-        {formatDate(episode.date)} · {formatTimestamp(episode.durationSeconds)} · {topics.length} tematów
-      </Text>
-      <YouTubeButton videoId={episode.videoId} seconds={currentTime} />
-      {episode.summary ? (
-        <Text size={15} tone="soft">
-          {episode.summary}
-        </Text>
-      ) : null}
+      <EpisodeMeta episode={episode} topicCount={topics.length} currentTime={currentTime} />
+      {episode.summary ? <Text style={styles.summary}>{episode.summary}</Text> : null}
       <LoreChips videoId={episode.videoId} onSeek={onSeek} />
       <People names={episode.people} />
-      {topics.length > 0 && (
-        <TopicStrip topics={topics} duration={episode.durationSeconds} active={activeTopic} onSeek={onSeek} />
-      )}
+      {topics.length > 0 && <TopicStrip topics={topics} duration={episode.durationSeconds} active={activeTopic} onSeek={onSeek} />}
       <ViewSwitch value={view} onChange={onViewChange} />
       {view === "transcript" && <FollowToggle value={follow} onChange={onFollowChange} />}
+      {view !== "transcript" && <ListStart style={styles.listStart} />}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  intro: { paddingHorizontal: gutter, paddingTop: 14, paddingBottom: 8, gap: 10 },
-  title: { letterSpacing: -0.3, lineHeight: 28 },
-  youtube: {
-    flexDirection: "row",
-    alignItems: "center",
-    alignSelf: "flex-start",
-    gap: 8,
-    borderWidth: 1,
-    borderRadius: 999,
-    paddingHorizontal: 14,
-    minHeight: 40,
-  },
-  follow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
+  intro: { paddingHorizontal: gutter, paddingTop: 16, paddingBottom: 4, gap: 8 },
+  summary: { marginTop: 8 },
+  follow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", minHeight: 44, marginTop: 8 },
+  listStart: { marginTop: 16 },
 });

@@ -1,10 +1,12 @@
 import { Stack, useLocalSearchParams } from "expo-router";
 import { useMemo } from "react";
-import { Pressable, SectionList, StyleSheet, View } from "react-native";
+import { SectionList, StyleSheet } from "react-native";
 import { ChlopaNieMa } from "@/components/ChlopaNieMa";
 import { EpisodeRow } from "@/components/EpisodeRow";
+import { YearHeader } from "@/components/lore/YearHeader";
 import { PersonHeader } from "@/components/people/PersonHeader";
 import { Loading, Screen } from "@/components/Screen";
+import { RowSeparator } from "@/components/Section";
 import { Text } from "@/components/Text";
 import { usePerson } from "@/data/content";
 import type { Appearance } from "@/data/types";
@@ -28,15 +30,13 @@ function NotFound() {
   return (
     <Screen>
       <ChlopaNieMa title="Takiego chłopa nie ma.">
-        <Pressable onPress={() => nav.push(paths.people())} accessibilityRole="link">
-          <Text size={16}>
-            Nie mamy tej osoby w{" "}
-            <Text size={16} tone="accent" weight="semibold">
-              indeksie ludzi
-            </Text>
-            .
+        <Text>
+          Nie mamy tej osoby w{" "}
+          <Text underline accessibilityRole="link" onPress={() => nav.push(paths.people())}>
+            indeksie ludzi
           </Text>
-        </Pressable>
+          .
+        </Text>
       </ChlopaNieMa>
     </Screen>
   );
@@ -73,17 +73,12 @@ export default function PersonScreen() {
             onPress={() => nav.episode(item.episode.videoId, item.startSeconds)}
           />
         )}
-        renderSectionHeader={({ section }) => (
-          <View style={[styles.year, { backgroundColor: colors.bg }]}>
-            <Text mono size={15} tone="dim" accessibilityRole="header">
-              {section.title}
-            </Text>
-          </View>
-        )}
+        renderSectionHeader={({ section }) => <YearHeader year={section.title} count={section.data.length} />}
+        ItemSeparatorComponent={RowSeparator}
         ListHeaderComponent={record ? <PersonHeader person={record.person} shownCount={record.appearances.length} /> : <Loading />}
         stickySectionHeadersEnabled={false}
         contentInsetAdjustmentBehavior="automatic"
-        style={{ backgroundColor: colors.bg }}
+        style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
       />
     </>
@@ -91,6 +86,5 @@ export default function PersonScreen() {
 }
 
 const styles = StyleSheet.create({
-  content: { paddingHorizontal: gutter, paddingBottom: 48 },
-  year: { paddingTop: 16, paddingBottom: 4 },
+  content: { paddingHorizontal: gutter, paddingBottom: 64 },
 });

@@ -2,7 +2,6 @@ import * as WebBrowser from "expo-web-browser";
 import { StyleSheet, View } from "react-native";
 import { GroupedList, GroupedRow } from "@/components/GroupedList";
 import { Screen } from "@/components/Screen";
-import { Sticker } from "@/components/Sticker";
 import { Text } from "@/components/Text";
 import { useGamePool } from "@/data/content";
 import { countLabel } from "@/lib/format";
@@ -15,7 +14,7 @@ function ArchiveCount() {
     return null;
   }
   return (
-    <Text mono size={12} tone="dim">
+    <Text variant="meta" tone="ink2">
       {countLabel(pool.length, "film", "filmy", "filmów")} w archiwum
     </Text>
   );
@@ -40,8 +39,7 @@ export default function More() {
         <GroupedRow icon={{ ios: "exclamationmark.bubble", android: "feedback" }} title="Zgłoś uwagę albo błąd" disabled />
       </GroupedList>
       <View style={styles.about}>
-        <Sticker name="smiech-mikrofon" height={110} tilt={-4} />
-        <Text size={14} tone="dim" style={styles.aboutText}>
+        <Text variant="meta" tone="ink2">
           Archiwum fanowskie Lekko Stronniczego. Transkrypcje z automatycznych napisów YouTube, więc chłop czasem przekręci słowo.
         </Text>
         <ArchiveCount />
@@ -51,6 +49,5 @@ export default function More() {
 }
 
 const styles = StyleSheet.create({
-  about: { alignItems: "center", gap: 10, marginTop: 32 },
-  aboutText: { textAlign: "center" },
+  about: { gap: 8, marginTop: 32 },
 });

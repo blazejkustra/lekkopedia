@@ -6,7 +6,8 @@ import { usePhraseCount } from "@/data/content";
 import type { PhraseStat } from "@/data/types";
 import { countLabel, inEpisodesLabel } from "@/lib/format";
 import { useNav } from "@/lib/nav";
-import { CounterYearChart } from "./CounterYearChart";
+import { YearChart } from "@/components/charts/YearChart";
+import { TextLink } from "@/components/Button";
 
 type PhraseCount = NonNullable<ReturnType<typeof usePhraseCount>>;
 
@@ -16,6 +17,13 @@ function timesLabel(count: number) {
 
 function foldPhrase(value: string) {
   return value.trim().toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/\p{M}/gu, "");
+}
+
+const FIRST_YEAR = 2011;
+
+function firstYearSaid(byYear: PhraseStat["byYear"]) {
+  const years = byYear.filter((item) => item.count > 0).map((item) => item.year);
+  return years.length > 0 ? Math.min(...years) : FIRST_YEAR;
 }
 
 function yearsFor(phrase: string, result: PhraseCount, top: PhraseStat[] | undefined) {
@@ -35,43 +43,40 @@ export function CounterResult({ phrase, top }: { phrase: string; top: PhraseStat
   if (result.segmentCount === 0) {
     return (
       <ChlopaNieMa title="Nie padło. Chłopa nie ma.">
-        <Text tone="soft">W transkrypcjach nie ma „{phrase}”. Napisy są automatyczne, więc spróbuj krótszej wersji.</Text>
+        <Text>W transkrypcjach nie ma „{phrase}”. Napisy są automatyczne, więc spróbuj krótszej wersji.</Text>
       </ChlopaNieMa>
     );
   }
   const byYear = yearsFor(phrase, result, top);
   return (
-    <View style={styles.result}>
+    <View style={styles.result} accessibilityLabel="Wynik">
       <View style={styles.headline} accessibilityRole="header">
-        {result.capped && (
-          <Text weight="medium" size={20} tone="dim">
-            co najmniej
+        {result.capped && <Text tone="ink2">co najmniej</Text>}
+        <Text variant="display">{timesLabel(result.segmentCount)}</Text>
+      </View>
+      <Text>
+        „{result.phrase}” {inEpisodesLabel(result.episodeCount)}.
+      </Text>
+      <TextLink label="Zobacz momenty" onPress={() => nav.search(phrase)} />
+      <View style={styles.chart}>
+        {byYear ? (
+          <YearChart
+            counts={new Map(byYear.map((item) => [item.year, item.count]))}
+            from={firstYearSaid(byYear)}
+            label="Ile razy padło w kolejnych latach"
+          />
+        ) : (
+          <Text variant="meta" tone="ink2">
+            Rozkład na lata mamy dla 30 najczęstszych fraz z listy niżej.
           </Text>
         )}
-        <Text weight="bold" size={44} style={styles.big}>
-          {timesLabel(result.segmentCount)}
-        </Text>
       </View>
-      <Text tone="soft">
-        „{result.phrase}” {inEpisodesLabel(result.episodeCount)}.{" "}
-        <Text tone="accent" weight="semibold" onPress={() => nav.search(phrase)} accessibilityRole="link">
-          Zobacz momenty
-        </Text>
-      </Text>
-      {byYear ? (
-        <CounterYearChart byYear={byYear} />
-      ) : (
-        <Text size={13} tone="dim" style={styles.note}>
-          Rozkład na lata mamy dla 30 najczęstszych fraz z listy niżej.
-        </Text>
-      )}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  result: { paddingVertical: 20, gap: 4 },
-  headline: { flexDirection: "row", alignItems: "baseline", gap: 6, flexWrap: "wrap" },
-  big: { letterSpacing: -1.3, lineHeight: 52 },
-  note: { marginTop: 8 },
+  result: { paddingTop: 32, gap: 4 },
+  headline: { flexDirection: "row", alignItems: "baseline", columnGap: 8, flexWrap: "wrap" },
+  chart: { marginTop: 16 },
 });

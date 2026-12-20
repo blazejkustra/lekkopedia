@@ -23,7 +23,7 @@ function AndroidHeaderButton({ md, label, onPress }: Omit<HeaderButtonProps, "sf
     return null;
   }
   return (
-    <Stack.Toolbar placement="right" tintColor={colors.text}>
+    <Stack.Toolbar placement="right" tintColor={colors.ink}>
       <Stack.Toolbar.Button icon={icon} accessibilityLabel={label} onPress={onPress} />
     </Stack.Toolbar>
   );

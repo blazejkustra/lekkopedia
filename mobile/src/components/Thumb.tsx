@@ -1,59 +1,45 @@
 import { Image } from "expo-image";
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 import { StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
 import { thumbUrl, youtubeThumbUrl } from "@/lib/site";
 import { useColors } from "@/theme";
-import { Text } from "./Text";
+import { CaptionBox } from "./Caption";
 
 type ThumbProps = {
   videoId: string;
   title?: string;
-  badge?: ReactNode;
+  badge?: string;
   large?: boolean;
   width?: number;
+  fade?: boolean;
   style?: StyleProp<ViewStyle>;
 };
 
-export function Thumb({ videoId, title, badge, large = false, width, style }: ThumbProps) {
+export function Thumb({ videoId, title, badge, large = false, width, fade = true, style }: ThumbProps) {
   const colors = useColors();
   const [fallback, setFallback] = useState(false);
   const uri = fallback ? youtubeThumbUrl(videoId) : thumbUrl(videoId, large ? 640 : 320);
   return (
-    <View style={[styles.frame, { backgroundColor: colors.panel }, width ? { width } : null, style]}>
+    <View style={[styles.frame, { backgroundColor: colors.surface }, width ? { width } : null, style]}>
       <Image
         source={{ uri }}
         style={StyleSheet.absoluteFill}
         contentFit="cover"
-        transition={150}
+        transition={fade ? 150 : 0}
         recyclingKey={videoId}
         accessibilityLabel={title}
         onError={() => setFallback(true)}
       />
-      {badge !== undefined && badge !== null && (
-        <View style={styles.badge}>
-          {typeof badge === "string" ? (
-            <Text mono size={11} style={styles.badgeText}>
-              {badge}
-            </Text>
-          ) : (
-            badge
-          )}
-        </View>
-      )}
+      {badge ? (
+        <CaptionBox weight="regular" style={styles.badge}>
+          {badge}
+        </CaptionBox>
+      ) : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  frame: { aspectRatio: 16 / 9, borderRadius: 8, overflow: "hidden", borderCurve: "continuous" },
-  badge: {
-    position: "absolute",
-    right: 6,
-    bottom: 6,
-    backgroundColor: "rgba(10,10,10,0.82)",
-    borderRadius: 4,
-    paddingHorizontal: 6,
-    paddingVertical: 1,
-  },
-  badgeText: { color: "#fff", lineHeight: 15 },
+  frame: { aspectRatio: 16 / 9, overflow: "hidden" },
+  badge: { position: "absolute", right: 4, bottom: 4, paddingVertical: 0, paddingHorizontal: 5 },
 });
