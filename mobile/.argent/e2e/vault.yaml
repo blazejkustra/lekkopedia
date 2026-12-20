@@ -1,0 +1,52 @@
+version: 2
+requires:
+  platform: ios
+steps:
+  - echo: Restart Lekkopedia. Expect Home
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: Co pamiętasz z odcinka? }, timeout: 15000 }
+  - await: { idle: true }
+  - echo: Open the Więcej tab. Expect the archive list
+  - tap: { id: ellipsis.circle }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }
+  - echo: Open Skarbiec. Expect the gallery
+  - tap: { text: Skarbiec }
+  - await: { visible: { id: vault-screen }, timeout: 10000 }
+  - await: { idle: true }
+  - echo: When an approved item exists, open Zgłoś and Zablokuj autora on it and cancel both without sending
+  - when: { visible: { id: vault-item-menu } }
+    steps:
+      - tap: { id: vault-item-menu }
+      - await: { visible: { text: Zablokuj autora } }
+      - await: { idle: true }
+      - tap: { text: Zgłoś }
+      - await: { visible: { text: Spam albo reklama } }
+      - await: { idle: true }
+      - tap: { text: Anuluj }
+      - await: { hidden: { text: Spam albo reklama } }
+      - await: { idle: true }
+      - tap: { id: vault-item-menu }
+      - await: { visible: { text: Zablokuj autora } }
+      - await: { idle: true }
+      - tap: { text: Zablokuj autora }
+      - await: { visible: { text: Zablokować autora? } }
+      - await: { idle: true }
+      - tap: { text: Anuluj }
+      - await: { hidden: { text: Zablokować autora? } }
+      - await: { idle: true }
+  - echo: Open the upload form. Expect the image slot and a disabled submit
+  - scroll-to: { target: { id: vault-add } }
+  - tap: { id: vault-add }
+  - await: { visible: { id: vault-pick-image } }
+  - await: { idle: true }
+  - assert: { visible: { id: vault-submit } }
+  - echo: Open the Vault rules. Expect the rules and the contact email
+  - tap: { text: Zasady skarbca }
+  - await: { visible: { id: vault-rules-accept } }
+  - await: { idle: true }
+  - assert: { visible: { text: kustrablazej@gmail.com } }
+  - echo: Accept the rules. Expect the upload form again
+  - tap: { id: vault-rules-accept }
+  - await: { visible: { id: vault-pick-image } }
+  - await: { idle: true }
