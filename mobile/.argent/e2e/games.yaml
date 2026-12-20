@@ -1,0 +1,48 @@
+version: 2
+requires:
+  platform: ios
+steps:
+  - echo: Restart Lekkopedia. Expect Home
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: Co pamiętasz z odcinka? }, timeout: 15000 }
+  - await: { idle: true }
+  - echo: Open the Zagraj tab. Expect the four games
+  - tap: { id: gamecontroller }
+  - await: { visible: { text: Losuj moment } }
+  - assert: { visible: { id: games-screen } }
+  - assert: { visible: { text: Ile razy padło } }
+  - await: { idle: true }
+  - echo: Open the fan quiz. Expect question 1 of 10
+  - tap: { text: Jesteś prawdziwym fanem LS? }
+  - await: { visible: { id: quiz-screen } }
+  - await: { text: { in: { text: Pytanie 1 z 10 }, matches: '^Pytanie 1 z 10' }, timeout: 10000 }
+  - await: { idle: true }
+  - echo: Answer the first question, then go to the next one
+  - tap: { id: quiz-option, next: { text: Pytanie 1 z 10 } }
+  - scroll-to: { target: { id: quiz-next } }
+  - tap: { id: quiz-next }
+  - await: { text: { in: { text: Pytanie 2 z 10 }, matches: '^Pytanie 2 z 10' } }
+  - echo: Go back to Zagraj and open Wyżej czy niżej
+  - tap: { id: BackButton }
+  - await: { visible: { text: Wyżej czy niżej } }
+  - await: { idle: true }
+  - tap: { text: Wyżej czy niżej }
+  - await: { visible: { id: higher-lower-screen } }
+  - await: { visible: { id: higher-button }, timeout: 10000 }
+  - await: { visible: { text: Ukryta liczba wyświetleń } }
+  - await: { idle: true }
+  - echo: Guess higher. Expect the hidden view count to be revealed
+  - tap: { id: higher-button }
+  - await: { hidden: { text: Ukryta liczba wyświetleń } }
+  - echo: Back to Zagraj. Open Losuj moment and Ile razy padło
+  - tap: { id: BackButton }
+  - await: { visible: { text: Losuj moment } }
+  - await: { idle: true }
+  - tap: { text: Losuj moment }
+  - await: { visible: { id: random-screen } }
+  - await: { idle: true, timeout: 9000 }
+  - tap: { id: BackButton }
+  - await: { visible: { text: Ile razy padło } }
+  - await: { idle: true }
+  - tap: { text: Ile razy padło }
+  - await: { visible: { id: counter-screen } }

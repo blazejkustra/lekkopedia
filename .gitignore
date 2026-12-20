@@ -18,3 +18,7 @@ meta/lore/*_built.json
 meta/lore/recall_candidates.json
 meta/fixes/candidates.json
 meta/update/
+/.argent/
+mobile/.argent/*
+!mobile/.argent/e2e/
+mobile/.argent/e2e/__baselines__/

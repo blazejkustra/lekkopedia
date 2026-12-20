@@ -1,0 +1,91 @@
+import { Stack, useLocalSearchParams } from "expo-router";
+import { useMemo } from "react";
+import { SectionList, StyleSheet } from "react-native";
+import { ChlopaNieMa } from "@/components/ChlopaNieMa";
+import { EpisodeRow } from "@/components/EpisodeRow";
+import { YearHeader } from "@/components/lore/YearHeader";
+import { PersonHeader } from "@/components/people/PersonHeader";
+import { Loading, Screen } from "@/components/Screen";
+import { RowSeparator } from "@/components/Section";
+import { Text } from "@/components/Text";
+import { usePerson } from "@/data/content";
+import type { Appearance } from "@/data/types";
+import { formatTimestamp } from "@/lib/format";
+import { paths, useNav } from "@/lib/nav";
+import { gutter, useColors } from "@/theme";
+
+type YearSection = { title: string; data: Appearance[] };
+
+function groupByYear(appearances: Appearance[]): YearSection[] {
+  const years = new Map<string, Appearance[]>();
+  for (const appearance of appearances) {
+    const year = appearance.episode.date?.slice(0, 4) ?? "?";
+    years.set(year, [...(years.get(year) ?? []), appearance]);
+  }
+  return [...years.entries()].map(([title, data]) => ({ title, data }));
+}
+
+function NotFound() {
+  const nav = useNav();
+  return (
+    <Screen>
+      <ChlopaNieMa title="Takiego chłopa nie ma.">
+        <Text>
+          Nie mamy tej osoby w{" "}
+          <Text underline accessibilityRole="link" onPress={() => nav.push(paths.people())}>
+            indeksie ludzi
+          </Text>
+          .
+        </Text>
+      </ChlopaNieMa>
+    </Screen>
+  );
+}
+
+export default function PersonScreen() {
+  const { slug } = useLocalSearchParams<{ slug: string }>();
+  const record = usePerson(slug ?? "");
+  const nav = useNav();
+  const colors = useColors();
+  const sections = useMemo(() => (record ? groupByYear(record.appearances) : []), [record]);
+
+  if (record === null) {
+    return (
+      <>
+        <Stack.Screen options={{ title: "Ludzie" }} />
+        <NotFound />
+      </>
+    );
+  }
+
+  return (
+    <>
+      <Stack.Screen options={{ title: record?.person.name ?? "", headerLargeTitle: true }} />
+      <SectionList
+        testID="person-screen"
+        sections={sections}
+        keyExtractor={(appearance) => appearance.episode.videoId}
+        renderItem={({ item }) => (
+          <EpisodeRow
+            videoId={item.episode.videoId}
+            title={item.episode.title}
+            date={item.episode.date}
+            badge={item.startSeconds === null ? undefined : formatTimestamp(item.startSeconds)}
+            onPress={() => nav.episode(item.episode.videoId, item.startSeconds)}
+          />
+        )}
+        renderSectionHeader={({ section }) => <YearHeader year={section.title} count={section.data.length} />}
+        ItemSeparatorComponent={RowSeparator}
+        ListHeaderComponent={record ? <PersonHeader person={record.person} shownCount={record.appearances.length} /> : <Loading />}
+        stickySectionHeadersEnabled={false}
+        contentInsetAdjustmentBehavior="automatic"
+        style={{ backgroundColor: colors.page }}
+        contentContainerStyle={styles.content}
+      />
+    </>
+  );
+}
+
+const styles = StyleSheet.create({
+  content: { paddingHorizontal: gutter, paddingBottom: 64 },
+});
