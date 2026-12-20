@@ -6,6 +6,7 @@ import { WebView, type WebViewMessageEvent } from "react-native-webview";
 import { thumbUrl } from "@/lib/site";
 import { openYouTube } from "@/lib/youtube";
 import { PLAYER_BASE_URL, playerHtml, seekScript, type PlayerMessage } from "./playerHtml";
+import { allowPlayerLoad, openPlayerWindow } from "./playerNavigation";
 
 const READY_TIMEOUT_MS = 15_000;
 
@@ -74,7 +75,9 @@ export function Player({ videoId, startSeconds, currentTime, webViewRef, onTime 
         ref={webViewRef}
         source={source}
         style={styles.webView}
-        originWhitelist={["*"]}
+        originWhitelist={["https://*", "about:*"]}
+        onShouldStartLoadWithRequest={allowPlayerLoad}
+        onOpenWindow={openPlayerWindow}
         allowsInlineMediaPlayback
         mediaPlaybackRequiresUserAction={false}
         allowsFullscreenVideo
