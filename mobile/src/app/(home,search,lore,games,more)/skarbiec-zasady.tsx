@@ -12,7 +12,7 @@ const RULES = [
   "Wrzucaj tylko swoje prace albo takie, na które masz zgodę autora.",
   "Każdy obrazek oglądamy przed publikacją. Widać tylko zatwierdzone.",
   "Opublikowany obrazek możemy usunąć w każdej chwili, na przykład po zgłoszeniu.",
-  "Coś ci nie pasuje? Przytrzymaj obrazek albo dotknij trzech kropek i wybierz Zgłoś. Zgłoszenia sprawdzamy w ciągu 24 godzin. Możesz też zablokować autora, wtedy nie zobaczysz już nic od tej osoby.",
+  "Coś ci nie pasuje? Przytrzymaj obrazek albo dotknij trzech kropek i wybierz Zgłoś. Zgłoszenia sprawdzamy najszybciej, jak się da. Możesz też zablokować autora, wtedy nie zobaczysz już nic od tej osoby.",
 ];
 
 export default function VaultRules() {
