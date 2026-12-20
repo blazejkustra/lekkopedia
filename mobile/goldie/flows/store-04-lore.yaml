@@ -1,0 +1,9 @@
+steps:
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - await: { idle: true, timeout: 9000 }
+  - tap: { id: book }
+  - await: { visible: { text: Żarty i powiedzonka } }
+  - await: { visible: { id: lore-row }, timeout: 15000 }
+  - wait: 1000
+  - await: { idle: true, timeout: 9000 }

@@ -1,0 +1,9 @@
+executionPrerequisite: >-
+  App on the episode opened from the first Ropczyce moment, scrolled to that moment, left there by store-preview-02-moment.
+steps:
+  - tool: gesture-swipe
+    args: { fromX: 0.5, fromY: 0.8, toX: 0.5, toY: 0.5, durationMs: 900 }
+  - wait: 1500
+  - tool: gesture-swipe
+    args: { fromX: 0.5, fromY: 0.8, toX: 0.5, toY: 0.5, durationMs: 900 }
+  - wait: 1500

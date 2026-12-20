@@ -41,3 +41,13 @@ example
 # generated native folders
 /ios
 /android
+
+# fastlane
+/build
+/fastlane/report.xml
+/fastlane/metadata/review_information/
+
+# goldie and argent
+/goldie/out/
+/.argent/*
+!/.argent/e2e/

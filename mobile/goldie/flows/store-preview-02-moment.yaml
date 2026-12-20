@@ -1,0 +1,6 @@
+executionPrerequisite: >-
+  App on the Szukaj tab showing the Ropczyce results, left there by store-preview-01-search.
+steps:
+  - tap: { id: search-moment }
+  - await: { visible: { id: episode-screen }, timeout: 15000 }
+  - wait: 4500

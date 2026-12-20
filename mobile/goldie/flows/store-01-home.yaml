@@ -1,0 +1,5 @@
+steps:
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - wait: 2500
+  - await: { idle: true, timeout: 9000 }
