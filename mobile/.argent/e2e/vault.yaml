@@ -42,6 +42,7 @@ steps:
   - await: { idle: true }
   - assert: { visible: { id: vault-submit } }
   - echo: Open the Vault rules. Expect the rules and the contact email
+  - scroll-to: { target: { text: Zasady skarbca } }
   - tap: { text: Zasady skarbca }
   - await: { visible: { id: vault-rules-accept } }
   - await: { idle: true }

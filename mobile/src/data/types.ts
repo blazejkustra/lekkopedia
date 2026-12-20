@@ -96,7 +96,7 @@ export type VaultItem = {
 
 export type PickedImage = { uri: string; mimeType: string };
 
-export type VaultSubmission = { image: PickedImage; title: string; kind: VaultKind; author?: string };
+export type VaultSubmission = { image: PickedImage; title: string; kind: VaultKind; author?: string; loreSlug?: string };
 
 export type FaqEntry = {
   question: string;

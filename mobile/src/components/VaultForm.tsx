@@ -2,7 +2,7 @@ import { Image } from "expo-image";
 import { useState } from "react";
 import { Platform, Pressable, StyleSheet, Switch, View } from "react-native";
 import { useVaultSubmit } from "@/data/content";
-import type { PickedImage, VaultKind } from "@/data/types";
+import type { LoreEntry, PickedImage, VaultKind } from "@/data/types";
 import { convexErrorMessage } from "@/lib/convexError";
 import { paths, useNav } from "@/lib/nav";
 import { pickImage } from "@/lib/pickImage";
@@ -12,6 +12,7 @@ import { Button, TextLink } from "./Button";
 import { Field, FieldLabel } from "./Field";
 import SegmentedControl from "./SegmentedControl";
 import { FormStatusLine, type FormStatus } from "./FormStatus";
+import { LorePicker } from "./LorePicker";
 import { Text } from "./Text";
 import { VAULT_KIND_LABELS } from "./VaultGallery";
 
@@ -68,6 +69,7 @@ export function VaultForm() {
   const [title, setTitle] = useState("");
   const [author, setAuthor] = useState("");
   const [kind, setKind] = useState<VaultKind>("meme");
+  const [lore, setLore] = useState<LoreEntry | null>(null);
   const [rights, setRights] = useState(false);
   const [status, setStatus] = useState<FormStatus>({ kind: "idle" });
 
@@ -93,7 +95,7 @@ export function VaultForm() {
     }
     setStatus({ kind: "sending" });
     try {
-      await submit({ image, title: title.trim(), kind, author: author.trim() || undefined });
+      await submit({ image, title: title.trim(), kind, author: author.trim() || undefined, loreSlug: lore?.slug });
       setStatus({ kind: "sent" });
       setImage(null);
       setTitle("");
@@ -105,6 +107,7 @@ export function VaultForm() {
   const ready = image !== null && title.trim().length >= MIN_TITLE && rights && status.kind !== "sending";
   return (
     <View style={styles.fields}>
+      <TextLink label="Zasady skarbca" onPress={showRules} variant="meta" tone="ink2" />
       <ImageSlot image={image} onPress={choose} />
       <Field label="Tytuł" value={title} onChange={setTitle} placeholder="Na przykład: Pani Kasia w 2026" maxLength={80} testID="vault-title" />
       <View style={styles.field}>
@@ -117,6 +120,7 @@ export function VaultForm() {
         />
       </View>
       <Field label="Podpis autora" optional value={author} onChange={setAuthor} placeholder="nick albo imię" maxLength={40} />
+      <LorePicker selected={lore} onSelect={setLore} />
       <View style={styles.check}>
         <Switch
           value={rights}
@@ -130,7 +134,6 @@ export function VaultForm() {
       </View>
       <Button label={status.kind === "sending" ? "Wysyłam…" : "Wyślij do moderacji"} onPress={send} disabled={!ready} testID="vault-submit" />
       <FormStatusLine status={status} sentMessage="Dzięki. Pojawi się, kiedy ktoś je zatwierdzi." />
-      <TextLink label="Zasady skarbca" onPress={showRules} variant="meta" tone="ink2" />
     </View>
   );
 }
