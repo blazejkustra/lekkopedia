@@ -35,9 +35,9 @@ export default function More() {
         <GroupedRow icon={{ ios: "safari", android: "public" }} title="Otwórz stronę" subtitle="lekkopedia.blazejkustra.com" onPress={() => openPage(SITE_URL)} />
         <GroupedRow icon={{ ios: "exclamationmark.bubble", android: "feedback" }} title="Zgłoś uwagę albo błąd" onPress={() => nav.push(paths.feedback())} />
       </GroupedList>
-      <GroupedList header="Pomoc">
+      <GroupedList header="Pomoc i prywatność">
         <GroupedRow icon={{ ios: "lifepreserver", android: "support" }} title="Pomoc" subtitle="Najczęstsze pytania o aplikację" onPress={() => openPage(SUPPORT_URL)} />
-        <GroupedRow icon={{ ios: "hand.raised", android: "privacy_tip" }} title="Polityka prywatności" onPress={() => openPage(PRIVACY_URL)} />
+        <GroupedRow icon={{ ios: "lock.shield", android: "privacy_tip" }} title="Polityka prywatności" onPress={() => openPage(PRIVACY_URL)} />
         <GroupedRow icon={{ ios: "envelope", android: "mail" }} title="Kontakt" subtitle={CONTACT_EMAIL} onPress={writeEmail} />
       </GroupedList>
       <View style={styles.about}>
