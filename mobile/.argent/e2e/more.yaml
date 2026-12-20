@@ -1,0 +1,48 @@
+version: 2
+requires:
+  platform: ios
+steps:
+  - echo: Restart Lekkopedia. Expect Home
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: Co pamiętasz z odcinka? }, timeout: 15000 }
+  - await: { idle: true }
+  - echo: Open the Więcej tab. Expect the archive list
+  - tap: { id: ellipsis.circle }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - assert: { visible: { id: more-screen } }
+  - await: { idle: true }
+  - echo: Open Ludzie and go back
+  - tap: { text: Ludzie }
+  - await: { visible: { id: people-screen }, timeout: 10000 }
+  - await: { idle: true }
+  - tap: { id: BackButton }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }
+  - echo: Open Historia and go back
+  - tap: { text: Historia }
+  - await: { visible: { id: timeline-screen }, timeout: 10000 }
+  - await: { idle: true }
+  - tap: { id: BackButton }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }
+  - echo: Open Ranking and go back
+  - tap: { text: Ranking }
+  - await: { visible: { id: ranking-screen }, timeout: 10000 }
+  - await: { idle: true }
+  - tap: { id: BackButton }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }
+  - echo: Open Skarbiec and go back
+  - tap: { text: Skarbiec }
+  - await: { visible: { id: vault-screen }, timeout: 10000 }
+  - await: { idle: true }
+  - tap: { id: BackButton }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }
+  - echo: Open FAQ and go back
+  - tap: { text: FAQ }
+  - await: { visible: { id: faq-screen }, timeout: 10000 }
+  - await: { idle: true }
+  - tap: { id: BackButton }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }

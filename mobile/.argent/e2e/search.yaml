@@ -1,0 +1,24 @@
+version: 2
+requires:
+  platform: ios
+steps:
+  - echo: Restart Lekkopedia. Expect Home
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: Co pamiętasz z odcinka? }, timeout: 15000 }
+  - await: { idle: true }
+  - echo: Open the Szukaj tab. Expect the search prompt with suggestion chips
+  - tap: { id: magnifyingglass }
+  - await: { visible: { text: Spróbuj } }
+  - assert: { visible: { id: search-screen } }
+  - await: { idle: true }
+  - echo: Type Ropczyce and submit. Expect exact phrase hits
+  - tool: keyboard
+    args: { text: Ropczyce }
+  - tool: keyboard
+    args: { key: enter }
+  - await: { visible: { text: Dokładnie ta fraza }, timeout: 10000 }
+  - await: { visible: { id: search-moment } }
+  - echo: Open the first matching moment. Expect the episode screen
+  - tap: { id: search-moment }
+  - await: { visible: { text: W tym odcinku }, timeout: 10000 }
+  - assert: { visible: { id: episode-screen } }
