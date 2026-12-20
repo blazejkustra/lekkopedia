@@ -6,5 +6,4 @@ export const CONVEX_URL = process.env.EXPO_PUBLIC_CONVEX_URL ?? "https://fast-me
 
 export const convex = new ConvexReactClient(CONVEX_URL, { unsavedChangesWarning: false });
 
-// Typed view of the web app's Convex functions. Only queries are called from the app: production data is read-only here.
 export const api = anyApi as unknown as typeof generatedApi;
