@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2259,
-   "episodeCount": 2027,
+   "count": 2261,
+   "episodeCount": 2029,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,11 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "ssnDr35iEQE",
-     "title": "Czego szukaliśmy w 2026 roku?",
-     "date": "2026-12-16"
+     "videoId": "vY1_zbh0CIc",
+     "title": "Co dać najbliższym na święta?",
+     "date": "2026-12-18"
     },
-    "startSeconds": 885
+    "startSeconds": 1046
    },
    "recentCount": 198,
    "homeRank": 1
@@ -222,7 +222,7 @@
     },
     "startSeconds": 85
    },
-   "recentCount": 22,
+   "recentCount": 21,
    "homeRank": 2
   },
   {
@@ -367,7 +367,7 @@
     "startSeconds": 795
    },
    "recentCount": 3,
-   "homeRank": 40
+   "homeRank": 39
   },
   {
    "slug": "remigiusz-mroz",
@@ -474,8 +474,8 @@
     },
     "startSeconds": 194
    },
-   "recentCount": 1,
-   "homeRank": 39
+   "recentCount": 0,
+   "homeRank": 41
   },
   {
    "slug": "bochnia",
@@ -995,7 +995,7 @@
     "startSeconds": 169
    },
    "recentCount": 5,
-   "homeRank": 43
+   "homeRank": 42
   },
   {
    "slug": "rich-kids-of-instagram",
@@ -1549,7 +1549,7 @@
     "startSeconds": 9
    },
    "recentCount": 2,
-   "homeRank": 53
+   "homeRank": 52
   },
   {
    "slug": "kocha-nasz-kraj-polske",
@@ -1860,7 +1860,7 @@
     "startSeconds": 590
    },
    "recentCount": 5,
-   "homeRank": 41
+   "homeRank": 40
   },
   {
    "slug": "maciej-gadek-krol-memow",
@@ -2102,8 +2102,8 @@
     },
     "startSeconds": 772
    },
-   "recentCount": 4,
-   "homeRank": 42
+   "recentCount": 3,
+   "homeRank": 44
   },
   {
    "slug": "mariusz-max-kolonko",
@@ -2342,7 +2342,7 @@
     "startSeconds": 37
    },
    "recentCount": 4,
-   "homeRank": 54
+   "homeRank": 53
   },
   {
    "slug": "baba-przychodzi-do-lekarza",
@@ -2922,8 +2922,8 @@
     },
     "startSeconds": 468
    },
-   "recentCount": 4,
-   "homeRank": 48
+   "recentCount": 3,
+   "homeRank": 54
   },
   {
    "slug": "wyslane-z-iphone-a-wojciecha-fibaka",
@@ -3263,7 +3263,7 @@
     "startSeconds": 91
    },
    "recentCount": 4,
-   "homeRank": 49
+   "homeRank": 48
   },
   {
    "slug": "iphone-duo",
@@ -3364,7 +3364,7 @@
     "startSeconds": 2525
    },
    "recentCount": 6,
-   "homeRank": 44
+   "homeRank": 43
   },
   {
    "slug": "maczeta",
@@ -4366,7 +4366,7 @@
     "startSeconds": 769
    },
    "recentCount": 5,
-   "homeRank": 50
+   "homeRank": 49
   },
   {
    "slug": "kompleks-mlyn",
@@ -4697,7 +4697,7 @@
     "startSeconds": 255
    },
    "recentCount": 5,
-   "homeRank": 51
+   "homeRank": 50
   },
   {
    "slug": "instytut-brestologii",
@@ -4902,7 +4902,7 @@
     "startSeconds": 43
    },
    "recentCount": 5,
-   "homeRank": 52
+   "homeRank": 51
   },
   {
    "slug": "no-tak-srednio-bym-powiedzial",
@@ -12011,7 +12011,7 @@
     },
     "startSeconds": 555
    },
-   "recentCount": 5,
+   "recentCount": 4,
    "homeRank": 3
   },
   {
@@ -40685,6 +40685,31 @@
    "date": "2026-12-16",
    "startSeconds": 885,
    "text": "jaj, >> da. Spaliłby się. Doszłoby do zwarcia, >> ale potem jednak jednak więcej czasu nie dawali. Doszłoby do zwarcia. Dobrze, kłaniamy się wam nisko. Bardzo dziękujemy za ten odcinek. Trzymajcie się i bądźcie lekko >> stronniczy. >> Do widzeniaara."
+  },
+  {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "kxnMaky20D0",
+   "episode": {
+    "videoId": "kxnMaky20D0",
+    "title": "Podwyżka w Ropczycach? Tak, ale oddaj",
+    "number": 2751,
+    "date": "2026-12-17"
+   },
+   "date": "2026-12-17",
+   "startSeconds": 852,
+   "text": "mają, jak rzeczywistość wygląda, nie? >> Dokładnie. I teraz co, jak już wyjaśniliśmy wszystko, to mi >> pozostaje nic innego, jak po prostu sobie pójść, odejść. >> Tak. >> To właśnie uczynimy, kłaniając się wam nisko. >> Bardzo pięknie dziękujemy. >> Trzymajcie się moi drodzy i bawcie się lekko. Stronniczo."
+  },
+  {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "vY1_zbh0CIc",
+   "episode": {
+    "videoId": "vY1_zbh0CIc",
+    "title": "Co dać najbliższym na święta?",
+    "date": "2026-12-18"
+   },
+   "date": "2026-12-18",
+   "startSeconds": 1046,
+   "text": "Yyy dziękujemy bardzo za oglądanie tego odcinka. Trzymajcie się moi drodzy, zwłaszcza trzymajcie się podczas gołoledzi, ci z was, którzy jeździcie alfami. A my kłaniamy się nisko i bądźcie lekko. >> Stronniczy. >> Ladies and gentlemen, the weekend."
   },
   {
    "entrySlug": "pani-kasia",
