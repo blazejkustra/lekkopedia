@@ -186,6 +186,16 @@ export default defineSchema({
     .index("by_status_created", ["status", "createdAt"])
     .index("by_client_created", ["clientKey", "createdAt"]),
 
+  reports: defineTable({
+    itemId: v.id("vaultItems"),
+    reason: v.string(),
+    clientKey: v.string(),
+    createdAt: v.number(),
+  })
+    .index("by_item", ["itemId"])
+    .index("by_client_created", ["clientKey", "createdAt"])
+    .index("by_created", ["createdAt"]),
+
   vaultUploads: defineTable({
     clientKey: v.string(),
     createdAt: v.number(),

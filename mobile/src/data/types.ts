@@ -88,12 +88,15 @@ export type VaultItem = {
   title: string;
   kind: VaultKind;
   author?: string;
+  authorHash?: string;
   createdAt: number;
   loreSlug?: string;
   videoId?: string;
 };
 
-export type VaultSubmission = { file: File; title: string; kind: VaultKind; author?: string; loreSlug?: string; videoId?: string };
+export type PickedImage = { uri: string; mimeType: string };
+
+export type VaultSubmission = { image: PickedImage; title: string; kind: VaultKind; author?: string; loreSlug?: string };
 
 export type FaqEntry = {
   question: string;

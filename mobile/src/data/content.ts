@@ -1,10 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
-import { usePaginatedQuery, useQuery } from "convex/react";
+import { Platform } from "react-native";
+import { useMutation, usePaginatedQuery, useQuery } from "convex/react";
+import type { Id } from "../../../app/convex/_generated/dataModel";
+import { clientKey } from "@/lib/clientKey";
 import { api } from "@/lib/convex";
 import { seededRandom } from "@/lib/random";
 import { sampleByRecency } from "@/lib/recency";
 import { SITE_URL } from "@/lib/site";
-import type { GameEpisode, VaultKind } from "./types";
+import type { GameEpisode, PickedImage, VaultKind, VaultSubmission } from "./types";
 
 const QUOTE_POOL = 50;
 const PEOPLE_LIMIT = 1000;
@@ -91,4 +94,35 @@ export function useVaultApproved(kind: VaultKind | null) {
     canLoadMore: status === "CanLoadMore",
     loadMore: () => loadMore(VAULT_PAGE),
   };
+}
+
+async function uploadImage(uploadUrl: string, image: PickedImage) {
+  const file = await fetch(image.uri);
+  const response = await fetch(uploadUrl, { method: "POST", headers: { "Content-Type": image.mimeType }, body: await file.blob() });
+  if (!response.ok) {
+    throw new Error("Nie udało się wysłać pliku. Spróbuj jeszcze raz.");
+  }
+  const { storageId } = (await response.json()) as { storageId: Id<"_storage"> };
+  return storageId;
+}
+
+export function useVaultSubmit() {
+  const generateUploadUrl = useMutation(api.vault.generateUploadUrl);
+  const submit = useMutation(api.vault.submit);
+  return async ({ image, ...fields }: VaultSubmission) => {
+    const key = clientKey();
+    const uploadUrl = await generateUploadUrl({ clientKey: key });
+    const storageId = await uploadImage(uploadUrl, image);
+    return await submit({ clientKey: key, storageId, ...fields });
+  };
+}
+
+export function useVaultReport() {
+  const report = useMutation(api.vault.report);
+  return (itemId: string, reason: string) => report({ clientKey: clientKey(), itemId: itemId as Id<"vaultItems">, reason });
+}
+
+export function useFeedbackSubmit() {
+  const submit = useMutation(api.feedback.submit);
+  return (text: string, contact: string) => submit({ clientKey: clientKey(), text, contact: contact.trim() || undefined, path: `aplikacja/${Platform.OS}` });
 }

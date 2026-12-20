@@ -5,10 +5,11 @@ import { ChlopaNieMa } from "@/components/ChlopaNieMa";
 import { Lead, Loading, Screen } from "@/components/Screen";
 import SegmentedControl from "@/components/SegmentedControl";
 import { Text } from "@/components/Text";
-import { VaultForm } from "@/components/VaultForm";
+import { VaultAddPrompt } from "@/components/VaultForm";
 import { VaultGallery } from "@/components/VaultGallery";
 import { useVaultApproved } from "@/data/content";
 import type { VaultKind } from "@/data/types";
+import { isHidden, useHiddenVault } from "@/lib/vaultHidden";
 
 const FILTERS: Array<{ value: VaultKind | null; label: string }> = [
   { value: null, label: "Wszystko" },
@@ -17,10 +18,12 @@ const FILTERS: Array<{ value: VaultKind | null; label: string }> = [
 ];
 
 function Items({ kind }: { kind: VaultKind | null }) {
-  const { items } = useVaultApproved(kind);
-  if (items === undefined) {
+  const { items: approved } = useVaultApproved(kind);
+  const hidden = useHiddenVault();
+  if (approved === undefined) {
     return <Loading />;
   }
+  const items = approved.filter((item) => !isHidden(item, hidden));
   if (items.length === 0) {
     return (
       <ChlopaNieMa title="Na razie pusto. Chłopa nie ma.">
@@ -45,7 +48,7 @@ export default function Vault() {
         style={styles.filters}
       />
       <Items kind={kind} />
-      <VaultForm />
+      <VaultAddPrompt />
     </Screen>
   );
 }

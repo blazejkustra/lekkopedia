@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="light dark" />
+    <style>
+      :root { --page: #ffffff; --ink: #000000; --ink-2: #5e5e5e; --line: #e6e6e6; }
+      @media (prefers-color-scheme: dark) {
+        :root { --page: #1f1f1f; --ink: #f2f2f2; --ink-2: #ababab; --line: #383838; }
+      }
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--ink);
+        font-family: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      main { max-width: 68ch; margin: 0 auto; padding: 24px 16px 96px; }
+      .wordmark {
+        display: inline-block;
+        background: #000;
+        color: #fff;
+        font-weight: 700;
+        font-size: 22px;
+        padding: 0.1em 0.35em;
+        text-decoration: none;
+      }
+      h1 { font-size: 32px; line-height: 1.15; margin: 48px 0 8px; }
+      h2 { font-size: 22px; line-height: 1.3; margin: 40px 0 8px; padding-top: 16px; border-top: 2px solid var(--ink); }
+      h3 { font-size: 18px; line-height: 1.3; margin: 24px 0 4px; }
+      p, ul { margin: 0 0 16px; }
+      li { margin-bottom: 8px; }
+      a { color: var(--ink); text-underline-offset: 3px; }
+      .meta { color: var(--ink-2); font-size: 14px; }
+    </style>
+    <title>Polityka prywatności: Lekkopedia</title>
+  </head>
+  <body>
+    <main>
+      <a class="wordmark" href="/">lekkopedia</a>
+      <h1>Polityka prywatności</h1>
+      <p class="meta">Aplikacja Lekkopedia na iOS i Androida. Ostatnia zmiana: 20 grudnia 2026.</p>
+
+      <p>
+        Lekkopedia to nieoficjalne, fanowskie archiwum kanału Lekko Stronniczy. Aplikację robi i utrzymuje Błażej Kustra.
+        Ta strona opisuje, jakie dane aplikacja wysyła, gdzie trafiają i jak poprosić o ich usunięcie.
+      </p>
+
+      <h2>W skrócie</h2>
+      <ul>
+        <li>Nie ma kont ani logowania.</li>
+        <li>Nie ma analityki, reklam ani śledzenia. Nie sprzedajemy i nie udostępniamy danych reklamodawcom.</li>
+        <li>Dane wysyłasz tylko wtedy, gdy sam(a) coś wyślesz: obrazek do Skarbca, uwagę albo zgłoszenie obrazka.</li>
+      </ul>
+
+      <h2>Obrazki w Skarbcu</h2>
+      <p>Kiedy wysyłasz obrazek do Skarbca, zapisujemy:</p>
+      <ul>
+        <li>wybrany obrazek (z galerii, aplikacja nie używa aparatu),</li>
+        <li>tytuł i rodzaj (mem albo fan-art),</li>
+        <li>podpis autora, jeśli go podasz,</li>
+        <li>losowy klucz wygenerowany na twoim urządzeniu (służy do limitu wysyłek i do blokowania autorów, nie zawiera danych o tobie),</li>
+        <li>datę wysłania.</li>
+      </ul>
+      <p>
+        Każdy obrazek oglądamy przed publikacją. Publicznie widać tylko zatwierdzone obrazki: obrazek, tytuł, rodzaj, podpis autora i datę.
+        Losowy klucz nigdy nie jest pokazywany. Przy każdym obrazku udostępniamy tylko jednokierunkowy skrót tego klucza,
+        z którego nie da się odczytać samego klucza. Dzięki niemu „Zablokuj autora” ukrywa wszystkie obrazki tej samej osoby.
+        Odrzucone obrazki usuwamy.
+      </p>
+
+      <h2>Uwagi</h2>
+      <p>
+        Formularz „Zgłoś uwagę albo błąd” zapisuje treść uwagi, kontakt (tylko jeśli go podasz), informację, że uwaga przyszła z aplikacji,
+        losowy klucz urządzenia i datę. Kontaktu używamy tylko po to, żeby odpowiedzieć.
+      </p>
+
+      <h2>Zgłoszenia i blokowanie</h2>
+      <p>
+        Kiedy zgłaszasz obrazek, zapisujemy, który to obrazek, powód zgłoszenia, losowy klucz urządzenia i datę.
+        Zgłoszony obrazek od razu znika u ciebie. Lista ukrytych obrazków i zablokowanych autorów jest zapisana tylko na twoim urządzeniu.
+      </p>
+
+      <h2>Dane tylko na urządzeniu</h2>
+      <p>
+        Aplikacja zapisuje lokalnie twój najlepszy wynik w grze „Wyżej czy niżej”, informację o zaakceptowaniu zasad Skarbca,
+        ukryte obrazki i zablokowanych autorów. Te dane nie opuszczają urządzenia i znikają po usunięciu aplikacji.
+      </p>
+
+      <h2>Gdzie trafiają dane</h2>
+      <p>
+        Treści archiwum oraz wszystko, co wysyłasz, przechowuje Convex (convex.dev), dostawca bazy danych, z którego korzysta Lekkopedia.
+        Miniatury odcinków aplikacja pobiera z lekkopedia.blazejkustra.com (strona działa na Cloudflare), a gdy ich brakuje, z serwerów YouTube.
+      </p>
+
+      <h2>Odtwarzacz YouTube</h2>
+      <p>
+        Odcinki odtwarzają się w osadzonym odtwarzaczu YouTube w trybie youtube-nocookie.com. Odtwarzacz dostarcza Google
+        i działa według własnych zasad: <a href="https://policies.google.com/privacy">Polityka prywatności Google</a>.
+        Przycisk „Odtwórz w YouTube” otwiera aplikację albo stronę YouTube.
+      </p>
+
+      <h2>Jak długo przechowujemy dane</h2>
+      <p>
+        Zatwierdzone obrazki zostają w Skarbcu, dopóki nie poprosisz o ich usunięcie albo sami ich nie usuniemy.
+        Uwagi i zgłoszenia trzymamy tak długo, jak są potrzebne do ich obsłużenia.
+      </p>
+
+      <h2>Usunięcie danych i kontakt</h2>
+      <p>
+        Chcesz usunąć swój obrazek, uwagę albo masz pytanie o dane? Napisz na
+        <a href="mailto:kustrablazej@gmail.com">kustrablazej@gmail.com</a>. Podaj tytuł obrazka albo treść uwagi, żebyśmy mogli je znaleźć.
+      </p>
+
+      <h2>Dzieci</h2>
+      <p>Aplikacja nie jest skierowana do dzieci i świadomie nie zbiera danych dzieci.</p>
+
+      <h2>Zmiany</h2>
+      <p>Jeśli coś się zmieni, zaktualizujemy tę stronę i datę ostatniej zmiany na górze.</p>
+    </main>
+  </body>
+</html>
