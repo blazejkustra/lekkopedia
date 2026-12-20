@@ -87,7 +87,7 @@ export default function Faq() {
     setOpenIndex((current) => (current === index ? null : index));
   };
   return (
-    <Screen>
+    <Screen testID="faq-screen">
       <Stack.Screen options={{ title: "Co ludzie googlują", headerLargeTitle: true }} />
       <Lead>Najczęstsze pytania o Lekko Stronniczego. Każda odpowiedź ma źródło, zwykle konkretny moment w odcinku.</Lead>
       {entries === undefined && <Loading />}

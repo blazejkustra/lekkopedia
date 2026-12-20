@@ -23,7 +23,7 @@ function ArchiveCount() {
 export default function More() {
   const nav = useNav();
   return (
-    <Screen>
+    <Screen testID="more-screen">
       <GroupedList header="Archiwum">
         <GroupedRow icon={{ ios: "person.2", android: "group" }} title="Ludzie" subtitle="Kto bywa w odcinkach" onPress={() => nav.push(paths.people())} />
         <GroupedRow icon={{ ios: "calendar", android: "calendar_month" }} title="Historia" subtitle="Historia kanału" onPress={() => nav.push(paths.timeline())} />

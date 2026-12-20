@@ -5,7 +5,7 @@ import { episodesLabel, formatDate } from "@/lib/format";
 
 export function LoreRow({ entry, onPress }: { entry: LoreEntry; onPress: () => void }) {
   return (
-    <Pressable onPress={onPress} accessibilityRole="link" style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
+    <Pressable testID="lore-row" onPress={onPress} accessibilityRole="link" style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
       <Text variant="h3" underline>
         {entry.name}
       </Text>

@@ -54,6 +54,7 @@ export default function PeopleIndex() {
         }}
       />
       <FlatList
+        testID="people-screen"
         data={visible}
         keyExtractor={(person) => person.slug}
         renderItem={({ item }) => (

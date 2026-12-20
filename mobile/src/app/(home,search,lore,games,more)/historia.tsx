@@ -19,7 +19,7 @@ export default function Timeline() {
   const events = useTimeline();
   const pool = useGamePool();
   return (
-    <Screen>
+    <Screen testID="timeline-screen">
       <Stack.Screen options={{ title: "Historia kanału", headerLargeTitle: true }} />
       <Lead>Od „Dzień dobry” w lutym 2011 do wczorajszego odcinka. Słupki to liczba odcinków w archiwum w danym roku.</Lead>
       {pool && <EpisodesChart episodes={pool} />}

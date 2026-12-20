@@ -18,6 +18,7 @@ function MomentRow({ videoId, moment, term }: MomentRowProps) {
   return (
     <View style={styles.moment}>
       <Pressable
+        testID="search-moment"
         onPress={() => nav.episode(videoId, moment.startSeconds)}
         style={({ pressed }) => [styles.momentLink, pressed && styles.pressed]}
         accessibilityRole="link"

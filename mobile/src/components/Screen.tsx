@@ -3,11 +3,11 @@ import { ActivityIndicator, RefreshControl, ScrollView, StyleSheet, View } from 
 import { gutter, useColors } from "@/theme";
 import { Text } from "./Text";
 
-type ScreenProps = { children: ReactNode; onRefresh?: () => void };
+type ScreenProps = { children: ReactNode; onRefresh?: () => void; testID?: string };
 
 const REFRESH_SPIN_MS = 600;
 
-export function Screen({ children, onRefresh }: ScreenProps) {
+export function Screen({ children, onRefresh, testID }: ScreenProps) {
   const colors = useColors();
   const [refreshing, setRefreshing] = useState(false);
   const refresh = () => {
@@ -17,6 +17,7 @@ export function Screen({ children, onRefresh }: ScreenProps) {
   };
   return (
     <ScrollView
+      testID={testID}
       style={{ backgroundColor: colors.page }}
       contentContainerStyle={styles.content}
       contentInsetAdjustmentBehavior="automatic"

@@ -60,6 +60,7 @@ export default function PhraseCounter() {
 
   return (
     <ScrollView
+      testID="counter-screen"
       ref={scroll}
       onScrollBeginDrag={onScrollBeginDrag}
       style={{ backgroundColor: colors.page }}

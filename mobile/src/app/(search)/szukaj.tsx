@@ -107,6 +107,7 @@ export default function Search() {
         onSearchButtonPress={openSingleMatch}
       />
       <SectionList
+        testID="search-screen"
         sections={sections}
         keyExtractor={(group) => group.episode.videoId}
         renderItem={({ item }) => <HitGroup group={item} term={debounced} />}

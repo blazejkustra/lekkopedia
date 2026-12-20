@@ -73,6 +73,7 @@ export default function Ranking() {
     <>
       <Stack.Screen options={{ title: "Ranking", headerLargeTitle: true }} />
       <FlatList
+        testID="ranking-screen"
         style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"

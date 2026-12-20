@@ -81,6 +81,7 @@ export default function LoreIndex() {
       />
       <HeaderButton sf="chart.bar" md="leaderboard" label="Ranking" onPress={() => nav.push(paths.ranking())} />
       <SectionList
+        testID="lore-screen"
         style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"

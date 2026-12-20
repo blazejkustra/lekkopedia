@@ -34,7 +34,7 @@ function Items({ kind }: { kind: VaultKind | null }) {
 export default function Vault() {
   const [kind, setKind] = useState<VaultKind | null>(null);
   return (
-    <Screen>
+    <Screen testID="vault-screen">
       <Stack.Screen options={{ title: "Skarbiec", headerLargeTitle: true }} />
       <Lead>Memy i fan-arty od widzów. Pani Kasia w każdej możliwej formie mile widziana.</Lead>
       <SegmentedControl

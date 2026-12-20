@@ -15,7 +15,7 @@ type EpisodeRowProps = {
 
 export function EpisodeRow({ videoId, title, date, summary, badge, meta, onPress }: EpisodeRowProps) {
   return (
-    <Pressable onPress={onPress} style={({ pressed }) => [styles.row, pressed && styles.pressed]} accessibilityRole="link">
+    <Pressable testID="episode-row" onPress={onPress} style={({ pressed }) => [styles.row, pressed && styles.pressed]} accessibilityRole="link">
       <Thumb videoId={videoId} title={title} badge={badge} width={128} />
       <View style={styles.body}>
         <Text variant="h3" underline numberOfLines={4}>

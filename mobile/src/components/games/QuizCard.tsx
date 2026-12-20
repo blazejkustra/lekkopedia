@@ -49,6 +49,7 @@ function OptionButton({ option, chosen, onChoose }: OptionButtonProps) {
   const mark = REVEAL_LABELS[reveal];
   return (
     <Pressable
+      testID="quiz-option"
       onPress={() => onChoose(option)}
       disabled={chosen !== null}
       accessibilityRole="button"
@@ -109,7 +110,7 @@ function After({ question, chosen, onNext, onShown }: AfterProps) {
       </Text>
       <Text>{explanation.text}</Text>
       <TextLink label={`Zobacz ten moment: ${explanation.label}`} onPress={() => nav.episode(explanation.videoId, explanation.startSeconds)} />
-      <Button label="Dalej" onPress={onNext} style={styles.next} />
+      <Button testID="quiz-next" label="Dalej" onPress={onNext} style={styles.next} />
     </View>
   );
 }

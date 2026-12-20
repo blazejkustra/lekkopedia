@@ -39,6 +39,7 @@ export default function QuizScreen() {
   const scrollToEnd = () => scroll.current?.scrollToEnd({ animated: true });
   return (
     <ScrollView
+      testID="quiz-screen"
       ref={scroll}
       style={{ backgroundColor: colors.page }}
       contentContainerStyle={styles.content}

@@ -65,7 +65,7 @@ export default function RandomMoment() {
   }, []);
 
   return (
-    <Screen>
+    <Screen testID="random-screen">
       <Stack.Screen options={{ title: "Losuj moment", headerLargeTitle: true }} />
       <Lead>Jeden temat z jednego z {pool ? pool.length : 2825} odcinków. Klikasz i oglądasz od tej minuty.</Lead>
       <Button label="Losuj jeszcze raz" onPress={spin} disabled={spinning} style={styles.spin} />

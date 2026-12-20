@@ -162,7 +162,7 @@ function EpisodeBody({ episode, topics, startSeconds }: { episode: Episode; topi
   };
 
   return (
-    <View style={[styles.screen, { backgroundColor: colors.page }]}>
+    <View testID="episode-screen" style={[styles.screen, { backgroundColor: colors.page }]}>
       <ShareButton videoId={episode.videoId} seconds={currentTime} />
       <Player
         videoId={episode.videoId}

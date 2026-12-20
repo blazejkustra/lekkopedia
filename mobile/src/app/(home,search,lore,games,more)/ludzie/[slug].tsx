@@ -62,6 +62,7 @@ export default function PersonScreen() {
     <>
       <Stack.Screen options={{ title: record?.person.name ?? "", headerLargeTitle: true }} />
       <SectionList
+        testID="person-screen"
         sections={sections}
         keyExtractor={(appearance) => appearance.episode.videoId}
         renderItem={({ item }) => (

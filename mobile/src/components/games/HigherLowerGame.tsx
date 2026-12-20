@@ -140,8 +140,8 @@ export function HigherLowerGame({ pool }: { pool: GameEpisode[] }) {
         </Text>
         {phase === "guessing" && (
           <View style={styles.buttons}>
-            <Button label="Więcej" onPress={() => guess("higher")} style={styles.choice} />
-            <Button label="Mniej" onPress={() => guess("lower")} style={styles.choice} />
+            <Button testID="higher-button" label="Więcej" onPress={() => guess("higher")} style={styles.choice} />
+            <Button testID="lower-button" label="Mniej" onPress={() => guess("lower")} style={styles.choice} />
           </View>
         )}
         {phase === "right" && (

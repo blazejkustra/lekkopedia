@@ -22,6 +22,7 @@ export const TopicRow = memo(function TopicRow({ topic, active, onSeek }: { topi
   const colors = useColors();
   return (
     <Pressable
+      testID="topic-row"
       onPress={() => onSeek(topic.startSeconds)}
       style={({ pressed }) => [styles.row, styles.topic, { borderLeftColor: active ? colors.ink : "transparent" }, pressed && styles.pressed]}
       accessibilityRole="button"
@@ -38,7 +39,7 @@ export const TopicRow = memo(function TopicRow({ topic, active, onSeek }: { topi
 
 export const QuoteRow = memo(function QuoteRow({ quote, onSeek }: { quote: Quote; onSeek: Seek }) {
   return (
-    <Pressable onPress={() => onSeek(quote.startSeconds)} style={({ pressed }) => [styles.row, styles.quote, pressed && styles.pressed]} accessibilityRole="button">
+    <Pressable testID="quote-row" onPress={() => onSeek(quote.startSeconds)} style={({ pressed }) => [styles.row, styles.quote, pressed && styles.pressed]} accessibilityRole="button">
       <Time seconds={quote.startSeconds} />
       <View style={styles.body}>
         <Spoken text={quote.text} variant="body" weight="regular" />
@@ -49,7 +50,7 @@ export const QuoteRow = memo(function QuoteRow({ quote, onSeek }: { quote: Quote
 
 export const SegmentRow = memo(function SegmentRow({ segment, active, onSeek }: { segment: Segment; active: boolean; onSeek: Seek }) {
   return (
-    <Pressable onPress={() => onSeek(segment.startSeconds)} style={({ pressed }) => [styles.row, styles.line, pressed && styles.pressed]} accessibilityRole="button">
+    <Pressable testID="transcript-row" onPress={() => onSeek(segment.startSeconds)} style={({ pressed }) => [styles.row, styles.line, pressed && styles.pressed]} accessibilityRole="button">
       <Time seconds={segment.startSeconds} active={active} />
       {active ? (
         <View style={styles.body}>

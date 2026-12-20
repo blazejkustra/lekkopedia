@@ -9,13 +9,15 @@ type ButtonProps = {
   disabled?: boolean;
   accessibilityLabel?: string;
   style?: StyleProp<ViewStyle>;
+  testID?: string;
 };
 
-export function Button({ label, onPress, kind = "primary", disabled = false, accessibilityLabel, style }: ButtonProps) {
+export function Button({ label, onPress, kind = "primary", disabled = false, accessibilityLabel, style, testID }: ButtonProps) {
   const colors = useColors();
   const primary = kind === "primary";
   return (
     <Pressable
+      testID={testID}
       onPress={onPress}
       disabled={disabled}
       accessibilityRole="button"

@@ -6,7 +6,7 @@ import { useGamePool } from "@/data/content";
 export default function HigherLowerScreen() {
   const pool = useGamePool();
   return (
-    <Screen>
+    <Screen testID="higher-lower-screen">
       <Stack.Screen options={{ title: "Wyżej czy niżej" }} />
       <Lead>Który odcinek obejrzało więcej osób? Zgaduj, aż się pomylisz. Wyświetlenia są zaokrąglone, tak jak pokazuje je YouTube.</Lead>
       {pool ? <HigherLowerGame pool={pool} /> : <Loading />}

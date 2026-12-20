@@ -151,6 +151,7 @@ export default function LoreEntryScreen() {
     <>
       <Stack.Screen options={{ title: scrolled ? entry.name : "" }} />
       <SectionList
+        testID="lore-entry-screen"
         style={{ backgroundColor: colors.page }}
         contentContainerStyle={styles.content}
         contentInsetAdjustmentBehavior="automatic"

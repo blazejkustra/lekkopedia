@@ -95,7 +95,7 @@ export default function Home() {
     setFrameSeed(Math.random());
   };
   return (
-    <Screen onRefresh={refresh}>
+    <Screen onRefresh={refresh} testID="home-screen">
       <HomeFrame seed={frameSeed} />
       <Schedule />
       <HomeSearch chips={chips} />
