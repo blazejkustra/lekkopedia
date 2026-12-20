@@ -11,6 +11,10 @@ function parseHttps(url: string) {
   return match ? { host: match[1].toLowerCase(), path: match[2] ?? "/" } : null;
 }
 
+function isPlayerPage(url: string) {
+  return parseHttps(url)?.host === parseHttps(PLAYER_BASE_URL)?.host;
+}
+
 function isEmbed(url: string) {
   const parsed = parseHttps(url);
   return parsed !== null && EMBED_HOSTS.includes(parsed.host) && parsed.path.startsWith("/embed/");
@@ -28,7 +32,7 @@ function openExternally(url: string) {
 }
 
 export function allowPlayerLoad({ url, isTopFrame }: ShouldStartLoadRequest) {
-  if (url.startsWith("about:") || url.startsWith(PLAYER_BASE_URL) || isEmbed(url)) {
+  if (url.startsWith("about:") || isPlayerPage(url) || isEmbed(url)) {
     return true;
   }
   if (isTopFrame === false) {
