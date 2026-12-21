@@ -33,7 +33,7 @@ export default {
 
   store: {
     name: "Lekkopedia: fanowskie archiwum",
-    subtitle: { pl: "Wszystko o Lekko Stronniczy" },
+    subtitle: { pl: "Wszystko o Lekko Stronniczym" },
     developer: "Błażej Kustra",
     category: "Rozrywka",
     rating: 5,
