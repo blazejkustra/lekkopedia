@@ -201,6 +201,12 @@ export default defineSchema({
     createdAt: v.number(),
   }).index("by_client_created", ["clientKey", "createdAt"]),
 
+  bannedClients: defineTable({
+    clientKey: v.string(),
+    createdAt: v.number(),
+    reason: v.string(),
+  }).index("by_clientKey", ["clientKey"]),
+
   faq: defineTable({
     question: v.string(),
     answer: v.string(),
