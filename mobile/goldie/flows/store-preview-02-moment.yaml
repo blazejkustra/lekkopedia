@@ -1,0 +1,6 @@
+executionPrerequisite: >-
+  App on the Szukaj tab showing the Komisarz Alex results, left there by store-preview-01-search.
+steps:
+  - tap: { id: search-moment, next: { text: Dokładnie ta fraza } }
+  - await: { visible: { id: episode-screen }, timeout: 15000 }
+  - wait: 14000

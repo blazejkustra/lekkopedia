@@ -1,0 +1,12 @@
+steps:
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - await: { idle: true, timeout: 9000 }
+  - tap: { id: gamecontroller }
+  - await: { visible: { text: Wyżej czy niżej } }
+  - await: { idle: true }
+  - tap: { text: Wyżej czy niżej }
+  - await: { visible: { id: higher-button }, timeout: 15000 }
+  - await: { visible: { text: Ukryta liczba wyświetleń } }
+  - wait: 2000
+  - await: { idle: true, timeout: 9000 }

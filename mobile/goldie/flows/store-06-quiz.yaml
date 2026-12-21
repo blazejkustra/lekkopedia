@@ -1,0 +1,11 @@
+steps:
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - await: { idle: true, timeout: 9000 }
+  - tap: { id: gamecontroller }
+  - await: { visible: { text: Jesteś prawdziwym fanem LS? } }
+  - await: { idle: true }
+  - tap: { text: Jesteś prawdziwym fanem LS? }
+  - await: { text: { in: { text: Pytanie 1 z 10 }, matches: '^Pytanie 1 z 10' }, timeout: 15000 }
+  - wait: 1500
+  - await: { idle: true, timeout: 9000 }

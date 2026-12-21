@@ -1,0 +1,24 @@
+version: 2
+requires:
+  platform: ios
+steps:
+  - echo: Restart Lekkopedia. Expect Home
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: Co pamiętasz z odcinka? }, timeout: 15000 }
+  - await: { idle: true }
+  - echo: Open the Lekkopedia tab. Expect the entry list with the kind switch
+  - tap: { id: book }
+  - await: { visible: { text: Żarty i powiedzonka } }
+  - assert: { visible: { id: lore-screen } }
+  - await: { visible: { id: lore-row }, timeout: 10000 }
+  - await: { idle: true }
+  - echo: Switch to recurring topics and back
+  - tap: { text: 'Tematy, które wracają' }
+  - await: { visible: { id: lore-row } }
+  - tap: { text: Żarty i powiedzonka }
+  - await: { visible: { id: lore-row } }
+  - echo: Open the first entry. Expect the entry page with its appearances chart
+  - tap: { id: lore-row, next: { text: Żarty i powiedzonka } }
+  - await: { visible: { text: Wszystkie wystąpienia }, timeout: 10000 }
+  - assert: { visible: { id: lore-entry-screen } }
+  - await: { idle: true }

@@ -1,0 +1,13 @@
+steps:
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - await: { idle: true, timeout: 9000 }
+  - scroll-to: { target: { text: Najnowsze odcinki } }
+  - tap: { id: episode-row, next: { text: Najnowsze odcinki } }
+  - await: { visible: { text: W tym odcinku }, timeout: 15000 }
+  - await: { idle: true, timeout: 9000 }
+  - scroll-to: { target: { text: Cytaty } }
+  - tap: { text: Cytaty }
+  - await: { visible: { id: quote-row } }
+  - wait: 7000
+  - await: { idle: true, timeout: 9000 }

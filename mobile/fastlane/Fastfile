@@ -1,0 +1,76 @@
+default_platform(:ios)
+
+APP_ID = "com.blazejkustra.lekkopedia"
+WORKSPACE = "ios/Lekkopedia.xcworkspace"
+SCHEME = "Lekkopedia"
+INFO_PLIST = "ios/Lekkopedia/Info.plist"
+
+def next_build_number
+  latest_testflight_build_number(app_identifier: APP_ID, initial_build_number: 0) + 1
+end
+
+def api_key_auth_args
+  path = ENV["APP_STORE_CONNECT_API_KEY_PATH"]
+  return [] unless path
+  key = JSON.parse(File.read(File.expand_path(path)))
+  return [] unless key["key_filepath"]
+  [
+    "-authenticationKeyPath #{File.expand_path(key['key_filepath']).shellescape}",
+    "-authenticationKeyID #{key['key_id']}",
+    "-authenticationKeyIssuerID #{key['issuer_id']}"
+  ]
+end
+
+def signing_xcargs(build_number)
+  args = ["-allowProvisioningUpdates", "CURRENT_PROJECT_VERSION=#{build_number}"] + api_key_auth_args
+  args << "DEVELOPMENT_TEAM=#{ENV['APPLE_TEAM_ID']}" if ENV["APPLE_TEAM_ID"]
+  args.join(" ")
+end
+
+def prebuild_ios
+  ENV["LANG"] = "en_US.UTF-8"
+  ENV["LC_ALL"] = "en_US.UTF-8"
+  Dir.chdir("..") do
+    sh("npx", "expo", "prebuild", "--platform", "ios", "--clean")
+  end
+end
+
+platform :ios do
+  private_lane :build do
+    prebuild_ios
+    build_number = next_build_number
+    UI.message("Building #{APP_ID} build #{build_number}")
+    set_info_plist_value(path: INFO_PLIST, key: "CFBundleVersion", value: build_number.to_s)
+    build_app(
+      workspace: WORKSPACE,
+      scheme: SCHEME,
+      configuration: "Release",
+      export_method: "app-store",
+      xcargs: signing_xcargs(build_number),
+      output_directory: "build/ios",
+      clean: true
+    )
+  end
+
+  desc "Build and upload to TestFlight"
+  lane :beta do
+    build
+    upload_to_testflight(skip_waiting_for_build_processing: true)
+  end
+
+  desc "Build and upload the binary, metadata and screenshots. Pass submit:true to submit for review"
+  lane :release do |options|
+    submit = options[:submit] == true || options[:submit].to_s == "true"
+    build
+    upload_to_app_store(
+      metadata_path: "fastlane/metadata",
+      screenshots_path: "fastlane/screenshots",
+      overwrite_screenshots: true,
+      force: true,
+      submit_for_review: submit,
+      automatic_release: false,
+      precheck_include_in_app_purchases: false,
+      submission_information: { add_id_info_uses_idfa: false }
+    )
+  end
+end

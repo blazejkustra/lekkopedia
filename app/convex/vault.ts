@@ -1,5 +1,5 @@
 import { paginationOptsValidator } from "convex/server";
-import { v } from "convex/values";
+import { ConvexError, v } from "convex/values";
 import { internalMutation, mutation, query, type MutationCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
 import { consumeGlobalLimit } from "./rateLimits";
@@ -14,6 +14,11 @@ const ORPHAN_LOOKBACK_MS = 24 * HOUR_MS;
 const LIMIT_MESSAGE = "Limit wysyłek: spróbuj za godzinę";
 const MAX_TITLE = 120;
 const MAX_AUTHOR = 60;
+const MAX_REASON = 200;
+const REPORTS_PER_HOUR = 20;
+const REPORT_LIST_LIMIT = 200;
+const AUTHOR_HASH_LENGTH = 16;
+const BANNED_MESSAGE = "Nie możesz już wysyłać obrazków do Skarbca, bo usunęliśmy twój obrazek za złamanie zasad.";
 
 function assertAdmin(secret: string) {
   const expected = process.env.VAULT_ADMIN_SECRET;
@@ -30,19 +35,47 @@ async function recentUploads(ctx: MutationCtx, clientKey: string) {
     .collect();
 }
 
+async function isBanned(ctx: MutationCtx, clientKey: string) {
+  const ban = await ctx.db
+    .query("bannedClients")
+    .withIndex("by_clientKey", (q) => q.eq("clientKey", clientKey))
+    .first();
+  return ban !== null;
+}
+
+async function assertNotBanned(ctx: MutationCtx, clientKey: string) {
+  if (await isBanned(ctx, clientKey)) {
+    throw new ConvexError(BANNED_MESSAGE);
+  }
+}
+
+async function banClient(ctx: MutationCtx, clientKey: string, reason: string) {
+  if (!(await isBanned(ctx, clientKey))) {
+    await ctx.db.insert("bannedClients", { clientKey, createdAt: Date.now(), reason });
+  }
+}
+
 async function rejectFile(ctx: MutationCtx, storageId: Id<"_storage">, reason: string): Promise<never> {
   await ctx.storage.delete(storageId);
   throw new Error(reason);
 }
 
+async function authorHash(clientKey: string) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`lekkopedia-autor:${clientKey}`));
+  const hex = Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
+  return hex.slice(0, AUTHOR_HASH_LENGTH);
+}
+
 async function publicItem(ctx: { storage: { getUrl: (id: Id<"_storage">) => Promise<string | null> } }, item: Doc<"vaultItems">) {
   const { _id, title, kind, author, createdAt, loreSlug, videoId, status } = item;
-  return { _id, url: await ctx.storage.getUrl(item.storageId), title, kind, author, createdAt, loreSlug, videoId, status };
+  const url = await ctx.storage.getUrl(item.storageId);
+  return { _id, url, title, kind, author, authorHash: await authorHash(item.clientKey), createdAt, loreSlug, videoId, status };
 }
 
 export const generateUploadUrl = mutation({
   args: { clientKey: v.string() },
   handler: async (ctx, { clientKey }) => {
+    await assertNotBanned(ctx, clientKey);
     if ((await recentUploads(ctx, clientKey)).length >= UPLOADS_PER_HOUR) {
       throw new Error(LIMIT_MESSAGE);
     }
@@ -66,6 +99,7 @@ export const submit = mutation({
     if (!file) {
       throw new Error("Nie znaleziono pliku");
     }
+    await assertNotBanned(ctx, clientKey);
     if ((await recentUploads(ctx, clientKey)).length >= UPLOADS_PER_HOUR) {
       await rejectFile(ctx, storageId, LIMIT_MESSAGE);
     }
@@ -117,8 +151,13 @@ export const pending = query({
 });
 
 export const moderate = mutation({
-  args: { secret: v.string(), id: v.id("vaultItems"), decision: v.union(v.literal("approved"), v.literal("rejected")) },
-  handler: async (ctx, { secret, id, decision }) => {
+  args: {
+    secret: v.string(),
+    id: v.id("vaultItems"),
+    decision: v.union(v.literal("approved"), v.literal("rejected")),
+    ban: v.optional(v.boolean()),
+  },
+  handler: async (ctx, { secret, id, decision, ban }) => {
     assertAdmin(secret);
     const item = await ctx.db.get(id);
     if (!item) {
@@ -127,8 +166,63 @@ export const moderate = mutation({
     if (decision === "rejected") {
       await ctx.storage.delete(item.storageId);
     }
+    if (decision === "rejected" && ban) {
+      await banClient(ctx, item.clientKey, `rejected ${id}`);
+    }
     await ctx.db.patch(id, { status: decision });
-    return { id, status: decision };
+    return { id, status: decision, banned: decision === "rejected" && ban === true };
+  },
+});
+
+async function recentReportCount(ctx: MutationCtx, clientKey: string) {
+  const since = Date.now() - HOUR_MS;
+  const recent = await ctx.db
+    .query("reports")
+    .withIndex("by_client_created", (q) => q.eq("clientKey", clientKey).gte("createdAt", since))
+    .collect();
+  return recent.length;
+}
+
+async function alreadyReported(ctx: MutationCtx, itemId: Id<"vaultItems">, clientKey: string) {
+  const reports = await ctx.db
+    .query("reports")
+    .withIndex("by_item", (q) => q.eq("itemId", itemId))
+    .collect();
+  return reports.some((report) => report.clientKey === clientKey);
+}
+
+export const report = mutation({
+  args: { clientKey: v.string(), itemId: v.id("vaultItems"), reason: v.string() },
+  handler: async (ctx, { clientKey, itemId, reason }) => {
+    const item = await ctx.db.get(itemId);
+    if (!item || item.status !== "approved" || (await alreadyReported(ctx, itemId, clientKey))) {
+      return { status: "received" as const };
+    }
+    if ((await recentReportCount(ctx, clientKey)) >= REPORTS_PER_HOUR) {
+      throw new Error("Limit zgłoszeń: spróbuj za godzinę.");
+    }
+    await consumeGlobalLimit(ctx, "vaultReport", "Limit zgłoszeń: spróbuj za godzinę.");
+    await ctx.db.insert("reports", {
+      itemId,
+      reason: reason.trim().slice(0, MAX_REASON) || "bez powodu",
+      clientKey: clientKey.slice(0, 64),
+      createdAt: Date.now(),
+    });
+    return { status: "received" as const };
+  },
+});
+
+export const reports = query({
+  args: { secret: v.string() },
+  handler: async (ctx, { secret }) => {
+    assertAdmin(secret);
+    const recent = await ctx.db.query("reports").withIndex("by_created").order("desc").take(REPORT_LIST_LIMIT);
+    return await Promise.all(
+      recent.map(async ({ _id, itemId, reason, createdAt }) => {
+        const item = await ctx.db.get(itemId);
+        return { _id, itemId, reason, createdAt, title: item?.title ?? null, status: item?.status ?? null };
+      }),
+    );
   },
 });
 

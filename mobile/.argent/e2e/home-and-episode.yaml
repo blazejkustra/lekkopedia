@@ -1,0 +1,23 @@
+version: 2
+requires:
+  platform: ios
+steps:
+  - echo: Restart Lekkopedia. Expect Home with the search prompt
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: Co pamiętasz z odcinka? }, timeout: 15000 }
+  - assert: { visible: { id: home-screen } }
+  - echo: On Home. Scroll to the latest episodes
+  - scroll-to: { target: { text: Najnowsze odcinki } }
+  - await: { visible: { text: Najnowsze odcinki } }
+  - echo: Open the newest episode. Expect the episode screen
+  - tap: { id: episode-row, next: { text: Najnowsze odcinki } }
+  - await: { visible: { text: W tym odcinku }, timeout: 10000 }
+  - assert: { visible: { id: episode-screen } }
+  - await: { idle: true, timeout: 9000 }
+  - echo: On the episode screen. Switch to Cytaty, then Transkrypcja
+  - scroll-to: { target: { text: Cytaty } }
+  - tap: { text: Cytaty }
+  - await: { visible: { id: quote-row } }
+  - tap: { text: Transkrypcja }
+  - await: { visible: { text: podążaj za odtwarzaniem }, timeout: 10000 }
+  - await: { visible: { id: transcript-row }, timeout: 10000 }
