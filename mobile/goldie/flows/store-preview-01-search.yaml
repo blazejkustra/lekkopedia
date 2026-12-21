@@ -1,0 +1,21 @@
+executionPrerequisite: >-
+  App freshly restarted by goldie and settled on Home.
+steps:
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - wait: 2000
+  - tap: { id: magnifyingglass }
+  - await: { visible: { text: Spróbuj } }
+  - wait: 800
+  - tool: keyboard
+    args: { text: K }
+  - when: { visible: { text: { matches: '^(Continue|Dalej)$' } } }
+    steps:
+      - tap: { text: { matches: '^(Continue|Dalej)$' } }
+      - await: { idle: true }
+  - tool: keyboard
+    args: { text: "omisarz Alex" }
+  - wait: 600
+  - tool: keyboard
+    args: { key: enter }
+  - await: { visible: { text: Dokładnie ta fraza }, timeout: 15000 }
+  - wait: 3500

@@ -1,0 +1,11 @@
+steps:
+  - launch: com.blazejkustra.lekkopedia
+  - await: { visible: { text: { matches: '^Kolejny odcinek' } }, timeout: 20000 }
+  - await: { idle: true, timeout: 9000 }
+  - tap: { id: ellipsis.circle }
+  - await: { visible: { text: Kto bywa w odcinkach } }
+  - await: { idle: true }
+  - tap: { text: Historia }
+  - await: { visible: { id: timeline-screen }, timeout: 15000 }
+  - wait: 1500
+  - await: { idle: true, timeout: 9000 }

@@ -1,5 +1,5 @@
 import { paginationOptsValidator } from "convex/server";
-import { v } from "convex/values";
+import { ConvexError, v } from "convex/values";
 import { internalMutation, mutation, query, type MutationCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
 import { consumeGlobalLimit } from "./rateLimits";
@@ -18,6 +18,7 @@ const MAX_REASON = 200;
 const REPORTS_PER_HOUR = 20;
 const REPORT_LIST_LIMIT = 200;
 const AUTHOR_HASH_LENGTH = 16;
+const BANNED_MESSAGE = "Nie możesz już wysyłać obrazków do Skarbca, bo usunęliśmy twój obrazek za złamanie zasad.";
 
 function assertAdmin(secret: string) {
   const expected = process.env.VAULT_ADMIN_SECRET;
@@ -32,6 +33,26 @@ async function recentUploads(ctx: MutationCtx, clientKey: string) {
     .query("vaultUploads")
     .withIndex("by_client_created", (q) => q.eq("clientKey", clientKey).gte("createdAt", since))
     .collect();
+}
+
+async function isBanned(ctx: MutationCtx, clientKey: string) {
+  const ban = await ctx.db
+    .query("bannedClients")
+    .withIndex("by_clientKey", (q) => q.eq("clientKey", clientKey))
+    .first();
+  return ban !== null;
+}
+
+async function assertNotBanned(ctx: MutationCtx, clientKey: string) {
+  if (await isBanned(ctx, clientKey)) {
+    throw new ConvexError(BANNED_MESSAGE);
+  }
+}
+
+async function banClient(ctx: MutationCtx, clientKey: string, reason: string) {
+  if (!(await isBanned(ctx, clientKey))) {
+    await ctx.db.insert("bannedClients", { clientKey, createdAt: Date.now(), reason });
+  }
 }
 
 async function rejectFile(ctx: MutationCtx, storageId: Id<"_storage">, reason: string): Promise<never> {
@@ -54,6 +75,7 @@ async function publicItem(ctx: { storage: { getUrl: (id: Id<"_storage">) => Prom
 export const generateUploadUrl = mutation({
   args: { clientKey: v.string() },
   handler: async (ctx, { clientKey }) => {
+    await assertNotBanned(ctx, clientKey);
     if ((await recentUploads(ctx, clientKey)).length >= UPLOADS_PER_HOUR) {
       throw new Error(LIMIT_MESSAGE);
     }
@@ -77,6 +99,7 @@ export const submit = mutation({
     if (!file) {
       throw new Error("Nie znaleziono pliku");
     }
+    await assertNotBanned(ctx, clientKey);
     if ((await recentUploads(ctx, clientKey)).length >= UPLOADS_PER_HOUR) {
       await rejectFile(ctx, storageId, LIMIT_MESSAGE);
     }
@@ -128,8 +151,13 @@ export const pending = query({
 });
 
 export const moderate = mutation({
-  args: { secret: v.string(), id: v.id("vaultItems"), decision: v.union(v.literal("approved"), v.literal("rejected")) },
-  handler: async (ctx, { secret, id, decision }) => {
+  args: {
+    secret: v.string(),
+    id: v.id("vaultItems"),
+    decision: v.union(v.literal("approved"), v.literal("rejected")),
+    ban: v.optional(v.boolean()),
+  },
+  handler: async (ctx, { secret, id, decision, ban }) => {
     assertAdmin(secret);
     const item = await ctx.db.get(id);
     if (!item) {
@@ -138,8 +166,11 @@ export const moderate = mutation({
     if (decision === "rejected") {
       await ctx.storage.delete(item.storageId);
     }
+    if (decision === "rejected" && ban) {
+      await banClient(ctx, item.clientKey, `rejected ${id}`);
+    }
     await ctx.db.patch(id, { status: decision });
-    return { id, status: decision };
+    return { id, status: decision, banned: decision === "rejected" && ban === true };
   },
 });
 

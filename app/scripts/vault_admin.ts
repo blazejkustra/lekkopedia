@@ -3,8 +3,9 @@ import { ConvexHttpClient } from "convex/browser";
 import { api } from "../convex/_generated/api.js";
 import type { Id } from "../convex/_generated/dataModel.js";
 
-const USAGE = "usage: npm run vault -- [--prod] list | approve <id> | reject <id> | reports | feedback | done <id>";
+const USAGE = "usage: npm run vault -- [--prod] list | approve <id> | reject <id> [--ban] | reports | feedback | done <id>";
 const PROD_FLAG = "--prod";
+const BAN_FLAG = "--ban";
 
 function requireEnv(name: string) {
   const value = process.env[name];
@@ -24,9 +25,9 @@ async function listPending(client: ConvexHttpClient, secret: string) {
   }
 }
 
-async function decide(client: ConvexHttpClient, secret: string, id: string, decision: "approved" | "rejected") {
-  const result = await client.mutation(api.vault.moderate, { secret, id: id as Id<"vaultItems">, decision });
-  console.log(`${result.id}: ${result.status}`);
+async function decide(client: ConvexHttpClient, secret: string, id: string, decision: "approved" | "rejected", ban: boolean) {
+  const result = await client.mutation(api.vault.moderate, { secret, id: id as Id<"vaultItems">, decision, ban });
+  console.log(`${result.id}: ${result.status}${result.banned ? ", uploader banned" : ""}`);
 }
 
 async function listFeedback(client: ConvexHttpClient, secret: string) {
@@ -60,11 +61,12 @@ async function main() {
   process.loadEnvFile(join(import.meta.dirname, "..", envFile));
   const client = new ConvexHttpClient(requireEnv("VITE_CONVEX_URL"));
   const secret = requireEnv("VAULT_ADMIN_SECRET");
-  const [command, id] = args.filter((arg) => arg !== PROD_FLAG);
+  const [command, id] = args.filter((arg) => arg !== PROD_FLAG && arg !== BAN_FLAG);
+  const ban = args.includes(BAN_FLAG);
   if (command === "list") {
     await listPending(client, secret);
   } else if ((command === "approve" || command === "reject") && id) {
-    await decide(client, secret, id, command === "approve" ? "approved" : "rejected");
+    await decide(client, secret, id, command === "approve" ? "approved" : "rejected", ban);
   } else if (command === "reports") {
     await listReports(client, secret);
   } else if (command === "feedback") {
