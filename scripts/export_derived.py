@@ -203,6 +203,12 @@ def entries_by_kind(archive, lore_dir, overrides, counter):
     return {"joke": jokes, "topic": topics}
 
 
+def fixed_aliases(fixer, entry):
+    known = {entry["name"], *entry["aliases"]}
+    fixed = [(alias, fixer.fix(alias)) for alias in entry["aliases"]]
+    return [right for wrong, right in fixed if right == wrong or right not in known]
+
+
 def export_lore(archive, root, fixer, counter):
     lore_dir = root / "meta" / "lore"
     overrides = read(lore_dir / "overrides.json")
@@ -224,7 +230,7 @@ def export_lore(archive, root, fixer, counter):
             entries.append({
                 "slug": slug,
                 "name": entry["name"],
-                "aliases": entry["aliases"],
+                "aliases": fixed_aliases(fixer, entry),
                 "kind": kind,
                 "description": entry["description"],
                 "origin": entry["origin"],
