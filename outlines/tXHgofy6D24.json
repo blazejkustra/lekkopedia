@@ -1,0 +1,148 @@
+{
+ "id": "tXHgofy6D24",
+ "title": "Włodek odblokował moc specjalną dzięki temu gadżetowi ",
+ "date": "2026-12-22",
+ "duration": 1154,
+ "summary": "Przedświąteczny odcinek, w którym prowadzący testują Pebble Index 01, pierścień z mikrofonem do notatek głosowych i komend obsługiwanych przez AI. Rozmawiają też o prezentach na ostatnią chwilę (partnerem odcinka jest Booksy), nowym modelu Astra od OpenAI, pracy z komputerem za pomocą głosu i systemie autonomicznej jazdy openpilot.",
+ "topics": [
+  {
+   "start_seconds": 0,
+   "title": "Święta i firmowe wigilie",
+   "summary_1_sentence": "Na dwa dni przed Wigilią prowadzący rozmawiają o świątecznym czasie i przyznają, że nie przepadają za firmowymi wigiliami i śledzikami.",
+   "tags": [
+    "święta",
+    "wigilia",
+    "wigilia firmowa",
+    "śledzik"
+   ]
+  },
+  {
+   "start_seconds": 103,
+   "title": "Pierścień Pebble Index 01",
+   "summary_1_sentence": "Włodek prezentuje pierścień z mikrofonem, który transkrybuje notatki, wysyła wiadomości i łączy się z botem o imieniu Alfred na Telegramie.",
+   "tags": [
+    "pebble",
+    "smart ring",
+    "dyktafon",
+    "ai",
+    "gadżety",
+    "telegram"
+   ]
+  },
+  {
+   "start_seconds": 405,
+   "title": "Prezenty na ostatnią chwilę z Booksy",
+   "summary_1_sentence": "W ramach współpracy z Booksy prowadzący polecają karty podarunkowe z aplikacji jako szybki prezent świąteczny.",
+   "tags": [
+    "booksy",
+    "współpraca",
+    "prezenty",
+    "karta podarunkowa",
+    "święta"
+   ]
+  },
+  {
+   "start_seconds": 560,
+   "title": "Model Astra i obawy o prywatność",
+   "summary_1_sentence": "Prowadzący omawiają nowy model Astra od OpenAI, który według przytaczanych przykładów czyta z ruchu warg i potrafi odgadnąć kod do telefonu z ruchu palców.",
+   "tags": [
+    "openai",
+    "astra",
+    "prywatność",
+    "bezpieczeństwo",
+    "ai"
+   ]
+  },
+  {
+   "start_seconds": 635,
+   "title": "AI obsługuje komputer na polecenie głosowe",
+   "summary_1_sentence": "Rozmowa dotyczy funkcji Skydive, dzięki której model błyskawicznie klika, rysuje i wykonuje zadania zlecane głosem, a nawet gra w gry.",
+   "tags": [
+    "skydive",
+    "sterowanie głosem",
+    "komputer",
+    "gry",
+    "dostępność"
+   ]
+  },
+  {
+   "start_seconds": 751,
+   "title": "Wyścig firm tworzących modele AI",
+   "summary_1_sentence": "Pada przypuszczenie, że OpenAI pod presją Anthropic sięgnęło po gotową technologię i że firmy dawkują postęp, trzymając mocniejsze modele w zanadrzu.",
+   "tags": [
+    "openai",
+    "anthropic",
+    "modele ai",
+    "konkurencja",
+    "postęp"
+   ]
+  },
+  {
+   "start_seconds": 815,
+   "title": "Praca z AI i dyktowanie",
+   "summary_1_sentence": "Prowadzący żartują z przyszłości pracy przy komputerze i rozmawiają o dyktowaniu przez Wispr Flow oraz o dwugodzinnym oknie pracy, o którym mówił Radek Kotarski.",
+   "tags": [
+    "praca",
+    "produktywność",
+    "dyktowanie",
+    "wispr flow",
+    "imponderabilia"
+   ]
+  },
+  {
+   "start_seconds": 986,
+   "title": "openpilot i samojeżdżące auta",
+   "summary_1_sentence": "Prowadzący omawiają openpilot, sprzedawany zestaw do jazdy autonomicznej oparty na kamerach, i zastanawiają się nad jego legalnością oraz odpowiedzialnością za wypadki.",
+   "tags": [
+    "openpilot",
+    "autonomiczna jazda",
+    "samochody",
+    "tesla",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 1117,
+   "title": "Zakończenie",
+   "summary_1_sentence": "Na koniec wraca żart o pedicure jako prezencie z Booksy i pada zaproszenie na kolejny odcinek.",
+   "tags": [
+    "pożegnanie",
+    "booksy",
+    "pedicure",
+    "żart"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Mati",
+  "Dominika",
+  "Monika",
+  "Radek Kotarski",
+  "Tim Cook",
+  "Thomas Edison",
+  "Nikola Tesla",
+  "Sakiewicz"
+ ],
+ "running_jokes": [
+  "Nagranie z pierścienia brzmiące jak meldunek z II wojny światowej: „panie majorze, mają nas”",
+  "Odgrywanie rozmowy „Tu Thomas Edison. Nikola, słyszysz mnie?”",
+  "„Because I'm Batman” w związku z botem o imieniu Alfred",
+  "Pedicure jako pomysł na prezent z Booksy"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 207,
+   "text": "Panie majorze, mają nas. Mają nas, ale słychać strzały."
+  },
+  {
+   "start_seconds": 623,
+   "text": "Pora umierać."
+  },
+  {
+   "start_seconds": 957,
+   "text": "Tu Thomas Edison. Nikola, słyszysz mnie?"
+  }
+ ]
+}

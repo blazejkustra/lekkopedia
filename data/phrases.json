@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2263,
-  "episodeCount": 2030,
+  "count": 2264,
+  "episodeCount": 2031,
   "byYear": [
    {
     "year": 2011,
@@ -51,7 +51,7 @@
    },
    {
     "year": 2026,
-    "count": 204
+    "count": 205
    }
   ],
   "rank": 1
@@ -264,6 +264,23 @@
   "rank": 8
  },
  {
+  "slug": "zgadzam-sie-z-przedmowca",
+  "phrase": "Zgadzam się z przedmówcą",
+  "count": 31,
+  "episodeCount": 30,
+  "byYear": [
+   {
+    "year": 2025,
+    "count": 11
+   },
+   {
+    "year": 2026,
+    "count": 20
+   }
+  ],
+  "rank": 9
+ },
+ {
   "slug": "fiu-fiu-fiu-ekstra",
   "phrase": "fiu fiu fiu",
   "count": 31,
@@ -288,23 +305,6 @@
    {
     "year": 2026,
     "count": 6
-   }
-  ],
-  "rank": 9
- },
- {
-  "slug": "zgadzam-sie-z-przedmowca",
-  "phrase": "Zgadzam się z przedmówcą",
-  "count": 30,
-  "episodeCount": 29,
-  "byYear": [
-   {
-    "year": 2025,
-    "count": 11
-   },
-   {
-    "year": 2026,
-    "count": 19
    }
   ],
   "rank": 10
