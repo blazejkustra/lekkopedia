@@ -160,6 +160,31 @@
   "rank": 4
  },
  {
+  "slug": "10-kg-karpia",
+  "phrase": "Mogłam kupić za to 10 kg karpia",
+  "count": 34,
+  "episodeCount": 33,
+  "byYear": [
+   {
+    "year": 2023,
+    "count": 1
+   },
+   {
+    "year": 2024,
+    "count": 4
+   },
+   {
+    "year": 2025,
+    "count": 14
+   },
+   {
+    "year": 2026,
+    "count": 15
+   }
+  ],
+  "rank": 5
+ },
+ {
   "slug": "lecisz-aniolku-dawaj",
   "phrase": "Lecisz, aniołku, dawaj",
   "count": 34,
@@ -180,31 +205,6 @@
    {
     "year": 2026,
     "count": 12
-   }
-  ],
-  "rank": 5
- },
- {
-  "slug": "10-kg-karpia",
-  "phrase": "Mogłam kupić za to 10 kg karpia",
-  "count": 33,
-  "episodeCount": 32,
-  "byYear": [
-   {
-    "year": 2023,
-    "count": 1
-   },
-   {
-    "year": 2024,
-    "count": 4
-   },
-   {
-    "year": 2025,
-    "count": 14
-   },
-   {
-    "year": 2026,
-    "count": 14
    }
   ],
   "rank": 6
@@ -708,8 +708,8 @@
  {
   "slug": "sajonara",
   "phrase": "Do widzenia, Sajonara",
-  "count": 12,
-  "episodeCount": 11,
+  "count": 13,
+  "episodeCount": 12,
   "byYear": [
    {
     "year": 2021,
@@ -721,7 +721,7 @@
    },
    {
     "year": 2026,
-    "count": 10
+    "count": 11
    }
   ],
   "rank": 27

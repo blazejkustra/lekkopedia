@@ -312159,5 +312159,132 @@
     "text": "Tu Thomas Edison. Nikola, słyszysz mnie?"
    }
   ]
+ },
+ {
+  "id": "BYjavwnDO7A",
+  "title": "Znacie kolędę o karpiu?",
+  "date": "2026-12-23",
+  "duration": 931,
+  "summary": "Odcinek na dzień przed Wigilią: prowadzący słuchają nadesłanego przez widzów coveru swojej kolędy o karpiu i żartują z asystenta AI, którego Włodek używa do wysyłania wiadomości. Rozmawiają też o chińskich samochodach, \"reparacjach\" negocjowanych na eBayu i mailu o polowaniu na zorzę polarną.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Cover kolędy o karpiu",
+    "summary_1_sentence": "Prowadzący oglądają świąteczny cover swojej kolędy o karpiu i czytają maila od jego autorów, Karola i Wiktorii.",
+    "tags": [
+     "kolęda",
+     "karp",
+     "cover",
+     "wigilia",
+     "widzowie"
+    ]
+   },
+   {
+    "start_seconds": 233,
+    "title": "Asystent AI Włodka",
+    "summary_1_sentence": "Włodek testuje asystenta Alfreda, który przez Telegram wysyła wiadomości do Karola, a Karol kpi z automatyzowania prostych czynności.",
+    "tags": [
+     "ai",
+     "alfred",
+     "telegram",
+     "automatyzacja",
+     "vibe coding"
+    ]
+   },
+   {
+    "start_seconds": 472,
+    "title": "Chińskie samochody",
+    "summary_1_sentence": "Punktem wyjścia jest płacz niemieckiego motoinfluencera podczas testu chińskiego SUV-a, po czym prowadzący omawiają ceny, ryzyko zakupu i ranking marek w Polsce.",
+    "tags": [
+     "motoryzacja",
+     "chińskie auta",
+     "li auto",
+     "niemcy",
+     "ranking marek"
+    ]
+   },
+   {
+    "start_seconds": 652,
+    "title": "Reparacje na eBayu",
+    "summary_1_sentence": "Prowadzący oglądają filmik o targowaniu się z Niemcami o rabat w ramach reparacji i zastanawiają się, czy ta historia jest prawdziwa.",
+    "tags": [
+     "reparacje",
+     "niemcy",
+     "ebay",
+     "tiktok",
+     "targowanie"
+    ]
+   },
+   {
+    "start_seconds": 731,
+    "title": "Karpik raz jeszcze",
+    "summary_1_sentence": "Prowadzący ponownie puszczają cover i chwalą umiejętności oraz sprzęt wykonawców.",
+    "tags": [
+     "cover",
+     "muzyka",
+     "karp",
+     "sprzęt audio"
+    ]
+   },
+   {
+    "start_seconds": 783,
+    "title": "Mail o zorzy polarnej",
+    "summary_1_sentence": "Widzka Estera opisuje wieloletnie polowania na zorzę w Norwegii i przekonuje, że jej zobaczenie wymaga sporo szczęścia.",
+    "tags": [
+     "zorza polarna",
+     "norwegia",
+     "mail",
+     "iphone",
+     "samsung"
+    ]
+   },
+   {
+    "start_seconds": 888,
+    "title": "Świąteczne pożegnanie",
+    "summary_1_sentence": "Prowadzący żartują o oglądaniu programu przy wigilijnym stole i zapraszają na odcinek wigilijny.",
+    "tags": [
+     "wigilia",
+     "święta",
+     "życzenia",
+     "pożegnanie"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Włodek Markowicz",
+   "Grzegorz Braun",
+   "Wiktoria",
+   "Karol (autor coveru)",
+   "Wojciech Fibak",
+   "Ola",
+   "Monika",
+   "Tomasz Edison",
+   "Thomas (Autogefühl)",
+   "Zachar",
+   "Bartłomiej",
+   "Estera"
+  ],
+  "running_jokes": [
+   "Włodek zastępuje kolegę asystentem AI o imieniu Alfred",
+   "Automatyzacja domowych drobiazgów, takich jak temperatura w łazience czy ciśnienie w oponie",
+   "Targowanie się z Niemcami o zniżkę \"w ramach reparacji\"",
+   "Wyższość iPhone'a nad Samsungiem przy fotografowaniu zorzy",
+   "\"Lekko astronomiczny\" jako żartobliwa nazwa programu"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 28,
+    "text": "Jesteś mądrzejszy niż sztuczna inteligencja. Bo powstał cover."
+   },
+   {
+    "start_seconds": 233,
+    "text": "Straciłem kolegę dla typa, który vibe koduje sobie stronkę, żeby wiedzieć jaką ma temperaturę w łazience."
+   },
+   {
+    "start_seconds": 677,
+    "text": "Ja mu piszę dawaj puść za 150 w ramach reparacji."
+   }
+  ]
  }
 ]

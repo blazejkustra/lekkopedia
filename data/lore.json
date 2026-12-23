@@ -32,7 +32,7 @@
     },
     "startSeconds": 1149
    },
-   "recentCount": 198,
+   "recentCount": 197,
    "homeRank": 1
   },
   {
@@ -187,7 +187,7 @@
     "startSeconds": 143
    },
    "recentCount": 4,
-   "homeRank": 24
+   "homeRank": 23
   },
   {
    "slug": "prosze-o-film",
@@ -297,7 +297,7 @@
     "startSeconds": 284
    },
    "recentCount": 5,
-   "homeRank": 23
+   "homeRank": 22
   },
   {
    "slug": "zapytaj-lekko-stronniczych",
@@ -549,6 +549,39 @@
    "homeRank": 68
   },
   {
+   "slug": "10-kg-karpia",
+   "name": "10 kg karpia",
+   "aliases": [
+    "10 kilo karpia"
+   ],
+   "kind": "joke",
+   "description": "Powracający zwrot o 10 kg karpia, np. w żarcie, że za cenę książki za 70 zł można kupić 10 kg karpia.",
+   "origin": "nie wiadomo",
+   "tier": 5,
+   "count": 34,
+   "episodeCount": 33,
+   "rank": 16,
+   "first": {
+    "episode": {
+     "videoId": "LHkSgSDjZ_Y",
+     "title": "Koniec ze współdzieleniem kont na Netflixie - Lekko Stronniczy 1923",
+     "number": 1923,
+     "date": "2023-02-15"
+    },
+    "startSeconds": 804
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "BYjavwnDO7A",
+     "title": "Znacie kolędę o karpiu?",
+     "date": "2026-12-23"
+    },
+    "startSeconds": 530
+   },
+   "recentCount": 16,
+   "homeRank": 8
+  },
+  {
    "slug": "porsche-wlodka",
    "name": "Porsche Włodka",
    "aliases": [
@@ -562,7 +595,7 @@
    "tier": 5,
    "count": 111,
    "episodeCount": 32,
-   "rank": 16,
+   "rank": 17,
    "first": {
     "episode": {
      "videoId": "0f4cfKH12hU",
@@ -598,7 +631,7 @@
    "tier": 5,
    "count": 34,
    "episodeCount": 32,
-   "rank": 17,
+   "rank": 18,
    "first": {
     "episode": {
      "videoId": "tmxeXLRg9sg",
@@ -618,40 +651,6 @@
    },
    "recentCount": 13,
    "homeRank": 9
-  },
-  {
-   "slug": "10-kg-karpia",
-   "name": "10 kg karpia",
-   "aliases": [
-    "10 kilo karpia"
-   ],
-   "kind": "joke",
-   "description": "Powracający zwrot o 10 kg karpia, np. w żarcie, że za cenę książki za 70 zł można kupić 10 kg karpia.",
-   "origin": "nie wiadomo",
-   "tier": 5,
-   "count": 33,
-   "episodeCount": 32,
-   "rank": 18,
-   "first": {
-    "episode": {
-     "videoId": "LHkSgSDjZ_Y",
-     "title": "Koniec ze współdzieleniem kont na Netflixie - Lekko Stronniczy 1923",
-     "number": 1923,
-     "date": "2023-02-15"
-    },
-    "startSeconds": 804
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "sB2nZPoyyx4",
-     "title": "Dlaczego nie czytamy książek?",
-     "number": 2710,
-     "date": "2026-10-21"
-    },
-    "startSeconds": 790
-   },
-   "recentCount": 15,
-   "homeRank": 8
   },
   {
    "slug": "bogactwo-czesc-glowna",
@@ -755,7 +754,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 116
+   "homeRank": 115
   },
   {
    "slug": "raczki-jak-z-bursztynu",
@@ -890,7 +889,7 @@
     "startSeconds": 239
    },
    "recentCount": 4,
-   "homeRank": 22
+   "homeRank": 21
   },
   {
    "slug": "maklowicz",
@@ -1029,7 +1028,7 @@
     "startSeconds": 337
    },
    "recentCount": 0,
-   "homeRank": 121
+   "homeRank": 120
   },
   {
    "slug": "fiu-fiu-fiu-ekstra",
@@ -1064,8 +1063,8 @@
     },
     "startSeconds": 256
    },
-   "recentCount": 7,
-   "homeRank": 21
+   "recentCount": 6,
+   "homeRank": 27
   },
   {
    "slug": "zenada-na-maksa",
@@ -1241,7 +1240,7 @@
     "startSeconds": null
    },
    "recentCount": 4,
-   "homeRank": 30
+   "homeRank": 31
   },
   {
    "slug": "ja-tez-nie-wiem-choc-sie-domyslam",
@@ -1275,7 +1274,7 @@
     "startSeconds": null
    },
    "recentCount": 7,
-   "homeRank": 28
+   "homeRank": 29
   },
   {
    "slug": "dzis-sam-jestem-dziadkiem",
@@ -1449,7 +1448,7 @@
     "startSeconds": 128
    },
    "recentCount": 0,
-   "homeRank": 134
+   "homeRank": 133
   },
   {
    "slug": "dawid-mysliwiec",
@@ -1482,7 +1481,7 @@
     "startSeconds": 52
    },
    "recentCount": 0,
-   "homeRank": 112
+   "homeRank": 111
   },
   {
    "slug": "hotel-paradise",
@@ -1616,7 +1615,7 @@
     "startSeconds": 412
    },
    "recentCount": 7,
-   "homeRank": 31
+   "homeRank": 32
   },
   {
    "slug": "fryzura-karola",
@@ -1685,7 +1684,7 @@
     "startSeconds": 227
    },
    "recentCount": 8,
-   "homeRank": 27
+   "homeRank": 28
   },
   {
    "slug": "ach-ten-wlodek",
@@ -1756,7 +1755,7 @@
     "startSeconds": 356
    },
    "recentCount": 8,
-   "homeRank": 29
+   "homeRank": 30
   },
   {
    "slug": "sock-it-to-me",
@@ -2068,7 +2067,7 @@
     "startSeconds": 783
    },
    "recentCount": 0,
-   "homeRank": 138
+   "homeRank": 137
   },
   {
    "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
@@ -2233,7 +2232,7 @@
     "startSeconds": 449
    },
    "recentCount": 1,
-   "homeRank": 118
+   "homeRank": 117
   },
   {
    "slug": "mikrofon-wlodka",
@@ -2267,7 +2266,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 122
+   "homeRank": 121
   },
   {
    "slug": "wiertarka-sasiada",
@@ -2310,6 +2309,41 @@
    "homeRank": 69
   },
   {
+   "slug": "sajonara",
+   "name": "Sajonara",
+   "aliases": [
+    "Sjoara",
+    "Sajonara kocham cię",
+    "Do widzenia, Sajonara"
+   ],
+   "kind": "joke",
+   "description": "Pożegnanie na koniec odcinka, wymawiane z żartobliwą japońską nutą („sayonara”), często łączone z „do widzenia”. W 2026 pojawia się w wersji „Sajonara, kocham cię”.",
+   "origin": "nie wiadomo",
+   "tier": 3,
+   "count": 13,
+   "episodeCount": 12,
+   "rank": 67,
+   "first": {
+    "episode": {
+     "videoId": "PCpCKGzmLos",
+     "title": "Tede w Hejt Parku odpowiedział ostro swojemu słuchaczowi - Lekko Stronniczy 1603",
+     "number": 1603,
+     "date": "2021-11-24"
+    },
+    "startSeconds": 1070
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "BYjavwnDO7A",
+     "title": "Znacie kolędę o karpiu?",
+     "date": "2026-12-23"
+    },
+    "startSeconds": 912
+   },
+   "recentCount": 10,
+   "homeRank": 24
+  },
+  {
    "slug": "koncert-zyczen-w-tv-trwam",
    "name": "Koncert Życzeń w TV Trwam",
    "aliases": [
@@ -2322,7 +2356,7 @@
    "tier": 3,
    "count": 20,
    "episodeCount": 11,
-   "rank": 67,
+   "rank": 68,
    "first": {
     "episode": {
      "videoId": "XchoV02lbuA",
@@ -2356,7 +2390,7 @@
    "tier": 3,
    "count": 17,
    "episodeCount": 11,
-   "rank": 68,
+   "rank": 69,
    "first": {
     "episode": {
      "videoId": "N6tSM_dJX_U",
@@ -2388,7 +2422,7 @@
    "tier": 3,
    "count": 16,
    "episodeCount": 11,
-   "rank": 69,
+   "rank": 70,
    "first": {
     "episode": {
      "videoId": "-UvbzdzU06o",
@@ -2407,7 +2441,7 @@
     "startSeconds": 44
    },
    "recentCount": 0,
-   "homeRank": 139
+   "homeRank": 138
   },
   {
    "slug": "karol-w-indiach",
@@ -2425,7 +2459,7 @@
    "tier": 3,
    "count": 12,
    "episodeCount": 11,
-   "rank": 70,
+   "rank": 71,
    "first": {
     "episode": {
      "videoId": "yUxgz9iWOAE",
@@ -2445,41 +2479,6 @@
    },
    "recentCount": 0,
    "homeRank": 171
-  },
-  {
-   "slug": "sajonara",
-   "name": "Sajonara",
-   "aliases": [
-    "Sjoara",
-    "Sajonara kocham cię",
-    "Do widzenia, Sajonara"
-   ],
-   "kind": "joke",
-   "description": "Pożegnanie na koniec odcinka, wymawiane z żartobliwą japońską nutą („sayonara”), często łączone z „do widzenia”. W 2026 pojawia się w wersji „Sajonara, kocham cię”.",
-   "origin": "nie wiadomo",
-   "tier": 3,
-   "count": 12,
-   "episodeCount": 11,
-   "rank": 71,
-   "first": {
-    "episode": {
-     "videoId": "PCpCKGzmLos",
-     "title": "Tede w Hejt Parku odpowiedział ostro swojemu słuchaczowi - Lekko Stronniczy 1603",
-     "number": 1603,
-     "date": "2021-11-24"
-    },
-    "startSeconds": 1070
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "-koYIsnMOVY",
-     "title": "Płakał",
-     "date": "2026-11-11"
-    },
-    "startSeconds": 817
-   },
-   "recentCount": 9,
-   "homeRank": 32
   },
   {
    "slug": "nie-boj-sie",
@@ -2513,7 +2512,7 @@
     "startSeconds": 382
    },
    "recentCount": 1,
-   "homeRank": 99
+   "homeRank": 98
   },
   {
    "slug": "nie-przerywaj-mi-teraz",
@@ -2823,7 +2822,7 @@
     "startSeconds": 192
    },
    "recentCount": 1,
-   "homeRank": 117
+   "homeRank": 116
   },
   {
    "slug": "loro-piana",
@@ -3428,7 +3427,7 @@
     "startSeconds": 519
    },
    "recentCount": 1,
-   "homeRank": 114
+   "homeRank": 113
   },
   {
    "slug": "montazysta-adam",
@@ -3846,7 +3845,7 @@
     "startSeconds": 236
    },
    "recentCount": 1,
-   "homeRank": 101
+   "homeRank": 100
   },
   {
    "slug": "dawid-podsiadlo-i-radek-kotarski",
@@ -3915,7 +3914,7 @@
     "startSeconds": 66
    },
    "recentCount": 0,
-   "homeRank": 144
+   "homeRank": 143
   },
   {
    "slug": "steam-deck-wlodka",
@@ -3948,7 +3947,7 @@
     "startSeconds": 620
    },
    "recentCount": 0,
-   "homeRank": 128
+   "homeRank": 144
   },
   {
    "slug": "zlatan-i-pewnosc-siebie",
@@ -4155,7 +4154,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 129
+   "homeRank": 128
   },
   {
    "slug": "gala-i-tibia",
@@ -4395,7 +4394,7 @@
     "startSeconds": 5340
    },
    "recentCount": 0,
-   "homeRank": 123
+   "homeRank": 122
   },
   {
    "slug": "wodociagi-kieleckie",
@@ -4868,7 +4867,7 @@
     "startSeconds": 10
    },
    "recentCount": 1,
-   "homeRank": 113
+   "homeRank": 112
   },
   {
    "slug": "nie-moge-uwierzyc-naprawde",
@@ -4966,7 +4965,7 @@
     "startSeconds": 156
    },
    "recentCount": 0,
-   "homeRank": 124
+   "homeRank": 123
   },
   {
    "slug": "radiohead-i-muzyka-dla-inteligentnych",
@@ -5133,8 +5132,8 @@
     },
     "startSeconds": null
    },
-   "recentCount": 2,
-   "homeRank": 97
+   "recentCount": 1,
+   "homeRank": 124
   },
   {
    "slug": "tajne-archiwum-watykanskie",
@@ -5233,7 +5232,7 @@
     "startSeconds": 732
    },
    "recentCount": 2,
-   "homeRank": 98
+   "homeRank": 97
   },
   {
    "slug": "sushi-z-figurskim",
@@ -5336,7 +5335,7 @@
     "startSeconds": 133
    },
    "recentCount": 1,
-   "homeRank": 115
+   "homeRank": 114
   },
   {
    "slug": "daniel-craig-konczy-odcinek",
@@ -5508,7 +5507,7 @@
     "startSeconds": 186
    },
    "recentCount": 1,
-   "homeRank": 135
+   "homeRank": 134
   },
   {
    "slug": "android-rzadzi",
@@ -5576,7 +5575,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 136
+   "homeRank": 135
   },
   {
    "slug": "grzegorz-jankowski",
@@ -5855,7 +5854,7 @@
     "startSeconds": null
    },
    "recentCount": 1,
-   "homeRank": 137
+   "homeRank": 136
   },
   {
    "slug": "remont-nowego-studia",
@@ -6096,7 +6095,7 @@
     "startSeconds": 201
    },
    "recentCount": 1,
-   "homeRank": 140
+   "homeRank": 139
   },
   {
    "slug": "niewymuszone-piekno",
@@ -6475,7 +6474,7 @@
     "startSeconds": 65
    },
    "recentCount": 1,
-   "homeRank": 119
+   "homeRank": 118
   },
   {
    "slug": "marriott",
@@ -6644,7 +6643,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 100
+   "homeRank": 99
   },
   {
    "slug": "lama-krystal",
@@ -6986,7 +6985,7 @@
     "startSeconds": 851
    },
    "recentCount": 1,
-   "homeRank": 120
+   "homeRank": 119
   },
   {
    "slug": "dobrze-czy-niedobrze",
@@ -7223,7 +7222,7 @@
     "startSeconds": 64
    },
    "recentCount": 1,
-   "homeRank": 141
+   "homeRank": 140
   },
   {
    "slug": "ja-tylko-pytam",
@@ -7808,7 +7807,7 @@
     "startSeconds": null
    },
    "recentCount": 1,
-   "homeRank": 142
+   "homeRank": 141
   },
   {
    "slug": "pies-ramen",
@@ -8389,7 +8388,7 @@
     "startSeconds": 725
    },
    "recentCount": 1,
-   "homeRank": 143
+   "homeRank": 142
   },
   {
    "slug": "wodka-lekiem-na-wszystko",
@@ -9412,7 +9411,7 @@
     "startSeconds": 666
    },
    "recentCount": 2,
-   "homeRank": 102
+   "homeRank": 101
   },
   {
    "slug": "alfunia",
@@ -9444,7 +9443,7 @@
     "startSeconds": 459
    },
    "recentCount": 1,
-   "homeRank": 130
+   "homeRank": 129
   },
   {
    "slug": "alleluja-i-do-przodu",
@@ -9511,7 +9510,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 103
+   "homeRank": 102
   },
   {
    "slug": "czapka-z-folii-aluminiowej",
@@ -9685,7 +9684,7 @@
     "startSeconds": 578
    },
    "recentCount": 2,
-   "homeRank": 104
+   "homeRank": 103
   },
   {
    "slug": "dwa-klocki",
@@ -9957,7 +9956,7 @@
     "startSeconds": 244
    },
    "recentCount": 2,
-   "homeRank": 105
+   "homeRank": 104
   },
   {
    "slug": "idz-sie-wyspowiadaj",
@@ -10367,7 +10366,7 @@
     "startSeconds": 237
    },
    "recentCount": 1,
-   "homeRank": 131
+   "homeRank": 130
   },
   {
    "slug": "moneyball",
@@ -10399,7 +10398,7 @@
     "startSeconds": 217
    },
    "recentCount": 1,
-   "homeRank": 132
+   "homeRank": 131
   },
   {
    "slug": "nie-daj-owsiakowi",
@@ -10949,7 +10948,7 @@
     "startSeconds": 501
    },
    "recentCount": 2,
-   "homeRank": 106
+   "homeRank": 105
   },
   {
    "slug": "prowokacja-gliwicka",
@@ -11190,7 +11189,7 @@
     "startSeconds": 34
    },
    "recentCount": 2,
-   "homeRank": 107
+   "homeRank": 106
   },
   {
    "slug": "szwagier",
@@ -11326,7 +11325,7 @@
     "startSeconds": 469
    },
    "recentCount": 1,
-   "homeRank": 133
+   "homeRank": 132
   },
   {
    "slug": "troszeczke-wolniej",
@@ -11494,7 +11493,7 @@
     "startSeconds": 302
    },
    "recentCount": 2,
-   "homeRank": 108
+   "homeRank": 107
   },
   {
    "slug": "wielblady",
@@ -11563,7 +11562,7 @@
     "startSeconds": 270
    },
    "recentCount": 2,
-   "homeRank": 109
+   "homeRank": 108
   },
   {
    "slug": "wybralem-przemoc",
@@ -11596,7 +11595,7 @@
     "startSeconds": 802
    },
    "recentCount": 2,
-   "homeRank": 110
+   "homeRank": 109
   },
   {
    "slug": "zdarta-plyta-legalnie",
@@ -11698,7 +11697,7 @@
     "startSeconds": 109
    },
    "recentCount": 2,
-   "homeRank": 111
+   "homeRank": 110
   },
   {
    "slug": "zrzutka-na-wykupienie-wlodka",
@@ -55297,6 +55296,404 @@
    "text": "Kampery i pan Andrzej"
   },
   {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "LHkSgSDjZ_Y",
+   "episode": {
+    "videoId": "LHkSgSDjZ_Y",
+    "title": "Koniec ze współdzieleniem kont na Netflixie - Lekko Stronniczy 1923",
+    "number": 1923,
+    "date": "2023-02-15"
+   },
+   "date": "2023-02-15",
+   "startSeconds": 804,
+   "text": "To czemu Netflix kosztuje 60 zł w sumie nie wiem 60 zł mogłam kupić za to 10 kg karpia właśnie o to chodzi bo teraz Wracając na chwilę do netflixa Ja nie mam problemu z tym że Netflix chce walczyć ze współdzieleniem kont tak naprawdę nie mam zrobią wersję FMX od 40 a wersję pojedyncze za 25 nie chcemy nie kosztuje 60 Bo każda z tych pozostałych"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "Ain1wmTqlv4",
+   "episode": {
+    "videoId": "Ain1wmTqlv4",
+    "title": "Kto ma rację?",
+    "date": "2024-02-07"
+   },
+   "date": "2024-02-07",
+   "startSeconds": 255,
+   "text": "to 10 Kil karpia niektórzy robią rzeczy brzydkie niektórzy robią rzeczy ładne Absolutnie masz rację ale zarobienie rzeczy brzydkich bierze cię ochroniarz za fraki i wyrzuca od razu z klubu ale to jest w wielu miejscach w Polsce chyba tak to chyba jeździ impreza chyba tak No i znajomy nie żartuję i znajomy mówił że"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "dxhtMC7vQ5I",
+   "episode": {
+    "videoId": "dxhtMC7vQ5I",
+    "title": "Fagata 'Bandycka Jazda' i Medusa 'Faraon: ANALIZA KRYTYCZNA",
+    "date": "2024-03-06"
+   },
+   "date": "2024-03-06",
+   "startSeconds": 215,
+   "text": "ziomek to jest ponad kafla kupić za to 10 Kil karpia to jest kurczę dobry pomysł bo okej ten pan wpadł Tak okej ten pan robił nielegalną rzecz jest jakiś twój znajomy tak zaczy to jest dziadek mojego k to jest ten ci wysłał to zdjęcie on mi wysłał bo żeby zapytał czy chce coś bo"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "tQwY_XKpEwM",
+   "episode": {
+    "videoId": "tQwY_XKpEwM",
+    "title": "Jesteśmy parą",
+    "date": "2024-04-03"
+   },
+   "date": "2024-04-03",
+   "startSeconds": 147,
+   "text": "kosztuje to o czym pisał pan Stanisław brak nowej Rady Miasta uniemożliwia urealnienie naszych cen do postępującej inflacji o co chodzi Chodzi o to że ustawa w ciąż obowiązująca jest sprzed 22 lat Ona mówi że maksymalną stawką za kilometr jest 3 zł mam kupić za to 10 Kil karpia No i mówią że trzeba to urealnić przystosować do obecnych"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "wpIo2I60rNY",
+   "episode": {
+    "videoId": "wpIo2I60rNY",
+    "title": "Zakaz sprzedaży alkoholu na stacjach benzynowych",
+    "date": "2024-04-25"
+   },
+   "date": "2024-04-25",
+   "startSeconds": 489,
+   "text": "developing Mazda to jest błąd cx30 Ja już wam mówię Ferrari purosangue kosztuje 18 miliona Ferrari mog kupić za to 10 Kil karpia już mówię kochani kupujcie Ferrari purosangue Mazda CX Idźmy wyżej cx50 Zaszalej co X3 będziemy kupować Crazy kosztuje 93000"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "NGlgYRHIHUA",
+   "episode": {
+    "videoId": "NGlgYRHIHUA",
+    "title": "Górale idą na wojnę z Uberem",
+    "date": "2025-02-11"
+   },
+   "date": "2025-02-11",
+   "startSeconds": 147,
+   "text": "do Zakopanego Uber bierze 150 180 zł w apce okej no ale taksówki brali Czy biorą dalej 300 mogłam kupić za to 10 Kil karpia w każdym razie górale górale zakopiańscy robią to co robili zawsze czyli po prostu biorą ciupagę i idą ale to górale czy taksówkarze czy taksówkarze górale taksówkarze gurale"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "wz8hw1B5VGQ",
+   "episode": {
+    "videoId": "wz8hw1B5VGQ",
+    "title": "Kamil Scheicht, Damianero, Pies Pająk i stary YouTube",
+    "date": "2025-03-14"
+   },
+   "date": "2025-03-14",
+   "startSeconds": 104,
+   "text": "Faktycznie tani nowy elektryczny samochód zarówno wartość pięciu kebabów miesięcznie ale są trzy haczyki po co takie rzeczy gadasz w Niemczech kosztuje możesz jakoś wrac 39 EUR miesięcznie mogłam kupić za to 10 Kil karpia to mało nawet jak tak skromny samochód ale warto pamiętać k Tak wygląda w środku kur to nie ma wyświetlacza a tu jest musis mieć"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "cKb741_NxxU",
+   "episode": {
+    "videoId": "cKb741_NxxU",
+    "title": "Nowości AI w 2025 roku: VEO 2, Apple i OpenAI, oraz Apple w Chinach",
+    "date": "2025-05-27"
+   },
+   "date": "2025-05-27",
+   "startSeconds": 981,
+   "text": "stary, to jest to jest najmądrzejsza myś jaką dzisiaj. To jest mniej niż 10 rocznego budżetu, jaki Apple przeznaczało na szkolenie inżynierów w Chinach. Mogam kupić za to 10 kg karpia, ale nie zdążymy tego dzisiaj zrobić. Powiedzmy, musimy zamkniemy całe AI w tym odcinku. To jest fajnie, bo to się w Ale to nie"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "8zCmoIniolc",
+   "episode": {
+    "videoId": "8zCmoIniolc",
+    "title": "Potrzebowaliśmy szczerej rozmowy",
+    "date": "2025-06-11"
+   },
+   "date": "2025-06-11",
+   "startSeconds": 532,
+   "text": "możesz teraz. O, pokaż aktualne menu karczmy. Jest karczą nawet na pewno rybki, jakiś pstrąk smażone 45, wędzon 28. Mogam kupić za to 10 kg karpia. Tylko to jest za 100 g chyba, nie? Czy za 200 g? Za 200 g. Nie, cała ryba chyba. Nie myślę, że się podaje za, bo przecież pstrągi są różne. To p strągi pstrągi mają 300 g, to bym płacił 120. Nie no, ale pstrągi są różne. Możesz"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "zCRY3xJweSg",
+   "episode": {
+    "videoId": "zCRY3xJweSg",
+    "title": "Ceny w PRL: Fiat 126p vs Polonez",
+    "date": "2025-06-24"
+   },
+   "date": "2025-06-24",
+   "startSeconds": 383,
+   "text": "000. Maszati. Mogam kupić za to 10 kg karpia. Średnie wynagrodzenie to przypominam 5327 w 79 roku, co oznacza, że przez prawie 12 lat odkładając całą pensję, można było sobie, stary, kupić polonezę. Stary, 12 lat jakbyś odkładał całą swoją średnią pensję, mogłbyś se kupić, przypominam, poldolot."
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "-0dIGslFMGk",
+   "episode": {
+    "videoId": "-0dIGslFMGk",
+    "title": "Czy czeka nas podwyżka cen biletów lotniczych?",
+    "date": "2025-09-03"
+   },
+   "date": "2025-09-03",
+   "startSeconds": 430,
+   "text": "drogo. No ale jakąż to wartość ma dla mnie, więc by >> Ale to by nie poszło za drogo, bo jest dużo kartek z podpisem Marcina Dańca. >> Nie aż ty. Ale No dobra, dobra. Stał stał i podpisywał ich dużo. Dobra podpisc. O no 11 zł. Jak 11 zł >> mogam kupić za to 10 kg karpia."
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "4TdiZlvqcKw",
+   "episode": {
+    "videoId": "4TdiZlvqcKw",
+    "title": "Okrągła ziemia to bubel, a my będziemy robić przerwy w programie",
+    "date": "2025-09-10"
+   },
+   "date": "2025-09-10",
+   "startSeconds": 652,
+   "text": ">> 17 zł dziennie. >> Mogam kupić za to 10 kg karpia? No to myślałem, że mniej szczerze. Ale czy za 17 zł będziesz planował swoje włączanie i włączanie transformatorów? >> Musiałbym codziennie rano włączać apkę i mówić to teraz sell buyś powiedział, że można zrobić automatyzację do tego, tylko że koszt zrobienia takiej automatyzacji przewyższa zyski. >> Nie no i dobra przenieśmy się do świata"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "jee_azuG07w",
+   "episode": {
+    "videoId": "jee_azuG07w",
+    "title": "Nasza wspólna starość",
+    "date": "2025-09-17"
+   },
+   "date": "2025-09-17",
+   "startSeconds": 512,
+   "text": ">> 150 zł za to nie kupisz za to nie kupisz gumek do Airpodsów >> mogć za to 10 kg karpia >> drodzy moi mili mili mo tutaj nie zajeżdżeliśmy za bardzo w tym roku, w tym tygodniu właściwie do >> ja dodałem mail >> braw duże braw >> o kurka wodna To jest długi dobry mail. Czytałeś go? Czy musiałeś go czytać, bo ty go dodałeś? Paweł pisze tak. >> Czytałeś to czy nie? >> Nie czytałem."
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "eHR9wV9BA6U",
+   "episode": {
+    "videoId": "eHR9wV9BA6U",
+    "title": "Najpotężniejszy mandat za przekroczenie prędkości ",
+    "date": "2025-09-19"
+   },
+   "date": "2025-09-19",
+   "startSeconds": 413,
+   "text": ">> No znaczy ja myślę, że to nie jest zły pomysł, ale 290 000 doarów >> mogć za to 10 kg karpia >> co najmniej 200. >> Znaczy spoko, ale z górnym limitem. >> Ale ludzie, >> no to spoko, ale z górnym limitem. Tak. >> Ludzie, ludzie, >> ludzie. Ale to musiałbym zobaczyć jaki to jest procent jego przychodu. No bo jak on ma D 2 miliardy prawdopodobnie"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "NPGEduJflvw",
+   "episode": {
+    "videoId": "NPGEduJflvw",
+    "title": "Wielki test słuchawek planarnych",
+    "date": "2025-10-29"
+   },
+   "date": "2025-10-29",
+   "startSeconds": 313,
+   "text": "robią takie projekty czy firmy które chcą takie myszki robić ale później sobie życzą za to 1000 zł proszę państwa 1000 zł za myszkę >> mogę kupić za to 10 kg karpia >> a ktoś robi biznes, kochani I na czymś, na czym myśleliście, że nie można zrobić biznesu. Zrobili kamerę, która się nazywa rock camera, która szczyci się tym, że kiedyś to było, teraz to nie ma. >> Okej?"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "lk-DckXE-8Y",
+   "episode": {
+    "videoId": "lk-DckXE-8Y",
+    "title": "Wybieramy sofę do salonu Włodka",
+    "date": "2025-11-19"
+   },
+   "date": "2025-11-19",
+   "startSeconds": 859,
+   "text": "Karol jak ten kot. >> O a tu gość wygląda jak ja. No nie >> totalnie >> wygląda jak ja >> ciemne włosy dłuższe. >> To to już jest Maxfis. To ta mi się podobała. Stary, w Maxfle są sofy, które kosztują 60 000 zł. >> Mogam kupić za to 10 kg karpian. To o i tu już jesteśmy w sklepie, który mi się najbardziej spodobał się nazywa Vieri Diani. Nie wygląda jakoś przebojow słabo"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "BOVi2O419LQ",
+   "episode": {
+    "videoId": "BOVi2O419LQ",
+    "title": "Nie uwierzycie co kupił Włodek...",
+    "date": "2025-12-19"
+   },
+   "date": "2025-12-19",
+   "startSeconds": 117,
+   "text": "Sound Garden, Per Jem i tak dalej. >> A ile płyt mniej więcej? >> Powiedzmy tak, za 20 płyt, bo c stówy, stary, to jest mniej więcej tak po 20 za płyt. >> No to jest dużo taniej niż one kosztowały. >> No właśnie, ale jednak po tylu latach >> mogić za to 10 kg karpia. >> No i co? I twoje pytanie jest czy >> moje pytanie jest bardziej do widzów, nie do ciebie. Czy >> no to zajebiście >> Czy wy to je"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "Iwdp6oXnTxY",
+   "episode": {
+    "videoId": "Iwdp6oXnTxY",
+    "title": "Ostatni odcinek przed fajerwerkami",
+    "date": "2025-12-31"
+   },
+   "date": "2025-12-31",
+   "startSeconds": 9,
+   "text": "Dzień dobry państwu. Witamy bardzo serdecznie. >> Witam was gospodarze. >> Wiesz co jest najgorsze teraz? Jak to będzie audio gorsze. >> Kochani dajcie znać, bo w poniedziałkowym i wtorkowym odcinku użyliśmy nowego mikrofonu. >> Nowego mikrofonu >> 10 koła >> z 10000 zł. >> Mogam kupić za to 10 kil karpia. Tak, >> teraz wróciliśmy z powrotem do tego, czy >> po prostu wróciliśmy. Dokładnie. Ziomek "
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "5AbuNsiQ6bg",
+   "episode": {
+    "videoId": "5AbuNsiQ6bg",
+    "title": "POV: wracasz z Turcji",
+    "date": "2026-01-14"
+   },
+   "date": "2026-01-14",
+   "startSeconds": 572,
+   "text": "zastanawiać. Opowiada Ewa: \"W końcu zdecydowała, że polecą we dwie do Turcji i powiększą sobie piersi. Koszt zabiegu razem z lotami w obie strony w sierpniu 24 roku wyniósł 17000 zł. >> Mog kupić za to 10 kg karpia? >> To jest tanio, bo to było w Turcji. Przypominam, >> to są tanie rzeczy. Pan Goć w ogóle dużo mądrych rzeczy mówi, bo on też rozprawia się z niektórymi mitami. Mówi na przykład, że b"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "RhBFm46if8I",
+   "episode": {
+    "videoId": "RhBFm46if8I",
+    "title": "Co dawać jako prezent z okazji narodzin",
+    "date": "2026-02-04"
+   },
+   "date": "2026-02-04",
+   "startSeconds": 176,
+   "text": "która jest po prostu z plastiku, ale te premium peruki, te, które też zakładają aktorzy na planach, jak są w jakiejś roli, te, które mają aktorzy w teatrze i też ludzie, którzy po prostu chcą się wystylizować inaczej, to są peruki z prawdziwych ludzkich włosów. >> No jasne. >> No i to jest bardzo droga sprawa. I perłuki z naturalnych włosów na Wilanowie, stary, za 800 000 zł. >> Mogam kupić za to "
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "Ac63lnwKY2U",
+   "episode": {
+    "videoId": "Ac63lnwKY2U",
+    "title": "Jest afera na Igrzyskach Olimpijskich",
+    "date": "2026-02-17"
+   },
+   "date": "2026-02-17",
+   "startSeconds": 776,
+   "text": ">> przecież jest drugie tyle jeszcze >> mówię o nas my przeżyjmy drugie tyle kz >> wcześniej umrzymy >> do tego czasu świat się zawali >> a do tego się No dobra no >> dobra to 40 lat 2 i5 miliona stary dostajesz jeszcze do 80 jak dożyjesz >> 2,5 miliona stary to wiesz ile wtedy będzie warte 28 zł >> 140 latek >> mog kupić za to 10 kg karpia"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "H8SeMA7CWYA",
+   "episode": {
+    "videoId": "H8SeMA7CWYA",
+    "title": "Ile pijemy złotego wywaru z chmielu?",
+    "date": "2026-02-20"
+   },
+   "date": "2026-02-20",
+   "startSeconds": 876,
+   "text": "tym\". Ścinałam włosy na sprzedaż jakieś 12 lat temu i za długość 50 cm dostałam zawrotne 600 zł. Mogłam sobie kupić za to >> 10 kg karpia. >> Więc liczby podane w tym artykule w ogóle mnie nie dziwią. Ale i to jest istotne w tym mailu. To był pierwszy i ostatni raz, kiedy je sprzedałam. Od tamtej pory ścina m je średnio co trzy lata i oddaję na fundację Rock and Roll by mogły stać się perłukami i "
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "7xwmXs-aLZw",
+   "episode": {
+    "videoId": "7xwmXs-aLZw",
+    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
+    "date": "2026-03-04"
+   },
+   "date": "2026-03-04",
+   "startSeconds": 177,
+   "text": "charakterystyczny zdrowy smak. >> Teraz tak. Smoothie kosztowało 36. Owsianka kosztowała 45 zł. 12 minut lampy ledowej kosztowała 80 zł. >> Mogam kupić za to 10 kg karpia. >> Na urodziny cię zabiorę. Pó. >> A co mi daje ta lampa jeszcze raz? >> No twoja skóra będzie. Twoja skóra ci za to podziękuję. >> Będzie nie będzie. >> Twoja skóra ci za to sam jak wcześniej >> 160 zł i wzięliśmy tylko tyle, b"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "nmkETUN-vlQ",
+   "episode": {
+    "videoId": "nmkETUN-vlQ",
+    "title": "Jeden prosty trick aby osiągnąć sukces",
+    "date": "2026-04-15"
+   },
+   "date": "2026-04-15",
+   "startSeconds": 261,
+   "text": ">> niepowszechnie wdrażany, że no po prostu marże na tych alkoholach są przeogromne. Podejrzewam, oni te przy wina kupują butelkę za za 60 zł, sprzedają po 250. >> Mogam kupić za to 10 kg karpia? >> Być może jest tak, że na tych alkoholach się właśnie największy hajs czepie. >> Nie tak duży hajs jak na wodzie. Je ktoś sprzedaje kuźwa butelkę cisowianki za 15 zł. 03. A w ogóle jeszcze nie"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "1Vgwe_lgcgY",
+   "episode": {
+    "videoId": "1Vgwe_lgcgY",
+    "title": "To nie są tanie rzeczy",
+    "date": "2026-04-29"
+   },
+   "date": "2026-04-29",
+   "startSeconds": 308,
+   "text": "koncert, nawet takiej torebki małej, że jest absolutny zakaz kategoryczny żadnego bagażu. Ja na przykład, nie wiem, w zeszłym roku na Kendriku tak miałem, na czymś jeszcze się tak zdarzyło, że po prostu było napisane żadnego bagażu. >> I co się wtedy robi z tym bagażem? Coś >> to jest depozyt chyba 50 zł za sztukę. Nie >> mogam kupić za to 10 kg karpia. >> No ale coś mogę mieć w w kieszeni kurtki."
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "-Q9Dz9-sfl8",
+   "episode": {
+    "videoId": "-Q9Dz9-sfl8",
+    "title": "Złodziej kremu czekoladowego grasuje po powiecie ełckim",
+    "date": "2026-05-06"
+   },
+   "date": "2026-05-06",
+   "startSeconds": 737,
+   "text": ">> ale łączna wartość skadzionego towaru została oszacowana na 883 zł. >> Mogam kupić za to 10 kg karpia. >> Podczas ucieczki część łupu została zniszczona. Kilka słoików wypadło sprawce i się rozbiło. Pozostałe udało się odzyskać. 26. Może włożył do jakiejś torby czy coś. >> No na pewno nie miał. Tak."
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "nsIuB4rG-2c",
+   "episode": {
+    "videoId": "nsIuB4rG-2c",
+    "title": "Olga Tokarczuk o AI",
+    "date": "2026-05-26"
+   },
+   "date": "2026-05-26",
+   "startSeconds": 51,
+   "text": "nagrywamy nie jest potwierdzone, ale jest na to >> duża szansa. No nie jest na to tylko 90 milionów euro rocznie dowodów. >> Mogam kupić za to 10 kg karpia, >> co najmniej 200."
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "bPUEm3vimYY",
+   "episode": {
+    "videoId": "bPUEm3vimYY",
+    "title": "To jest naprawdę solidny szczupak",
+    "date": "2026-05-27"
+   },
+   "date": "2026-05-27",
+   "startSeconds": 538,
+   "text": "rezerwować. >> Od 1600 zł >> mogć za to 10 kg karpia. >> W kontrowersyjnym dodajmy kompleksie, który znajduje się tuż nad polskim morzem, 1100 pokoi docelowo ma oferować. Pan Tadeusz Gołębiewski, który już zmarł w trakcie w ogóle prac [parsknięcie] nad tym hotelem, zadłużył się, zastawił, przerosło go trochę, ewidentnie"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "sZTQ_WrW0Ig",
+   "episode": {
+    "videoId": "sZTQ_WrW0Ig",
+    "title": "Parada Smoków w Krakowie: kto do tego dopuścił?",
+    "date": "2026-06-17"
+   },
+   "date": "2026-06-17",
+   "startSeconds": 630,
+   "text": "finałowe, nie? Przynajmniej, a możesz mieć te aż siedem, więc wiesz, stary, sprzedajesz dużo więcej biletów i to jest idealny segway. Wiesz ile kosztowały bilety najtańsze, że siedzisz kilometr 8000 doarów. >> Mog kupić za to 10 kg karpia. najtańszy >> to dlatego, że Madison Square Garden 15000 miejsc i mieszkasz w Nowym Jorku,"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "e1SwRT-VXl4",
+   "episode": {
+    "videoId": "e1SwRT-VXl4",
+    "title": "Ile kosztuje chleb w Warszawie",
+    "date": "2026-06-19"
+   },
+   "date": "2026-06-19",
+   "startSeconds": 362,
+   "text": ">> Ile? Ile? >> 34. 35 zł. >> Mogam kupić za to 10 kg karpia. >> Ja mówię o tym tylko dlatego, bo cukiernia słodkiej słony jest tą cukiernią, która zawsze jest brana przez pudelka co roku. Czy jak jest tłusty czwartek, czy jak są jagodzianki, to zawsze to jest artykuł o słodki słony, że tam są. A prawda jest taka, że to nie jest miejsce w Polsce, gdzie są najdroższe pączki czy gdzie są najdroższe "
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "QAxGOCWQyfQ",
+   "episode": {
+    "videoId": "QAxGOCWQyfQ",
+    "title": "Jak Włodek spędził wakacje?",
+    "date": "2026-09-02"
+   },
+   "date": "2026-09-02",
+   "startSeconds": 238,
+   "text": "zrozumiem o co chodzi. >> A tam Karol, nie przejmuj się. No już skumałem, ja już skumałem jakie są zasady tego. Nie, nie jest mł być bardzo trudne. >> Fajnie, fajnie było. Trochę gorąco. To jest bardziej taki piknik rodzinny. >> Piknikowy nast. >> A ile kosztuje bilet nau coś takiego? >> Pewnie niez >> najtańsze. Najtańsze [odchrząknięcie] z około 20 do$larów niedużo. Trochę lepsze 100$ lar. Najle"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "sB2nZPoyyx4",
+   "episode": {
+    "videoId": "sB2nZPoyyx4",
+    "title": "Dlaczego nie czytamy książek?",
+    "number": 2710,
+    "date": "2026-10-21"
+   },
+   "date": "2026-10-21",
+   "startSeconds": 790,
+   "text": "wydaje w twardej oprawie. >> Dlaczego? >> Żeby książka kosztowała 70 zł. To ja wiem. >> Mogam kupić za to 10 kg karpia, >> ale to w ogóle nie jest ukonstru czytelnika. Super. Są takie normalne książki. No wkładasz. >> A to trzeba kupować? Przecież to w bibliotekach jest pewnie >> kupować. To rzad wypożyczać najpierw prędzej. A poza tym wchodzisz na Allegro, kupujesz se mnóstwo książek po 5 zł w og"
+  },
+  {
+   "entrySlug": "10-kg-karpia",
+   "videoId": "BYjavwnDO7A",
+   "episode": {
+    "videoId": "BYjavwnDO7A",
+    "title": "Znacie kolędę o karpiu?",
+    "date": "2026-12-23"
+   },
+   "date": "2026-12-23",
+   "startSeconds": 530,
+   "text": "Kolonii, która w najbliższym czasie ma ograniczyć działalność. Ale w ogóle wszyscy się strasznie jarają tym. Tym? Tym, tak. Ty znasz to? Tak, że że to jest już level wyższy niż Ale to jest drogie, tak? To jest jakieś takie drogie? 200 albo 300 tysięcy kosztuje. >> Wolałbym kupić za to 10 kilo karpia. >> Kończy się pewna epoka aut, którymi jedziemy, to może być jeden z najlepszych samochodów, jakie"
+  },
+  {
    "entrySlug": "porsche-wlodka",
    "videoId": "0f4cfKH12hU",
    "episode": {
@@ -56081,392 +56478,6 @@
    "date": "2026-12-02",
    "startSeconds": 0,
    "text": "Niespodziankę mam dla ciebie. >> Tak. >> Mhm. >> I dla ciebie Olu też. >> Specjalnie trzymałem ten ten temat akurat do dziś. Ja myślę, że Ola jak to zobaczy to powie: \"To jest niemożliwe.\" Lecisz aniołku, dawaj."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "LHkSgSDjZ_Y",
-   "episode": {
-    "videoId": "LHkSgSDjZ_Y",
-    "title": "Koniec ze współdzieleniem kont na Netflixie - Lekko Stronniczy 1923",
-    "number": 1923,
-    "date": "2023-02-15"
-   },
-   "date": "2023-02-15",
-   "startSeconds": 804,
-   "text": "To czemu Netflix kosztuje 60 zł w sumie nie wiem 60 zł mogłam kupić za to 10 kg karpia właśnie o to chodzi bo teraz Wracając na chwilę do netflixa Ja nie mam problemu z tym że Netflix chce walczyć ze współdzieleniem kont tak naprawdę nie mam zrobią wersję FMX od 40 a wersję pojedyncze za 25 nie chcemy nie kosztuje 60 Bo każda z tych pozostałych"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "Ain1wmTqlv4",
-   "episode": {
-    "videoId": "Ain1wmTqlv4",
-    "title": "Kto ma rację?",
-    "date": "2024-02-07"
-   },
-   "date": "2024-02-07",
-   "startSeconds": 255,
-   "text": "to 10 Kil karpia niektórzy robią rzeczy brzydkie niektórzy robią rzeczy ładne Absolutnie masz rację ale zarobienie rzeczy brzydkich bierze cię ochroniarz za fraki i wyrzuca od razu z klubu ale to jest w wielu miejscach w Polsce chyba tak to chyba jeździ impreza chyba tak No i znajomy nie żartuję i znajomy mówił że"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "dxhtMC7vQ5I",
-   "episode": {
-    "videoId": "dxhtMC7vQ5I",
-    "title": "Fagata 'Bandycka Jazda' i Medusa 'Faraon: ANALIZA KRYTYCZNA",
-    "date": "2024-03-06"
-   },
-   "date": "2024-03-06",
-   "startSeconds": 215,
-   "text": "ziomek to jest ponad kafla kupić za to 10 Kil karpia to jest kurczę dobry pomysł bo okej ten pan wpadł Tak okej ten pan robił nielegalną rzecz jest jakiś twój znajomy tak zaczy to jest dziadek mojego k to jest ten ci wysłał to zdjęcie on mi wysłał bo żeby zapytał czy chce coś bo"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "tQwY_XKpEwM",
-   "episode": {
-    "videoId": "tQwY_XKpEwM",
-    "title": "Jesteśmy parą",
-    "date": "2024-04-03"
-   },
-   "date": "2024-04-03",
-   "startSeconds": 147,
-   "text": "kosztuje to o czym pisał pan Stanisław brak nowej Rady Miasta uniemożliwia urealnienie naszych cen do postępującej inflacji o co chodzi Chodzi o to że ustawa w ciąż obowiązująca jest sprzed 22 lat Ona mówi że maksymalną stawką za kilometr jest 3 zł mam kupić za to 10 Kil karpia No i mówią że trzeba to urealnić przystosować do obecnych"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "wpIo2I60rNY",
-   "episode": {
-    "videoId": "wpIo2I60rNY",
-    "title": "Zakaz sprzedaży alkoholu na stacjach benzynowych",
-    "date": "2024-04-25"
-   },
-   "date": "2024-04-25",
-   "startSeconds": 489,
-   "text": "developing Mazda to jest błąd cx30 Ja już wam mówię Ferrari purosangue kosztuje 18 miliona Ferrari mog kupić za to 10 Kil karpia już mówię kochani kupujcie Ferrari purosangue Mazda CX Idźmy wyżej cx50 Zaszalej co X3 będziemy kupować Crazy kosztuje 93000"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "NGlgYRHIHUA",
-   "episode": {
-    "videoId": "NGlgYRHIHUA",
-    "title": "Górale idą na wojnę z Uberem",
-    "date": "2025-02-11"
-   },
-   "date": "2025-02-11",
-   "startSeconds": 147,
-   "text": "do Zakopanego Uber bierze 150 180 zł w apce okej no ale taksówki brali Czy biorą dalej 300 mogłam kupić za to 10 Kil karpia w każdym razie górale górale zakopiańscy robią to co robili zawsze czyli po prostu biorą ciupagę i idą ale to górale czy taksówkarze czy taksówkarze górale taksówkarze gurale"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "wz8hw1B5VGQ",
-   "episode": {
-    "videoId": "wz8hw1B5VGQ",
-    "title": "Kamil Scheicht, Damianero, Pies Pająk i stary YouTube",
-    "date": "2025-03-14"
-   },
-   "date": "2025-03-14",
-   "startSeconds": 104,
-   "text": "Faktycznie tani nowy elektryczny samochód zarówno wartość pięciu kebabów miesięcznie ale są trzy haczyki po co takie rzeczy gadasz w Niemczech kosztuje możesz jakoś wrac 39 EUR miesięcznie mogłam kupić za to 10 Kil karpia to mało nawet jak tak skromny samochód ale warto pamiętać k Tak wygląda w środku kur to nie ma wyświetlacza a tu jest musis mieć"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "cKb741_NxxU",
-   "episode": {
-    "videoId": "cKb741_NxxU",
-    "title": "Nowości AI w 2025 roku: VEO 2, Apple i OpenAI, oraz Apple w Chinach",
-    "date": "2025-05-27"
-   },
-   "date": "2025-05-27",
-   "startSeconds": 981,
-   "text": "stary, to jest to jest najmądrzejsza myś jaką dzisiaj. To jest mniej niż 10 rocznego budżetu, jaki Apple przeznaczało na szkolenie inżynierów w Chinach. Mogam kupić za to 10 kg karpia, ale nie zdążymy tego dzisiaj zrobić. Powiedzmy, musimy zamkniemy całe AI w tym odcinku. To jest fajnie, bo to się w Ale to nie"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "8zCmoIniolc",
-   "episode": {
-    "videoId": "8zCmoIniolc",
-    "title": "Potrzebowaliśmy szczerej rozmowy",
-    "date": "2025-06-11"
-   },
-   "date": "2025-06-11",
-   "startSeconds": 532,
-   "text": "możesz teraz. O, pokaż aktualne menu karczmy. Jest karczą nawet na pewno rybki, jakiś pstrąk smażone 45, wędzon 28. Mogam kupić za to 10 kg karpia. Tylko to jest za 100 g chyba, nie? Czy za 200 g? Za 200 g. Nie, cała ryba chyba. Nie myślę, że się podaje za, bo przecież pstrągi są różne. To p strągi pstrągi mają 300 g, to bym płacił 120. Nie no, ale pstrągi są różne. Możesz"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "zCRY3xJweSg",
-   "episode": {
-    "videoId": "zCRY3xJweSg",
-    "title": "Ceny w PRL: Fiat 126p vs Polonez",
-    "date": "2025-06-24"
-   },
-   "date": "2025-06-24",
-   "startSeconds": 383,
-   "text": "000. Maszati. Mogam kupić za to 10 kg karpia. Średnie wynagrodzenie to przypominam 5327 w 79 roku, co oznacza, że przez prawie 12 lat odkładając całą pensję, można było sobie, stary, kupić polonezę. Stary, 12 lat jakbyś odkładał całą swoją średnią pensję, mogłbyś se kupić, przypominam, poldolot."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "-0dIGslFMGk",
-   "episode": {
-    "videoId": "-0dIGslFMGk",
-    "title": "Czy czeka nas podwyżka cen biletów lotniczych?",
-    "date": "2025-09-03"
-   },
-   "date": "2025-09-03",
-   "startSeconds": 430,
-   "text": "drogo. No ale jakąż to wartość ma dla mnie, więc by >> Ale to by nie poszło za drogo, bo jest dużo kartek z podpisem Marcina Dańca. >> Nie aż ty. Ale No dobra, dobra. Stał stał i podpisywał ich dużo. Dobra podpisc. O no 11 zł. Jak 11 zł >> mogam kupić za to 10 kg karpia."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "4TdiZlvqcKw",
-   "episode": {
-    "videoId": "4TdiZlvqcKw",
-    "title": "Okrągła ziemia to bubel, a my będziemy robić przerwy w programie",
-    "date": "2025-09-10"
-   },
-   "date": "2025-09-10",
-   "startSeconds": 652,
-   "text": ">> 17 zł dziennie. >> Mogam kupić za to 10 kg karpia? No to myślałem, że mniej szczerze. Ale czy za 17 zł będziesz planował swoje włączanie i włączanie transformatorów? >> Musiałbym codziennie rano włączać apkę i mówić to teraz sell buyś powiedział, że można zrobić automatyzację do tego, tylko że koszt zrobienia takiej automatyzacji przewyższa zyski. >> Nie no i dobra przenieśmy się do świata"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "jee_azuG07w",
-   "episode": {
-    "videoId": "jee_azuG07w",
-    "title": "Nasza wspólna starość",
-    "date": "2025-09-17"
-   },
-   "date": "2025-09-17",
-   "startSeconds": 512,
-   "text": ">> 150 zł za to nie kupisz za to nie kupisz gumek do Airpodsów >> mogć za to 10 kg karpia >> drodzy moi mili mili mo tutaj nie zajeżdżeliśmy za bardzo w tym roku, w tym tygodniu właściwie do >> ja dodałem mail >> braw duże braw >> o kurka wodna To jest długi dobry mail. Czytałeś go? Czy musiałeś go czytać, bo ty go dodałeś? Paweł pisze tak. >> Czytałeś to czy nie? >> Nie czytałem."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "eHR9wV9BA6U",
-   "episode": {
-    "videoId": "eHR9wV9BA6U",
-    "title": "Najpotężniejszy mandat za przekroczenie prędkości ",
-    "date": "2025-09-19"
-   },
-   "date": "2025-09-19",
-   "startSeconds": 413,
-   "text": ">> No znaczy ja myślę, że to nie jest zły pomysł, ale 290 000 doarów >> mogć za to 10 kg karpia >> co najmniej 200. >> Znaczy spoko, ale z górnym limitem. >> Ale ludzie, >> no to spoko, ale z górnym limitem. Tak. >> Ludzie, ludzie, >> ludzie. Ale to musiałbym zobaczyć jaki to jest procent jego przychodu. No bo jak on ma D 2 miliardy prawdopodobnie"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "NPGEduJflvw",
-   "episode": {
-    "videoId": "NPGEduJflvw",
-    "title": "Wielki test słuchawek planarnych",
-    "date": "2025-10-29"
-   },
-   "date": "2025-10-29",
-   "startSeconds": 313,
-   "text": "robią takie projekty czy firmy które chcą takie myszki robić ale później sobie życzą za to 1000 zł proszę państwa 1000 zł za myszkę >> mogę kupić za to 10 kg karpia >> a ktoś robi biznes, kochani I na czymś, na czym myśleliście, że nie można zrobić biznesu. Zrobili kamerę, która się nazywa rock camera, która szczyci się tym, że kiedyś to było, teraz to nie ma. >> Okej?"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "lk-DckXE-8Y",
-   "episode": {
-    "videoId": "lk-DckXE-8Y",
-    "title": "Wybieramy sofę do salonu Włodka",
-    "date": "2025-11-19"
-   },
-   "date": "2025-11-19",
-   "startSeconds": 859,
-   "text": "Karol jak ten kot. >> O a tu gość wygląda jak ja. No nie >> totalnie >> wygląda jak ja >> ciemne włosy dłuższe. >> To to już jest Maxfis. To ta mi się podobała. Stary, w Maxfle są sofy, które kosztują 60 000 zł. >> Mogam kupić za to 10 kg karpian. To o i tu już jesteśmy w sklepie, który mi się najbardziej spodobał się nazywa Vieri Diani. Nie wygląda jakoś przebojow słabo"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "BOVi2O419LQ",
-   "episode": {
-    "videoId": "BOVi2O419LQ",
-    "title": "Nie uwierzycie co kupił Włodek...",
-    "date": "2025-12-19"
-   },
-   "date": "2025-12-19",
-   "startSeconds": 117,
-   "text": "Sound Garden, Per Jem i tak dalej. >> A ile płyt mniej więcej? >> Powiedzmy tak, za 20 płyt, bo c stówy, stary, to jest mniej więcej tak po 20 za płyt. >> No to jest dużo taniej niż one kosztowały. >> No właśnie, ale jednak po tylu latach >> mogić za to 10 kg karpia. >> No i co? I twoje pytanie jest czy >> moje pytanie jest bardziej do widzów, nie do ciebie. Czy >> no to zajebiście >> Czy wy to je"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "Iwdp6oXnTxY",
-   "episode": {
-    "videoId": "Iwdp6oXnTxY",
-    "title": "Ostatni odcinek przed fajerwerkami",
-    "date": "2025-12-31"
-   },
-   "date": "2025-12-31",
-   "startSeconds": 9,
-   "text": "Dzień dobry państwu. Witamy bardzo serdecznie. >> Witam was gospodarze. >> Wiesz co jest najgorsze teraz? Jak to będzie audio gorsze. >> Kochani dajcie znać, bo w poniedziałkowym i wtorkowym odcinku użyliśmy nowego mikrofonu. >> Nowego mikrofonu >> 10 koła >> z 10000 zł. >> Mogam kupić za to 10 kil karpia. Tak, >> teraz wróciliśmy z powrotem do tego, czy >> po prostu wróciliśmy. Dokładnie. Ziomek "
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "5AbuNsiQ6bg",
-   "episode": {
-    "videoId": "5AbuNsiQ6bg",
-    "title": "POV: wracasz z Turcji",
-    "date": "2026-01-14"
-   },
-   "date": "2026-01-14",
-   "startSeconds": 572,
-   "text": "zastanawiać. Opowiada Ewa: \"W końcu zdecydowała, że polecą we dwie do Turcji i powiększą sobie piersi. Koszt zabiegu razem z lotami w obie strony w sierpniu 24 roku wyniósł 17000 zł. >> Mog kupić za to 10 kg karpia? >> To jest tanio, bo to było w Turcji. Przypominam, >> to są tanie rzeczy. Pan Goć w ogóle dużo mądrych rzeczy mówi, bo on też rozprawia się z niektórymi mitami. Mówi na przykład, że b"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "RhBFm46if8I",
-   "episode": {
-    "videoId": "RhBFm46if8I",
-    "title": "Co dawać jako prezent z okazji narodzin",
-    "date": "2026-02-04"
-   },
-   "date": "2026-02-04",
-   "startSeconds": 176,
-   "text": "która jest po prostu z plastiku, ale te premium peruki, te, które też zakładają aktorzy na planach, jak są w jakiejś roli, te, które mają aktorzy w teatrze i też ludzie, którzy po prostu chcą się wystylizować inaczej, to są peruki z prawdziwych ludzkich włosów. >> No jasne. >> No i to jest bardzo droga sprawa. I perłuki z naturalnych włosów na Wilanowie, stary, za 800 000 zł. >> Mogam kupić za to "
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "Ac63lnwKY2U",
-   "episode": {
-    "videoId": "Ac63lnwKY2U",
-    "title": "Jest afera na Igrzyskach Olimpijskich",
-    "date": "2026-02-17"
-   },
-   "date": "2026-02-17",
-   "startSeconds": 776,
-   "text": ">> przecież jest drugie tyle jeszcze >> mówię o nas my przeżyjmy drugie tyle kz >> wcześniej umrzymy >> do tego czasu świat się zawali >> a do tego się No dobra no >> dobra to 40 lat 2 i5 miliona stary dostajesz jeszcze do 80 jak dożyjesz >> 2,5 miliona stary to wiesz ile wtedy będzie warte 28 zł >> 140 latek >> mog kupić za to 10 kg karpia"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "H8SeMA7CWYA",
-   "episode": {
-    "videoId": "H8SeMA7CWYA",
-    "title": "Ile pijemy złotego wywaru z chmielu?",
-    "date": "2026-02-20"
-   },
-   "date": "2026-02-20",
-   "startSeconds": 876,
-   "text": "tym\". Ścinałam włosy na sprzedaż jakieś 12 lat temu i za długość 50 cm dostałam zawrotne 600 zł. Mogłam sobie kupić za to >> 10 kg karpia. >> Więc liczby podane w tym artykule w ogóle mnie nie dziwią. Ale i to jest istotne w tym mailu. To był pierwszy i ostatni raz, kiedy je sprzedałam. Od tamtej pory ścina m je średnio co trzy lata i oddaję na fundację Rock and Roll by mogły stać się perłukami i "
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "7xwmXs-aLZw",
-   "episode": {
-    "videoId": "7xwmXs-aLZw",
-    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
-    "date": "2026-03-04"
-   },
-   "date": "2026-03-04",
-   "startSeconds": 177,
-   "text": "charakterystyczny zdrowy smak. >> Teraz tak. Smoothie kosztowało 36. Owsianka kosztowała 45 zł. 12 minut lampy ledowej kosztowała 80 zł. >> Mogam kupić za to 10 kg karpia. >> Na urodziny cię zabiorę. Pó. >> A co mi daje ta lampa jeszcze raz? >> No twoja skóra będzie. Twoja skóra ci za to podziękuję. >> Będzie nie będzie. >> Twoja skóra ci za to sam jak wcześniej >> 160 zł i wzięliśmy tylko tyle, b"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "nmkETUN-vlQ",
-   "episode": {
-    "videoId": "nmkETUN-vlQ",
-    "title": "Jeden prosty trick aby osiągnąć sukces",
-    "date": "2026-04-15"
-   },
-   "date": "2026-04-15",
-   "startSeconds": 261,
-   "text": ">> niepowszechnie wdrażany, że no po prostu marże na tych alkoholach są przeogromne. Podejrzewam, oni te przy wina kupują butelkę za za 60 zł, sprzedają po 250. >> Mogam kupić za to 10 kg karpia? >> Być może jest tak, że na tych alkoholach się właśnie największy hajs czepie. >> Nie tak duży hajs jak na wodzie. Je ktoś sprzedaje kuźwa butelkę cisowianki za 15 zł. 03. A w ogóle jeszcze nie"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "1Vgwe_lgcgY",
-   "episode": {
-    "videoId": "1Vgwe_lgcgY",
-    "title": "To nie są tanie rzeczy",
-    "date": "2026-04-29"
-   },
-   "date": "2026-04-29",
-   "startSeconds": 308,
-   "text": "koncert, nawet takiej torebki małej, że jest absolutny zakaz kategoryczny żadnego bagażu. Ja na przykład, nie wiem, w zeszłym roku na Kendriku tak miałem, na czymś jeszcze się tak zdarzyło, że po prostu było napisane żadnego bagażu. >> I co się wtedy robi z tym bagażem? Coś >> to jest depozyt chyba 50 zł za sztukę. Nie >> mogam kupić za to 10 kg karpia. >> No ale coś mogę mieć w w kieszeni kurtki."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "-Q9Dz9-sfl8",
-   "episode": {
-    "videoId": "-Q9Dz9-sfl8",
-    "title": "Złodziej kremu czekoladowego grasuje po powiecie ełckim",
-    "date": "2026-05-06"
-   },
-   "date": "2026-05-06",
-   "startSeconds": 737,
-   "text": ">> ale łączna wartość skadzionego towaru została oszacowana na 883 zł. >> Mogam kupić za to 10 kg karpia. >> Podczas ucieczki część łupu została zniszczona. Kilka słoików wypadło sprawce i się rozbiło. Pozostałe udało się odzyskać. 26. Może włożył do jakiejś torby czy coś. >> No na pewno nie miał. Tak."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "nsIuB4rG-2c",
-   "episode": {
-    "videoId": "nsIuB4rG-2c",
-    "title": "Olga Tokarczuk o AI",
-    "date": "2026-05-26"
-   },
-   "date": "2026-05-26",
-   "startSeconds": 51,
-   "text": "nagrywamy nie jest potwierdzone, ale jest na to >> duża szansa. No nie jest na to tylko 90 milionów euro rocznie dowodów. >> Mogam kupić za to 10 kg karpia, >> co najmniej 200."
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "bPUEm3vimYY",
-   "episode": {
-    "videoId": "bPUEm3vimYY",
-    "title": "To jest naprawdę solidny szczupak",
-    "date": "2026-05-27"
-   },
-   "date": "2026-05-27",
-   "startSeconds": 538,
-   "text": "rezerwować. >> Od 1600 zł >> mogć za to 10 kg karpia. >> W kontrowersyjnym dodajmy kompleksie, który znajduje się tuż nad polskim morzem, 1100 pokoi docelowo ma oferować. Pan Tadeusz Gołębiewski, który już zmarł w trakcie w ogóle prac [parsknięcie] nad tym hotelem, zadłużył się, zastawił, przerosło go trochę, ewidentnie"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "sZTQ_WrW0Ig",
-   "episode": {
-    "videoId": "sZTQ_WrW0Ig",
-    "title": "Parada Smoków w Krakowie: kto do tego dopuścił?",
-    "date": "2026-06-17"
-   },
-   "date": "2026-06-17",
-   "startSeconds": 630,
-   "text": "finałowe, nie? Przynajmniej, a możesz mieć te aż siedem, więc wiesz, stary, sprzedajesz dużo więcej biletów i to jest idealny segway. Wiesz ile kosztowały bilety najtańsze, że siedzisz kilometr 8000 doarów. >> Mog kupić za to 10 kg karpia. najtańszy >> to dlatego, że Madison Square Garden 15000 miejsc i mieszkasz w Nowym Jorku,"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "e1SwRT-VXl4",
-   "episode": {
-    "videoId": "e1SwRT-VXl4",
-    "title": "Ile kosztuje chleb w Warszawie",
-    "date": "2026-06-19"
-   },
-   "date": "2026-06-19",
-   "startSeconds": 362,
-   "text": ">> Ile? Ile? >> 34. 35 zł. >> Mogam kupić za to 10 kg karpia. >> Ja mówię o tym tylko dlatego, bo cukiernia słodkiej słony jest tą cukiernią, która zawsze jest brana przez pudelka co roku. Czy jak jest tłusty czwartek, czy jak są jagodzianki, to zawsze to jest artykuł o słodki słony, że tam są. A prawda jest taka, że to nie jest miejsce w Polsce, gdzie są najdroższe pączki czy gdzie są najdroższe "
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "QAxGOCWQyfQ",
-   "episode": {
-    "videoId": "QAxGOCWQyfQ",
-    "title": "Jak Włodek spędził wakacje?",
-    "date": "2026-09-02"
-   },
-   "date": "2026-09-02",
-   "startSeconds": 238,
-   "text": "zrozumiem o co chodzi. >> A tam Karol, nie przejmuj się. No już skumałem, ja już skumałem jakie są zasady tego. Nie, nie jest mł być bardzo trudne. >> Fajnie, fajnie było. Trochę gorąco. To jest bardziej taki piknik rodzinny. >> Piknikowy nast. >> A ile kosztuje bilet nau coś takiego? >> Pewnie niez >> najtańsze. Najtańsze [odchrząknięcie] z około 20 do$larów niedużo. Trochę lepsze 100$ lar. Najle"
-  },
-  {
-   "entrySlug": "10-kg-karpia",
-   "videoId": "sB2nZPoyyx4",
-   "episode": {
-    "videoId": "sB2nZPoyyx4",
-    "title": "Dlaczego nie czytamy książek?",
-    "number": 2710,
-    "date": "2026-10-21"
-   },
-   "date": "2026-10-21",
-   "startSeconds": 790,
-   "text": "wydaje w twardej oprawie. >> Dlaczego? >> Żeby książka kosztowała 70 zł. To ja wiem. >> Mogam kupić za to 10 kg karpia, >> ale to w ogóle nie jest ukonstru czytelnika. Super. Są takie normalne książki. No wkładasz. >> A to trzeba kupować? Przecież to w bibliotekach jest pewnie >> kupować. To rzad wypożyczać najpierw prędzej. A poza tym wchodzisz na Allegro, kupujesz se mnóstwo książek po 5 zł w og"
   },
   {
    "entrySlug": "bogactwo-czesc-glowna",
@@ -68970,6 +68981,151 @@
    "text": "Wiertarki sąsiadów jako tło nagrania"
   },
   {
+   "entrySlug": "sajonara",
+   "videoId": "PCpCKGzmLos",
+   "episode": {
+    "videoId": "PCpCKGzmLos",
+    "title": "Tede w Hejt Parku odpowiedział ostro swojemu słuchaczowi - Lekko Stronniczy 1603",
+    "number": 1603,
+    "date": "2021-11-24"
+   },
+   "date": "2021-11-24",
+   "startSeconds": 1070,
+   "text": "programu zdrowotnego biznes.pl No i ona razie mam do powiedzenia 10 na 10 nie da się nie mieć trochę więcej serotoniny teraz w organizmie do"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "JEjFm5kMdtw",
+   "episode": {
+    "videoId": "JEjFm5kMdtw",
+    "title": "Flagi świata QUIZ. Sprawdź swoją wiedzę",
+    "date": "2024-01-17"
+   },
+   "date": "2024-01-17",
+   "startSeconds": 830,
+   "text": "lekk stronniczo więc do zobaczenia też wtedy a tymczasem Trzymajcie się i bądźcie lekko stron do widzenia sajonara"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "7xwmXs-aLZw",
+   "episode": {
+    "videoId": "7xwmXs-aLZw",
+    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
+    "date": "2026-03-04"
+   },
+   "date": "2026-03-04",
+   "startSeconds": 997,
+   "text": "zostać bądź też nadal są naszymi patronami. Trzymajcie się moi drodzy i bądźcie stronniczy. >> Do widzenia. Sajonara, >> kocham cię. Yeah."
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "ZHTuXHxdg88",
+   "episode": {
+    "videoId": "ZHTuXHxdg88",
+    "title": "Włodek wszedł w uniwersum o którym nie ma pojęcia",
+    "date": "2026-04-08"
+   },
+   "date": "2026-04-08",
+   "startSeconds": 73,
+   "text": "jakby nie wiem >> dostęp do wszystkich odcinków. Wybacz mi. >> Tak. >> I'm sorry. W ogóle ktoś inny napisał Ola, że mu się bardzo nie podoba, ale nie chcę, żeby to było uważane za krytykę, coś takiego, bo ogólnie uważa, że Ola świetnie montuje i tak dalej, tylko mega mu się nie podoba. >> Pamiętaj Ola, że wszystko po, ale >> jedna osoba, jedna osoba tak napisała na razie, że to do widzenia Sajonar"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "-Q9Dz9-sfl8",
+   "episode": {
+    "videoId": "-Q9Dz9-sfl8",
+    "title": "Złodziej kremu czekoladowego grasuje po powiecie ełckim",
+    "date": "2026-05-06"
+   },
+   "date": "2026-05-06",
+   "startSeconds": 903,
+   "text": "naprawdę. Dobrze. Trzymajcie się moi drodzy. Kłaniamy się wam nisko. Dziękujemy naszym patronom. Zobaczymy się jutro w odcinku programu, który nazywa się Lekko stronniczy. >> Do widzenia. Sajonara. >> >> Kocham cię."
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "8ghQM4B74Zc",
+   "episode": {
+    "videoId": "8ghQM4B74Zc",
+    "title": "Kiedyś to była Eurowizja teraz to nie ma",
+    "date": "2026-05-20"
+   },
+   "date": "2026-05-20",
+   "startSeconds": 863,
+   "text": ">> Bardzo piękne wideo. Bardzo piękne wideo, drodzy państwo. Bardzo pięknie też dziękujemy wam za oglądanie dzisiejszego odcinka. Dziękujemy patronom. Trzymajcie się i bądźcie lekko stronniczy. >> Przyjrzyjcie się naszym skarbom. >> Do widzenia. Sajonara. H"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "8WXfn0zAH0s",
+   "episode": {
+    "videoId": "8WXfn0zAH0s",
+    "title": "ZACZĘŁO SIĘ! Bunt maszyn już tu jest",
+    "date": "2026-09-16"
+   },
+   "date": "2026-09-16",
+   "startSeconds": 869,
+   "text": ">> Do widzenia. Sajonara. >> Kocham cię. He."
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "cOyt0QKTn40",
+   "episode": {
+    "videoId": "cOyt0QKTn40",
+    "title": "Julia Wieniawa nie wytrzymała tego pytania od dziennikarza",
+    "date": "2026-09-22"
+   },
+   "date": "2026-09-22",
+   "startSeconds": 1077,
+   "text": "odcinku motronym przez Olę. >> Dzień dobry. Dobry. >> A właściwie do widzenia. >> Do widzenia. >> Sajonara mówili do was lekko stronniczy. >> Dobra, naraierdal. am"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "REThY5L4YNM",
+   "episode": {
+    "videoId": "REThY5L4YNM",
+    "title": "Kukiriniarze zawładnęli polskimi drogami",
+    "date": "2026-09-30"
+   },
+   "date": "2026-09-30",
+   "startSeconds": 796,
+   "text": "filmami niebawem w Polsce. Naprawdę fajnego. >> Kiedy będziesz mógł powiedzieć? >> Na początku pośrednika. Tymczasem drodzy państwo, bardzo wam dziękujemy. Trzymajcie się ciepło. Bądźcie do jutra lekko >> stronniczy >> będę. No to pierwsza. >> Do widzenia. Sajonara >>"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "sT9FvQRnAeE",
+   "episode": {
+    "videoId": "sT9FvQRnAeE",
+    "title": "Co skrywają tajne archiwa Karola?",
+    "date": "2026-10-07"
+   },
+   "date": "2026-10-07",
+   "startSeconds": 802,
+   "text": "Szacunek dla tej konsoli i w ogóle szacunek, że ktoś miał PS2 dzisiaj. Też dziękujęy bardzo za oglądanie dzisiejszego odcinka kochani. Włomniamy się wam nisko. Dbajcie o swoje dzieci jeżeli jesteście rodzicami, a my zobaczymy się w kolejnym odcinku programu, który nazywa się Lekko stron. >> Do widzenia. Sajonara. >> Kocham cię. He."
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "-koYIsnMOVY",
+   "episode": {
+    "videoId": "-koYIsnMOVY",
+    "title": "Płakał",
+    "date": "2026-11-11"
+   },
+   "date": "2026-11-11",
+   "startSeconds": 817,
+   "text": "Bardzo pięknie dziękujemy za oglądanie tego odcinka. Życzymy państwu wspaniałego, owocnego, spokojnego wieczoru, a my spotkamy się w jutrzejszym odcinku programu, który nazywa się Lekko stronniczy. Do widzenia. Sajonara, >> kocham cię. H"
+  },
+  {
+   "entrySlug": "sajonara",
+   "videoId": "BYjavwnDO7A",
+   "episode": {
+    "videoId": "BYjavwnDO7A",
+    "title": "Znacie kolędę o karpiu?",
+    "date": "2026-12-23"
+   },
+   "date": "2026-12-23",
+   "startSeconds": 912,
+   "text": "pierwszy. >> Nie podoba mi się. >> Kłaniamy się wam bardzo nisko. Trzymajcie się. Zobaczmy się jutro w wigilijnym odcinku programu, który nazywa się >> Lekko astronomiczny. >> Do widzenia. Sajonara. >> Kocham cię."
+  },
+  {
    "entrySlug": "koncert-zyczen-w-tv-trwam",
    "videoId": "XchoV02lbuA",
    "episode": {
@@ -69530,139 +69686,6 @@
    "date": "2023-10-06",
    "startSeconds": 6,
    "text": "Tydzień bez Karola"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "PCpCKGzmLos",
-   "episode": {
-    "videoId": "PCpCKGzmLos",
-    "title": "Tede w Hejt Parku odpowiedział ostro swojemu słuchaczowi - Lekko Stronniczy 1603",
-    "number": 1603,
-    "date": "2021-11-24"
-   },
-   "date": "2021-11-24",
-   "startSeconds": 1070,
-   "text": "programu zdrowotnego biznes.pl No i ona razie mam do powiedzenia 10 na 10 nie da się nie mieć trochę więcej serotoniny teraz w organizmie do"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "JEjFm5kMdtw",
-   "episode": {
-    "videoId": "JEjFm5kMdtw",
-    "title": "Flagi świata QUIZ. Sprawdź swoją wiedzę",
-    "date": "2024-01-17"
-   },
-   "date": "2024-01-17",
-   "startSeconds": 830,
-   "text": "lekk stronniczo więc do zobaczenia też wtedy a tymczasem Trzymajcie się i bądźcie lekko stron do widzenia sajonara"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "7xwmXs-aLZw",
-   "episode": {
-    "videoId": "7xwmXs-aLZw",
-    "title": "Co jest nie tak z Piotrkowem Trybunalskim?",
-    "date": "2026-03-04"
-   },
-   "date": "2026-03-04",
-   "startSeconds": 997,
-   "text": "zostać bądź też nadal są naszymi patronami. Trzymajcie się moi drodzy i bądźcie stronniczy. >> Do widzenia. Sajonara, >> kocham cię. Yeah."
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "ZHTuXHxdg88",
-   "episode": {
-    "videoId": "ZHTuXHxdg88",
-    "title": "Włodek wszedł w uniwersum o którym nie ma pojęcia",
-    "date": "2026-04-08"
-   },
-   "date": "2026-04-08",
-   "startSeconds": 73,
-   "text": "jakby nie wiem >> dostęp do wszystkich odcinków. Wybacz mi. >> Tak. >> I'm sorry. W ogóle ktoś inny napisał Ola, że mu się bardzo nie podoba, ale nie chcę, żeby to było uważane za krytykę, coś takiego, bo ogólnie uważa, że Ola świetnie montuje i tak dalej, tylko mega mu się nie podoba. >> Pamiętaj Ola, że wszystko po, ale >> jedna osoba, jedna osoba tak napisała na razie, że to do widzenia Sajonar"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "-Q9Dz9-sfl8",
-   "episode": {
-    "videoId": "-Q9Dz9-sfl8",
-    "title": "Złodziej kremu czekoladowego grasuje po powiecie ełckim",
-    "date": "2026-05-06"
-   },
-   "date": "2026-05-06",
-   "startSeconds": 903,
-   "text": "naprawdę. Dobrze. Trzymajcie się moi drodzy. Kłaniamy się wam nisko. Dziękujemy naszym patronom. Zobaczymy się jutro w odcinku programu, który nazywa się Lekko stronniczy. >> Do widzenia. Sajonara. >> >> Kocham cię."
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "8ghQM4B74Zc",
-   "episode": {
-    "videoId": "8ghQM4B74Zc",
-    "title": "Kiedyś to była Eurowizja teraz to nie ma",
-    "date": "2026-05-20"
-   },
-   "date": "2026-05-20",
-   "startSeconds": 863,
-   "text": ">> Bardzo piękne wideo. Bardzo piękne wideo, drodzy państwo. Bardzo pięknie też dziękujemy wam za oglądanie dzisiejszego odcinka. Dziękujemy patronom. Trzymajcie się i bądźcie lekko stronniczy. >> Przyjrzyjcie się naszym skarbom. >> Do widzenia. Sajonara. H"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "8WXfn0zAH0s",
-   "episode": {
-    "videoId": "8WXfn0zAH0s",
-    "title": "ZACZĘŁO SIĘ! Bunt maszyn już tu jest",
-    "date": "2026-09-16"
-   },
-   "date": "2026-09-16",
-   "startSeconds": 869,
-   "text": ">> Do widzenia. Sajonara. >> Kocham cię. He."
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "cOyt0QKTn40",
-   "episode": {
-    "videoId": "cOyt0QKTn40",
-    "title": "Julia Wieniawa nie wytrzymała tego pytania od dziennikarza",
-    "date": "2026-09-22"
-   },
-   "date": "2026-09-22",
-   "startSeconds": 1077,
-   "text": "odcinku motronym przez Olę. >> Dzień dobry. Dobry. >> A właściwie do widzenia. >> Do widzenia. >> Sajonara mówili do was lekko stronniczy. >> Dobra, naraierdal. am"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "REThY5L4YNM",
-   "episode": {
-    "videoId": "REThY5L4YNM",
-    "title": "Kukiriniarze zawładnęli polskimi drogami",
-    "date": "2026-09-30"
-   },
-   "date": "2026-09-30",
-   "startSeconds": 796,
-   "text": "filmami niebawem w Polsce. Naprawdę fajnego. >> Kiedy będziesz mógł powiedzieć? >> Na początku pośrednika. Tymczasem drodzy państwo, bardzo wam dziękujemy. Trzymajcie się ciepło. Bądźcie do jutra lekko >> stronniczy >> będę. No to pierwsza. >> Do widzenia. Sajonara >>"
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "sT9FvQRnAeE",
-   "episode": {
-    "videoId": "sT9FvQRnAeE",
-    "title": "Co skrywają tajne archiwa Karola?",
-    "date": "2026-10-07"
-   },
-   "date": "2026-10-07",
-   "startSeconds": 802,
-   "text": "Szacunek dla tej konsoli i w ogóle szacunek, że ktoś miał PS2 dzisiaj. Też dziękujęy bardzo za oglądanie dzisiejszego odcinka kochani. Włomniamy się wam nisko. Dbajcie o swoje dzieci jeżeli jesteście rodzicami, a my zobaczymy się w kolejnym odcinku programu, który nazywa się Lekko stron. >> Do widzenia. Sajonara. >> Kocham cię. He."
-  },
-  {
-   "entrySlug": "sajonara",
-   "videoId": "-koYIsnMOVY",
-   "episode": {
-    "videoId": "-koYIsnMOVY",
-    "title": "Płakał",
-    "date": "2026-11-11"
-   },
-   "date": "2026-11-11",
-   "startSeconds": 817,
-   "text": "Bardzo pięknie dziękujemy za oglądanie tego odcinka. Życzymy państwu wspaniałego, owocnego, spokojnego wieczoru, a my spotkamy się w jutrzejszym odcinku programu, który nazywa się Lekko stronniczy. Do widzenia. Sajonara, >> kocham cię. H"
   },
   {
    "entrySlug": "nie-boj-sie",
