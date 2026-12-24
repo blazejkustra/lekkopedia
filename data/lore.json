@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2264,
-   "episodeCount": 2031,
+   "count": 2265,
+   "episodeCount": 2032,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,11 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "tXHgofy6D24",
-     "title": "Włodek odblokował moc specjalną dzięki temu gadżetowi ",
-     "date": "2026-12-22"
+     "videoId": "RxZ-bopNqj0",
+     "title": "Zdrowia, bo zdrowie najważniejsze",
+     "date": "2026-12-24"
     },
-    "startSeconds": 1149
+    "startSeconds": 881
    },
    "recentCount": 197,
    "homeRank": 1
@@ -111,7 +111,7 @@
     },
     "startSeconds": 91
    },
-   "recentCount": 17,
+   "recentCount": 16,
    "homeRank": 3
   },
   {
@@ -147,7 +147,7 @@
     "startSeconds": 7
    },
    "recentCount": 4,
-   "homeRank": 18
+   "homeRank": 17
   },
   {
    "slug": "lapka-w-gore",
@@ -331,7 +331,7 @@
     "startSeconds": 809
    },
    "recentCount": 3,
-   "homeRank": 35
+   "homeRank": 34
   },
   {
    "slug": "dzien-dobry-tvn",
@@ -405,7 +405,7 @@
     "startSeconds": 361
    },
    "recentCount": 6,
-   "homeRank": 19
+   "homeRank": 18
   },
   {
    "slug": "rafal-trzaskowski",
@@ -613,8 +613,8 @@
     },
     "startSeconds": 401
    },
-   "recentCount": 4,
-   "homeRank": 34
+   "recentCount": 3,
+   "homeRank": 37
   },
   {
    "slug": "lecisz-aniolku-dawaj",
@@ -835,8 +835,8 @@
    "description": "Żartobliwa groźba rzucana pod adresem osób, a nawet przedmiotów, np. \"idziesz do pierdla, pakuj się\" albo \"idziesz do piekła\".",
    "origin": "Najwcześniej w odcinku #1320 (2020-10-23), przy newsie o uczniu z Mysłowic, który włamał się do e-dziennika, i zdjęciu laptopa w kajdankach.",
    "tier": 4,
-   "count": 29,
-   "episodeCount": 29,
+   "count": 30,
+   "episodeCount": 30,
    "rank": 24,
    "first": {
     "episode": {
@@ -848,13 +848,13 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "Zk9DEsRKZKE",
-     "title": "Poznajcie LEKKOPEDIĘ",
-     "date": "2026-12-02"
+     "videoId": "RxZ-bopNqj0",
+     "title": "Zdrowia, bo zdrowie najważniejsze",
+     "date": "2026-12-24"
     },
-    "startSeconds": 299
+    "startSeconds": 274
    },
-   "recentCount": 12,
+   "recentCount": 13,
    "homeRank": 10
   },
   {
@@ -1095,7 +1095,7 @@
     },
     "startSeconds": 276
    },
-   "recentCount": 12,
+   "recentCount": 11,
    "homeRank": 11
   },
   {
@@ -1959,8 +1959,8 @@
     },
     "startSeconds": 442
    },
-   "recentCount": 10,
-   "homeRank": 17
+   "recentCount": 9,
+   "homeRank": 19
   },
   {
    "slug": "wieliczka",
@@ -3054,7 +3054,7 @@
     "startSeconds": 419
    },
    "recentCount": 8,
-   "homeRank": 36
+   "homeRank": 35
   },
   {
    "slug": "robert-pasut",
@@ -3293,7 +3293,7 @@
     "startSeconds": 628
    },
    "recentCount": 8,
-   "homeRank": 37
+   "homeRank": 36
   },
   {
    "slug": "hrabia-potocki",
@@ -40734,6 +40734,18 @@
    "text": "nazywa się lekko >> stronniczy."
   },
   {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "RxZ-bopNqj0",
+   "episode": {
+    "videoId": "RxZ-bopNqj0",
+    "title": "Zdrowia, bo zdrowie najważniejsze",
+    "date": "2026-12-24"
+   },
+   "date": "2026-12-24",
+   "startSeconds": 881,
+   "text": "programu, który nazywa, nazywał się, nazywa się i nazywał się będzie lekko stronniczy. Wszystkiego najlepszego."
+  },
+  {
    "entrySlug": "pani-kasia",
    "videoId": "J34kjeeZDWQ",
    "episode": {
@@ -58673,6 +58685,18 @@
    "date": "2026-12-02",
    "startSeconds": 299,
    "text": ">> A nie, no jeden jeden jeden prawy. >> Co to jest? Idziesz do piekła? Gdzie jest ten szustliwe? No to to to tylko nie skumało, że z szóstakiem. No bo jednak umówmy się całą stronkę i te teksty pisało ai >> czy Błażej. Błażej jeżeli to ty napisz proszę cię. >> Jeżeli jedno jajko gotuje się trzy minuty to ile gotują się dwajka? No to egzamin gimzjalny pewnie."
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "RxZ-bopNqj0",
+   "episode": {
+    "videoId": "RxZ-bopNqj0",
+    "title": "Zdrowia, bo zdrowie najważniejsze",
+    "date": "2026-12-24"
+   },
+   "date": "2026-12-24",
+   "startSeconds": 274,
+   "text": ">> Nie pamiętam. >> Idziesz do piekła. I życzeniami szczęścia. Katolicy i prawosławni dzielą się opłatkiem, prosforą symbolicznym przedstawieniem Jezusa Chrystusa. Jest. Należy skosztować każdej potrawy na stole, aby nadchodzący rok był obfity. No nie, myślę, że po to, żeby się nażreć. I dostatni. >> Okej. >> A potem, a jest napisane, że a potem wszyscy siadają do stolika i rozmawiają"
   },
   {
    "entrySlug": "janek-spiewak",

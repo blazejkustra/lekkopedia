@@ -312286,5 +312286,127 @@
     "text": "Ja mu piszę dawaj puść za 150 w ramach reparacji."
    }
   ]
+ },
+ {
+  "id": "RxZ-bopNqj0",
+  "title": "Zdrowia, bo zdrowie najważniejsze",
+  "date": "2026-12-24",
+  "duration": 894,
+  "summary": "Wigilijne wydanie Lekko Stronniczego: prowadzący rozmawiają o życzeniach, wpisaniu Wigilii na listę niematerialnego dziedzictwa UNESCO i świątecznych zwyczajach. Większą część odcinka zajmuje dyskusja o tekście Tomasza Terlikowskiego na temat ludowego katolicyzmu, która prowadzi do rozmowy o wierze, kościele i moralności.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Opłatek i świąteczne życzenia",
+    "summary_1_sentence": "Po scence z łamaniem się opłatkiem prowadzący zastanawiają się, czego sobie życzyć i ile religii powinno być w życzeniach.",
+    "tags": [
+     "opłatek",
+     "życzenia",
+     "zdrowie",
+     "święta",
+     "religia"
+    ]
+   },
+   {
+    "start_seconds": 104,
+    "title": "Wigilia na liście UNESCO",
+    "summary_1_sentence": "Prowadzący omawiają wpisanie tradycji wigilijnych na listę niematerialnego dziedzictwa UNESCO, wymieniają wcześniejsze polskie wpisy i żartują z kolejnych kandydatów.",
+    "tags": [
+     "unesco",
+     "wigilia",
+     "tradycje",
+     "dziedzictwo",
+     "polska"
+    ]
+   },
+   {
+    "start_seconds": 155,
+    "title": "Wigilijne zwyczaje i potrawy",
+    "summary_1_sentence": "Czytają opis przygotowań i wieczerzy, od choinki i siana pod obrusem po 12 potraw, karpia i dzielenie się opłatkiem, i dorzucają własne komentarze.",
+    "tags": [
+     "wigilia",
+     "potrawy",
+     "karp",
+     "zwyczaje",
+     "rodzina"
+    ]
+   },
+   {
+    "start_seconds": 310,
+    "title": "Terlikowski o ludowym katolicyzmie",
+    "summary_1_sentence": "Jako temat do kłótni przy stole czytają fragment tekstu Tomasza Terlikowskiego o zmianie jego poglądów na ludowy katolicyzm i klerykalizm, a potem komentarze pod nim.",
+    "tags": [
+     "terlikowski",
+     "kościół",
+     "klerykalizm",
+     "ludowy katolicyzm",
+     "komentarze"
+    ]
+   },
+   {
+    "start_seconds": 546,
+    "title": "Wiara po lekturze Pisma Świętego",
+    "summary_1_sentence": "Zestawiają postawę Terlikowskiego z drogą Karola Fijałkowskiego, z którym jeden z prowadzących nagrał długą rozmowę o wierze, i pytają o sprzeczności w religii.",
+    "tags": [
+     "wiara",
+     "ateizm",
+     "biblia",
+     "fijałkowski",
+     "wywiad"
+    ]
+   },
+   {
+    "start_seconds": 651,
+    "title": "Relacja z Bogiem i moralność",
+    "summary_1_sentence": "Rozmawiają o budowaniu relacji z Bogiem przez czytanie Pisma, o księżach w kulturze ludowej i o tym, czy moralność potrzebuje religii.",
+    "tags": [
+     "bóg",
+     "moralność",
+     "religia",
+     "pismo święte",
+     "księża"
+    ]
+   },
+   {
+    "start_seconds": 836,
+    "title": "Świąteczne pożegnanie",
+    "summary_1_sentence": "Na koniec żartują o piosence, sałatce z wigilii i mówiących o północy zwierzętach, zapowiadają kolejny odcinek i składają życzenia.",
+    "tags": [
+     "pożegnanie",
+     "życzenia",
+     "zwierzęta",
+     "pasterka",
+     "wigilia"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Włodek Markowicz",
+   "Maciek",
+   "Tomasz Terlikowski",
+   "Stanisław Wielgus",
+   "Karol Fijałkowski",
+   "Jezus Chrystus"
+  ],
+  "running_jokes": [
+   "Maciek ma się sam domyślić, które zdjęcie karpia wstawić w montażu",
+   "Agent AI Maćka czytający w myślach agentowi AI Włodka, który nagrywa jego ekran",
+   "„Co tam u ciebie w tej Warszawie?”",
+   "Formułka o programie, który „nazywa się i nazywał się będzie” Lekko Stronniczy"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 233,
+    "text": "Albo oglądasz LS-a, albo nie oglądasz LS-a."
+   },
+   {
+    "start_seconds": 651,
+    "text": "Chodzi o to, żeby sobie spróbować zbudować relację z Panem Bogiem."
+   },
+   {
+    "start_seconds": 810,
+    "text": "Ta moralność jest w człowieku i nie potrzebuje nauk kościoła, żeby zrozumieć, że błądzę."
+   }
+  ]
  }
 ]

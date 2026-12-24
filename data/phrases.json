@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2264,
-  "episodeCount": 2031,
+  "count": 2265,
+  "episodeCount": 2032,
   "byYear": [
    {
     "year": 2011,
@@ -51,7 +51,7 @@
    },
    {
     "year": 2026,
-    "count": 205
+    "count": 206
    }
   ],
   "rank": 1
@@ -312,8 +312,8 @@
  {
   "slug": "idziesz-do-piekla",
   "phrase": "Idziesz do piekła",
-  "count": 29,
-  "episodeCount": 29,
+  "count": 30,
+  "episodeCount": 30,
   "byYear": [
    {
     "year": 2023,
@@ -329,7 +329,7 @@
    },
    {
     "year": 2026,
-    "count": 12
+    "count": 13
    }
   ],
   "rank": 11
