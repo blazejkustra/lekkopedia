@@ -312408,5 +312408,132 @@
     "text": "Ta moralność jest w człowieku i nie potrzebuje nauk kościoła, żeby zrozumieć, że błądzę."
    }
   ]
+ },
+ {
+  "id": "ZliC6tNOLKE",
+  "title": "Ile naprawdę kosztuje utrzymanie dziecka?",
+  "date": "2026-12-25",
+  "duration": 919,
+  "summary": "Świąteczny odcinek otwiera scenka z rodzinnego stołu pełna pytań o kawę, herbatę i wigilijne potrawy. Potem prowadzący omawiają obawy Polaków przed drożyzną i koszty wychowania dziecka, z dygresją o agencie AI, a na koniec czytają mail od widza Alexa.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Scenka przy świątecznym stole",
+    "summary_1_sentence": "Prowadzący parodiują rodzinne przyjęcie z namawianiem do jedzenia, niekończącym się pytaniem o kawę lub herbatę i wujkiem od nalewki.",
+    "tags": [
+     "święta",
+     "skecz",
+     "rodzina",
+     "kawa czy herbata"
+    ]
+   },
+   {
+    "start_seconds": 129,
+    "title": "Barszcz i ulubione potrawy",
+    "summary_1_sentence": "Rozmowa schodzi na barszcz, pierogi, sałatkę jarzynową i świąteczne przejedzenie.",
+    "tags": [
+     "jedzenie",
+     "barszcz",
+     "pierogi",
+     "sałatka jarzynowa",
+     "wigilia"
+    ]
+   },
+   {
+    "start_seconds": 206,
+    "title": "Czego boją się Polacy",
+    "summary_1_sentence": "Według przytoczonego badania w 2027 roku Polacy najbardziej obawiają się drożyzny (28%), a w dalszej kolejności zagrożenia wojennego i niestabilności politycznej.",
+    "tags": [
+     "drożyzna",
+     "sondaż",
+     "pieniądze",
+     "bezpieczeństwo"
+    ]
+   },
+   {
+    "start_seconds": 285,
+    "title": "Koszt wychowania dziecka",
+    "summary_1_sentence": "Prowadzący zastanawiają się, czy wyliczone około 1700 zł miesięcznie na dziecko nie jest kwotą zaniżoną, biorąc pod uwagę mieszkanie, rachunki i 800 plus.",
+    "tags": [
+     "dzieci",
+     "koszty życia",
+     "800 plus",
+     "centrum adama smitha"
+    ]
+   },
+   {
+    "start_seconds": 489,
+    "title": "Wiek dziecka a wydatki",
+    "summary_1_sentence": "Dyskusja dotyczy tego, czy młodsze dzieci kosztują więcej niż nastolatki, z uwzględnieniem kieszonkowego, przedszkola, zajęć dodatkowych i elektroniki.",
+    "tags": [
+     "kieszonkowe",
+     "przedszkole",
+     "nastolatki",
+     "zajęcia dodatkowe",
+     "elektronika"
+    ]
+   },
+   {
+    "start_seconds": 669,
+    "title": "Zajawka na agenta AI",
+    "summary_1_sentence": "Żarty z nowej fascynacji sztuczną inteligencją prowadzą do tłumaczenia, jak agent ma dostać dostęp do Gmaila, Dysku i kalendarza.",
+    "tags": [
+     "sztuczna inteligencja",
+     "agent ai",
+     "technologia",
+     "automatyzacja"
+    ]
+   },
+   {
+    "start_seconds": 772,
+    "title": "Mail od Alexa",
+    "summary_1_sentence": "Widz Alex opisuje, że jego żona ze szpitala przekazała mu jednocześnie wieść o zbliżającym się porodzie i o tym, że widziała, jak Karol prawie się przewrócił.",
+    "tags": [
+     "mail od widza",
+     "poród",
+     "gołoledź",
+     "gratulacje"
+    ]
+   },
+   {
+    "start_seconds": 852,
+    "title": "Życzenia i pożegnanie",
+    "summary_1_sentence": "Prowadzący składają świąteczne życzenia, zapraszają na kolejne odcinki i kończą absurdalną wymianą zdań.",
+    "tags": [
+     "życzenia",
+     "święta",
+     "pożegnanie"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Alex",
+   "Nina",
+   "Adam Smith",
+   "Michael Phelps"
+  ],
+  "running_jokes": [
+   "Uporczywe pytanie „Kawa czy herbata?”",
+   "Wszystko „nakupione na święta”",
+   "„Tu jest Polska”",
+   "Lekko Stronniczy jest za darmo i nigdy nie będzie w nim reklam",
+   "Dziecko dokładające się do czynszu i sprzedające lemoniadę zimą",
+   "Parodia dziękowania asystentowi AI: „Dzięki, dzięki”"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 206,
+    "text": "Michael Phelps świątecznego stołu."
+   },
+   {
+    "start_seconds": 489,
+    "text": "Małe dziecko mały problem, duże dziecko duży problem."
+   },
+   {
+    "start_seconds": 652,
+    "text": "To jest słuszna koncepcja."
+   }
+  ]
  }
 ]
