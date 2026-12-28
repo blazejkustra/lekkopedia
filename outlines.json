@@ -312535,5 +312535,152 @@
     "text": "To jest słuszna koncepcja."
    }
   ]
+ },
+ {
+  "id": "86-_A4R79Go",
+  "title": "Będziemy generować Lekko Stronniczego za pomocą AI",
+  "date": "2026-12-28",
+  "duration": 918,
+  "summary": "Karol Paciorek i Włodek Markowicz w świątecznym odcinku rozmawiają o muzyce (Radiohead, Steel Beans, koncert Marcina Patrzałka), występie Karola z grupą improwizacyjną oraz bożonarodzeniowej oprawie kibiców Legii. Dużą część końcówki zajmują treści generowane przez AI, personalizowane seriale i rosnąca popularność mikroseriali.",
+  "topics": [
+   {
+    "start_seconds": 0,
+    "title": "Kraków i Tygodnik Powszechny",
+    "summary_1_sentence": "Odcinek otwierają żarty o krakowskim nastroju, świątecznym wydaniu Tygodnika Powszechnego i miejscu tego pisma na kościelnym spektrum.",
+    "tags": [
+     "kraków",
+     "tygodnik powszechny",
+     "święta",
+     "prasa"
+    ]
+   },
+   {
+    "start_seconds": 51,
+    "title": "The Last Dance i psy w studiu",
+    "summary_1_sentence": "Prowadzący zauważają, że dokument The Last Dance działa dzięki szczęśliwemu finałowi sezonu, a potem opowiadają o dwóch psach, Ramenie i Lunie.",
+    "tags": [
+     "the last dance",
+     "netflix",
+     "dokument",
+     "psy"
+    ]
+   },
+   {
+    "start_seconds": 129,
+    "title": "Koszulka i muzyka Radiohead",
+    "summary_1_sentence": "Koszulka z nadrukiem od wewnątrz prowadzi do żartów o muzyce dla inteligentnych i opowieści o ukrytym metrum w utworze Videotape.",
+    "tags": [
+     "radiohead",
+     "videotape",
+     "muzyka",
+     "merch",
+     "metrum"
+    ]
+   },
+   {
+    "start_seconds": 233,
+    "title": "Steel Beans, człowiek orkiestra",
+    "summary_1_sentence": "Oglądają muzyka Steel Beans, który jednocześnie gra na perkusji i gitarze oraz śpiewa.",
+    "tags": [
+     "steel beans",
+     "one man band",
+     "gitara",
+     "perkusja"
+    ]
+   },
+   {
+    "start_seconds": 297,
+    "title": "Koncert Marcina Patrzałka",
+    "summary_1_sentence": "Opowieść o zaproszeniu na koncert Marcina Patrzałka w wyprzedanym warszawskim Palladium i o siedzeniu obok jego mamy.",
+    "tags": [
+     "marcin patrzałek",
+     "koncert",
+     "palladium",
+     "gitara"
+    ]
+   },
+   {
+    "start_seconds": 363,
+    "title": "Występ z grupą Klancyk",
+    "summary_1_sentence": "Karol opisuje show, w którym jego zwyczajne odpowiedzi w wywiadzie stawały się materiałem dla improwizatorów.",
+    "tags": [
+     "klancyk",
+     "improwizacja",
+     "komedia",
+     "wywiad",
+     "wojciech mann"
+    ]
+   },
+   {
+    "start_seconds": 489,
+    "title": "Szopka Legii i piłka nożna",
+    "summary_1_sentence": "Ogromna bożonarodzeniowa szopka na Żylecie prowadzi do rozmowy o kibicowaniu klubowi ze swojego miasta i o gwiazdach w grze FIFA.",
+    "tags": [
+     "legia warszawa",
+     "szopka",
+     "kibice",
+     "fifa",
+     "piłka nożna"
+    ]
+   },
+   {
+    "start_seconds": 598,
+    "title": "Seriale generowane przez AI",
+    "summary_1_sentence": "Post z Reddita o filmach tworzonych pod konkretnego widza otwiera dyskusję, czy chcieliby oglądać wygenerowane nowe sezony ulubionych seriali i jak przesuwa się granica akceptacji.",
+    "tags": [
+     "sztuczna inteligencja",
+     "netflix",
+     "seriale",
+     "personalizacja",
+     "reddit"
+    ]
+   },
+   {
+    "start_seconds": 752,
+    "title": "Mikroseriale i treści z AI",
+    "summary_1_sentence": "Prowadzący omawiają dane o popularności mikroseriali w Polsce, reklamy z grafikami AI i Kevina samego w domu przerobionego na anime.",
+    "tags": [
+     "mikroseriale",
+     "real short",
+     "reklamy",
+     "anime",
+     "kevin sam w domu"
+    ]
+   }
+  ],
+  "people_mentioned": [
+   "Karol Paciorek",
+   "Włodek Markowicz",
+   "Giełzak",
+   "Thom Yorke",
+   "Rick Beato",
+   "Marcin Patrzałek",
+   "Wojciech Mann",
+   "Karolina",
+   "Igor",
+   "Diego Maradona",
+   "Alan Shearer",
+   "Alessandro Del Piero",
+   "Andrea Pirlo"
+  ],
+  "running_jokes": [
+   "Radiohead jako muzyka tylko dla superinteligentnych ludzi",
+   "Bilety na koncert „dostałem za darma”",
+   "Uparte dopowiadanie, że Shearer i inni piłkarze z FIFY nie grali na bramce"
+  ],
+  "quotes": [
+   {
+    "start_seconds": 51,
+    "text": "Koncept Last Dance jest ładny, ale trochę jak klasyk mawiał, kropki łatwo się łączy wstecz."
+   },
+   {
+    "start_seconds": 443,
+    "text": "Śmieszne jest, kiedy gość właśnie nie jest śmieszny, tylko gość po prostu odpowiada na pytania."
+   },
+   {
+    "start_seconds": 752,
+    "text": "Może granica akceptacji tego co przeszkadza, nie przeszkadza nam bardzo się bardzo przesunie."
+   }
+  ]
  }
 ]
