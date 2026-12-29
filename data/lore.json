@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2265,
-   "episodeCount": 2032,
+   "count": 2266,
+   "episodeCount": 2033,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,13 +26,13 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "RxZ-bopNqj0",
-     "title": "Zdrowia, bo zdrowie najważniejsze",
-     "date": "2026-12-24"
+     "videoId": "odDh3FhXXFU",
+     "title": "Jedziemy na ZLOT KAMPERÓW",
+     "date": "2026-12-29"
     },
-    "startSeconds": 881
+    "startSeconds": 944
    },
-   "recentCount": 195,
+   "recentCount": 196,
    "homeRank": 1
   },
   {
@@ -187,7 +187,7 @@
     "startSeconds": 143
    },
    "recentCount": 4,
-   "homeRank": 23
+   "homeRank": 24
   },
   {
    "slug": "prosze-o-film",
@@ -297,7 +297,7 @@
     "startSeconds": 284
    },
    "recentCount": 5,
-   "homeRank": 22
+   "homeRank": 23
   },
   {
    "slug": "zapytaj-lekko-stronniczych",
@@ -474,7 +474,7 @@
     "startSeconds": 194
    },
    "recentCount": 0,
-   "homeRank": 41
+   "homeRank": 42
   },
   {
    "slug": "bochnia",
@@ -789,7 +789,7 @@
     "startSeconds": 118
    },
    "recentCount": 6,
-   "homeRank": 20
+   "homeRank": 21
   },
   {
    "slug": "zgadzam-sie-z-przedmowca",
@@ -889,7 +889,7 @@
     "startSeconds": 239
    },
    "recentCount": 4,
-   "homeRank": 21
+   "homeRank": 22
   },
   {
    "slug": "maklowicz",
@@ -961,6 +961,42 @@
    "homeRank": 47
   },
   {
+   "slug": "fiu-fiu-fiu-ekstra",
+   "name": "Fiu, fiu, fiu, ekstra",
+   "aliases": [
+    "fiu fiu fiu",
+    "fiu fiu ekstra",
+    "fiu, fiu, fiu",
+    "fiu, fiu, fiu, ekstra"
+   ],
+   "kind": "joke",
+   "description": "Okrzyk lub wstawka dźwiękowa wyrażająca podziw, rzucana przy jedzeniu lub zachwycie, np. przy kluskach śląskich albo w aluzji do Roberta Makłowicza.",
+   "origin": "nie wiadomo",
+   "tier": 4,
+   "count": 32,
+   "episodeCount": 27,
+   "rank": 28,
+   "first": {
+    "episode": {
+     "videoId": "9AOFVTUbm6o",
+     "title": "SWAG - LS #497",
+     "number": 497,
+     "date": "2013-01-22"
+    },
+    "startSeconds": 186
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "odDh3FhXXFU",
+     "title": "Jedziemy na ZLOT KAMPERÓW",
+     "date": "2026-12-29"
+    },
+    "startSeconds": 42
+   },
+   "recentCount": 7,
+   "homeRank": 20
+  },
+  {
    "slug": "prosze-pana",
    "name": "Proszę pana",
    "aliases": [
@@ -974,7 +1010,7 @@
    "tier": 4,
    "count": 27,
    "episodeCount": 27,
-   "rank": 28,
+   "rank": 29,
    "first": {
     "episode": {
      "videoId": "Y2DPX6CDSOA",
@@ -993,7 +1029,7 @@
     "startSeconds": 169
    },
    "recentCount": 5,
-   "homeRank": 42
+   "homeRank": 43
   },
   {
    "slug": "rich-kids-of-instagram",
@@ -1008,7 +1044,7 @@
    "tier": 4,
    "count": 40,
    "episodeCount": 26,
-   "rank": 29,
+   "rank": 30,
    "first": {
     "episode": {
      "videoId": "0aSeKj0OnaM",
@@ -1029,42 +1065,6 @@
    },
    "recentCount": 0,
    "homeRank": 119
-  },
-  {
-   "slug": "fiu-fiu-fiu-ekstra",
-   "name": "Fiu, fiu, fiu, ekstra",
-   "aliases": [
-    "fiu fiu fiu",
-    "fiu fiu ekstra",
-    "fiu, fiu, fiu",
-    "fiu, fiu, fiu, ekstra"
-   ],
-   "kind": "joke",
-   "description": "Okrzyk lub wstawka dźwiękowa wyrażająca podziw, rzucana przy jedzeniu lub zachwycie, np. przy kluskach śląskich albo w aluzji do Roberta Makłowicza.",
-   "origin": "nie wiadomo",
-   "tier": 4,
-   "count": 31,
-   "episodeCount": 26,
-   "rank": 30,
-   "first": {
-    "episode": {
-     "videoId": "9AOFVTUbm6o",
-     "title": "SWAG - LS #497",
-     "number": 497,
-     "date": "2013-01-22"
-    },
-    "startSeconds": 186
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "Zk9DEsRKZKE",
-     "title": "Poznajcie LEKKOPEDIĘ",
-     "date": "2026-12-02"
-    },
-    "startSeconds": 256
-   },
-   "recentCount": 6,
-   "homeRank": 26
   },
   {
    "slug": "zenada-na-maksa",
@@ -1929,6 +1929,40 @@
    "homeRank": 95
   },
   {
+   "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "name": "Jeden rabin powie tak, drugi powie nie",
+   "aliases": [
+    "jeden rabin powie tak",
+    "drugi powie nie"
+   ],
+   "kind": "joke",
+   "description": "Formułka na pytania bez jednoznacznej odpowiedzi: \"jeden rabin powie tak, drugi powie nie\". Prowadzący żartobliwie dodają trzeciego rabina, czyli widzów, którzy w komentarzach mówią, jak jest naprawdę.",
+   "origin": "Odcinek #1010 (2019-08-16): przy temacie legalizacji marihuany w Luksemburgu, gdy prowadzący zastanawiali się, czy to dobry pomysł.",
+   "tier": 4,
+   "count": 17,
+   "episodeCount": 16,
+   "rank": 56,
+   "first": {
+    "episode": {
+     "videoId": "v4T-BVBXVbU",
+     "title": "Lekko SPALENI *420* - Lekko Stronniczy #1010",
+     "number": 1010,
+     "date": "2019-08-16"
+    },
+    "startSeconds": 0
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "odDh3FhXXFU",
+     "title": "Jedziemy na ZLOT KAMPERÓW",
+     "date": "2026-12-29"
+    },
+    "startSeconds": 165
+   },
+   "recentCount": 4,
+   "homeRank": 41
+  },
+  {
    "slug": "juz-widze-ze-nudne",
    "name": "Już widzę, że nudne",
    "aliases": [
@@ -1942,7 +1976,7 @@
    "tier": 4,
    "count": 16,
    "episodeCount": 16,
-   "rank": 56,
+   "rank": 57,
    "first": {
     "episode": {
      "videoId": "eOZrG0FG19o",
@@ -1977,7 +2011,7 @@
    "tier": 3,
    "count": 92,
    "episodeCount": 15,
-   "rank": 57,
+   "rank": 58,
    "first": {
     "episode": {
      "videoId": "dh-lMpYAFAc",
@@ -2012,7 +2046,7 @@
    "tier": 3,
    "count": 42,
    "episodeCount": 15,
-   "rank": 58,
+   "rank": 59,
    "first": {
     "episode": {
      "videoId": "MfndUoOA9Pk",
@@ -2048,7 +2082,7 @@
    "tier": 3,
    "count": 25,
    "episodeCount": 15,
-   "rank": 59,
+   "rank": 60,
    "first": {
     "episode": {
      "videoId": "vHKK2v_mqmY",
@@ -2068,40 +2102,6 @@
    },
    "recentCount": 0,
    "homeRank": 136
-  },
-  {
-   "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "name": "Jeden rabin powie tak, drugi powie nie",
-   "aliases": [
-    "jeden rabin powie tak",
-    "drugi powie nie"
-   ],
-   "kind": "joke",
-   "description": "Formułka na pytania bez jednoznacznej odpowiedzi: \"jeden rabin powie tak, drugi powie nie\". Prowadzący żartobliwie dodają trzeciego rabina, czyli widzów, którzy w komentarzach mówią, jak jest naprawdę.",
-   "origin": "Odcinek #1010 (2019-08-16): przy temacie legalizacji marihuany w Luksemburgu, gdy prowadzący zastanawiali się, czy to dobry pomysł.",
-   "tier": 3,
-   "count": 16,
-   "episodeCount": 15,
-   "rank": 60,
-   "first": {
-    "episode": {
-     "videoId": "v4T-BVBXVbU",
-     "title": "Lekko SPALENI *420* - Lekko Stronniczy #1010",
-     "number": 1010,
-     "date": "2019-08-16"
-    },
-    "startSeconds": 0
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "4or8a83cMtE",
-     "title": "Czy marka musi szyć dla wszystkich?",
-     "date": "2026-11-06"
-    },
-    "startSeconds": 772
-   },
-   "recentCount": 3,
-   "homeRank": 44
   },
   {
    "slug": "mariusz-max-kolonko",
@@ -2199,7 +2199,7 @@
     "startSeconds": 788
    },
    "recentCount": 9,
-   "homeRank": 25
+   "homeRank": 26
   },
   {
    "slug": "gaz-gaz-gaz",
@@ -2341,7 +2341,7 @@
     "startSeconds": 912
    },
    "recentCount": 10,
-   "homeRank": 24
+   "homeRank": 25
   },
   {
    "slug": "koncert-zyczen-w-tv-trwam",
@@ -3362,7 +3362,7 @@
     "startSeconds": 2525
    },
    "recentCount": 6,
-   "homeRank": 43
+   "homeRank": 44
   },
   {
    "slug": "maczeta",
@@ -40746,6 +40746,18 @@
    "text": "programu, który nazywa, nazywał się, nazywa się i nazywał się będzie lekko stronniczy. Wszystkiego najlepszego."
   },
   {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "odDh3FhXXFU",
+   "episode": {
+    "videoId": "odDh3FhXXFU",
+    "title": "Jedziemy na ZLOT KAMPERÓW",
+    "date": "2026-12-29"
+   },
+   "date": "2026-12-29",
+   "startSeconds": 944,
+   "text": "się wam bardzo nisko. Dziękujemy pięknie za oglądanie tego odcinka. Trzymajcie się i bądźcie >> Lekko. >> Stronniczy."
+  },
+  {
    "entrySlug": "pani-kasia",
    "videoId": "J34kjeeZDWQ",
    "episode": {
@@ -59705,6 +59717,335 @@
    "text": "No cztery c 4 milion. Jezu, to to są te pizze coś >> tego nie pokazuj lepiej. Co ja robię w życiu? Czemu to ma 90 000 łapek w górę? >> Pioner kuro ma w nazwie, że jest czarny, że ma być ciemne, ma być dobra czerń, bo kurna czarny, >> wiesz? Więc no >> ja tak na chłopski rozum patrzę, nie? Tak biorę taką kartę, rzucam na stół i mówię tak na prosty chłopski rozum. Po"
   },
   {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "9AOFVTUbm6o",
+   "episode": {
+    "videoId": "9AOFVTUbm6o",
+    "title": "SWAG - LS #497",
+    "number": 497,
+    "date": "2013-01-22"
+   },
+   "date": "2013-01-22",
+   "startSeconds": 186,
+   "text": "zmieniają mózg w papkę Mówię teraz zupełnie poważnie zabijają Szare komórki i jest bardzo dużo złego po narkotykach a do tego narkotyki są nielegalne co jest ważne dlatego nie można wspierać żadnej formy narkotyków w Polsce tak do tego weźcie pod uwagę że to nie jest tylko fiu fiu fiu zabawa ha ha jak fajnie ale się bawię to są też"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "h4gvL-L_tLo",
+   "episode": {
+    "videoId": "h4gvL-L_tLo",
+    "title": "Włodek recytuje tekst piosenki Kizo FIUFIU i ledwie mu się udaje wytrzymać - Lekko Stronniczy 1782",
+    "number": 1782,
+    "date": "2022-08-02"
+   },
+   "date": "2022-08-02",
+   "startSeconds": 132,
+   "text": "za jarałem towar żeby wstać nananana fiu fiu fiu fiu nananana fiu fiu fiu fiu fiu to musi być jedynie popisał się trochę musisz musisz dasz radę"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "oTiMT-K6Tg4",
+   "episode": {
+    "videoId": "oTiMT-K6Tg4",
+    "title": "Weekendowy BEST OF - Lekko Stronniczy 1800,5",
+    "date": "2022-11-05"
+   },
+   "date": "2022-11-05",
+   "startSeconds": 787,
+   "text": "nie wiem, kompa czy coś? A da się pod to pod fotowoltaikę podpiąć? Jest na to dofinansowanie. Jest na to dofinansowanie. Zajarałem towar, żeby spać. Zajarałem towar. Włod. Zajarałem towar, żeby wstać. Na na na fiu fiu fiu fiu na na na fiu"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "oooRWwFiwfQ",
+   "episode": {
+    "videoId": "oooRWwFiwfQ",
+    "title": "Rodzicu! Sprawdź czy Twoje dziecko używa takich znaków - Lekko Stronniczy 1889",
+    "number": 1889,
+    "date": "2022-12-29"
+   },
+   "date": "2022-12-29",
+   "startSeconds": 102,
+   "text": "stopniowego pączka i co to nie jest przestępstwo wiecie zjeść Dobry był wypełniony był pistacjową miłością Wiecie czemu zjedliśmy pączka bo potrzebujemy energii cukru węglowodanów nie teraz już jestem naładowany cukrem a zanim musimy szybko fiu fiu fiu fiu proszę państwa ale Fanta"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "Os6qZ9R9p00",
+   "episode": {
+    "videoId": "Os6qZ9R9p00",
+    "title": "KONIEC gościnnie: Radek Kotarski, Dominik Bos, Remigiusz Mróz, Dawid Myśliwiec Lekko Stronniczy 2000",
+    "number": 2000,
+    "date": "2023-06-02"
+   },
+   "date": "2023-06-02",
+   "startSeconds": 2408,
+   "text": "nie musisz patrzeć zajarałem towar żeby spać zajarałem towar zajarałem towar żeby wstać fiu fiu fiu fiu"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "13_2Y6oHT2A",
+   "episode": {
+    "videoId": "13_2Y6oHT2A",
+    "title": "Jak spędzić wakacje nad jeziorem / wakacje kamperem i nie zwariować? - Lekko Stronniczy 2009",
+    "number": 2009,
+    "date": "2023-09-14"
+   },
+   "date": "2023-09-14",
+   "startSeconds": 346,
+   "text": "środku zmiękcza na tyle żeby to może w ogóle całą rybkę jeść bez bez niczego nie i kurde i powiem ci tak żeśmy to spałaszowali że że wszystkie zjedliśmy Dobra bo ja naprawdę byłem bardzo dobre OK jak ale nie nie dobrze nie spoko w sensie to ryby niesamowite jakby nie pomyślałbym że można tak zrobić fiu fiu fiu fiu filiśmy stare na nauce tutaj ja"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "FjhzPzVY0Mk",
+   "episode": {
+    "videoId": "FjhzPzVY0Mk",
+    "title": "Young Leosia to nowy Kaliber 44",
+    "date": "2023-09-26"
+   },
+   "date": "2023-09-26",
+   "startSeconds": 50,
+   "text": "jestem totalnie wkręcony w polski rap fiu fiu fiu fiu fiu Bo byłeśngu w zeszłym tygodniu mówiliśmy że Włodek jedzie na dżimka a Włodek już na tym dżinku był Witamy was serdecznie O masz jakieś wideo to jest ciekawe Case Czekaj wchodzę Nie wiem jeszcze co to za kawałek to jest ciekawy Case bo uważam że nie należy do nich dokręcam koncerty"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "-RffioAkFoI",
+   "episode": {
+    "videoId": "-RffioAkFoI",
+    "title": "█▬█ █ ▀█▀ Najlepsze Jedzenie = JEDZENIE W HOTELU",
+    "date": "2023-11-28"
+   },
+   "date": "2023-11-28",
+   "startSeconds": 570,
+   "text": "to widać widać, że ta fasola wi leży w tym. Oni tylko dolewają świeży. Widać to. Tak bardzo widać. Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. No dobra, nie chcę ci psuć. Jakby lubisz właśnie nie psu mi. Git. I wiesz dlaczego tamto biorę? Nie wiem. Nie wiem, bo tylko tam stary to jest co gdzie indziej, jak nie na śniadaniu"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "ExXabUBtSjc",
+   "episode": {
+    "videoId": "ExXabUBtSjc",
+    "title": "Film z wesela i kamerzysta weselny, czyli Karola opowieść o weselu",
+    "date": "2025-03-04"
+   },
+   "date": "2025-03-04",
+   "startSeconds": 21,
+   "text": "albo może jutro jak mi się Trę kanapkę ułoży bo świeżo świeżo zjadłem No Przysięgam przed chwilą zjadłem kanapkę tą Cop Paluch z Żabki z jajkiem fiu fiu fiu fiu fiu fiu ekstra Drodzy państwo Witam bardzo serdecznie wesie w programie który używacie do tego żeby albo spokojnie uprawiać seks albo siedzieć na klopie przy nim albo po prostu coś zjeść byle nie naraz bo"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "xrzXIR-nceU",
+   "episode": {
+    "videoId": "xrzXIR-nceU",
+    "title": "Co kupić na Komunię?",
+    "date": "2025-04-25"
+   },
+   "date": "2025-04-25",
+   "startSeconds": 255,
+   "text": "właśnie mój wyznacznik, jeżeli chodzi o wesela, bo na komunię to faktycznie nie bywam zapraszany. Najlepiej jest się dowiedzieć, no jestem chrzestnem, więc byłem na komunii, moi chrześnicy na przykład. I wiesz co kupiłem? laptopa. Fiu, fiu, fiu, fiu, fiu, fiu. Jep, ale Apple, nie, to było bardzo dawno temu. No dobra, ja przyznam szczerze, że tak"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "NIc102WM7yo",
+   "episode": {
+    "videoId": "NIc102WM7yo",
+    "title": "Mamy nowego papieża!",
+    "date": "2025-05-12"
+   },
+   "date": "2025-05-12",
+   "startSeconds": 509,
+   "text": "już jeździłem tym pociągiem. Fi fiu, fiu, fiu, fiu. Dużo znanych ludziłeś. Dużo. Na przykład Rafał Królikowski ostatnio jechał pociągiem i chyba mnie poznał. Wiesz co, reklamy Infaktu. Reklamy Infaktu zasrały cały internet. Ciężko żeby cię nie poznał. Idę na patrzę tak. O. I on tak począł, nie nic nie zrobił, a odwrócił wzrok. Odwrócił. Ałe, a słyszałeś potem takie"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "GivoWt_kK14",
+   "episode": {
+    "videoId": "GivoWt_kK14",
+    "title": "Top miejscówki w Europie",
+    "date": "2025-06-12"
+   },
+   "date": "2025-06-12",
+   "startSeconds": 715,
+   "text": "kapustą i grzybami, zupa pomidorowa z makaronem, polskie lecze z kaszą gryszaną oraz jabłko jabłkowa kruszonka na desert. Stary, fiu, fiu, fiu, fiu, fiu, fiiu. Ekstra. No i to przygotował Mateusz Gessler. Mogę zrobić mielone kotlety? Tylko czekaj, ja jednej rzeczy nie kłam, bo ja myślałem, że on je zabiera w ramach jakiegoś testu, a to jest po prostu nie. To jest ich jedzenie. Chciałem mieć prawdz"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "6v_Ajh0DHDE",
+   "episode": {
+    "videoId": "6v_Ajh0DHDE",
+    "title": "Śmiertelnie dobre urodziny",
+    "date": "2025-10-24"
+   },
+   "date": "2025-10-24",
+   "startSeconds": 741,
+   "text": ">> Jem. >> Je mięso. >> Jem mięso już. No od tego roku. >> Codziennie bym jadł łagiu. >> Jest szansa, że zjem mięso. >> To wtedy na pewno nie wyjdzie tanio jakby >> No nie, no codziennie nie będę jadł łagiu, bo to jest nadal drogie. >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Muszę spierdć do Japonii, wód. >> Nie no, jest. Muszę być dalej w Japonii. >> Muszę być dalej w Japonii. Wł. Bardzo ci dzię"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "pv-nd07d-eo",
+   "episode": {
+    "videoId": "pv-nd07d-eo",
+    "title": "KAROL WRÓCIŁ",
+    "date": "2025-11-03"
+   },
+   "date": "2025-11-03",
+   "startSeconds": 489,
+   "text": "ile to jest 6000 jenów na złotówki. Przejdź se. Ale to są prawdziwe. Pom. >> To są pomidor. To są po prostu pomidory. >> 150 zł. >> Ile >> są soldaty? Są suy >> Ja wiem. To były to były jakieś tam delikatesy w stylu wiesz ich almino i pomidorki zapakowane jak Ferrero. >> Tak. >> A czemu nie? >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "_WXlDqCeRwo",
+   "episode": {
+    "videoId": "_WXlDqCeRwo",
+    "title": "Dotarliśmy do tajnych kaset Crunchips",
+    "date": "2025-11-27"
+   },
+   "date": "2025-11-27",
+   "startSeconds": 31,
+   "text": "Fu, fiu, fiu, fiu, fiu, fiu. Ekstra. Jeszcze kawałek tego tutaj takiego. Już jestem gotów. Jeszcze jedną pluseczkę. O, >> ostatnio. >> Dzień dobry."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "1kR0BwDowy0",
+   "episode": {
+    "videoId": "1kR0BwDowy0",
+    "title": "Chłop się za babę przebrał",
+    "date": "2025-12-01"
+   },
+   "date": "2025-12-01",
+   "startSeconds": 658,
+   "text": "państwu drobny upominek. >> Co? 10 kg makaronu. >> Fiu fiu fiu fiu fiu, fiu. Ekstra. >> Obejrzymy sobie odcinek >> byci. Fabulous. >> Co to stary jest? Kiczowata bielizna. Dawaj. >> Ale akurat wyglądasz >> byous. >> Czy możemy jako że idealnie się to tak składa złożyć obok siebie zdjęcie Karola i basisty? Goods? >> Mhm. >> A to prawda. Różowy włó."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "fpZvfPZyInM",
+   "episode": {
+    "videoId": "fpZvfPZyInM",
+    "title": "Znacie te postaci z memów, ale to AI",
+    "date": "2025-12-02"
+   },
+   "date": "2025-12-02",
+   "startSeconds": 70,
+   "text": ">> Pokaż mi to. Ej, dlaczego on ma nawet pryszcze na twarzy? Tu nie widać tych pryszczy. >> No właśnie >> jeszcze. >> Fu. I ten piesek patrzący. >> Dzień dobry. >> Wow. A to ciasto? Pokaż to ciasto. >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Stary. Doktor, >> mów głośniej. Ty chłopcze, jest nawet doktor nauk."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "d_zT4QrdYcY",
+   "episode": {
+    "videoId": "d_zT4QrdYcY",
+    "title": "Czego NIE mówić: ŻONIE",
+    "date": "2025-12-04"
+   },
+   "date": "2025-12-04",
+   "startSeconds": 459,
+   "text": "pysznego. >> Ciepłem wspomn. Ekstra. >> Ekstra. >> Fiu, fiu, fiu, fiu, fiu, fiu. >> Ekstra. >> Widzisz? I dlatego właśnie tak bardzo między innymi oczywiście ludzie kochają Roberta Makłowicza. No i ciężko go nie >> Ja nie wiem jak ty to masz, że ty nigdy nie masz żalu o to co było. >> Ale o co mam mieć żal, O co? O co? Ale o to dobre, o co złe. O to, że"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "KqfBB0mhMrk",
+   "episode": {
+    "videoId": "KqfBB0mhMrk",
+    "title": "Rząd kontra kryzys demograficzny",
+    "date": "2025-12-18"
+   },
+   "date": "2025-12-18",
+   "startSeconds": 724,
+   "text": "jakiegoś plemienia w Ameryce Południowej, w Afryce gdzieś, no nie wiem, gdzieś ktoś tam kogoś zjada >> i ty czujesz, że to jest nie okej? A dla nich >> fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> To co o tym stanowi, że to nie jest okej? Jest jakaś wewnętrzna wartość w każdym człowieku? >> Nie, raczej to, że zjadanie ludzi może, jeżeli nie dogotujesz mięsa, możesz się pochorować. No nie, serio,"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "9VVi245mSKc",
+   "episode": {
+    "videoId": "9VVi245mSKc",
+    "title": "Jest drama. Czekolada Gate",
+    "date": "2025-12-22"
+   },
+   "date": "2025-12-22",
+   "startSeconds": 439,
+   "text": ">> dziadek włodek powie za trzy dwa jeden >> a co to za gówno ten jest lepsza >> ale faktycznie czuć kawę Jestem szczerze zaskoczony. >> Może co? Że >> że wyczułeś różnicę? >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Rozmawiamy o >> no >> składnikach odżywczych. >> Rozmawiamy o tym, co zdrowe, co"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "uaESBWr2r6A",
+   "episode": {
+    "videoId": "uaESBWr2r6A",
+    "title": "Dlaczego wszyscy wrzucają zdjęcia sprzed 10 lat",
+    "date": "2026-01-20"
+   },
+   "date": "2026-01-20",
+   "startSeconds": 672,
+   "text": "wokół talerza z bananami. >> To chyba owsianka. To są płotki w mleku. >> Tak, tak, tak. I kanapka z jajkiem. Em i z >> tutaj masz >> fiu fiu fiu fiu fiu. Ekstra. >> Placki ziemniaczane z jajecznicą, sos pomidorowy, sałatka białk. No tak, super. >> Brzegi chrupiące. >> Tutaj masz stare kanapki z ziemniakami, cebulą, cebulką z magii. Z magii jajkiem. Kaszt jabłka."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "ScT5uJkVSUM",
+   "episode": {
+    "videoId": "ScT5uJkVSUM",
+    "title": "Stan polskiego rynku mieszkań",
+    "date": "2026-05-05"
+   },
+   "date": "2026-05-05",
+   "startSeconds": 730,
+   "text": "kończyło. A że wystarczy ich tylko na dzień. >> Tak. Mhm. >> Ludzie często muszą czekać, aż je przerobimy. Wypłucz usta wybielaczem, zanim zaczniesz bredzić je, zjadaczu ziemniaków. Top, top. >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Dawaj. Ty co na Google piszą kocham, >> ale chcesz po włosku czy potem? >> A pokaż po włosku. Właśnie. Buongiorno."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "NiYq4miIlLw",
+   "episode": {
+    "videoId": "NiYq4miIlLw",
+    "title": "LOVE IS BLIND",
+    "date": "2026-05-19"
+   },
+   "date": "2026-05-19",
+   "startSeconds": 789,
+   "text": "rajdowym OS. To jest w ogóle Skoda Fabia. I stary nie so much fun. >> Fu fiu, fiu, fiu, fiu, fiu. Ekstra. >> Okej. I pozwól, że ci to coś pokażę krótko, bo Matiemu też obiecałem, że to, że to pokażę. >> To ty jesteś ty na tym filmiku? >> Tak, tak, tak. To ty jedziesz. Ale miałeś pilota obok. >> Nie no, Miko kierował, ja byłem pilotem. Tak, tak, tak."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "hY0oMkfZLrA",
+   "episode": {
+    "videoId": "hY0oMkfZLrA",
+    "title": "Jest jeden element w samolocie, którego lepiej nie dotykać",
+    "date": "2026-05-28"
+   },
+   "date": "2026-05-28",
+   "startSeconds": 707,
+   "text": ">> Ukrywam przed partnerką, że nie piorę dinów. napisał Józef. Gdzieś słyszałem, że nie powinno się prać dżinów. To tak jak kawiarki nie trzeba myć, jak się często używa, bo to psuje aromat kawy. Tak podobno dżiny prane szybciej się psująawę. >> Łoczepać wystarczy i tyle. Ale moja dziewczyna jest taka, wiecie stylowwa fiu, fiu fiu. Ubranie dins, stylówki. Fajne, zadbane buziaczki dla bubusia."
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "VJ3Ky0VixJU",
+   "episode": {
+    "videoId": "VJ3Ky0VixJU",
+    "title": "Jak smakuje pizza Książula?",
+    "date": "2026-10-12"
+   },
+   "date": "2026-10-12",
+   "startSeconds": 381,
+   "text": "jak na przykład Robert Nokłowicz. >> Fi fiu, fiu, fiu. Ekstra. >> I uwielbiam go oglądać, jak on smakuje i tak dalej. Albo się zna i ja na przykład się dowiem gdzie iść na obiad. Tu nie mamy moim zdaniem ani tego, ani tego. >> Chodzi o to, że już została wykreowana bardzo duża renoma marki >> Mala jest dla mnie nie wiedziałem tego zupełnie. >> I teraz ta bardzo duża renoma wykry. I teraz coś, co s"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "Zk9DEsRKZKE",
+   "episode": {
+    "videoId": "Zk9DEsRKZKE",
+    "title": "Poznajcie LEKKOPEDIĘ",
+    "date": "2026-12-02"
+   },
+   "date": "2026-12-02",
+   "startSeconds": 256,
+   "text": ">> No i a >> a minimalnie, minimalnie. >> No dobra, lećmy dalej. >> Dobra, fajne. >> Jesteś prawdziwym fanem. >> Dobra. >> O, >> u. >> Dobra. >> Co to jest? Fiu, fiu, fiu, fiu. Ekstra. No to fiu fiu. Ekstra. >> Z którego odcinka jest ten cytat? Najłatwiejszą drogą do bycia nieszczęśliwym jest zadawanie sobie ciągle pytania czy jestem szczęśliwy. >> No to musisz to, ale wow"
+  },
+  {
+   "entrySlug": "fiu-fiu-fiu-ekstra",
+   "videoId": "odDh3FhXXFU",
+   "episode": {
+    "videoId": "odDh3FhXXFU",
+    "title": "Jedziemy na ZLOT KAMPERÓW",
+    "date": "2026-12-29"
+   },
+   "date": "2026-12-29",
+   "startSeconds": 42,
+   "text": "Tak, w gościach. >> O, a wysprzątane było? >> No goście. No pewnie, nawet dzisiaj było sprzątane na twój przyjazd, żeby było czysto. I był stres z tym związany w ogóle. Karo przyjeżdża, wszystko musi ciach, ciach, ciach. >> No. Fiu, fiu, fiu, fiu, fiu, fiu. >> No ale była była wśród gość gości gościni jednostoletnia, jedenastoletnia. >> Jednasto rodzinoletnia. >> Tak. >> Jak najbardziej. >> I norm"
+  },
+  {
    "entrySlug": "prosze-pana",
    "videoId": "Y2DPX6CDSOA",
    "episode": {
@@ -60387,323 +60728,6 @@
    "date": "2012-10-29",
    "startSeconds": 337,
    "text": "Rich Kids of Instagram Poland"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "9AOFVTUbm6o",
-   "episode": {
-    "videoId": "9AOFVTUbm6o",
-    "title": "SWAG - LS #497",
-    "number": 497,
-    "date": "2013-01-22"
-   },
-   "date": "2013-01-22",
-   "startSeconds": 186,
-   "text": "zmieniają mózg w papkę Mówię teraz zupełnie poważnie zabijają Szare komórki i jest bardzo dużo złego po narkotykach a do tego narkotyki są nielegalne co jest ważne dlatego nie można wspierać żadnej formy narkotyków w Polsce tak do tego weźcie pod uwagę że to nie jest tylko fiu fiu fiu zabawa ha ha jak fajnie ale się bawię to są też"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "h4gvL-L_tLo",
-   "episode": {
-    "videoId": "h4gvL-L_tLo",
-    "title": "Włodek recytuje tekst piosenki Kizo FIUFIU i ledwie mu się udaje wytrzymać - Lekko Stronniczy 1782",
-    "number": 1782,
-    "date": "2022-08-02"
-   },
-   "date": "2022-08-02",
-   "startSeconds": 132,
-   "text": "za jarałem towar żeby wstać nananana fiu fiu fiu fiu nananana fiu fiu fiu fiu fiu to musi być jedynie popisał się trochę musisz musisz dasz radę"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "oTiMT-K6Tg4",
-   "episode": {
-    "videoId": "oTiMT-K6Tg4",
-    "title": "Weekendowy BEST OF - Lekko Stronniczy 1800,5",
-    "date": "2022-11-05"
-   },
-   "date": "2022-11-05",
-   "startSeconds": 787,
-   "text": "nie wiem, kompa czy coś? A da się pod to pod fotowoltaikę podpiąć? Jest na to dofinansowanie. Jest na to dofinansowanie. Zajarałem towar, żeby spać. Zajarałem towar. Włod. Zajarałem towar, żeby wstać. Na na na fiu fiu fiu fiu na na na fiu"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "oooRWwFiwfQ",
-   "episode": {
-    "videoId": "oooRWwFiwfQ",
-    "title": "Rodzicu! Sprawdź czy Twoje dziecko używa takich znaków - Lekko Stronniczy 1889",
-    "number": 1889,
-    "date": "2022-12-29"
-   },
-   "date": "2022-12-29",
-   "startSeconds": 102,
-   "text": "stopniowego pączka i co to nie jest przestępstwo wiecie zjeść Dobry był wypełniony był pistacjową miłością Wiecie czemu zjedliśmy pączka bo potrzebujemy energii cukru węglowodanów nie teraz już jestem naładowany cukrem a zanim musimy szybko fiu fiu fiu fiu proszę państwa ale Fanta"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "Os6qZ9R9p00",
-   "episode": {
-    "videoId": "Os6qZ9R9p00",
-    "title": "KONIEC gościnnie: Radek Kotarski, Dominik Bos, Remigiusz Mróz, Dawid Myśliwiec Lekko Stronniczy 2000",
-    "number": 2000,
-    "date": "2023-06-02"
-   },
-   "date": "2023-06-02",
-   "startSeconds": 2408,
-   "text": "nie musisz patrzeć zajarałem towar żeby spać zajarałem towar zajarałem towar żeby wstać fiu fiu fiu fiu"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "13_2Y6oHT2A",
-   "episode": {
-    "videoId": "13_2Y6oHT2A",
-    "title": "Jak spędzić wakacje nad jeziorem / wakacje kamperem i nie zwariować? - Lekko Stronniczy 2009",
-    "number": 2009,
-    "date": "2023-09-14"
-   },
-   "date": "2023-09-14",
-   "startSeconds": 346,
-   "text": "środku zmiękcza na tyle żeby to może w ogóle całą rybkę jeść bez bez niczego nie i kurde i powiem ci tak żeśmy to spałaszowali że że wszystkie zjedliśmy Dobra bo ja naprawdę byłem bardzo dobre OK jak ale nie nie dobrze nie spoko w sensie to ryby niesamowite jakby nie pomyślałbym że można tak zrobić fiu fiu fiu fiu filiśmy stare na nauce tutaj ja"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "FjhzPzVY0Mk",
-   "episode": {
-    "videoId": "FjhzPzVY0Mk",
-    "title": "Young Leosia to nowy Kaliber 44",
-    "date": "2023-09-26"
-   },
-   "date": "2023-09-26",
-   "startSeconds": 50,
-   "text": "jestem totalnie wkręcony w polski rap fiu fiu fiu fiu fiu Bo byłeśngu w zeszłym tygodniu mówiliśmy że Włodek jedzie na dżimka a Włodek już na tym dżinku był Witamy was serdecznie O masz jakieś wideo to jest ciekawe Case Czekaj wchodzę Nie wiem jeszcze co to za kawałek to jest ciekawy Case bo uważam że nie należy do nich dokręcam koncerty"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "-RffioAkFoI",
-   "episode": {
-    "videoId": "-RffioAkFoI",
-    "title": "█▬█ █ ▀█▀ Najlepsze Jedzenie = JEDZENIE W HOTELU",
-    "date": "2023-11-28"
-   },
-   "date": "2023-11-28",
-   "startSeconds": 570,
-   "text": "to widać widać, że ta fasola wi leży w tym. Oni tylko dolewają świeży. Widać to. Tak bardzo widać. Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. No dobra, nie chcę ci psuć. Jakby lubisz właśnie nie psu mi. Git. I wiesz dlaczego tamto biorę? Nie wiem. Nie wiem, bo tylko tam stary to jest co gdzie indziej, jak nie na śniadaniu"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "ExXabUBtSjc",
-   "episode": {
-    "videoId": "ExXabUBtSjc",
-    "title": "Film z wesela i kamerzysta weselny, czyli Karola opowieść o weselu",
-    "date": "2025-03-04"
-   },
-   "date": "2025-03-04",
-   "startSeconds": 21,
-   "text": "albo może jutro jak mi się Trę kanapkę ułoży bo świeżo świeżo zjadłem No Przysięgam przed chwilą zjadłem kanapkę tą Cop Paluch z Żabki z jajkiem fiu fiu fiu fiu fiu fiu ekstra Drodzy państwo Witam bardzo serdecznie wesie w programie który używacie do tego żeby albo spokojnie uprawiać seks albo siedzieć na klopie przy nim albo po prostu coś zjeść byle nie naraz bo"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "xrzXIR-nceU",
-   "episode": {
-    "videoId": "xrzXIR-nceU",
-    "title": "Co kupić na Komunię?",
-    "date": "2025-04-25"
-   },
-   "date": "2025-04-25",
-   "startSeconds": 255,
-   "text": "właśnie mój wyznacznik, jeżeli chodzi o wesela, bo na komunię to faktycznie nie bywam zapraszany. Najlepiej jest się dowiedzieć, no jestem chrzestnem, więc byłem na komunii, moi chrześnicy na przykład. I wiesz co kupiłem? laptopa. Fiu, fiu, fiu, fiu, fiu, fiu. Jep, ale Apple, nie, to było bardzo dawno temu. No dobra, ja przyznam szczerze, że tak"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "NIc102WM7yo",
-   "episode": {
-    "videoId": "NIc102WM7yo",
-    "title": "Mamy nowego papieża!",
-    "date": "2025-05-12"
-   },
-   "date": "2025-05-12",
-   "startSeconds": 509,
-   "text": "już jeździłem tym pociągiem. Fi fiu, fiu, fiu, fiu. Dużo znanych ludziłeś. Dużo. Na przykład Rafał Królikowski ostatnio jechał pociągiem i chyba mnie poznał. Wiesz co, reklamy Infaktu. Reklamy Infaktu zasrały cały internet. Ciężko żeby cię nie poznał. Idę na patrzę tak. O. I on tak począł, nie nic nie zrobił, a odwrócił wzrok. Odwrócił. Ałe, a słyszałeś potem takie"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "GivoWt_kK14",
-   "episode": {
-    "videoId": "GivoWt_kK14",
-    "title": "Top miejscówki w Europie",
-    "date": "2025-06-12"
-   },
-   "date": "2025-06-12",
-   "startSeconds": 715,
-   "text": "kapustą i grzybami, zupa pomidorowa z makaronem, polskie lecze z kaszą gryszaną oraz jabłko jabłkowa kruszonka na desert. Stary, fiu, fiu, fiu, fiu, fiu, fiiu. Ekstra. No i to przygotował Mateusz Gessler. Mogę zrobić mielone kotlety? Tylko czekaj, ja jednej rzeczy nie kłam, bo ja myślałem, że on je zabiera w ramach jakiegoś testu, a to jest po prostu nie. To jest ich jedzenie. Chciałem mieć prawdz"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "6v_Ajh0DHDE",
-   "episode": {
-    "videoId": "6v_Ajh0DHDE",
-    "title": "Śmiertelnie dobre urodziny",
-    "date": "2025-10-24"
-   },
-   "date": "2025-10-24",
-   "startSeconds": 741,
-   "text": ">> Jem. >> Je mięso. >> Jem mięso już. No od tego roku. >> Codziennie bym jadł łagiu. >> Jest szansa, że zjem mięso. >> To wtedy na pewno nie wyjdzie tanio jakby >> No nie, no codziennie nie będę jadł łagiu, bo to jest nadal drogie. >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Muszę spierdć do Japonii, wód. >> Nie no, jest. Muszę być dalej w Japonii. >> Muszę być dalej w Japonii. Wł. Bardzo ci dzię"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "pv-nd07d-eo",
-   "episode": {
-    "videoId": "pv-nd07d-eo",
-    "title": "KAROL WRÓCIŁ",
-    "date": "2025-11-03"
-   },
-   "date": "2025-11-03",
-   "startSeconds": 489,
-   "text": "ile to jest 6000 jenów na złotówki. Przejdź se. Ale to są prawdziwe. Pom. >> To są pomidor. To są po prostu pomidory. >> 150 zł. >> Ile >> są soldaty? Są suy >> Ja wiem. To były to były jakieś tam delikatesy w stylu wiesz ich almino i pomidorki zapakowane jak Ferrero. >> Tak. >> A czemu nie? >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "_WXlDqCeRwo",
-   "episode": {
-    "videoId": "_WXlDqCeRwo",
-    "title": "Dotarliśmy do tajnych kaset Crunchips",
-    "date": "2025-11-27"
-   },
-   "date": "2025-11-27",
-   "startSeconds": 31,
-   "text": "Fu, fiu, fiu, fiu, fiu, fiu. Ekstra. Jeszcze kawałek tego tutaj takiego. Już jestem gotów. Jeszcze jedną pluseczkę. O, >> ostatnio. >> Dzień dobry."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "1kR0BwDowy0",
-   "episode": {
-    "videoId": "1kR0BwDowy0",
-    "title": "Chłop się za babę przebrał",
-    "date": "2025-12-01"
-   },
-   "date": "2025-12-01",
-   "startSeconds": 658,
-   "text": "państwu drobny upominek. >> Co? 10 kg makaronu. >> Fiu fiu fiu fiu fiu, fiu. Ekstra. >> Obejrzymy sobie odcinek >> byci. Fabulous. >> Co to stary jest? Kiczowata bielizna. Dawaj. >> Ale akurat wyglądasz >> byous. >> Czy możemy jako że idealnie się to tak składa złożyć obok siebie zdjęcie Karola i basisty? Goods? >> Mhm. >> A to prawda. Różowy włó."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "fpZvfPZyInM",
-   "episode": {
-    "videoId": "fpZvfPZyInM",
-    "title": "Znacie te postaci z memów, ale to AI",
-    "date": "2025-12-02"
-   },
-   "date": "2025-12-02",
-   "startSeconds": 70,
-   "text": ">> Pokaż mi to. Ej, dlaczego on ma nawet pryszcze na twarzy? Tu nie widać tych pryszczy. >> No właśnie >> jeszcze. >> Fu. I ten piesek patrzący. >> Dzień dobry. >> Wow. A to ciasto? Pokaż to ciasto. >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Stary. Doktor, >> mów głośniej. Ty chłopcze, jest nawet doktor nauk."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "d_zT4QrdYcY",
-   "episode": {
-    "videoId": "d_zT4QrdYcY",
-    "title": "Czego NIE mówić: ŻONIE",
-    "date": "2025-12-04"
-   },
-   "date": "2025-12-04",
-   "startSeconds": 459,
-   "text": "pysznego. >> Ciepłem wspomn. Ekstra. >> Ekstra. >> Fiu, fiu, fiu, fiu, fiu, fiu. >> Ekstra. >> Widzisz? I dlatego właśnie tak bardzo między innymi oczywiście ludzie kochają Roberta Makłowicza. No i ciężko go nie >> Ja nie wiem jak ty to masz, że ty nigdy nie masz żalu o to co było. >> Ale o co mam mieć żal, O co? O co? Ale o to dobre, o co złe. O to, że"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "KqfBB0mhMrk",
-   "episode": {
-    "videoId": "KqfBB0mhMrk",
-    "title": "Rząd kontra kryzys demograficzny",
-    "date": "2025-12-18"
-   },
-   "date": "2025-12-18",
-   "startSeconds": 724,
-   "text": "jakiegoś plemienia w Ameryce Południowej, w Afryce gdzieś, no nie wiem, gdzieś ktoś tam kogoś zjada >> i ty czujesz, że to jest nie okej? A dla nich >> fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> To co o tym stanowi, że to nie jest okej? Jest jakaś wewnętrzna wartość w każdym człowieku? >> Nie, raczej to, że zjadanie ludzi może, jeżeli nie dogotujesz mięsa, możesz się pochorować. No nie, serio,"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "9VVi245mSKc",
-   "episode": {
-    "videoId": "9VVi245mSKc",
-    "title": "Jest drama. Czekolada Gate",
-    "date": "2025-12-22"
-   },
-   "date": "2025-12-22",
-   "startSeconds": 439,
-   "text": ">> dziadek włodek powie za trzy dwa jeden >> a co to za gówno ten jest lepsza >> ale faktycznie czuć kawę Jestem szczerze zaskoczony. >> Może co? Że >> że wyczułeś różnicę? >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Rozmawiamy o >> no >> składnikach odżywczych. >> Rozmawiamy o tym, co zdrowe, co"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "uaESBWr2r6A",
-   "episode": {
-    "videoId": "uaESBWr2r6A",
-    "title": "Dlaczego wszyscy wrzucają zdjęcia sprzed 10 lat",
-    "date": "2026-01-20"
-   },
-   "date": "2026-01-20",
-   "startSeconds": 672,
-   "text": "wokół talerza z bananami. >> To chyba owsianka. To są płotki w mleku. >> Tak, tak, tak. I kanapka z jajkiem. Em i z >> tutaj masz >> fiu fiu fiu fiu fiu. Ekstra. >> Placki ziemniaczane z jajecznicą, sos pomidorowy, sałatka białk. No tak, super. >> Brzegi chrupiące. >> Tutaj masz stare kanapki z ziemniakami, cebulą, cebulką z magii. Z magii jajkiem. Kaszt jabłka."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "ScT5uJkVSUM",
-   "episode": {
-    "videoId": "ScT5uJkVSUM",
-    "title": "Stan polskiego rynku mieszkań",
-    "date": "2026-05-05"
-   },
-   "date": "2026-05-05",
-   "startSeconds": 730,
-   "text": "kończyło. A że wystarczy ich tylko na dzień. >> Tak. Mhm. >> Ludzie często muszą czekać, aż je przerobimy. Wypłucz usta wybielaczem, zanim zaczniesz bredzić je, zjadaczu ziemniaków. Top, top. >> Fiu, fiu, fiu, fiu, fiu, fiu. Ekstra. >> Dawaj. Ty co na Google piszą kocham, >> ale chcesz po włosku czy potem? >> A pokaż po włosku. Właśnie. Buongiorno."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "NiYq4miIlLw",
-   "episode": {
-    "videoId": "NiYq4miIlLw",
-    "title": "LOVE IS BLIND",
-    "date": "2026-05-19"
-   },
-   "date": "2026-05-19",
-   "startSeconds": 789,
-   "text": "rajdowym OS. To jest w ogóle Skoda Fabia. I stary nie so much fun. >> Fu fiu, fiu, fiu, fiu, fiu. Ekstra. >> Okej. I pozwól, że ci to coś pokażę krótko, bo Matiemu też obiecałem, że to, że to pokażę. >> To ty jesteś ty na tym filmiku? >> Tak, tak, tak. To ty jedziesz. Ale miałeś pilota obok. >> Nie no, Miko kierował, ja byłem pilotem. Tak, tak, tak."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "hY0oMkfZLrA",
-   "episode": {
-    "videoId": "hY0oMkfZLrA",
-    "title": "Jest jeden element w samolocie, którego lepiej nie dotykać",
-    "date": "2026-05-28"
-   },
-   "date": "2026-05-28",
-   "startSeconds": 707,
-   "text": ">> Ukrywam przed partnerką, że nie piorę dinów. napisał Józef. Gdzieś słyszałem, że nie powinno się prać dżinów. To tak jak kawiarki nie trzeba myć, jak się często używa, bo to psuje aromat kawy. Tak podobno dżiny prane szybciej się psująawę. >> Łoczepać wystarczy i tyle. Ale moja dziewczyna jest taka, wiecie stylowwa fiu, fiu fiu. Ubranie dins, stylówki. Fajne, zadbane buziaczki dla bubusia."
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "VJ3Ky0VixJU",
-   "episode": {
-    "videoId": "VJ3Ky0VixJU",
-    "title": "Jak smakuje pizza Książula?",
-    "date": "2026-10-12"
-   },
-   "date": "2026-10-12",
-   "startSeconds": 381,
-   "text": "jak na przykład Robert Nokłowicz. >> Fi fiu, fiu, fiu. Ekstra. >> I uwielbiam go oglądać, jak on smakuje i tak dalej. Albo się zna i ja na przykład się dowiem gdzie iść na obiad. Tu nie mamy moim zdaniem ani tego, ani tego. >> Chodzi o to, że już została wykreowana bardzo duża renoma marki >> Mala jest dla mnie nie wiedziałem tego zupełnie. >> I teraz ta bardzo duża renoma wykry. I teraz coś, co s"
-  },
-  {
-   "entrySlug": "fiu-fiu-fiu-ekstra",
-   "videoId": "Zk9DEsRKZKE",
-   "episode": {
-    "videoId": "Zk9DEsRKZKE",
-    "title": "Poznajcie LEKKOPEDIĘ",
-    "date": "2026-12-02"
-   },
-   "date": "2026-12-02",
-   "startSeconds": 256,
-   "text": ">> No i a >> a minimalnie, minimalnie. >> No dobra, lećmy dalej. >> Dobra, fajne. >> Jesteś prawdziwym fanem. >> Dobra. >> O, >> u. >> Dobra. >> Co to jest? Fiu, fiu, fiu, fiu. Ekstra. No to fiu fiu. Ekstra. >> Z którego odcinka jest ten cytat? Najłatwiejszą drogą do bycia nieszczęśliwym jest zadawanie sobie ciągle pytania czy jestem szczęśliwy. >> No to musisz to, ale wow"
   },
   {
    "entrySlug": "zenada-na-maksa",
@@ -67054,6 +67078,200 @@
    "text": "TV Włodzisław i wstawki w stylu telewizji"
   },
   {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "v4T-BVBXVbU",
+   "episode": {
+    "videoId": "v4T-BVBXVbU",
+    "title": "Lekko SPALENI *420* - Lekko Stronniczy #1010",
+    "number": 1010,
+    "date": "2019-08-16"
+   },
+   "date": "2019-08-16",
+   "startSeconds": 0,
+   "text": "na raka jakiego masz miejsca dla nas ma mnóstwo europejskiego halo czy to jest dobre czy nie zależy kogo zapytać jeden rabin którego spotkałem dzisiaj rano przedstawiłem mi tego nie powiedział tak później spotkał innego dnia zapytałem go czy to dobry nie odpowiedział wymyśliłem w ogóle cały koncert jeden rabin powie tak drugi rabin powie"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "6dp0UnLzW38",
+   "episode": {
+    "videoId": "6dp0UnLzW38",
+    "title": "Chyba szefowie Kanału Sportowego nie chcieliby żebyście O TYM wiedzieli - Lekko Stronniczy 1824",
+    "number": 1824,
+    "date": "2022-09-29"
+   },
+   "date": "2022-09-29",
+   "startSeconds": 742,
+   "text": "nie nie nie nie nie Polski szlak na średni Burt brakuje burżuazyjnej godności tak nie jeden rabin powie tak a inny powie nie A ja w międzyczasie przeczytam państwu maila od Tomasza który jest oburzony Witam państwa w naszym Studio"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "nWQq2TMv_s0",
+   "episode": {
+    "videoId": "nWQq2TMv_s0",
+    "title": "Koniec zadań domowych",
+    "date": "2024-01-26"
+   },
+   "date": "2024-01-26",
+   "startSeconds": 236,
+   "text": "Dokładnie. A zadania domowe są z przedmiotów, których nie lubisz też. Ale to właśnie o to chodzi, że jesteś w liceum, jesteś już na jakimś profilu i potem myślisz sobie: \"Ja chcę iść na studia takie śmakie i owakie\". Więc będziesz brał dodatkowe zadania z chemii, jeżeli chcesz iść na chemię, bo będziesz chciał lepiej napisać maturę z chemii, bo będziesz chciał się dostać na lepszy, najlepszy kieru"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "2oLjw7Z5kT8",
+   "episode": {
+    "videoId": "2oLjw7Z5kT8",
+    "title": "Który z nas jest najgłupszy?",
+    "date": "2024-02-16"
+   },
+   "date": "2024-02-16",
+   "startSeconds": 214,
+   "text": "takim w [ __ ] spaleniu by była zajebiście śmieszna bo by było trudno by było tak że ktoś ci opisuje coś takiego mega trywialnego coś w stylu smartfon A ty jesteś tak Wyjebany w kosmos tak [ __ ] o co mu chodzi jak się nazywało to tabu Grałeś w tabu kiedyś tak Grałeś w tabu Ale to w dwóch się nie da Nie da się grać w tabu jeden rabin powie tak a inny"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "2FgsnfE2VQs",
+   "episode": {
+    "videoId": "2FgsnfE2VQs",
+    "title": "Wielki Post 2024: katolik vs ateista",
+    "date": "2024-02-23"
+   },
+   "date": "2024-02-23",
+   "startSeconds": 328,
+   "text": "znam takich ludzi też nie uważam że to jest wiesz w ogóle do komentowania pamiętasz że niedawno robiliśmy w lsie te takie podkładki strukturyzator pod kolumny tylko to jest ściema Nie no tak ale do tego pana do serwisu prawdopodobnie mogą też trafiać Czasem ludzie którzy po kupowali takie rzeczy i mą nie gra Ja myślę że tak jeden rabin powie tak a inny powie nie"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "wsa5K-SFmgw",
+   "episode": {
+    "videoId": "wsa5K-SFmgw",
+    "title": "Odzyskaj swój numer Gadu-Gadu",
+    "date": "2024-04-23"
+   },
+   "date": "2024-04-23",
+   "startSeconds": 108,
+   "text": "odzyskać wasze konto gadu gadu ale mega ważna rzecz to nie oznacza że odzyska waszą listę kontaktów lista kontaktów jest nie jeden rabin powie tak a inny powie nie jak nie widzę tu jor jest jego numer to ciekawe że ty masz bo tu jest napisane że w 2018 roku weszły przepisy rodo dbające o prywatność pewnie się logowałem w mięzy czasie i"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "0tBZJ1LBExM",
+   "episode": {
+    "videoId": "0tBZJ1LBExM",
+    "title": "Zakaz sprzedaży alkoholu",
+    "date": "2024-05-24"
+   },
+   "date": "2024-05-24",
+   "startSeconds": 262,
+   "text": "ukończyłeś jeden rabin powie tak a inny powie Nie no nie ukończyłeś no No nie ukończyłeś w no o Nie naprawdę Cat GPT Hej Mercedes czy zdobycie licencjata"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "M8U_8hkS5ZA",
+   "episode": {
+    "videoId": "M8U_8hkS5ZA",
+    "title": "POWINNO BYĆ INACZEJ",
+    "date": "2024-07-11"
+   },
+   "date": "2024-07-11",
+   "startSeconds": 314,
+   "text": "jest najlepsze i że patrzymy tych ostatnich 100 latach jakaś muza była obiektywnie najlepsza ja pierdol ale nie No właśnie o to chodzi że nie no muzyka nie jest tylko subiektywnie lepsza albo gorsza powinna być też obiektywnie lepsza albo gorsza jest nie jeden rabin powie tak inny powie nie to czemu jeśli tak nie jest Czemu do dzisiaj"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "-0dIGslFMGk",
+   "episode": {
+    "videoId": "-0dIGslFMGk",
+    "title": "Czy czeka nas podwyżka cen biletów lotniczych?",
+    "date": "2025-09-03"
+   },
+   "date": "2025-09-03",
+   "startSeconds": 575,
+   "text": "To jest serio? >> Nie no widać, że jest takie właśnie krzywe, bo pewnie na scenie gdzieś tam schodziła i tak by A to wygląda jak paintem? To nie wygląda jak mazakiem w ogóle. Widzisz? To wygląda jak digital. >> Tak, tak. >> Jeden rabin powie tak, a inny powie nie. >> Stary, to brzoiego bym chciał. Ej, kupmy seie do biura. Weź dawaj kup teraz. Serio? Dajmy sobie Rafałka do biura. Do trzy dyszki. Ja"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "LsyMAwta-Mg",
+   "episode": {
+    "videoId": "LsyMAwta-Mg",
+    "title": "Oglądamy wywiad z Remigiuszem Mrozem",
+    "date": "2025-11-25"
+   },
+   "date": "2025-11-25",
+   "startSeconds": 677,
+   "text": "ja nie mam Nobla z literatury, ale ciężko jest mi uznać zdanie za poprawnym, kiedy Kiedy mówisz, kiedy jakby dążysz do tego, żeby powiedzieć, że jesteś wierzącą osobą, a poprzedzasz to zdaniem i po racjonalnej refleksji, bo wiara nie jest racjonalna z definicji to nie jest zarzut. >> No nie jest racjonalna wiara. No nie jest. Właśnie jest >> jeden rabin powie tak, a inny powie nie. >> Ale dobrze, "
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "7VUMN3KcHI8",
+   "episode": {
+    "videoId": "7VUMN3KcHI8",
+    "title": "POV: Twój stary gra na instrumencie",
+    "date": "2025-12-05"
+   },
+   "date": "2025-12-05",
+   "startSeconds": 320,
+   "text": "O, widzisz. >> Wiesz co, mikrofony chyba tak zbierają, >> nie? To jest posynchron. Jeden rabin powie tak, a inny powie nie. O kurde, dawaj"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "-pNcLqxOU2o",
+   "episode": {
+    "videoId": "-pNcLqxOU2o",
+    "title": "Komentujemy wyrok sądu",
+    "date": "2025-12-17"
+   },
+   "date": "2025-12-17",
+   "startSeconds": 720,
+   "text": ">> Dzień dobry. >> Pamiętaj też, że ty nie lubisz hiphopu za bardzo. >> To nie jest hip-hop. Po pierwsze to jest hip-hop. To nie jest hip-hop. >> Jeden rabin powie tak, a inny powie nie. >> Trap. A okej. Może o to mi chodzić. >> No tak, ale to jest, ale to jest mniejszy zbiór. Hip-hop jest większym, trap jest mniejszym zbiorem. >> Okej. Okej. >> Drodzy państwo, to już chyba powoli koniec wydania p"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "0axa-M6EN5Q",
+   "episode": {
+    "videoId": "0axa-M6EN5Q",
+    "title": "Sposób na najlepsze wakacje w Twoim życiu",
+    "date": "2026-05-22"
+   },
+   "date": "2026-05-22",
+   "startSeconds": 640,
+   "text": ">> To nie jest mendban. >> To nie jest mendban. To to są długie włosy. Upiąty w to nie jest mend. Man, jest nie to nie jest mendban. Mban jest jak jest wygolony, mordo. To jest mend. >> E, nie >> tak >> a to nie miałem tego na myśli. >> I men jest jak jest na górze. >> Jeden rabin powie tak, a inny powie nie. >> A on nie miał na górze nigdy. To jest mendban. Dokładnie. A on miał jednak z tyłu głow"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "nsIuB4rG-2c",
+   "episode": {
+    "videoId": "nsIuB4rG-2c",
+    "title": "Olga Tokarczuk o AI",
+    "date": "2026-05-26"
+   },
+   "date": "2026-05-26",
+   "startSeconds": 176,
+   "text": "niemożliwe, żeby to było świadome, bo to tylko przewiduje następne tokeny. Z czym się zgadzam? Z tym >> tak do końca >> jest tak do końca. Karol, >> jeden rabin powie tak, a inny powie nie. >> Tak, tylko że to jest definicja tego, czym jest świadomość. A jak ty piszesz zdanie, to też przewidujesz tylko następne słowo, które napiszesz. Nie wchodźmy w te dyskusję Karol, ale nie ja docelowo upraszcza"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "4or8a83cMtE",
+   "episode": {
+    "videoId": "4or8a83cMtE",
+    "title": "Czy marka musi szyć dla wszystkich?",
+    "date": "2026-11-06"
+   },
+   "date": "2026-11-06",
+   "startSeconds": 772,
+   "text": "Podejrzewam, że to format bardziej trafiający do kobiet niż do mężczyzn, ale jak to mówił Karol, to kino klasy B. Na pewno nie powiedziałem, że klasy B. No właśnie. Ch, >> raczej dalej, >> ale się mega wciąga, bo widzisz, że to jest wszystko takie klasy B, klasy B, klasy C. >> Jeden rabin powie tak, a inny powie nie. >> I koniec końców raczej się nie opłaca. Mnie po prostu było szkoda pieniędzy, c"
+  },
+  {
+   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
+   "videoId": "odDh3FhXXFU",
+   "episode": {
+    "videoId": "odDh3FhXXFU",
+    "title": "Jedziemy na ZLOT KAMPERÓW",
+    "date": "2026-12-29"
+   },
+   "date": "2026-12-29",
+   "startSeconds": 165,
+   "text": "technologicznie. >> Mhm. To widać po tym, jak se dał, jaką ma koszulę i jaką ma zawieszkę. Widać, że musi być utalentowany. >> Nie, no widać, że jest skupiony tylko na jednej rzeczy, robienie technologii. >> W modzie. >> Jeden rabin powie tak, a inny powie nie. >> I on tutaj, w tym filmiku, który zaraz puszczę, będzie po angielsku, on mówi, że ja mam tylko jedno zdanie, mnie cała reszta interesuje"
+  },
+  {
    "entrySlug": "juz-widze-ze-nudne",
    "videoId": "eOZrG0FG19o",
    "episode": {
@@ -67819,188 +68037,6 @@
    "date": "2025-01-14",
    "startSeconds": 783,
    "text": "od pierwszej serii pochodzi może Nasi przodkowie byli sąsiadami podpisany iPad na zawsze z koniną ser stary mam Widza który pochodzi z moich terenów tak Miło mi było to czytać Bardzo było kiedy przyłącz do Polski tylko się zgłosimy jeśli się boisz już"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "v4T-BVBXVbU",
-   "episode": {
-    "videoId": "v4T-BVBXVbU",
-    "title": "Lekko SPALENI *420* - Lekko Stronniczy #1010",
-    "number": 1010,
-    "date": "2019-08-16"
-   },
-   "date": "2019-08-16",
-   "startSeconds": 0,
-   "text": "na raka jakiego masz miejsca dla nas ma mnóstwo europejskiego halo czy to jest dobre czy nie zależy kogo zapytać jeden rabin którego spotkałem dzisiaj rano przedstawiłem mi tego nie powiedział tak później spotkał innego dnia zapytałem go czy to dobry nie odpowiedział wymyśliłem w ogóle cały koncert jeden rabin powie tak drugi rabin powie"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "6dp0UnLzW38",
-   "episode": {
-    "videoId": "6dp0UnLzW38",
-    "title": "Chyba szefowie Kanału Sportowego nie chcieliby żebyście O TYM wiedzieli - Lekko Stronniczy 1824",
-    "number": 1824,
-    "date": "2022-09-29"
-   },
-   "date": "2022-09-29",
-   "startSeconds": 742,
-   "text": "nie nie nie nie nie Polski szlak na średni Burt brakuje burżuazyjnej godności tak nie jeden rabin powie tak a inny powie nie A ja w międzyczasie przeczytam państwu maila od Tomasza który jest oburzony Witam państwa w naszym Studio"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "nWQq2TMv_s0",
-   "episode": {
-    "videoId": "nWQq2TMv_s0",
-    "title": "Koniec zadań domowych",
-    "date": "2024-01-26"
-   },
-   "date": "2024-01-26",
-   "startSeconds": 236,
-   "text": "Dokładnie. A zadania domowe są z przedmiotów, których nie lubisz też. Ale to właśnie o to chodzi, że jesteś w liceum, jesteś już na jakimś profilu i potem myślisz sobie: \"Ja chcę iść na studia takie śmakie i owakie\". Więc będziesz brał dodatkowe zadania z chemii, jeżeli chcesz iść na chemię, bo będziesz chciał lepiej napisać maturę z chemii, bo będziesz chciał się dostać na lepszy, najlepszy kieru"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "2oLjw7Z5kT8",
-   "episode": {
-    "videoId": "2oLjw7Z5kT8",
-    "title": "Który z nas jest najgłupszy?",
-    "date": "2024-02-16"
-   },
-   "date": "2024-02-16",
-   "startSeconds": 214,
-   "text": "takim w [ __ ] spaleniu by była zajebiście śmieszna bo by było trudno by było tak że ktoś ci opisuje coś takiego mega trywialnego coś w stylu smartfon A ty jesteś tak Wyjebany w kosmos tak [ __ ] o co mu chodzi jak się nazywało to tabu Grałeś w tabu kiedyś tak Grałeś w tabu Ale to w dwóch się nie da Nie da się grać w tabu jeden rabin powie tak a inny"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "2FgsnfE2VQs",
-   "episode": {
-    "videoId": "2FgsnfE2VQs",
-    "title": "Wielki Post 2024: katolik vs ateista",
-    "date": "2024-02-23"
-   },
-   "date": "2024-02-23",
-   "startSeconds": 328,
-   "text": "znam takich ludzi też nie uważam że to jest wiesz w ogóle do komentowania pamiętasz że niedawno robiliśmy w lsie te takie podkładki strukturyzator pod kolumny tylko to jest ściema Nie no tak ale do tego pana do serwisu prawdopodobnie mogą też trafiać Czasem ludzie którzy po kupowali takie rzeczy i mą nie gra Ja myślę że tak jeden rabin powie tak a inny powie nie"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "wsa5K-SFmgw",
-   "episode": {
-    "videoId": "wsa5K-SFmgw",
-    "title": "Odzyskaj swój numer Gadu-Gadu",
-    "date": "2024-04-23"
-   },
-   "date": "2024-04-23",
-   "startSeconds": 108,
-   "text": "odzyskać wasze konto gadu gadu ale mega ważna rzecz to nie oznacza że odzyska waszą listę kontaktów lista kontaktów jest nie jeden rabin powie tak a inny powie nie jak nie widzę tu jor jest jego numer to ciekawe że ty masz bo tu jest napisane że w 2018 roku weszły przepisy rodo dbające o prywatność pewnie się logowałem w mięzy czasie i"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "0tBZJ1LBExM",
-   "episode": {
-    "videoId": "0tBZJ1LBExM",
-    "title": "Zakaz sprzedaży alkoholu",
-    "date": "2024-05-24"
-   },
-   "date": "2024-05-24",
-   "startSeconds": 262,
-   "text": "ukończyłeś jeden rabin powie tak a inny powie Nie no nie ukończyłeś no No nie ukończyłeś w no o Nie naprawdę Cat GPT Hej Mercedes czy zdobycie licencjata"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "M8U_8hkS5ZA",
-   "episode": {
-    "videoId": "M8U_8hkS5ZA",
-    "title": "POWINNO BYĆ INACZEJ",
-    "date": "2024-07-11"
-   },
-   "date": "2024-07-11",
-   "startSeconds": 314,
-   "text": "jest najlepsze i że patrzymy tych ostatnich 100 latach jakaś muza była obiektywnie najlepsza ja pierdol ale nie No właśnie o to chodzi że nie no muzyka nie jest tylko subiektywnie lepsza albo gorsza powinna być też obiektywnie lepsza albo gorsza jest nie jeden rabin powie tak inny powie nie to czemu jeśli tak nie jest Czemu do dzisiaj"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "-0dIGslFMGk",
-   "episode": {
-    "videoId": "-0dIGslFMGk",
-    "title": "Czy czeka nas podwyżka cen biletów lotniczych?",
-    "date": "2025-09-03"
-   },
-   "date": "2025-09-03",
-   "startSeconds": 575,
-   "text": "To jest serio? >> Nie no widać, że jest takie właśnie krzywe, bo pewnie na scenie gdzieś tam schodziła i tak by A to wygląda jak paintem? To nie wygląda jak mazakiem w ogóle. Widzisz? To wygląda jak digital. >> Tak, tak. >> Jeden rabin powie tak, a inny powie nie. >> Stary, to brzoiego bym chciał. Ej, kupmy seie do biura. Weź dawaj kup teraz. Serio? Dajmy sobie Rafałka do biura. Do trzy dyszki. Ja"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "LsyMAwta-Mg",
-   "episode": {
-    "videoId": "LsyMAwta-Mg",
-    "title": "Oglądamy wywiad z Remigiuszem Mrozem",
-    "date": "2025-11-25"
-   },
-   "date": "2025-11-25",
-   "startSeconds": 677,
-   "text": "ja nie mam Nobla z literatury, ale ciężko jest mi uznać zdanie za poprawnym, kiedy Kiedy mówisz, kiedy jakby dążysz do tego, żeby powiedzieć, że jesteś wierzącą osobą, a poprzedzasz to zdaniem i po racjonalnej refleksji, bo wiara nie jest racjonalna z definicji to nie jest zarzut. >> No nie jest racjonalna wiara. No nie jest. Właśnie jest >> jeden rabin powie tak, a inny powie nie. >> Ale dobrze, "
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "7VUMN3KcHI8",
-   "episode": {
-    "videoId": "7VUMN3KcHI8",
-    "title": "POV: Twój stary gra na instrumencie",
-    "date": "2025-12-05"
-   },
-   "date": "2025-12-05",
-   "startSeconds": 320,
-   "text": "O, widzisz. >> Wiesz co, mikrofony chyba tak zbierają, >> nie? To jest posynchron. Jeden rabin powie tak, a inny powie nie. O kurde, dawaj"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "-pNcLqxOU2o",
-   "episode": {
-    "videoId": "-pNcLqxOU2o",
-    "title": "Komentujemy wyrok sądu",
-    "date": "2025-12-17"
-   },
-   "date": "2025-12-17",
-   "startSeconds": 720,
-   "text": ">> Dzień dobry. >> Pamiętaj też, że ty nie lubisz hiphopu za bardzo. >> To nie jest hip-hop. Po pierwsze to jest hip-hop. To nie jest hip-hop. >> Jeden rabin powie tak, a inny powie nie. >> Trap. A okej. Może o to mi chodzić. >> No tak, ale to jest, ale to jest mniejszy zbiór. Hip-hop jest większym, trap jest mniejszym zbiorem. >> Okej. Okej. >> Drodzy państwo, to już chyba powoli koniec wydania p"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "0axa-M6EN5Q",
-   "episode": {
-    "videoId": "0axa-M6EN5Q",
-    "title": "Sposób na najlepsze wakacje w Twoim życiu",
-    "date": "2026-05-22"
-   },
-   "date": "2026-05-22",
-   "startSeconds": 640,
-   "text": ">> To nie jest mendban. >> To nie jest mendban. To to są długie włosy. Upiąty w to nie jest mend. Man, jest nie to nie jest mendban. Mban jest jak jest wygolony, mordo. To jest mend. >> E, nie >> tak >> a to nie miałem tego na myśli. >> I men jest jak jest na górze. >> Jeden rabin powie tak, a inny powie nie. >> A on nie miał na górze nigdy. To jest mendban. Dokładnie. A on miał jednak z tyłu głow"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "nsIuB4rG-2c",
-   "episode": {
-    "videoId": "nsIuB4rG-2c",
-    "title": "Olga Tokarczuk o AI",
-    "date": "2026-05-26"
-   },
-   "date": "2026-05-26",
-   "startSeconds": 176,
-   "text": "niemożliwe, żeby to było świadome, bo to tylko przewiduje następne tokeny. Z czym się zgadzam? Z tym >> tak do końca >> jest tak do końca. Karol, >> jeden rabin powie tak, a inny powie nie. >> Tak, tylko że to jest definicja tego, czym jest świadomość. A jak ty piszesz zdanie, to też przewidujesz tylko następne słowo, które napiszesz. Nie wchodźmy w te dyskusję Karol, ale nie ja docelowo upraszcza"
-  },
-  {
-   "entrySlug": "jeden-rabin-powie-tak-drugi-powie-nie",
-   "videoId": "4or8a83cMtE",
-   "episode": {
-    "videoId": "4or8a83cMtE",
-    "title": "Czy marka musi szyć dla wszystkich?",
-    "date": "2026-11-06"
-   },
-   "date": "2026-11-06",
-   "startSeconds": 772,
-   "text": "Podejrzewam, że to format bardziej trafiający do kobiet niż do mężczyzn, ale jak to mówił Karol, to kino klasy B. Na pewno nie powiedziałem, że klasy B. No właśnie. Ch, >> raczej dalej, >> ale się mega wciąga, bo widzisz, że to jest wszystko takie klasy B, klasy B, klasy C. >> Jeden rabin powie tak, a inny powie nie. >> I koniec końców raczej się nie opłaca. Mnie po prostu było szkoda pieniędzy, c"
   },
   {
    "entrySlug": "mariusz-max-kolonko",

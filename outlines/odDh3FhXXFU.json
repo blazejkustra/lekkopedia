@@ -1,0 +1,152 @@
+{
+ "id": "odDh3FhXXFU",
+ "title": "Jedziemy na ZLOT KAMPERÓW",
+ "date": "2026-12-29",
+ "duration": 953,
+ "summary": "Karol i Włodek rozmawiają o przystawce do autonomicznej jazdy George'a Hotza, odpowiedzialności twórców technologii i tempie rozwoju AI, zastanawiając się, czy czują dziś wdzięczność, czy lęk przed przyszłością. W drugiej części czytają mail od widzki Gosi o podróży jej męża ID. Buzzem z Londynu do Polski i snują plany zlotu posiadaczy tego auta.",
+ "topics": [
+  {
+   "start_seconds": 4,
+   "title": "Kamizelka, goście i słówko „płakał”",
+   "summary_1_sentence": "Po żartach z kamizelki w stylu TVN24 prowadzący opowiadają o jedenastoletniej gościni, która co drugie zdanie powtarzała „płakał”, i żartują ze szkoły Niny.",
+   "tags": [
+    "wstęp",
+    "slang",
+    "dzieci",
+    "szkoła",
+    "żarty"
+   ]
+  },
+  {
+   "start_seconds": 111,
+   "title": "George Hotz i Comma.ai",
+   "summary_1_sentence": "Rozmowa o przystawce, dzięki której zwykłe samochody mogą same jechać, oraz o tym, kto odpowiada za ewentualny wypadek.",
+   "tags": [
+    "george hotz",
+    "comma.ai",
+    "autonomiczna jazda",
+    "technologia",
+    "prawo"
+   ]
+  },
+  {
+   "start_seconds": 161,
+   "title": "Czy twórca odpowiada za skutki technologii",
+   "summary_1_sentence": "Fragment wywiadu, w którym Hotz nazywa utratę miejsc pracy problemem politycznym, prowadzi do sporu o odpowiedzialność inżynierów.",
+   "tags": [
+    "ai",
+    "rynek pracy",
+    "odpowiedzialność",
+    "etyka",
+    "automatyzacja"
+   ]
+  },
+  {
+   "start_seconds": 291,
+   "title": "AI a budowa bomby atomowej",
+   "summary_1_sentence": "Prowadzący omawiają film z kanału AI in Context porównujący dzisiejszy wyścig AI do prac nad bombą atomową i naukowców, którzy się z nich wycofali.",
+   "tags": [
+    "ai in context",
+    "oppenheimer",
+    "openai",
+    "anthropic",
+    "bezpieczeństwo ai"
+   ]
+  },
+  {
+   "start_seconds": 394,
+   "title": "Move 37 i tempo postępu",
+   "summary_1_sentence": "Wpis Piotra Czerskiego o jego doświadczeniu „move 37” z nowym modelem staje się okazją do przypomnienia słynnego ruchu AlphaGo w meczu z Lee Sedolem.",
+   "tags": [
+    "piotr czerski",
+    "alphago",
+    "move 37",
+    "llm",
+    "postęp"
+   ]
+  },
+  {
+   "start_seconds": 471,
+   "title": "Wdzięczność czy lęk przed przyszłością",
+   "summary_1_sentence": "Karol i Włodek zastanawiają się, czy są wdzięczni za to, że AI nie jest jeszcze wszechobecna, i jak patrzą na nadchodzące lata.",
+   "tags": [
+    "przyszłość",
+    "lęk",
+    "wdzięczność",
+    "ai",
+    "wiara"
+   ]
+  },
+  {
+   "start_seconds": 577,
+   "title": "Co zostanie po programie",
+   "summary_1_sentence": "Prowadzący żartują, że w przyszłości ktoś za pomocą Claude'a wytnie z ich starych odcinków krótkie fragmenty i uzna, że wszystko przewidzieli.",
+   "tags": [
+    "lekko stronniczy",
+    "claude",
+    "archiwum",
+    "przepowiednie",
+    "max kolonko"
+   ]
+  },
+  {
+   "start_seconds": 629,
+   "title": "Mail od Gosi o ID. Buzzie",
+   "summary_1_sentence": "Gosia opisuje, jak jej mąż Mateusz zaraził rodzinę miłością do ID. Buzza i pojechał nim na święta z Londynu do Polski z kotką Kikimorą.",
+   "tags": [
+    "mail od widzów",
+    "id. buzz",
+    "samochody elektryczne",
+    "podróż",
+    "ładowanie"
+   ]
+  },
+  {
+   "start_seconds": 859,
+   "title": "Zlot ID. Buzzów i malowanie auta",
+   "summary_1_sentence": "Pojawia się pomysł kameralnego zlotu przy stacji ładowania, a na koniec pytanie, czy Włodek powinien ozdobić swój samochód kwiatami w stylu flower power.",
+   "tags": [
+    "zlot",
+    "id. buzz",
+    "stacja ładowania",
+    "społeczność",
+    "flower power"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Włodek Markowicz",
+  "Karol Paciorek",
+  "Nina",
+  "George Hotz",
+  "Dario Amodei",
+  "Robert Oppenheimer",
+  "Grzegorz",
+  "Piotr Czerski",
+  "Lee Sedol",
+  "Mariusz Max Kolonko",
+  "Gosia",
+  "Mateusz"
+ ],
+ "running_jokes": [
+  "„Płakał, płakał” jako powiedzonko jedenastolatki",
+  "Udawana dyskrecja w sprawie elitarnej szkoły Niny (suahili, mandaryński)",
+  "„Abramsy” w nawiązaniu do Mariusza Maxa Kolonki",
+  "ID. Buzz jako zaraźliwa choroba lub wirus",
+  "Przytyki do zasięgu ID. Buzza i ciągłego ładowania"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 213,
+   "text": "That's a political problem. I'm a technical guy."
+  },
+  {
+   "start_seconds": 523,
+   "text": "Myślę, że jest moja egzystencja podszyta niepewnością. Lękiem."
+  },
+  {
+   "start_seconds": 577,
+   "text": "Im się oczy otworzą, jak nam się zamkną."
+  }
+ ]
+}

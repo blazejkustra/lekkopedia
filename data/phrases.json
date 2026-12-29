@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2265,
-  "episodeCount": 2032,
+  "count": 2266,
+  "episodeCount": 2033,
   "byYear": [
    {
     "year": 2011,
@@ -51,7 +51,7 @@
    },
    {
     "year": 2026,
-    "count": 206
+    "count": 207
    }
   ],
   "rank": 1
@@ -235,6 +235,35 @@
   "rank": 7
  },
  {
+  "slug": "fiu-fiu-fiu-ekstra",
+  "phrase": "fiu fiu fiu",
+  "count": 32,
+  "episodeCount": 27,
+  "byYear": [
+   {
+    "year": 2013,
+    "count": 1
+   },
+   {
+    "year": 2022,
+    "count": 7
+   },
+   {
+    "year": 2023,
+    "count": 5
+   },
+   {
+    "year": 2025,
+    "count": 12
+   },
+   {
+    "year": 2026,
+    "count": 7
+   }
+  ],
+  "rank": 8
+ },
+ {
   "slug": "bogactwo-czesc-glowna",
   "phrase": "Bogactwo, część główna",
   "count": 31,
@@ -261,7 +290,7 @@
     "count": 9
    }
   ],
-  "rank": 8
+  "rank": 9
  },
  {
   "slug": "zgadzam-sie-z-przedmowca",
@@ -276,35 +305,6 @@
    {
     "year": 2026,
     "count": 20
-   }
-  ],
-  "rank": 9
- },
- {
-  "slug": "fiu-fiu-fiu-ekstra",
-  "phrase": "fiu fiu fiu",
-  "count": 31,
-  "episodeCount": 26,
-  "byYear": [
-   {
-    "year": 2013,
-    "count": 1
-   },
-   {
-    "year": 2022,
-    "count": 7
-   },
-   {
-    "year": 2023,
-    "count": 5
-   },
-   {
-    "year": 2025,
-    "count": 12
-   },
-   {
-    "year": 2026,
-    "count": 6
    }
   ],
   "rank": 10
@@ -556,6 +556,35 @@
   "rank": 20
  },
  {
+  "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
+  "phrase": "jeden rabin powie tak",
+  "count": 17,
+  "episodeCount": 16,
+  "byYear": [
+   {
+    "year": 2019,
+    "count": 1
+   },
+   {
+    "year": 2022,
+    "count": 1
+   },
+   {
+    "year": 2024,
+    "count": 7
+   },
+   {
+    "year": 2025,
+    "count": 4
+   },
+   {
+    "year": 2026,
+    "count": 4
+   }
+  ],
+  "rank": 21
+ },
+ {
   "slug": "baba-przychodzi-do-lekarza",
   "phrase": "baba do lekarza",
   "count": 17,
@@ -578,7 +607,7 @@
     "count": 1
    }
   ],
-  "rank": 21
+  "rank": 22
  },
  {
   "slug": "juz-widze-ze-nudne",
@@ -593,35 +622,6 @@
    {
     "year": 2026,
     "count": 8
-   }
-  ],
-  "rank": 22
- },
- {
-  "slug": "jeden-rabin-powie-tak-drugi-powie-nie",
-  "phrase": "jeden rabin powie tak",
-  "count": 16,
-  "episodeCount": 15,
-  "byYear": [
-   {
-    "year": 2019,
-    "count": 1
-   },
-   {
-    "year": 2022,
-    "count": 1
-   },
-   {
-    "year": 2024,
-    "count": 7
-   },
-   {
-    "year": 2025,
-    "count": 4
-   },
-   {
-    "year": 2026,
-    "count": 3
    }
   ],
   "rank": 23
