@@ -1,0 +1,140 @@
+{
+ "id": "P8Cve3joXZs",
+ "title": "O co chodzi z ROYAL WATCH?",
+ "date": "2026-12-30",
+ "duration": 1056,
+ "summary": "Prowadzący omawiają odnalezienie skradzionego z krakowskiej biblioteki pierwszego wydania dzieła Kopernika, a potem artykuł portalu Zero o sklepie z luksusowymi zegarkami Royal Watch i jego właścicielu. W drugiej części czytają wiadomości od widzów o radiu prowadzonym przez sztuczną inteligencję oraz o podobieństwie amerykańskiego teledysku do polskiego.",
+ "topics": [
+  {
+   "start_seconds": 1,
+   "title": "Powitanie z Olą i chrapanie",
+   "summary_1_sentence": "Odcinek otwierają żarty z Olą, rozmowa o chrapaniu i wspomnienie wspólnego noclegu w Świnoujściu.",
+   "tags": [
+    "ola",
+    "powitanie",
+    "chrapanie",
+    "świnoujście"
+   ]
+  },
+  {
+   "start_seconds": 78,
+   "title": "Odzyskany Kopernik",
+   "summary_1_sentence": "Prowadzący opowiadają, jak w 1998 roku czytelnik wyniósł z krakowskiej biblioteki pierwsze wydanie „O obrotach sfer niebieskich” i jak po latach egzemplarz wypłynął w brytyjskim antykwariacie.",
+   "tags": [
+    "kopernik",
+    "kradzież",
+    "biblioteka",
+    "kraków",
+    "starodruki"
+   ]
+  },
+  {
+   "start_seconds": 287,
+   "title": "Oddawanie książek do biblioteki",
+   "summary_1_sentence": "Rozmowa schodzi na nieoddane książki i coroczne porządki na półkach, po których zbędne egzemplarze trafiają do biblioteki.",
+   "tags": [
+    "biblioteka",
+    "książki",
+    "porządki"
+   ]
+  },
+  {
+   "start_seconds": 313,
+   "title": "Afera wokół Royal Watch",
+   "summary_1_sentence": "Prowadzący wyjaśniają, czym jest krakowski sklep Royal Watch, i streszczają zarzuty z artykułu na zero.pl wobec Marka Ziemniaka, którym on sam zaprzecza i zapowiada spotkanie w sądzie.",
+   "tags": [
+    "royal watch",
+    "zegarki",
+    "zero.pl",
+    "dziennikarstwo",
+    "influencerzy"
+   ]
+  },
+  {
+   "start_seconds": 599,
+   "title": "Rynek luksusowych zegarków",
+   "summary_1_sentence": "Prowadzący przeglądają ceny Rolexów i Patków, porównują je ze smartwatchami i tłumaczą, jak działa handel używanymi zegarkami.",
+   "tags": [
+    "rolex",
+    "patek philippe",
+    "apple watch",
+    "luksus",
+    "komis"
+   ]
+  },
+  {
+   "start_seconds": 781,
+   "title": "Slop stacja: radio z AI",
+   "summary_1_sentence": "Widz Adam przedstawia hobbystyczne radio, w którym sztuczny głos czyta lokalne wiadomości i zapowiada internetowe klasyki.",
+   "tags": [
+    "radio",
+    "sztuczna inteligencja",
+    "elevenlabs",
+    "widzowie",
+    "stary internet"
+   ]
+  },
+  {
+   "start_seconds": 861,
+   "title": "Plagiaty teledysków",
+   "summary_1_sentence": "List o podobieństwie klipu amerykańskiego rapera do teledysku duetu Rysy prowadzi do rozmowy o kopiowaniu polskich pomysłów za granicą i do pożegnania z widzami.",
+   "tags": [
+    "teledyski",
+    "plagiat",
+    "rysy",
+    "imponderabilia",
+    "inspiracje"
+   ]
+  }
+ ],
+ "people_mentioned": [
+  "Ola",
+  "Karol Paciorek",
+  "Włodek Markowicz",
+  "Mikołaj Kopernik",
+  "Nicolas Cage",
+  "Gracjan Roztocki",
+  "Marta Cienkowska",
+  "Bernard Shapero",
+  "Laura Massey",
+  "Mateusz Borek",
+  "Leonardo DiCaprio",
+  "Paweł Czernich",
+  "Marek Ziemniak",
+  "Michał Koterski",
+  "Mateusz Gamrot",
+  "Adam",
+  "Lech Roch Pawlak",
+  "Klocuch",
+  "Rozkoszny",
+  "Tamek",
+  "Łukasz Stachurko",
+  "Wojciech Urbański",
+  "Michał Pańszczyk",
+  "Sanah",
+  "Doda",
+  "Michał Szpak",
+  "Justyna Steczkowska",
+  "Lady Gaga",
+  "Miley Cyrus"
+ ],
+ "running_jokes": [
+  "Ola komunikuje się alfabetem Morse'a",
+  "Docinki, że jeden z prowadzących wie o wszystkim, co dzieje się w internecie",
+  "Zegarek imitujący Rolexa Submarinera, który przez to wygląda jak podróbka"
+ ],
+ "quotes": [
+  {
+   "start_seconds": 259,
+   "text": "Ziemia nie jest plackiem, nie jest naleśnikiem."
+  },
+  {
+   "start_seconds": 313,
+   "text": "Czy ty możesz przestać wszystko wiedzieć w internecie?"
+  },
+  {
+   "start_seconds": 677,
+   "text": "Apple Watch Ultra jest w takim razie bardzo tanim sposobem na to, żeby nie wyglądać na biednego."
+  }
+ ]
+}
