@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2266,
-   "episodeCount": 2033,
+   "count": 2267,
+   "episodeCount": 2034,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,11 +26,12 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "odDh3FhXXFU",
-     "title": "Jedziemy na ZLOT KAMPERÓW",
-     "date": "2026-12-29"
+     "videoId": "DMsd19QRcYA",
+     "title": "OSTATNI ODCINEK W TYM ROKU",
+     "number": 2761,
+     "date": "2026-12-31"
     },
-    "startSeconds": 944
+    "startSeconds": 865
    },
    "recentCount": 195,
    "homeRank": 1
@@ -546,7 +547,7 @@
     "startSeconds": 411
    },
    "recentCount": 1,
-   "homeRank": 67
+   "homeRank": 66
   },
   {
    "slug": "10-kg-karpia",
@@ -1375,7 +1376,7 @@
     "startSeconds": 543
    },
    "recentCount": 2,
-   "homeRank": 63
+   "homeRank": 62
   },
   {
    "slug": "kryska",
@@ -1823,7 +1824,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 64
+   "homeRank": 63
   },
   {
    "slug": "volkswagen",
@@ -2306,7 +2307,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 68
+   "homeRank": 67
   },
   {
    "slug": "sajonara",
@@ -2586,7 +2587,7 @@
     "startSeconds": null
    },
    "recentCount": 1,
-   "homeRank": 74
+   "homeRank": 73
   },
   {
    "slug": "nintendo-switch",
@@ -3775,8 +3776,8 @@
     },
     "startSeconds": null
    },
-   "recentCount": 2,
-   "homeRank": 62
+   "recentCount": 1,
+   "homeRank": 74
   },
   {
    "slug": "wszystko-jest-na-zywo-i-nieudawane",
@@ -4014,7 +4015,7 @@
     "startSeconds": 1913
    },
    "recentCount": 2,
-   "homeRank": 72
+   "homeRank": 71
   },
   {
    "slug": "be-cringe-be-free",
@@ -4593,7 +4594,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 73
+   "homeRank": 72
   },
   {
    "slug": "czas-pokaze",
@@ -5099,7 +5100,7 @@
     "startSeconds": 3373
    },
    "recentCount": 3,
-   "homeRank": 65
+   "homeRank": 64
   },
   {
    "slug": "wyrob-czekoladopodobny",
@@ -5608,7 +5609,7 @@
     "startSeconds": 327
    },
    "recentCount": 3,
-   "homeRank": 66
+   "homeRank": 65
   },
   {
    "slug": "imponderabilia",
@@ -6575,7 +6576,7 @@
     "startSeconds": 10
    },
    "recentCount": 3,
-   "homeRank": 69
+   "homeRank": 68
   },
   {
    "slug": "departament-dzwiekow",
@@ -6778,7 +6779,7 @@
     "startSeconds": 134
    },
    "recentCount": 3,
-   "homeRank": 70
+   "homeRank": 69
   },
   {
    "slug": "betoniarka-tompolu",
@@ -8215,7 +8216,7 @@
     "startSeconds": 662
    },
    "recentCount": 3,
-   "homeRank": 71
+   "homeRank": 70
   },
   {
    "slug": "to-jest-moje-miasto",
@@ -12112,7 +12113,7 @@
     "startSeconds": 45
    },
    "recentCount": 1,
-   "homeRank": 7
+   "homeRank": 6
   },
   {
    "slug": "koniec-swiata",
@@ -14789,8 +14790,8 @@
     },
     "startSeconds": 63
    },
-   "recentCount": 3,
-   "homeRank": 6
+   "recentCount": 2,
+   "homeRank": 7
   },
   {
    "slug": "top-model",
@@ -40756,6 +40757,19 @@
    "date": "2026-12-29",
    "startSeconds": 944,
    "text": "się wam bardzo nisko. Dziękujemy pięknie za oglądanie tego odcinka. Trzymajcie się i bądźcie >> Lekko. >> Stronniczy."
+  },
+  {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "DMsd19QRcYA",
+   "episode": {
+    "videoId": "DMsd19QRcYA",
+    "title": "OSTATNI ODCINEK W TYM ROKU",
+    "number": 2761,
+    "date": "2026-12-31"
+   },
+   "date": "2026-12-31",
+   "startSeconds": 865,
+   "text": "2027 roku życzymy wam, abyście pozostali lekko >> stronniczy."
   },
   {
    "entrySlug": "pani-kasia",
