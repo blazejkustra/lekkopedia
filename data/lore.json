@@ -12,8 +12,8 @@
    "description": "Hasło kończące odcinki, którym prowadzący zachęcają widzów do bycia lekko stronniczymi.",
    "origin": "Wczesna wersja hasła, „Ja jestem stronniczy”, zamykała LS #2 (2011-02-25).",
    "tier": 5,
-   "count": 2267,
-   "episodeCount": 2034,
+   "count": 2270,
+   "episodeCount": 2035,
    "rank": 1,
    "first": {
     "episode": {
@@ -26,12 +26,11 @@
    },
    "lastSeen": {
     "episode": {
-     "videoId": "DMsd19QRcYA",
+     "videoId": "cFtsfT__McE",
      "title": "OSTATNI ODCINEK W TYM ROKU",
-     "number": 2761,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
-    "startSeconds": 865
+    "startSeconds": 2511
    },
    "recentCount": 195,
    "homeRank": 1
@@ -188,7 +187,7 @@
     "startSeconds": 143
    },
    "recentCount": 4,
-   "homeRank": 24
+   "homeRank": 23
   },
   {
    "slug": "prosze-o-film",
@@ -222,7 +221,7 @@
     },
     "startSeconds": 85
    },
-   "recentCount": 21,
+   "recentCount": 20,
    "homeRank": 2
   },
   {
@@ -298,7 +297,7 @@
     "startSeconds": 284
    },
    "recentCount": 5,
-   "homeRank": 23
+   "homeRank": 22
   },
   {
    "slug": "zapytaj-lekko-stronniczych",
@@ -332,7 +331,7 @@
     "startSeconds": 809
    },
    "recentCount": 3,
-   "homeRank": 35
+   "homeRank": 36
   },
   {
    "slug": "dzien-dobry-tvn",
@@ -579,7 +578,7 @@
     },
     "startSeconds": 530
    },
-   "recentCount": 16,
+   "recentCount": 15,
    "homeRank": 8
   },
   {
@@ -650,8 +649,41 @@
     },
     "startSeconds": 0
    },
-   "recentCount": 13,
-   "homeRank": 9
+   "recentCount": 12,
+   "homeRank": 10
+  },
+  {
+   "slug": "zgadzam-sie-z-przedmowca",
+   "name": "Zgadzam się z przedmówcą",
+   "aliases": [
+    "zgadzam się z przedmówcą",
+    "ja się z nim zgadzam"
+   ],
+   "kind": "joke",
+   "description": "Prowadzący żartobliwie mówią \"zgadzam się z przedmówcą\" lub \"ja się z nim zgadzam\", naśladując język zebrań.",
+   "origin": "Najwcześniej w odcinku #61 (2011-05-23), jako powiedzenie \"ja się z nim zgadzam\".",
+   "tier": 5,
+   "count": 32,
+   "episodeCount": 31,
+   "rank": 19,
+   "first": {
+    "episode": {
+     "videoId": "GGjzfGO17e4",
+     "title": "Polak zjada 125g cukru DZIENNIE",
+     "date": "2025-02-07"
+    },
+    "startSeconds": 426
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cFtsfT__McE",
+     "title": "OSTATNI ODCINEK W TYM ROKU",
+     "date": "2027-01-01"
+    },
+    "startSeconds": 1825
+   },
+   "recentCount": 20,
+   "homeRank": 6
   },
   {
    "slug": "bogactwo-czesc-glowna",
@@ -667,7 +699,7 @@
    "tier": 5,
    "count": 31,
    "episodeCount": 31,
-   "rank": 19,
+   "rank": 20,
    "first": {
     "episode": {
      "videoId": "Q9bz8RUsOUU",
@@ -689,6 +721,39 @@
    "homeRank": 13
   },
   {
+   "slug": "idziesz-do-piekla",
+   "name": "Idziesz do piekła",
+   "aliases": [
+    "idziesz do piekła",
+    "idziesz do pierdla"
+   ],
+   "kind": "joke",
+   "description": "Żartobliwa groźba rzucana pod adresem osób, a nawet przedmiotów, np. \"idziesz do pierdla, pakuj się\" albo \"idziesz do piekła\".",
+   "origin": "Najwcześniej w odcinku #1320 (2020-10-23), przy newsie o uczniu z Mysłowic, który włamał się do e-dziennika, i zdjęciu laptopa w kajdankach.",
+   "tier": 5,
+   "count": 31,
+   "episodeCount": 31,
+   "rank": 21,
+   "first": {
+    "episode": {
+     "videoId": "ebmdW2A_c-M",
+     "title": "Niebo istnieje naprawdę, a piekło jest tu?",
+     "date": "2023-11-07"
+    },
+    "startSeconds": 111
+   },
+   "lastSeen": {
+    "episode": {
+     "videoId": "cFtsfT__McE",
+     "title": "OSTATNI ODCINEK W TYM ROKU",
+     "date": "2027-01-01"
+    },
+    "startSeconds": 226
+   },
+   "recentCount": 14,
+   "homeRank": 9
+  },
+  {
    "slug": "alfa-romeo-matiego",
    "name": "Alfa Romeo Matiego",
    "aliases": [
@@ -701,7 +766,7 @@
    "tier": 4,
    "count": 57,
    "episodeCount": 30,
-   "rank": 20,
+   "rank": 22,
    "first": {
     "episode": {
      "videoId": "C6pq4b6MoEY",
@@ -719,7 +784,7 @@
     "startSeconds": 361
    },
    "recentCount": 19,
-   "homeRank": 6
+   "homeRank": 7
   },
   {
    "slug": "random-fact-na-dzis",
@@ -735,7 +800,7 @@
    "tier": 4,
    "count": 37,
    "episodeCount": 30,
-   "rank": 21,
+   "rank": 23,
    "first": {
     "episode": {
      "videoId": "T1LmjXKoWuc",
@@ -770,7 +835,7 @@
    "tier": 4,
    "count": 33,
    "episodeCount": 30,
-   "rank": 22,
+   "rank": 24,
    "first": {
     "episode": {
      "videoId": "ugeFI8jM5T0",
@@ -790,73 +855,7 @@
     "startSeconds": 118
    },
    "recentCount": 6,
-   "homeRank": 21
-  },
-  {
-   "slug": "zgadzam-sie-z-przedmowca",
-   "name": "Zgadzam się z przedmówcą",
-   "aliases": [
-    "zgadzam się z przedmówcą",
-    "ja się z nim zgadzam"
-   ],
-   "kind": "joke",
-   "description": "Prowadzący żartobliwie mówią \"zgadzam się z przedmówcą\" lub \"ja się z nim zgadzam\", naśladując język zebrań.",
-   "origin": "Najwcześniej w odcinku #61 (2011-05-23), jako powiedzenie \"ja się z nim zgadzam\".",
-   "tier": 4,
-   "count": 31,
-   "episodeCount": 30,
-   "rank": 23,
-   "first": {
-    "episode": {
-     "videoId": "GGjzfGO17e4",
-     "title": "Polak zjada 125g cukru DZIENNIE",
-     "date": "2025-02-07"
-    },
-    "startSeconds": 426
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "tXHgofy6D24",
-     "title": "Włodek odblokował moc specjalną dzięki temu gadżetowi ",
-     "date": "2026-12-22"
-    },
-    "startSeconds": 937
-   },
-   "recentCount": 19,
-   "homeRank": 7
-  },
-  {
-   "slug": "idziesz-do-piekla",
-   "name": "Idziesz do piekła",
-   "aliases": [
-    "idziesz do piekła",
-    "idziesz do pierdla"
-   ],
-   "kind": "joke",
-   "description": "Żartobliwa groźba rzucana pod adresem osób, a nawet przedmiotów, np. \"idziesz do pierdla, pakuj się\" albo \"idziesz do piekła\".",
-   "origin": "Najwcześniej w odcinku #1320 (2020-10-23), przy newsie o uczniu z Mysłowic, który włamał się do e-dziennika, i zdjęciu laptopa w kajdankach.",
-   "tier": 4,
-   "count": 30,
-   "episodeCount": 30,
-   "rank": 24,
-   "first": {
-    "episode": {
-     "videoId": "ebmdW2A_c-M",
-     "title": "Niebo istnieje naprawdę, a piekło jest tu?",
-     "date": "2023-11-07"
-    },
-    "startSeconds": 111
-   },
-   "lastSeen": {
-    "episode": {
-     "videoId": "RxZ-bopNqj0",
-     "title": "Zdrowia, bo zdrowie najważniejsze",
-     "date": "2026-12-24"
-    },
-    "startSeconds": 274
-   },
-   "recentCount": 13,
-   "homeRank": 10
+   "homeRank": 20
   },
   {
    "slug": "janek-spiewak",
@@ -890,7 +889,7 @@
     "startSeconds": 239
    },
    "recentCount": 4,
-   "homeRank": 22
+   "homeRank": 21
   },
   {
    "slug": "maklowicz",
@@ -995,7 +994,7 @@
     "startSeconds": 42
    },
    "recentCount": 7,
-   "homeRank": 20
+   "homeRank": 19
   },
   {
    "slug": "prosze-pana",
@@ -1131,7 +1130,7 @@
     "startSeconds": 381
    },
    "recentCount": 0,
-   "homeRank": 78
+   "homeRank": 89
   },
   {
    "slug": "chlopa-nie-ma",
@@ -1650,7 +1649,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 85
+   "homeRank": 84
   },
   {
    "slug": "mati-montuje-ten-odcinek",
@@ -1994,8 +1993,8 @@
     },
     "startSeconds": 442
    },
-   "recentCount": 9,
-   "homeRank": 19
+   "recentCount": 8,
+   "homeRank": 24
   },
   {
    "slug": "wieliczka",
@@ -2031,7 +2030,7 @@
     "startSeconds": 77
    },
    "recentCount": 1,
-   "homeRank": 81
+   "homeRank": 80
   },
   {
    "slug": "jureczek",
@@ -2720,7 +2719,7 @@
     "startSeconds": null
    },
    "recentCount": 0,
-   "homeRank": 86
+   "homeRank": 85
   },
   {
    "slug": "fryzura-wlodka",
@@ -2788,7 +2787,7 @@
     "startSeconds": null
    },
    "recentCount": 1,
-   "homeRank": 87
+   "homeRank": 86
   },
   {
    "slug": "wszyscy-umrzemy",
@@ -3294,7 +3293,7 @@
     "startSeconds": 628
    },
    "recentCount": 8,
-   "homeRank": 36
+   "homeRank": 35
   },
   {
    "slug": "hrabia-potocki",
@@ -3571,7 +3570,7 @@
     "startSeconds": 9
    },
    "recentCount": 2,
-   "homeRank": 79
+   "homeRank": 78
   },
   {
    "slug": "wodeczek",
@@ -3605,7 +3604,7 @@
     "startSeconds": null
    },
    "recentCount": 1,
-   "homeRank": 80
+   "homeRank": 79
   },
   {
    "slug": "mateusz-grzesiak",
@@ -4225,7 +4224,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 88
+   "homeRank": 87
   },
   {
    "slug": "skarpetki-do-butow",
@@ -4298,7 +4297,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 89
+   "homeRank": 88
   },
   {
    "slug": "pani-bialowas",
@@ -6166,7 +6165,7 @@
     "startSeconds": 89
    },
    "recentCount": 2,
-   "homeRank": 82
+   "homeRank": 81
   },
   {
    "slug": "penis-napoleona",
@@ -7020,7 +7019,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 83
+   "homeRank": 82
   },
   {
    "slug": "fotele-w-studiu",
@@ -7981,7 +7980,7 @@
     "startSeconds": null
    },
    "recentCount": 2,
-   "homeRank": 84
+   "homeRank": 83
   },
   {
    "slug": "rozumiecie-to",
@@ -40772,6 +40771,18 @@
    "text": "2027 roku życzymy wam, abyście pozostali lekko >> stronniczy."
   },
   {
+   "entrySlug": "badzcie-lekko-stronniczy",
+   "videoId": "cFtsfT__McE",
+   "episode": {
+    "videoId": "cFtsfT__McE",
+    "title": "OSTATNI ODCINEK W TYM ROKU",
+    "date": "2027-01-01"
+   },
+   "date": "2027-01-01",
+   "startSeconds": 2511,
+   "text": "Pamiętaj lekko stronniczy. I ty bądź lekko stronniczy."
+  },
+  {
    "entrySlug": "pani-kasia",
    "videoId": "J34kjeeZDWQ",
    "episode": {
@@ -56518,6 +56529,378 @@
    "text": "Niespodziankę mam dla ciebie. >> Tak. >> Mhm. >> I dla ciebie Olu też. >> Specjalnie trzymałem ten ten temat akurat do dziś. Ja myślę, że Ola jak to zobaczy to powie: \"To jest niemożliwe.\" Lecisz aniołku, dawaj."
   },
   {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "GGjzfGO17e4",
+   "episode": {
+    "videoId": "GGjzfGO17e4",
+    "title": "Polak zjada 125g cukru DZIENNIE",
+    "date": "2025-02-07"
+   },
+   "date": "2025-02-07",
+   "startSeconds": 426,
+   "text": "czasu pierwsza wojna światowa to była ostatnia prawdziwa wojna Moim zdaniem potem już Call of Duty zgadzam się z przedmówca i teraz ja od razu Przepraszam wszystkich którzy by może poczują się urażeni poczekajcie aż dożyje płęty tej historii mamy Poznań A jeśli ktoś nie dożyje i się oburzy jeśli ktoś oburzy się już na samym początku i sku wyd jeżeli ktoś jest tak poal"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "seKgPdc-Gzo",
+   "episode": {
+    "videoId": "seKgPdc-Gzo",
+    "title": "Czy to koniec Pandora Gate?",
+    "date": "2025-04-22"
+   },
+   "date": "2025-04-22",
+   "startSeconds": 724,
+   "text": "To jest za dwa tygodnie już. I kiedy wyjeżdżasz? Pierwszego. To czemu nie 30? Bo mam ślub, na który muszę być 30. chciałem powiedzieć, to nie będzie pojazd po twoich znajomych, bo to idziesz. Ale ja mogę, ja nie idę na ślub. Ludzie robiący śluby w majówkę. Naprawdę, kochani, nie róbcie ich w majówkę. Do chuja. Zgadzam się z przedmówcą. W sensie dajcie ludziom mieć wolne i nawet nie ma ręce. Tak. J"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "zCRY3xJweSg",
+   "episode": {
+    "videoId": "zCRY3xJweSg",
+    "title": "Ceny w PRL: Fiat 126p vs Polonez",
+    "date": "2025-06-24"
+   },
+   "date": "2025-06-24",
+   "startSeconds": 584,
+   "text": "rzeczy, zamówił sobie słynną głowę owcy. Zobaczcie zdjęcie w załączniku dla nas. Smakuje po prostu jak bahanina. Najgorszą częścią jedzenia było oglądanie już na koniec gołej czaszki. Wiecie co, jesteście chorymi po Zgadzam się z przedmówcą. Fajnie było spróbować, żeby potem opowiadać znajomym. Z islandzkich przysmaków bardziej polecamy fermentowanego rekina. Pozdrawiamy. My"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "HXScGS0U3M8",
+   "episode": {
+    "videoId": "HXScGS0U3M8",
+    "title": "Widzimy się we wrześniu!",
+    "date": "2025-06-27"
+   },
+   "date": "2025-06-27",
+   "startSeconds": 857,
+   "text": "stolicy się pompują. Tak. To jest powszechna powszechna r Tak, że we Francji się nie lubi paryżan. Zgadzam się z przedmówcą. To z tego z czegoś też wynika w sensie, że ta mentalność ludzi mieszkająca w stolicy, bo żeby była jasność, to czyli może to nie jest kwestia stolicy, tylko tych, którzy wtedy kiedyś mieszkali na dworze. Może, a może to być też kwestia tego, że ludzie mieszkający w stolicy w"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "jVl0eegSolw",
+   "episode": {
+    "videoId": "jVl0eegSolw",
+    "title": "Jak Zduńska Wola walczy z upałami?",
+    "date": "2025-09-12"
+   },
+   "date": "2025-09-12",
+   "startSeconds": 255,
+   "text": ">> A fajnie. Tak apetycznie wygląda w ogóle ten browar. Tak że mam ochotę aż się napić. Naprawdę >> upały upałami, a żyć trzeba. Kradzić sobie z tego. Zgadzam się z przedmówcą. >> Radzą znowolanie. >> Dawaj. >> To pani raczej trudno powiedzieć. Każdemu na pewno bardzo gorąco. A poza tym no co chłodne napoje i siedzieć w cieniu. To jest najlepsza chyba recepta."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "eHR9wV9BA6U",
+   "episode": {
+    "videoId": "eHR9wV9BA6U",
+    "title": "Najpotężniejszy mandat za przekroczenie prędkości ",
+    "date": "2025-09-19"
+   },
+   "date": "2025-09-19",
+   "startSeconds": 585,
+   "text": "nowe to nowe. Pozdrawiam Bartek. O Jezu, jak miło. Dziękujemy ci Bartku, że pracowałeś nad nad NSem, czyli oglądałeś stere odcinki. Jeżeli chodzi o to, co tam pani powiedziała w tym to szczerze ja bym gwiazdka plus ode mnie to jest za taką szczerość. >> Zgadzam się z przedmówcą. >> Nie no to ja szczerze ja nie jestem za tym żeby wymazywać tutaj szczegóły tej tej opowieści, bo i tak to jest nie do "
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "HEI4YqFGTHU",
+   "episode": {
+    "videoId": "HEI4YqFGTHU",
+    "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
+    "date": "2025-09-23"
+   },
+   "date": "2025-09-23",
+   "startSeconds": 227,
+   "text": "Wszyscy o tym wiemy. >> Zgadzam się z przedmówcą. umowne. >> To to nie jest granica na pewno rozwoju biologicznego mózgu. Nie jest, to już wiemy na pewno. Mózg mężczyzny się rozwija, ma final form 25 lat. >> W naszym wieku już jest rozwinięty wystarczająco, bo ja mam wątpliwości po Alesie. >> Nie, >> nie, no bo >> nie, no bo ponoć mózg mężczyzny taką stabilność chemiczną, biologiczną,"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "nY3Aqr41DfE",
+   "episode": {
+    "videoId": "nY3Aqr41DfE",
+    "title": "Znaleźliśmy sposób na długowieczność",
+    "date": "2025-10-03"
+   },
+   "date": "2025-10-03",
+   "startSeconds": 101,
+   "text": ">> You must [ __ ] some code because I not give you [ __ ] PC [ __ ] Więc tak, uniwersytet w Berkeley w Kalifornii, to jest uniwersytet, gdzie przeprowadzono to badanie i jak twierdzi jeden z badaczy Berkeley, Alexi Maro, ludzki pociąg, to jest dlatego o tej normalizacji, że przekroczę wszelkie granice i Jezus Maria trzeba będzie krzyczyć jeszcze głośniej. >> Zgadzam się z przedmówcą."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "FLNgrTCOf8c",
+   "episode": {
+    "videoId": "FLNgrTCOf8c",
+    "title": "Dzisiaj mamy 11 listopada, tak?",
+    "date": "2025-11-11"
+   },
+   "date": "2025-11-11",
+   "startSeconds": 765,
+   "text": "wiem, nie wiem co mam ci powiedzieć. >> Skąd znąd ty je znasz? O >> nie wyobrażam sobie ich nie znać. >> Zgadzam się z przedmówcą. A to to jest znane, to jest znane to w tych flagach Polski to jest znana historia. >> Jaka to jest historia? No posłuchaj >> narodowe >> tak >> na stulecie odzysk splułeś całego swojego pompa paparskaj ze śiałem że to może tak ch tak"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "quII_1BrxEE",
+   "episode": {
+    "videoId": "quII_1BrxEE",
+    "title": "Wybieramy MŁODZIEŻOWE SŁOWO ROKU 2025",
+    "date": "2025-11-18"
+   },
+   "date": "2025-11-18",
+   "startSeconds": 300,
+   "text": ">> No co zrobić? Nie powiem tak. Nie, ja odpowiem na to. Więcej [ __ ] suwów róbcie. Więcej subwów róbcie. Więcej jeszcze róbcie suwów. >> Zgadzam się z przedmówcą. O słabo prezentuje się sytuacja, zwłaszcza Porsche. Według oficjalnych danych finansowych w trzecim kwartale 2025 roku POS prosz odnotowało stratę operacyjną wysokości 96 milionów euro, czyli 4,2 miliony miliarda złotych. To dramatyczn"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "Vse4mBGsz2k",
+   "episode": {
+    "videoId": "Vse4mBGsz2k",
+    "title": "Dlaczego czujemy się samotni?",
+    "date": "2025-12-12"
+   },
+   "date": "2025-12-12",
+   "startSeconds": 93,
+   "text": "które są singlami. >> Nie, to ja to tego tak nie czytam. Ja to czytam tak, że pan Grzegorzowski >> ma większe przekonanie niż mniejsze, >> że ma rację, >> że jest zabawny. >> Zgadzam się z przedmówcą >> i chc być zabawny. >> To już jest któryś raz. No ja nie wiem, ja nie widziałem. >> To nie jest jako żarcie. To nie jest jako >> to jest jako żarcie. >> On chce być zabawny. To jest klapa."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "QhWNmzTCy9A",
+   "episode": {
+    "videoId": "QhWNmzTCy9A",
+    "title": "Jak szybko wygrać finał Jaka to Melodia? [wideoporadnik]",
+    "date": "2026-01-23"
+   },
+   "date": "2026-01-23",
+   "startSeconds": 819,
+   "text": "też przytoczyć te historię, żeby powiedzieć, że szatanuje, że, bo wiesz jak jacy bywają dzieciaki, jakie bywają w liceum. No kurde, okrutne, nie? A tutaj młodzież zachowała się fajnie i jakby dziewczynie nie dostało się za to, co jej stara matka. Można mówić stara, bo 13 kafli. Zgadzam się z przedmówcą. >> Ale ta dziewczyna nie wie gdzie jest"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "cZ8q5ojr1o0",
+   "episode": {
+    "videoId": "cZ8q5ojr1o0",
+    "title": "Czytamy listy od widzów ",
+    "date": "2026-02-13"
+   },
+   "date": "2026-02-13",
+   "startSeconds": 454,
+   "text": ">> A ty? >> Ja lubię sobie z globa na przykład kupić jednego batona, wiesz? >> Jednego czy 40 z różnych miejsc. >> Nie, nie, jeden baton. Żeby jeden baton do mnie jechał, wiesz? Po prostu lubię patrzeć, nie praktycznie w ogóle nie robię zakupów. >> A jak przyjedzie, to wtedy wypominasz, że że długo pan jechał. >> Tak, oczywiście. I nigdy nie daje napiwku. Nie, tak zupełnie słabo. Karol z twojej st"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "H8SeMA7CWYA",
+   "episode": {
+    "videoId": "H8SeMA7CWYA",
+    "title": "Ile pijemy złotego wywaru z chmielu?",
+    "date": "2026-02-20"
+   },
+   "date": "2026-02-20",
+   "startSeconds": 704,
+   "text": "dorwać francuski z formy. Faktycznie dojebany tost z masełkiem i solą siedzi idealnie. Prawda? Prawda. Po prostu na przyszłość nie zadawajcie takich trywialnych pytań, jakbyście byli w Biedrońce, czy wam pokroją. >> Zgadzam się z przedmówcą. >> Teraz, żeby utrzymać satysfakcjonujący poziom śniadań w naszym życiu, musimy szukać dorównującego pieczywa w Poznaniu i Katowicach. Nie uda się wam tego ni"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "waO9YBWg57A",
+   "episode": {
+    "videoId": "waO9YBWg57A",
+    "title": "DEWELOPERUCH - WIELKIE STARCIE",
+    "date": "2026-03-03"
+   },
+   "date": "2026-03-03",
+   "startSeconds": 1157,
+   "text": ">> Uważ, że kobieta powinna płacić. Zgadzam się z przedmówcą. >> To jest twoja niepopularna opinia. Ja się z tobą Ja się z tobą nie zgadzam i uważam, że >> Ale tutaj wych też nie wychodzi kto kogo zaprosił na randkę, bo też często panie zaproszają chyba. >> Znaczy nie, on pisze niezależnie od tego. >> A przepraszam, nie? >> On pisze, że niezależnie od tego, kto zapraszał. Nie, nie, no to powinien "
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "BqjntHDQDoU",
+   "episode": {
+    "videoId": "BqjntHDQDoU",
+    "title": "Jak tańczy się disco polo?",
+    "date": "2026-03-17"
+   },
+   "date": "2026-03-17",
+   "startSeconds": 581,
+   "text": "właśnie coś takiego, że ja zawsze pomijam kto jakie ma koło. Mati tu się, tu się jak raz tu się zgodzimy. >> Zgadzam się z przedmówcą. Ale >> 20 tam Pimp My Ride, bo wcześniej chyba nie było takich. >> Nie, no ależ bez nie chodzi o to, żeby one były nie nie Pimp My Ride, czyli nie, że wielkie i tam się jakiś kuźwa kręci w środku bączek, nie? Po prostu"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "xW-LcprbPmE",
+   "episode": {
+    "videoId": "xW-LcprbPmE",
+    "title": "Msza święta w samochodzie",
+    "date": "2026-03-20"
+   },
+   "date": "2026-03-20",
+   "startSeconds": 869,
+   "text": "się czuję i wychodzę na hama, kiedy nic nie odpowiadam na kichanie innych ludzi. A ja mam to w dupie po prostu, jak mawiał pan Jerzy Urban. Co mnie interesuje, czy ktoś sobie kichnął. Nikomu nie jest to do niczego potrzebne, tylko nakłada społeczną presję i jakiś dziwny obowiązek na nas wszystkich. Przestańmy już. Zgadzasz się? >> Zgadzam? Tak. >> Zgadzam się z przedmówcą. >> Ty nie jakiś zabobą z"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "zp46ntSnthM",
+   "episode": {
+    "videoId": "zp46ntSnthM",
+    "title": "Szymon Majewski vs TVN",
+    "date": "2026-04-21"
+   },
+   "date": "2026-04-21",
+   "startSeconds": 823,
+   "text": "humor. >> Zgadzam się z przedmówcą. >> Znaczy ja wiem, że to jest oczywiście remik i tak dalej, ale to jest ale trzeba to znaleźć. Nie trzeba to znaleźć. Kur trzeba temu nadać trzeba temu nadać tytuł prawdziwa inteligencja. >> Po prostu kocham >> top stosunki treningi dyscyplina. O >> jest jest napis >> tam na końcu. >> Czyli tam na końcu powinno być zero."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "dWT9GO9VnsI",
+   "episode": {
+    "videoId": "dWT9GO9VnsI",
+    "title": "Gdzie się podziało paliwo do F-16?",
+    "date": "2026-04-24"
+   },
+   "date": "2026-04-24",
+   "startSeconds": 430,
+   "text": ">> Zgadzam się z przedmówcą. >> Ale ty nie wiesz kto? >> No Polak. >> Nie wiesz tego. Może Węgier? >> Dwa bratanki. >> Może Węgier? Może Czech. >> Nie nie możesz pracować chyba ani Węgier, ani Czech w polskiej armii. >> No tak. No tak. >> Karol jak Paweł Swidarski może być w radzie mediów. >> Może może. >> Masz rację. Masz rację. Na wstępie dodam tylko, że w związku z przynależnością do"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "xEUpTotxKDY",
+   "episode": {
+    "videoId": "xEUpTotxKDY",
+    "title": "Uniwersum Thermomixa jest głębsze niż myśleliśmy…",
+    "date": "2026-04-28"
+   },
+   "date": "2026-04-28",
+   "startSeconds": 429,
+   "text": "Steczkowska ma lepszy głos niż Katy Perry. Le wysoko, wysoko. >> C >> Zgadzam się z przedmówcą. >> W tłumie fanów nie zabrakło Polaków. To trochę jak z tymi jak z z katastrofami, że wśród ofiar nie było Polaków, a tu jednak wśród ofiar byli Polacy. >> Ty jesteś bezczelny. >> Nagraniem tego momentu podzielił się międzyimi innymi użytkownik TikToka o"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "1Vgwe_lgcgY",
+   "episode": {
+    "videoId": "1Vgwe_lgcgY",
+    "title": "To nie są tanie rzeczy",
+    "date": "2026-04-29"
+   },
+   "date": "2026-04-29",
+   "startSeconds": 807,
+   "text": "najnudniejsze programy są jak dwóch chłopów siedzi się ze sobą zgadza >> zgadzam się z przedmówcą >> straszne nudy paradoksalnie my się zkiem w większości rzeczy pokrywamy oczywiście poza tymi wiadomo >> najważniejszymi >> najważniejszymi ale nie jeżeli chodzi o postawy to my się z wókiem raczej ze sobą zgadzamy no ale to by był tak nudny program jakbyśmy"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "Uy0BST89CSY",
+   "episode": {
+    "videoId": "Uy0BST89CSY",
+    "title": "WITAJ MAJOWA JUTRZENKO",
+    "date": "2026-05-01"
+   },
+   "date": "2026-05-01",
+   "startSeconds": 652,
+   "text": "główna skuram >> pytałam dziewczyn co się stało adres mi pokazuje >> czekaj czekaj bo o co chodzi nie wiem właśnie o co chodzi >> to było ruchne czy co mapa papierowa no to minus jednak nie z tą z tym Audi to się przyznasz >> zgadzam się z przedmówcą"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "NiYq4miIlLw",
+   "episode": {
+    "videoId": "NiYq4miIlLw",
+    "title": "LOVE IS BLIND",
+    "date": "2026-05-19"
+   },
+   "date": "2026-05-19",
+   "startSeconds": 187,
+   "text": "wygląd. Na przykład nie mogą zapytać czy jesteś wysoki albo ile masz wzrostu, albo chyba jakim nawet masz kolor w nie można takie tylko mogą >> Ty to oglądałeś, czy ty to relacjonujesz teraz, bo ktoś in ogląda. >> Tak, tak. Nie no, ja to oglądam stary sam nie wierzę. oczu kąpiel, ale wzroku oderwać nie mogę. [ __ ] stary, >> zgadzam się z przedmówcą. >> Oni najpierw wybierają sobie te pary na blin"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "nsIuB4rG-2c",
+   "episode": {
+    "videoId": "nsIuB4rG-2c",
+    "title": "Olga Tokarczuk o AI",
+    "date": "2026-05-26"
+   },
+   "date": "2026-05-26",
+   "startSeconds": 618,
+   "text": ">> jeszcze raz to >> long >> i wszystko jasne. A pierwsza książka MRZU została wydana w 2013. Od tej pory liczba jego publikacji metodycznie >> metodycznie by nie rzec wręcz lawinowo wzrasta >> jak awaryjność BMW po przekroczeniu 200 000 km. >> Zgadzam się z przedmówcą. >> Remusz Mróz według tygodnika Wprost jest najlepiej zarabiającym pisarzem w Polsce"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "WnSDXJfaLu0",
+   "episode": {
+    "videoId": "WnSDXJfaLu0",
+    "title": "Starcie gigantów: Makłowicz vs. Książulo",
+    "date": "2026-06-26"
+   },
+   "date": "2026-06-26",
+   "startSeconds": 431,
+   "text": "i się oczyście tam no nie ale generalnie się zakochuje. No ale film jest piękny. Boże ten film jest tak wspaniały. Kocham go >> zgadzam się z przedmówcą. Uwielbiam widziałeś >> w zeszłym roku na pewno. >> O gorączkę w tym tygodniu. >> Gorączkę sobie puszczam tak w losowych momentach, jak mi się nudzi. Zamiast filmu na YouTubie włączam sobie kawałek gorączki, sobie oglądam. >> Wiecie co? Widzisz, t"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "PMLoEqj9Gs8",
+   "episode": {
+    "videoId": "PMLoEqj9Gs8",
+    "title": "iPhone Duo. Hit czy kit?",
+    "date": "2026-09-15"
+   },
+   "date": "2026-09-15",
+   "startSeconds": 560,
+   "text": "i tak dalej, że fajnie, że duży ekran w sensie zdjęcia będą ładnie wyglądać, filmy będą ładnie, ale ja mam pada mini, więc wiem jak będę wyglą. >> Ja nie mam, ale ty będziesz miał zawsze w kieszeni. A iPada mini nie masz nigdy. >> Kuszące. Ale ten multitasking to jest bullshit. To nie wiem, że to nie zadziała. >> Zgadzam się z przedmówcą. >> Zadziała. >> Zamów, zamów, zamów, zamów. Ty masz 15."
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "guDZsTcubKg",
+   "episode": {
+    "videoId": "guDZsTcubKg",
+    "title": "Szukamy kół do kampera Włodka ",
+    "date": "2026-10-30"
+   },
+   "date": "2026-10-30",
+   "startSeconds": 139,
+   "text": "po prostu. To jest tylko tyle. >> Zgadzam się z przedmówcą. >> Czy ja wiem? Znaczy nie powiem panu. Na całe szczęście jest z nami też Mateusz, który będzie mógł się tutaj wypowiedzieć co myśli o kłopakach. >> Mega fajna rzecz >> tak naprawdę. To nie >> no Mati w Alfie nie chciałbyś mieć ten felg zwykłych stalowych i kopaków? Aki kur"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "MjWTn6WHxAk",
+   "episode": {
+    "videoId": "MjWTn6WHxAk",
+    "title": "Poznaliśmy nazwisko nowego Jamesa Bonda",
+    "date": "2026-11-24"
+   },
+   "date": "2026-11-24",
+   "startSeconds": 67,
+   "text": ">> Zgadzam się z przedmówcą. >> Ja miałem >> Klejemy. >> Ja miałem z Tomaszem tą definicję głębokiej przyjaźni opartą na własnej na własnych przemyśleniach, na tym, że jeśli z kimś możesz długo nie rozmawiać i czuć się z tym komfortowo, znaczy, że jesteś z kimś w głębokiej relacji. >> Ale kiedy z nim nie rozmawiasz i czujesz się komfortowo, to coś robisz, coś innego. Nie, że siedzisz Włodz, no szc"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "w4tD_lWTSaY",
+   "episode": {
+    "videoId": "w4tD_lWTSaY",
+    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
+    "date": "2026-12-15"
+   },
+   "date": "2026-12-15",
+   "startSeconds": 998,
+   "text": "ma jakieś inspo, które jest od datowane, które da się odszukać, na pewno. >> Czyli ale ty podejrzewasz, że najprawdopodobniej, że ten proces wygląda tak, że widzisz tą książkę, widzisz ten przepis, widzisz to zdjęcie, piszesz swoją książkę i myślisz sobie i zrobię tak samo? Ty też mnie pod przysięgą. >> Nie, no nie no >> Tak. Twoje przypuszczenie, że to jest >> Moje przypuszczenie jest takie, no. "
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "tXHgofy6D24",
+   "episode": {
+    "videoId": "tXHgofy6D24",
+    "title": "Włodek odblokował moc specjalną dzięki temu gadżetowi ",
+    "date": "2026-12-22"
+   },
+   "date": "2026-12-22",
+   "startSeconds": 937,
+   "text": "stara się z tego wyciągnąć jakiś sens i wtedy ułożyć z tego zdanie. I to jest trochę mądrzejsze. Okej, okej, no i Ale tak naprawdę, znaczy jakby są ludzie, którzy pracują po dwie godziny teraz dziennie, nie? >> Oczywiście. >> Nie pokażę ci najciekawszego jeszcze w dzisiejszym odcinku z nowinek technologicznych poza pierścionkiem. No nie, no pierścionek jest. Pierścionek jest przekozacki. >> Zgadza"
+  },
+  {
+   "entrySlug": "zgadzam-sie-z-przedmowca",
+   "videoId": "cFtsfT__McE",
+   "episode": {
+    "videoId": "cFtsfT__McE",
+    "title": "OSTATNI ODCINEK W TYM ROKU",
+    "date": "2027-01-01"
+   },
+   "date": "2027-01-01",
+   "startSeconds": 1825,
+   "text": "zmienia. >> Nic, ja tego nie zauważyłem w ogóle. >> Tak, no. >> Zgadzam się z przedmówcą. >> Oczywiście, że dla nas był to moment, kiedy mogliśmy sobie trochę odpocząć, w sensie mieliśmy ten ekstra dzień wolnego czasu na to, żeby porobić coś innego, pojechać na wakacje i tak dalej. Z mojej strony po prostu wkładają w to inne rzeczy. Ale jeżeli chodzi o format, po prostu wracaliśmy jakby nic się ni"
+  },
+  {
    "entrySlug": "bogactwo-czesc-glowna",
    "videoId": "Q9bz8RUsOUU",
    "episode": {
@@ -56890,6 +57273,378 @@
    "date": "2026-11-06",
    "startSeconds": 248,
    "text": ">> na tej konferencji co teraz byłem >> dzisiaj. >> Tak. >> No >> Mastercard. >> Mastercard. Byłeś na konferencji Mastercard? >> Tak. Branch. bogactwo, część główna skó >> to tam był odnośnie tak mi się skojarzyło odnośnie rozmiarów wagi >> czy ktoś chudy czy ktoś gruby >> że bardzo my to o tym gadaliśmy w lesie ale jakby ten skala rośnie że te środki"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "ebmdW2A_c-M",
+   "episode": {
+    "videoId": "ebmdW2A_c-M",
+    "title": "Niebo istnieje naprawdę, a piekło jest tu?",
+    "date": "2023-11-07"
+   },
+   "date": "2023-11-07",
+   "startSeconds": 111,
+   "text": "że Nauka jest odpowiedzią na wszystkie problemy i pytania No widzisz zjebałeś A ja mówię mówię no właśnie Boże i co teraz No jak co nie czytałeś Biblii co Biblii nie znasz No ostatecznie czy idz idziesz do piekła No nie ja mówię Boże no ale jak do piekła przecież całe życie Myślałem że nie ma piekła ani nieba że po prostu się się po prostu niknie nie jest piekło"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "gytD9705_Bc",
+   "episode": {
+    "videoId": "gytD9705_Bc",
+    "title": "UJAWNIAMY który majonez lepszy: Kielecki czy Winiary?",
+    "date": "2024-04-01"
+   },
+   "date": "2024-04-01",
+   "startSeconds": 275,
+   "text": "No i wtedy [odchrząknięcie] mówię: \"Dobra to odstawię\". Odstawiłem zjadłeś? Nie ułamie jeden pasek. No bo mówię ci, ona tylko weszła o jeden pasek ugryzłem raz. Czyli to jest jakby 1/4 jednego paska zjadłem, więc myślę, że się nie liczy. Liczę. Nie no liczę. No złamałeś pasy ścisły. Idziesz do piekła. Nie, bo jeden jeden posiek mały. Jeden mały. Aha, czyli to już liczysz na mały. Tak."
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "_aLI84JOBts",
+   "episode": {
+    "videoId": "_aLI84JOBts",
+    "title": "Zakazane słowa: PATODEWELOPERKA",
+    "date": "2024-05-06"
+   },
+   "date": "2024-05-06",
+   "startSeconds": 600,
+   "text": "do tego że wszystko Co budujesz to znaczy że jesteś zły idziesz do piekła a ludzie trochę tak mogą myśleć Nie ale tak wracając do tego artykułu bo bo to jest istotne wyrok w tej sprawie zapadł pod koniec 2023 roku sąd uznał że człowiek członek miasto jest nasze naruszył dobra osobiste dom jak można naruć dobra osobiste firmy ale okej nakazano mu skasować i przeprosić za dwa"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "bP7pVJXZyf4",
+   "episode": {
+    "videoId": "bP7pVJXZyf4",
+    "title": "Karol pokazuje swój dom",
+    "date": "2024-05-27"
+   },
+   "date": "2024-05-27",
+   "startSeconds": 63,
+   "text": "że my bardzo so szanujemy bogów różnych i dlatego u nas nie ma tak że jeden Bóg jest ważniejszy niż inny mamy i Kryszna i Jezusa i Maryję idziesz do piekła w każdym raz jesteśmy Karola w gościach bardzo Tutaj jest tak przytulnie mamy rekwizyty Nie zostaw sobie na jakieś inne dni rekwizyty ale ludzie chcą wizie A bo to jest jak strzelba która w pierwszym akcie pokazana musis wystrzelić w"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "QF4nIZZV4xA",
+   "episode": {
+    "videoId": "QF4nIZZV4xA",
+    "title": "Justin Timberlake po \"jednym martini\", jak Polska na Euro 2024 po dwóch meczach. Został tylko honor.",
+    "date": "2024-06-24"
+   },
+   "date": "2024-06-24",
+   "startSeconds": 31,
+   "text": "dawno temu przed jakimś ślubem czy coś chyba przed swoim ślubem czy Ile lat temu 12 O matko idziesz do piekła wiesz jaka jest u mnie warstwa grzechów na duszy jak masz okap albo taką starą patelnię masz tam taki filtr nie i to jest taki otłuszczony taki Ale nie taki ile wy mocie d lata nie mówię o takim okapie takim wiesz z frytury z takim już"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "7UL-gfyxCxE",
+   "episode": {
+    "videoId": "7UL-gfyxCxE",
+    "title": "Joe Biden rezygnuje, zamach na Donalda Trumpa: wybory w USA będą wielką niespodzianką",
+    "date": "2024-07-22"
+   },
+   "date": "2024-07-22",
+   "startSeconds": 167,
+   "text": "ale bo jak zobaczysz to chc twoją realną reakcję oburzająca była aferka że była w samej bieliźnie była aferka że tak można wó w takiej samej bieliźnie występować C to tak można No właśnie idziesz do piekła Wróćmy do Ameryki Drodzy państwo gdzie Być może jako że oglądacie ten odcinek w"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "PWDj0JIHEqk",
+   "episode": {
+    "videoId": "PWDj0JIHEqk",
+    "title": "Klaudia el Dursi: jazda pasem awaryjnym jest warta 3 tysiące",
+    "date": "2024-10-14"
+   },
+   "date": "2024-10-14",
+   "startSeconds": 88,
+   "text": "wino na PZ nie chciałeś A zdradzić tajemnic to już pierwszy tak sprawdzę czy A nie bo ja po nazwie folderu już będziesz wiedział k to dobra to powiem ale to nie do mnie tak I co tam Jakie tam kwiat te kartka na zgodę czemu o tym gadamy C ty zacząłeś to ty powiedziałeś o folderze No FAP do tego daa się fapować spokojnie idziesz do piekła więc"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "8ZcTGGbOEaw",
+   "episode": {
+    "videoId": "8ZcTGGbOEaw",
+    "title": "Nasz Spotify Wrapped 2024",
+    "date": "2024-12-09"
+   },
+   "date": "2024-12-09",
+   "startSeconds": 496,
+   "text": "pegasusa mo Piu kolegów Ja nie miałem mogę odaz nie miałem mój kuzyn Mia komodor ale miałem kolegów co mieli pegazus znam tak co kopali tut pod te wszystkie przekr odprowadzali podatek cytując alesa tam w dwóch tygodni idziesz do piekła myślałem Karol że po rozmawiam o"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "maFqapdB_2A",
+   "episode": {
+    "videoId": "maFqapdB_2A",
+    "title": "Ksiądz po kolędzie",
+    "date": "2025-01-23"
+   },
+   "date": "2025-01-23",
+   "startSeconds": 359,
+   "text": "oglądało kogo chcesz abym ci uwolnił a on tak ja Barabasza czyściec idziesz do piekła a to możemy teraz o kościele jak ż Oczywiście że tak historyczne żagwie z włoskiej marynarki am go właśnie"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "NGlgYRHIHUA",
+   "episode": {
+    "videoId": "NGlgYRHIHUA",
+    "title": "Górale idą na wojnę z Uberem",
+    "date": "2025-02-11"
+   },
+   "date": "2025-02-11",
+   "startSeconds": 904,
+   "text": "Adamem zdjęcie idziesz do piekła kochani kochani Jutro ojciec Adam sz bardzo ciekawy tekst w tygodniku powszechnym przezył ja nie czytałem więc ja jestem ciekaw co kar chce z tego tekstu wyciągną teraz już uderzam kimś innym okej Zobaczmy się a do tego czasu pamiętajcie żeby być lekko stronniczy mocno stronniczy Dziękujemy"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "wEMMDSMoA-E",
+   "episode": {
+    "videoId": "wEMMDSMoA-E",
+    "title": "Tadeusz Batyr i Karol Nawrocki, Remigiusz Mróz i Jakub Jarno - co ich łączy?",
+    "date": "2025-03-24"
+   },
+   "date": "2025-03-24",
+   "startSeconds": 340,
+   "text": "na meczu z Litwą 1 1 dla 1:0 dla Polski ja mówię 1 a z Maltą 1ą a ja z Maltą myślę 3:0 dla Polski A miałeś ziomków tam w liceum w gimnazjum, że chodzili w STS obstawiać? Ja też obstrałem dwa razy. Idziesz do piekła 2 zł staje się normalnie, że przyszedłeś, miałeś kupon i poproszę 2:0 na puszczę i totalnie na"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "SFJlxlzX0b8",
+   "episode": {
+    "videoId": "SFJlxlzX0b8",
+    "title": "O czym rozmawiać z ludźmi: Święta Wielkanocne Edition",
+    "date": "2025-04-21"
+   },
+   "date": "2025-04-21",
+   "startSeconds": 510,
+   "text": "jestod. Jak to? Jak tyż ty taki idziesz do piekła. A jeszcze odnośnie starych rzeczy, jak byłem tam na tej w eskapadzie horror Chwacka, to byłem na wycieczce łódkąśmy łódką do miasteczkach Porecz i tam była taka bazylika stary. Tam były rzeczy z II"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "bVeohvhmFuQ",
+   "episode": {
+    "videoId": "bVeohvhmFuQ",
+    "title": "Jak poszło Nawrockiemu u Donalda Trumpa?",
+    "date": "2025-09-08"
+   },
+   "date": "2025-09-08",
+   "startSeconds": 107,
+   "text": ">> Ja nie miałem edukacji seksualnej w szkole. jeszcze inną rzecz ciekawą o ojcu >> nie ojcu Adamie tak tak wróćmy do ojama że >> wyglądał casualowo bardzo jak przechodzień jak >> w cywiilu tak mówią na przep nie odleciał nigdzie >> tak wódek muszę już kończyć wzywa mnie idziesz do piekła >> jest jeszcze jedna rzecz którą"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "jVl0eegSolw",
+   "episode": {
+    "videoId": "jVl0eegSolw",
+    "title": "Jak Zduńska Wola walczy z upałami?",
+    "date": "2025-09-12"
+   },
+   "date": "2025-09-12",
+   "startSeconds": 629,
+   "text": "wydaje mi się, że tutaj również i ojcowie Kościoła i Adam Szustek się z tobą by się z tym zgodzili, że my >> ojcowie kościoła tacy jak Adam Szustak, >> tacy jak Adam Szustak, tak i Adam Szustak idziesz do piekła. >> Zgodzilibyście, że my sami temu życiu y musimy bądź nie nadać sensu. W sensie jeżeli nie nadamy sensu to właśnie możemy się w pewnym momencie życia obudzić i to może być mając 30 lat, "
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "ApBtao4ZoCY",
+   "episode": {
+    "videoId": "ApBtao4ZoCY",
+    "title": "Uniwersum Makówka Music ",
+    "date": "2025-11-14"
+   },
+   "date": "2025-11-14",
+   "startSeconds": 510,
+   "text": "wszystko. Ja o tym nie wiedziałem. >> No dobrze, dobrze. >> Masz grzech. >> Nie mam grzechu. To nie jest grzech. przede mną rzeczy >> nie schowałem jest >> schow o nie >> idziesz do piekła. >> Jeżeli jednak faktycznie nikt ci się tego nie podjął spieszę z informacjami. Ewa ma 29 lat mieszka w jakiejś wsi niedaleko Końskich mając trzy o Koński. Mati Mati Koński kur Mati to ty ją znasz"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "wFd8TC6GUXQ",
+   "episode": {
+    "videoId": "wFd8TC6GUXQ",
+    "title": "Sprawdzamy nowe przepisy ruchu drogowego",
+    "date": "2025-11-20"
+   },
+   "date": "2025-11-20",
+   "startSeconds": 726,
+   "text": "czy też nawet jakiekolwiek próby, rozumiem, że też miałaby takie takie ten ewangelizacji, przekazania tej dobrej nowiny chłopakowi. >> Ewangelizacja przez dopę. To Jezus pamiętam w Nowym Testamencie często tak >> ewangelizacja przez karę. Wokół tego kontekstu jest to przekazane, że >> tak Jezus powiedział. >> No jak pan Jezus powiedział, >> nie uwierzy idziesz do piekła. >> Tak jest. No musimy to "
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "1kR0BwDowy0",
+   "episode": {
+    "videoId": "1kR0BwDowy0",
+    "title": "Chłop się za babę przebrał",
+    "date": "2025-12-01"
+   },
+   "date": "2025-12-01",
+   "startSeconds": 830,
+   "text": "123 1080. Infarkt. Pomagamy przedsiębiorcom. >> On ma erekcję teraz. Słucha siebie i ma erekcję. >> Idziesz do piekła. >> A czy mógłbyś wszystkim widzom lekko stronniczego, bo ty jesteś naszym tutaj takim nadwornym infaktowiczem, >> bo tutaj na pewno mamy dużo mikrzedsiębiorców, małych przedsiębiorców, >> którzy nie wiedzą o co chodzi. >> Dokładnie. Bo ja też nie wiem o co chodzi. Widzę tylko czas"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "mGDNXkPK8v8",
+   "episode": {
+    "videoId": "mGDNXkPK8v8",
+    "title": "Jak Włodek radzi sobie na siłowni?",
+    "date": "2026-01-13"
+   },
+   "date": "2026-01-13",
+   "startSeconds": 726,
+   "text": ">> no to pójdę zwiedzieć się wyspowiadam z tego pomysłu. >> No bo zapomniałem. No bo zapomniałem. Faktycznie jechałem. Faktycznie jechałem w pociągu, otworzyłem menu w Warsie i zapomniałem, że dziś jest piątek. To prawda. Masz rację. Jako chrześcijanin, jako ochrzczony katolik mam grzech. Tak. Tak jakby in the books. Mam grzech. Idziesz do piekła. >> Powrót z przejścia. Powrót"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "iysnMuLtQro",
+   "episode": {
+    "videoId": "iysnMuLtQro",
+    "title": "Papieski klub piłkarski wcale nie jest taki święty",
+    "date": "2026-01-26"
+   },
+   "date": "2026-01-26",
+   "startSeconds": 196,
+   "text": "nie mają okazji z tobą porozmawiać. >> No nie miał za bardzo też zeszytu. Nie miałem uzupełnionego. >> Nie miałeś zeszytu uzupełnionego. >> Idziesz do piekła. >> Anina już jest antyklerykałką czy jeszcze nie? >> Nie, co ty? Ona w ogóle jest bardzo grzeczna. >> Daj jej czas, bo Igor to rozumiem, że w ogóle jeszcze nie, >> co nie? >> No nie ma ze sztu religii. Nie, >> nie ma, ale nie wiem czy w prze"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "FNOMrPGkZj8",
+   "episode": {
+    "videoId": "FNOMrPGkZj8",
+    "title": "Zaczęło się! AI zastępuje ludzi - Analiza Lekko Stronniczy",
+    "date": "2026-02-02"
+   },
+   "date": "2026-02-02",
+   "startSeconds": 752,
+   "text": ">> idź się wyspowiadaj\". To nie jest śmieszne. >> Właśnie >> nie jest śmieszne. >> Właśnie nie jest właśnie śmieszne. Dlatego mnie śmieszy, że ty się starasz zrobić z tego coś śmiesznego. >> Si w ogóle z tego nie śmieję. Po prostu mówię, że Steve Jobs na to umarł. >> Nie wiem, może to sposób w jaki ty to mówisz. Może >> nie. Może po prostu ciebie bawi śmierć ludzka. >> Może też tak być. >> Może ta"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "1AYzNLv_8bA",
+   "episode": {
+    "videoId": "1AYzNLv_8bA",
+    "title": "Jak brzmi audio przez ziemniaka",
+    "date": "2026-03-02"
+   },
+   "date": "2026-03-02",
+   "startSeconds": 595,
+   "text": "już mam. Dopiero teraz skleiłem w ogóle, że to może chodzić o JP. >> Idziesz do piekła. >> Niepopularna opinia, kochani, pisze do nas Paweł. >> Deweloperzy. Niepopularna opinia jest taka, że deweloperzy to są ludzie. >> Kacper, wyjdź. >> Nie, Paweł pisze tak: \"Sikanie do umywalki jest wygodniejsze niż sikanie do toalety\". Ja się zgadzam. >> Jest wygod. Byłoby, byłoby. Nie wiem czy jest, ale >> nat"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "2a4o-U-eZwg",
+   "episode": {
+    "videoId": "2a4o-U-eZwg",
+    "title": "W jego chłopa wjechało okno",
+    "date": "2026-03-23"
+   },
+   "date": "2026-03-23",
+   "startSeconds": 91,
+   "text": "aud? >> Odpowiem trochę naokoło. Przeszło mi coś innego przez myśl. idziesz do piekła. >> Po pierwsze, pan Ton składowy mam nadzieję, że obejrzy tamten odcinek i być może będzie chciał nagrać jakiś materiał trochę opowiadający ze swojej perspektywy, zwłaszcza o tych sprzętach. To jest bardzo drogi sprzęt. >> Mhm. >> I to jest sprzęt, który grał bardzo,"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "GuZnhNubUiE",
+   "episode": {
+    "videoId": "GuZnhNubUiE",
+    "title": "Modlitwa w celach wojennych - kto ma rację?",
+    "date": "2026-04-06"
+   },
+   "date": "2026-04-06",
+   "startSeconds": 862,
+   "text": "Wielki Piątek, nie idę. W sobotę też nie idę. W niedzielę też się nie wybierę. W poniedziałek za to nie mam w planach iść też do kościoła. >> Okej, rozumiem. >> Idziesz do piekła. >> Ale kiedyś moglibyśmy się razem przejść. Myślę, >> oczywiście, że tak. A do tego czasu moi drodzy zanim my się oczywiście wybierzemy pamiętajcie że być >> być lekko >> stronnie >> i chciałem jeszcze tutaj dopytać bo k"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "oqt44KZZxOI",
+   "episode": {
+    "videoId": "oqt44KZZxOI",
+    "title": "Istnieje coś gorszego od ślepej miłości ",
+    "date": "2026-05-25"
+   },
+   "date": "2026-05-25",
+   "startSeconds": 666,
+   "text": ">> to pasuje przecież do mnie. >> Ty śpisz tak? >> No nie, nie. Czasem śpię tak. Czasem śwież tak. >> Idziesz do piekła. >> Trzymaliśmy. To jest najgorsze. >> To jest najgorsze. Możemy pomniejszać tematy, żeby Radkowi było łatwiej. >> No ty jesteś bezczelny. >> Otrzymałem wiadomość w serwisie Instagram, gdzie można wysyłać wiadomości do siebie. >> To jest szok. >> Jak to w ogóle nagrywamy? To jest"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "81DNm1chvqU",
+   "episode": {
+    "videoId": "81DNm1chvqU",
+    "title": "Instrukcja prania spodni i pościeli",
+    "date": "2026-06-02"
+   },
+   "date": "2026-06-02",
+   "startSeconds": 960,
+   "text": "bezinteresownie czy czy miałeś sprawę? No dokładnie. Więc stól ryj. No damage. >> Okej. To było bardzo chrześcijańskie. Wydaje mi się, że będziesz musiał się z tego wyspowiadać. >> No nie, no bo chciałem być śmieszny. >> Musisz się wyspowiadać. Powiedziałeś stó rryj. Powiedziałeś stól ryj do mnie. Masz grzech. Idziesz do piekła. >> Przepraszam k że powiedz co myślałem,"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "osBOUzPb_4s",
+   "episode": {
+    "videoId": "osBOUzPb_4s",
+    "title": "Elizabeth Holmes powraca. Tym razem na ekrany kinowe",
+    "date": "2026-09-17"
+   },
+   "date": "2026-09-17",
+   "startSeconds": 172,
+   "text": ">> nie, ale to wam spodobałoby mi się. Obejrzyjcie sobie próbę generalną na HBO. Obejrzyjcie sobie rehearsalą. >> To jest tak dobre, to jest tak niekomfortowe. To jest jak siedzenie, a za blisko kogoś idziesz do piekła. >> Czemu miałbym chcieć, żeby mi było niekomfortowo w czasie kiedy to jest"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "TKehmq1RjsI",
+   "episode": {
+    "videoId": "TKehmq1RjsI",
+    "title": "Który z nas jest wyznawcą Apple?",
+    "date": "2026-10-02"
+   },
+   "date": "2026-10-02",
+   "startSeconds": 478,
+   "text": ">> No dobrze. No to w takim razie skoro powiedziałeś wiara bez uczynków jest pusta, mówisz to posiadając starego MacBooka starego iPhona. Twoim uczynkiem, wyznaniem wiary jest zakup co roku nowego. Przecież >> idziesz do piekła, >> pielgrzymujesz do świątyni Appla. Przypominam, stare sklepy, no to była total i ten przy FT avenu cały szklan z wielkim logo jak krzyż i jabłka. Wchodzisz, kłaniasz się"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "hQMnpNYA0r4",
+   "episode": {
+    "videoId": "hQMnpNYA0r4",
+    "title": "Najlepsze życzenia od Bianki i Filipa",
+    "date": "2026-10-26"
+   },
+   "date": "2026-10-26",
+   "startSeconds": 535,
+   "text": "tylko dla mnie. >> I ja wiem, że ona nie zna tego konkretnego Filipa typu ja, czy tam Ady, ale to jest tylko dla mnie. Oni tam usiedli dla mnie. >> Tylko ja do tego mogę walić. >> Idziesz do piekła? >> Tak. Okej. Moja mama to ogląda. Karol >> i pozdrawiam panie. >> Myślę, że o to chodzi, że ktoś znany mówi dla mnie ktoś znany potencjalnie, którego na przykład bardzo szanuję i to jest okej. >> Bard"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "Zk9DEsRKZKE",
+   "episode": {
+    "videoId": "Zk9DEsRKZKE",
+    "title": "Poznajcie LEKKOPEDIĘ",
+    "date": "2026-12-02"
+   },
+   "date": "2026-12-02",
+   "startSeconds": 299,
+   "text": ">> A nie, no jeden jeden jeden prawy. >> Co to jest? Idziesz do piekła? Gdzie jest ten szustliwe? No to to to tylko nie skumało, że z szóstakiem. No bo jednak umówmy się całą stronkę i te teksty pisało ai >> czy Błażej. Błażej jeżeli to ty napisz proszę cię. >> Jeżeli jedno jajko gotuje się trzy minuty to ile gotują się dwajka? No to egzamin gimzjalny pewnie."
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "RxZ-bopNqj0",
+   "episode": {
+    "videoId": "RxZ-bopNqj0",
+    "title": "Zdrowia, bo zdrowie najważniejsze",
+    "date": "2026-12-24"
+   },
+   "date": "2026-12-24",
+   "startSeconds": 274,
+   "text": ">> Nie pamiętam. >> Idziesz do piekła. I życzeniami szczęścia. Katolicy i prawosławni dzielą się opłatkiem, prosforą symbolicznym przedstawieniem Jezusa Chrystusa. Jest. Należy skosztować każdej potrawy na stole, aby nadchodzący rok był obfity. No nie, myślę, że po to, żeby się nażreć. I dostatni. >> Okej. >> A potem, a jest napisane, że a potem wszyscy siadają do stolika i rozmawiają"
+  },
+  {
+   "entrySlug": "idziesz-do-piekla",
+   "videoId": "cFtsfT__McE",
+   "episode": {
+    "videoId": "cFtsfT__McE",
+    "title": "OSTATNI ODCINEK W TYM ROKU",
+    "date": "2027-01-01"
+   },
+   "date": "2027-01-01",
+   "startSeconds": 226,
+   "text": "gdzieś w lutym tego roku takie przemyślenie, które tak między Bogiem a prawdą nie wiem do końca z czego wynikało. >> To ostrożnie z tym między Bogiem a prawdą. >> Tak się mówi. >> Wiem, ale jakby >> Ja wiem, ja wiem, bo to przecież, a te uszy nie mogą. Dobrze. >> Idziesz do piekła. >> Zanotowałem sobie w pamiętniczku, że >> gdzieś pod koniec roku powiem Włodkowi, żebyśmy zrobili przerwę. I tak sob"
   },
   {
    "entrySlug": "alfa-romeo-matiego",
@@ -58003,726 +58758,6 @@
    "date": "2026-11-04",
    "startSeconds": 118,
    "text": ">> zobaczymy. Czas pokaże. Czas pokażę. >> Serdecznie dzisiaj gościem >> podcast, który trwa. Podcast, który trwa 11 minut. Ciekawe. >> Bu disco polo, prawda? >> Witam. Pięknie. >> To za kurde, a czemu >> czemu to jest takie dobre? Ja też nie wiem >> czemu my nie mamy więcej pewności siebie. Karol, >> rączki jak z bursztynu. >> Mianowicie gdybym był zaproszony. Jest"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "GGjzfGO17e4",
-   "episode": {
-    "videoId": "GGjzfGO17e4",
-    "title": "Polak zjada 125g cukru DZIENNIE",
-    "date": "2025-02-07"
-   },
-   "date": "2025-02-07",
-   "startSeconds": 426,
-   "text": "czasu pierwsza wojna światowa to była ostatnia prawdziwa wojna Moim zdaniem potem już Call of Duty zgadzam się z przedmówca i teraz ja od razu Przepraszam wszystkich którzy by może poczują się urażeni poczekajcie aż dożyje płęty tej historii mamy Poznań A jeśli ktoś nie dożyje i się oburzy jeśli ktoś oburzy się już na samym początku i sku wyd jeżeli ktoś jest tak poal"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "seKgPdc-Gzo",
-   "episode": {
-    "videoId": "seKgPdc-Gzo",
-    "title": "Czy to koniec Pandora Gate?",
-    "date": "2025-04-22"
-   },
-   "date": "2025-04-22",
-   "startSeconds": 724,
-   "text": "To jest za dwa tygodnie już. I kiedy wyjeżdżasz? Pierwszego. To czemu nie 30? Bo mam ślub, na który muszę być 30. chciałem powiedzieć, to nie będzie pojazd po twoich znajomych, bo to idziesz. Ale ja mogę, ja nie idę na ślub. Ludzie robiący śluby w majówkę. Naprawdę, kochani, nie róbcie ich w majówkę. Do chuja. Zgadzam się z przedmówcą. W sensie dajcie ludziom mieć wolne i nawet nie ma ręce. Tak. J"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "zCRY3xJweSg",
-   "episode": {
-    "videoId": "zCRY3xJweSg",
-    "title": "Ceny w PRL: Fiat 126p vs Polonez",
-    "date": "2025-06-24"
-   },
-   "date": "2025-06-24",
-   "startSeconds": 584,
-   "text": "rzeczy, zamówił sobie słynną głowę owcy. Zobaczcie zdjęcie w załączniku dla nas. Smakuje po prostu jak bahanina. Najgorszą częścią jedzenia było oglądanie już na koniec gołej czaszki. Wiecie co, jesteście chorymi po Zgadzam się z przedmówcą. Fajnie było spróbować, żeby potem opowiadać znajomym. Z islandzkich przysmaków bardziej polecamy fermentowanego rekina. Pozdrawiamy. My"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "HXScGS0U3M8",
-   "episode": {
-    "videoId": "HXScGS0U3M8",
-    "title": "Widzimy się we wrześniu!",
-    "date": "2025-06-27"
-   },
-   "date": "2025-06-27",
-   "startSeconds": 857,
-   "text": "stolicy się pompują. Tak. To jest powszechna powszechna r Tak, że we Francji się nie lubi paryżan. Zgadzam się z przedmówcą. To z tego z czegoś też wynika w sensie, że ta mentalność ludzi mieszkająca w stolicy, bo żeby była jasność, to czyli może to nie jest kwestia stolicy, tylko tych, którzy wtedy kiedyś mieszkali na dworze. Może, a może to być też kwestia tego, że ludzie mieszkający w stolicy w"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "jVl0eegSolw",
-   "episode": {
-    "videoId": "jVl0eegSolw",
-    "title": "Jak Zduńska Wola walczy z upałami?",
-    "date": "2025-09-12"
-   },
-   "date": "2025-09-12",
-   "startSeconds": 255,
-   "text": ">> A fajnie. Tak apetycznie wygląda w ogóle ten browar. Tak że mam ochotę aż się napić. Naprawdę >> upały upałami, a żyć trzeba. Kradzić sobie z tego. Zgadzam się z przedmówcą. >> Radzą znowolanie. >> Dawaj. >> To pani raczej trudno powiedzieć. Każdemu na pewno bardzo gorąco. A poza tym no co chłodne napoje i siedzieć w cieniu. To jest najlepsza chyba recepta."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "eHR9wV9BA6U",
-   "episode": {
-    "videoId": "eHR9wV9BA6U",
-    "title": "Najpotężniejszy mandat za przekroczenie prędkości ",
-    "date": "2025-09-19"
-   },
-   "date": "2025-09-19",
-   "startSeconds": 585,
-   "text": "nowe to nowe. Pozdrawiam Bartek. O Jezu, jak miło. Dziękujemy ci Bartku, że pracowałeś nad nad NSem, czyli oglądałeś stere odcinki. Jeżeli chodzi o to, co tam pani powiedziała w tym to szczerze ja bym gwiazdka plus ode mnie to jest za taką szczerość. >> Zgadzam się z przedmówcą. >> Nie no to ja szczerze ja nie jestem za tym żeby wymazywać tutaj szczegóły tej tej opowieści, bo i tak to jest nie do "
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "HEI4YqFGTHU",
-   "episode": {
-    "videoId": "HEI4YqFGTHU",
-    "title": "MAMY (prawie) MISTRZÓW ŚWIATA",
-    "date": "2025-09-23"
-   },
-   "date": "2025-09-23",
-   "startSeconds": 227,
-   "text": "Wszyscy o tym wiemy. >> Zgadzam się z przedmówcą. umowne. >> To to nie jest granica na pewno rozwoju biologicznego mózgu. Nie jest, to już wiemy na pewno. Mózg mężczyzny się rozwija, ma final form 25 lat. >> W naszym wieku już jest rozwinięty wystarczająco, bo ja mam wątpliwości po Alesie. >> Nie, >> nie, no bo >> nie, no bo ponoć mózg mężczyzny taką stabilność chemiczną, biologiczną,"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "nY3Aqr41DfE",
-   "episode": {
-    "videoId": "nY3Aqr41DfE",
-    "title": "Znaleźliśmy sposób na długowieczność",
-    "date": "2025-10-03"
-   },
-   "date": "2025-10-03",
-   "startSeconds": 101,
-   "text": ">> You must [ __ ] some code because I not give you [ __ ] PC [ __ ] Więc tak, uniwersytet w Berkeley w Kalifornii, to jest uniwersytet, gdzie przeprowadzono to badanie i jak twierdzi jeden z badaczy Berkeley, Alexi Maro, ludzki pociąg, to jest dlatego o tej normalizacji, że przekroczę wszelkie granice i Jezus Maria trzeba będzie krzyczyć jeszcze głośniej. >> Zgadzam się z przedmówcą."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "FLNgrTCOf8c",
-   "episode": {
-    "videoId": "FLNgrTCOf8c",
-    "title": "Dzisiaj mamy 11 listopada, tak?",
-    "date": "2025-11-11"
-   },
-   "date": "2025-11-11",
-   "startSeconds": 765,
-   "text": "wiem, nie wiem co mam ci powiedzieć. >> Skąd znąd ty je znasz? O >> nie wyobrażam sobie ich nie znać. >> Zgadzam się z przedmówcą. A to to jest znane, to jest znane to w tych flagach Polski to jest znana historia. >> Jaka to jest historia? No posłuchaj >> narodowe >> tak >> na stulecie odzysk splułeś całego swojego pompa paparskaj ze śiałem że to może tak ch tak"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "quII_1BrxEE",
-   "episode": {
-    "videoId": "quII_1BrxEE",
-    "title": "Wybieramy MŁODZIEŻOWE SŁOWO ROKU 2025",
-    "date": "2025-11-18"
-   },
-   "date": "2025-11-18",
-   "startSeconds": 300,
-   "text": ">> No co zrobić? Nie powiem tak. Nie, ja odpowiem na to. Więcej [ __ ] suwów róbcie. Więcej subwów róbcie. Więcej jeszcze róbcie suwów. >> Zgadzam się z przedmówcą. O słabo prezentuje się sytuacja, zwłaszcza Porsche. Według oficjalnych danych finansowych w trzecim kwartale 2025 roku POS prosz odnotowało stratę operacyjną wysokości 96 milionów euro, czyli 4,2 miliony miliarda złotych. To dramatyczn"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "Vse4mBGsz2k",
-   "episode": {
-    "videoId": "Vse4mBGsz2k",
-    "title": "Dlaczego czujemy się samotni?",
-    "date": "2025-12-12"
-   },
-   "date": "2025-12-12",
-   "startSeconds": 93,
-   "text": "które są singlami. >> Nie, to ja to tego tak nie czytam. Ja to czytam tak, że pan Grzegorzowski >> ma większe przekonanie niż mniejsze, >> że ma rację, >> że jest zabawny. >> Zgadzam się z przedmówcą >> i chc być zabawny. >> To już jest któryś raz. No ja nie wiem, ja nie widziałem. >> To nie jest jako żarcie. To nie jest jako >> to jest jako żarcie. >> On chce być zabawny. To jest klapa."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "QhWNmzTCy9A",
-   "episode": {
-    "videoId": "QhWNmzTCy9A",
-    "title": "Jak szybko wygrać finał Jaka to Melodia? [wideoporadnik]",
-    "date": "2026-01-23"
-   },
-   "date": "2026-01-23",
-   "startSeconds": 819,
-   "text": "też przytoczyć te historię, żeby powiedzieć, że szatanuje, że, bo wiesz jak jacy bywają dzieciaki, jakie bywają w liceum. No kurde, okrutne, nie? A tutaj młodzież zachowała się fajnie i jakby dziewczynie nie dostało się za to, co jej stara matka. Można mówić stara, bo 13 kafli. Zgadzam się z przedmówcą. >> Ale ta dziewczyna nie wie gdzie jest"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "cZ8q5ojr1o0",
-   "episode": {
-    "videoId": "cZ8q5ojr1o0",
-    "title": "Czytamy listy od widzów ",
-    "date": "2026-02-13"
-   },
-   "date": "2026-02-13",
-   "startSeconds": 454,
-   "text": ">> A ty? >> Ja lubię sobie z globa na przykład kupić jednego batona, wiesz? >> Jednego czy 40 z różnych miejsc. >> Nie, nie, jeden baton. Żeby jeden baton do mnie jechał, wiesz? Po prostu lubię patrzeć, nie praktycznie w ogóle nie robię zakupów. >> A jak przyjedzie, to wtedy wypominasz, że że długo pan jechał. >> Tak, oczywiście. I nigdy nie daje napiwku. Nie, tak zupełnie słabo. Karol z twojej st"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "H8SeMA7CWYA",
-   "episode": {
-    "videoId": "H8SeMA7CWYA",
-    "title": "Ile pijemy złotego wywaru z chmielu?",
-    "date": "2026-02-20"
-   },
-   "date": "2026-02-20",
-   "startSeconds": 704,
-   "text": "dorwać francuski z formy. Faktycznie dojebany tost z masełkiem i solą siedzi idealnie. Prawda? Prawda. Po prostu na przyszłość nie zadawajcie takich trywialnych pytań, jakbyście byli w Biedrońce, czy wam pokroją. >> Zgadzam się z przedmówcą. >> Teraz, żeby utrzymać satysfakcjonujący poziom śniadań w naszym życiu, musimy szukać dorównującego pieczywa w Poznaniu i Katowicach. Nie uda się wam tego ni"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "waO9YBWg57A",
-   "episode": {
-    "videoId": "waO9YBWg57A",
-    "title": "DEWELOPERUCH - WIELKIE STARCIE",
-    "date": "2026-03-03"
-   },
-   "date": "2026-03-03",
-   "startSeconds": 1157,
-   "text": ">> Uważ, że kobieta powinna płacić. Zgadzam się z przedmówcą. >> To jest twoja niepopularna opinia. Ja się z tobą Ja się z tobą nie zgadzam i uważam, że >> Ale tutaj wych też nie wychodzi kto kogo zaprosił na randkę, bo też często panie zaproszają chyba. >> Znaczy nie, on pisze niezależnie od tego. >> A przepraszam, nie? >> On pisze, że niezależnie od tego, kto zapraszał. Nie, nie, no to powinien "
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "BqjntHDQDoU",
-   "episode": {
-    "videoId": "BqjntHDQDoU",
-    "title": "Jak tańczy się disco polo?",
-    "date": "2026-03-17"
-   },
-   "date": "2026-03-17",
-   "startSeconds": 581,
-   "text": "właśnie coś takiego, że ja zawsze pomijam kto jakie ma koło. Mati tu się, tu się jak raz tu się zgodzimy. >> Zgadzam się z przedmówcą. Ale >> 20 tam Pimp My Ride, bo wcześniej chyba nie było takich. >> Nie, no ależ bez nie chodzi o to, żeby one były nie nie Pimp My Ride, czyli nie, że wielkie i tam się jakiś kuźwa kręci w środku bączek, nie? Po prostu"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "xW-LcprbPmE",
-   "episode": {
-    "videoId": "xW-LcprbPmE",
-    "title": "Msza święta w samochodzie",
-    "date": "2026-03-20"
-   },
-   "date": "2026-03-20",
-   "startSeconds": 869,
-   "text": "się czuję i wychodzę na hama, kiedy nic nie odpowiadam na kichanie innych ludzi. A ja mam to w dupie po prostu, jak mawiał pan Jerzy Urban. Co mnie interesuje, czy ktoś sobie kichnął. Nikomu nie jest to do niczego potrzebne, tylko nakłada społeczną presję i jakiś dziwny obowiązek na nas wszystkich. Przestańmy już. Zgadzasz się? >> Zgadzam? Tak. >> Zgadzam się z przedmówcą. >> Ty nie jakiś zabobą z"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "zp46ntSnthM",
-   "episode": {
-    "videoId": "zp46ntSnthM",
-    "title": "Szymon Majewski vs TVN",
-    "date": "2026-04-21"
-   },
-   "date": "2026-04-21",
-   "startSeconds": 823,
-   "text": "humor. >> Zgadzam się z przedmówcą. >> Znaczy ja wiem, że to jest oczywiście remik i tak dalej, ale to jest ale trzeba to znaleźć. Nie trzeba to znaleźć. Kur trzeba temu nadać trzeba temu nadać tytuł prawdziwa inteligencja. >> Po prostu kocham >> top stosunki treningi dyscyplina. O >> jest jest napis >> tam na końcu. >> Czyli tam na końcu powinno być zero."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "dWT9GO9VnsI",
-   "episode": {
-    "videoId": "dWT9GO9VnsI",
-    "title": "Gdzie się podziało paliwo do F-16?",
-    "date": "2026-04-24"
-   },
-   "date": "2026-04-24",
-   "startSeconds": 430,
-   "text": ">> Zgadzam się z przedmówcą. >> Ale ty nie wiesz kto? >> No Polak. >> Nie wiesz tego. Może Węgier? >> Dwa bratanki. >> Może Węgier? Może Czech. >> Nie nie możesz pracować chyba ani Węgier, ani Czech w polskiej armii. >> No tak. No tak. >> Karol jak Paweł Swidarski może być w radzie mediów. >> Może może. >> Masz rację. Masz rację. Na wstępie dodam tylko, że w związku z przynależnością do"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "xEUpTotxKDY",
-   "episode": {
-    "videoId": "xEUpTotxKDY",
-    "title": "Uniwersum Thermomixa jest głębsze niż myśleliśmy…",
-    "date": "2026-04-28"
-   },
-   "date": "2026-04-28",
-   "startSeconds": 429,
-   "text": "Steczkowska ma lepszy głos niż Katy Perry. Le wysoko, wysoko. >> C >> Zgadzam się z przedmówcą. >> W tłumie fanów nie zabrakło Polaków. To trochę jak z tymi jak z z katastrofami, że wśród ofiar nie było Polaków, a tu jednak wśród ofiar byli Polacy. >> Ty jesteś bezczelny. >> Nagraniem tego momentu podzielił się międzyimi innymi użytkownik TikToka o"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "1Vgwe_lgcgY",
-   "episode": {
-    "videoId": "1Vgwe_lgcgY",
-    "title": "To nie są tanie rzeczy",
-    "date": "2026-04-29"
-   },
-   "date": "2026-04-29",
-   "startSeconds": 807,
-   "text": "najnudniejsze programy są jak dwóch chłopów siedzi się ze sobą zgadza >> zgadzam się z przedmówcą >> straszne nudy paradoksalnie my się zkiem w większości rzeczy pokrywamy oczywiście poza tymi wiadomo >> najważniejszymi >> najważniejszymi ale nie jeżeli chodzi o postawy to my się z wókiem raczej ze sobą zgadzamy no ale to by był tak nudny program jakbyśmy"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "Uy0BST89CSY",
-   "episode": {
-    "videoId": "Uy0BST89CSY",
-    "title": "WITAJ MAJOWA JUTRZENKO",
-    "date": "2026-05-01"
-   },
-   "date": "2026-05-01",
-   "startSeconds": 652,
-   "text": "główna skuram >> pytałam dziewczyn co się stało adres mi pokazuje >> czekaj czekaj bo o co chodzi nie wiem właśnie o co chodzi >> to było ruchne czy co mapa papierowa no to minus jednak nie z tą z tym Audi to się przyznasz >> zgadzam się z przedmówcą"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "NiYq4miIlLw",
-   "episode": {
-    "videoId": "NiYq4miIlLw",
-    "title": "LOVE IS BLIND",
-    "date": "2026-05-19"
-   },
-   "date": "2026-05-19",
-   "startSeconds": 187,
-   "text": "wygląd. Na przykład nie mogą zapytać czy jesteś wysoki albo ile masz wzrostu, albo chyba jakim nawet masz kolor w nie można takie tylko mogą >> Ty to oglądałeś, czy ty to relacjonujesz teraz, bo ktoś in ogląda. >> Tak, tak. Nie no, ja to oglądam stary sam nie wierzę. oczu kąpiel, ale wzroku oderwać nie mogę. [ __ ] stary, >> zgadzam się z przedmówcą. >> Oni najpierw wybierają sobie te pary na blin"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "nsIuB4rG-2c",
-   "episode": {
-    "videoId": "nsIuB4rG-2c",
-    "title": "Olga Tokarczuk o AI",
-    "date": "2026-05-26"
-   },
-   "date": "2026-05-26",
-   "startSeconds": 618,
-   "text": ">> jeszcze raz to >> long >> i wszystko jasne. A pierwsza książka MRZU została wydana w 2013. Od tej pory liczba jego publikacji metodycznie >> metodycznie by nie rzec wręcz lawinowo wzrasta >> jak awaryjność BMW po przekroczeniu 200 000 km. >> Zgadzam się z przedmówcą. >> Remusz Mróz według tygodnika Wprost jest najlepiej zarabiającym pisarzem w Polsce"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "WnSDXJfaLu0",
-   "episode": {
-    "videoId": "WnSDXJfaLu0",
-    "title": "Starcie gigantów: Makłowicz vs. Książulo",
-    "date": "2026-06-26"
-   },
-   "date": "2026-06-26",
-   "startSeconds": 431,
-   "text": "i się oczyście tam no nie ale generalnie się zakochuje. No ale film jest piękny. Boże ten film jest tak wspaniały. Kocham go >> zgadzam się z przedmówcą. Uwielbiam widziałeś >> w zeszłym roku na pewno. >> O gorączkę w tym tygodniu. >> Gorączkę sobie puszczam tak w losowych momentach, jak mi się nudzi. Zamiast filmu na YouTubie włączam sobie kawałek gorączki, sobie oglądam. >> Wiecie co? Widzisz, t"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "PMLoEqj9Gs8",
-   "episode": {
-    "videoId": "PMLoEqj9Gs8",
-    "title": "iPhone Duo. Hit czy kit?",
-    "date": "2026-09-15"
-   },
-   "date": "2026-09-15",
-   "startSeconds": 560,
-   "text": "i tak dalej, że fajnie, że duży ekran w sensie zdjęcia będą ładnie wyglądać, filmy będą ładnie, ale ja mam pada mini, więc wiem jak będę wyglą. >> Ja nie mam, ale ty będziesz miał zawsze w kieszeni. A iPada mini nie masz nigdy. >> Kuszące. Ale ten multitasking to jest bullshit. To nie wiem, że to nie zadziała. >> Zgadzam się z przedmówcą. >> Zadziała. >> Zamów, zamów, zamów, zamów. Ty masz 15."
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "guDZsTcubKg",
-   "episode": {
-    "videoId": "guDZsTcubKg",
-    "title": "Szukamy kół do kampera Włodka ",
-    "date": "2026-10-30"
-   },
-   "date": "2026-10-30",
-   "startSeconds": 139,
-   "text": "po prostu. To jest tylko tyle. >> Zgadzam się z przedmówcą. >> Czy ja wiem? Znaczy nie powiem panu. Na całe szczęście jest z nami też Mateusz, który będzie mógł się tutaj wypowiedzieć co myśli o kłopakach. >> Mega fajna rzecz >> tak naprawdę. To nie >> no Mati w Alfie nie chciałbyś mieć ten felg zwykłych stalowych i kopaków? Aki kur"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "MjWTn6WHxAk",
-   "episode": {
-    "videoId": "MjWTn6WHxAk",
-    "title": "Poznaliśmy nazwisko nowego Jamesa Bonda",
-    "date": "2026-11-24"
-   },
-   "date": "2026-11-24",
-   "startSeconds": 67,
-   "text": ">> Zgadzam się z przedmówcą. >> Ja miałem >> Klejemy. >> Ja miałem z Tomaszem tą definicję głębokiej przyjaźni opartą na własnej na własnych przemyśleniach, na tym, że jeśli z kimś możesz długo nie rozmawiać i czuć się z tym komfortowo, znaczy, że jesteś z kimś w głębokiej relacji. >> Ale kiedy z nim nie rozmawiasz i czujesz się komfortowo, to coś robisz, coś innego. Nie, że siedzisz Włodz, no szc"
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "w4tD_lWTSaY",
-   "episode": {
-    "videoId": "w4tD_lWTSaY",
-    "title": "Jest aferą o KSIĄŻKĘ KUCHARSKĄ ",
-    "date": "2026-12-15"
-   },
-   "date": "2026-12-15",
-   "startSeconds": 998,
-   "text": "ma jakieś inspo, które jest od datowane, które da się odszukać, na pewno. >> Czyli ale ty podejrzewasz, że najprawdopodobniej, że ten proces wygląda tak, że widzisz tą książkę, widzisz ten przepis, widzisz to zdjęcie, piszesz swoją książkę i myślisz sobie i zrobię tak samo? Ty też mnie pod przysięgą. >> Nie, no nie no >> Tak. Twoje przypuszczenie, że to jest >> Moje przypuszczenie jest takie, no. "
-  },
-  {
-   "entrySlug": "zgadzam-sie-z-przedmowca",
-   "videoId": "tXHgofy6D24",
-   "episode": {
-    "videoId": "tXHgofy6D24",
-    "title": "Włodek odblokował moc specjalną dzięki temu gadżetowi ",
-    "date": "2026-12-22"
-   },
-   "date": "2026-12-22",
-   "startSeconds": 937,
-   "text": "stara się z tego wyciągnąć jakiś sens i wtedy ułożyć z tego zdanie. I to jest trochę mądrzejsze. Okej, okej, no i Ale tak naprawdę, znaczy jakby są ludzie, którzy pracują po dwie godziny teraz dziennie, nie? >> Oczywiście. >> Nie pokażę ci najciekawszego jeszcze w dzisiejszym odcinku z nowinek technologicznych poza pierścionkiem. No nie, no pierścionek jest. Pierścionek jest przekozacki. >> Zgadza"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "ebmdW2A_c-M",
-   "episode": {
-    "videoId": "ebmdW2A_c-M",
-    "title": "Niebo istnieje naprawdę, a piekło jest tu?",
-    "date": "2023-11-07"
-   },
-   "date": "2023-11-07",
-   "startSeconds": 111,
-   "text": "że Nauka jest odpowiedzią na wszystkie problemy i pytania No widzisz zjebałeś A ja mówię mówię no właśnie Boże i co teraz No jak co nie czytałeś Biblii co Biblii nie znasz No ostatecznie czy idz idziesz do piekła No nie ja mówię Boże no ale jak do piekła przecież całe życie Myślałem że nie ma piekła ani nieba że po prostu się się po prostu niknie nie jest piekło"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "gytD9705_Bc",
-   "episode": {
-    "videoId": "gytD9705_Bc",
-    "title": "UJAWNIAMY który majonez lepszy: Kielecki czy Winiary?",
-    "date": "2024-04-01"
-   },
-   "date": "2024-04-01",
-   "startSeconds": 275,
-   "text": "No i wtedy [odchrząknięcie] mówię: \"Dobra to odstawię\". Odstawiłem zjadłeś? Nie ułamie jeden pasek. No bo mówię ci, ona tylko weszła o jeden pasek ugryzłem raz. Czyli to jest jakby 1/4 jednego paska zjadłem, więc myślę, że się nie liczy. Liczę. Nie no liczę. No złamałeś pasy ścisły. Idziesz do piekła. Nie, bo jeden jeden posiek mały. Jeden mały. Aha, czyli to już liczysz na mały. Tak."
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "_aLI84JOBts",
-   "episode": {
-    "videoId": "_aLI84JOBts",
-    "title": "Zakazane słowa: PATODEWELOPERKA",
-    "date": "2024-05-06"
-   },
-   "date": "2024-05-06",
-   "startSeconds": 600,
-   "text": "do tego że wszystko Co budujesz to znaczy że jesteś zły idziesz do piekła a ludzie trochę tak mogą myśleć Nie ale tak wracając do tego artykułu bo bo to jest istotne wyrok w tej sprawie zapadł pod koniec 2023 roku sąd uznał że człowiek członek miasto jest nasze naruszył dobra osobiste dom jak można naruć dobra osobiste firmy ale okej nakazano mu skasować i przeprosić za dwa"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "bP7pVJXZyf4",
-   "episode": {
-    "videoId": "bP7pVJXZyf4",
-    "title": "Karol pokazuje swój dom",
-    "date": "2024-05-27"
-   },
-   "date": "2024-05-27",
-   "startSeconds": 63,
-   "text": "że my bardzo so szanujemy bogów różnych i dlatego u nas nie ma tak że jeden Bóg jest ważniejszy niż inny mamy i Kryszna i Jezusa i Maryję idziesz do piekła w każdym raz jesteśmy Karola w gościach bardzo Tutaj jest tak przytulnie mamy rekwizyty Nie zostaw sobie na jakieś inne dni rekwizyty ale ludzie chcą wizie A bo to jest jak strzelba która w pierwszym akcie pokazana musis wystrzelić w"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "QF4nIZZV4xA",
-   "episode": {
-    "videoId": "QF4nIZZV4xA",
-    "title": "Justin Timberlake po \"jednym martini\", jak Polska na Euro 2024 po dwóch meczach. Został tylko honor.",
-    "date": "2024-06-24"
-   },
-   "date": "2024-06-24",
-   "startSeconds": 31,
-   "text": "dawno temu przed jakimś ślubem czy coś chyba przed swoim ślubem czy Ile lat temu 12 O matko idziesz do piekła wiesz jaka jest u mnie warstwa grzechów na duszy jak masz okap albo taką starą patelnię masz tam taki filtr nie i to jest taki otłuszczony taki Ale nie taki ile wy mocie d lata nie mówię o takim okapie takim wiesz z frytury z takim już"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "7UL-gfyxCxE",
-   "episode": {
-    "videoId": "7UL-gfyxCxE",
-    "title": "Joe Biden rezygnuje, zamach na Donalda Trumpa: wybory w USA będą wielką niespodzianką",
-    "date": "2024-07-22"
-   },
-   "date": "2024-07-22",
-   "startSeconds": 167,
-   "text": "ale bo jak zobaczysz to chc twoją realną reakcję oburzająca była aferka że była w samej bieliźnie była aferka że tak można wó w takiej samej bieliźnie występować C to tak można No właśnie idziesz do piekła Wróćmy do Ameryki Drodzy państwo gdzie Być może jako że oglądacie ten odcinek w"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "PWDj0JIHEqk",
-   "episode": {
-    "videoId": "PWDj0JIHEqk",
-    "title": "Klaudia el Dursi: jazda pasem awaryjnym jest warta 3 tysiące",
-    "date": "2024-10-14"
-   },
-   "date": "2024-10-14",
-   "startSeconds": 88,
-   "text": "wino na PZ nie chciałeś A zdradzić tajemnic to już pierwszy tak sprawdzę czy A nie bo ja po nazwie folderu już będziesz wiedział k to dobra to powiem ale to nie do mnie tak I co tam Jakie tam kwiat te kartka na zgodę czemu o tym gadamy C ty zacząłeś to ty powiedziałeś o folderze No FAP do tego daa się fapować spokojnie idziesz do piekła więc"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "8ZcTGGbOEaw",
-   "episode": {
-    "videoId": "8ZcTGGbOEaw",
-    "title": "Nasz Spotify Wrapped 2024",
-    "date": "2024-12-09"
-   },
-   "date": "2024-12-09",
-   "startSeconds": 496,
-   "text": "pegasusa mo Piu kolegów Ja nie miałem mogę odaz nie miałem mój kuzyn Mia komodor ale miałem kolegów co mieli pegazus znam tak co kopali tut pod te wszystkie przekr odprowadzali podatek cytując alesa tam w dwóch tygodni idziesz do piekła myślałem Karol że po rozmawiam o"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "maFqapdB_2A",
-   "episode": {
-    "videoId": "maFqapdB_2A",
-    "title": "Ksiądz po kolędzie",
-    "date": "2025-01-23"
-   },
-   "date": "2025-01-23",
-   "startSeconds": 359,
-   "text": "oglądało kogo chcesz abym ci uwolnił a on tak ja Barabasza czyściec idziesz do piekła a to możemy teraz o kościele jak ż Oczywiście że tak historyczne żagwie z włoskiej marynarki am go właśnie"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "NGlgYRHIHUA",
-   "episode": {
-    "videoId": "NGlgYRHIHUA",
-    "title": "Górale idą na wojnę z Uberem",
-    "date": "2025-02-11"
-   },
-   "date": "2025-02-11",
-   "startSeconds": 904,
-   "text": "Adamem zdjęcie idziesz do piekła kochani kochani Jutro ojciec Adam sz bardzo ciekawy tekst w tygodniku powszechnym przezył ja nie czytałem więc ja jestem ciekaw co kar chce z tego tekstu wyciągną teraz już uderzam kimś innym okej Zobaczmy się a do tego czasu pamiętajcie żeby być lekko stronniczy mocno stronniczy Dziękujemy"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "wEMMDSMoA-E",
-   "episode": {
-    "videoId": "wEMMDSMoA-E",
-    "title": "Tadeusz Batyr i Karol Nawrocki, Remigiusz Mróz i Jakub Jarno - co ich łączy?",
-    "date": "2025-03-24"
-   },
-   "date": "2025-03-24",
-   "startSeconds": 340,
-   "text": "na meczu z Litwą 1 1 dla 1:0 dla Polski ja mówię 1 a z Maltą 1ą a ja z Maltą myślę 3:0 dla Polski A miałeś ziomków tam w liceum w gimnazjum, że chodzili w STS obstawiać? Ja też obstrałem dwa razy. Idziesz do piekła 2 zł staje się normalnie, że przyszedłeś, miałeś kupon i poproszę 2:0 na puszczę i totalnie na"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "SFJlxlzX0b8",
-   "episode": {
-    "videoId": "SFJlxlzX0b8",
-    "title": "O czym rozmawiać z ludźmi: Święta Wielkanocne Edition",
-    "date": "2025-04-21"
-   },
-   "date": "2025-04-21",
-   "startSeconds": 510,
-   "text": "jestod. Jak to? Jak tyż ty taki idziesz do piekła. A jeszcze odnośnie starych rzeczy, jak byłem tam na tej w eskapadzie horror Chwacka, to byłem na wycieczce łódkąśmy łódką do miasteczkach Porecz i tam była taka bazylika stary. Tam były rzeczy z II"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "bVeohvhmFuQ",
-   "episode": {
-    "videoId": "bVeohvhmFuQ",
-    "title": "Jak poszło Nawrockiemu u Donalda Trumpa?",
-    "date": "2025-09-08"
-   },
-   "date": "2025-09-08",
-   "startSeconds": 107,
-   "text": ">> Ja nie miałem edukacji seksualnej w szkole. jeszcze inną rzecz ciekawą o ojcu >> nie ojcu Adamie tak tak wróćmy do ojama że >> wyglądał casualowo bardzo jak przechodzień jak >> w cywiilu tak mówią na przep nie odleciał nigdzie >> tak wódek muszę już kończyć wzywa mnie idziesz do piekła >> jest jeszcze jedna rzecz którą"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "jVl0eegSolw",
-   "episode": {
-    "videoId": "jVl0eegSolw",
-    "title": "Jak Zduńska Wola walczy z upałami?",
-    "date": "2025-09-12"
-   },
-   "date": "2025-09-12",
-   "startSeconds": 629,
-   "text": "wydaje mi się, że tutaj również i ojcowie Kościoła i Adam Szustek się z tobą by się z tym zgodzili, że my >> ojcowie kościoła tacy jak Adam Szustak, >> tacy jak Adam Szustak, tak i Adam Szustak idziesz do piekła. >> Zgodzilibyście, że my sami temu życiu y musimy bądź nie nadać sensu. W sensie jeżeli nie nadamy sensu to właśnie możemy się w pewnym momencie życia obudzić i to może być mając 30 lat, "
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "ApBtao4ZoCY",
-   "episode": {
-    "videoId": "ApBtao4ZoCY",
-    "title": "Uniwersum Makówka Music ",
-    "date": "2025-11-14"
-   },
-   "date": "2025-11-14",
-   "startSeconds": 510,
-   "text": "wszystko. Ja o tym nie wiedziałem. >> No dobrze, dobrze. >> Masz grzech. >> Nie mam grzechu. To nie jest grzech. przede mną rzeczy >> nie schowałem jest >> schow o nie >> idziesz do piekła. >> Jeżeli jednak faktycznie nikt ci się tego nie podjął spieszę z informacjami. Ewa ma 29 lat mieszka w jakiejś wsi niedaleko Końskich mając trzy o Koński. Mati Mati Koński kur Mati to ty ją znasz"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "wFd8TC6GUXQ",
-   "episode": {
-    "videoId": "wFd8TC6GUXQ",
-    "title": "Sprawdzamy nowe przepisy ruchu drogowego",
-    "date": "2025-11-20"
-   },
-   "date": "2025-11-20",
-   "startSeconds": 726,
-   "text": "czy też nawet jakiekolwiek próby, rozumiem, że też miałaby takie takie ten ewangelizacji, przekazania tej dobrej nowiny chłopakowi. >> Ewangelizacja przez dopę. To Jezus pamiętam w Nowym Testamencie często tak >> ewangelizacja przez karę. Wokół tego kontekstu jest to przekazane, że >> tak Jezus powiedział. >> No jak pan Jezus powiedział, >> nie uwierzy idziesz do piekła. >> Tak jest. No musimy to "
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "1kR0BwDowy0",
-   "episode": {
-    "videoId": "1kR0BwDowy0",
-    "title": "Chłop się za babę przebrał",
-    "date": "2025-12-01"
-   },
-   "date": "2025-12-01",
-   "startSeconds": 830,
-   "text": "123 1080. Infarkt. Pomagamy przedsiębiorcom. >> On ma erekcję teraz. Słucha siebie i ma erekcję. >> Idziesz do piekła. >> A czy mógłbyś wszystkim widzom lekko stronniczego, bo ty jesteś naszym tutaj takim nadwornym infaktowiczem, >> bo tutaj na pewno mamy dużo mikrzedsiębiorców, małych przedsiębiorców, >> którzy nie wiedzą o co chodzi. >> Dokładnie. Bo ja też nie wiem o co chodzi. Widzę tylko czas"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "mGDNXkPK8v8",
-   "episode": {
-    "videoId": "mGDNXkPK8v8",
-    "title": "Jak Włodek radzi sobie na siłowni?",
-    "date": "2026-01-13"
-   },
-   "date": "2026-01-13",
-   "startSeconds": 726,
-   "text": ">> no to pójdę zwiedzieć się wyspowiadam z tego pomysłu. >> No bo zapomniałem. No bo zapomniałem. Faktycznie jechałem. Faktycznie jechałem w pociągu, otworzyłem menu w Warsie i zapomniałem, że dziś jest piątek. To prawda. Masz rację. Jako chrześcijanin, jako ochrzczony katolik mam grzech. Tak. Tak jakby in the books. Mam grzech. Idziesz do piekła. >> Powrót z przejścia. Powrót"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "iysnMuLtQro",
-   "episode": {
-    "videoId": "iysnMuLtQro",
-    "title": "Papieski klub piłkarski wcale nie jest taki święty",
-    "date": "2026-01-26"
-   },
-   "date": "2026-01-26",
-   "startSeconds": 196,
-   "text": "nie mają okazji z tobą porozmawiać. >> No nie miał za bardzo też zeszytu. Nie miałem uzupełnionego. >> Nie miałeś zeszytu uzupełnionego. >> Idziesz do piekła. >> Anina już jest antyklerykałką czy jeszcze nie? >> Nie, co ty? Ona w ogóle jest bardzo grzeczna. >> Daj jej czas, bo Igor to rozumiem, że w ogóle jeszcze nie, >> co nie? >> No nie ma ze sztu religii. Nie, >> nie ma, ale nie wiem czy w prze"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "FNOMrPGkZj8",
-   "episode": {
-    "videoId": "FNOMrPGkZj8",
-    "title": "Zaczęło się! AI zastępuje ludzi - Analiza Lekko Stronniczy",
-    "date": "2026-02-02"
-   },
-   "date": "2026-02-02",
-   "startSeconds": 752,
-   "text": ">> idź się wyspowiadaj\". To nie jest śmieszne. >> Właśnie >> nie jest śmieszne. >> Właśnie nie jest właśnie śmieszne. Dlatego mnie śmieszy, że ty się starasz zrobić z tego coś śmiesznego. >> Si w ogóle z tego nie śmieję. Po prostu mówię, że Steve Jobs na to umarł. >> Nie wiem, może to sposób w jaki ty to mówisz. Może >> nie. Może po prostu ciebie bawi śmierć ludzka. >> Może też tak być. >> Może ta"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "1AYzNLv_8bA",
-   "episode": {
-    "videoId": "1AYzNLv_8bA",
-    "title": "Jak brzmi audio przez ziemniaka",
-    "date": "2026-03-02"
-   },
-   "date": "2026-03-02",
-   "startSeconds": 595,
-   "text": "już mam. Dopiero teraz skleiłem w ogóle, że to może chodzić o JP. >> Idziesz do piekła. >> Niepopularna opinia, kochani, pisze do nas Paweł. >> Deweloperzy. Niepopularna opinia jest taka, że deweloperzy to są ludzie. >> Kacper, wyjdź. >> Nie, Paweł pisze tak: \"Sikanie do umywalki jest wygodniejsze niż sikanie do toalety\". Ja się zgadzam. >> Jest wygod. Byłoby, byłoby. Nie wiem czy jest, ale >> nat"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "2a4o-U-eZwg",
-   "episode": {
-    "videoId": "2a4o-U-eZwg",
-    "title": "W jego chłopa wjechało okno",
-    "date": "2026-03-23"
-   },
-   "date": "2026-03-23",
-   "startSeconds": 91,
-   "text": "aud? >> Odpowiem trochę naokoło. Przeszło mi coś innego przez myśl. idziesz do piekła. >> Po pierwsze, pan Ton składowy mam nadzieję, że obejrzy tamten odcinek i być może będzie chciał nagrać jakiś materiał trochę opowiadający ze swojej perspektywy, zwłaszcza o tych sprzętach. To jest bardzo drogi sprzęt. >> Mhm. >> I to jest sprzęt, który grał bardzo,"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "GuZnhNubUiE",
-   "episode": {
-    "videoId": "GuZnhNubUiE",
-    "title": "Modlitwa w celach wojennych - kto ma rację?",
-    "date": "2026-04-06"
-   },
-   "date": "2026-04-06",
-   "startSeconds": 862,
-   "text": "Wielki Piątek, nie idę. W sobotę też nie idę. W niedzielę też się nie wybierę. W poniedziałek za to nie mam w planach iść też do kościoła. >> Okej, rozumiem. >> Idziesz do piekła. >> Ale kiedyś moglibyśmy się razem przejść. Myślę, >> oczywiście, że tak. A do tego czasu moi drodzy zanim my się oczywiście wybierzemy pamiętajcie że być >> być lekko >> stronnie >> i chciałem jeszcze tutaj dopytać bo k"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "oqt44KZZxOI",
-   "episode": {
-    "videoId": "oqt44KZZxOI",
-    "title": "Istnieje coś gorszego od ślepej miłości ",
-    "date": "2026-05-25"
-   },
-   "date": "2026-05-25",
-   "startSeconds": 666,
-   "text": ">> to pasuje przecież do mnie. >> Ty śpisz tak? >> No nie, nie. Czasem śpię tak. Czasem śwież tak. >> Idziesz do piekła. >> Trzymaliśmy. To jest najgorsze. >> To jest najgorsze. Możemy pomniejszać tematy, żeby Radkowi było łatwiej. >> No ty jesteś bezczelny. >> Otrzymałem wiadomość w serwisie Instagram, gdzie można wysyłać wiadomości do siebie. >> To jest szok. >> Jak to w ogóle nagrywamy? To jest"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "81DNm1chvqU",
-   "episode": {
-    "videoId": "81DNm1chvqU",
-    "title": "Instrukcja prania spodni i pościeli",
-    "date": "2026-06-02"
-   },
-   "date": "2026-06-02",
-   "startSeconds": 960,
-   "text": "bezinteresownie czy czy miałeś sprawę? No dokładnie. Więc stól ryj. No damage. >> Okej. To było bardzo chrześcijańskie. Wydaje mi się, że będziesz musiał się z tego wyspowiadać. >> No nie, no bo chciałem być śmieszny. >> Musisz się wyspowiadać. Powiedziałeś stó rryj. Powiedziałeś stól ryj do mnie. Masz grzech. Idziesz do piekła. >> Przepraszam k że powiedz co myślałem,"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "osBOUzPb_4s",
-   "episode": {
-    "videoId": "osBOUzPb_4s",
-    "title": "Elizabeth Holmes powraca. Tym razem na ekrany kinowe",
-    "date": "2026-09-17"
-   },
-   "date": "2026-09-17",
-   "startSeconds": 172,
-   "text": ">> nie, ale to wam spodobałoby mi się. Obejrzyjcie sobie próbę generalną na HBO. Obejrzyjcie sobie rehearsalą. >> To jest tak dobre, to jest tak niekomfortowe. To jest jak siedzenie, a za blisko kogoś idziesz do piekła. >> Czemu miałbym chcieć, żeby mi było niekomfortowo w czasie kiedy to jest"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "TKehmq1RjsI",
-   "episode": {
-    "videoId": "TKehmq1RjsI",
-    "title": "Który z nas jest wyznawcą Apple?",
-    "date": "2026-10-02"
-   },
-   "date": "2026-10-02",
-   "startSeconds": 478,
-   "text": ">> No dobrze. No to w takim razie skoro powiedziałeś wiara bez uczynków jest pusta, mówisz to posiadając starego MacBooka starego iPhona. Twoim uczynkiem, wyznaniem wiary jest zakup co roku nowego. Przecież >> idziesz do piekła, >> pielgrzymujesz do świątyni Appla. Przypominam, stare sklepy, no to była total i ten przy FT avenu cały szklan z wielkim logo jak krzyż i jabłka. Wchodzisz, kłaniasz się"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "hQMnpNYA0r4",
-   "episode": {
-    "videoId": "hQMnpNYA0r4",
-    "title": "Najlepsze życzenia od Bianki i Filipa",
-    "date": "2026-10-26"
-   },
-   "date": "2026-10-26",
-   "startSeconds": 535,
-   "text": "tylko dla mnie. >> I ja wiem, że ona nie zna tego konkretnego Filipa typu ja, czy tam Ady, ale to jest tylko dla mnie. Oni tam usiedli dla mnie. >> Tylko ja do tego mogę walić. >> Idziesz do piekła? >> Tak. Okej. Moja mama to ogląda. Karol >> i pozdrawiam panie. >> Myślę, że o to chodzi, że ktoś znany mówi dla mnie ktoś znany potencjalnie, którego na przykład bardzo szanuję i to jest okej. >> Bard"
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "Zk9DEsRKZKE",
-   "episode": {
-    "videoId": "Zk9DEsRKZKE",
-    "title": "Poznajcie LEKKOPEDIĘ",
-    "date": "2026-12-02"
-   },
-   "date": "2026-12-02",
-   "startSeconds": 299,
-   "text": ">> A nie, no jeden jeden jeden prawy. >> Co to jest? Idziesz do piekła? Gdzie jest ten szustliwe? No to to to tylko nie skumało, że z szóstakiem. No bo jednak umówmy się całą stronkę i te teksty pisało ai >> czy Błażej. Błażej jeżeli to ty napisz proszę cię. >> Jeżeli jedno jajko gotuje się trzy minuty to ile gotują się dwajka? No to egzamin gimzjalny pewnie."
-  },
-  {
-   "entrySlug": "idziesz-do-piekla",
-   "videoId": "RxZ-bopNqj0",
-   "episode": {
-    "videoId": "RxZ-bopNqj0",
-    "title": "Zdrowia, bo zdrowie najważniejsze",
-    "date": "2026-12-24"
-   },
-   "date": "2026-12-24",
-   "startSeconds": 274,
-   "text": ">> Nie pamiętam. >> Idziesz do piekła. I życzeniami szczęścia. Katolicy i prawosławni dzielą się opłatkiem, prosforą symbolicznym przedstawieniem Jezusa Chrystusa. Jest. Należy skosztować każdej potrawy na stole, aby nadchodzący rok był obfity. No nie, myślę, że po to, żeby się nażreć. I dostatni. >> Okej. >> A potem, a jest napisane, że a potem wszyscy siadają do stolika i rozmawiają"
   },
   {
    "entrySlug": "janek-spiewak",

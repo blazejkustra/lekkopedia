@@ -2,8 +2,8 @@
  {
   "slug": "badzcie-lekko-stronniczy",
   "phrase": "Bądźcie lekko stronniczy",
-  "count": 2267,
-  "episodeCount": 2034,
+  "count": 2270,
+  "episodeCount": 2035,
   "byYear": [
    {
     "year": 2011,
@@ -52,6 +52,10 @@
    {
     "year": 2026,
     "count": 208
+   },
+   {
+    "year": 2027,
+    "count": 3
    }
   ],
   "rank": 1
@@ -235,6 +239,27 @@
   "rank": 7
  },
  {
+  "slug": "zgadzam-sie-z-przedmowca",
+  "phrase": "Zgadzam się z przedmówcą",
+  "count": 32,
+  "episodeCount": 31,
+  "byYear": [
+   {
+    "year": 2025,
+    "count": 11
+   },
+   {
+    "year": 2026,
+    "count": 20
+   },
+   {
+    "year": 2027,
+    "count": 1
+   }
+  ],
+  "rank": 8
+ },
+ {
   "slug": "fiu-fiu-fiu-ekstra",
   "phrase": "fiu fiu fiu",
   "count": 32,
@@ -261,7 +286,7 @@
     "count": 7
    }
   ],
-  "rank": 8
+  "rank": 9
  },
  {
   "slug": "bogactwo-czesc-glowna",
@@ -290,30 +315,13 @@
     "count": 9
    }
   ],
-  "rank": 9
- },
- {
-  "slug": "zgadzam-sie-z-przedmowca",
-  "phrase": "Zgadzam się z przedmówcą",
-  "count": 31,
-  "episodeCount": 30,
-  "byYear": [
-   {
-    "year": 2025,
-    "count": 11
-   },
-   {
-    "year": 2026,
-    "count": 20
-   }
-  ],
   "rank": 10
  },
  {
   "slug": "idziesz-do-piekla",
   "phrase": "Idziesz do piekła",
-  "count": 30,
-  "episodeCount": 30,
+  "count": 31,
+  "episodeCount": 31,
   "byYear": [
    {
     "year": 2023,
@@ -330,6 +338,10 @@
    {
     "year": 2026,
     "count": 13
+   },
+   {
+    "year": 2027,
+    "count": 1
    }
   ],
   "rank": 11
